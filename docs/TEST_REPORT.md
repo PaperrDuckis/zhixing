@@ -4,7 +4,7 @@ Run on 23 December 2026 in a Linux container. Nothing here was run on a real iPh
 | Check | Result | Command |
 |---|---|---|
 | Types | clean | `npm run typecheck` |
-| Logic and content tests | 73 of 73 pass | `npm test` |
+| Logic and content tests | 74 of 74 pass | `npm test` |
 | Browser tests, Chromium at iPhone and iPad sizes | 18 of 18 pass | `npm run test:e2e` |
 | Content validator | 0 errors, 14 warnings | `npm run content`. The warnings are texts slightly above their level and words whose neutral tone dictionaries disagree on; listed in `docs/validator-warnings.txt` |
 | Independent code review | 25 findings, all addressed | |

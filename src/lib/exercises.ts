@@ -22,7 +22,7 @@ export function wordEx(w: Word, skill: Skill, r: R = Math.random, hard = true): 
     if (v < .45) return { ...base, key: `${w.id}/zh-en`, type: 'choice', label: ['What does it mean?', '这是什么意思？'], zh: w.w, cat: 'vocabulary', ...pick(near(w, 3, r).map(x => ({ text: x.en })), { text: w.en }, r) }
     if (v < .7 && syllables(w.py).length === [...w.w].filter(c => HAN.test(c)).length) return { ...base, key: `${w.id}/tones`, type: 'tone', label: ['Set the tones', '标声调'], zh: w.w, en: w.en, say: w.w, syllables: syllables(w.py).map(x => x.s), tones: syllables(w.py).map(x => x.tone), cat: 'tone' }
     if (inSentence(w)) return { ...base, key: `${w.id}/ctx`, type: 'choice', label: ['Which word fits?', '选词填空'], zh: w.zh, t: w.tk, blank: w.w, en: w.ex, say: w.zh, cat: 'vocabulary', ...pick(near(w, 3, r, x => [...x.w].length === [...w.w].length).map(x => ({ text: x.w })), { text: w.w }, r) }
-    return { ...base, key: `${w.id}/py`, type: 'pinyin', label: ['Type the pinyin', '写拼音'], zh: w.w, accept: [w.py], cat: 'pinyin', say: w.w }
+    return { ...base, key: `${w.id}/py`, type: 'pinyin', label: ['Type the pinyin', '写拼音'], zh: w.w, accept: w.w === '嗯' ? [w.py, 'ǹ', 'èn', 'ēn', 'en'] : [w.py], cat: 'pinyin', say: w.w }
   }
   if (skill === 'lis') {
     if (v < .4) return { ...base, key: `${w.id}/aud-zh`, type: 'choice', label: ['Which word do you hear?', '听音选词'], say: w.w, cat: 'listening', ...pick(near(w, 3, r, x => [...x.w].length === [...w.w].length).map(x => ({ text: x.w })), { text: w.w }, r) }

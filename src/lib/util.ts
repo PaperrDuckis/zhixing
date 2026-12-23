@@ -11,11 +11,13 @@ export const clamp = (x: number, a: number, b: number) => Math.min(b, Math.max(a
 export function hash(s: string) { let a = 0x811c9dc5, b = 0x1234567; for (let i = 0; i < s.length; i++) { const c = s.charCodeAt(i); a = Math.imul(a ^ c, 0x01000193); b = Math.imul(b ^ (c + i), 0x01000193) } return (a >>> 0).toString(36).padStart(7, '0') + (b >>> 0).toString(36).padStart(7, '0') }
 const M: Record<string, [string, number]> = {}
 'āáǎà,ēéěè,īíǐì,ōóǒò,ūúǔù,ǖǘǚǜ'.split(',').forEach((g, i) => [...g].forEach((c, t) => { M[c] = ['aeiouü'[i], t + 1] }))
+M['ń'] = ['n', 2]; M['ň'] = ['n', 3]; M['ǹ'] = ['n', 4]
 /** pinyin with marks → [{plain, tone}] per syllable */
 export function syllables(py: string): { s: string; tone: number; mark: string }[] {
   const p = py.replace(/['’\s-]/g, ' ').split(' ').filter(Boolean), out: { s: string; tone: number; mark: string }[] = []
   for (const chunk of p) {
     const flat = [...chunk.toLowerCase()].map(c => M[c]?.[0] ?? c).join('')
+    if (/^ng?$/.test(flat)) { out.push({ s: flat, tone: M[chunk[0].toLowerCase()]?.[1] ?? 5, mark: chunk }); continue } // 嗯 ǹg, the one word without a vowel
     let i = 0
     while (i < flat.length) {
       const m = flat.slice(i).match(/^(?:zh|ch|sh|[bpmfdtnlgkhjqxrzcsyw])?(?:iang|iong|uang|ueng|ang|eng|ing|ong|ian|iao|uai|uan|üan|ai|ei|ao|ou|an|en|er|ia|ie|iu|in|ua|uo|ui|un|üe|ue|ün|a|o|e|i|u|ü)r?/)

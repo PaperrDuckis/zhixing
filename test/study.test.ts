@@ -9,13 +9,14 @@ import { AREAS, block, decide, startUnit } from '../src/lib/placement'
 import { grammarEx, inSentence, wordEx } from '../src/lib/exercises'
 import { db, markProgress } from '../src/lib/db'
 import type { Ex } from '../src/lib/types'
-import { HAN, rng } from '../src/lib/util'
+import { HAN, rng, samePinyin } from '../src/lib/util'
 beforeAll(boot)
 /** the answer an all-knowing learner gives; every generated item must accept it and offer distinct options */
 function solve(x: Ex): Verdict { return grade(x, x.type === 'choice' ? x.answer : x.type === 'type' || x.type === 'pinyin' ? x.accept[0] : x.type === 'order' ? [x.accept[0]] : x.type === 'tone' ? x.tones : true) }
 function sound(xs: Ex[]) { for (const x of xs) { if (!solve(x).ok) throw new Error('model answer rejected: ' + JSON.stringify(x).slice(0, 400)); if (x.type === 'choice') { expect(x.options[x.answer], x.key).toBeTruthy(); const o = x.options.map(o => o.text); if (new Set(o).size !== o.length) throw new Error('repeated option: ' + x.key + ' ' + o.join('|')) } if (x.type === 'order' && x.parts.length < 2) throw new Error('nothing to order: ' + x.key) } }
 describe('generated practice', () => {
   it('is answerable for every step of every unit', async () => { for (const p of C.plan.filter(u => u.ready)) { const u = await getUnit(p.id); for (const [s] of stepsOf(u)) if (u.level) { const xs = stepDrill(u, s, rng(7)); expect(xs.length, `${u.id}:${s}`).toBeGreaterThanOrEqual(5); sound(xs) } sound(readCheck(u, rng(3))) } })
+  it('accepts the right pinyin for every word', () => { expect(C.words.filter(w => samePinyin(w.py, w.py) !== 'yes').map(w => w.w)).toEqual([]); expect(samePinyin('ng4', 'ǹg')).toBe('yes'); expect(samePinyin('ng', 'ǹg')).toBe('tones') })
   it('is answerable for every grammar entry', () => { for (const g of C.grammar) sound(grammarEx(g, rng(1))) })
   it('tests without hints', async () => { const u = await getUnit('h1-05'); for (const x of assessment(u, rng(2))) expect((x as any).hint).toBeUndefined() })
 })
