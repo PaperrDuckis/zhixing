@@ -4,55 +4,55 @@ Weigh up advantages and disadvantages for a buyer
 ## scene
 刘杰 wants to buy his first car. Alex comes along to the showroom in a shopping mall, where the salesman never stops smiling.
 ## words
-新能源|xīnnéngyuán|n|new energy (electric, hybrid and so on)|在上海，绿色车牌的都是新能源汽车。|In Shanghai, cars with green number plates are all new-energy vehicles.|新能源汽车, 新能源公司
-电池|diànchí|n|battery|冬天太冷，电池用得比较快。|In very cold winters the battery runs down faster.|换电池, 电池坏了
-续航|xùháng|n|range (on one charge)|广告上写的续航是六百公里，实际没有那么远。|The advertised range is six hundred kilometres. In practice it isn't that far.|续航里程, 续航很长
-充电桩|chōngdiànzhuāng|n|charging point|小区里只有四个充电桩，晚上要排队。|There are only four charging points in the compound. You have to queue in the evening.|找充电桩, 安装充电桩
-快充|kuàichōng|n|fast charging|用快充，半个小时就能充到百分之八十。|With fast charging you get to eighty per cent in half an hour.|支持快充, 快充站
-燃油车|rányóuchē|n|petrol car|他开了十年燃油车，今年想换电动的。|He's driven petrol cars for ten years and wants to go electric this year.|买燃油车, 燃油车牌照
+新能源|xīnnéngyuán|n|new energy (electric, hybrid and so on)|在上海，绿色车牌的都是新能源汽车。|In Shanghai, cars with green license plates are all new-energy vehicles.|新能源汽车, 新能源公司
+电池|diànchí|n|battery|冬天天冷，电池的电用得比较快。|In very cold winters the battery runs down faster.|换电池, 电池坏了
+续航|xùháng|n|range (on one charge)|广告上写的续航是六百公里，实际没有那么远。|The advertised range is six hundred kilometers. In practice it isn't that far.|续航里程, 续航很长
+充电桩|chōngdiànzhuāng|n|charging station|小区里只有四个充电桩，晚上要排队。|There are only four charging stations in the compound. You have to wait in line in the evening.|找充电桩, 安装充电桩
+快充|kuàichōng|n|fast charging|用快充，半个小时就能充到百分之八十。|With fast charging you get to eighty percent in half an hour.|支持快充, 快充站
+燃油车|rányóuchē|n|gas car|他开了十年燃油车，今年想换电动的。|He's driven gas cars for ten years and wants to go electric this year.|买燃油车, 燃油车牌照
 混动|hùndòng|n|hybrid|常常开长途的话，混动可能更合适。|If you often drive long distances, a hybrid may suit you better.|混动汽车, 买混动
 补贴|bǔtiē|n|subsidy|买车以前，先查一下现在还有没有补贴。|Before you buy a car, check whether there are still any subsidies.|政府补贴, 申请补贴
-太阳能|tàiyángnéng|n|solar energy|工厂的屋顶上装了太阳能板。|Solar panels have been fitted on the factory roof.|太阳能板, 利用太阳能
+太阳能|tàiyángnéng|n|solar energy|工厂的屋顶上装了太阳能板。|Solar panels have been installed on the factory roof.|太阳能板, 利用太阳能
 风电|fēngdiàn|n|wind power|海上的风电站越来越多。|There are more and more offshore wind farms.|海上风电, 风电公司
-碳排放|tàn páifàng|n|carbon emissions|公司计划五年内把碳排放减少三成。|The company plans to cut its carbon emissions by thirty per cent in five years.|减少碳排放, 碳排放量
+碳排放|tàn páifàng|n|carbon emissions|公司计划五年内把碳排放减少三成。|The company plans to cut its carbon emissions by thirty percent in five years.|减少碳排放, 碳排放量
 自动驾驶|zìdòng jiàshǐ|n|self-driving; driver assistance|就算有自动驾驶，司机也不能睡觉。|Even with driver assistance, the driver mustn't fall asleep.|自动驾驶技术, 打开自动驾驶
 ## story
-销售: 您好！看车吗？这款今年卖得最好，续航六百公里！|Hello! Looking for a car? This is this year's best-seller, with a range of six hundred kilometres!
+销售: 您好！看车吗？这款今年卖得最好，续航六百公里！|Hello! Looking for a car? This is this year's best-seller, with a range of six hundred kilometers!
 刘杰: 六百公里是夏天还是冬天？|Is that six hundred in summer or in winter?
 销售: 您一看就是懂车的！冬天嘛，会少一点儿。|I can see you know your cars! In winter, well, it's a bit less.
 林安: “一点儿”是多少？|How much is "a bit"?
 销售: 这个……要看您怎么开。开空调的话，可能四百多吧。|That… depends how you drive. With the heating on, maybe four hundred and something.
-刘杰: 我住的小区没有充电桩，怎么办？|There's no charging point where I live. What would I do?
+刘杰: 我住的小区没有充电桩，怎么办？|There's no charging station where I live. What would I do?
 销售: 没问题！公司楼下能充，商场也能充。快充半个小时，喝杯咖啡就好了。|No problem! You can charge under your office or at the mall. Half an hour on a fast charger, just time for a coffee.
 林安: 杰哥，那你每个星期要多喝两杯咖啡。|So that's two extra coffees a week for you, Jie.
-刘杰: 过年我想开回成都，将近两千公里呢。|I'd like to drive home to Chengdu for New Year. That's nearly two thousand kilometres.
-销售: 高速公路上每隔几十公里就有充电站，很方便的！|There's a charging station every few dozen kilometres on the motorway. It's very convenient!
-刘杰: 方便是方便，可是过年的时候，大家都在那儿排队啊。|Convenient, yes, but at New Year everybody's in the queue.
-销售: ……要不您看看这款混动？|…How about having a look at this hybrid?
+刘杰: 过年我想开回成都，将近两千公里呢。|I'd like to drive home to Chengdu for New Year. That's nearly two thousand kilometers.
+销售: 高速公路上每隔几十公里就有充电站，很方便的！|There's a charging station every few dozen kilometers on the highway. It's very convenient!
+刘杰: 方便是方便，可是过年的时候，大家都在那儿排队啊。|Convenient, yes, but at New Year everybody's waiting in line.
+销售: ……要不您看看这款混动？|…How about taking a look at this hybrid?
 林安: 我有一个办法：平时坐地铁，过年坐飞机。一年能省好几万。|I've got an idea. Take the metro all year and fly home for New Year. You'd save tens of thousands.
 刘杰: 你说得都对。可是我就是想要一辆车。|You're right about everything. But I just want a car.
 ## reading
 title: 开了一年电动车，我的真实感受|A year with an electric car: what it's really like|online review
-先说情况：我住上海，每天上下班来回四十公里，家里可以充电。|First, my situation: I live in Shanghai, my commute's forty kilometres there and back, and I can charge at home.
-优点一，省钱。以前加油一个月八百块，现在电费一百块左右。|Good point one: it saves money. I used to spend eight hundred a month on petrol. Now electricity's about a hundred.
-优点二，安静。第一次开的时候，我以为车没有打开。|Good point two: it's quiet. The first time I drove it, I thought it wasn't on.
-优点三，开起来很轻松，堵车的时候不那么累。|Good point three: it's relaxing to drive and less tiring in traffic jams.
-缺点一，冬天的续航。广告说五百公里，一月份我只能开三百二十公里。|Bad point one: winter range. The advert says five hundred kilometres. In January I only got three hundred and twenty.
-缺点二，长途麻烦。国庆节我去安徽，在服务区排了一个半小时的队才充上电。|Bad point two: long journeys are a nuisance. At National Day I went to Anhui and queued an hour and a half at the service area before I could charge.
-缺点三，旧车不值钱。同样的车，新的一降价，旧的就更便宜了。|Bad point three: used ones lose their value. As soon as the new model's price is cut, the old one's worth even less.
+先说情况：我住上海，每天上下班来回四十公里，家里可以充电。|First, my situation: I live in Shanghai, my commute's forty kilometers there and back, and I can charge at home.
+优点一，省钱。以前加油一个月八百块，现在电费一百块左右。|Pro number one: it saves money. I used to spend eight hundred a month on gas. Now electricity's about a hundred.
+优点二，安静。第一次开的时候，我以为车没有打开。|Pro number two: it's quiet. The first time I drove it, I thought it wasn't on.
+优点三，开起来很轻松，堵车的时候不那么累。|Pro number three: it's relaxing to drive and less tiring in traffic jams.
+缺点一，冬天的续航。广告说五百公里，一月份我只能开三百二十公里。|Con number one: winter range. The ad says five hundred kilometers. In January I only got three hundred and twenty.
+缺点二，长途麻烦。国庆节我去安徽，在服务区排了一个半小时的队才充上电。|Con number two: long journeys are a nuisance. Over National Day I went to Anhui and waited in line for an hour and a half at the service area before I could charge.
+缺点三，旧车不值钱。同样的车，新的一降价，旧的就更便宜了。|Con number three: used ones lose their value. As soon as the new model's price is cut, the old one's worth even less.
 还有人问我自动驾驶。我的看法是：它可以帮忙，但是不能代替你。手别离开方向盘。|People also ask me about self-driving. My view: it can help you, but it can't replace you. Keep your hands on the wheel.
 总的来说，如果家里能充电，而且主要在市区开，我推荐。|Overall, if you can charge at home and mainly drive in the city, I recommend it.
-如果没有地方充电，或者常常开长途，建议你再考虑考虑。|If you've nowhere to charge or often drive long distances, I'd suggest thinking it over.
+如果没有地方充电，或者常常开长途，建议你再考虑考虑。|If you have nowhere to charge or often drive long distances, I'd suggest thinking it over.
 ## readcheck
 ? 作者现在每个月大概省多少钱？|Roughly how much does the writer save a month now?
 - 一百块|A hundred yuan
 + 七百块|Seven hundred yuan
 - 八百块|Eight hundred yuan
-= Petrol was 八百块 and electricity is 一百块左右.
-? 国庆节的时候发生了什么？|What happened at National Day?
+= Gas was 八百块 and electricity is 一百块左右.
+? 国庆节的时候发生了什么？|What happened over the National Day holiday?
 - 车在路上坏了|The car broke down
-- 电池没有电了|The battery ran flat
-+ 充电要排很长时间的队|There was a long queue to charge
+- 电池没有电了|The battery died
++ 充电要排很长时间的队|There was a long line to charge
 = 在服务区排了一个半小时的队才充上电.
 ? 作者觉得什么样的人适合买电动车？|Who does the writer think an electric car suits?
 + 能在家充电，主要在市区开车的人|People who can charge at home and mostly drive in the city
@@ -61,8 +61,8 @@ title: 开了一年电动车，我的真实感受|A year with an electric car: w
 = See the last two lines: 家里能充电，而且主要在市区开.
 ## natural
 这辆车一次充电可以行驶多少公里？|充一次能跑多远？|How far does it go on one charge?|跑 is what cars do in everyday Chinese. 行驶 belongs in the manual.
-我需要给汽车充电。|车快没电了，我去充一下。|The car's nearly flat. I'm going to charge it.|没电 works for phones, cars and, jokingly, tired people: 我没电了.
+我需要给汽车充电。|车快没电了，我去充一下。|The car's almost out of power. I'm going to charge it.|没电 works for phones, cars and, jokingly, tired people: 我没电了.
 ## write
-Your friend drives forty kilometres a day but can't charge at home. Give balanced advice in three or four sentences.|电动车很省钱，每天四十公里也没问题。不过你家里不能充电，得先看看公司附近有没有充电桩。如果一个星期要专门去充两次，你会不会觉得麻烦？要不你先租一辆开一个星期试试。
+Your friend drives forty kilometers a day but can't charge at home. Give balanced advice in three or four sentences.|电动车很省钱，每天四十公里也没问题。不过你家里不能充电，得先看看公司附近有没有充电桩。如果一个星期要专门去充两次，你会不会觉得麻烦？要不你先租一辆开一个星期试试。
 ## culture
-Green plates, blue plates|In Shanghai the colour of a number plate tells a story. Petrol cars have blue plates, and residents have to bid for one in a monthly auction at a price that has often been above ninety thousand yuan. New-energy cars get a green plate, which has been free for people who qualify. That's one reason you see so many of them here. Rules differ from city to city and change nearly every year, especially for plug-in hybrids and for drivers without a local residence permit. Anyone who's really buying should check the current policy, not a blog post from two years ago.
+Green plates, blue plates|In Shanghai the color of a license plate tells a story. Gas cars have blue plates, and buyers bid for one in a monthly auction: in 2026 the average price was around 94,000 yuan. New-energy cars have green plates. As of 2026 a plate is free for buyers of fully electric cars who qualify, which is one reason you see so many of them here. Plug-in hybrids lost that benefit in 2023, something the salesman might have mentioned to 刘杰. Rules differ from city to city and are renewed almost every year, so anyone who's really buying should check the current policy, not a blog post from two years ago.

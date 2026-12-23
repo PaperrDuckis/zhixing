@@ -5,27 +5,27 @@ title: 点一碗面|Ordering a bowl of noodles
 place: restaurant        cat: daily
 level: 1
 npc: 张阿姨
-background: It's lunchtime at 老张面馆, the noodle place by the campus gate. The owner, 张阿姨, is behind the counter and there's a queue behind you.
+background: It's lunchtime at 老张面馆, the noodle place by the campus gate. The owner, 张阿姨, is behind the counter and there's a line behind you.
 goal: Order a bowl of noodles the way you like it, and pay.
 words: 碗|bowl, 牛肉面|beef noodles, 辣|spicy
 hint: Open with 你好, then 我想要 + number + 碗 + noodles.
 @start 张阿姨: 你好！今天吃什么？|Hi! What are you having today?
-> 给我面条儿。|Tell her to give you noodles.|0|curt|The grammar is fine, but a bare 给我 sounds like an order to a servant. 我想要… or 来一碗… fixes it.
-> 你好！我想要一碗面条儿。|Say you'd like a bowl of noodles.|2|which|Clear and friendly. 碗 is the right measure word because noodles come by the bowl.
-> 你好！哪个好吃？|Ask which one is good.|2|which|Short and natural. Owners like this question, and you'll often get the house speciality.
-@curt 张阿姨: 给你什么面？我这儿的面很多呢！|Give you which noodles? I've got lots of kinds!
-> 对不起，我想要一碗牛肉面。|Apologise and ask for beef noodles.|2|spicy|Good repair. 我想要 brings the tone straight back to friendly.
+> 给我面。|Tell her to give you noodles.|0|curt|The grammar is fine, but a bare 给我 sounds like an order to a servant. 我想要… or 来一碗… fixes it.
+> 你好！我想要一碗面。|Say you'd like a bowl of noodles.|2|which|Clear and friendly. 碗 is the right measure word because noodles come by the bowl.
+> 你好！哪个好吃？|Ask which one is good.|2|which|Short and natural. Owners like this question, and you'll often get the house specialty.
+@curt 张阿姨: 给你什么面？我这儿有很多面呢！|Give you which noodles? I've got lots of kinds!
+> 对不起，我想要一碗牛肉面。|Apologize and ask for beef noodles.|2|spicy|Good repair. 我想要 brings the tone straight back to friendly.
 > 牛肉面。|Just say "beef noodles".|1|spicy|Naming the dish is normal at a busy counter, but after 给我 a softer 我想要 or a 谢谢 would help.
 @which 张阿姨: 牛肉面和鸡蛋面都好吃！你要哪个？|The beef noodles and the egg noodles are both good! Which would you like?
 > 我要一个牛肉面。|Ask for "one beef noodle".|1|spicy|She understands, and you may hear 一个 in fast speech. The proper measure word for a bowl of noodles is 碗: 一碗牛肉面.
-> 我不吃肉。鸡蛋面里有肉吗？|Say you don't eat meat and check the egg noodles.|2|veg|Very useful. Asking 里有…吗 about a specific dish is safer than just saying you're vegetarian.
+> 我不吃肉。鸡蛋面里有肉吗？|Say you don't eat meat and check the egg noodles.|2|veg|Very useful. Asking 里有…吗 about a specific dish is safer than just saying you're vegetarian. The broth may still be made with meat, so ask 汤里有肉吗？ if that matters to you.
 > 我要牛肉面，谢谢。|Choose the beef noodles.|2|spicy|Exactly what a regular would say.
 @veg 张阿姨: 没有肉，里边是鸡蛋和菜。|No meat. It's egg and greens.
 > 太好了，我要一碗鸡蛋面。|Great, order the egg noodles.|2|spicy|太好了 shows you were listening, and the measure word is right.
 > 好，鸡蛋面。|OK, egg noodles.|1|spicy|Perfectly understandable. Adding 我要一碗 or 谢谢 would make it warmer.
 @spicy 张阿姨: 好。要辣的吗？|Right. Do you want it spicy?
 > 不要辣的，谢谢。|Say not spicy, thanks.|2|drink|Clear. You can also say 不辣的 or 不放辣.
-> 要，一点儿辣。|Yes, a little spicy.|2|drink|Good. You'll also hear 少辣 (light on the chilli) and 微辣 (mild) on menus.
+> 要一点儿辣，谢谢。|Yes, a little spicy, thanks.|2|drink|Good. You'll also hear 少辣 (light on the chili) and 微辣 (mild) on menus.
 > 我不辣。|Say "I'm not spicy".|0|laugh|This describes you, not the noodles! Say 我不要辣的, or 我不吃辣 for "I don't eat spicy food".
 @laugh 张阿姨: 你不辣，面辣！你要不要辣的？|You're not spicy, the noodles are! So do you want it spicy or not?
 > 我不要辣的，谢谢阿姨。|Say you don't want it spicy.|2|drink|That's it: 要 + 辣的. Laughing it off with 谢谢阿姨 is just right.
@@ -34,7 +34,7 @@ hint: Open with 你好, then 我想要 + number + 碗 + noodles.
 > 有冷水吗？|Ask for cold water.|2|pay|Fine to ask. Many small places only have hot water or tea, and bottled drinks in the fridge cost extra.
 > 我喝茶，谢谢。|Have the tea.|2|pay|Simple and natural.
 > 我有水，谢谢。|Say you've got your own water.|2|pay|A good way to turn something down: give the reason, then thank her.
-@pay 张阿姨: 都有，都有。一碗十八块。|We've got all that. It's eighteen yuan a bowl.
+@pay 张阿姨: 行，没问题！一碗十八块。|Sure, no problem! It's eighteen yuan a bowl.
 > 好，用手机可以吗？|Ask if you can pay by phone.|2|end-good|Almost everyone pays by phone, but asking is polite. She'll point at a QR code.
 > 太贵了！十块吧！|Say it's too expensive and offer ten.|0|end-bargain|Bargaining belongs at some markets, not in a restaurant with prices on the wall. Here it sounds like you're calling her noodles overpriced.
 > 好，给您二十块。|Hand over twenty in cash.|2|end-good|Cash still works. 您 is a nice touch with someone older.
@@ -46,9 +46,9 @@ title: 买一杯奶茶|Buying a bubble tea
 place: store        cat: daily
 level: 1
 npc: 店员
-background: You're at the counter of a busy tea shop near campus. The assistant asks the same quick questions of everyone, and she asks them fast.
+background: You're at the counter of a busy tea shop near campus. The clerk asks the same quick questions of everyone, and she asks them fast.
 goal: Leave with the drink you actually wanted: right size, temperature and sugar.
-words: 奶茶|milk tea, 冰|ice; iced, 糖|sugar, 带走|to take away
+words: 奶茶|milk tea, 冰|ice; iced, 糖|sugar, 带走|to go
 hint: Learn the order of the questions: drink, size, ice, sugar, here or to go.
 @start 店员: 您好，喝点儿什么？|Hello, what would you like to drink?
 > 你好，哪个好喝？|Ask which one's good.|2|best|A natural question. 好喝 is for drinks and 好吃 is for food.
@@ -59,7 +59,7 @@ hint: Learn the order of the questions: drink, size, ice, sugar, here or to go.
 > 对不起，我要一杯奶茶。|Sorry, a milk tea, please.|2|size|A clean, full correction.
 @best 店员: 水果茶很好喝，今天很多人买。|The fruit tea's very good. Lots of people are buying it today.
 > 我不喜欢水果茶，我要一杯奶茶。|Say you don't like fruit tea and order milk tea.|1|size|Clear, but turning down a suggestion this flatly is a bit cool. 我还是喝奶茶吧 is softer.
-> 好，我要一杯水果茶。|OK, order a fruit tea.|2|size|Taking the recommendation keeps the queue moving.
+> 好，我要一杯水果茶。|OK, order a fruit tea.|2|size|Taking the recommendation keeps the line moving.
 @size 店员: 大杯还是中杯？|Large or medium?
 > 有小杯吗？|Ask if there's a small.|2|small|Fair question. Many chains only sell medium and large.
 > 大杯的。|Large.|2|ice|Good. 的 turns 大杯 into "a large one".
@@ -73,7 +73,7 @@ hint: Learn the order of the questions: drink, size, ice, sugar, here or to go.
 > 我很热。|Say "I'm hot".|0|hot|You've told her about yourself, not the drink. For the drink, say 我要热的.
 @hot 店员: 您很热？那要冰的，是吗？|You're hot? So you want it iced, right?
 > 对，要冰的吧。|Yes, iced then.|1|sugar|You went along with it. That works if iced is really what you want.
-> 不是，我要热的奶茶。|No, I want a hot drink.|2|sugar|Good repair: 要 + 热的 + the thing.
+> 不是，我要喝热的。|No, I want a hot drink.|2|sugar|Good repair: 喝热的 can only be about the drink.
 @sugar 店员: 糖呢？全糖还是半糖？|And sugar? Full or half?
 > 我要一点儿糖。|I want a bit of sugar.|1|where|Understandable, but shops use fixed levels. 少糖 (less sugar) is the phrase to use.
 > 半糖，谢谢。|Half sugar, thanks.|2|where|半糖 is a safe first order. Full sugar is very sweet.
@@ -84,8 +84,8 @@ hint: Learn the order of the questions: drink, size, ice, sugar, here or to go.
 > 在这儿喝。|Drinking it here.|2|number|Good. Keep 在这儿 in front of the verb.
 @number 店员: 十五块。您是二十八号，请等一下。|Fifteen yuan. You're number twenty-eight. One moment, please.
 > 二十八块？太贵了！|Twenty-eight yuan? That's too expensive!|0|mixup|You heard 二十八 and assumed it was money. Listen for the word after the number: 块 is money, 号 is an order number.
-> 好的，谢谢！|OK, thanks!|2|end-good|You caught both numbers. 块 is the price and 号 is your place in the queue.
-@mixup 店员: 不是二十八块，是二十八号。奶茶十五块。|It isn't twenty-eight yuan, it's number twenty-eight. The drink is fifteen.
+> 好的，谢谢！|OK, thanks!|2|end-good|You caught both numbers. 块 is the price and 号 is your place in the line.
+@mixup 店员: 不是二十八块，是二十八号。一杯十五块。|It isn't twenty-eight yuan, it's number twenty-eight. The drink is fifteen.
 > 哦，好。|Oh, OK.|1|end-number|Fine, but a quick 对不起 would smooth things over.
 > 对不起，我听错了。谢谢！|Sorry, I misheard. Thanks!|2|end-number|我听错了 is a great line to have ready. It clears up a mix-up in one go.
 @end-good! 店员: 二十八号，您的茶好了！|Number twenty-eight, your tea's ready!|You got through five quick questions and the drink is exactly what you asked for.
@@ -97,11 +97,11 @@ title: 买水果|Buying fruit
 place: supermarket        cat: daily
 level: 1
 npc: 店员
-background: You're in the fruit section of a small supermarket near campus. Fruit is sold by the 斤 (half a kilo) and the assistant weighs it for you.
+background: You're in the fruit section of a small supermarket near campus. Fruit is sold by the 斤 (half a kilo) and the clerk weighs it for you.
 goal: Buy some apples without misunderstanding the price.
 words: 斤|half a kilo, 怎么卖|how much is it, 西瓜|watermelon, 袋子|bag
 hint: Fruit prices are per 斤, not per piece. Ask 怎么卖？
-@start 店员: 你好，买什么？今天的苹果很好。|Hi, what are you after? The apples are very good today.
+@start 店员: 你好，买什么？今天的苹果很好。|Hi, what are you looking for? The apples are very good today.
 > 苹果几钱？|Ask "how much" with 几.|0|price|几 needs a measure word and expects a small number. For prices it's always 多少钱, or 几块 when you expect just a few yuan.
 > 请问，苹果多少钱一斤？|Ask how much a 斤 is.|2|price|Precise and polite. The unit goes at the end: 多少钱一斤.
 > 苹果怎么卖？|Ask how the apples are sold.|2|price|This is the everyday way to ask the price of anything sold by weight.
@@ -118,7 +118,7 @@ hint: Fruit prices are per 斤, not per piece. Ask 怎么卖？
 @melon 店员: 好。你看，西瓜也很好，买一个吗？|Right. Look, the watermelons are good too. Want one?
 > 今天不买，谢谢。|Not today, thanks.|2|bag|A soft no: 今天 leaves the door open.
 > 不要。|No.|1|bag|Understood, but it's abrupt. 不要了，谢谢 costs you one more second.
-> 西瓜好吃吗？我想买小的。|Are they good? I'd like a small one.|2|bag|Asking and saying which size you want is just how people shop.
+> 好啊，我买一个小的。|Sure, I'll take a small one.|2|bag|小的 is "a small one". There's no need to repeat 西瓜.
 @bag 店员: 好的。要袋子吗？|OK. Do you want a bag?
 > 不要，我有书包。|No, I've got my backpack.|2|pay|Good. Shops charge a few 毛 for plastic bags, so people often bring their own.
 > 对不起，袋子是什么？|Ask what 袋子 means.|2|what|Asking X是什么 about one word is much better than pretending to understand.
@@ -126,7 +126,7 @@ hint: Fruit prices are per 斤, not per piece. Ask 怎么卖？
 @what 店员: 就是这个，你看。要不要？|This thing here, look. Do you want one?
 > 要一个，谢谢。|Yes, one please.|2|pay|Now you know 袋子 for life.
 > 不要，谢谢。|No, thanks.|2|pay|Clear and polite.
-@pay 店员: 好了，都在这里。你用手机吗？|There you go, that's everything. Paying by phone?
+@pay 店员: 好了，都在这里。你用手机付吗？|There you go, that's everything. Paying by phone?
 > 我没有手机。|Say you don't have a phone.|1|end-cash|If you mean you want to pay cash, say 我用现金. Saying you own no phone will surprise people.
 > 对，用手机。谢谢！|Yes, by phone. Thanks!|2|end-good|Smooth. She'll scan your code, or you'll scan hers.
 > 我给您一百块，可以吗？|Ask if you can give her a hundred-yuan note.|2|end-cash|Polite, and useful: small shops may need time to find change for a hundred.
@@ -153,17 +153,17 @@ hint: 去 + place + 怎么走？ is the pattern to remember.
 @again 工作人员: 十号线，南京东路站，下车。听懂了吗？|Line 10. East Nanjing Road station. Get off there. Did you get that?
 > 听懂了。在哪边坐车？|Got it. Which side do I catch it?|2|side|听懂了 means you listened and understood, and you've moved on to the next useful question.
 > 听懂了，谢谢！|Got it, thanks!|1|side|Polite, but you still don't know which platform to use. Luckily she tells you.
-@side 工作人员: 对。车在下边，你看见了吗？那边！|That's right. The trains are downstairs. Do you see? Over there!
+@side 工作人员: 嗯，坐车去下边。看见了吗？在那边！|Mm-hm. The trains are downstairs. Do you see? Over there!
 > 看见了。南京东路是第几站？|I see it. Which stop is East Nanjing Road?|2|time|Counting stops is a good trick when announcements are hard to follow.
 > 看见了。要坐多少分钟？|I see it. How many minutes is it?|2|time|看见了 confirms it, and then comes a practical question.
 > 我看了。|Say "I looked".|1|time|看 is just the looking. To say you can see it, you need the result: 看见了.
-@time 工作人员: 第六站，十几分钟。|It's the sixth stop, ten-odd minutes.
+@time 工作人员: 第六站，十几分钟。|It's the sixth stop, a little over ten minutes.
 > 下了车，外滩远吗？|Once I get off, is the Bund far?|2|walk|Good thinking. The last ten minutes on foot are where most people get lost.
 > 好的，谢谢您，再见！|OK, thank you, goodbye!|1|end-short|Polite, but you left before finding out what to do after you get off.
 @walk 工作人员: 不远，走十分钟。那里人很多，你看看大家去哪儿！|Not far, a ten-minute walk. It's crowded there. Just see where everyone's going!
 > 好。|OK.|1|end-good|After this much help, a plain 好 is a little thin. Add 谢谢您.
 > 太好了，谢谢您！|Great, thank you!|2|end-good|Warm and natural.
-@end-good! 工作人员: 不客气，好好儿玩儿！|You're welcome. Have fun!|You know the line, the stop, the journey time and the walk. You'll find the Bund without looking at your phone.
+@end-good! 工作人员: 不客气，好好儿玩儿！|You're welcome. Have fun!|You know the line, the stop, the travel time and the walk. You'll find the Bund without looking at your phone.
 @end-short! 工作人员: 再见！到了那儿再问问。|Bye! Ask again when you get there.|You'll reach the right station, but you'll have to ask again when you come out. One more question would have settled it.
 
 # s-taxi
@@ -171,7 +171,7 @@ title: 从机场打车|A taxi from the airport
 place: airport        cat: daily
 level: 2
 npc: 司机
-background: You've just landed at Pudong and reached the front of the official taxi queue. You need to get to 同济大学.
+background: You've just landed at Pudong and reached the front of the official taxi line. You need to get to 同济大学.
 goal: Get to the right gate of the university and pay the fare on the meter.
 words: 师傅|driver (polite address), 高架|elevated expressway, 表|meter, 发票|official receipt
 hint: Call the driver 师傅. Say which gate, because campuses are big.
@@ -179,13 +179,13 @@ hint: Call the driver 师傅. Say which gate, because campuses are big.
 > 司机，去同济大学。|Call him "driver" and name the university.|1|gate|He'll take you, but 司机 is the name of the job, not a way to speak to someone. Use 师傅.
 > 我去大学。|Say you're going to "the university".|0|which|Shanghai has dozens of universities. Give the full name, or show it on your phone.
 > 师傅，您好！我去同济大学。|Greet him as 师傅 and name the university.|2|gate|师傅 is the right word for drivers, repair workers and cooks. It's respectful without being stiff.
-@which 司机: 哪个大学？上海的大学可多了！|Which one? Shanghai's got loads of universities!
+@which 司机: 哪个大学？上海的大学可多了！|Which one? Shanghai's got tons of universities!
 > 你看，手机上有名字。|Look, the name's on my phone.|2|gate|A sensible backup. Place names are easy to mispronounce after a long flight.
 > 不好意思，是同济大学。|Sorry, it's Tongji University.|2|gate|Quick and polite.
 @gate 司机: 好。学校有好几个门，你去哪个门？|OK. The campus has several gates. Which one?
 > 都可以，都一样。|Any of them, they're all the same.|1|road|They aren't! The wrong gate can mean a twenty-minute walk with your luggage.
 > 去大门吧，谢谢。|The main gate, please.|2|road|Clear. You may also hear 正门 for the main gate.
-> 我朋友在等我，我问问他。|My friend's waiting for me. I'll ask him.|2|road|Good. Asking now is better than walking round a campus with two suitcases.
+> 我朋友在等我，我问问他。|My friend's waiting for me. I'll ask him.|2|road|Good. Asking now is better than walking around a campus with two suitcases.
 @road 司机: 现在路上车多，走高架比较快，可以吗？|There's a lot of traffic now. The elevated road is quicker. Is that OK?
 > 不行！你是不是想多要钱？|No! Are you trying to charge me more?|0|suspect|This is an accusation. If you're worried, ask calmly: 走高架贵不贵？
 > 不好意思，高架是什么？|Sorry, what's 高架?|2|explain|Good question. You'll hear this word in every Shanghai taxi.
@@ -193,10 +193,10 @@ hint: Call the driver 师傅. Say which gate, because campuses are big.
 @explain 司机: 就是上面那条路，没有红灯，快！|It's that road up there. No red lights, so it's quick!
 > 走高架要多给钱吗？|Does it cost extra?|2|suspect|A fair question, asked neutrally. Inside the city there's no toll on the elevated roads.
 > 懂了，那走高架吧。|I see. Let's take it, then.|2|chat|那…吧 shows you've taken in the information and decided.
-@suspect 司机: 不用，你看，表上多少钱就是多少钱。|No. Look, whatever it says on the meter is what you pay.
+@suspect 司机: 不会多要你的！你看，表上多少钱就是多少钱。|I won't charge you extra! Look, whatever it says on the meter is what you pay.
 > 哦。|Oh.|1|quiet|You've got your answer, but he's still waiting for a sign that all is well.
 > 好的，不好意思，我第一次来上海。|OK, sorry. It's my first time in Shanghai.|2|chat|An honest explanation that turns the mood around.
-@quiet 司机: 那我走了啊。|I'll get going, then.
+@quiet 司机: 那我就走高架了啊。|I'll take the elevated road, then.
 > 快一点儿。|Hurry up.|0|end-quiet|To a driver this sounds bossy. If you're in a rush, say 师傅，我有点儿着急.
 > 好，师傅，麻烦您了。|OK, thank you, driver.|2|chat|麻烦您了 thanks someone for work they're about to do. It repairs a lot.
 @chat 司机: 你中文说得真不错！来上海上学吗？|Your Chinese is really good! Are you here to study?
@@ -213,29 +213,29 @@ hint: Call the driver 师傅. Say which gate, because campuses are big.
 @end-quiet! 司机: 到了，一百六十八。|We're here. A hundred and sixty-eight.|You arrived after a silent ride. The fare was fair all along. A little friendliness would have got you some conversation practice too.
 
 # s-clothes
-title: 试试这条裤子|Trying on trousers
+title: 试试这条裤子|Trying on pants
 place: mall        cat: daily
 level: 2
 npc: 店员
-background: You need a pair of smart trousers. You're in a clothes shop in a mall, and an assistant comes over straight away.
-goal: Find trousers that fit and decide whether to buy them.
+background: You need a pair of dress pants. You're in a clothing store in a mall, and a salesperson comes over right away.
+goal: Find pants that fit and decide whether to buy them.
 words: 试|to try on, 中号|medium size, 短|short, 会员|member
 hint: "It's a bit long" is 有点儿长, not 一点儿长.
 @start 店员: 您好，欢迎！想看点儿什么？|Hello, welcome! What are you looking for?
 > 你好，我先自己看看，谢谢。|Say you'll browse on your own first.|2|browse|The standard polite way to get some space. 先 suggests you'll ask for help later.
 > 你走吧，我自己看。|Go away, I'll look by myself.|0|browse|你走吧 is telling her to leave. Use 我先自己看看 instead.
-> 你好，我想买一条裤子。|Say you want to buy some trousers.|2|colour|Right measure word: 条 is for long, thin things such as trousers, roads and fish.
+> 你好，我想买一条裤子。|Say you want to buy some pants.|2|colour|Right measure word: 条 is for long, thin things such as pants, roads and fish.
 @browse 店员: 好的，您慢慢看。喜欢的都可以试。|Of course, take your time. You can try on anything you like.
-> 我可以穿这条裤子吗？|Can I wear these trousers?|1|size|She'll understand, but in a shop the verb is 试: 我可以试试吗？ 穿 sounds as if you want to walk out in them.
+> 我可以穿这条裤子吗？|Can I wear these pants?|1|size|She'll understand, but in a shop the verb is 试: 我可以试试吗？ 穿 sounds as if you want to walk out in them.
 > 请问，这条裤子有黑色的吗？|Does this pair come in black?|2|size|Good. Put the item first, then ask about it: 这条裤子有…的吗.
-@colour 店员: 这条是新来的，很多人喜欢。您要什么颜色？|These are new in and popular. What colour would you like?
+@colour 店员: 这条是新来的，很多人喜欢。您要什么颜色？|These are new in and popular. What color would you like?
 > 有没有白色的？|Do you have white?|2|size|有没有 is a friendly, neutral way to check stock.
 > 我想要黑色的。|I'd like black.|2|size|Clear, and 黑色的 neatly avoids repeating 裤子.
-@size 店员: 有。您穿多大的？|We do. What size do you wear?
+@size 店员: 有，可以试。您穿多大的？|Yes, and you can try it on. What size do you wear?
 > 中号的吧。|Medium, I think.|2|try|Good. You'll see S, M and L as well as 小号, 中号, 大号.
 > 我不知道，您看呢？|I'm not sure. What do you think?|2|try|Asking her opinion is sensible, since Chinese sizes often run smaller than American ones.
 > 我二十岁。|I'm twenty.|0|age|多大 can ask about age or size. With 穿 in front, it's about clothes.
-@age 店员: 我问的是裤子，不是您！您穿大号还是中号？|I was asking about the trousers, not you! Large or medium?
+@age 店员: 我问的是裤子，不是您！您穿大号还是中号？|I was asking about the pants, not you! Large or medium?
 > 哦！不好意思，中号的。|Oh! Sorry, medium.|2|try|Laughing at yourself and answering is the best recovery.
 > 大号的吧。|Large, then.|2|try|Fine. Now you know both meanings of 多大.
 @try 店员: 给您，去那边试试吧，在左边。|Here you are. You can try them on over there, on the left.
@@ -252,8 +252,8 @@ hint: "It's a bit long" is 有点儿长, not 一点儿长.
 @member 店员: 不好意思，我们这儿都是这个价钱。会员便宜二十。|Sorry, our prices are fixed. Members get twenty off.
 > 没关系，那我买一条吧。|That's fine. I'll just take one pair.|2|end-good|Gracious. You asked, got an answer and moved on.
 > 好，那我办个会员，可以吗？|OK, can I become a member now?|2|end-member|Usually it's just a quick scan. You'll get some messages afterwards.
-@end-good! 店员: 可以。您慢走，欢迎再来！|Of course. Take care, and come again!|You found trousers that fit, paid and didn't buy more than you needed.
-@end-member! 店员: 可以，用手机扫一下这个就行。|Sure, just scan this with your phone.|You got the trousers for twenty yuan less. Remember to mute the shop's messages later.
+@end-good! 店员: 没问题！您慢走，欢迎再来！|No problem! Take care, and come again!|You found pants that fit, paid and didn't buy more than you needed.
+@end-member! 店员: 可以，用手机扫一下这个就行。|Sure, just scan this with your phone.|You got the pants for twenty yuan less. Remember to mute the shop's messages later.
 @end-leave! 店员: 好的，没关系，您慢走！|All right, no problem. Take care!|You left politely without buying. 我再看看 is one of the most useful phrases in any shop.
 
 # s-return
@@ -267,8 +267,8 @@ words: 退货|to return goods, 小票|receipt, 换|to exchange, 付款记录|pay
 hint: Say when you bought it, what's wrong, and what you'd like. Stay calm.
 @start 店员: 您好，有什么可以帮您的？|Hello, how can I help?
 > 您好，我上周在这儿买的耳机坏了，想退货。|Say the earphones you bought last week are broken and you'd like to return them.|2|problem|Everything she needs in one sentence: when, where, what and what you want.
-> 这个我不要了。|I don't want this any more.|1|problem|She'll think you changed your mind, which has different rules. Say it's broken: 坏了.
-> 你们卖的是什么东西！我要退钱！|What rubbish are you selling! I want my money back!|0|angry|It gets attention, but she becomes defensive. State the problem first. You can always get firmer later.
+> 这个我不要了。|I don't want this anymore.|1|problem|She'll think you changed your mind, which has different rules. Say it's broken: 坏了.
+> 你们卖的是什么东西！我要退钱！|What kind of garbage are you selling! I want my money back!|0|angry|It gets attention, but she becomes defensive. State the problem first. You can always get firmer later.
 @angry 店员: 您别着急，我先帮您看看。耳机怎么了？|Don't worry, let me take a look first. What's wrong with them?
 > 你自己听听！左边没有声音！|Listen for yourself! There's no sound on the left!|1|receipt|The information is clear at last, but the tone still costs you goodwill.
 > 不好意思，我刚才太着急了。左边没有声音。|Sorry, I was too worked up just now. There's no sound on the left.|2|receipt|Good reset. Now the conversation is about the earphones.
@@ -277,8 +277,8 @@ hint: Say when you bought it, what's wrong, and what you'd like. Stay calm.
 > 左边没有声音，右边是好的。|No sound on the left. The right one's fine.|2|receipt|Specific and easy to check. Shops respond much faster to details.
 @detail 店员: 是没有声音，还是打不开？|Is there no sound, or won't they turn on?
 > 打得开，可是只有右边有声音。|They turn on, but only the right side has sound.|2|receipt|Nice use of 打得开 and 只有.
-> 左边没有声音了。|The left side's got no sound any more.|2|receipt|Good: 没有…了 shows it used to work and now doesn't.
-@receipt 店员: 我听一下……真的没有声音。您带小票了吗？|Let me listen… You're right, no sound. Have you got the receipt?
+> 左边没有声音了。|The left side's got no sound anymore.|2|receipt|Good: 没有…了 shows it used to work and now doesn't.
+@receipt 店员: 我听一下……真的没有声音。您带小票了吗？|Let me listen… You're right, no sound. Do you have the receipt?
 > 带了，在这儿。|Yes, here it is.|2|choice|Best case. Keep receipts for electronics, or at least take a photo.
 > 没带，你们电脑里有吧？|No. It's in your computer, isn't it?|1|choice|She may find it, but you're giving her your job. Offer something: the date, or your payment record.
 > 小票找不到了，但是手机里有付款记录，可以吗？|I can't find it, but there's a payment record on my phone. Is that OK?|2|choice|Very practical. Most shops accept a payment record.
@@ -332,7 +332,7 @@ hint: Say how much to cut (短一点儿) and what to leave alone. A photo helps.
 > 挺好的，谢谢，辛苦了！|It's great, thanks for your work!|2|end-good|辛苦了 is a warm way to thank someone for work they've done for you.
 > 不好看。|It doesn't look good.|0|shorter|It hurts and doesn't tell him what to fix. Name the place and the change: 后面再短一点儿.
 > 后面能再短一点儿吗？|Could the back be a bit shorter?|2|shorter|Now is the time to ask. 再短一点儿 is exactly right.
-@shorter 理发师: 没问题，我再剪一点儿。现在呢？|No problem, I'll take off a bit more. How about now?
+@shorter 理发师: 那我后面再剪一点儿。……现在呢？|Then I'll take a bit more off the back. … How about now?
 > 啊……太短了。|Oh… that's too short.|1|end-short|Honest, but it can't be glued back on. Next time ask for a little at a time: 先剪一点儿.
 > 现在好多了，谢谢！|Much better now, thanks!|2|end-good|好多了 is the natural way to say "much better".
 @end-good! 理发师: 不客气，下次来还找我啊！|You're welcome. Ask for me again next time!|You got the haircut you asked for. You're ready for the interview.

@@ -7,7 +7,7 @@ scene: Five in the morning. Uncle Chen is driving everyone to the airport in a b
 林安: 我是美国人，回美国不用签证啊。|I'm American. I don't need a visa to go to America.
 陈雨欣: ……对。看来我比你还紧张。|… Right. I guess I'm more nervous than you are.
 林安: 雨欣，你说，等飞机降落了，我第一句话会说英语还是汉语？|Yuxin, when the plane lands, do you think the first thing I say will be in English or in Chinese?
-陈雨欣: 你肯定会对前面的乘客说：“不好意思，借过一下。”|I know exactly what you'll say to the passenger in front of you: "不好意思，借过一下."
+陈雨欣: 你肯定会对前面的乘客说：“不好意思，借过一下。”|I know exactly what you'll say to the passenger in front of you, in Chinese: "Excuse me, just squeezing by."
 旁白: 十分钟以后，王浩抱着一个大袋子跑了回来。|Ten minutes later Wang Hao comes running back, hugging a big bag.
 林安: 你怎么买了五支牙膏？|Why did you buy five tubes of toothpaste?
 王浩: 你不是最喜欢这个味道吗？距离那么远，以后你去哪儿买？|Isn't this your favorite flavor? You'll be so far away. Where are you going to buy it?
@@ -19,7 +19,7 @@ scene: Five in the morning. Uncle Chen is driving everyone to the airport in a b
 + 他是美国人，要回美国|He's an American going back to America
 - 他只在机场转机|He's only changing planes
 = 我是美国人，回美国不用签证啊. Chen Yuxin is too nervous to think straight.
-? 陈雨欣觉得林安下飞机会说什么？|What does Chen Yuxin think Alex will say when he lands?
+? 陈雨欣觉得林安下了飞机以后会说什么？|What does Chen Yuxin think Alex will say when he lands?
 + 汉语|Something in Chinese
 - 英语|Something in English
 - 什么都不说|Nothing at all

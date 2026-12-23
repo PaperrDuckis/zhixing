@@ -7,9 +7,9 @@ Alex's classmate has an internship at a small drug company in Zhangjiang, Shangh
 制药|zhìyào|n|pharmaceutical industry; making medicines|她在一家制药公司实习。|She's an intern at a pharmaceutical company.|制药公司, 制药行业
 研发|yánfā|v|to research and develop; R&D|研发一种新药常常需要十年以上。|Developing a new drug often takes more than ten years.|研发新药, 研发费用
 临床试验|línchuáng shìyàn|n|clinical trial|参加临床试验的人随时可以退出。|People in a clinical trial can leave at any time.|做临床试验, 参加临床试验
-志愿者|zhìyuànzhě|n|volunteer|第一期试验有三十名健康的志愿者。|There are thirty healthy volunteers in the first phase of the trial.|招志愿者, 健康志愿者
+志愿者|zhìyuànzhě|n|volunteer|一期试验有三十名健康的志愿者。|There are thirty healthy volunteers in the first phase of the trial.|招志愿者, 健康志愿者
 副作用|fùzuòyòng|n|side effect|这种药的副作用是容易困。|The side effect of this medicine is that it makes you sleepy.|有副作用, 副作用很小
-疗效|liáoxiào|n|effectiveness (of a treatment)|疗效好不好，要看数据，不能看广告。|To know whether it works, look at the data, not the adverts.|疗效明显, 提高疗效
+疗效|liáoxiào|n|effectiveness (of a treatment)|疗效好不好，要看数据，不能看广告。|To know whether it works, look at the data, not the ads.|疗效明显, 提高疗效
 审批|shěnpī|v|to review and approve|新药要通过审批才能卖。|A new drug must be approved before it can be sold.|等待审批, 通过审批
 处方药|chǔfāngyào|n|prescription medicine|这是处方药，没有医生的处方买不到。|This is a prescription medicine. You can't buy it without a doctor's prescription.|买处方药, 开处方药
 仿制药|fǎngzhìyào|n|generic drug|仿制药便宜得多，成分是一样的。|Generic drugs are much cheaper, and the active ingredient is the same.|生产仿制药, 选择仿制药
@@ -21,10 +21,10 @@ Alex's classmate has an internship at a small drug company in Zhangjiang, Shangh
 林安: 好的。你们公司现在有几种药了？|OK. How many medicines does your company have now?
 高月: 能卖的，一种都没有。|That we can sell? Not one.
 林安: 啊？那你们靠什么生活？|What? So what do you live on?
-高月: 靠投资。我们的第一种药研发了八年，现在在做第二期临床试验。|Investment. We've been developing our first drug for eight years. It's now in its second phase of clinical trials.
-林安: 八年才第二期！每一期有什么不同？|Eight years and it's only phase two! What's the difference between the phases?
-高月: 简单地说，第一期看安全不安全，第二期看有没有用、用多少，第三期找很多病人，再证明一次。|Put simply, phase one looks at whether it's safe. Phase two looks at whether it works and how much to give. Phase three takes a lot of patients and proves it again.
-林安: 要是第三期失败了呢？|And if phase three fails?
+高月: 靠投资。我们的第一种药研发了八年，现在在做二期临床试验。|Investment. We've been developing our first drug for eight years. It's now in its second phase of clinical trials.
+林安: 八年才到二期！每一期有什么不同？|Eight years and it's only phase two! What's the difference between the phases?
+高月: 简单地说，一期看安全不安全，二期看有没有用、用多少，三期找很多病人，再证明一次。|Put simply, phase one looks at whether it's safe. Phase two looks at whether it works and how much to give. Phase three takes a lot of patients and proves it again.
+林安: 要是三期失败了呢？|And if phase three fails?
 高月: 那八年就变成了一篇文章。很多药都是这样。|Then eight years turn into one journal article. That's how it goes for a lot of drugs.
 林安: 听起来压力很大。你为什么选这一行？|It sounds stressful. Why did you choose this field?
 高月: 我爷爷有关节炎，每天早上手都打不开。他总问我：“你们那个药，好了没有？”|My grandfather has arthritis. Every morning he can't open his hands. He always asks me, "That medicine of yours, is it ready yet?"
@@ -32,14 +32,14 @@ Alex's classmate has an internship at a small drug company in Zhangjiang, Shangh
 高月: 我说，还不能保证，但是我们没停。|I tell him we can't promise anything yet, but we haven't stopped.
 ## reading
 title: 招募志愿者|Volunteers wanted|recruitment notice
-我们正在进行一种关节炎新药的第二期临床试验，现在招募志愿者。|We're running a phase two clinical trial of a new arthritis drug and are now looking for volunteers.
-您可以参加，如果您：四十到七十岁；得关节炎一年以上；最近三个月没有参加过别的试验。|You can take part if you are aged forty to seventy, have had arthritis for over a year, and haven't been in another trial in the past three months.
-您不能参加，如果您：正在怀孕；有严重的心脏病；对试验药里的成分过敏。|You can't take part if you are pregnant, have serious heart disease, or are allergic to any ingredient in the trial drug.
+我们正在进行一种关节炎新药的二期临床试验，现在招募志愿者。|We're running a phase two clinical trial of a new arthritis drug and are now looking for volunteers.
+符合以下条件的人可以参加：四十到七十岁；得关节炎一年以上；最近三个月没有参加过别的试验。|You can take part if you are aged forty to seventy, have had arthritis for over a year, and haven't been in another trial in the past three months.
+有以下情况的人不能参加：正在怀孕；有严重的心脏病；对试验药里的成分过敏。|You can't take part if you are pregnant, have serious heart disease, or are allergic to any ingredient in the trial drug.
 试验一共十二周，您需要来医院六次，每次大约两个小时。|The trial lasts twelve weeks. You'll need to come to the hospital six times, for about two hours each time.
-一半的志愿者会吃新药，另一半会吃没有药效的药片。|Half the volunteers will take the new drug and the other half will take a tablet with no medicine in it.
+一半的志愿者会吃新药，另一半会吃没有药效的药片，也就是“安慰剂”。|Half the volunteers will take the new drug and the other half will take a tablet with no medicine in it, a placebo.
 您和医生都不会提前知道您吃的是哪一种。|Neither you nor your doctor will know in advance which one you're taking.
 已知的副作用包括头晕和胃不舒服，大多比较轻。也可能出现我们还不知道的副作用。|Known side effects include dizziness and an upset stomach, usually mild. There may also be side effects we don't know about yet.
-检查和药品全部免费，每次来医院有一百五十元交通费。|All tests and medicines are free, and you'll receive 150 yuan for travel each time you come.
+检查和药品全部免费，每次来医院都有一百五十元交通补贴。|All tests and medicines are free, and you'll receive 150 yuan for travel each time you come.
 您可以随时退出，不需要说明原因，也不会影响您以后看病。|You can leave at any time without giving a reason, and it won't affect your medical care in future.
 参加以前，医生会跟您详细谈一次。请把问题都问清楚，再决定要不要签字。|Before you take part, a doctor will talk it through with you in detail. Please ask all your questions before you decide whether to sign.
 ## readcheck
@@ -50,7 +50,7 @@ title: 招募志愿者|Volunteers wanted|recruitment notice
 = You need to be 四十到七十岁 and to have had arthritis 一年以上.
 ? 志愿者知道自己吃的是新药吗？|Do volunteers know whether they're taking the new drug?
 - 知道，医生会告诉他们|Yes, the doctor tells them
-- 知道，药片的颜色不同|Yes, the tablets are different colours
+- 知道，药片的颜色不同|Yes, the tablets are different colors
 + 不知道，医生也不知道|No, and nor do the doctors
 = 您和医生都不会提前知道您吃的是哪一种. That keeps the comparison fair.
 ? 如果志愿者想退出，应该怎么办？|What if a volunteer wants to leave?
@@ -64,4 +64,4 @@ title: 招募志愿者|Volunteers wanted|recruitment notice
 ## write
 A friend asks if this medicine will cure his grandmother. Answer kindly without promising anything.|我明白你很着急。不过这种药还在试验，现在没有人能保证它一定有用。你可以带奶奶去问问医生，看她适不适合参加试验。千万别自己在网上买药。
 ## culture
-Careful words|In pharma, small words carry legal weight. Chinese advertising law doesn't allow medicine adverts to promise a cure, and prescription drugs can't be advertised to the general public. So people in the industry say 有助于 ("may help") or 数据显示 ("the data show"), and rarely 治好 ("cure"). As a visitor or intern, avoid giving anyone medical advice, even a friend. If someone asks about a drug, 你最好问一下医生 is the right sentence. New drugs are reviewed by the National Medical Products Administration, usually called 药监局 in conversation.
+Careful words|In pharma, small words carry legal weight. Chinese advertising law doesn't allow medicine ads to promise a cure, and prescription drugs can only be advertised in approved medical and pharmaceutical journals, not to the general public. So people in the industry say 有助于 ("may help") or 数据显示 ("the data show"), and rarely 治好 ("cure"). As a visitor or intern, avoid giving anyone medical advice, even a friend. If someone asks about a drug, 你最好问一下医生 is the right sentence. New drugs are reviewed by the National Medical Products Administration, usually called 药监局 in conversation.

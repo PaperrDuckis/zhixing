@@ -1,5 +1,5 @@
 ## goals
-Behave sensibly in a first meeting, lift or group chat at work
+Behave sensibly in a first meeting, elevator or group chat at work
 ## scene
 Alex's first week at the company. The meeting room has twelve chairs, and he's about to sit in the wrong one.
 ## words
@@ -9,7 +9,7 @@ Alex's first week at the company. The meeting room has twelve chairs, and he's a
 ## story
 刘杰: 林安，别坐那儿！那是周经理的椅子。|Alex, don't sit there! That's Manager Zhou's chair.
 林安: 啊？椅子上没有名字啊。|What? There's no name on it.
-刘杰: 没有名字，但是大家都知道。你坐我这儿。|No, but everybody knows. Come and sit by me.
+刘杰: 没有名字，但是大家都知道。你来坐我这儿。|No, but everybody knows. Come and sit by me.
 林安: 谢谢！还有什么是大家都知道的？|Thanks! What else does everybody know?
 刘杰: 她在群里说话，你要写“收到”。|When she writes in the group chat, you reply 收到.
 林安: 写“好的”可以吗？|Can I write 好的?
@@ -22,10 +22,10 @@ Alex's first week at the company. The meeting room has twelve chairs, and he's a
 - 椅子上有名字|There's a name on it
 = 那是周经理的椅子. No name on it, 但是大家都知道.
 ? 周经理在群里说话，林安应该怎么做？|What should Alex do when Manager Zhou writes in the group?
-- 给她打电话|Phone her
+- 给她打电话|Call her
 - 什么都不写|Write nothing
 + 写“收到”或“好的”|Write 收到 or 好的
 = 什么都不写，不可以. She needs to know that the message has been read.
 ## culture
-Small signals of rank|In many Chinese offices, rank shows in small things. People use titles, 周经理 or 王总, more than first names. In a meeting room, the most senior person often sits facing the door or in the middle of the long side, and newcomers wait to be shown a seat. In a lift, a junior colleague may hold the door. In a group chat, a message from the manager is followed by a neat row of 收到. This isn't flattery. It tells her that the message has been read. At a team dinner, the seat furthest from the door is usually for the host or guest of honour. If you're unsure about anything, wait two seconds and look at what the others do, or ask a colleague beforehand. A foreign intern is forgiven almost everything, but people do notice when you make the effort. Ask once, remember it, and you'll soon be the one explaining it to the next newcomer.
-Speaking up|Does hierarchy mean you should keep quiet? Not at all, though how and when you say things matters. Many managers dislike being surprised in front of others. If you see a problem, tell yours before the meeting, or ask a question in the meeting instead of announcing a mistake: 我有一个问题，这个数字对吗？ When you're asked for your opinion, give one, with a reason. Saying 我都可以 every time looks polite at first and then empty. Styles differ enormously. State-owned companies, family firms, foreign companies and tech start-ups can feel like four different countries. In some start-ups everyone uses nicknames and argues with the founder. In a small family business, one person may decide everything over tea. In your first week, watch who speaks first, who gets copied in on emails and how people disagree. That will teach you more than any general rule, this one included. And if your manager asks you to call her by her first name, do.
+Small signals of rank|In many Chinese offices, rank shows in small things. People use titles, 周经理 or 王总, more than first names. In a meeting room, the most senior person often sits facing the door or in the middle of the long side, and newcomers wait to be shown a seat. In an elevator, a junior colleague may hold the door. In a group chat, a message from the manager is followed by a neat row of 收到. This isn't flattery. It tells her that the message has been read. At a team dinner, the seat furthest from the door is usually for the host or guest of honor. If you're unsure about anything, wait two seconds and look at what the others do, or ask a colleague beforehand. A foreign intern is forgiven almost everything, but people do notice when you make the effort. Ask once, remember it, and you'll soon be the one explaining it to the next newcomer.
+Speaking up|Does hierarchy mean you should keep quiet? Not at all, though how and when you say things matters. Many managers dislike being surprised in front of others. If you see a problem, tell yours before the meeting, or ask a question in the meeting instead of announcing a mistake: 我有一个问题，这个数字对吗？ When you're asked for your opinion, give one, with a reason. Saying 我都可以 every time looks polite at first and then empty. Styles differ enormously. State-owned companies, family firms, foreign companies and tech start-ups can feel like four different countries. In some start-ups everyone uses nicknames and argues with the founder. In a small family business, one person may decide everything over tea. In your first week, watch who speaks first, who gets copied on emails and how people disagree. That will teach you more than any general rule, this one included. And if your manager asks you to call her by her first name, do.

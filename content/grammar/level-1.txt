@@ -7,23 +7,23 @@ explain: Add 们 to make people plural: 我们, 你们, 他们, 同学们. Drop 
 explain: Some everyday "verbs" are really a verb with its object built in: 上课 (attend + class), 睡觉, 说话 (speak + words), 看病, 上班. They have no room for a second object. To say what class, put it inside: 上汉语课. To say what language, swap the object: 说汉语.
 seg: 王浩=subject 爱吃=verb 饺子=object
 ex: 王浩爱吃饺子。|Wang Hao loves dumplings.
-ex: 我妹妹喜欢看电影。|My little sister likes watching films.
+ex: 我妹妹喜欢看电影。|My little sister likes watching movies.
 ex: 我不认识他，他认识我。|I don't know him, but he knows me.
-ex: 大家都喜欢李老师。|Everyone likes Teacher Li.
+ex: 大家都喜欢李老师。|Everyone likes Professor Li.
 ex: 我们上午上汉语课。|We have Chinese class in the morning.
 ex: 您喝茶吗？|Would you like some tea? (polite)
 wrong: 我们上午上课汉语。|我们上午上汉语课。|上课 already has its object, 课. The subject you study goes in front of 课.
 wrong: 我想说话汉语。|我想说汉语。|话 is already the object of 说. Replace it with 汉语; don't add another.
 wrong: 三个学生们喝茶。|三个学生喝茶。|A number already shows there is more than one, so 们 goes.
 compare: English also puts time and place at the end ("I drink tea at home every day"). Chinese moves them in front of the verb; see time-place-order. Only the subject-verb-object core is shared.
-drill: I know Teacher Li.|我认识李老师。
+drill: I know Professor Li.|我认识李老师。
 drill: We have Chinese class this morning.|我们今天上午上汉语课。/ 今天上午我们上汉语课。/ 我们今天上午有汉语课。/ 今天上午我们有汉语课。
-drill: My mum likes Chinese tea.|我妈妈喜欢中国茶。/ 我妈妈喜欢喝中国茶。/ 我妈妈爱喝中国茶。
-drill: Everyone speaks Chinese.|大家都说汉语。/ 大家都说中文。/ 大家说汉语。 / 大家说中文。/ 大家都会说汉语。/ 大家都会说中文。
+drill: My mom likes Chinese tea.|我妈妈喜欢中国茶。/ 我妈妈喜欢喝中国茶。/ 我妈妈爱喝中国茶。
+drill: Everyone speaks Chinese.|大家都说汉语。/ 大家都说中文。/ 大家说汉语。 / 大家说中文。 / 大家都会说汉语。 / 大家都会说中文。
 cloze: 今天下午我们上___。|汉语课|课汉语,课中文|The kind of class goes before 课.
 cloze: 那三个___都是美国人。|学生|学生们,们学生|A number and 们 don't go together.
 cloze: 李老师会说___。|汉语|话汉语,话中文|话 is an object already; use 汉语 in its place.
-order: 我妹妹 / 喜欢看 / 电影|My little sister likes watching films.
+order: 我妹妹 / 喜欢看 / 电影|My little sister likes watching movies.
 order: 大家 / 都 / 学习 / 汉语|Everyone studies Chinese.
 related: shi, time-place-order, ma-questions
 syllabus: 1-2 1-7 1-9 1-30 1-31 1-35 1-37 1-38 1-42 1-46
@@ -32,7 +32,7 @@ syllabus: 1-2 1-7 1-9 1-30 1-31 1-35 1-37 1-38 1-42 1-46
 pattern: Noun A + 是 + noun B  (negative: 不是)
 explain: 是 works like an equals sign between two nouns: A is B, or A belongs to the group B. It never changes for person or time, so "am", "is", "are", "was" and "were" are all 是.
 explain: English uses "to be" for three jobs that Chinese splits up. Identity takes 是 (我是学生). Description takes 很 + adjective with no 是 (我很忙). Location takes 在 (我在学校). Before you say 是, check that a noun comes next.
-explain: The negative is always 不是, never 没是. Use 这是… and 那是… to introduce people and things. Friends and colleagues may call someone their own age or younger 小 + surname (小王). Don't use 小 for a teacher or a boss.
+explain: The negative is always 不是, never 没是. Use 这是… and 那是… to introduce people and things. Friends and coworkers may call someone their own age or younger 小 + surname (小王). Don't use 小 for a teacher or a boss.
 seg: 我=subject 是=verb 美国人=object
 ex: 我是美国人，我叫林安。|I'm American. My name's Alex.
 ex: 这是我的朋友王浩。|This is my friend Wang Hao.
@@ -66,7 +66,7 @@ ex: 我不忙，你说吧。|I'm not busy. Go ahead.
 ex: 张阿姨做的面条儿非常好吃。|Auntie Zhang's noodles are extremely good.
 ex: 太好了！明天不上课！|Great! No class tomorrow!
 ex: 你的房间真大！|Your room is really big!
-ex: 妈妈很忙，爸爸不忙。|Mum is busy; Dad isn't.
+ex: 妈妈很忙，爸爸不忙。|Mom is busy; Dad isn't.
 wrong: 今天是冷。|今天很冷。|An adjective needs no 是. Use 很 to link it.
 wrong: 她漂亮。|她很漂亮。|On its own this sounds like half a comparison. 很 makes it a plain statement.
 wrong: 我不是忙。|我不忙。|不 goes straight in front of the adjective.
@@ -74,7 +74,7 @@ compare: 是 links nouns (他是学生); 很 links adjectives (他很忙). If th
 drill: I'm very happy today.|我今天很高兴。/ 今天我很高兴。/ 我今天非常高兴。/ 今天我非常高兴。
 drill: This dish isn't good.|这个菜不好吃。
 drill: That's great!|太好了！/ 真好！ / 太棒了！
-drill: Your Chinese is really good!|你的汉语真好！/ 你的汉语太好了！/ 你的中文真好！/ 你的中文太好了！ / 你汉语真好！/ 你的汉语说得真好！/ 你汉语说得真好！
+drill: Your Chinese is really good!|你的汉语真好！/ 你的汉语太好了！/ 你的中文真好！/ 你的中文太好了！ / 你汉语真好！ / 你的汉语说得真好！ / 你汉语说得真好！
 cloze: 他的房间___大。|很|是,有|Quality, not identity.
 cloze: 你的狗___好看了！|太|很,真|Only 太 pairs up with 了 like this.
 cloze: 我今天___忙，我们去看电影吧。|不|没,不是|Adjectives are negated with 不.
@@ -101,7 +101,7 @@ wrong: 你去不去吗？|你去不去？/ 你去吗？|Choose one question patt
 compare: 你去吗？ and 你去不去？ ask the same thing. 吗 is neutral. A-not-A lays out both answers and wants one of them, so it can sound a little pressing.
 drill: Do you have a dog?|你有狗吗？/ 你有没有狗？
 drill: Are they students?|他们是学生吗？/ 他们是不是学生？
-drill: Is your mum busy?|你妈妈忙吗？/ 你妈妈忙不忙？
+drill: Is your mom busy?|你妈妈忙吗？/ 你妈妈忙不忙？
 cloze: 你爸爸是医生___？|吗|呢,了|Turning a statement into a yes/no question.
 cloze: 你想吃___？|什么|什么吗,怎么|The verb 吃 needs its object, and 什么 does the asking.
 cloze: “你有时间吗？”“___。”|有|是,对吗|Answer with the verb from the question.
@@ -128,14 +128,14 @@ wrong: 哪儿是你家？|你家在哪儿？|This would ask which of several spo
 wrong: 你家有几人？|你家有几口人？/ 你家有几个人？|几 is a number, so it needs a measure word.
 compare: 几 expects a small number and needs a measure word (几个学生). 多少 makes no guess about size and can skip it (多少学生). Asking 你们学校有几个学生？ sounds as if the school were tiny.
 drill: Who is your teacher?|谁是你的老师？/ 你的老师是谁？/ 你们的老师是谁？/ 谁是你们的老师？
-drill: How do you say this in Chinese?|这个汉语怎么说？/ 这个用汉语怎么说？/ 汉语怎么说这个？/ 这个中文怎么说？ / 这个用中文怎么说？/ 中文怎么说这个？
+drill: How do you say this in Chinese?|这个汉语怎么说？/ 这个用汉语怎么说？/ 汉语怎么说这个？/ 这个中文怎么说？ / 这个用中文怎么说？ / 中文怎么说这个？
 drill: What are you looking at?|你在看什么？/ 你看什么？/ 你看什么呢？/ 你在看什么呢？
-drill: Which school do you go to?|你在哪个学校上学？/ 你在哪个学校？/ 你上哪个学校？ / 你是哪个学校的？/ 你在哪个学校学习？
+drill: Which school do you go to?|你在哪个学校上学？/ 你在哪个学校？/ 你上哪个学校？ / 你是哪个学校的？ / 你在哪个学校学习？
 cloze: 你家有___口人？|几|多少个,什么|口 is a measure word, so a small-number question word fits.
 cloze: 这是___的杯子？|谁|什么,怎么|Asking for the owner.
 cloze: 这个菜___做？|怎么|什么,谁的|How, right before the verb.
 cloze: 你的新手机___？|怎么样|怎么,什么|Asking for an opinion at the end of the sentence.
-order: 你妈妈 / 在 / 哪儿 / 工作|Where does your mum work?
+order: 你妈妈 / 在 / 哪儿 / 工作|Where does your mom work?
 order: 这个字 / 怎么 / 写|How do you write this character?
 related: ma-questions, numbers-money, zai-location
 syllabus: 1-8 1-48
@@ -163,7 +163,7 @@ cloze: 你有___有时间？|没|不,是|有 is negated with 没.
 cloze: 明天的电影你看不看___？|呢|吗,吧|A-not-A can't take 吗; 呢 can soften it.
 cloze: 你___开车？|会不会|会会不,不会会|Repeat the helping verb in full.
 order: 你 / 想不想 / 吃 / 饺子|Do you want to eat dumplings?
-order: 你们 / 学校 / 有没有 / 书店|Is there a bookshop at your school?
+order: 你们 / 学校 / 有没有 / 书店|Is there a bookstore at your school?
 related: ma-questions, bu-mei
 syllabus: 1-49
 
@@ -203,7 +203,7 @@ explain: 有 introduces something the listener doesn't know about yet, which is 
 explain: The negative is always 没有. 有的 and 有些 mean "some (of them)": 有的同学喝茶，有的喝水.
 seg: 学校里=place 有=verb 一家=number 书店=object
 ex: 我有一个妹妹，没有弟弟。|I have a younger sister but no younger brother.
-ex: 学校里有一家小书店。|There's a small bookshop on campus.
+ex: 学校里有一家小书店。|There's a small bookstore on campus.
 ex: 桌子上有三杯水。|There are three glasses of water on the table.
 ex: 学校前边是医院，不是电影院。|What's in front of the school is a hospital, not a movie theater.
 ex: 有的同学喜欢喝茶，有的喜欢喝水。|Some classmates like tea, some like water.
@@ -233,13 +233,13 @@ ex: 我在学校，你在哪儿？|I'm at school. Where are you?
 ex: 王浩不在房间，他在外边打电话。|Wang Hao isn't in the room; he's outside on the phone.
 ex: 你的手机在我这儿。|I have your phone (it's here with me).
 ex: 超市在电影院后边。|The supermarket is behind the movie theater.
-ex: 喂，李老师在吗？|Hello, is Teacher Li in?
+ex: 喂，李老师在吗？|Hello, is Professor Li in?
 ex: 我爸爸妈妈在美国。|My parents are in the U.S..
 wrong: 我是在家。|我在家。|在 is the verb here. Adding 是 is translating "am" twice.
 wrong: 书在桌子。|书在桌子上。|A table is an object, not a place. Say which part: 上.
 wrong: 哪儿在书店？|书店在哪儿？|The thing you're looking for comes first.
-compare: 在 locates something known (书店在学校里). 有 announces that something exists (学校里有书店). With "the bookshop" in English you usually want 在; with "a bookshop", 有.
-drill: My mum isn't at home.|我妈妈不在家。/ 妈妈不在家。
+compare: 在 locates something known (书店在学校里). 有 announces that something exists (学校里有书店). With "the bookstore" in English you usually want 在; with "a bookstore", 有.
+drill: My mom isn't at home.|我妈妈不在家。/ 妈妈不在家。
 drill: Where's the hospital?|医院在哪儿？/ 医院在哪里？/ 请问，医院在哪儿？
 drill: Your book is on the chair.|你的书在椅子上。
 cloze: 我现在___家，你来吧。|在|是,有|Location needs only 在.
@@ -260,7 +260,7 @@ ex: 你的衣服在椅子上。|Your clothes are on the chair.
 ex: 杯子里没有水。|There's no water in the cup.
 ex: 猫在床下边睡觉。|The cat is sleeping under the bed.
 ex: 前边那个人是谁？|Who's that person in front?
-ex: 医院左边是超市，右边是书店。|To the left of the hospital is a supermarket; to the right is a bookshop.
+ex: 医院左边是超市，右边是书店。|To the left of the hospital is a supermarket; to the right is a bookstore.
 ex: 外边很冷，里边很热。|It's cold outside and hot inside.
 ex: 陈雨欣坐在我后边。|Chen Yuxin is sitting behind me.
 wrong: 书在上桌子。|书在桌子上。|The location word follows the noun.
@@ -269,7 +269,7 @@ wrong: 他在前边学校。|他在学校前边。|前边学校 would mean "the 
 compare: Order changes the meaning. 学校前边 is a spot (in front of the school); 前边的学校 is a school (the one in front). Whatever comes last is the thing you're talking about.
 drill: There's a cat under the table.|桌子下有一只猫。/ 桌子下边有一只猫。/ 桌子下面有一只猫。
 drill: There's no one in the room.|房间里没有人。/ 房间里没人。
-drill: The bookshop is behind the school.|书店在学校后边。/ 书店在学校后面。
+drill: The bookstore is behind the school.|书店在学校后边。/ 书店在学校后面。
 cloze: 桌子___有三本书。|上|在,里边的|The word for "on" goes right after the noun.
 cloze: 我家在___。|医院后边|后边医院,医院的后|Landmark first, position second.
 cloze: 我爸爸在___工作。|北京|北京里,里北京|No 里 with a city name.
@@ -284,12 +284,12 @@ explain: 的 connects a describer to the noun it describes. It covers English "'
 explain: 的 drops out where two words feel like one unit. With pronouns before close people and institutions: 我妈妈, 我们学校. With a nationality, material or subject that names a type: 中国菜, 汉语课. With most single-syllable adjectives: 新书, 小狗. Once you add 很 or use a longer adjective, 的 comes back: 很新的书, 漂亮的衣服.
 explain: If it's obvious what you mean, leave the noun out: 这本书是我的 ("mine").
 seg: 李老师=subject 的=marker 手机=object
-ex: 这是李老师的手机。|This is Teacher Li's phone.
-ex: 我妈妈是医生。|My mum's a doctor.
+ex: 这是李老师的手机。|This is Professor Li's phone.
+ex: 我妈妈是医生。|My mom's a doctor.
 ex: 你们学校的名字是什么？|What's the name of your school?
 ex: 她买了一件很好看的衣服。|She bought a really nice piece of clothing.
 ex: 这杯茶是你的，那杯是我的。|This tea is yours; that one's mine.
-ex: 我想看中国电影。|I'd like to watch a Chinese film.
+ex: 我想看中国电影。|I'd like to watch a Chinese movie.
 wrong: 这是手机的李老师。|这是李老师的手机。|Owner first, thing owned last. Don't follow the order of "the phone of…".
 wrong: 我有很大房间。|我有很大的房间。|很 + adjective before a noun needs 的.
 wrong: 这本书是我。|这本书是我的。|Without 的 you've said "This book is me."
@@ -297,11 +297,11 @@ compare: 中国朋友 is a friend who is Chinese (a type); 中国的大学 is un
 drill: Where's my cup?|我的杯子在哪儿？/ 我的杯子呢？/ 我的杯子在哪里？
 drill: This is a very good book.|这是一本很好的书。/ 这是很好的书。
 drill: That phone is my little brother's.|那个手机是我弟弟的。
-drill: What's your teacher's name?|你的老师叫什么名字？/ 你们老师叫什么名字？/ 你老师叫什么名字？/ 你的老师叫什么？ / 你们老师叫什么？/ 你老师叫什么？
+drill: What's your teacher's name?|你的老师叫什么名字？/ 你们老师叫什么名字？/ 你老师叫什么名字？/ 你的老师叫什么？ / 你们老师叫什么？ / 你老师叫什么？
 cloze: 他有一个很大___房间。|的|了,很|很 + adjective needs 的 before a noun.
 cloze: 这杯水是___。|我的|我,的我|The noun is understood, but 的 has to stay.
 cloze: 那是___。|我朋友的电脑|电脑的我朋友,我朋友电脑的|Owner first, then the thing.
-order: 这 / 是 / 我妈妈的 / 椅子|This is my mum's chair.
+order: 这 / 是 / 我妈妈的 / 椅子|This is my mom's chair.
 order: 她 / 是 / 一个 / 很好的 / 老师|She's a very good teacher.
 related: measure-words, de-three, shi
 syllabus: 1-24 1-29 1-39
@@ -380,7 +380,7 @@ wrong: 今天是两月两号。|今天是二月二号。|Dates are labels, so th
 wrong: 我弟弟十两岁。|我弟弟十二岁。|Inside a larger number the final 2 is always 二.
 compare: 二月 is February; 两个月 is two months. 二楼 is one place, the second floor; 两楼 isn't said. The measure word 个 usually signals that you're counting.
 drill: Two cups of water, please.|请给我两杯水。/ 我要两杯水。/ 我要两杯水，谢谢。
-drill: It's two o'clock now.|现在两点。/ 现在两点了。/ 现在是两点。 / 现在两点钟。/ 现在是两点钟。
+drill: It's two o'clock now.|现在两点。/ 现在两点了。/ 现在是两点。 / 现在两点钟。 / 现在是两点钟。
 drill: He has twenty-two students.|他有二十二个学生。
 cloze: 我家有___只猫。|两|二,第二|How many cats?
 cloze: 今天十___号。|二|两,个二|The last digit of a number.
@@ -408,7 +408,7 @@ wrong: 我上课在三点。|我三点上课。|A clock time needs no "at", and 
 compare: 三点 is a point (three o'clock); 三个小时 is a length (three hours). 三月 is March; 三个月 is three months. 个 turns the label into a quantity.
 drill: Today is Sunday.|今天星期天。/ 今天星期日。/ 今天是星期天。/ 今天是星期日。
 drill: What time is it now?|现在几点？/ 现在几点了？/ 几点了？
-drill: I have class at 8:30 tomorrow morning.|我明天早上八点半上课。/ 明天早上八点半我上课。/ 我明天上午八点半上课。/ 我明天上午八点半有课。/ 我明天早上八点半有课。 / 明天上午八点半我有课。/ 明天早上八点半我有课。/ 明天上午八点半我上课。
+drill: I have class at 8:30 tomorrow morning.|我明天早上八点半上课。/ 明天早上八点半我上课。/ 我明天上午八点半上课。/ 我明天上午八点半有课。/ 我明天早上八点半有课。 / 明天上午八点半我有课。 / 明天早上八点半我有课。 / 明天上午八点半我上课。
 cloze: 我们___上课。|上午九点|九点上午,在九点上午|Part of day before clock time.
 cloze: 今天___星期一，明天是星期一。|不是|不,没|The negative can't leave out 是.
 cloze: 现在___点？|几|什么,怎么|Asking for a clock number.
@@ -424,8 +424,8 @@ explain: The place phrase (在 + place) also comes before the verb, and time com
 explain: One exception you'll meet: how long something lasts goes after the verb (睡了八个小时), because it's a result of the action and not the setting.
 seg: 我=subject 中午=time 在学校=place 吃=verb 饭=object
 ex: 我中午在学校吃饭。|I eat at school at noon.
-ex: 明天下午我和朋友去看电影。|I'm going to see a film with friends tomorrow afternoon.
-ex: 我妈妈在一家医院工作。|My mum works at a hospital.
+ex: 明天下午我和朋友去看电影。|I'm going to see a movie with friends tomorrow afternoon.
+ex: 我妈妈在一家医院工作。|My mom works at a hospital.
 ex: 王浩晚上十点在外边打电话。|At ten at night Wang Hao is outside on the phone.
 ex: 老师对我说：“你的汉语真好。”|The teacher said to me, "Your Chinese is really good."
 ex: 你在哪儿学汉语？|Where do you study Chinese?
@@ -435,7 +435,7 @@ wrong: 我在家八点吃早饭。|我八点在家吃早饭。|When before where
 compare: 我在上海住 and 我住在上海 are both fine. A few verbs of being or staying somewhere (住, 坐, 写, 放) can take 在 + place after them. Ordinary actions such as 吃, 看, 学习 and 工作 can't.
 drill: I study Chinese in college.|我在大学学汉语。/ 我在大学学习汉语。/ 我在大学学中文。/ 我在大学学习中文。
 drill: He's going to the hospital tomorrow morning.|他明天上午去医院。/ 明天上午他去医院。/ 他明天早上去医院。/ 明天早上他去医院。
-drill: I ate with my friends yesterday.|我昨天和朋友吃饭了。/ 昨天我和朋友吃饭了。/ 我昨天和朋友一起吃饭了。/ 昨天我和朋友吃了饭。 / 昨天我和朋友一起吃饭了。/ 我昨天和朋友吃了饭。
+drill: I ate with my friends yesterday.|我昨天和朋友吃饭了。/ 昨天我和朋友吃饭了。/ 我昨天和朋友一起吃饭了。/ 昨天我和朋友吃了饭。 / 昨天我和朋友一起吃饭了。 / 我昨天和朋友吃了饭。
 cloze: 他___看书。|晚上在家|在家晚上,晚上家在|Time, then place, then verb.
 cloze: 我姐姐___工作。|在书店|书店在,是书店|在 + place in front of the verb.
 cloze: 昨天我___朋友看电影了。|和|在,对|Doing something with someone.
@@ -453,7 +453,7 @@ seg: 我=subject 也=adverb 喜欢=verb 喝茶=object
 ex: 王浩是学生，我也是学生。|Wang Hao is a student, and I'm a student too.
 ex: 我们都不喜欢下雨。|None of us like rain.
 ex: 他会说汉语，还会写汉字。|He can speak Chinese, and he can write characters as well.
-ex: 爸爸和妈妈都很忙。|Mum and Dad are both busy.
+ex: 爸爸和妈妈都很忙。|Mom and Dad are both busy.
 ex: 我喝茶，他喝水。|I'll have tea and he'll have water.
 ex: 你们去吗？我也去。|Are you going? I'll go too.
 wrong: 也我去。|我也去。|也 must follow the subject.
@@ -462,7 +462,7 @@ wrong: 我喝茶和他喝水。|我喝茶，他喝水。|和 can't join two sent
 compare: 也 adds a second subject or a parallel fact ("him too"). 还 adds one more thing about the same subject ("and what's more"). 我买了书，也买了水果 only notes a parallel; with 还 the list keeps growing.
 drill: I also like cats.|我也喜欢猫。
 drill: They're all doctors.|他们都是医生。/ 她们都是医生。
-drill: I bought a book, and I also bought some fruit.|我买了一本书，还买了一些水果。/ 我买了书，还买了水果。/ 我买了一本书，还买了水果。/ 我买了一本书，也买了一些水果。 / 我买了一本书，也买了水果。/ 我买了书，也买了水果。
+drill: I bought a book, and I also bought some fruit.|我买了一本书，还买了一些水果。/ 我买了书，还买了水果。/ 我买了一本书，还买了水果。/ 我买了一本书，也买了一些水果。 / 我买了一本书，也买了水果。 / 我买了书，也买了水果。
 cloze: 他是美国人，我___是美国人。|也|还,和|A second person with the same fact.
 cloze: 爸爸、妈妈和我___喜欢看电影。|都|还,和|All of them.
 cloze: 我有一个哥哥，___有两个妹妹。|还|都,和|One more thing about the same subject.
@@ -482,18 +482,18 @@ ex: 王浩一个人吃了二十个饺子。|Wang Hao ate twenty dumplings all by
 ex: 你吃早饭了吗？|Have you had breakfast?
 ex: 我们在北京住了两年。|We lived in Beijing for two years.
 ex: 他喝了一杯茶，吃了两个包子。|He had a cup of tea and two steamed buns.
-ex: 我没看那个电影。|I didn't see that film.
+ex: 我没看那个电影。|I didn't see that movie.
 wrong: 我昨天没买了东西。|我昨天没买东西。|没 says it didn't happen, 了 says it's done. Keep only 没.
 wrong: 去年我喜欢了喝茶。|去年我喜欢喝茶。|Liking something is a state, not an action you complete.
 wrong: 我去年在上海工作了，很忙了。|我去年在上海工作，很忙。|Describing how things were in the past needs no 了.
 compare: 了 after the verb completes an action (我买了一个手机). 了 at the end of the sentence announces a new situation (我有手机了). One looks at the action, the other at how things stand now.
 drill: I bought two cups of tea.|我买了两杯茶。
-drill: Did you watch the film yesterday?|你昨天看电影了吗？/ 昨天你看电影了吗？/ 你昨天看了那个电影吗？/ 你昨天看电影了没有？ / 你昨天看那个电影了吗？/ 昨天你看那个电影了吗？/ 昨天你看了那个电影吗？/ 你昨天看了电影吗？
+drill: Did you watch the movie yesterday?|你昨天看电影了吗？/ 昨天你看电影了吗？/ 你昨天看了那个电影吗？/ 你昨天看电影了没有？ / 你昨天看那个电影了吗？ / 昨天你看那个电影了吗？ / 昨天你看了那个电影吗？ / 你昨天看了电影吗？
 drill: She didn't come yesterday.|她昨天没来。/ 昨天她没来。/ 她昨天没有来。 / 昨天她没有来。
 cloze: 我昨天买___一件衣服。|了|的,吗|A completed purchase with a counted object.
 cloze: 他昨天没___饭。|吃|吃了,了吃|No 了 after 没.
 cloze: 我小时候很___猫。|喜欢|喜欢了,了喜欢|A past state, so no 了.
-order: 妈妈昨天 / 买了 / 一些 / 水果|Mum bought some fruit yesterday.
+order: 妈妈昨天 / 买了 / 一些 / 水果|Mom bought some fruit yesterday.
 order: 他 / 喝了 / 三杯 / 牛奶|He drank three glasses of milk.
 related: le-change, bu-mei, guo
 syllabus: 1-25 1-62
@@ -505,7 +505,7 @@ explain: It works on any kind of sentence: a noun (八点了, "it's eight alread
 explain: Weather and discoveries often have no subject at all: 下雨了！ English needs a dummy "it"; Chinese leaves it out. 太…了 and 了 in 好了 also end this way, and are best learned as set phrases.
 seg: 下雨=verb 了=particle
 ex: 下雨了，我们回家吧。|It's raining. Let's go home.
-ex: 天气冷了，多穿一点儿。|It's gotten cold. Put more on.
+ex: 天气冷了，多穿一点儿。|It's gotten cold. Put on another layer.
 ex: 我不喝了，谢谢。|I won't have any more, thanks.
 ex: 我会写我的中文名字了。|I can write my Chinese name now.
 ex: 八点了，起床吧！|It's eight o'clock. Get up!
@@ -542,8 +542,8 @@ wrong: 我在喜欢这个电影。|我喜欢这个电影。|Liking is a state. I
 wrong: 我在去北京明天。|我明天去北京。|A future plan isn't an action in progress.
 wrong: 他睡觉在。|他在睡觉。|在 comes before the verb.
 compare: 在 has two jobs. Before a place it means "at" (我在学校); before a verb it means "in the middle of" (我在学习). If you need both, say 在 once: 我在学校学习 can mean "I'm studying at school".
-drill: What are you doing?|你在做什么？/ 你在做什么呢？/ 你做什么呢？/ 你正在做什么？ / 你在干什么？/ 你在干什么呢？/ 你在干吗？
-drill: Mum is cooking.|妈妈在做饭。/ 妈妈正在做饭。/ 妈妈在做饭呢。/ 妈妈正在做饭呢。
+drill: What are you doing?|你在做什么？/ 你在做什么呢？/ 你做什么呢？/ 你正在做什么？ / 你在干什么？ / 你在干什么呢？ / 你在干吗？
+drill: Mom is cooking.|妈妈在做饭。/ 妈妈正在做饭。/ 妈妈在做饭呢。/ 妈妈正在做饭呢。
 drill: He isn't sleeping, he's watching TV.|他没在睡觉，他在看电视。/ 他没睡觉，他在看电视。/ 他没在睡觉，在看电视。/ 他没在睡觉，他在看电视呢。
 cloze: 爸爸___看电视，妈妈在做饭。|在|是,了|Two things going on at once.
 cloze: 我___他。|认识|在认识,正在认识|Knowing someone is a state.
@@ -570,7 +570,7 @@ wrong: 老师，我会回家吗？|老师，我可以回家吗？/ 老师，我�
 wrong: 我会不去学校今天。|我今天不能去学校。/ 今天我不能去学校。|不 goes before the helping verb, and "can't because of the situation" is 不能.
 compare: 你会喝酒吗？ asks whether you drink at all. 你能喝酒吗？ asks whether you're able to (or how well you hold it). 我可以喝酒吗？ asks for permission. Three different answers.
 drill: I can't drive.|我不会开车。/ 我不会开。
-drill: Can I sit here?|我可以坐这儿吗？/ 我能坐这儿吗？/ 我可以坐在这儿吗？/ 我能坐在这儿吗？/ 我可以坐这里吗？/ 我可以坐在这里吗？ / 我能坐在这里吗？/ 我能坐这里吗？/ 这儿可以坐吗？/ 这里可以坐吗？
+drill: Can I sit here?|我可以坐这儿吗？/ 我能坐这儿吗？/ 我可以坐在这儿吗？/ 我能坐在这儿吗？/ 我可以坐这里吗？/ 我可以坐在这里吗？ / 我能坐在这里吗？ / 我能坐这里吗？ / 这儿可以坐吗？ / 这里可以坐吗？
 drill: I'm busy today. I can't go.|我今天很忙，不能去。/ 我今天很忙，我不能去。/ 今天我很忙，不能去。/ 今天我很忙，我不能去。
 drill: Can you speak Chinese?|你会说汉语吗？/ 你会说中文吗？/ 你会不会说汉语？/ 你会不会说中文？
 cloze: 我不___开车，我想学。|会|可以,要|A skill not learned yet.
@@ -584,7 +584,7 @@ syllabus: 1-4 1-6
 # xiang-yao
 pattern: 想 + verb (would like to)  ·  要 + verb (want to, going to, need to)  ·  要 + noun (I'll have)
 explain: 想 is a wish; 要 is a decision or a need. 我想去北京 is a thought: it would be nice. 我要去北京 means you intend to. If a plan is settled, 要 is right. If you're being gentle or polite, use 想.
-explain: Before a noun they mean different things. 我要一杯茶 orders a cup of tea. 我想妈妈 means "I miss my mum", so 我想一杯茶 says you miss a cup of tea. 想要 + noun is a softer way to ask for something.
+explain: Before a noun they mean different things. 我要一杯茶 orders a cup of tea. 我想妈妈 means "I miss my mom", so 我想一杯茶 says you miss a cup of tea. 想要 + noun is a softer way to ask for something.
 explain: The negative crosses over. "I don't want to go" is 我不想去. 不要 + verb usually means "don't!", as an order.
 seg: 我=subject 想=modal 去=verb 北京=object
 ex: 我想学做中国菜。|I'd like to learn to cook Chinese food.
@@ -598,9 +598,9 @@ wrong: 我不要去看电影，我很忙。|我不想去看电影，我很忙。
 wrong: 我想很去北京。|我很想去北京。|很 goes before 想.
 compare: In a restaurant 我要… is normal and isn't rude, especially with 谢谢. English "I want" sounds blunter than 要 does. With a teacher or someone doing you a favor, 我想… is better.
 drill: I'd like to go home.|我想回家。 / 我想回家了。
-drill: A cup of tea, please.|我要一杯茶。/ 我想要一杯茶。/ 请给我一杯茶。/ 我要一杯茶，谢谢。 / 来一杯茶。/ 请给我来一杯茶。
+drill: A cup of tea, please.|我要一杯茶。/ 我想要一杯茶。/ 请给我一杯茶。/ 我要一杯茶，谢谢。 / 来一杯茶。 / 请给我来一杯茶。
 drill: I don't want to get up.|我不想起床。
-drill: I really miss my mum.|我很想我妈妈。/ 我很想妈妈。/ 我非常想我妈妈。/ 我非常想妈妈。
+drill: I really miss my mom.|我很想我妈妈。/ 我很想妈妈。/ 我非常想我妈妈。/ 我非常想妈妈。
 cloze: 我___一个面包，谢谢。|要|想,会|Ordering a thing.
 cloze: 我很___我的家人。|想|要,能|Missing people.
 cloze: 我不___吃饭，我想睡觉。|想|是,有|Not wanting to do something.
@@ -618,7 +618,7 @@ seg: 你=subject 呢=question
 ex: 我喝茶，你呢？|I'm having tea. What about you?
 ex: 我的书呢？昨天在桌子上。|Where's my book? It was on the table yesterday.
 ex: 我们明天去看电影吧。|Let's go see a movie tomorrow.
-ex: 喂，你好，李老师在吗？|Hello, is Teacher Li there?
+ex: 喂，你好，李老师在吗？|Hello, is Professor Li there?
 ex: 太晚了，你睡觉吧。|It's really late. Go to sleep.
 ex: 今天我很忙，明天呢？|I'm busy today. How about tomorrow?
 wrong: 我很好，你吗？|我很好，你呢？|"And you?" is 你呢. 吗 needs a full statement in front of it.
@@ -644,7 +644,7 @@ explain: 不 and helping verbs go before the first verb (我不去看电影, 我
 seg: 我=subject 去=verb 超市=place 买=verb 水果=object
 ex: 我去超市买水果，你要什么？|I'm going to the supermarket to buy fruit. What do you want?
 ex: 我们坐出租车去电影院。|We're taking a taxi to the movie theater.
-ex: 我妈妈开车去上班。|My mum drives to work.
+ex: 我妈妈开车去上班。|My mom drives to work.
 ex: 明天来我家吃饺子吧！|Come to my place for dumplings tomorrow!
 ex: 他去医院看病了。|He's gone to the hospital to see a doctor.
 ex: 我不想去外边吃饭。|I don't want to go out to eat.
@@ -652,7 +652,7 @@ wrong: 我去学校坐出租车。|我坐出租车去学校。|You get in the ta
 wrong: 我去买水果在超市。|我去超市买水果。|Go to the place, then act. No 在.
 wrong: 我去超市和买水果。|我去超市买水果。|和 can't join two actions. The verbs simply follow each other.
 compare: 我去学校学习 (go to school to study) gives a purpose. 我在学校学习 (study at school) only gives a location. Use 去 or 来 when the movement matters.
-drill: I'm going to the bookshop to buy a book.|我去书店买书。/ 我去书店买一本书。/ 我要去书店买书。/ 我要去书店买一本书。 / 我去书店买本书。
+drill: I'm going to the bookstore to buy a book.|我去书店买书。/ 我去书店买一本书。/ 我要去书店买书。/ 我要去书店买一本书。 / 我去书店买本书。
 drill: He goes to school by taxi.|他坐出租车去学校。/ 他坐出租车上学。/ 他坐出租车去上学。 / 他打车去学校。
 drill: Come to my place to watch TV!|来我家看电视吧！/ 来我家看电视！/ 你来我家看电视吧！
 cloze: 我们___北京。|坐火车去|去坐火车,去火车坐|Means first, destination second.
@@ -667,14 +667,14 @@ syllabus: 1-56 1-57 2-36
 pattern: Subject + 给 / 问 + person + thing
 explain: A few verbs take two objects with no preposition: the person first, then the thing. 他给我一本书 matches "he gave me a book". The other English order, "he gave a book to me", has no match: 给一本书我 is wrong in standard Mandarin.
 explain: The usual verbs hand something over, in objects or in words: 给 (give), 问 (ask); later 告诉 (tell), 教 (teach), 送 (give as a gift), 还 (return). 问 surprises English speakers: you 问老师 a question, with no "to" and no 对.
-explain: Most verbs can't do this. "Buy me a tea" isn't 买我一杯茶, and "phone mum" isn't 打电话妈妈. Those put 给 + person in front of the verb: 给妈妈打电话.
+explain: Most verbs can't do this. "Buy me a tea" isn't 买我一杯茶, and "phone mom" isn't 打电话妈妈. Those put 给 + person in front of the verb: 给妈妈打电话.
 seg: 他=subject 给=verb 我=object 一本书=object
 ex: 他给了我一本书。|He gave me a book.
 ex: 请给我一杯水。|Please give me a glass of water.
 ex: 我想问您一个问题。|I'd like to ask you a question.
 ex: 张阿姨给我们很多饺子。|Auntie Zhang gives us lots of dumplings.
-ex: 你可以问李老师这个字怎么写。|You can ask Teacher Li how to write this character.
-ex: 妈妈给了弟弟一百块钱。|Mum gave my little brother a hundred yuan.
+ex: 你可以问李老师这个字怎么写。|You can ask Professor Li how to write this character.
+ex: 妈妈给了弟弟一百块钱。|Mom gave my little brother a hundred yuan.
 wrong: 他给一本书我。|他给我一本书。|Person first, thing second.
 wrong: 我想问一个问题老师。|我想问老师一个问题。|Same order after 问.
 wrong: 我问对李老师一个问题。|我问李老师一个问题。|问 takes the person directly, with no preposition.
@@ -724,18 +724,18 @@ explain: 不要…了 tells someone to stop what they're already doing: 不要�
 explain: For positive requests, start with 请 and soften the verb with 一下 ("for a moment"), which goes after the verb: 请看一下. A verb + 一下 is still a request, but it sounds quick and small. To ask for a repeat, put 再 ("again", for something that hasn't happened yet) before the verb: 请再说一下.
 seg: 请=verb 不要=adverb 说话=verb
 ex: 上课的时候不要看手机。|Don't look at your phone in class.
-ex: 请不要坐这儿，这是李老师的椅子。|Please don't sit here; this is Teacher Li's chair.
+ex: 请不要坐这儿，这是李老师的椅子。|Please don't sit here; this is Professor Li's chair.
 ex: 不要睡了，八点了！|Stop sleeping, it's eight!
 ex: 对不起，请再说一下。|Sorry, please say that again.
 ex: 你来一下，我有事问你。|Come here a moment. I have something to ask you.
-ex: 下雨了，不要去外边玩儿。|It's raining. Don't go and play outside.
+ex: 下雨了，不要去外边玩儿。|It's raining. Don't go play outside.
 wrong: 不看手机！|不要看手机！|不 alone only describes. A command needs 不要.
 wrong: 没要说话。|不要说话。|Telling someone not to act looks forward, so it can't use 没.
-wrong: 请说再一下。|请再说一下。 / 请再说一遍。/ 请再说一次。|再 goes before the verb, and 一下 after it.
+wrong: 请说再一下。|请再说一下。 / 请再说一遍。 / 请再说一次。|再 goes before the verb, and 一下 after it.
 compare: 我不想去 is about your own wish; 你不要去 tells someone else what to do. English "I don't want to go" and "don't go" share a "don't"; Chinese keeps them apart.
 drill: Don't talk!|不要说话！/ 不要说话。/ 请不要说话。 / 别说话！
-drill: Please have a look.|请看一下。/ 请您看一下。/ 请你看一下。 / 请看看。/ 请你看看。
-drill: Please don't sit here.|请不要坐这儿。/ 请不要坐在这儿。/ 请不要坐这里。/ 请不要坐在这里。 / 请别坐这儿。/ 请别坐在这儿。/ 请别坐在这里。
+drill: Please have a look.|请看一下。/ 请您看一下。/ 请你看一下。 / 请看看。 / 请你看看。
+drill: Please don't sit here.|请不要坐这儿。/ 请不要坐在这儿。/ 请不要坐这里。/ 请不要坐在这里。 / 请别坐这儿。 / 请别坐在这儿。 / 请别坐在这里。
 cloze: 上课的时候___说话。|不要|没,没有|A rule for how people should behave.
 cloze: 请你___说一下，我没听见。|再|还,也|Asking for it to happen again.
 cloze: 你来___，我问你一件事。|一下|一点儿,一些|Softening a request after a verb.

@@ -1,6 +1,6 @@
 ## a
-scene: Ten o'clock on the night before the launch. The tea shop has closed, but Alex is still sitting there with his script.
-陈叔叔: 这么晚了，还不回去睡觉？|It's this late and you're still not going home to bed?
+scene: Ten o'clock on the night before the launch. The tea shop is closed, but instead of going to bed in the back room, Alex is sitting at a table with his script.
+陈叔叔: 这么晚了，怎么还不睡觉？|It's so late. Why aren't you in bed?
 林安: 睡不着。稿子我背了二十遍，仍然会忘。|I can't sleep. I've gone over this script twenty times and I still forget it.
 陈叔叔: 紧张很正常。我第一次面对手机，准备了三天，就说出来一句“这个是茶”。|Being nervous is normal. The first time I faced that phone, I'd prepared for three days, and all I got out was "This is tea."
 林安: 可是您后来成功了啊。|But you made it in the end.

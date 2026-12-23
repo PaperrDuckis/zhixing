@@ -303,3 +303,263 @@ hint: A friend's mother is 阿姨. Start with 阿姨好.
 @end-good! 王浩的妈妈: 好，好！你们早点儿睡觉！|Good, good! Get to bed early, you two!|You pass on the message. A week later a box of Harbin sausage arrives, and your name is on it before his.
 @end-short! 王浩的妈妈: 好，再见！你多吃点儿啊！|OK, bye! And eat more, you hear?|You remember the message at midnight. Wang Hao calls her at seven the next morning, and she's been up since five.
 @end-wet! 王浩: 林安！你在做什么？出去！|Alex! What are you doing? Get out!|His mother laughs so hard she forgets why she called. He doesn't speak to you until breakfast.
+
+# s-c3-laundry
+title: 这是谁的衣服？|The laundry mix-up
+place: dorm        cat: university
+level: 2
+npc: 同学
+background: You're ten minutes late to collect your laundry. The machine is open, and in your hands is a pair of pink pajamas with bears on them. They're not yours. The door opens.
+goal: Give the right clothes to the right person, and get all of yours back.
+words: 洗衣机|washing machine, 粉色|pink, 睡衣|pajamas, 袜子|sock, 篮子|basket
+hint: 是不是…？ lets you suggest something without accusing anyone.
+@start 同学: 哎！你怎么拿着我的衣服？|Hey! Why are you holding my clothes?
+> 我的衣服呢？你拿走了吗？|Ask where your clothes are, and if he took them.|0|angry|Two people accusing each other over a pair of bear pajamas. Answer his question first.
+> 不好意思，我以为这是我洗的衣服。|Apologize, and say you thought this was your laundry.|2|where|以为 means "I thought so, wrongly". One word explains the whole mistake.
+> 我在找我的衣服。|Say you're looking for your clothes.|1|where|A fair explanation, but he's still looking at your hands. Give them back with 不好意思.
+@angry 同学: 我拿你的衣服？是你拿着我的睡衣！|Me, take your clothes? You're the one holding my pajamas!
+> 对不起，给你。我找不到我的衣服，有点儿着急。|Apologize, hand them over, and say you can't find your clothes and you're a bit anxious.|2|where|You gave him the pajamas and the reason. 着急 turns an attack into a problem you both understand.
+> 这个睡衣是你的？真的？|Ask if these pajamas are really his.|1|where|They really are, and his mother bought them. Your eyebrows said more than your Chinese did.
+@where 同学: 没事。你的衣服刚才已经洗好了，没人拿，我就放在那边了。|It's fine. Your clothes were done and nobody had picked them up, so I put them over there.
+> 你为什么动我的衣服？|Ask why he touched your clothes.|0|rule|You were late and he needed the machine. In a dorm with four machines for two hundred people, this is normal.
+> 谢谢你！对不起，我来晚了。|Thank him, and say sorry for being late.|2|look|You saw it from his side. He'd waited for the machine, and he did fold your T-shirts.
+> 放在哪儿了？|Ask where he put them.|1|look|The question you need, but a 谢谢 first would be fair: he carried them for you.
+@rule 同学: 门上写着呢：洗好以后十分钟不拿，别人可以拿出来。|It says so on the door: if they're not collected ten minutes after they finish, other people can take them out.
+> 对不起，我没看见。谢谢你帮我拿出来。|Apologize, say you hadn't seen it, and thank him for taking them out.|2|look|没看见 is honest. And 帮我 changes the story: he wasn't touching your things, he was helping.
+> 我只晚了一点儿！|Say you were only a little late!|0|look|A little is exactly what the sign is about. Set an alarm on your phone next time.
+@look 同学: 都在那个白色的篮子里。你看看，少不少？|They're all in that white basket. Have a look. Is anything missing?
+> 少了一只袜子，黑色的，可能还在洗衣机里。|Say one sock's missing, a black one, and it may still be in the machine.|2|sock|What, what color, and where to look. 只 is for one of a pair.
+> 我的袜子没了！|Say your sock's gone!|1|sock|Clear, but there are forty socks in this room. Which color? How many?
+> 不少，不少。|Say nothing's missing, without looking.|0|shirt|He asked you to check for a reason. A quick look now is easier than a sock hunt on Sunday.
+@sock 同学: 我找找……有了！哎，这件粉色的T恤也是你的吗？|Let me look… Got it! Oh, is this pink T-shirt yours too?
+> 不是，我没有粉色的衣服。|Say no, you don't own anything pink.|1|shirt|You didn't, until about an hour ago. Look at the front of it.
+> 那件是我的……可是它早上还是白色的。|Say it's yours… but it was white this morning.|2|red|可是 and 还是 tell the whole tragedy in one line. He's trying hard not to laugh.
+@shirt 同学: 可是上面写着“芝加哥”。你不是芝加哥人吗？|But it says "Chicago" on it. Aren't you from Chicago?
+> 啊！它以前是白色的！|Say oh! It used to be white!|2|red|以前 does the job nicely: it was, and it isn't any more.
+> 芝加哥有很多人。|Say there are a lot of people in Chicago.|0|red|Not many of them do their laundry here. It's yours. It has your name inside.
+@red 同学: 你是不是和红色的衣服一起洗了？|Did you wash it with something red?
+> 是不是你的红衣服？|Ask if it was his red clothes.|0|end-cold|Your load was finished before his went in. Before you point at anyone, look at the red socks in your own basket.
+> 对，有一双新的红袜子。是我自己没想到。|Say yes, there was a pair of new red socks, and it was your own fault for not thinking.|2|fix|You owned up to it. 是我自己没想到 is honest and light, and people like you for it.
+> 我不知道不能一起洗。|Say you didn't know you couldn't wash them together.|1|fix|Every student in the world learns this once. Now you can say it in Chinese.
+@fix 同学: 没关系，我第一次也这样。现在你有一件新衣服了！|Don't worry, I did the same my first time. Now you've got a new shirt!
+> 哈哈，粉色也不错，和你的睡衣一样！|Laugh, and say pink's not bad, just like his pajamas!|2|end-friend|和…一样 makes the joke, and it's on both of you. That's how strangers become neighbors.
+> 可是我不喜欢粉色。|Say you don't like pink, though.|1|end-ok|Fair enough. He was trying to cheer you up, so give him at least a smile.
+@end-friend! 同学: 对！下次我们一起穿！我住五零三，有事找我。|Yes! We'll wear them together next time! I'm in 503. Come by if you need anything.|All your clothes are back, one of them in a new color, and you've got a friend downstairs with a sense of humor.
+@end-ok! 同学: 那你再买一件白的吧。下次别洗太久啊。|Buy another white one, then. And don't leave it so long next time.|You go home with both socks and a pink shirt. By spring it's your favorite thing to sleep in.
+@end-cold! 同学: 我今天没有红衣服。你看看你自己的吧。|I don't have anything red today. Have a look at your own.|He leaves with his bears. At the bottom of your basket you find the red socks, and tomorrow you'll owe him an apology.
+
+# s-c3-shower
+title: 没有热水了！|The hot water's run out
+place: dorm        cat: university
+level: 2
+npc: 王浩
+background: Your hair is full of shampoo, your eyes are closed, and the shower has just gone from hot to nothing. The dorm showers run on a prepaid card. Wang Hao is on the other side of the door with his headphones on.
+goal: Get the water back on before you freeze.
+words: 热水|hot water, 洗头|to wash one's hair, 充钱|to add money, 密码|password, 热水瓶|thermos
+hint: 没…了 says that something you had is gone: 没水了, 没钱了, 没电了.
+@start 旁白: 你在洗头。没有水了。你听见王浩在外面玩游戏。|You're washing your hair. The water stops. You can hear Wang Hao outside, playing a game.
+> 王浩！没有热水了！帮帮我！|Shout: Wang Hao! There's no hot water! Help me!|2|what|Name, problem, request. When someone's wearing headphones, start with the name.
+> 水！水！|Shout: Water! Water!|0|drink|He heard one word through a door and a video game. Give him a sentence.
+> 不好意思，王浩，你现在有时间吗？|Say sorry to bother him, and ask if he has time now.|1|busy|Lovely manners for an email. With shampoo in your eyes you're allowed to be direct.
+@drink 王浩: 你想喝水？桌子上有，你出来拿吧！|You want some water? There's some on the desk. Come out and get it!
+> 不是喝的！我在洗头，没有热水了！|Say not to drink! You're washing your hair and there's no hot water!|2|what|不是喝的 fixes the misunderstanding, and then you gave him the full picture.
+> 我不能出去！|Say you can't come out!|1|what|Very true. He's now interested, but he still doesn't know why.
+@busy 王浩: 等一会儿啊，我快要赢了！|Give me a minute, I'm about to win!
+> 好的，你慢慢玩。|Say OK, take your time.|0|cold|You're wet, it's November, and there's no heating in here. 慢慢 is the wrong word tonight.
+> 等不了！我头上都是洗发水，没有水了！|Say it can't wait! Your hair's full of shampoo and there's no water!|2|what|等不了, "can't wait", is short and strong. The reason after it makes it fair.
+@cold 旁白: 五分钟过去了。你很冷，眼睛也很疼。|Five minutes go by. You're cold, and your eyes hurt.
+> 王浩！我快冷死了！没有热水了！|Shout that you're freezing to death and there's no hot water!|2|what|冷死了 is how everybody says it. Nobody actually dies, and it always gets results.
+> 你赢了吗？|Ask if he's won.|0|what|He has! He'd love to tell you about it. Tell him about the water.
+@what 王浩: 没水了？是你的卡没钱了，还是楼里没水了？|No water? Is your card out of money, or is the whole building out?
+> 我的卡没钱了，上面写着“零元”。|Say your card's out of money: it says zero yuan.|2|pay|You chose one of his two and gave the proof. He knows what to do now.
+> 我不知道，我看不见！|Say you don't know, you can't see!|1|check|Honest: your eyes are full of soap. He can check from his side.
+> 是的，没水了！|Say yes, there's no water!|0|check|He asked A or B, and 是的 picks neither. Repeat the one that's right.
+@check 王浩: 我去看看……别的房间有水。那就是你的卡没钱了。|I'll have a look… The other rooms have water. So it's your card that's out of money.
+> 那怎么办？你能帮我充钱吗？|Ask what to do, and whether he can add money for you.|2|pay|A question and a clear request together. Now he has a job.
+> 那我用你的卡！|Say you'll use his card, then!|1|pay|Quick thinking. 能用一下你的卡吗？ would sound less like an order, though his is empty as well.
+@pay 王浩: 好，我用你的手机充吧。你的密码是多少？|OK, I'll do it on your phone. What's your password?
+> 我不能告诉你。|Say you can't tell him.|0|money|A good rule on the street. Here you're cold and he's your roommate. If you'd rather not, offer another way.
+> 你先用你的手机充，一会儿我给你钱，行吗？|Ask him to use his phone first, and say you'll pay him back in a minute.|2|money|Your password stays secret and nobody's offended. 一会儿我给你钱 makes it easy to say yes.
+> 二零零五幺二！快点儿！|Shout: two zero zero five one two! Hurry!|1|money|It works, and so does shouting your password down a dorm hallway. Change it tomorrow.
+@money 王浩: 那我先帮你。充多少？二十块够不够？|I'll pay for now, then. How much? Is twenty enough?
+> 够了，谢谢！快一点儿，我很冷！|Say that's enough, thank him, and ask him to be quick because you're cold!|2|wait|够不够 gets 够了. Then thanks, then hurry, with a reason. In that order even 快一点儿 is polite.
+> 充一百！|Say to put a hundred on!|1|wait|That's a month of showers. It's his money for now, so a smaller number is kinder.
+@wait 王浩: 好了……哎，手机上说，要等十分钟。|Done… Uh, my phone says it takes ten minutes.
+> 十分钟？你怎么不早说！|Ten minutes? Ask why he didn't say so earlier!|0|end-foam|He only just read it. 你怎么不早说 is for people who knew.
+> 热水瓶里还有水吗？你能给我拿来吗？|Ask if there's any water left in the thermos, and if he can bring it.|2|end-good|You found another way. 拿来 is "bring here", toward you.
+> 好吧，我等。|Say all right, you'll wait.|1|end-wait|Patient and very cold. Every dorm room has a big thermos of hot water. Ask about it!
+@end-good! 王浩: 有！等着，我来了！慢慢倒啊，很热！|There is! Hold on, I'm coming! Pour it slowly, it's hot!|He passes in the thermos and a basin of cold water to mix it with. Your hair is clean, and you owe him twenty yuan and breakfast.
+@end-wait! 旁白: 十分钟以后，热水来了。|Ten minutes later the hot water comes back.|You survive. The next morning you put fifty yuan on the card, and you check it before every shower for a year.
+@end-foam! 王浩: 我也是刚知道！那你出来等吧！|I only just found out myself! Come out here and wait, then!|You sit on your bed for ten minutes in a towel, with foam on your head. He takes one photo. Only one.
+
+# s-c3-taichi
+title: 早上七点的太极课|Tai chi at seven
+place: campus        cat: university
+level: 2
+npc: 体育老师
+background: You signed up for tai chi because it looked slow and easy. It meets at seven in the morning, outside, in November. You're four minutes late and wearing jeans.
+goal: Join the class, survive the part where everybody turns around, and find out how to improve.
+words: 太极|tai chi, 运动鞋|sneakers, 动作|a movement, 转身|to turn around, 跟着|to follow
+hint: 跟着 plus a person plus a verb means "do it along with them": 跟着我做.
+@start 体育老师: 同学，现在几点了？|What time is it now?
+> 七点零四分。|Say it's four past seven.|0|time|The time is correct, but it wasn't really a question. A teacher who asks this wants an apology.
+> 老师，对不起，我起晚了。下次不会了。|Apologize, say you overslept, and that it won't happen again.|2|shoes|Three short parts: sorry, why, never again. 起晚了 is "got up too late".
+> 老师早上好！|Say good morning!|1|time|Cheerful! He likes it, but he hasn't forgotten his question.
+@time 体育老师: 我有手表。我是问，你为什么现在才来？|I have a watch. What I'm asking is why you've only just come.
+> 对不起，我起晚了，下次早点儿来。|Apologize, say you overslept, and promise to come earlier next time.|2|shoes|才 in his question means "later than it should be". You heard it and answered it.
+> 因为七点太早了。|Say because seven's too early.|0|shoes|Everyone standing in this field agrees, and they were all here at seven.
+@shoes 体育老师: 好。你怎么穿牛仔裤？这样能动吗？|All right. Why are you wearing jeans? Can you move in those?
+> 能，太极很慢。|Say you can, tai chi's slow.|1|low|It is slow. It's also very low, as your jeans are about to discover.
+> 不好意思，运动裤洗了，还没干。明天一定换。|Say sorry, your sweatpants are in the wash and still wet, and you'll definitely change tomorrow.|2|place|A believable reason and a promise. 一定换 says you've taken it seriously.
+> 我喜欢这条裤子。|Say you like these pants.|0|low|He didn't ask about your taste. 这样能动吗？ is about your knees.
+@low 体育老师: 慢，可是要很低。来，你这样蹲下去试试。|Slow, but very low. Come on, try going down like this.
+> 啊……下不去。对不起，明天我穿运动裤。|Say ah… you can't get down, sorry, and you'll wear sweatpants tomorrow.|2|place|下不去, "can't get down", is a lovely exact phrase, and everyone just saw the proof.
+> 我可以，你看！|Say you can do it, look!|0|place|There was a sound. The jeans have a new hole, and the front row pretended not to hear.
+@place 体育老师: 行了，今天先这样。你第一次来，站哪儿？|All right, that'll do for today. It's your first time. Where do you want to stand?
+> 我不会，我站后面，跟着大家做。|Say you don't know how, so you'll stand at the back and follow everyone.|2|turn|A clever plan with 跟着. It works beautifully for about six minutes.
+> 前面。我想看清楚老师的动作。|Say the front, because you want to see the teacher's movements clearly.|2|slow|A good student's answer. The teacher is pleased, and he can see every mistake you make.
+> 哪儿都行。|Say anywhere's fine.|1|turn|Easygoing. He puts you in the last row, behind someone who really knows what she's doing.
+@turn 体育老师: 好，现在大家转身！|Good. Now everybody turn around!
+> 老师，现在我在最前面了，怎么办？|Say you're right at the front now, and ask what to do.|2|slow|Everyone turned, the last row became the first, and there's nobody left to follow. You said it, and the whole class laughs with you.
+> 我也转身。|Say you'll turn around too.|1|front|Right! Then you look up, and there's nobody in front of you. Only a wall.
+> 我不转，我看着他们做。|Say you won't turn, you'll watch the others.|0|front|Now you're facing thirty people. They're all looking at you, slowly.
+@front 体育老师: 同学，你怎么不动了？大家都跟着你呢！|Why have you stopped? Everyone's following you!
+> 跟着我？老师，我不会啊！|Following you? Say you don't know how!|2|slow|Honest and funny. He walks around to your side and shows you the next one.
+> 我累了。|Say you're tired.|0|slow|Seven minutes of very slow exercise. He'd rather hear 我不会.
+@slow 体育老师: 没关系，跟着我。手慢一点儿，不要用力。你在想什么？|It's all right, follow me. Slower with your hands, and don't use force. What are you thinking about?
+> 我在想早饭。|Say you're thinking about breakfast.|2|end-ask|His face doesn't move, but his moustache does. Honest answers go over well before breakfast.
+> 我在想，下一个动作是什么。|Say you're wondering what the next movement is.|2|end-ask|Exactly what every beginner thinks, and exactly what he wants to talk about.
+> 没想什么。|Say nothing.|1|end-ask|Polite and closed. He's a teacher: give him something to teach.
+@end-ask 体育老师: 哈哈！别想下一个，先做好这一个。下课了，还有问题吗？|Haha! Don't think about the next one, get this one right first. That's it for today. Any questions?
+> 没有，老师再见！我去吃早饭了！|Say no, goodbye, and that you're off to breakfast!|1|end-food|Friendly, and he's hungry too. A small question would have been a good way to be remembered.
+> 老师，我自己怎么练习比较好？有没有视频？|Ask how best to practice on your own, and if there's a video.|2|end-good|怎么…比较好？ asks for advice, and 有没有视频 makes it easy to give.
+> 这个有用吗？|Ask if this is useful.|0|end-doubt|You're curious, but after class it sounds like doubt. Try 太极对身体有什么好处？
+@end-good! 体育老师: 有，我发给你。每天十分钟，不用早起！|There is, I'll send it to you. Ten minutes a day, and no need to get up early!|You practice in the hallway of the dorm at night. By December, when everybody turns around, you know what to do.
+@end-food! 体育老师: 去吧，去晚了就没有包子了。明天别穿牛仔裤！|Go on, the buns'll be gone if you're late. And no jeans tomorrow!|You get the last two pork buns. Your legs hurt for three days, which surprises you.
+@end-doubt! 体育老师: 你看我，多大年纪？……我六十八了。|Look at me. How old do you think I am? … I'm sixty-eight.|You'd guessed fifty. You come every week after that, and you're never late again.
+
+# s-c3-english
+title: 他只跟我说英语|He only speaks English to me
+place: cafe        cat: university
+level: 2
+npc: 语伴
+background: You've found a study partner. For three weeks you've spoken Chinese to him, and for three weeks he's answered in English. You signed a language pledge, and you're a little tired of it.
+goal: Get him to speak Chinese with you, without hurting his feelings, and in a way that works for both of you.
+words: 语伴|language partner, 练习|to practice, 其实|actually, 英语考试|English exam
+hint: Say what you'd like (我想多练习汉语), not what he does wrong.
+@start 旁白: 你用汉语问他周末做什么了。他用英语回答：“周末我去爬山了，你呢？”|You ask him in Chinese what he did on the weekend. He answers in English: "I went hiking. How about you?"
+> 你为什么不说汉语？|Ask why he doesn't speak Chinese.|0|hurt|Fair question, sharp edge. 你为什么不… sounds like a parent. Start with what you need.
+> 我去看电影了。你爬的是哪座山？|Say you went to a movie, and ask in Chinese which mountain he climbed.|1|again|Staying in Chinese is the gentle way, and with many people it works. With him you've been trying it for three weeks.
+> 有件事我想跟你说。我想多练习汉语，我们说汉语，好吗？|Say there's something you'd like to bring up: you want more Chinese practice, so could you two speak Chinese?|2|reason|You said what you want and left him out of it. 有件事我想跟你说 warns him gently that it matters.
+@again 旁白: 他又用英语回答：“是佘山，不高，但是很漂亮！”|He answers in English again: "It was Sheshan. It's not high, but it's beautiful!"
+> 听起来很好。哎，我们能说汉语吗？我需要练习。|Say it sounds nice, and ask if you can speak Chinese, because you need the practice.|2|reason|You finished the topic, then asked. 我需要练习 is about you, so there's nothing for him to defend.
+> 汉语！汉语！|Say "Chinese! Chinese!"|0|hurt|Said with a laugh it might pass. After three weeks it doesn't quite sound like a laugh.
+@hurt 语伴: 对不起……你生气了吗？我的英语是不是很不好？|I'm sorry… Are you angry? Is my English really bad?
+> 没有没有！你的英语很好，是我想多说汉语。|Say no, no! His English is great, it's just that you want to speak more Chinese.|2|reason|You found what was worrying him and answered that. 是我想… puts the wish on your side.
+> 有一点儿。|Say a little.|0|reason|A little angry, or a little bad? Either way he's going to be quiet for a while. Be clear and kind.
+@reason 语伴: 其实，我怕你觉得说汉语太累，所以我就说英语了。|Actually, I was afraid you'd find Chinese too tiring, so I spoke English.
+> 谢谢你想着我！可是我来上海，就是想说汉语。|Thank him for thinking of you, but say you came to Shanghai precisely to speak Chinese.|2|exam|He was being kind all along. You thanked him for it and then corrected it. 就是 means "that's the whole point".
+> 我不累！|Say you're not tired!|1|exam|Good news for him. Tell him a bit more: why does Chinese matter to you?
+> 你觉得我汉语不好？|Ask if he thinks your Chinese is bad.|0|bad|He said tiring, not bad. It's easy to hear criticism where there was only kindness.
+@bad 语伴: 不是不是！你说得很好，就是……有时候有点儿慢。|No, no! You speak very well, it's just… a bit slow sometimes.
+> 对，所以我要多练习啊！你慢慢听，行吗？|Say right, that's why you need more practice! Ask him to be patient with you.|2|exam|You took the honest part and used it as your best argument.
+> 你的英语也很慢！|Say his English is slow too!|0|exam|Perhaps, but this was going so well. You both need patience here.
+@exam 语伴: 我明白了。可是我下个月有英语考试，我也得练习……|I see. But I have an English exam next month, and I need to practice too…
+> 那是你的事。|Say that's his business.|0|mine|A partnership works in two directions. He's told you what he needs, so there's room for a deal.
+> 那我们一半时间说汉语，一半时间说英语，怎么样？|Suggest half the time in Chinese and half in English.|2|split|一半…一半… is the fairest sentence in language learning. 怎么样 leaves it open.
+> 那我们还是说英语吧。|Say you'd better speak English, then.|1|mine|Generous, but you've just given away what you came for. Look for something that helps both of you.
+@mine 语伴: 嗯……那我们以后还一起学习吗？|Hmm… So are we still going to study together?
+> 当然！先说半小时汉语，再说半小时英语，好不好？|Say of course! Half an hour of Chinese first, and then half an hour of English?|2|split|当然 settles his worry at once, and 先…再… gives you both a plan.
+> 我不知道。|Say you don't know.|0|split|He wasn't asking about the schedule. He was asking if you're still friends.
+@split 语伴: 这个办法好！可是我有时候会忘，一高兴就说英语。|That's a good idea! But I forget sometimes. I get excited and out comes the English.
+> 那谁说错了语言，谁请喝奶茶！|Say whoever uses the wrong language buys the bubble tea!|2|money|谁…谁… means "whoever does it, does it". A game is much easier to keep than a rule.
+> 你忘了，我就告诉你。|Say if he forgets, you'll tell him.|1|money|Reasonable, though it makes you the police. Agree on a funny signal instead.
+> 你别忘。|Tell him not to forget.|0|money|If people could stop forgetting by being told, nobody would lose umbrellas.
+@money 语伴: 好！那现在开始？我先说汉语。你昨天看的电影好看吗？|OK! Shall we start now? I'll go first in Chinese. Was the movie you saw yesterday any good?
+> 很好看！我听懂了一半，别的都是猜的。|Say it was very good! You understood half and guessed the rest.|2|end-good|Honest, funny, and it gives him something to ask about. That's real practice.
+> 好看。|Say it was good.|1|end-ok|You fought hard for this conversation. Now fill it: what was it about? Who was in it?
+@end-good! 语伴: 哈哈，我看英语电影也是这样！|Haha, that's how I watch movies in English!|You talk for forty minutes in Chinese before either of you remembers to change. He passes his exam, and he owes you six bubble teas.
+@end-ok! 语伴: 嗯，那……我们说什么呢？|Right, so… what shall we talk about?|The deal is made. Next week bring three questions with you, so that your Chinese half hour doesn't run dry.
+
+# s-c3-idcard
+title: 你的学生证在我这儿|Your student card is with me
+place: campus        cat: university
+level: 2
+npc: 同学
+background: You lost your student card this morning and haven't noticed yet. Now a number you don't know is calling. The caller speaks fast and knows your name.
+goal: Work out that it isn't a scam, prove the card's yours, and arrange to get it back.
+words: 学生证|student card, 捡到|to find (something dropped), 骗子|scammer, 食堂|cafeteria, 照片|photo
+hint: 在我这儿 means "I've got it". Listen for 在 plus a person plus 这儿 or 那儿.
+@start 同学: 喂，你好，是林安吗？你的学生证在我这儿！|Hello, is that Lin An? I've got your student card!
+> 你是谁？你怎么知道我的名字？|Ask who he is and how he knows your name.|1|name|Sensible to be careful. A 请问 in front keeps it polite in case he's a nice person.
+> 我没有钱！别再打了！|Say you have no money, and tell him not to call again!|0|scam|You've had three scam calls this week, so it's understandable. But he never asked for money.
+> 对，我是林安。等一下，我看看我的包……真的没有了！|Say yes, that's you. Ask him to wait while you check your bag… It really is gone!|2|where|You checked before you decided. 真的没有了: it was there, and now it isn't.
+@scam 同学: 啊？我不是骗子！我在食堂捡到的，上面写着你的名字！|What? I'm not a scammer! I found it in the cafeteria. It's got your name on it!
+> 对不起，对不起！我以为是骗子。谢谢你打电话！|Apologize twice, say you thought it was a scam, and thank him for calling!|2|where|以为 again: you thought so, and you were wrong. He's laughing.
+> 你怎么有我的电话？|Ask how he got your number.|1|name|A good detective's question. He has a good answer, too.
+@name 同学: 卡后面写着你的名字和电话。我是在食堂捡到的。|Your name and number are on the back of the card. I found it in the cafeteria.
+> 啊，是我写的！太谢谢你了！|Say oh, you wrote that yourself! Thank him very much!|2|where|You wrote it in September and forgot. It has just saved you two days and a form.
+> 哦。|Say oh.|0|where|He's done you a big favor. One syllable makes him wonder why he bothered.
+@where 同学: 没事！你现在在哪儿？什么时候能来拿？|No problem! Where are you now? When can you come and get it?
+> 我在上课，十二点下课。你十二点还在食堂吗？|Say you're in class until twelve, and ask if he'll still be in the cafeteria then.|2|noon|Where, when, and a check that it works for him. He can plan with that.
+> 你送过来吧，我在教学楼。|Tell him to bring it over, you're in the classroom building.|0|deliver|He found it, he called you, and now he should deliver it? The person who lost it does the walking.
+> 我一会儿去。|Say you'll go in a bit.|1|noon|一会儿 could be five minutes or an hour, and he's holding your card. Give him a time.
+@deliver 同学: 这个……我一会儿也有课，不太方便。|Um… I've got class soon too, so it's not very convenient.
+> 对不起，应该我去找你。你几点有课？|Apologize, say you're the one who should come to him, and ask when his class is.|2|noon|应该我去找你 puts it right. 不太方便 was a polite no, and you heard it.
+> 教学楼很近。|Say the classroom building's very close.|0|noon|不太方便 means no. Pushing after it makes the favor feel heavy.
+@noon 同学: 十二点我有课。我放在食堂阿姨那儿，你去找她拿，行吗？|I have class at twelve. I'll leave it with the lady at the cafeteria, and you can pick it up from her, OK?
+> 不行，我不认识她。|Say no, you don't know her.|0|which|You don't have to. You need to know which counter. Ask for that.
+> 行，太好了！是几楼的阿姨？|Say great, and ask which floor she's on.|2|which|There are three floors and about twenty ladies. That question will save you half an hour.
+> 行，谢谢。|Say OK, thanks.|1|which|Polite, but the building has three floors. Which lady?
+@which 同学: 二楼，卖饺子的那个阿姨。她可能会问你问题，你准备一下。|Second floor, the one who sells dumplings. She may ask you some questions, so be prepared.
+> 好的，二楼，卖饺子的阿姨。真的谢谢你，你叫什么名字？|Repeat: second floor, the dumpling lady. Thank him and ask his name.|2|auntie|You repeated the important part and asked who he is. Now you can thank a person and not a phone number.
+> 什么问题？我又不是小偷！|Ask what questions? You're not a thief!|0|auntie|She's protecting your card. 又不是 is a great phrase for a grumble, but save it.
+@auntie 食堂阿姨: 你说是你的，那你说说，照片上你穿什么衣服？|You say it's yours. Tell me, then: what are you wearing in the photo?
+> 我忘了，可是真的是我！你看我的眼睛！|Say you forget, but it really is you! Look at your eyes!|1|photo|Funny, and she does look. A fact is stronger: your name, your birthday, your number.
+> 白色的T恤，头发很短，没有笑。|Say a white T-shirt, very short hair, and not smiling.|2|end-good|Three short facts. 没有笑 is the one that convinces her: nobody looks happy on that card.
+> 我不想说，照片很难看。|Say you'd rather not, it's a terrible photo.|0|photo|It is. She's already seen it, though, and she needs an answer.
+@photo 食堂阿姨: 那你告诉我，你叫什么？哪天生日？|Tell me your name, then. And when's your birthday?
+> 我叫林安，三月五号生日。|Say your name's Lin An, and your birthday is March fifth.|2|end-good|Two facts, both on the card. That's what she was waiting for.
+> 上面都写着呢！|Say it's all written on there!|0|end-late|She knows! That's why she's asking you. She can read it, and she wants to hear it.
+@end-good! 食堂阿姨: 对，是你！这照片不好看，人比照片好看！|Yes, that's you! It's a bad photo, you look better in person!|You have your card back. You send a thank-you message to the student who found it, and he sends back a photo of your photo.
+@end-late! 食堂阿姨: 那你明天带一个同学来，我再给你。|Bring a classmate with you tomorrow, then, and I'll give it to you.|You come back with Wang Hao, who eats thirty dumplings while she thinks about it. A name and a birthday would have been cheaper.
+
+# s-c3-aircon
+title: 空调开几度？|Eighteen degrees or twenty-six?
+place: dorm        cat: university
+level: 2
+npc: 王浩
+background: It's late September and still hot. Wang Hao is from Harbin and sleeps with the air conditioning at eighteen degrees. You've just woken up at three in the morning wearing two sweaters. It's the fourth night.
+goal: Agree on a temperature you can both sleep in.
+words: 空调|air conditioner, 度|degree, 开|to turn on, 关|to turn off, 感冒|to catch a cold
+hint: Compare and suggest: …的话, 比, 行不行. Numbers are easier to agree on than feelings.
+@start 王浩: 林安，你怎么睡觉还穿着毛衣？|Alex, why are you sleeping in a sweater?
+> 没事，我喜欢毛衣。|Say it's nothing, you like sweaters.|0|fine|Very polite, and you'll be cold for the rest of the semester. He asked you. Tell him.
+> 因为你的空调太冷了！你想冷死我吗？|Say it's because his air conditioning's too cold, and ask if he's trying to freeze you to death!|1|sorry|Among roommates this can be funny. At three in the morning, listen to your own voice first.
+> 我有点儿冷。空调开到十八度，我睡不好。|Say you're a bit cold, and you can't sleep well with it at eighteen.|2|sorry|有点儿 keeps it calm, and 睡不好 tells him why it matters. The number tells him what to change.
+@fine 王浩: 真的？可是你一直在咳嗽啊。|Really? But you keep coughing.
+> 好吧，我说真话，我很冷。能开高一点儿吗？|Say OK, the truth is you're cold, and ask if it can be turned up a bit.|2|sorry|我说真话 is a nice way out of a polite little lie. 开高一点儿 means a higher number.
+> 我没咳嗽。|Say you're not coughing.|0|sick|He's lying two meters away from you. He has heard every one.
+@sick 王浩: 你听，又咳嗽了！你是不是感冒了？|Listen, there you go again! Have you caught a cold?
+> 有一点儿。我觉得是因为空调太冷了。|Say a little, and that you think it's because the air conditioning's too cold.|2|sorry|Now he knows, and he's more worried than angry. It would have been easier on Monday.
+> 是你让我感冒的！|Say he's the one who made you catch cold!|0|sorry|He didn't know, because you told him you liked sweaters.
+@sorry 王浩: 啊，你怎么不早说？可是我怕热，二十六度我睡不着。|Oh, why didn't you say so before? But I can't stand the heat. I can't sleep at twenty-six.
+> 那是你的问题，不是我的。|Say that's his problem, not yours.|0|fight|You share the room, so you share the problem. He was already halfway to saying yes.
+> 我明白。那我们开二十三度，行不行？|Say you understand, and ask if twenty-three would be all right.|2|try|我明白 first, then a number near the middle. It's hard to argue with 行不行.
+> 那怎么办呢？|Ask what to do, then.|1|idea|Better than fighting. But you know what you want, so suggest it.
+@fight 王浩: 那也不能只听你的啊！这也是我的房间。|It can't all be the way you want, either! It's my room too.
+> 你说得对，对不起。我们找一个中间的，二十三度？|Say he's right and you're sorry, and suggest something in the middle: twenty-three?|2|try|You backed up one step and came back with a number. That's how to rescue a quarrel.
+> 那我们都别开了！|Say nobody gets to have it on, then!|0|idea|Now you'd both sleep badly. Winning isn't the same as sleeping.
+@idea 王浩: 要不我们换床？你的床正好对着空调。|What if we swap beds? Yours is right in front of the air conditioner.
+> 好主意！你睡我这儿，再开高一点儿，行吗？|Say good idea! He sleeps here, and you turn it up a little too, OK?|2|try|You took his idea and added a small one of your own. 再…一点儿 is a gentle extra.
+> 我不想换，我喜欢我的床。|Say you don't want to swap, you like your bed.|1|try|That's allowed. But if you say no to his idea, offer one of yours.
+@try 王浩: 二十三度……行，我试试。要是我太热了呢？|Twenty-three… OK, I'll try. What if I get too hot?
+> 你可以少穿点儿。|Say he can wear less.|1|timer|He's already wearing as little as the dorm rules allow. But it's true: he can take layers off, and you can't add many more.
+> 睡觉以前先开十八度，睡着以后再开高一点儿。|Suggest eighteen before you go to sleep, and higher once you're asleep.|2|timer|先…再… solves it with time and not with temperature. He falls asleep cold, you stay asleep warm.
+> 那你去外面睡。|Tell him to sleep outside, then.|0|timer|It's a joke, but he's just agreed to help you. Be a generous winner.
+@timer 王浩: 哎，空调可以自己变！我看看……一点以后，二十四度！|Hey, it can change by itself! Let me see… Twenty-four after one o'clock!
+> 太好了！谢谢你。明天我请你吃冰淇淋。|Say great, thank him, and say you'll buy him ice cream tomorrow.|2|end-good|Thanks, and something cold for someone who loves the cold. Good taste in gifts.
+> 你怎么现在才知道？|Ask how come he's only finding out now.|0|end-ok|才 makes it a complaint. You've shared this machine for three weeks, and you didn't read the buttons either.
+> 好，睡觉吧。|Say OK, let's go to sleep.|1|end-ok|It's half past three, so that's fair. Thank him in the morning.
+@end-good! 王浩: 冰淇淋？现在有吗？|Ice cream? Is there any now?|You sleep in one T-shirt until nine. He sleeps under nothing at all and dreams of snow.
+@end-ok! 王浩: 睡吧睡吧。把你的毛衣还给我，那件是我的。|Sleep, sleep. And give me back that sweater, it's mine.|Peace at twenty-four degrees. You find out that you've been wearing his sweater for four nights.

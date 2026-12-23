@@ -70,6 +70,7 @@ input, textarea, select { font-size: max(16px, 1em); font-family: inherit; color
 .dark .role-subject { color: #5DB89F; } .dark .role-object { color: #C6A0E0; } .dark .role-verb { color: #EE8A7C; } .dark .role-marker, .dark .role-particle, .dark .role-connector, .dark .role-question { color: #D9B774; } .dark .role-time, .dark .role-place { color: #8CBDE3; }
 
 /* charts */
+@media (max-width: 640px) { .chart.wide text { font-size: 19px; } .icon { flex: 0 1 auto; min-width: 2.4rem; } }
 .chart { position: relative; } .chart svg { display: block; width: 100%; height: auto; overflow: visible; } .chart text { fill: var(--ink2); font-size: 11px; font-family: var(--sans); } .chart .tip { position: absolute; pointer-events: none; background: var(--ink); color: var(--bg); font-size: .8rem; line-height: 1.35; padding: .35rem .6rem; border-radius: 8px; white-space: nowrap; transform: translate(-50%, -115%); z-index: 5; }
 .tbl { width: 100%; font-size: .875rem; font-variant-numeric: tabular-nums; } .tbl th { text-align: right; font-weight: 500; color: var(--ink2); padding: .3rem .4rem; } .tbl td { text-align: right; padding: .3rem .4rem; border-top: 1px solid var(--line); } .tbl :is(th, td):first-child { text-align: left; }
 @media print { .tabs, .noprint { display: none !important; } .shell { padding: 0 !important; } }

@@ -5,17 +5,17 @@ title: 作业是什么？|What's the homework?
 place: campus        cat: university
 level: 1
 npc: 李老师
-background: The bell has rung and 李老师 is packing up. You're fairly sure he set some homework, but you didn't catch what it was.
+background: The bell has rung and 李老师 is packing up. You're fairly sure he assigned some homework, but you didn't catch what it was.
 goal: Find out what the homework is and when it's due.
 words: 作业|homework, 课|lesson; class, 汉字|Chinese characters
 hint: Call him 老师, start with 请问, and repeat what you hear to check it.
 @start 李老师: 好，下课！……你有问题吗？|Right, class is over! …Do you have a question?
 > 老师，请问，今天的作业是什么？|Ask what today's homework is.|2|hw|Title first, then 请问, then the question. Just right.
 > 老师，对不起，我没听懂。作业是什么？|Say you didn't understand and ask about the homework.|2|hw|Honest and polite. Teachers would much rather hear this than find a blank page.
-> 喂，作业是什么？|"Hey, what's the homework?"|0|hey|喂 is for answering the phone, or shouting to someone far away. To a teacher's face it's rude.
+> 喂！作业是什么？|"Hey, what's the homework?"|0|hey|喂 is for answering the phone, or shouting to someone far away. To a teacher's face it's rude.
 @hey 李老师: “喂”？我是电话吗？|"Hello?" Am I a telephone?
-> 对不起，老师！请问，作业是什么？|Sorry, sir! May I ask what the homework is?|2|hw|A fast, full repair. He's probably smiling.
-> 不是，不是！老师，作业是什么？|No, no! What's the homework, sir?|1|hw|老师 is there now, which helps. A 对不起 would finish the job.
+> 对不起，老师！请问，作业是什么？|Sorry, Professor! May I ask what the homework is?|2|hw|A fast, full repair. He's probably smiling.
+> 不是，不是！老师，作业是什么？|No, no! What's the homework, Professor?|1|hw|老师 is there now, which helps. A 对不起 would finish the job.
 @hw 李老师: 写二十个汉字，读第三课。听懂了吗？|Write twenty characters and read Lesson Three. Did you get that?
 > 二十个汉字，读第三课，对吗？|Twenty characters and read Lesson Three, right?|2|when|You repeated it to check. This habit prevents most homework disasters.
 > 听懂了。|Got it.|1|test|He's a teacher, so he'll want proof. Repeat the task and you show you really did understand.
@@ -27,11 +27,11 @@ hint: Call him 老师, start with 请问, and repeat what you hear to check it.
 > 写二十个汉字，读第三课。|Write twenty characters and read Lesson Three.|2|when|Correct. You had understood.
 > 写三个汉字，读第二十课。|Write three characters and read Lesson Twenty.|0|wrong|You mixed the numbers up. 第 marks a position: 第三课 is Lesson Three. 二十个 is a quantity.
 @wrong 李老师: 不对，不对！写二十个，读第三课！|No, no! Write twenty, read Lesson Three!
-> 哦哦，好的，谢谢老师。|Oh, right. Thank you, sir.|1|when|Polite, but say it back once more to be safe.
+> 哦哦，好的，谢谢老师。|Oh, right. Thank you, Professor.|1|when|Polite, but say it back once more to be safe.
 > 对不起，我听错了。二十个汉字，第三课。|Sorry, I misheard. Twenty characters, Lesson Three.|2|when|听错了 is a phrase you'll use for years.
 @when 李老师: 好。还有问题吗？|Good. Any other questions?
 > 我可以明天不写吗？|Can I not do it tomorrow?|0|due|He'll wonder why you're asking to skip it. Ask for the deadline first: 什么时候给您？
-> 请问，什么时候给您？|When should I hand it in?|2|due|The question most people forget. 您 is right for a teacher.
+> 请问，什么时候给您？|When should I hand it in?|2|due|The question most people forget. 您 is right for a teacher. You'll also hear 什么时候交？, since 交 is "to hand in".
 > 没有了，谢谢老师，再见！|No, thank you. Goodbye!|1|end-nodate|Very polite, but you don't know when it's due!
 @due 李老师: 星期三上课的时候给我。|Give it to me in class on Wednesday.
 > 好的，星期三给您。谢谢老师！|OK, on Wednesday. Thank you!|2|end-good|Repeats the day and says thank you. You're done.
@@ -45,15 +45,15 @@ place: office        cat: university
 level: 2
 npc: 李老师
 background: You missed 李老师's class yesterday and didn't tell him. You knock on his office door before today's lesson.
-goal: Apologise, explain, and show how you'll catch up.
+goal: Apologize, explain, and show how you'll catch up.
 words: 请假|to ask for leave, 笔记|notes, 考试|exam
 hint: For something that didn't happen in the past, use 没, not 不.
 @start 李老师: 请进。昨天上课没看见你，怎么了？|Come in. I didn't see you in class yesterday. What happened?
-> 老师，我昨天不来上课，因为我生病了。|Say you were ill, but with 不来.|1|sick|For a past event that didn't happen, use 没: 我昨天没来上课. 不来 means you won't come or refuse to.
-> 老师，对不起，我昨天生病了，没来上课。|I'm sorry, I was ill yesterday and didn't come to class.|2|sick|Apology, reason, and the correct 没来. A model opening.
+> 老师，我昨天不来上课，因为我生病了。|Say you were sick, but with 不来.|1|sick|For a past event that didn't happen, use 没: 我昨天没来上课. 不来 means you won't come or refuse to.
+> 老师，对不起，我昨天生病了，没来上课。|I'm sorry, I was sick yesterday and didn't come to class.|2|sick|Apology, reason, and the correct 没来. A model opening.
 > 老师，对不起，我昨天起晚了。|I'm sorry, I overslept yesterday.|2|late|Embarrassing but honest. Teachers have heard every other excuse.
 @sick 李老师: 现在好点儿了吗？去看医生了吗？|Are you feeling better now? Did you see a doctor?
-> 好多了，谢谢老师。没去医院，睡了一天。|Much better, thank you. I didn't go to hospital, I just slept all day.|2|message|Answers both questions and thanks him for asking. 没去 is right again.
+> 好多了，谢谢老师。没去医院，睡了一天。|Much better, thank you. I didn't go to the hospital, I just slept all day.|2|message|Answers both questions and thanks him for asking. 没去 is right again.
 > 不用您管。|It's none of your business.|0|message|He was being kind. 不用您管 shuts the door in his face. Say 好多了，谢谢老师.
 > 看了，医生让我休息一天。|I did. The doctor told me to rest for a day.|2|message|让 + person + verb is exactly right for passing on instructions.
 @late 李老师: 起晚了？那可以晚一点儿来，为什么没来？|You overslept? You could have come late. Why didn't you?
@@ -65,16 +65,16 @@ hint: For something that didn't happen in the past, use 没, not 不.
 > 好的，下次我一定先跟您请假。|Of course. Next time I'll definitely ask for leave first.|2|catchup|请假 is a separable verb, and 跟您请假 is exactly the right frame.
 @catchup 李老师: 昨天的课你打算怎么办？|What are you going to do about yesterday's lesson?
 > 我已经问同学要了笔记，今天晚上自己学。|I've already asked a classmate for the notes. I'll study them tonight.|2|test|You come with a solution already in hand. He'll be impressed.
-> 老师，您能再给我上一次吗？|Could you teach it to me again?|1|test|It's a big favour to ask after an absence. Study the notes first, then bring him one or two questions.
+> 老师，您能再给我上一次吗？|Could you teach it to me again?|1|test|It's a big favor to ask after an absence. Study the notes first, then bring him one or two questions.
 > 昨天的课重要吗？|Was yesterday's class important?|0|important|Never ask a teacher this. It suggests that some of the classes aren't.
 @important 李老师: 我的课，哪一次不重要？|Which of my classes isn't important?
 > 对不起，我不是这个意思！我今天就去看笔记。|Sorry, that's not what I meant! I'll read the notes today.|2|test|我不是这个意思 is a lifesaver. Follow it with action, as you did.
 > 第二次。|The second one.|0|test|A joke like that needs a much closer relationship. 哪一次不重要 isn't really a question.
-@test 李老师: 好。星期五有个小考试，有不懂的就来问我。|Good. There's a small test on Friday. If there's anything you don't understand, come and ask.
-> 谢谢老师！星期四下午您在办公室吗？|Thank you! Will you be in your office on Thursday afternoon?|2|end-good|You took his offer seriously and suggested a time. Excellent.
+@test 李老师: 你先自己看看笔记。星期四有个小考试，有不懂的就来问我。|Go over the notes yourself first. There's a small test on Thursday. If there's anything you don't understand, come and ask.
+> 谢谢老师！星期三下午您在办公室吗？|Thank you! Will you be in your office on Wednesday afternoon?|2|end-good|You took his offer seriously and suggested a time. Excellent.
 > 啊？我能不能不考？|What? Can I skip it?|0|end-cold|He's just been generous. Asking to skip the test undoes all your good work.
-@end-good! 李老师: 在，三点以后都可以来。快去上课吧。|Yes, come any time after three. Now off to class.|He accepts your apology, and you have a slot for questions before Friday's test.
-@end-cold! 李老师: 不能。上课的时间到了，走吧。|No. It's time for class. Let's go.|You've still got the test on Friday, and he's a little less patient than before.
+@end-good! 李老师: 在，三点以后都可以来。快去上课吧。|Yes, come any time after three. Now off to class.|He accepts your apology, and you have a slot for questions before Thursday's test.
+@end-cold! 李老师: 不能。上课的时间到了，走吧。|No. It's time for class. Let's go.|You've still got the test on Thursday, and he's a little less patient than before.
 
 # s-club
 title: 参加羽毛球社|Joining the badminton club
@@ -85,7 +85,7 @@ background: It's club recruitment day. Tables line the main avenue, and the pres
 goal: Find out when they meet and what it costs, then decide whether to join.
 words: 羽毛球|badminton, 社|club, 会费|membership fee, 群|group chat
 hint: For a skill you've learned, use 会: 我会打一点儿.
-@start 社长: 同学，来看看！羽毛球社，你会打吗？|Hey, come and have a look! Badminton club. Do you play?
+@start 社长: 同学，来看看！羽毛球社，你会打吗？|Hey, come take a look! Badminton club. Do you play?
 > 不会，我可以学吗？|No. Can I learn?|2|level|Most clubs love beginners. A great way in.
 > 会一点儿，但是打得不太好。|A little, but not very well.|2|level|会 for a learned skill and 打得不好 for how well. Modest and friendly.
 > 我能打羽毛球。|Say you "can" play, using 能.|1|level|能 is about being able to right now: time, strength, permission. For a learned skill, use 会.
@@ -93,28 +93,28 @@ hint: For a skill you've learned, use 会: 我会打一点儿.
 > 太好了！你们什么时候打球？|Great! When do you play?|2|time|The most useful question first.
 > 那你们打得好不好？|So are you any good, then?|1|time|It may come across as a challenge. If you're curious, try 你们参加比赛吗？
 > 会费多少钱？|How much is the membership?|2|fee|Direct and normal. Every student wants to know.
-@fee 社长: 一个学期五十块。每个星期二、星期四晚上打球。|Fifty yuan a term. We play on Tuesday and Thursday evenings.
+@fee 社长: 一个学期五十块。每个星期二和星期四晚上七点，我们在体育馆打球。|Fifty yuan a semester. We play in the gym at seven on Tuesday and Thursday evenings.
 > 不贵。星期四我有课，只来星期二行吗？|That's cheap. I've got class on Thursdays. Can I come just on Tuesdays?|2|racket|You heard both days and asked a precise question.
 > 好，那我每天都来！|Great, I'll come every day!|0|twice|You heard 每 and guessed the rest. 每个星期二 is every Tuesday.
-@time 社长: 每个星期二和星期四，晚上七点，在体育馆。会费一个学期五十块。|Tuesdays and Thursdays at seven in the evening, in the sports hall. It's fifty yuan a term.
+@time 社长: 每个星期二和星期四，晚上七点，在体育馆。会费一个学期五十块。|Tuesdays and Thursdays at seven in the evening, in the gym. It's fifty yuan a semester.
 > 两天我都有时间，太好了。|I'm free both days. Great.|2|racket|都 after "both days" is just right.
 > 星期四我有课，只来星期二可以吗？|I've got class on Thursdays. Can I come just on Tuesdays?|2|racket|Clear, with the reason first.
 > 好，那我每天都来！|Great, I'll come every day!|0|twice|You heard 每 and guessed the rest. 每个星期二 is every Tuesday.
 @twice 社长: 每天？我们一个星期只打两次啊。|Every day? We only play twice a week.
 > 那太少了。|That's not enough.|1|racket|You haven't even joined yet! Save the suggestions for later.
 > 哦，星期二和星期四，对吧？|Oh, Tuesday and Thursday, right?|2|racket|Good recovery. You checked the detail.
-@racket 社长: 行啊，没问题。你有球拍吗？|Sure, no problem. Do you have a racket?
+@racket 社长: 嗯，没问题。对了，你有球拍吗？|Yep, no problem. By the way, do you have a racket?
 > 没有，你觉得我应该买什么样的？|No. What sort do you think I should buy?|2|join|Asking for advice is a friendly way to keep the chat going.
 > 没有，你给我一个。|No, give me one.|0|join|给我一个 is a demand. 可以借我一个吗 asks for the same thing politely.
 > 没有。可以先用你们的吗？|No. Can I use one of yours to start with?|2|join|先 makes it clear it's only for now. Clubs nearly always have spares.
-@join 社长: 我们有几个，你先用。来，扫一下，进我们的群吧！|We've got a few, use one of those for now. Here, scan this and join our group chat!
+@join 社长: 先别买，我们有几个，你先用。来，扫一下，进我们的群吧！|Don't buy one yet. We've got a few, so use one of those for now. Here, scan this and join our group chat!
 > 谢谢，我还想再看看别的社。|Thanks, I'd like to look at some other clubs too.|2|end-look|Completely normal on recruitment day, and politely said.
-> 我不喜欢用微信。|I don't like using WeChat.|1|name|Fair enough, but nearly every club organises itself there. Without it you won't know when things change.
+> 我不喜欢用微信。|I don't like using WeChat.|1|name|Fair enough, but nearly every club organizes itself there. Without it you won't know when things change.
 > 好的，是我扫你，对吧？|OK. I scan you, right?|2|name|You'll hear 我扫你还是你扫我 every day in China. You've just used it naturally.
-@name 社长: 好。进了群，把名字改成你的姓名和学院，大家好认识你。|Good. Once you're in, change your name to your full name and department, so people know who you are.
+@name 社长: 好。进了群，把名字改成你的姓名和学院，这样大家就知道你是谁了。|Good. Once you're in, change your name to your full name and department, so people know who you are.
 > 为什么要改？|Why do I have to?|1|end-good|It's a common custom in Chinese group chats. A lighter way to ask: 一定要改吗？
 > 好的，改好了。那星期二见！|OK, done. See you on Tuesday, then!|2|end-good|改好了 shows the job is finished. A confident goodbye.
-@end-good! 社长: 星期二见！穿运动鞋来啊！|See you Tuesday! Wear trainers!|You've joined the club. You know when, where and how much, and you've got a racket to borrow.
+@end-good! 社长: 星期二见！穿运动鞋来啊！|See you Tuesday! Wear sneakers!|You've joined the club. You know when, where and how much, and you've got a racket to borrow.
 @end-look! 社长: 没问题，想好了再来找我们！|No problem. Come and find us when you've decided!|You left on good terms. The table will be here all afternoon.
 
 # s-language-exchange
@@ -124,29 +124,29 @@ level: 2
 npc: 陈雨欣
 background: It's your first language exchange with 陈雨欣. The plan is half an hour of Chinese, then half an hour of English.
 goal: Keep a real conversation going, and be honest when you don't understand.
-words: 语言|language, 慢|slow, 电影|film
+words: 语言|language, 慢|slow, 电影|movie
 hint: Give a bit more than you were asked for, then ask something back.
 @start 陈雨欣: 你来了！我们先说中文还是先说英语？|You're here! Chinese first or English first?
 > 先说中文吧，半个小时以后说英语，好吗？|Chinese first, then English after half an hour. OK?|2|weekend|A clear plan, and 好吗 leaves room for her opinion.
 > 都可以，你想先说什么？|Either. Which would you like first?|2|weekend|Easy-going, and you asked her back.
-> 今天只说中文，不说英语。|Only Chinese today, no English.|0|fair|She's here to practise as well. An exchange has to be fair.
+> 今天只说中文，不说英语。|Only Chinese today, no English.|0|fair|She's here to practice too. An exchange has to be fair.
 @fair 陈雨欣: 那我的英语怎么办？|What about my English, then?
 > 不好意思！那一半中文，一半英语。|Sorry! Half Chinese, half English, then.|2|weekend|一半…一半… is a neat way to share things out.
 > 你的英语已经很好了。|Your English is already very good.|1|weekend|A compliment can't replace her half an hour. Offer to split the time.
-@weekend 陈雨欣: 好。那先说中文！你周末做什么了？|OK, Chinese first then! What did you do at the weekend?
-> 我看了一个电影在学校。|Say you saw a film at school, in English word order.|0|order|Place comes before the verb: 我在学校看了一个电影.
+@weekend 陈雨欣: 好。那先说中文！你周末做什么了？|OK, Chinese first then! What did you do over the weekend?
+> 我看了一个电影在学校。|Say you saw a movie at school, in English word order.|0|order|Place comes before the verb: 我在学校看了一个电影.
 > 没做什么。|Nothing much.|1|nothing|Natural Chinese, but it ends the conversation. Pick one small thing, even lunch.
-> 我和同学去看电影了，很有意思。|I went to the cinema with a classmate. It was fun.|2|film|A fact plus an opinion gives her something to ask about.
+> 我和同学去看电影了，很有意思。|I went to the movies with a classmate. It was fun.|2|film|A fact plus an opinion gives her something to ask about.
 @order 陈雨欣: 我听懂了！不过我们说“在学校看了一个电影”。|I understood you! But we say 在学校看了一个电影.
 > 对，我在学校看了一个电影。谢谢！|Right, 我在学校看了一个电影. Thanks!|2|film|Repeating the whole corrected sentence is what makes it stick.
 > 都一样吧？|It's the same thing, isn't it?|0|film|She's helping you, and it isn't the same. If you brush her off she'll stop correcting you.
 @nothing 陈雨欣: 没做什么？两天都在睡觉吗？|Nothing? Did you sleep for two days?
 > 对，睡了两天。你呢？|Yes, for two days. What about you?|1|film|Funny, and 你呢 is a good move. A little more detail would help the chat along.
-> 不是，我还看了一个电影。|No, I watched a film as well.|2|film|Good, now there's something to talk about.
-@film 陈雨欣: 你喜欢看电影啊！最近看的那个，叫什么名字？好看吗？|So you like films! That last one, what was it called? Was it any good?
-> 我忘了名字，是中国电影。他们说得太快，我没看懂。|I've forgotten the name. It was a Chinese film. They spoke too fast and I didn't follow it.|2|speed|You managed even without the title, and 没看懂 is the right form.
+> 不是，我还看了一个电影。|No, I watched a movie as well.|2|film|Good, now there's something to talk about.
+@film 陈雨欣: 你喜欢看电影啊！最近看的那个，叫什么名字？好看吗？|So you like movies! That last one, what was it called? Was it any good?
+> 我忘了名字，是中国电影。他们说得太快，我没看懂。|I've forgotten the name. It was a Chinese movie. They spoke too fast and I didn't follow it.|2|speed|You managed even without the title, and 没看懂 is the right form.
 > 好看。|It was good.|1|speed|One word gives her nothing to work with. Add 因为… or 我最喜欢….
-@speed 陈雨欣: 哈哈，我看美国电影也一样！我现在说得快吗？|Ha, I'm the same with American films! Am I speaking too fast now?
+@speed 陈雨欣: 我看美国电影常常听不懂，他们说得太快了！我现在说得快吗？|I often can't follow American movies. They talk so fast! Am I speaking too fast now?
 > 不快，我都听懂了。|No, I understand everything.|1|english|If it's true, great. If not, you're wasting your best chance to get help.
 > 有点儿快，可以慢一点儿吗？|A bit fast. Could you go a bit slower?|2|english|有点儿快 for the problem, 慢一点儿 for the request. Both in the right place.
 @english 陈雨欣: 好！半个小时到了，现在说英语。“不好意思”用英语怎么说？|OK! Half an hour's up, English now. How do you say 不好意思 in English?
@@ -155,7 +155,7 @@ hint: Give a bit more than you were asked for, then ask something back.
 @next 陈雨欣: 懂了！下个星期还是这个时间，可以吗？|Got it! Same time next week?
 > 再说吧。|We'll see.|0|end-later|再说吧 usually means "probably not". If you'd like to come, say so.
 > 可以，下次我请你喝咖啡。|Sure. The coffee's on me next time.|2|end-good|Taking turns to pay is how a lot of friendships work here. Nicely done.
-> 我看看时间，晚上发微信告诉你。|Let me check my diary. I'll message you tonight.|2|end-later|A clear time for your answer means it doesn't sound like a brush-off.
+> 我看看时间，晚上发微信告诉你。|Let me check my calendar. I'll message you tonight.|2|end-later|A clear time for your answer means it doesn't sound like a brush-off.
 @end-good! 陈雨欣: 好啊！那下次我要一杯大的！|Great! I'm having a large one next time, then!|You kept a real conversation going for half an hour and set up the next one.
 @end-later! 陈雨欣: 好，那我等你的微信。|OK, I'll wait for your message, then.|A good first session. Remember to send that message tonight, or she'll think you aren't interested.
 
@@ -174,7 +174,7 @@ hint: Surname + title: 高教授 or 高老师. Say who you are before you say wh
 > 你好，我想上你的课。|Hi, I want to take your class.|1|who|Clear, but too bare for a first meeting. Use 您, his title, and say who you are.
 @laogao 高教授: “老高”？同学，我们以前见过吗？|"Old Gao"? Have we met before?
 > 对不起，高教授！我中文学得不好。我是商学院的交换生。|I'm so sorry, Professor Gao! My Chinese isn't good. I'm an exchange student at the business school.|2|why|A sincere apology with the right title. He'll forgive you.
-> 没有。大家不都这么说吗？|No. Doesn't everybody say that?|0|who|His colleagues do. You aren't one. Apologise and use 高教授.
+> 没有。大家不都这么说吗？|No. Doesn't everybody say that?|0|who|His colleagues do. You aren't one. Apologize and use 高教授.
 @who 高教授: 你是哪个学院的？|Which school are you from?
 > 商学院。|Business.|1|why|It answers the question, but this is the moment for a proper 高教授，您好.
 > 高教授，您好，我是商学院的交换生。|Hello, Professor Gao. I'm an exchange student at the business school.|2|why|Now he can place you.
@@ -186,13 +186,13 @@ hint: Surname + title: 高教授 or 高老师. Say who you are before you say wh
 > 没问题，我的中文特别好。|No problem, my Chinese is excellent.|0|test|You've just invited a test! Modesty is safer here, and usually truer.
 > 可能看不懂……|Maybe not…|1|test|Honest, but stopping there makes him doubt you. Add what you'll do about it.
 > 慢一点儿能看懂，不懂的地方我会问同学。|If I go slowly, I can. I'll ask classmates about anything I don't understand.|2|rule|Realistic, with a plan. That's far more convincing than "no problem".
-@test 高教授: 是吗？那你看看这一段，说的是什么？|Is that so? Have a look at this paragraph, then. What's it about?
+@test 高教授: 是吗？那你看看这一段，说的是什么？|Is that so? Take a look at this paragraph, then. What's it about?
 > 大概是说出口的公司越来越多，但是这个词我不认识。|Roughly, that more and more companies are exporting. I don't know this word, though.|2|rule|Giving the main idea and pointing to one unknown word shows real reading skill.
 > 太难了，我看不懂。|It's too hard, I can't read it.|1|rule|Say whatever you did get, even one sentence. 大概是说… is a good way to start.
 @rule 高教授: 嗯，可以来听。不过每个星期要写一篇读书笔记，做得到吗？|Hm. All right, you can come. But you'll have to write a page of reading notes each week. Can you manage that?
 > 我尽量吧。|I'll try.|1|email|尽量吧 often sounds like "probably not". If you mean yes, say 没问题 or 做得到.
 > 做得到。请问大概要写多少字？|I can. Roughly how long should they be?|2|email|做得到 mirrors his question perfectly, and the follow-up shows you mean it.
-> 每个星期都要写吗？太多了吧。|Every week? Isn't that a lot?|0|email|He's doing you a favour. Don't bargain over the conditions.
+> 每个星期都要写吗？太多了吧。|Every week? Isn't that a lot?|0|email|He's doing you a favor. Don't bargain over the conditions.
 @email 高教授: 三百字左右就行。你把姓名和学号发到我的邮箱吧。|About three hundred characters will do. Email me your name and student number.
 > 好的，我今天就发。谢谢您，那我不打扰您了。|I'll do it today. Thank you, I won't take up any more of your time.|2|end-good|那我不打扰您了 is the perfect exit line for a visit like this.
 > 我可以加您微信吗？|Could I add you on WeChat?|1|end-email|Common between students and teachers, but he's just asked for an email. Do that first.
@@ -205,9 +205,9 @@ title: 小组作业|The group project
 place: campus        cat: university
 level: 3
 npc: 小高
-background: Your group gives its presentation the day after tomorrow. 小高 was meant to write the introduction and find the data. You've seen nothing yet, so you catch him outside the library.
+background: Your group gives its presentation the day after tomorrow. 小高 was supposed to write the introduction and find the data. You've seen nothing yet, so you catch him outside the library.
 goal: Get the work done on time without losing your teammate.
-words: 小组|group, 数据|data, 介绍|introduction, 练习|to practise
+words: 小组|group, 数据|data, 介绍|introduction, 练习|to practice
 hint: Ask where things stand, then divide the work and set a time.
 @start 小高: 嗨！不好意思，你发的微信我刚看到。怎么了？|Hi! Sorry, I've only just seen your message. What's up?
 > 没什么，就是想问问你好不好。|Nothing, I just wanted to see how you are.|1|excuse|Too indirect. With two days left, you need to mention the project.
@@ -217,7 +217,7 @@ hint: Ask where things stand, then divide the work and set a time.
 > 对不起，我太着急了。我们一起想个办法吧。|Sorry, I got carried away. Let's find a way together.|2|tonight|Owning your tone and moving to 我们一起 puts you on the same side again.
 > 谁不忙啊？|Who isn't busy?|0|excuse|True, and it makes things worse. He'll defend himself instead of working.
 @excuse 小高: 是这样的……我还没开始呢。最近考试太多了。|The thing is… I haven't started. I've had so many exams.
-> 我知道你忙。那今天晚上能做多少？|I know you're busy. How much could you get done tonight?|2|tonight|You recognise the problem and then ask something practical.
+> 我知道你忙。那今天晚上能做多少？|I know you're busy. How much could you get done tonight?|2|tonight|You recognize the problem and then ask something practical.
 > 那算了，我都做了吧。|Forget it, I'll do it all.|1|alone|Tempting, but you'll be tired and annoyed, and he'll learn nothing. Try sharing it out first.
 > 那我去告诉老师。|I'm going to tell the teacher, then.|0|hurt2|Going to the teacher is the last step, not the first. Use it only if he refuses to help.
 @hurt2 小高: 别别别！我做，我做！你先别跟老师说。|No, no, don't! I'll do it, I'll do it! Don't tell the teacher yet.
@@ -230,11 +230,11 @@ hint: Ask where things stand, then divide the work and set a time.
 > 那我来找数据，你把介绍写好，行吗？|Then I'll find the data and you get the introduction done. OK?|2|deadline|我来… is how you volunteer for a job. A clear, fair split.
 > 找数据很容易啊。|Finding data's easy.|1|deadline|For you, perhaps. It makes him feel stupid. Offer to show him: 我教你.
 @deadline 小高: 行！那我什么时候发给你？|Deal! When should I send it to you?
-> 明天中午以前，行吗？晚上我们一起练习一次。|By noon tomorrow? We'll practise together in the evening.|2|practice|An exact time and the next step. Projects get finished this way.
+> 明天中午以前，行吗？晚上我们一起练习一次。|By noon tomorrow? We'll practice together in the evening.|2|practice|An exact time and the next step. Projects get finished this way.
 > 越快越好。|The sooner the better.|1|practice|It sounds urgent but isn't a deadline. He could take it to mean Friday.
 @practice 小高: 好，明天中午以前给你。那后天谁先讲？|OK, you'll have it before noon tomorrow. Who speaks first on the day?
-> 都你讲吧，我中文不好。|You do it all. My Chinese isn't good.|1|end-shy|You've earned your part. A few well-practised sentences are enough.
+> 都你来讲吧，我中文不好。|You do it all. My Chinese isn't good.|1|end-shy|You've earned your part. A few well-practiced sentences are enough.
 > 你先讲介绍，然后我讲数据，怎么样？|You do the introduction, then I'll do the data. How's that?|2|end-good|先…然后… sets the order, and each of you presents what you prepared.
 @end-good! 小高: 好主意！明天晚上我请你喝奶茶，谢谢你！|Good idea! I'll buy you a bubble tea tomorrow night. Thank you!|The work is shared, there's a deadline, and you still have a friend.
-@end-shy! 小高: 别啊，你讲得挺好的！明天晚上我帮你练习。|Come on, you speak really well! I'll help you practise tomorrow night.|The work will get done. Take his offer of help and present your own part.
+@end-shy! 小高: 别啊，你讲得挺好的！明天晚上我帮你练习。|Come on, you speak really well! I'll help you practice tomorrow night.|The work will get done. Take his offer of help and present your own part.
 @end-alone! 小高: 太谢谢你了！那我先走了啊！|Thank you so much! I'm off, then!|You're doing everyone's work for the next two days. Next time, offer to swap tasks before you offer to do them all.

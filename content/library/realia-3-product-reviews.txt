@@ -7,22 +7,22 @@ You're looking for a cheap desk lamp. The product page promises everything. Then
 评价|píngjià|n|review; rating|这个灯有两千多条评价。|This lamp has over two thousand reviews.|看评价, 写评价
 亮度|liàngdù|n|brightness|亮度可以调，看书不累。|You can adjust the brightness, so it's comfortable to read by.|调亮度, 三种亮度
 充电|chōngdiàn|v|to charge (a battery)|充电两个小时，能用一个晚上。|Charge it for two hours and it lasts all evening.|充电器, 正在充电
-发货|fāhuò|v|to dispatch|今天买，明天发货。|Order today and it ships tomorrow.|马上发货, 发货时间
+发货|fāhuò|v|to ship|今天买，明天发货。|Order today and it ships tomorrow.|马上发货, 发货时间
 七天无理由退货|qī tiān wú lǐyóu tuìhuò|phr|seven-day no-questions-asked return|这家店可以七天无理由退货。|This shop offers a seven-day no-questions-asked return.
 值|zhí|adj|worth it; good value|三十九块买这个灯，真值！|Thirty-nine yuan for this lamp is a real bargain!|很值, 不值
 ## reading
 title: 小月亮台灯：商品和评价|The Little Moon desk lamp: product and reviews|product page
-商品名字：小月亮台灯，可以充电，三种亮度|Product: Little Moon desk lamp, rechargeable, three brightness levels
+商品名称：小月亮台灯，可以充电，三种亮度|Product: Little Moon desk lamp, rechargeable, three brightness levels
 价格：三十九元，包括充电线。学生再便宜三块。|Price: 39 yuan, charging cable included. Students get a further 3 yuan off.
-颜色：白色、黄色、蓝色。蓝色最近没有了。|Colours: white, yellow, blue. Blue's currently out of stock.
-卖家说：充电一次能用十二个小时，不会影响室友睡觉！|Seller: One charge lasts twelve hours, and it won't disturb your room-mate's sleep!
+颜色：白色、黄色、蓝色。蓝色暂时没货。|Colors: white, yellow, blue. Blue's currently out of stock.
+卖家说：充一次电能用十二个小时，不会影响室友睡觉！|Seller: One charge lasts twelve hours, and it won't disturb your roommate's sleep!
 今天下单，明天发货，七天无理由退货。|Order today, shipped tomorrow, seven-day no-questions-asked returns.
 评价一，五颗星：很可爱，也很轻，带去图书馆很方便。三十九块，值！|Review 1, five stars: Really cute and very light, so it's easy to take to the library. Worth every one of the 39 yuan!
 评价二，三颗星：灯不错，但是用不了十二个小时。最亮的时候只能用四个小时。|Review 2, three stars: Nice lamp, but it doesn't last twelve hours. On the brightest setting it only does four.
 卖家回答：您好，十二个小时说的是最暗的时候。对不起，我们没有写清楚。|Seller's reply: Hello, twelve hours is for the dimmest setting. Sorry, we didn't make that clear.
-评价三，一颗星：我买的是白色，收到的是黄色。找了客服，第二天就给我换了。|Review 3, one star: I ordered white and got yellow. I contacted customer service and they exchanged it the next day.
+评价三，一颗星：我买的是白色，收到的是黄色。找了客服，第二天就给我换了一个。|Review 3, one star: I ordered white and got yellow. I contacted customer service and they exchanged it the next day.
 评价四，五颗星：给女儿买的，她很喜欢。晚上关了大灯，这个小灯像月亮一样。|Review 4, five stars: Bought it for my daughter and she loves it. At night with the main light off, this little one's like the moon.
-评价五，四颗星：室友说还是有点儿亮。我觉得问题是我的室友。|Review 5, four stars: My room-mate says it's still a bit bright. I think the problem's my room-mate.
+评价五，四颗星：室友说还是有点儿亮。我觉得问题是我的室友。|Review 5, four stars: My roommate says it's still a bit bright. I think the problem's my roommate.
 ## readcheck
 ? 卖家说的“十二个小时”有什么问题？|What's wrong with the seller's "twelve hours"?
 - 完全是错的|It's completely false
@@ -30,7 +30,7 @@ title: 小月亮台灯：商品和评价|The Little Moon desk lamp: product and 
 - 说的是充电时间|It's the charging time
 = 十二个小时说的是最暗的时候. On full brightness it lasts four.
 ? 写评价三的人遇到了什么问题？|What problem did reviewer 3 have?
-+ 颜色不对|The colour was wrong
++ 颜色不对|The color was wrong
 - 灯不亮|The lamp didn't light up
 - 没有人回答他的问题|Nobody answered him
 = 我买的是白色，收到的是黄色. Customer service did help him.

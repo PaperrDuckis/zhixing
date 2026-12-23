@@ -12,7 +12,7 @@ hint: Bring your passport. The verb for setting up a SIM, a card or an account i
 @start 营业员: 您好，请坐。您想办什么？|Hello, have a seat. What can I set up for you?
 > 您好，我想办一张手机卡。|Say you'd like to get a SIM card.|2|passport|办 + 一张手机卡 is exactly how people say it. 张 is for flat things.
 > 我的手机在中国不能打电话。|Say your phone can't make calls in China.|2|passport|Describing the problem works well when you don't know the word for the solution.
-> 我要买手机。|Say you want to buy a mobile phone.|0|phone|手机 is the phone itself. For the SIM, you need 手机卡.
+> 我要买手机。|Say you want to buy a cell phone.|0|phone|手机 is the phone itself. For the SIM, you need 手机卡.
 @phone 营业员: 买手机在那边。我这儿是办手机卡的。|Phones are over there. This desk is for SIM cards.
 > 不好意思，我是想办手机卡。|Sorry, a SIM card is what I'm after.|2|passport|是想 stresses what you really meant. A neat correction.
 > 对对对，卡，卡！|Yes, yes, card, card!|1|passport|It works. Now try the whole phrase next time: 我想办手机卡.
@@ -21,11 +21,11 @@ hint: Bring your passport. The verb for setting up a SIM, a card or an account i
 > 没带。用学生证可以吗？|No. Can I use my student card?|2|noid|Worth asking, though for a SIM the answer will be no.
 > 带了，给您。|Yes, here you are.|2|plan|Perfect. 带了 is the natural short answer to 带…了吗.
 @why 营业员: 每个人办卡都要用证件，中国人也一样。|Everybody needs ID to get a SIM, Chinese people too.
-> 我没带，下次再来吧。|I haven't got it with me. I'll come back another time.|1|end-later|Fair enough, but you'll have to queue again.
+> 我没带，下次再来吧。|I don't have it with me. I'll come back another time.|1|end-later|Fair enough, but you'll have to wait in line again.
 > 明白了，给您。|I see. Here you are.|2|plan|Real-name registration is required for all SIM cards in China, so this is routine.
 @noid 营业员: 学生证不行，一定要用护照。|A student card won't do. It has to be your passport.
 > 我给你看照片，可以吗？|Can I show you a photo of it?|1|end-later|Hotels may accept a photo in an emergency. A phone shop has to scan the real thing.
-> 那我回去拿。你们几点下班？|I'll go and get it. What time do you close?|2|end-later|Good thinking. Checking the closing time saves you a wasted trip.
+> 那我回去拿。你们几点下班？|I'll go get it. What time do you close?|2|end-later|Good thinking. Checking the closing time saves you a wasted trip.
 @plan 营业员: 您看，这个一个月二十九块，那个一个月五十九块。|Look, this one's twenty-nine yuan a month and that one's fifty-nine.
 > 我每天都上网，哪个比较好？|I'm online every day. Which is better?|2|data|You told her how you use your phone, so she can give proper advice.
 > 我要两十九块的。|I'll take the twenty-nine one (said with 两).|1|data|She understands, but 20-something is always 二十. 两 is for counting things: 两个, 两百.
@@ -35,75 +35,75 @@ hint: Bring your passport. The verb for setting up a SIM, a card or an account i
 > 那我就要二十九块的吧。|I'll go with that one, then.|2|number|那…就…吧 is a very natural way to settle on something.
 @abroad 营业员: 打国外的电话很贵，大家都用微信打。|Calling abroad is expensive. Everybody uses WeChat for that.
 > 好，那就二十九块的吧。|OK, the twenty-nine yuan one, then.|2|number|You took the advice and moved on.
-> 我妈妈没有微信，怎么办？|My mum doesn't have WeChat. What should I do?|1|number|A good question, though one for a friend. The clerk has a queue.
+> 我妈妈没有微信，怎么办？|My mom doesn't have WeChat. What should I do?|1|number|A good question, though one for a friend. The clerk has a line.
 @number 营业员: 好，请选一个号码。这个有三个八，怎么样？|OK, please pick a number. This one's got three eights. How about it?
 > 好啊，八是个好数字！|Sure, eight's a lucky number!|2|photo|八 is popular because it sounds a little like 发 in 发财 (to get rich). Mentioning it will earn you a smile.
 > 有没有比较好记的？|Is there one that's easier to remember?|2|photo|好 + verb means "easy to": 好记, 好用, 好找.
 > 这个号码不好看。|This number doesn't look nice.|1|photo|She'll be puzzled. To turn it down, say 有别的吗？
-@photo 营业员: 可以，就这个吧。请看这里，要照一张相。|Fine, let's go with this one. Look here, please. I have to take a photo.
+@photo 营业员: 好，那就这个吧，很好记。请看这里，要照一张相。|OK, this one, then. It's easy to remember. Look here, please. I have to take a photo.
 > 啊？为什么？我不照！|What? Why? I'm not having my photo taken!|0|end-later|It's your right, but there's no SIM without it. If you're unsure, ask calmly: 照相做什么用？
 > 好的。这样可以吗？|OK. Like this?|2|end-good|Relaxed and cooperative. The photo is part of normal registration.
 @end-good! 营业员: 好了，这是您的新号码，现在就可以用了。|All done. This is your new number. It works right away.|You have a Chinese number and enough data. Next stop: linking it to WeChat and your bank.
 @end-later! 营业员: 没关系，您准备好了再来，我们晚上八点下班。|No problem. Come back when you're ready. We close at eight.|No SIM today. Come back with your passport and a few minutes for the registration photo.
 
 # s-parcel
-title: 取快递|Picking up a parcel
+title: 取快递|Picking up a package
 place: dorm        cat: living
 level: 2
 npc: 工作人员
-background: You've had a message that your parcel is waiting at the collection point under the dorm. The shelves are full and the man at the desk is in a hurry.
-goal: Find your own parcel and check it before you leave.
-words: 快递|parcel; delivery, 取件码|pickup code, 短信|text message, 盒子|box
+background: You've had a message that your package is waiting at the pickup point under the dorm. The shelves are full and the man at the desk is in a hurry.
+goal: Find your own package and check it before you leave.
+words: 快递|package; delivery, 取件码|pickup code, 短信|text message, 盒子|box
 hint: Read the pickup code digit by digit. In codes, 1 is often read yāo.
-@start 工作人员: 取快递吗？取件码多少？|Picking up a parcel? What's the code?
-> 我来拿我的包。|I've come to get my bag.|0|bag|包 is a bag. A delivered parcel is 快递, or 包裹 for a bigger one.
+@start 工作人员: 取快递吗？取件码多少？|Picking up a package? What's the code?
+> 我来拿我的包。|I've come to get my bag.|0|bag|包 is a bag. A delivered package is 快递, or 包裹 for a bigger one.
 > 你好，六二八三。|Hello. Six two eight three.|2|look|That's all he needs. Give codes digit by digit, never as "six thousand…".
 > 不好意思，取件码是什么？|Sorry, what's a pickup code?|2|code|Everyone has a first time. You asked clearly.
-@bag 工作人员: 什么包？我们这儿没有包，只有快递！|What bag? We haven't got bags here, only parcels!
-> 对，快递！在哪儿看号码？|Yes, a parcel! Where do I find the number?|2|code|You've picked up the right word and asked the next question.
-> 哦，我是来取快递的。六二八三。|Oh, I'm here for a parcel. Six two eight three.|2|look|是来…的 explains your purpose very naturally.
+@bag 工作人员: 什么包？我们这儿没有包，只有快递！|What bag? We don't have bags here, only packages!
+> 对，快递！在哪儿看号码？|Yes, a package! Where do I find the number?|2|code|You've picked up the right word and asked the next question.
+> 哦，我是来取快递的。六二八三。|Oh, I'm here for a package. Six two eight three.|2|look|是来…的 explains your purpose very naturally.
 @code 工作人员: 看你手机，短信里有四个数字。|Look on your phone. There are four numbers in the text.
 > 找到了，六二八三。|Found it. Six two eight three.|2|look|找到了 is what you say the moment you find something.
 > 是六千二百八十三吗？|Is it six thousand two hundred and eighty-three?|1|look|He gets it, but codes, room numbers and phone numbers are read one digit at a time: 六二八三.
 @look 工作人员: 等一下……这里没有啊。你手机号最后四位是多少？|One moment… It isn't here. What are the last four digits of your phone number?
 > 三五七九。|Three five seven nine.|2|found|Fast and accurate. The last four digits work like a second name here.
-> 我的号码是美国的，可以吗？|My number's American. Is that OK?|1|found|If the parcel was sent to that number, fine. Usually the seller has your Chinese one, so give that first.
+> 我的号码是美国的，可以吗？|My number's American. Is that OK?|1|found|If the package was sent to that number, fine. Usually the seller has your Chinese one, so give that first.
 > 你再好好儿找找！|Look again properly!|0|found|It sounds like blame. He's already offering a second way to find it, so just give him the digits.
 @found 工作人员: 有了！这个大盒子是你的吧？|Got it! This big box is yours, right?
-> 好的，谢谢，再见！|OK, thanks, bye!|0|end-wrong|You didn't read the label! Parcels get mixed up every day.
+> 好的，谢谢，再见！|OK, thanks, bye!|0|end-wrong|You didn't read the label! Packages get mixed up every day.
 > 是吗？我买的东西很小啊。|Is it? What I bought is really small.|2|other|Polite doubt. 是吗 plus the reason lets him check without losing face.
 > 我看一下名字……不对，不是我的。|Let me check the name… No, it isn't mine.|2|other|Checking the name takes two seconds and saves you a trip back.
 @other 工作人员: 哎呀，拿错了，不好意思！是这个小的吧？|Oops, wrong one, sorry! It's this small one, isn't it?
-> 你怎么又错了？|How did you get it wrong again?|0|open|This one is right! He made one small mistake and apologised, so 没关系 would be kinder.
+> 你怎么又错了？|How did you get it wrong again?|0|open|This one is right! He made one small mistake and apologized, so 没关系 would be kinder.
 > 我看看……对，这是我的名字，谢谢！|Let me see… Yes, that's my name. Thanks!|2|open|You checked again and stayed friendly.
-@open 工作人员: 盒子有点儿坏了，你先打开看看吧。|The box is a bit damaged. Open it and have a look first.
+@open 工作人员: 盒子有点儿坏了，你先打开看看吧。|The box is a bit damaged. Open it and take a look first.
 > 好，我看看……杯子没坏，太好了！|OK, let me see… The cup isn't broken. Great!|2|end-good|没坏 is the right negative. You checked before leaving, so any problem would be easy to report.
 > 没事儿，不用看了。|It's fine, no need.|1|end-hurry|Easy-going, but if something is broken you'll find it harder to prove later.
-@end-good! 工作人员: 那就好！慢走啊！|That's good, then! Take care!|You have the right parcel and you know it's in one piece.
-@end-hurry! 工作人员: 那行，有问题快点儿来找我。|All right, but come back quickly if there's a problem.|You have the right parcel. If it's broken, take photos straight away and message the seller.
-@end-wrong! 工作人员: 同学，等一下！名字不对，那不是你的！|Hey, wait! The name's wrong. That isn't yours!|You nearly walked off with someone else's parcel. Always check the name and the last four digits on the label.
+@end-good! 工作人员: 那就好！慢走啊！|That's good, then! Take care!|You have the right package and you know it's in one piece.
+@end-hurry! 工作人员: 那行，有问题快点儿来找我。|All right, but come back quickly if there's a problem.|You have the right package. If it's broken, take photos right away and message the seller.
+@end-wrong! 工作人员: 同学，等一下！名字不对，那不是你的！|Hey, wait! The name's wrong. That isn't yours!|You nearly walked off with someone else's package. Always check the name and the last four digits on the label.
 
 # s-pharmacy
 title: 去药店买药|Buying medicine
 place: pharmacy        cat: living
 level: 2
 npc: 药师
-background: You've had a cold for two days. You go to the pharmacy round the corner, where the pharmacist asks a few careful questions.
+background: You've had a cold for two days. You go to the pharmacy around the corner, where the pharmacist asks a few careful questions.
 goal: Get suitable medicine and understand exactly how to take it.
 words: 感冒|a cold, 发烧|to have a fever, 咳嗽|to cough, 过敏|allergic, 片|tablet (measure word), 度|degree
 hint: Chinese thermometers use Celsius: 38 is a fever, 100 is boiling water.
 @start 药师: 你好，哪里不舒服？|Hello, what's the matter?
 > 我要买感冒药。|I'd like to buy some cold medicine.|1|fever|It works, but there are dozens of cold medicines. Give your symptoms so she can choose.
 > 我感冒了，头很疼。|I've got a cold and a bad headache.|2|fever|The illness plus the main symptom. That's what she needs.
-> 我生病了，给我最好的药。|I'm ill. Give me your best medicine.|1|fever|There's no "best" medicine without a symptom. Say what hurts: 我头疼, 我咳嗽.
+> 我生病了，给我最好的药。|I'm sick. Give me your best medicine.|1|fever|There's no "best" medicine without a symptom. Say what hurts: 我头疼, 我咳嗽.
 @fever 药师: 发烧吗？多少度？|Do you have a fever? How high?
 > 昨天晚上三十八度，今天好一点儿了。|It was thirty-eight last night. It's a bit better today.|2|allergy|Excellent. Time, number and change are just what a pharmacist wants.
 > 一百零一度！|A hundred and one!|0|celsius|That's Fahrenheit. In China everyone uses Celsius, and 101 degrees would be past boiling.
 > 不发烧，有点儿咳嗽。|No fever, a bit of a cough.|2|allergy|Clear, and 有点儿 gives a useful sense of how bad it is.
 @celsius 药师: 一百零一度？水都开了！你说的是美国的度数吧？|A hundred and one? Water boils at that! You mean American degrees, don't you?
 > 对对，不好意思，是三十八度多。|Yes, yes, sorry. It's a bit over thirty-eight.|2|allergy|Good conversion: 101°F is about 38.3°C. 多 after the number means "and a bit".
-> 我也不知道，就是有点儿热。|I don't know. I just feel a bit hot.|1|allergy|Honest. She may take your temperature. 发烧 is the word for being hot because you're ill.
-@allergy 药师: 知道了。有什么药你不能吃吗？|I see. Is there any medicine you can't take?
+> 我也不知道，就是有点儿热。|I don't know. I just feel a bit hot.|1|allergy|Honest. She may take your temperature. 发烧 is the word for being hot because you're sick.
+@allergy 药师: 知道了。有没有什么药你不能吃？|I see. Is there any medicine you can't take?
 > 我不喜欢吃药。|I don't like taking medicine.|1|dose|She asked what you can't take, not what you like. 不能吃 here is about allergies.
 > 没有，都可以。|No, anything's fine.|2|dose|A direct answer to an important question.
 > 有，我对一种药过敏，你看这个名字。|Yes, I'm allergic to one. Look, here's the name.|2|dose|对…过敏 could save your life. Keep the Chinese name of the medicine on your phone.
@@ -113,24 +113,24 @@ hint: Chinese thermometers use Celsius: 38 is a fever, 100 is boiling water.
 > 好，一天两次，一次三片。|OK, twice a day, three tablets each time.|0|wrongdose|You swapped the numbers. 次 is how many times. 片 is how many tablets.
 @wrongdose 药师: 不对不对！一天三次，一次两片！别吃错了！|No, no! Three times a day, two each time! Don't get it wrong!
 > 哦，一天三次，一次两片。|Oh, three times a day, two at a time.|2|days|Corrected and repeated. Now it's safe.
-> 谢谢您！可以帮我写在盒子上吗？|Thank you! Could you write it on the box for me?|2|days|A brilliant request. Pharmacists do this all the time.
-@days 药师: 对。先吃三天，三天以后还不好，就去医院看看。|That's right. Take it for three days. If you're not better after that, see a doctor.
+> 谢谢您！可以帮我写在盒子上吗？|Thank you! Could you write it on the box for me?|2|days|A great request. Pharmacists do this all the time.
+@days 药师: 嗯。先吃三天，三天以后还不好，就去医院看看。|Mm-hm. Take it for three days. If you're not better after that, see a doctor.
 > 好的，谢谢您。吃这个药可以喝酒吗？|OK, thank you. Can I drink alcohol with this?|2|end-wine|Smart question. The answer is nearly always no.
-> 三天？太长了，我今天吃六片吧。|Three days? Too long. I'll take six today.|0|end-wine|Never. Taking more won't cure you faster, and it can be dangerous.
+> 三天？太长了，我一次吃六片吧。|Three days? Too long. I'll take six at a time.|0|end-wine|Never. Taking more won't cure you faster, and it can be dangerous.
 > 好的，谢谢您，再见！|OK, thank you, goodbye!|2|end-good|Polite and complete. You know the dose and what to do if it doesn't work.
 @end-good! 药师: 不客气，多喝热水，多休息！|You're welcome. Drink plenty of hot water and get some rest!|You have the right medicine and you know how to take it. 多喝热水 is the most Chinese get-well wish there is.
 @end-wine! 药师: 那可不行！一次就两片，也别喝酒，多喝热水！|Certainly not! Just two at a time, and no alcohol. Drink plenty of hot water!|You have the medicine and a clear warning: two tablets at a time and no alcohol until you've finished.
 
 # s-viewing-flat
-title: 看房|Viewing a flat
+title: 看房|Viewing an apartment
 place: apartment        cat: living
 level: 3
 npc: 中介
-background: You and a friend want to share a flat near campus. An agent is showing you a two-bedroom place on the fourth floor. He'd like an answer today.
+background: You and a friend want to share an apartment near campus. An agent is showing you a two-bedroom place on the fourth floor. He'd like an answer today.
 goal: Find out the real monthly cost, test the essentials, and don't pay anything before seeing a contract.
 words: 房租|rent, 押金|deposit, 水电费|water and electricity bills, 合同|contract, 房东|landlord
 hint: The words to listen for are 押一付三: one month's deposit plus three months' rent up front.
-@start 中介: 你好，就是这套，两个房间，四楼，没有电梯。进来看看吧。|Hi, this is the one. Two bedrooms, fourth floor, no lift. Come in and have a look.
+@start 中介: 你好，就是这套，两个房间，四楼，没有电梯。进来看看吧。|Hi, this is the one. Two bedrooms, fourth floor, no elevator. Come in and take a look.
 > 好的，谢谢。这里离地铁站远吗？|Thanks. Is it far from the metro?|2|metro|Location first. 离…远吗 is the pattern for any distance question.
 > 房租一个月多少钱？|How much is the rent per month?|2|rent|Direct and normal. Nobody minds talking about money here.
 > 这个房子太旧了！|This place is so old!|1|metro|It may be true, but opening with a complaint puts him on the defensive. Save it for talking about the rent.
@@ -144,19 +144,19 @@ hint: The words to listen for are 押一付三: one month's deposit plus three m
 @deposit 中介: 别着急，我先说清楚：先付三个月房租，再加一个月押金，一共两万八。|No rush, let me explain. You pay three months' rent first, plus a month's deposit: twenty-eight thousand in all.
 > 明白了。水电费另外付，对吗？|I see. And bills are extra, right?|2|bills|Good. You're building up the full cost.
 > 两万八？我以为只付七千！|Twenty-eight thousand? I thought it was only seven!|1|bills|An honest reaction, and a common shock. Three months up front is normal here, though some landlords accept monthly payment.
-@bills 中介: 对，水电费和网费自己付，一个月大概三百块。还想问什么？|Right. You pay for water, electricity and internet yourself, about three hundred a month. Anything else?
+@bills 中介: 水电费和网费都是自己付，一个月大概三四百块。还想问什么？|You pay for water, electricity and internet yourself, roughly three or four hundred a month. Anything else?
 > 晚上吵不吵？|Is it noisy at night?|2|test|Good question. Come back one evening and listen for yourself, too.
 > 没有了，你说得很清楚。|No, you've explained it all clearly.|1|test|Polite, but you haven't tested a single tap.
 > 我想试一下空调和热水，可以吗？|Could I try the air conditioning and the hot water?|2|test|Exactly what an experienced tenant does. Test it before you talk about money.
-@test 中介: 你随便看，都没问题。不过这套房子很多人想要，今天决定最好。|Look around as much as you like, it's all fine. A lot of people want this place, though. It'd be best to decide today.
+@test 中介: 你随便看，都没问题。不过想租这套房子的人很多，最好今天就决定。|Look around as much as you like, it's all fine. A lot of people want this place, though. It'd be best to decide today.
 > 如果我们租一年，房租能便宜一点儿吗？|If we take it for a year, could the rent come down a bit?|2|deal|Excellent. You offer something (a full year) in return for a lower price.
-> 我得跟室友商量一下，明天给你回复。|I need to talk it over with my flatmate. I'll get back to you tomorrow.|2|end-think|"Many people want it" is a sales line everywhere. A clear time for your answer keeps you credible.
-> 那我现在就给你押金！|Then I'll pay you the deposit right now!|0|end-rush|Never hand over money before you've seen the contract and checked who owns the flat.
+> 我得跟室友商量一下，明天给你回复。|I need to talk it over with my roommate. I'll get back to you tomorrow.|2|end-think|"Many people want it" is a sales line everywhere. A clear time for your answer keeps you credible.
+> 那我现在就给你押金！|Then I'll pay you the deposit right now!|0|end-rush|Never hand over money before you've seen the contract and checked who owns the apartment.
 @deal 中介: 租一年的话，我去跟房东说说，六千八应该行。|For a year, I'll have a word with the landlord. Six thousand eight should be OK.
 > 太好了。合同可以先发给我看看吗？|Great. Could you send me the contract to look at first?|2|end-good|The best possible finish: a better price, and nothing paid until you've read the contract.
 > 五千，行就行，不行就算了。|Five thousand, take it or leave it.|0|end-stuck|A drop of two thousand with an ultimatum ends the talk. Small steps with reasons work better.
-@end-good! 中介: 没问题，我今天晚上发给你。|No problem. I'll send it to you tonight.|You know the full cost, tested the basics, got two hundred off and will read the contract before paying.
-@end-think! 中介: 行，那我等你消息，明天早点儿告诉我啊。|All right, I'll wait to hear from you. Let me know early tomorrow.|You resisted the pressure. If someone else takes it tonight, there will be other flats.
+@end-good! 中介: 没问题，我今天晚上发给你。|No problem. I'll send it to you tonight.|You got two hundred off, and you'll read the contract before paying anything.
+@end-think! 中介: 行，那我等你消息，明天早点儿告诉我啊。|All right, I'll wait to hear from you. Let me know early tomorrow.|You resisted the pressure. If someone else takes it tonight, there will be other apartments.
 @end-rush! 中介: 好啊好啊！你转给我就行。|Great, great! Just transfer it to me.|Risky. Before any transfer you should see the contract, the landlord's ID and proof of ownership.
 @end-stuck! 中介: 五千？那我真的帮不了你了。|Five thousand? Then I really can't help you.|The conversation is over. The other approach was to offer a longer lease and ask for a modest cut.
 
@@ -165,43 +165,43 @@ title: 热水器坏了|The water heater's broken
 place: apartment        cat: living
 level: 3
 npc: 房东
-background: You've had no hot water since last night. You phone your landlord, a busy man in his fifties who lives on the other side of the city.
+background: You've had no hot water since last night. You call your landlord, a busy man in his fifties who lives on the other side of the city.
 goal: Agree when it will be repaired and who pays.
 words: 热水器|water heater, 房东|landlord, 师傅|repairman, 修理费|repair cost, 收据|receipt
 hint: Say who you are, what's wrong and since when. Then pin down a time.
 @start 房东: 喂，你好，哪位？|Hello, who's calling?
 > 您好，我是三零二的，您现在方便说话吗？|Hello, it's 302. Is now a good time?|2|free|Very considerate. 方便说话吗 is what adults say at the start of a call.
 > 喂，热水器坏了，你快来修！|Hey, the water heater's broken. Come and fix it, quick!|0|who|No name, no room, and an order. He doesn't even know who you are.
-> 您好，我是住三零二的学生。家里的热水器坏了。|Hello, I'm the student in 302. The water heater's broken.|2|what|He may own several flats, so the room number comes first. Well done.
-@who 房东: 等等，你是谁啊？住哪儿？|Hang on, who is this? Where do you live?
+> 您好，我是住三零二的学生。家里的热水器坏了。|Hello, I'm the student in 302. The water heater's broken.|2|what|He may own several apartments, so the room number comes first. Well done.
+@who 房东: 等等，你是谁啊？住哪儿？|Hold on, who is this? Where do you live?
 > 三零二！你不认识我吗？|302! Don't you know me?|1|what|He's got the room number now, but 你不认识我吗 sounds offended. Leave it out.
 > 对不起，我太着急了。我是三零二的学生。|Sorry, I was in a panic. I'm the student in 302.|2|what|A quick apology and the missing facts. You're back on track.
 @free 房东: 方便，你说吧。|Sure, go ahead.
-> 有一个坏消息。|I've got some bad news.|1|what|You'll give him a fright! Just say what's broken.
+> 我有一个坏消息……家里的热水器坏了。|I've got some bad news… the water heater's broken.|1|what|坏消息 will give him a fright: he may think there's been a fire. Go straight to what's broken.
 > 家里的热水器坏了，没办法洗澡。|The water heater's broken, so we can't take a shower.|2|what|The problem and its effect. That explains why it's urgent without any shouting.
 @what 房东: 热水器坏了？什么时候开始的？|The water heater? When did it start?
 > 不是我弄坏的！|I didn't break it!|1|try|He asked when, not who. Getting defensive makes people suspicious.
-> 昨天晚上开始没有热水，灯也不亮。|There's been no hot water since last night, and the light doesn't come on.|2|try|Time plus symptom: the repairman will ask the same thing.
+> 从昨天晚上开始就没有热水，机器上的灯也不亮。|There's been no hot water since last night, and the light on the heater doesn't come on.|2|try|Time plus symptom: the repairman will ask the same thing.
 @try 房东: 你关掉，等五分钟再打开，看看行不行。|Turn it off, wait five minutes and turn it back on. See if that works.
 > 没用的，你直接来吧。|That's no use. Just come over.|0|when|没用的 dismisses his idea. Even if you're right, say you've tried it.
-> 我试过了，还是不行。要不我给您发个视频？|I've tried that and it still doesn't work. Shall I send you a video?|2|when|试过了，还是不行 is perfect. The video saves everyone an hour.
+> 我试过了，还是不行。要不我给您发个视频？|I've tried that and it still doesn't work. Should I send you a video?|2|when|试过了，还是不行 is perfect. The video saves everyone an hour.
 > 好的，您等一下……还是没有热水。|OK, hold on… Still no hot water.|2|when|Cooperative. Trying the simple fix together builds goodwill.
 @when 房东: 那我找个师傅去看看。后天下午行不行？|Then I'll send a repairman. How's the day after tomorrow, in the afternoon?
 > 后天有点儿晚，明天可以吗？我昨天就没洗澡。|That's a bit late. Could it be tomorrow? I already missed my shower yesterday.|2|tomorrow|有点儿晚 softens the pushback, and the reason is hard to argue with.
 > 后天下午我有课，晚上六点以后行吗？|I've got class then. Would after six in the evening be OK?|2|evening|You turned down the time and offered another in the same breath. Good negotiating.
 > 不行！我今天就要洗澡！|No! I want a shower today!|0|tomorrow|You're entitled to a quick repair, but a demand gives him nothing to work with.
-@tomorrow 房东: 今天师傅肯定没时间了。明天上午十点吧，家里有人吗？|He definitely hasn't got time today. Tomorrow at ten in the morning, then. Will someone be in?
+@tomorrow 房东: 师傅最快也得明天上午十点，家里有人吗？|The soonest he can come is ten tomorrow morning. Will someone be home?
 > 有人，我在家等他。|Yes, I'll be here.|2|pay|Settled. Ask for the repairman's number if you want to be extra sure.
-> 我有课，不过我室友在家。|I've got class, but my flatmate will be in.|2|pay|Good. 不过 introduces the solution right after the problem.
-@evening 房东: 行，那就后天晚上六点半，我跟师傅说。|OK, half past six on that evening, then. I'll tell him.
-> 六点半……好吧。|Half six… oh, all right.|1|pay|好吧 can sound reluctant. If you're happy with the plan, 好的 is better.
+> 我有课，不过我室友在家。|I've got class, but my roommate will be in.|2|pay|Good. 不过 introduces the solution right after the problem.
+@evening 房东: 行，那就后天晚上六点半，我跟师傅说。|OK, six thirty that evening, then. I'll tell him.
+> 六点半……好吧。|Six thirty… oh, all right.|1|pay|好吧 can sound reluctant. If you're happy with the plan, 好的 is better.
 > 好的，我在家等他。|OK, I'll be at home waiting.|2|pay|Clear confirmation.
 @pay 房东: 对了，修理费你先付一下。|Oh, and could you pay the repairman first?
 > 修理费不是应该房东付吗？|Isn't the landlord supposed to pay for repairs?|1|landlord|You're probably right, but 不是应该…吗 has an edge. Try 修理费是您付，对吗？
 > 好的，没问题。|OK, no problem.|1|end-vague|Easy-going, but nobody has said you'll get the money back.
 > 好的。我把收据发给您，您再转给我，行吗？|OK. I'll send you the receipt and you transfer it back to me. All right?|2|end-good|You agreed and settled the refund in one sentence. 把…发给您 is textbook-perfect.
-@landlord 房东: 是我付，是我付。你先帮我给，收据发给我，我马上转给你。|I'm paying, I'm paying. You just give it to him for me and send me the receipt. I'll transfer it straight away.
-> 那你别忘了啊。|Don't you forget, then.|1|end-good|A bit cheeky with an older landlord. 那麻烦您了 does the same job politely.
+@landlord 房东: 是我付，是我付。你先帮我给，收据发给我，我马上转给你。|I'm paying, I'm paying. You just give it to him for me and send me the receipt. I'll transfer it right away.
+> 那你别忘了啊。|Don't you forget, then.|1|end-good|A bit too familiar with an older landlord. 那麻烦您了 does the same job politely.
 > 明白了，谢谢您！|Got it, thank you!|2|end-good|All cleared up, and nobody's upset.
 @end-good! 房东: 行，就这样。有事再给我打电话。|OK, that's settled. Call me if anything else comes up.|You have a repair time and a clear agreement about who pays. Keep the receipt.
 @end-vague! 房东: 好，那就这样，再见。|Good. That's that, then. Bye.|You have a repair time, but nothing was said about the money. Send a message now: 修理费的收据我发给您，麻烦您转给我.
@@ -213,7 +213,7 @@ level: 3
 npc: 护士
 background: You've had stomach pains since last night. You walk into a big public hospital, where a nurse at the information desk helps people register.
 goal: Explain your symptoms and get registered with the right department.
-words: 挂号|to register to see a doctor, 内科|internal medicine, 急诊|emergency department, 拉肚子|to have diarrhoea, 保险|insurance
+words: 挂号|to register to see a doctor, 内科|internal medicine, 急诊|emergency department, 拉肚子|to have diarrhea, 保险|insurance
 hint: You register (挂号) before you see anyone. Say where it hurts and since when.
 @start 护士: 你好，第一次来我们医院吗？|Hello, is this your first time at our hospital?
 > 对，我不知道应该怎么办。|Yes, and I don't know what to do.|2|where|Honest and perfectly fine. Helping first-timers is her job.
@@ -222,15 +222,15 @@ hint: You register (挂号) before you see anyone. Say where it hurts and since 
 @where 护士: 先告诉我，你哪里不舒服？|First tell me, what's wrong?
 > 我肚子疼，从昨天晚上开始的。|My stomach hurts. It started last night.|2|pain|Place plus time. That's the first line of every medical conversation.
 > 我的肚子坏了。|Say "my stomach is bad/broken".|1|bad|You're close: 吃坏肚子了 means you ate something bad. For pain, say 我肚子疼.
-@bad 护士: 是肚子疼，还是拉肚子？|Is it pain, or have you got diarrhoea?
-> 肚子疼，没拉肚子。|It hurts. No diarrhoea.|2|pain|Exactly the kind of answer she needs.
-> 肚子疼，也有点儿拉肚子。|It hurts, and I've got a bit of diarrhoea too.|2|pain|Nobody blushes in a hospital. Being clear is what matters.
+@bad 护士: 是肚子疼，还是拉肚子？|Is it pain, or do you have diarrhea?
+> 肚子疼，没拉肚子。|It hurts. No diarrhea.|2|pain|Exactly the kind of answer she needs.
+> 肚子疼，也有点儿拉肚子。|It hurts, and I've got a bit of diarrhea too.|2|pain|Nobody blushes in a hospital. Being clear is what matters.
 @pain 护士: 疼得厉害吗？发不发烧？|Is it bad? Any fever?
 > 疼得站不起来，还发烧。|It hurts so much I can't stand up, and I've got a fever.|2|urgent|疼得 + result is the clearest way to say how bad pain is. This will get you help fast.
 > 不太厉害，也没发烧。|Not too bad, and no fever.|2|register|Both questions answered.
 > 没事，不疼。|It's nothing, it doesn't hurt.|0|register|Don't be brave at a hospital. Playing it down could send you to the wrong place.
 @urgent 护士: 那不用等了，直接去急诊，我带你去。|Then you shouldn't wait. Go straight to the emergency department. I'll take you.
-> 不用了，我想等普通医生。|No, I'd rather wait for an ordinary doctor.|0|end-urgent|With severe pain and a fever, listen to her. 急诊 is for exactly this.
+> 不用了，我排队挂号就行。|No thanks, I'll just wait in line to register.|0|end-urgent|With severe pain and a fever, listen to her. 急诊 is for exactly this.
 > 好的，谢谢您！|OK, thank you!|2|end-urgent|Go with her. Registration can be done there.
 @register 护士: 那挂内科吧。普通号还是专家号？|Internal medicine, then. A regular appointment or a specialist?
 > 普通号就行。|Regular is fine.|2|card|就行 means "that's good enough". A regular doctor is right for something simple.
@@ -242,10 +242,10 @@ hint: You register (挂号) before you see anyone. Say where it hurts and since 
 > 给您。我有学校的保险，这是保险卡。|Here you are. I've got insurance through the university. This is the card.|2|queue|Well prepared. Keep every receipt too, because you'll need them to claim.
 > 护照在宿舍，用照片可以吗？|My passport's in the dorm. Is a photo OK?|1|queue|She may let it go today, but always bring your passport to a hospital.
 @queue 护士: 好了，去二楼内科，前面还有十二个人。|Done. Go to internal medicine on the second floor. There are twelve people ahead of you.
-> 十二个人！能不能让我先看？|Twelve people! Can't I go first?|0|end-wait|Everyone in that queue feels ill. If it gets much worse, tell a nurse. Otherwise, wait your turn.
-> 好的。看完以后在哪儿拿药？|OK. Where do I get my medicine afterwards?|2|end-good|Thinking a step ahead. In Chinese hospitals you pay first, then collect it at the hospital pharmacy.
-@end-good! 护士: 先付钱，再去一楼药房拿药。别着急，慢慢走。|Pay first, then collect it from the pharmacy on the ground floor. No rush, take it slowly.|You're registered with the right department and you know every step that follows.
-@end-wait! 护士: 大家都在等，你先坐一会儿吧。|Everybody's waiting. Have a seat for a while.|You're registered, but you asked to jump the queue. Bring a book next time. Mornings are the busiest.
+> 十二个人！能不能让我先看？|Twelve people! Can't I go first?|0|end-wait|Everyone in that line feels sick. If it gets much worse, tell a nurse. Otherwise, wait your turn.
+> 好的。看完以后在哪儿拿药？|OK. Where do I get my medicine afterwards?|2|end-good|Thinking a step ahead. In Chinese hospitals you pay first, then pick it up at the hospital pharmacy.
+@end-good! 护士: 先付钱，再去一楼药房拿药。别着急，慢慢走。|Pay first, then pick it up from the pharmacy on the first floor. No rush, take it slowly.|You're registered with the right department and you know every step that follows.
+@end-wait! 护士: 大家都在等，你先坐一会儿吧。|Everybody's waiting. Have a seat for a while.|You're registered, but you asked to cut in line. Bring a book next time. Mornings are the busiest.
 @end-urgent! 护士: 慢点儿走，马上就到，别害怕。|Walk slowly, we're almost there. Don't be scared.|You're being looked after at once. Describing severe pain clearly was the right thing to do.
 
 # s-train-help
@@ -263,13 +263,13 @@ hint: The word you need is 改签. You can do it on your phone or at a counter.
 > 啊？那我可以坐下一趟吗？|Oh no. Can I take the next one?|2|change|You went straight to a solution. 趟 is the measure word for trips and trains.
 @gone 工作人员: 车已经走了两分钟了。您可以改签。|It left two minutes ago. You can change your ticket.
 > 改签是什么意思？|What does 改签 mean?|2|change|Always ask about the one word that matters.
-> 好的，改签怎么办？|OK, how do I change it?|2|phone|You've picked up her word, 改签, and used it straight away.
+> 好的，改签怎么办？|OK, how do I change it?|2|phone|You've picked up her word, 改签, and used it right away.
 @change 工作人员: 您可以改签，就是换成今天别的车。用手机，或者去二楼窗口。|You can change your ticket to another train today. Use your phone, or go to the counter on the second floor.
 > 用手机怎么改？您能教我一下吗？|How do I do it on my phone? Could you show me?|2|phone|教我一下 is a warm way to ask. Station staff will often tap through it with you.
 > 请问，改签要加钱吗？|Does it cost extra to change?|2|fee|Good to check first.
-@fee 工作人员: 一样的座位不用加钱。您打开手机，我告诉您怎么改。|Not for the same kind of seat. Open your phone and I'll show you how.
+@fee 工作人员: 一样的座位一般不用加钱。您打开手机，我告诉您怎么改。|Usually not for the same kind of seat. Open your phone and I'll show you how.
 > 太好了，谢谢您。|That's great, thank you.|2|phone|Simple and warm.
-> 好，快一点儿。|OK, hurry.|0|phone|She's doing you a favour. 麻烦您了 would suit the moment much better.
+> 好，快一点儿。|OK, hurry.|0|phone|She's doing you a favor. 麻烦您了 would suit the moment much better.
 @phone 工作人员: 点“改签”，选时间。下一趟是三点零五，没有座位了，三点四十的有座位。|Tap 改签 and choose a time. The next one's at 3:05, but there are no seats left. The 3:40 has seats.
 > 那我坐三点四十的吧。|I'll take the 3:40, then.|2|gate|Sensible if you're not in a hurry.
 > 三点零五的没有座位，也能坐吗？|The 3:05 has no seats, but could I still travel on it?|2|stand|Good question. You noticed that "no seats" might not mean "no tickets".
@@ -291,7 +291,7 @@ title: 银行卡被锁了|Your bank card is locked
 place: bank        cat: living
 level: 4
 npc: 柜员
-background: You typed the wrong PIN three times at a cash machine and your card stopped working. You take a number and wait for the counter.
+background: You typed the wrong PIN three times at an ATM and your card stopped working. You take a number and wait for the counter.
 goal: Get the card unlocked with a new PIN.
 words: 密码|PIN; password, 锁|to lock, 重置|to reset, 原件|original document, 转账|to transfer money, 陌生人|stranger
 hint: Banks use formal words: 办理业务 means "to do your banking", 出示 means "to show".
@@ -308,19 +308,19 @@ hint: Banks use formal words: 办理业务 means "to do your banking", 出示 me
 > 对，我输错了三次。|Yes, I got it wrong three times.|2|docs|输错 + number of times. Clear and honest.
 @docs 柜员: 没关系，可以重置密码。请出示护照和银行卡。|That's all right, we can reset it. Your passport and bank card, please.
 > 好的，都在这儿。|Of course, here they are.|2|oldpass|Well prepared. Banks always want both.
-> 我只有护照的照片，行吗？|I've only got a photo of my passport. Will that do?|1|photo|Worth a try, but banks need the original by law.
+> 我只有护照的照片，行吗？|I've only got a photo of my passport. Will that do?|1|photo|Worth a try, but banks have to see the original.
 @photo 柜员: 抱歉，必须要护照原件。|I'm sorry, it has to be the original passport.
 > 明白了，那我明天再来。需要提前预约吗？|I see. I'll come back tomorrow, then. Do I need an appointment?|2|end-tomorrow|Gracious, and the question about booking is a smart one.
 > 上次的人说照片可以！|The person last time said a photo was fine!|0|end-tomorrow|Even if it's true, she can't break the rule. It just makes the refusal uncomfortable.
 @oldpass 柜员: 系统里的护照号码跟这本不一样，您是不是换过护照？|The passport number in our system is different from this one. Have you changed your passport?
 > 是的，上个月刚换的，旧的我也带来了。|Yes, I got a new one last month. I've brought the old one too.|2|form|Perfect. Always keep your old passport, because banks and phone companies may ask for it.
-> 对，换过。旧护照我没带，怎么办？|Yes, I have. I haven't got the old one with me. What should I do?|2|form|You answered and asked for a way forward. She can often check other documents.
+> 对，换过。旧护照我没带，怎么办？|Yes, I have. I don't have the old one with me. What should I do?|2|form|You answered and asked for a way forward. She can often check other documents.
 > 你们的系统错了吧？|Your system must be wrong.|0|form|She's offered the most likely explanation. Think before you blame the system.
 @form 柜员: 那我先帮您更新信息。请填一下这张表，写现在的地址和电话。|Then I'll update your details first. Please fill in this form with your current address and phone number.
 > 太麻烦了，你帮我写吧。|What a hassle. You write it for me.|0|scam|She isn't allowed to fill in forms for customers, and 太麻烦了 sounds rude.
 > 我写字很慢，能不能看着手机写？|I write slowly. Can I copy it from my phone?|2|scam|Good strategy. Keep your address in characters in your notes.
 > 好的。地址用拼音写可以吗？|OK. Can I write the address in pinyin?|2|scam|A practical question, politely asked.
-@scam 柜员: 可以。还有一个问题：最近有没有陌生人让您转账？|That's fine. One more question: has any stranger asked you to transfer money recently?
+@scam 柜员: 没关系，您慢慢写。还有一个问题：最近有没有陌生人让您转账？|That's all right, take your time. One more question: has any stranger asked you to transfer money recently?
 > 有啊，我每天都给别人转账。|Oh yes, I transfer money to people every day.|0|fraud|You probably mean splitting lunch bills, but you've just described a fraud case.
 > 没有，我只用这张卡交房租、买东西。|No, I only use this card for rent and shopping.|2|newpin|Exactly what she needs to hear. Banks ask everyone this to prevent fraud.
 @fraud 柜员: 每天？都是什么人？|Every day? Who are they?

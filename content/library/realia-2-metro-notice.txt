@@ -8,33 +8,33 @@ A notice taped to the ticket gate at your metro station. You see 停 and two dat
 换乘|huànchéng|v|to change (lines)|去机场要在这一站换乘二号线。|To get to the airport, change to Line 2 at this station.|换乘地铁, 换乘站
 免费|miǎnfèi|adj|free of charge|车站外面有免费的公交车。|There's a free bus outside the station.|免费公交, 免费上网
 末班车|mòbānchē|n|last train or bus|快跑，末班车要走了！|Run, the last train's leaving!|坐末班车, 末班车时间
-给您带来不便|gěi nín dàilái bùbiàn|phr|for any inconvenience (set phrase)|给您带来不便，请原谅。|We apologise for any inconvenience.
+给您带来不便|gěi nín dàilái bùbiàn|phr|for any inconvenience (set phrase)|给您带来不便，敬请谅解。|We apologize for any inconvenience.
 ## reading
 title: 地铁通知|Metro notice|public notice
 各位乘客：|To all passengers:
-这个周末地铁要做检查，十号线有几站不开。|Checks will be carried out this weekend, and some stations on Line 10 will be closed.
-时间：星期六早上五点半到星期日晚上十一点。|Time: 5.30 a.m. on Saturday to 11 p.m. on Sunday.
-不开的车站：四平路站、同济大学站、国权路站。|Closed stations: Siping Road, Tongji University and Guoquan Road.
-别的车站还是和平时一样，但是车比较少，大概十分钟一次。|All other stations are open as usual, but there'll be fewer trains, about one every ten minutes.
-这两天，这三个车站的外面有免费公交车，五分钟一次。|On both days there'll be free buses outside these three stations, one every five minutes.
-公交车在二号口外边上车，早上六点开始，晚上十一点停。|Board the bus outside Exit 2. Buses start at 6 a.m. and stop at 11 p.m.
-您也可以走路去八号线的车站换乘，大概要走十五分钟。|You can also walk to the nearest Line 8 station and change there. The walk takes about fifteen minutes.
-星期一早上，十号线就和以前一样了。|On Monday morning Line 10 will be back to normal.
+因为设备检修，这个周末地铁十号线有三个车站停运。|Because of equipment maintenance, three stations on Line 10 will be closed this weekend.
+时间：星期六早上五点半到星期日晚上十一点。|Time: 5:30 a.m. on Saturday to 11 p.m. on Sunday.
+停运车站：四平路站、同济大学站、国权路站（只停十号线）。|Closed stations: Siping Road, Tongji University and Guoquan Road (Line 10 only).
+别的车站和平时一样，但是车比较少，大概十分钟一班。|All other stations are open as usual, but there will be fewer trains, about one every ten minutes.
+这两天，这三个车站的外面有免费公交车，五分钟一班。|On both days there'll be free buses outside these three stations, one every five minutes.
+请在二号口外边上车。第一班早上六点，末班车晚上十一点。|Board outside Exit 2. The first bus is at 6 a.m. and the last at 11 p.m.
+四平路站的八号线和平时一样。您也可以从同济大学站走路过去，大概要走十五分钟。|Line 8 at Siping Road is running as usual. You can also walk there from Tongji University station in about fifteen minutes.
+星期一早上，十号线就和平时一样了。|On Monday morning Line 10 will be back to normal.
 星期六和星期日路上人多，请您早一点儿出门。|It'll be busy on Saturday and Sunday, so please leave home a little earlier.
-给您带来不便，请原谅！|We apologise for any inconvenience!
+给您带来不便，敬请谅解！|We apologize for any inconvenience!
 ## readcheck
 ? 星期六上午，在同济大学站能坐地铁吗？|Can you catch the metro at Tongji University station on Saturday morning?
-- 能，十分钟一次|Yes, one every ten minutes
+- 能，十分钟一班|Yes, one every ten minutes
 + 不能，要坐公交车|No, you need to take the bus
 - 能，但是要在二号口上车|Yes, but you board at Exit 2
-= 同济大学站 is on the list of 不开的车站. The free buses run outside.
-? 免费公交车多长时间一次？|How often does the free bus run?
+= 同济大学站 is on the list of 停运车站. The free buses run outside.
+? 免费公交车多长时间一班？|How often does the free bus run?
 + 五分钟|Every five minutes
 - 十分钟|Every ten minutes
 - 十五分钟|Every fifteen minutes
-= 五分钟一次. Ten minutes is for the trains, fifteen for the walk.
+= 五分钟一班. Ten minutes is for the trains, fifteen for the walk.
 ? 什么时候地铁和平时一样？|When will the metro be back to normal?
 - 星期日早上|Sunday morning
 - 星期六晚上|Saturday night
 + 星期一早上|Monday morning
-= 星期一早上，十号线就和以前一样了.
+= 星期一早上，十号线就和平时一样了.

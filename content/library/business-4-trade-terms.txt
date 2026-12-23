@@ -18,7 +18,7 @@ A buyer in Chicago wants a quotation for 新月家居's thermos. 周经理 asks 
 有效期|yǒuxiàoqī|n|period of validity|这份报价的有效期只有三十天。|This quotation is only valid for thirty days.|有效期三十天, 过了有效期
 ## story
 周经理: 林安，芝加哥的客户要两千个保温杯，你先写一份报价给我看。|Alex, the client in Chicago wants two thousand thermoses. Draft a quotation and show it to me first.
-林安: 好的。单价写多少？工厂给我们的是一个二十块。|OK. What unit price shall I put? The factory's charging us twenty yuan each.
+林安: 好的。单价写多少？工厂给我们的是一个二十块。|OK. What unit price should I put? The factory's charging us twenty yuan each.
 周经理: 那是出厂价。你告诉客户二十块，运费谁出？|That's the ex-works price. If you tell the client twenty, who pays for the freight?
 林安: 啊……我没想到运费。那我应该报什么价？|Ah… I hadn't thought of freight. So which price should I quote?
 刘杰: 一般报离岸价，就是货在上海上了船，后面的运费客户自己付。|Usually FOB. That means the goods are loaded on the ship in Shanghai, and the client pays the freight from there.
@@ -26,14 +26,14 @@ A buyer in Chicago wants a quotation for 新月家居's thermos. 周经理 asks 
 周经理: 所以他是第一次从中国进口。第一次的客户，最怕看不懂报价。|So this is his first time importing from China. What worries first-time clients most is a quotation they can't understand.
 林安: 那我把离岸价和到岸价都写上，再说明每个价格包括什么，行吗？|Then I'll put both the FOB and the CIF price and explain what each includes. Would that work?
 周经理: 这个想法不错。付款方式呢？|That's a good idea. What about payment terms?
-林安: 百分之三十定金，发货前付尾款，用电汇。|Thirty per cent deposit, the balance before shipping, by bank wire.
+林安: 百分之三十定金，发货前付尾款，用电汇。|Thirty percent deposit, the balance before shipping, by bank wire.
 刘杰: 别忘了写有效期。上次我忘了，客户过了半年拿着旧报价来找我！|Don't forget the validity period. I forgot once, and a client came back to me six months later with the old quotation!
 周经理: 对，那次公司差点儿亏钱。林安，数字写完以后，自己算两遍。|Yes, the company nearly lost money that time. Alex, when you've finished the figures, check them twice.
 林安: 明白。算两遍，再请杰哥算一遍。|Got it. I'll check twice, then ask Liu Jie to check once more.
 ## reading
 title: 新月家居报价单|Quotation from Xinyue Home|quotation
 新月家居有限公司报价单，编号：XY-0418|Xinyue Home Co., Ltd. Quotation no. XY-0418
-产品：500毫升保温杯，颜色：白色、绿色。|Product: 500 ml thermos. Colours: white, green.
+产品：500毫升保温杯，颜色：白色、绿色。|Product: 500 ml thermos. Colors: white, green.
 数量：2,000个。起订量：1,000个。|Quantity: 2,000. Minimum order: 1,000.
 上海离岸价：每个4.20美元，共8,400美元。|FOB Shanghai: US$4.20 each, US$8,400 in total.
 离岸价包括把货物送到上海港并装上船的费用，不包括海运费和保险。|The FOB price includes delivering the goods to the port of Shanghai and loading them. It doesn't include sea freight or insurance.
@@ -66,4 +66,4 @@ title: 新月家居报价单|Quotation from Xinyue Home|quotation
 ## write
 Email the client. Say the quotation is attached, explain the difference between the two prices in one sentence, and mention how long it's valid.|您好！报价单请看附件。离岸价不包括海运费和保险，到岸价都包括了。这份报价三十天内有效，有问题请随时告诉我。谢谢！
 ## culture
-One price, three meanings|Before you compare two quotes, check which term each one uses. FOB Shanghai, CIF Chicago and ex-works can differ by a fifth or more for the same cup. People in Chinese export offices mix English abbreviations into Chinese speech all day: 报个FOB, 走T/T, MOQ多少. Copying them is fine. What matters is naming the place after the term, because "FOB" alone doesn't say which port. The rules behind these terms are published as Incoterms, and a contract should say which edition it uses. For a real deal, get someone qualified to read the contract.
+One price, three meanings|Before you compare two quotes, check which term each one uses. FOB Shanghai, CIF Chicago and ex-works can differ by a fifth or more for the same cup. People in Chinese export offices mix English abbreviations into Chinese speech all day: 报个FOB, 走T/T, MOQ多少. Copying them is fine. What matters is naming the place after the term, because "FOB" alone doesn't say which port. The rules behind these terms are published as Incoterms (the 2020 edition is current as of 2026), and a contract should say which edition it uses. Strictly, FOB and CIF are for sea and inland-waterway ports. Exporters often write "CIF Chicago" loosely when the goods finish the trip by rail, so ask where the seller's costs end. For a real deal, get someone qualified to read the contract.

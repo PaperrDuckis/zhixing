@@ -17,9 +17,9 @@ title: 小雨饭店|Xiaoyu's Restaurant|menu board
 今日特价！|Today's specials!
 一、鱼，二十八块钱一条，今天二十块！|1. Fish: usually 28 yuan each, today 20!
 二、饺子，三十个，今天二十二块，送一杯热茶。|2. Dumplings, thirty of them: 22 yuan today, with a free cup of hot tea.
-三、妈妈做的菜：今天是什么？来问我！|3. Mum's dish: what is it today? Come and ask me!
+三、妈妈做的菜：今天是什么？来问我！|3. Mom's dish: what is it today? Come and ask me!
 包子卖完了，明天早上再来。|Steamed buns are sold out. Come back tomorrow morning.
-学生有学生证，少两块钱。|Students with a student card: 2 yuan off.
+学生便宜两块钱，请给我们看学生证。|Students get 2 yuan off. Please show us your student ID.
 ## readcheck
 ? 今天的鱼多少钱？|How much is the fish today?
 - 二十八块|28 yuan

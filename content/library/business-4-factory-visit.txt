@@ -30,10 +30,10 @@ Alex and 周经理 take the early train to Ningbo to see the thermos factory. �
 吴厂长: 您放心，每个杯子都要装满热水，倒着放半个小时。|Don't worry. Every cup's filled with hot water and left upside down for half an hour.
 周经理: 那我们现在抽查二十个，可以吗？|Then may we spot-check twenty of them now?
 吴厂长: 当然可以！小李，拿二十个过来。二位，那茶……还喝吗？|Of course! Xiao Li, bring twenty over. And that tea… would you still like some?
-周经理: 喝。正好等半个小时。|We would. We've got half an hour to wait, after all.
+周经理: 喝。正好等半个小时。|We would. We have half an hour to wait anyway.
 ## reading
 title: 工厂参观记录|Notes from a factory visit|meeting note
-日期：9月12日。地点：宁波。参加人：周经理、林安、吴厂长。|Date: 12 September. Place: Ningbo. Present: Manager Zhou, Alex, Mr Wu.
+日期：9月12日。地点：宁波。参加人：周经理、林安、吴厂长。|Date: September 12. Place: Ningbo. Attendees: Manager Zhou, Alex, Mr. Wu.
 一、基本情况。工厂有工人一百二十名，生产线三条，其中一条是今年新买的。|1. Basics. The factory has a hundred and twenty workers and three production lines, one of them bought this year.
 现在每天的产量大约是八千个，新生产线占五千个。|Current output's about eight thousand a day, of which the new line makes five thousand.
 二、质量。当天新生产线有六十三个次品，都是盖子的问题。|2. Quality. The new line had sixty-three rejects that day, all because of the lids.
@@ -67,4 +67,4 @@ title: 工厂参观记录|Notes from a factory visit|meeting note
 ## write
 Send 吴厂长 a polite WeChat message after the visit: thank him, mention the lid problem and ask for a date.|吴厂长，您好！谢谢您今天的热情招待，新生产线让我们印象很深。盖子的问题，请您帮忙尽快解决。您看二十二号以前能不能给我们一份说明？辛苦您了！
 ## culture
-Tea first, or the workshop?|A factory visit usually comes with tea, fruit and often lunch. Hosts want to look after you, and in many places the meal is where trust gets built. You can still set your own order: saying 先看车间吧 and accepting the tea afterwards is friendly and businesslike. Ask before you take photos, because other clients' products may be on the line. If you find a problem, raise it calmly and preferably not in front of the workers. The manager will find it far easier to agree with you in his office than on the factory floor.
+Tea first, or the workshop?|A factory visit usually comes with tea, fruit and often lunch. Hosts want to look after you, and in many places the meal is where trust gets built. You can still set your own order: saying 先看车间吧 and accepting the tea afterward is friendly and businesslike. Ask before you take photos, because other clients' products may be on the line. If you find a problem, raise it calmly and preferably not in front of the workers. The manager will find it far easier to agree with you in his office than on the factory floor.

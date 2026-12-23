@@ -12,32 +12,35 @@ An email from the international students' office. It's long, it's polite, and so
 ## reading
 title: 关于办理居留许可的通知|About your residence permit|university notice
 各位留学生：|To all international students:
-新学期开始了，欢迎大家回到学校！|A new term has started. Welcome back, everyone!
-如果您的居留许可在今年12月31日以前到期，请在10月20日以前办理新的。|If your residence permit expires before 31 December this year, please apply for a new one by 20 October.
-请注意，办理需要大约十个工作日，这段时间您的护照不在您手里，不能坐飞机去别的国家。|Please note that it takes about ten working days. During that time you won't have your passport and can't fly abroad.
+新学期开始了，欢迎大家回到学校！|A new semester has started. Welcome back, everyone!
+如果您的居留许可在今年12月31日以前到期，请在10月20日以前办理新的。|If your residence permit expires before December 31 this year, please apply for a new one by October 20.
+按照规定，最晚要在到期三十天以前申请。11月20日以前到期的同学，请这个星期就来办。|By law you must apply at least thirty days before it expires. If yours runs out before November 20, please come in this week.
+第一次拿X1签证来中国的新同学，要在入境以后三十天以内办理。拿X2签证的同学一般不用办。|New students who have just arrived on an X1 visa must apply within thirty days of entering China. Students on an X2 visa don't normally need a permit.
+请注意，办理大约需要十个工作日，这段时间您的护照不在您手里，不能出国。|Please note that it takes about ten working days. During that time you won't have your passport and can't leave the country.
 需要的材料：|Documents needed:
 一、护照，还有照片那一页和签证那一页的复印件。|1. Your passport, plus photocopies of the photo page and the visa page.
 二、学校的证明。请提前两天在网上申请，然后来留学生办公室拿。|2. A letter from the university. Apply online two days in advance, then collect it from this office.
-三、两张最近六个月以内的照片，白色的背景。|3. Two photos taken within the last six months, with a white background.
-四、住在学校外面的同学，还需要住宿登记表。|4. Students living off campus also need their accommodation registration form.
-10月13日和14日，工作人员会来学校帮大家一起办，地点在图书馆一楼。|On 13 and 14 October, staff will come to campus to help everyone apply together, on the ground floor of the library.
+三、两张最近六个月以内拍的照片，白色背景。|3. Two photos taken within the last six months, with a white background.
+四、住宿登记表。住在学校里的同学，请找宿舍楼的老师拿。|4. Your accommodation registration form. If you live on campus, get it from the staff in your dorm.
+住在学校外面的同学要自己登记，搬家以后二十四小时以内，在网上或者去派出所办。|If you live off campus, you have to register yourself, online or at the local police station, within twenty-four hours of moving in.
+10月13日和14日，工作人员会来学校帮大家一起办，地点在图书馆一楼。|On October 13 and 14, staff will come to campus to help everyone apply together, on the first floor of the library.
 如果这两天您没有时间，就要自己去办理，路上大概要一个小时。|If you aren't free on those two days, you'll have to go and apply yourself. The journey takes about an hour.
-居留许可到期以后再办会很麻烦，请千万别忘记。|Applying after your permit has expired causes a lot of trouble, so please don't forget.
+居留许可到期以后再办，可能要罚款，请千万别忘记。|If you let your permit expire, you may be fined, so please don't forget.
 有问题请给我们发邮件，或者在工作日下午来办公室。|If you have questions, email us or come to the office on weekday afternoons.
-留学生办公室，9月22日|International Students' Office, 22 September
+留学生办公室，9月22日|International Students' Office, September 22
 ## readcheck
-? 居留许可今年11月到期的学生，最晚什么时候办？|A student's permit expires in November. What's the latest date to apply?
-- 11月底|The end of November
-+ 10月20日|20 October
-- 12月31日|31 December
-= Anyone whose permit expires before 31 December must apply 在10月20日以前.
+? 居留许可12月15日到期的学生，最晚什么时候办？|A student's permit expires on December 15. What's the latest date to apply?
+- 12月15日|December 15
++ 10月20日|October 20
+- 11月20日|November 20
+= The permit runs out before December 31, so the office wants the application 在10月20日以前.
 ? 为什么办理的时候不能去别的国家？|Why can't you travel abroad during the process?
 - 学校不同意|The university won't allow it
 - 要天天去图书馆|You have to go to the library every day
 + 护照不在自己手里|You won't have your passport
 = 这段时间您的护照不在您手里.
-? 谁需要住宿登记表？|Who needs the accommodation registration form?
+? 谁要自己去登记住宿？|Who has to register their accommodation themselves?
 + 住在学校外面的学生|Students living off campus
 - 所有的学生|All students
-- 新来的学生|New students
-= 住在学校外面的同学，还需要住宿登记表.
+- 住在宿舍的学生|Students living in the dorms
+= 住在学校外面的同学要自己登记. Dorm residents get the form from the dorm staff.

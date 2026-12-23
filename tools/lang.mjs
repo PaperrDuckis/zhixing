@@ -109,6 +109,7 @@ export class Lang {
       if (w === '得') return [w, free ? 'děi' : 'de']
       if (w === '过' && !free) return [w, 'guo']
       if (w === '着' && !free) return [w, chars[start + 1] === '急' ? 'zháo' : 'zhe']
+      if (w === '了' && !/[不得]/.test(chars[start - 1] ?? '') && !/^一了百了/.test(chars.slice(start - 1, start + 3).join('')) && !/一了百了$/.test(chars.slice(start - 3, start + 1).join(''))) return [w, 'le']
       let p = syl ? syl.slice(start, start + L) : pinyin(w, { type: 'array', toneSandhi: false })
       // use pinyin-pro in context, fix the frequent polyphones it gets wrong
       p = p.map((s, k) => fixChar(chars, start + k, s))

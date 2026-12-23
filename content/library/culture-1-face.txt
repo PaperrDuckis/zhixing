@@ -1,5 +1,5 @@
 ## goals
-Recognise when somebody is protecting your dignity, or their own
+Recognize when somebody is protecting your dignity, or their own
 ## scene
 苏菲 corrects a waiter loudly in front of the whole restaurant. 陈雨欣 waits until they're outside.
 ## words
@@ -8,7 +8,7 @@ Recognise when somebody is protecting your dignity, or their own
 小声|xiǎoshēng|adv|quietly|请小声说话。|Please speak quietly.|小声说
 ## story
 苏菲: 你听错了！我要的是牛肉面，不是鸡蛋面！|You got it wrong! I asked for beef noodles, not egg noodles!
-服务员: 对不起，对不起！我现在去换。|I'm so sorry! I'll change it now.
+服务员: 对不起，对不起！我现在就去换。|I'm so sorry! I'll change it now.
 陈雨欣: 苏菲，他是新来的，大家都在看他呢。|Sophie, he's new here. Everyone's looking at him.
 苏菲: 我说得不对吗？|Was I wrong?
 陈雨欣: 你说得对。可是你可以小声说。|You were right. But you could have said it quietly.
@@ -28,4 +28,4 @@ Recognise when somebody is protecting your dignity, or their own
 = 你说得对。可是你可以小声说. The problem was the volume and the audience.
 ## culture
 Face is about other people watching|面子 is how you look in the eyes of others: your dignity, your standing, your reputation for being reliable. Everyone in the world cares about this. What Chinese offers is a set of everyday words for it. 给面子 means doing something that makes a person look good, such as coming to their event or praising them in front of their boss. 没面子 is feeling small. 丢脸 is embarrassing yourself, and people say it with a laugh about their own silly mistakes. In practice, face mostly explains timing and place. Correct a colleague in private, not in the group chat. If a friend has forgotten your name, give it again casually. If somebody can't answer a question in a meeting, say 我们会后再聊 and move on. None of this means hiding the truth. It means choosing a moment when the other person can hear it. In the dialogue, 苏菲 was right about the noodles. She only needed to be right a little more quietly.
-Don't use it to explain everything|Visitors sometimes blame every confusing moment on "face". Be careful. A shop assistant who says 可能没有了 may just not know. A colleague who doesn't answer may be busy. Chinese friends can be extremely blunt, particularly with people they like: 你胖了 or 这件衣服不好看 from a close friend or an aunt is often meant kindly. How much people care also varies. An older manager in a traditional company may care a great deal about who speaks first. A 23-year-old in a start-up may argue with the boss at lunch. So watch the individual. If you think you've embarrassed someone, a quiet apology afterwards works better than a public one: 刚才我说得不好，对不起. And remember that you have face, too. When your Chinese friends pretend not to notice your mistakes, or say 你说得很好 a little too fast, they're giving you some. You can return it easily: thank people by name, mention who helped you, and let someone else tell the end of the story they know better than you do.
+Don't use it to explain everything|Visitors sometimes blame every confusing moment on "face". Be careful. A shop assistant who says 可能没有了 may just not know. A colleague who doesn't answer may be busy. Chinese friends can be extremely blunt, particularly with people they like: 你胖了 or 这件衣服不好看 from a close friend or an aunt is often meant kindly. How much people care also varies. An older manager in a traditional company may care a great deal about who speaks first. A 23-year-old in a start-up may argue with the boss at lunch. So watch the individual. If you think you've embarrassed someone, a quiet apology afterward works better than a public one: 刚才我说得不好，对不起. And remember that you have face, too. When your Chinese friends pretend not to notice your mistakes, or say 你说得很好 a little too fast, they're giving you some. You can return it easily: thank people by name, mention who helped you, and let someone else tell the end of the story they know better than you do.

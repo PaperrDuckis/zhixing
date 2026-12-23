@@ -255,3 +255,210 @@ hint: A host's first job is to make the guest comfortable. The second is to know
 @end-ok! 客人: 哈哈，没事没事，是我来早了。|Ha, it's fine, I was the one who came early.|She laughs it off. 周经理 looks at you for one second longer than usual.
 @end-out! 客人: 哦……好，那我去找个地方喝咖啡。|Oh... all right, I'll go find a coffee somewhere.|She comes back at ten exactly, perfectly polite, and a good deal cooler than when she first arrived.
 @end-told! 客人: 是吗？那我得跟周经理好好谈谈。|Is that so? Then I need to have a proper talk with Manager Zhou.|She walks into the meeting knowing more than she should. By eleven, 周经理 knows where she heard it.
+
+# s-b3-jobfair
+title: 招聘会上的三分钟|Three minutes at the job fair
+place: campus
+cat: professional
+level: 3
+npc: 招聘经理
+background: There's a job fair in the university gym. You're looking for a summer internship, and you've stopped at the stand of a company that makes children's furniture. The recruiter has seen about eighty students since nine o'clock.
+goal: Make her remember you, find out what the job really is, and leave with a next step.
+words: 招聘会|job fair, 简历|résumé, 岗位|position, 实习证明|internship certificate, 儿童家具|children's furniture
+hint: A recruiter hears "I'm hard-working and I like challenges" all day. One specific fact about her company beats ten adjectives about you.
+@start 招聘经理: 你好，同学。来，随便看看。|Hi there. Come on over, have a look around.
+> 你们公司是做什么的？|Ask what her company does.|0|sofa|The answer is on the sign behind her in letters half a meter high. Take one minute to read a stand before you walk up to it.
+> 您好，这是我的简历，谢谢！|Hand over your résumé and get ready to go.|1|pile|Polite, but it's now number eighty-one in the pile. The paper can't talk; you can.
+> 您好！我看到你们的床可以跟孩子一起“长大”，这个设计真有意思。|Say hello, and mention the bed that "grows" with the child.|2|name|You noticed something real. After eighty students who said 我想找实习, she looks up.
+@sofa 招聘经理: 你看，这个牌子上写着呢：儿童家具。|It's right here on the sign: children's furniture.
+> 不好意思，我没看清楚。这张床是可以变长的吗？|Apologize, and ask if this bed gets longer.|2|name|A real question about a real product puts you back on track. 可以变长 is simple, and exactly right.
+> 哦，家具。有实习吗？|Say "Oh, furniture" and ask about internships.|0|name|It sounds as if you'd have asked the same thing at a noodle stand. Show that you care which company this is.
+@pile 招聘经理: 好，放这儿吧。你想申请哪个岗位？|OK, put it here. Which position are you applying for?
+> 都可以，我什么都能做。|Say any of them, you can do anything.|0|any|You mean you're flexible. She hears that you haven't thought about it, and she can't write "anything" on her list.
+> 市场部的实习生。我对你们这张会“长大”的床很感兴趣。|Say marketing intern, and that their "growing" bed interests you.|2|name|A department and a reason. She can put you in the right pile, and it's a much smaller pile.
+@any 招聘经理: 什么都能做？那你会开车送家具吗？|Anything? So can you drive a furniture truck?
+> 哈哈，那个不行。我学的是商务，最适合我的是市场部。|Laugh, say not that: you study business, so marketing suits you best.|2|name|You took the joke and gave a clear answer. 最适合我的是 is a confident way to choose without sounding picky.
+> 我可以学。|Say you can learn.|1|name|Willing, but she was teasing you into being specific. She still doesn't know what you're good at.
+@name 招聘经理: 哈哈，那是我们卖得最好的。你叫什么？介绍一下自己吧。|Ha, that one's our best seller. What's your name? Tell me about yourself.
+> 我叫林安，学商务的。我做过市场调查，两天问了两百个人。|Give your name and major, and one result: two hundred people surveyed in two days.|2|days|Two hundred people in two days is something she can picture. A number does the work of three adjectives.
+> 我叫林安，我很努力，也很喜欢学习新东西。|Say you're hard-working and like learning new things.|1|proof|Nobody has ever told her that they're lazy. Give one thing you did and let her decide that you're hard-working.
+> 我叫林安，今年二十岁，家里有四口人，还有一只狗。|Give your age and describe your family.|0|proof|That's the introduction from your first Chinese textbook. Here she needs to know what you can do.
+@proof 招聘经理: 嗯。那你做过什么跟市场有关系的事吗？|Mm. So have you done anything related to marketing?
+> 做过。我在商场做过调查，两天问了两百个人。|Say you did a survey at a mall: two hundred people in two days.|2|days|She pointed at the gap and you filled it with a fact. Next time start here.
+> 我上过市场课，考得还不错。|Say you took a marketing class and did well.|1|days|It counts, but at a job fair experience speaks louder than grades. If you have both, lead with the experience.
+@days 招聘经理: 不错。我们的实习要三个月，一个星期至少来四天。你行吗？|Not bad. Our internship is three months, at least four days a week. Can you manage that?
+> 行，没问题！|Say yes, no problem.|0|check|You have classes until the end of June, and she'll find out in the first week. A quick yes that turns into a no is worse than a careful answer now.
+> 七月到九月可以，每个星期五天都行。六月我还要考试。|Say July to September, even five days a week, but you have exams in June.|2|ask|Clear dates, a limit with a reason, and an offer better than her minimum. That's easy to say yes to.
+> 四天有点儿多，三天行不行？|Say four is a lot, and ask if three would do.|1|ask|It's fine to ask, but she's only just met you. First make her want you, and then talk about days.
+@check 招聘经理: 真没问题？你们学校六月不考试吗？|Really no problem? Doesn't your school have exams in June?
+> 考试的时候我可以请假。|Say you can take leave during exams.|0|ask|You're asking for time off before you have the job. Give her the dates when you're really free.
+> 对不起，我说得太快了。六月要考试，七月以后每天都可以。|Admit you answered too fast: exams in June, every day from July.|2|ask|我说得太快了 costs nothing, and it shows someone who corrects himself. Recruiters worry about people who don't.
+@ask 招聘经理: 好，我记下来了。你有什么想问我的吗？|Good, I've made a note. Is there anything you'd like to ask me?
+> 没有，都清楚了。|Say no, it's all clear.|0|next|A chance wasted. No questions often sounds like no interest, even when you're just being polite.
+> 实习生平时主要做什么？去年的实习生做过什么项目？|Ask what interns mainly do, and what last year's interns worked on.|2|next|去年的实习生 is a clever way to ask. Plans are easy to make up, but last year really happened.
+> 一天多少钱？|Ask how much it pays a day.|1|money|A fair question, and no recruiter will faint. It's just better second than first, so ask about the work before the money.
+@money 招聘经理: 一天一百二，中午管饭，结束以后有实习证明。还有别的问题吗？|A hundred and twenty a day, lunch included, and a certificate at the end. Anything else?
+> 谢谢，很清楚。那实习生平时主要做什么？|Thank her, and ask what interns mainly do.|2|next|Now the order is right again, and she sees that the job matters to you as well as the pay.
+> 才一百二？|Say "Only a hundred and twenty?"|0|next|才 makes it an insult. If it's too low for you, thank her and think about it at home.
+@next 招聘经理: 去年的实习生做了一个给爸爸看的广告，挺成功的。好，后面还有同学在等。|Last year's intern made an ad aimed at dads. It did pretty well. All right, there are people waiting behind you.
+> 谢谢您！我能加您的微信吗？今天晚上我把中文简历发给您。|Thank her, and ask to add her on WeChat so you can send your Chinese résumé tonight.|2|end-good|You leave room for the next person and still get a next step, with a reason and a time. That's how you get out of the pile.
+> 好的，谢谢，再见。|Thank her and leave.|1|end-ok|Good manners about the line, but nothing happens next unless she makes it happen. Ask how you'll hear from them.
+> 那我什么时候可以来上班？|Ask when you can start.|0|end-fast|You may be joking, but there's an interview between here and there. Ask 下一步是什么 instead.
+@end-good! 招聘经理: 可以，你扫我。发的时候写上“会长大的床”，我就知道是你了。|Sure, scan me. Put "the growing bed" in your message and I'll know it's you.|That night she gets thirty résumés. Yours is the only one she already knows how to picture.
+@end-ok! 招聘经理: 好，有消息我们会通知你的。|All right, we'll let you know if there's any news.|She liked you. On Monday she tries to remember which of the eighty you were.
+@end-fast! 招聘经理: 哈哈，别急，先等我们的电话吧。|Ha, not so fast. Wait for our call first.|She smiles and writes something next to your name. You'd give a lot to know what.
+
+# s-b3-phonescreen
+title: 你现在方便说话吗？|Is this a good time to talk?
+place: metro
+cat: professional
+level: 3
+npc: 人事
+background: You've applied for summer jobs at twelve companies. You're standing on a crowded metro train when an unknown number from Hangzhou calls. It's a recruiter, and she's calling to decide who gets a real interview.
+goal: Take the call in a place where you can hear, answer honestly, and get the interview details right.
+words: 人事|human resources, 应聘|to apply for a job, 签证|visa, 手续|formalities, 视频面试|video interview
+hint: 你现在方便说话吗 is a real question. "Not right now, can I call you in ten minutes?" is a perfectly professional answer.
+@start 人事: 喂，你好，是林安吗？我是杭州一家公司的人事。你现在方便说话吗？|Hello, is that Lin An? I'm in HR at a company in Hangzhou. Is this a good time to talk?
+> 方便方便，您说！|Say yes, go ahead.|0|noise|You're under a train announcement. Saying yes when you can't hear means you'll spend the interview asking her to repeat things.
+> 您好！我在地铁上，有点儿吵。我十分钟以后给您打回去，可以吗？|Say you're on the metro and ask to call back in ten minutes.|2|which|A reason, a time, and you do the calling. No recruiter minds, and most are relieved.
+> 哪家公司？我申请了很多家。|Ask which company, because you've applied to lots.|0|which|It's true for everyone, but nobody likes to hear it. Ask politely for the name: 请问您是哪家公司？
+@noise 人事: 好，那你先……喂？你那边很吵，听得见吗？|Good, then first... Hello? It's very noisy at your end. Can you hear me?
+> 听得见，听得见！您再说一次！|Say you can hear, and ask her to say it again.|0|which|Those two sentences don't go together, and she's noticed. Get off at the next station.
+> 对不起，我在地铁上。我下一站下车，五分钟以后给您打回去。|Apologize: you're on the metro, you'll get off and call back in five minutes.|2|which|You lose a little time and gain a conversation. Missing one train is a small price for a job.
+@which 人事: 好，没问题。……我们公司做旅行箱，你上个星期给我们发过简历，还记得吧？|Sure, no problem. ...We make suitcases. You sent us your résumé last week. Do you remember?
+> 当然记得，我应聘的是市场部的实习生。|Say of course: you applied to be a marketing intern.|2|minute|You give back the detail that proves it. Keep a list of who you've applied to, because this call always comes without warning.
+> 记得……是哪个岗位来着？|Say you do... and ask which position it was.|1|which2|来着 is wonderfully natural for "what was it again?", but it gives away that you don't remember.
+> 旅行箱？我没申请过吧。|Say suitcases? You don't think you applied.|0|which2|Say this only if you're sure. Buy a moment instead: 请您稍等，我看一下我的记录。
+@which2 人事: 市场部实习生。你的简历上写着：“我从小就爱旅行箱。”|Marketing intern. Your résumé says, "I've loved suitcases since I was a child."
+> 哈哈，那是我写得太过了。不过我真的很想做市场。|Laugh, admit you overdid it, but say you do really want to do marketing.|2|minute|She read you your own sentence and you laughed first. Honesty with a smile gets you past almost anything.
+> 对对对，我特别爱旅行箱。|Insist that you do love suitcases.|0|minute|Now you're stuck with it. She only has to ask which suitcase you own.
+@minute 人事: 好。请你用一分钟介绍一下，为什么想来我们公司。|OK. Take one minute and tell me why you'd like to work with us.
+> 我需要实习，学校要求的。|Say you need an internship, your school requires it.|0|question|It may be the truth, but it's a reason to go anywhere. She asked why you want to come to them.
+> 我学商务，现在在一家家居公司实习，想看看别的产品是怎么卖到国外的。|Say you study business, you're interning at a homeware company, and you want to see how other products are sold abroad.|2|question|Past, present, and what you want next, in one sentence. It connects your story to her company.
+> 你们公司很有名，工资也很高吧？|Say they're well known, and the pay must be good.|0|question|Praise that would fit any company, followed by money. Neither tells her why you'd stay longer than two weeks.
+@question 人事: 嗯。那你觉得，外国年轻人买旅行箱的时候最看重什么？|Mm. So what do you think young people overseas care about most when they buy a suitcase?
+> 啊？对不起，我没听懂。|Say sorry, you didn't understand.|0|repeat|All of it, or one word? She can't tell, so she has to start from the beginning. Repeat the part you got.
+> 您是问他们最“看重”什么，就是最在意什么，对吗？|Check that 看重 means what matters most to them.|2|answer|You guessed the word from the sentence and checked it. In a second language that's a skill, and she can hear it.
+> 我觉得是轻，还有就是坏了以后好修。|Say light weight, and that it's easy to repair.|2|visa|Two short, concrete points. 好修 (easy to fix) uses 好 the way people really do in speech.
+@repeat 人事: 我是问，他们买旅行箱的时候，觉得什么最重要？|I mean, when they buy a suitcase, what do they think is most important?
+> 哦！我觉得是轻，还有坏了以后好修。|Say light weight, and easy to repair.|2|visa|She made it simpler and you answered at once. No need to apologize again; just give a good answer.
+> 价格吧。|Say price, probably.|1|visa|Likely enough, but it's everybody's first answer. One reason or example would make it yours.
+@answer 人事: 对，就是最在意什么。|Yes, exactly, what they care about most.
+> 我觉得是轻。我自己就换过三个箱子，都是因为太重。|Say light weight: you've changed suitcases three times because they were too heavy.|2|visa|An opinion with a small story behind it. She'll remember the three suitcases.
+> 每个人都不一样。|Say everybody's different.|0|visa|True of every question in marketing, and useless for all of them. Take a side; you can always add 不过.
+@visa 人事: 有意思。对了，你是学生签证吧？可以实习吗？|Interesting. By the way, you're on a student visa, aren't you? Are you allowed to intern?
+> 可以，没问题，不用办什么。|Say yes, there's nothing to arrange.|0|visa2|It isn't that simple, and HR knows it. International students generally need the school's approval and some paperwork before they start.
+> 学校同意以后，还要办一个手续。这个实习我就办过，大概两个星期。|Explain that the school has to agree and there's some paperwork; you've done it before, and it took about two weeks.|2|time|You've turned a worry into a two-week plan. An honest answer here is worth more than a fast one.
+> 这个我不清楚，你们公司会帮我办吧？|Say you're not sure, and that the company will handle it, right?|1|visa2|Honest, but it sounds like extra work for her. Find out from your school's international office before you apply anywhere.
+@visa2 人事: 我们要先看到学校的同意才行。这个你得自己去问。|We need to see the school's approval first. You'll have to ask about that yourself.
+> 好的，我明天就去问老师，问清楚了马上告诉您。|Say you'll ask at school tomorrow and tell her as soon as it's clear.|2|time|A time and a promise to report back. You don't have to know everything; you do have to find out.
+> 这么麻烦啊？|Say that's a lot of trouble.|0|time|It's trouble for her too. Rules are the last thing to sigh about while someone's deciding whether to work with you.
+@time 人事: 好。那下一步是视频面试，下个星期四下午三点，行吗？|All right. The next step is a video interview, next Thursday at three. Does that work?
+> 行，谢谢，再见！|Say yes, thank her, and hang up.|1|end-ok|You're through, but who sends the link, how long will it be, and who's going to be there? Ten more seconds would have told you.
+> 下个星期四，下午三点，对吧？请问是您给我发链接吗？要准备什么？|Repeat the day and time, and ask about the link and what to prepare.|2|end-good|You repeat, you check, and you ask what to prepare. She'll put you down as organized.
+> 我不知道那天有没有空，再说吧。|Say you don't know if you're free, let's see.|0|end-lost|再说吧 is a soft no in Chinese. If you need to check, give her a time: 我今天晚上给您回信。
+@end-good! 人事: 对，我发到你的邮箱。准备一个三分钟的介绍，讲讲你换过的那些东西也行！|Right, I'll send it to your email. Prepare a three-minute introduction. You could even tell us about things you've replaced!|You write it all down on the back of your hand. Of forty calls that day, she passes on five names.
+@end-ok! 人事: 哎，等等……已经挂了。|Oh, wait... he's hung up.|You have the interview, but the link goes to an email address you hardly ever check. You find it an hour before the call.
+@end-lost! 人事: 好的，那你先忙，以后有机会再联系。|All right, I'll let you go. We'll be in touch if something comes up.|以后有机会 means the same as your 再说吧. She crosses out your name and calls the next one.
+
+# s-b3-stipend
+title: 实习工资怎么问？|Asking about the money
+place: office
+cat: professional
+level: 3
+npc: 人事
+background: 周经理 wants you to stay three more months. You now work three days a week for 120 yuan a day. HR has asked you to come in and sign the new agreement, but nobody has said a word about the pay.
+goal: Find out exactly what you'll earn, and ask for a little more without souring the mood.
+words: 人事|human resources, 实习补贴|intern pay; stipend, 协议|agreement, 饭补|meal allowance, 税|tax
+hint: Money is a normal subject in an HR office. Ask calmly, give a reason, and talk about the work before the numbers.
+@start 人事: 林安，来，坐。周经理说你干得不错，想让你再留三个月。协议在这儿，签个字吧。|Lin An, come in, sit down. Manager Zhou says you're doing well and wants to keep you three more months. Here's the agreement. Just sign it.
+> 好，在哪儿签？|Say OK, and ask where to sign.|0|signing|Friendly, and much too fast. You wouldn't sign for a package without looking at the label.
+> 工资还是一百二吗？太少了吧。|Ask if it's still 120, because that's too little.|0|low|Right topic, wrong opening. She's just passed on praise from your manager, and the first thing she hears back is a complaint.
+> 谢谢！我也很想留下来。我可以先看一下内容吗？|Thank her, say you'd like to stay, and ask to read it first.|2|read|You answer the good news first, and then ask for time. Nobody in HR is offended by someone who reads.
+@signing 人事: 在最后一页。你不看一下吗？|On the last page. Don't you want to read it?
+> 不用了，我相信你们。|Say no need, you trust them.|0|end-signed|Trust is lovely, but an agreement is there for the day when somebody remembers things differently. Even she suggested reading it.
+> 对，我还是先看一下吧。|Say right, you'd better read it first.|2|read|还是……吧 is the natural way to change your mind for the better. She'll respect you for it.
+@low 人事: 太少？实习生都是这个标准。|Too little? It's the same rate for all interns.
+> 我朋友的公司一天给三百。|Say your friend's company pays three hundred a day.|0|read|Maybe, but what does the friend do there? A comparison without details sounds like a threat to leave.
+> 不好意思，我说得太急了。我先看看协议，再跟您商量，好吗？|Apologize for rushing, and ask to read the agreement and then talk.|2|read|跟您商量 turns a demand into a conversation. You haven't given up the question, only moved it.
+@read 人事: 好，你慢慢看。有不明白的就问我。|Sure, take your time. Ask me if anything isn't clear.
+> 这儿写着“每星期五天”，可是我现在是三天。是改了吗？|Point out that it says five days a week, while you now work three, and ask if that's changed.|2|days|You found the line that matters most. 是改了吗 asks for a fact and doesn't accuse anyone.
+> 都明白了，没有问题。|Say it's all clear, no questions.|0|miss|There's a line saying five days a week instead of three. If you feel you've read something too quickly, you probably have.
+> 这儿没写补贴是多少。|Say it doesn't give the amount of the stipend.|2|days|A gap in the text is the easiest way into a money conversation. You're asking about the page, not about yourself.
+@miss 人事: 那你星期四、星期五也能来，对吧？这儿写的是五天。|So you can come on Thursdays and Fridays too, right? It says five days here.
+> 啊，五天？我没看见。那补贴也会变吗？|Say you missed that, and ask if the stipend changes too.|2|days|Owning up to a missed line is fine, and you've linked it straight to the question that goes with it.
+> 哦……那好吧。|Say oh... all right then.|0|days|You've just agreed to two more days a week without asking about anything. She adds the missing facts herself.
+@days 人事: 对，因为放假了，周经理希望你每天都来。补贴还是一天一百二。|Yes, since you'll be on vacation, Manager Zhou would like you here every day. The stipend's still 120 a day.
+> 我算一下：一个月二十二天，两千六百四，对吗？还有饭补吗？|Do the math: 22 days a month, 2,640. Check it, and ask about a meal allowance.|2|allow|You worked it out in front of her, so you both see the same number. Then you ask what else there is.
+> 每天都来，还是一百二？不太公平吧。|Say coming in every day for the same 120 isn't very fair.|1|fair|不公平 is a strong word. You're paid by the day, so more days do mean more money. If you want a better rate, talk about what you do.
+> 好的，没问题。|Say OK, no problem.|1|allow|That's fine if you're happy with it. But she's in a mood to talk, and there may be things she'd tell you only if you asked.
+@fair 人事: 你是按天算的，多来两天，就多拿两天的钱啊。|You're paid by the day. If you come two more days, you get two more days' pay.
+> 您说得对，我没算清楚。那除了这个，还有饭补什么的吗？|Say she's right, you got it wrong, and ask if there's a meal allowance or anything.|2|allow|You take the correction and move on to something useful. 什么的 leaves the door open for things you don't know about.
+> 可是我做的事比以前多了。|Say you do more than you used to.|1|allow|This is your best argument, but it's too vague. Name the work: 现在客户的英文邮件都是我写的。
+@allow 人事: 五天的话，每天有二十块饭补。还有别的问题吗？|With five days, there's a meal allowance of twenty a day. Any other questions?
+> 能不能给我涨到二百？|Ask if they can raise it to two hundred.|0|reason|A jump from 120 to 200 with no reason attached. She can't take a bare number to her boss, so give her something she can repeat.
+> 没有了，谢谢。|Say no, thank you.|1|sum|A perfectly good place to stop. Just know that asking once, politely, with a reason, very seldom does any harm.
+> 有一个。现在美国客户的邮件都是我写的，补贴有没有可能高一点儿？|Say one: you now write all the emails to the American client, so might the stipend go up a little?|2|raise|有没有可能 is soft, and the reason is solid. You've given her a sentence that she can pass on word for word.
+@reason 人事: 二百？你总得给我一个理由吧。|Two hundred? You'll have to give me a reason.
+> 现在美国客户的邮件都是我写的，也不用再请翻译了。|Say you write all the American client's emails now, so they no longer need a translator.|2|raise|Now it's about what the company saves, not about what you want. That's a reason she can use.
+> 上海太贵了。|Say Shanghai's so expensive.|1|raise|She'll sympathize, since she lives here too. But the rent is your reason, not the company's.
+@raise 人事: 嗯，这个我决定不了，得周经理同意。最多能到一百五吧。|Well, that's not for me to decide. Manager Zhou has to agree. A hundred and fifty at the very most, I'd say.
+> 我明白。那我先跟周经理谈，还是您帮我问？|Say you understand, and ask if you should speak to Manager Zhou or if she'll ask.|2|sum|You ask about the right route before you take a step. Going around either of them would cost you more than thirty yuan a day.
+> 一百五？那就写一百五吧！|Say 150 it is, write that down!|0|sum|最多能到 isn't a yes. You've turned her guess into a promise, and she'll be more careful with you next time.
+> 那我不签了。|Say then you won't sign.|0|sum|She was trying to help you. A threat this early leaves you with nothing to say if the answer is no.
+@sum 人事: 我去问问她，明天告诉你。协议你先拿回去看。|I'll ask her and let you know tomorrow. Take the agreement with you and read it.
+> 谢谢您。请问交税以后，大概能拿到多少？每个月几号发？|Thank her, and ask what's left after tax and which day it's paid.|2|end-good|After tax and on what date: two practical questions that people often remember only when the money doesn't come.
+> 好的，麻烦您了。|Say OK, and thank her for the trouble.|1|end-ok|麻烦您了 is a gracious way to end. You could still have asked when the money arrives.
+> 明天几点？我很着急。|Ask what time tomorrow, because you're in a hurry.|0|end-ok|She's just agreed to do you a favor. If you haven't heard anything by the end of tomorrow, then you can ask.
+@end-good! 人事: 不到五千，一般不用交税。每个月十号发。你问得很清楚，挺好的。|Under five thousand there's usually no tax to pay. It comes on the tenth of each month. You ask clear questions. That's good.|Next day: 140 a day plus meals, 3,520 for a 22-day month. You sign it, on the last page, after reading the others.
+@end-ok! 人事: 不客气，等我消息吧。|You're welcome. Wait to hear from me.|The answer comes back at 140 a day. You're happy, and on the first of the month you wonder where the money is.
+@end-signed! 人事: 好，那就从下个星期一开始，每天九点。|Good. You start next Monday, then. Every day at nine.|Every day? You signed for five days a week, and you've booked a trip to Beijing for Thursday.
+
+# s-b3-introduced
+title: 这位是小林|This is Xiao Lin
+place: office
+cat: professional
+level: 3
+npc: 周经理
+background: 赵总 runs a group of hotels and might become a big client. He's just arrived with his assistant, and 周经理 is about to introduce you. She has a habit of introducing people as slightly better than they are.
+goal: Be introduced well, stay honest about what you do, and be useful during the first five minutes.
+words: 赵总|Mr. Zhao (head of a company), 负责|to be in charge of, 市场|market, 主位|seat of honor, 助理|assistant
+hint: When your manager praises you in front of a client, she's giving face to the whole team. Don't contradict her. Share the credit, and be exact about the facts.
+@start 周经理: 赵总，我给您介绍一下，这位是小林，我们团队的，美国市场他最了解。|Mr. Zhao, let me introduce you. This is Xiao Lin from our team. Nobody knows the American market better.
+> 不是不是，我只是实习生。|Say no, no, you're only an intern.|0|only|Modest, but it makes 周经理 sound as if she was exaggerating to a client. Accept the introduction and add the detail gently.
+> 赵总，您好！我叫林安，很高兴认识您。|Greet Mr. Zhao, and give your full name.|2|card|You let her words stand and add your name. Your job title can come out naturally a little later.
+> 对，我非常了解美国市场。|Agree: you know the American market very well.|0|expert|You grew up there, but that isn't the same as knowing the hotel business. You've just invited the hard questions.
+@only 赵总: 哦？实习生啊。周经理，那今天谁跟我谈？|Oh? An intern. Then who am I talking to today, Manager Zhou?
+> 当然是周经理跟您谈。我负责准备资料，美国客人的习惯您也可以问我。|Say Manager Zhou, of course: you've prepared the materials, and he can ask you about American guests' habits.|2|card|You put 周经理 back in the middle and give yourself a small, real job. Everyone at the table can relax again.
+> 对不起，对不起。|Say sorry, sorry.|0|card|You've apologized for being there. A calm sentence about what you do would have helped both of them.
+@expert 赵总: 太好了！那美国的酒店，一个房间一年要换几次杯子？|Excellent! Then in American hotels, how many times a year do they replace the cups in a room?
+> 大概……十次？|Guess about ten.|0|card|He owns hotels, so he may well know the answer. A made-up number from the "expert" is the first thing he'll check.
+> 这个数字我现在说不准，我查一下，今天下班以前告诉您。|Say you can't give an exact number now, and you'll look it up and tell him by the end of the day.|2|card|说不准 is a calm way to say you're not sure. Promising to find out, and doing it, impresses clients more than guessing.
+@card 赵总: 好，好，年轻人！这位是我的助理，小方。|Good, good, a young man! This is my assistant, Xiao Fang.
+> 方助理，您好！|Greet the assistant as well.|2|walk|Assistants write the emails, keep the calendars and remember who was polite. Two seconds, very well spent.
+> 你好。赵总，您的酒店有多少个房间？|Say a quick hello and turn straight back to Mr. Zhao.|0|walk|Everyone saw where your eyes went. Give each person one full greeting before you turn back to the most important one.
+@walk 周经理: 小林，你带赵总去会议室，我去拿一下样品。|Xiao Lin, show Mr. Zhao to the meeting room. I'll go and get the samples.
+> 赵总，这边请。电梯到了，您先请。|Say "this way please", and let him go into the elevator first.|2|seat|这边请 and 您先请 are the two phrases a host needs most. Walk slightly ahead to show the way, and let guests through doors first.
+> 走吧，跟我来。|Say let's go, follow me.|1|seat|Clear, and fine for friends. For a client, 这边请 says the same thing and sounds like an invitation.
+@seat 赵总: 这个会议室不错。我坐哪儿？|Nice meeting room. Where should I sit?
+> 随便坐。|Tell him to sit anywhere.|1|wrong|Relaxed, but it leaves him to guess who sits where. In a formal meeting the guest usually has a place, and he'd like you to show him.
+> 您请坐这边，对着门，也看得见屏幕。|Show him the seat facing the door, with a view of the screen.|2|small|The seat facing the door, away from it, is usually the guest's. The practical reason about the screen makes it sound natural.
+> 您坐门口吧，出去方便。|Suggest the seat by the door because it's easy to get out.|0|wrong|You thought about convenience, but the place by the door is usually for the most junior person. That's you.
+@wrong 助理: 那赵总，您坐这儿吧，对着门。|Then why don't you sit here, Mr. Zhao, facing the door.
+> 对对，赵总您坐这儿，这儿看屏幕也清楚。|Agree at once, and say he'll see the screen well from there.|2|small|The assistant saved you and you thanked him by agreeing. Remember it: the guest faces the door.
+> 都一样，都一样。|Say it's all the same.|0|small|To you, perhaps. Some people care very little about seating and some care a lot, so it's safer to know the custom.
+@small 赵总: 谢谢。小林，你来中国多久了？中文说得这么好！|Thanks. Xiao Lin, how long have you been in China? Your Chinese is so good!
+> 不到一年。在上海我住过两次酒店，每次都会先看杯子干不干净。|Say less than a year, and that whenever you stay in a hotel you check if the cups are clean.|2|ask|You answer in four words and then move the talk toward his world and your product. He'll pick this up.
+> 不到一年。我每天学三个小时，周末也学，词都写在本子上……|Say less than a year, and describe your study method in detail.|0|ask|He was being friendly, not asking for a method. In small talk before a meeting, two sentences are plenty.
+> 不到一年，谢谢赵总。|Say less than a year, and thank him.|1|ask|Correct and polite. One more sentence would have given him something to talk about while 周经理 is out.
+@ask 赵总: 哈哈。那我问你，你们这个杯子，要是我买五千个，能便宜多少？|Ha. Then tell me: these cups of yours, if I bought five thousand, how much cheaper would they be?
+> 五千个的话，应该可以打八折吧。|Say for five thousand it should be 20% off.|0|back|You've opened the negotiation with 周经理 still out of the room, and with her biggest discount. Even 应该 won't take that back.
+> 价格得周经理跟您谈。您是给所有的酒店换，还是先换一家？|Say Manager Zhou will talk prices, and ask if it's for all his hotels or just one to begin with.|2|back|You pass on the price and still learn something she can use. That's the most helpful thing a junior person can do here.
+> 我只是实习生，不知道。|Say you're only an intern and don't know.|1|back|It's honest, and it promises nothing. But "don't know" ends the topic, so ask him a question instead.
+@back 周经理: 不好意思，久等了。你们聊什么呢？|Sorry to keep you waiting. What have you two been talking about?
+> 赵总想了解五千个的价格，我说这个请您来谈。|Tell her Mr. Zhao is interested in the price for five thousand, and you left that to her.|2|end-good|In one sentence she knows the number, the question, and that you didn't answer it. She can start from exactly the right place.
+> 没聊什么。|Say nothing much.|0|end-blind|Said out of modesty, but now she doesn't know that he's named a number. He does, and he'll wonder why you hid it.
+> 赵总说我的中文很好！|Say Mr. Zhao says your Chinese is great!|0|end-ok|Sweet, and useless to her. She needed the five thousand.
+@end-good! 赵总: 哈哈，周经理，这个小林有意思，什么都没答应我！|Ha, Manager Zhou, I like this Xiao Lin. He didn't promise me a thing!|The meeting starts with a number on the table and everyone in a good mood. Your name goes on the list for the next one.
+@end-ok! 周经理: 是，他学得很快。赵总，我们先看看样品？|Yes, he learns fast. Mr. Zhao, shall we look at the samples?|A smooth enough start. An hour later you remember the five thousand and pass her a note.
+@end-blind! 赵总: 周经理，你们小林没告诉你？五千个，多少钱？|Didn't your Xiao Lin tell you, Manager Zhou? Five thousand. How much?|She answers without blinking. Afterward she asks you what else you didn't mention.

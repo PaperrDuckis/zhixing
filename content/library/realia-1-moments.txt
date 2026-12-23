@@ -4,22 +4,22 @@ Read a friend's social media post and the comments under it
 王浩 has posted three photos on his WeChat Moments, the feed your contacts can see: a bus, a mountain and a very large plate of food. His friends start commenting.
 ## words
 朋友圈|péngyouquān|n|WeChat Moments (friends' feed)|我在朋友圈看见你的猫了！|I saw your cat on your Moments!|发朋友圈, 看朋友圈
-山|shān|n|mountain; hill|今天我们去看山。|We're going to see the mountains today.|大山, 上山
+山|shān|n|mountain; hill|今天我们去山里玩儿。|We're going to the mountains today.|大山, 上山
 哈哈|hāhā|intj|haha|哈哈，他又在吃！|Haha, he's eating again!|哈哈哈
 等我|děng wǒ|phr|wait for me|等我五分钟！|Wait five minutes for me!|等我一下
 ## reading
 title: 王浩的朋友圈|Wang Hao's Moments|social post
-王浩：星期六，天气很好，和同学去看山。|Wang Hao: Saturday, lovely weather, off to see the mountains with my classmates.
+王浩：星期六，天气很好，和同学去山里玩儿。|Wang Hao: Saturday, beautiful weather, off to the mountains with my classmates.
 王浩：车上三个小时，我睡了两个半小时。|Wang Hao: Three hours on the bus. I slept for two and a half.
 王浩：山很高，也很漂亮。这里的菜更漂亮！|Wang Hao: The mountain's tall and beautiful. The food here's even more beautiful!
 苏菲：三张照片，两张是菜！哈哈！|Sophie: Three photos, and two of them are food! Haha!
 林安：你怎么没叫我？|Alex: Why didn't you call me?
 王浩：我叫了！早上六点，你说“我不去，我要睡觉”。|Wang Hao: I did! At six this morning. You said "I'm not going, I want to sleep."
-林安：我说了吗？我不知道！|Alex: Did I? I don't remember!
-陈雨欣：那个大的菜是什么？看起来很好吃。|Chen Yuxin: What's that big dish? It looks delicious.
-王浩：是鱼。我不会说它的名字，我会吃！|Wang Hao: It's fish. I can't say its name, but I can eat it!
-妈妈：儿子，那里冷吗？多穿衣服！|Mum: Is it cold there, son? Put more clothes on!
-王浩：妈，不冷，我很好。晚上给你打电话。|Wang Hao: It isn't cold, Mum. I'm fine. I'll call you tonight.
+林安：我说了吗？我不知道！|Alex: Did I? I had no idea!
+陈雨欣：那个大菜是什么？看起来很好吃。|Chen Yuxin: What's that big dish? It looks delicious.
+王浩：是鱼。我不知道它叫什么，我会吃！|Wang Hao: It's fish. I don't know what it's called, but I know how to eat it!
+妈妈：儿子，那里冷吗？多穿点儿衣服！|Mom: Is it cold there, son? Put on another layer!
+王浩：妈，不冷，我很好。晚上给你打电话。|Wang Hao: It isn't cold, Mom. I'm fine. I'll call you tonight.
 ## readcheck
 ? 王浩在车上做什么了？|What did Wang Hao do on the bus?
 + 睡觉|Sleep
@@ -31,8 +31,8 @@ title: 王浩的朋友圈|Wang Hao's Moments|social post
 - 王浩没叫他|Wang Hao didn't call him
 + 早上六点他想睡觉|He wanted to sleep at six in the morning
 = 王浩 did call him; he said 我不去，我要睡觉 and forgot.
-? 王浩的妈妈想说什么？|What does Wang Hao's mum want to tell him?
+? 王浩的妈妈想说什么？|What does Wang Hao's mom want to tell him?
 - 多吃鱼|Eat more fish
 + 多穿衣服|Wear more clothes
 - 早点儿回家|Come home early
-= 那里冷吗？多穿衣服！
+= 那里冷吗？多穿点儿衣服！

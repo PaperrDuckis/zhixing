@@ -1,15 +1,15 @@
 ## goals
 Use 关系 in its everyday senses
-Ask for a favour and return one
+Ask for a favor and return one
 ## scene
 Alex needs a desk by tomorrow. 王浩 knows somebody who knows somebody.
 ## words
 关系|guānxi|n|relationship; connection|我和他关系很好。|He and I get on very well.|关系好, 没关系
-帮忙|bāngmáng|v|to help; to do a favour|他很忙，我去帮忙。|He's very busy. I'm going to help.|请朋友帮忙
-人情|rénqíng|n|a favour owed between people|他帮过我，这是人情。|He's helped me before, so I owe him one.|欠人情
+帮忙|bāngmáng|v|to help; to do a favor|他很忙，我去帮忙。|He's very busy. I'm going to help.|请朋友帮忙
+人情|rénqíng|n|a favor owed between people|他帮过我，我欠他一个人情。|He's helped me before, so I owe him one.|欠人情
 ## story
 林安: 王浩，我想买一个桌子，商店里的都太贵了。|Wang Hao, I want to buy a desk, but the ones in the shops are all too expensive.
-王浩: 我有个朋友，他明天回家，不要桌子了。我问问他。|I've got a friend who's going home tomorrow. He doesn't want his desk any more. I'll ask him.
+王浩: 我有个朋友，他明天回家，不要桌子了。我问问他。|I've got a friend who's going home tomorrow. He doesn't want his desk anymore. I'll ask him.
 林安: 真的吗？太好了！多少钱？|Really? That's great! How much?
 王浩: 他说不要钱！我和他关系好。|He says it's free! We're good friends.
 林安: 不要钱？那怎么行？我请他吃饭吧。|Free? I can't just take it! Let me buy him a meal.
@@ -26,7 +26,7 @@ Alex needs a desk by tomorrow. 王浩 knows somebody who knows somebody.
 + 他想谢谢他|He wants to thank him
 - 他想买他的电脑|He wants to buy his computer
 - 今天是他的生日|It's his birthday
-= The desk is free, so a meal is a natural way to return the favour.
+= The desk is free, so a meal is a natural way to return the favor.
 ## culture
-An ordinary word|Books about doing business in China often leave 关系 untranslated, as if it were a secret system. In daily life it's an ordinary word for "relationship". 我们关系很好 means "we get on well". 没关系 means "it doesn't matter". 这跟我没关系 means "that's nothing to do with me". When people do use it for connections, they mean something you'll recognise from home: someone who knows you is more likely to answer your message, recommend you for a job or tell you about a flat. What may feel different is how openly people think about balance. If a friend spends an afternoon helping you, you remember it. You don't pay them back at once in money, which could feel cold. You buy dinner, bring something back from a trip, or help when it's their turn. This give and take is called 人情, and it's how acquaintances slowly become friends. Nobody keeps an exact account, but people do notice someone who only ever takes.
-Where the line is|A favour between friends is one thing. Using contacts to get round the rules is another, and most Chinese people make that distinction very clearly. 走后门, "going through the back door", is a criticism. Hiring, exams and public contracts have formal procedures, and companies train their staff on gifts and conflicts of interest. If you're an intern, never offer or accept anything valuable from a client or supplier without telling your manager. For students and newcomers, the practical advice is simple. Build relationships before you need them. Join a club, remember people's names, reply to messages, turn up when you've said you will. Introduce people who might like each other. When you ask for a favour, make it easy to refuse: 不方便的话没关系. How much personal connections matter varies by industry and place, and many young people say they prefer clear rules, because rules are less tiring. Be wary of anyone who tells you that something is only possible through their contacts.
+An ordinary word|Books about doing business in China often leave 关系 untranslated, as if it were a secret system. In daily life it's an ordinary word for "relationship". 我们关系很好 means "we get on well". 没关系 means "it doesn't matter". 这跟我没关系 means "that's nothing to do with me". When people do use it for connections, they mean something you'll recognize from home: someone who knows you is more likely to answer your message, recommend you for a job or tell you about an apartment. What may feel different is how openly people think about balance. If a friend spends an afternoon helping you, you remember it. You don't pay them back at once in money, which could feel cold. You buy dinner, bring something back from a trip, or help when it's their turn. This give and take is called 人情, and it's how acquaintances slowly become friends. Nobody keeps an exact account, but people do notice someone who only ever takes.
+Where the line is|A favor between friends is one thing. Using contacts to get round the rules is another, and most Chinese people make that distinction very clearly. 走后门, "going through the back door", is a criticism. Hiring, exams and public contracts have formal procedures, and companies train their staff on gifts and conflicts of interest. If you're an intern, never offer or accept anything valuable from a client or supplier without telling your manager. For students and newcomers, the practical advice is simple. Build relationships before you need them. Join a club, remember people's names, reply to messages, turn up when you've said you will. Introduce people who might like each other. When you ask for a favor, make it easy to refuse: 不方便的话没关系. How much personal connections matter varies by industry and place, and many young people say they prefer clear rules, because rules are less tiring. Be wary of anyone who tells you that something is only possible through their contacts.

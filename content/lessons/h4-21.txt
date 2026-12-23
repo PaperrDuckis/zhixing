@@ -12,7 +12,7 @@ scene: Auntie Wang, who lived upstairs from their old apartment, has given Alex 
 林安: 王阿姨？！您不是天天在家看孩子吗？|Auntie Wang?! Aren't you home with the kids every day?
 王阿姨: 孩子要看，戏也要唱啊，我从上个世纪就开始唱了！为了今天这二十分钟，我练了三个月。|Kids need watching, but opera needs singing too. I've been at it since the last century! I practiced for three months for today's twenty minutes.
 王浩: 阿姨，您唱得太好了，我一分钟都没睡！|You were wonderful, Auntie. I didn't sleep for a single minute!
-王阿姨: 谢谢。小林，我孙女还等着听你讲故事呢，今天晚上来不来？|Thank you. Alex, my granddaughters are still waiting for one of your stories. Are you coming over tonight?
+王阿姨: 谢谢。小林，我孙女还等着听你讲故事呢，今天晚上你来不来？|Thank you. Alex, my granddaughters are still waiting for one of your stories. Are you coming over tonight?
 ? 林安为什么来看京剧？|Why has Alex come to see Beijing opera?
 - 他从小就喜欢|He has loved it since he was little
 - 王浩很想看|Wang Hao really wanted to

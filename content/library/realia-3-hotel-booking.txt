@@ -13,20 +13,20 @@ You've booked a weekend in Hangzhou. The confirmation arrives, and you want to b
 ## reading
 title: 预订成功！|Your booking is confirmed!|booking confirmation
 您好，您在西湖小院酒店的预订已经成功。|Hello. Your booking at the West Lake Courtyard Hotel is confirmed.
-入住：11月14日，星期六，下午两点以后。|Check-in: Saturday 14 November, after 2 p.m.
-退房：11月16日，星期一，中午十二点以前。|Check-out: Monday 16 November, before noon.
+入住：11月14日，星期六，下午两点以后。|Check-in: Saturday, November 14, after 2 p.m.
+退房：11月16日，星期一，中午十二点以前。|Check-out: Monday, November 16, before noon.
 房间：大床房一间，两个晚上，在三楼，能看见花园。|Room: one double-bed room, two nights, third floor, garden view.
 价格：每晚四百二十元，一共八百四十元，已经付了。|Price: 420 yuan a night, 840 yuan in total. Paid.
-这个价格含早饭，一个房间两份，早上七点到九点半，在一楼餐厅。|The price includes breakfast for two per room, from 7 to 9.30 a.m. in the ground-floor restaurant.
+这个价格含早饭，一个房间两份，早上七点到九点半，在一楼餐厅。|The price includes breakfast for two per room, from 7 to 9:30 a.m. in the first-floor restaurant.
 入住的时候要付两百元押金，退房以后还给您。|A deposit of 200 yuan is payable at check-in and returned after check-out.
 请带好护照，每位客人都要登记。|Please bring your passport. Every guest must be registered.
 如果您到得比较早，可以先把行李放在前台，不要钱。|If you arrive early, you can leave your luggage at reception free of charge.
-取消预订：11月12日晚上六点以前可以免费取消，钱都还给您。|Cancellation: free until 6 p.m. on 12 November, with a full refund.
+取消预订：11月12日晚上六点以前可以免费取消，钱会全部退给您。|Cancellation: free until 6 p.m. on November 12, with a full refund.
 12日晚上六点以后取消，要付第一个晚上的钱。|If you cancel after 6 p.m. on the 12th, you'll be charged for the first night.
 从火车东站坐地铁大约四十分钟，出站以后走十分钟就到了。|From Hangzhou East Station it's about forty minutes by metro, then a ten-minute walk.
 有问题请打电话给前台，二十四小时都有人。|If you have any questions, call reception. Someone's there twenty-four hours a day.
 ## readcheck
-? 11月13日取消预订，会怎么样？|What happens if you cancel on 13 November?
+? 11月13日取消预订，会怎么样？|What happens if you cancel on November 13?
 - 钱都还给你|You get all your money back
 + 要付四百二十元|You pay 420 yuan
 - 要付八百四十元|You pay 840 yuan
@@ -35,7 +35,7 @@ title: 预订成功！|Your booking is confirmed!|booking confirmation
 + 先放行李，然后去玩儿|Leave your luggage and go out
 - 马上进房间休息|Go straight to your room to rest
 - 去餐厅吃早饭|Have breakfast in the restaurant
-= Rooms are ready 下午两点以后 and breakfast ends at 9.30, but reception will keep your luggage.
+= Rooms are ready 下午两点以后 and breakfast ends at 9:30, but reception will keep your luggage.
 ? 入住的时候还要付钱吗？|Do you have to pay anything at check-in?
 - 不用，都付了|No, it's all been paid
 - 要付早饭的钱|Yes, for breakfast

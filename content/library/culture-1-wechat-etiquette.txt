@@ -1,23 +1,23 @@
 ## goals
 Write messages that sound natural and get answers
 ## scene
-Alex sends 王浩's mum a voice message, 李老师 a "hey", and 陈雨欣 a little smiling face. All three go slightly wrong.
+Alex sends 王浩's mom a voice message, 李老师 a "hey", and 陈雨欣 a little smiling face. All three go slightly wrong.
 ## words
 微信|Wēixìn|n|WeChat|我们加个微信吧！|Let's add each other on WeChat!|加微信, 发微信
 语音|yǔyīn|n|voice message|他喜欢发语音，不喜欢写字。|He likes sending voice messages. He doesn't like typing.|发语音, 听语音
 表情|biǎoqíng|n|emoji; sticker|这个表情真好玩儿！|This sticker's so funny!|发表情, 表情包
 在吗|zài ma|phr|are you there? (message opener)|“在吗？”“在，什么事？”|"Are you there?" "Yes, what is it?"
 ## story
-林安: 雨欣，李老师没回我。我昨天问他“在吗”。|Yuxin, Teacher Li hasn't replied. Yesterday I sent him 在吗.
+林安: 雨欣，李老师没回我。我昨天问他“在吗”。|Yuxin, Professor Li hasn't replied. Yesterday I sent him 在吗.
 陈雨欣: 只写了“在吗”？他不知道你有什么事啊！|Just 在吗? He's got no idea what you want!
 林安: 那怎么写？|So what should I write?
-陈雨欣: “老师您好，我是林安。明天我能去找您吗？”|"Hello, sir, this is Alex. May I come and see you tomorrow?"
+陈雨欣: “老师您好，我是林安。明天我能去找您吗？”|"Hello, Professor, this is Alex. May I come and see you tomorrow?"
 林安: 好，写了！……他回了：“可以，两点。”这么快！|OK, done! …He's replied: "Yes, two o'clock." That was quick!
 陈雨欣: 你看！还有，你昨天给我这个小笑脸，你生气了吗？|See? And another thing. You sent me this little smiley yesterday. Were you angry?
 林安: 没有啊！我很高兴，这是笑脸！|No! I was happy. It's a smile!
 陈雨欣: 我们觉得，这个笑脸不是真的高兴。你写“哈哈哈”吧！|To us that smile isn't really happy. Just write 哈哈哈!
 ## check
-? 李老师为什么没回“在吗”？|Why didn't Teacher Li reply to 在吗?
+? 李老师为什么没回“在吗”？|Why didn't Professor Li reply to 在吗?
 - 他的手机坏了|His phone was broken
 + 他不知道林安有什么事|He didn't know what Alex wanted
 - 他不认识林安|He doesn't know Alex
@@ -28,5 +28,5 @@ Alex sends 王浩's mum a voice message, 李老师 a "hey", and 陈雨欣 a litt
 - 林安想吃饭|Alex wanted to eat
 = She asks 你生气了吗？ Many younger people read that plain smile as cold.
 ## culture
-Getting an answer|WeChat is where most of life in China gets organised: classes, rent, deliveries, work. A few habits help. Say what you want in the first message. A lone 在吗？ makes people nervous, since it often comes before a request to borrow money. Start with a greeting, say who you are if you've only just met, then ask. With teachers and clients, write full sentences and use 您. Split long messages into short paragraphs. Think before you send voice messages: they're easy for you and slow for the listener, who may be in class or in a meeting. Many people do love them, older relatives above all, so follow the other person's habit. When you add someone, send your name and how you met straight away. Late at night, wait until morning unless it's urgent. And if someone doesn't answer for a day, it's usually not a message in itself. They saw it on the bus and forgot.
+Getting an answer|WeChat is where most of life in China gets organized: classes, rent, deliveries, work. A few habits help. Say what you want in the first message. A lone 在吗？ makes people nervous, since it often comes before a request to borrow money. Start with a greeting, say who you are if you've only just met, then ask. With teachers and clients, write full sentences and use 您. Split long messages into short paragraphs. Think before you send voice messages: they're easy for you and slow for the listener, who may be in class or in a meeting. Many people do love them, older relatives above all, so follow the other person's habit. When you add someone, send your name and how you met right away. Late at night, wait until morning unless it's urgent. And if someone doesn't answer for a day, it's usually not a message in itself. They saw it on the bus and forgot.
 The dangerous smile|Emoji don't mean the same thing to everyone. The basic WeChat smile looks friendly, and many people over about forty use it that way. A lot of younger users read it as cold, tired or sarcastic. The same goes for 呵呵, which was once a plain laugh and now often sounds like "yeah, right". A single 哦 or 嗯 can feel short. 好的 or 嗯嗯 is warmer. For real laughter, type 哈哈哈, and the more 哈 the better. Stickers (表情包) are a language of their own, and friends send whole conversations of them. Leave them out with a new client until they send one first. Red envelopes (红包) in a group are a small game: open one, say 谢谢老板, and don't always be the one who takes and never gives. Before you share somebody's photo or a screenshot of a chat, ask. Good manners there are the same as anywhere.

@@ -1,0 +1,293 @@
+// Getting around, set 3: travel, wrong turns and things going wrong. Levels 1-4.
+
+# s-t3-exit
+title: 你在几号口？|The wrong exit
+place: metro        cat: daily
+level: 1
+npc: 陈雨欣
+background: You're meeting 陈雨欣 for dumplings at People's Square, a metro station with about twenty exits. You've come up at Exit 2, it's raining, and there's no sign of her. Your phone rings.
+goal: Work out who is standing where, and get to the same exit.
+words: 口|exit, 站|station, 人民广场|People's Square, 雨|rain, 往前走|walk straight ahead
+hint: In a big Shanghai station the exit number matters more than the station name.
+@start 陈雨欣: 喂，林安，你在哪儿？我没看见你。|Hi Alex, where are you? I can't see you.
+> 我到了，我在这儿！|Say you've arrived and you're here.|0|here|这儿 only works if she can see you. On the phone it tells her nothing.
+> 我到了，我在二号口。你呢？|Say you're at Exit 2 and ask about her.|2|two|A number she can check, plus 你呢. That's the whole problem out in the open in one line.
+> 我在人民广场。|Say you're at People's Square.|1|here|True, but so are a few thousand other people. The station has around twenty exits.
+@here 陈雨欣: 哪儿啊？我也在人民广场。你看看，你在几号口？|Where, though? I'm at People's Square too. Have a look: which exit are you at?
+> 二号口。|Say Exit 2.|2|two|几号 asks for a number. You gave one, and nothing else was needed.
+> 我不知道，这儿人很多。|Say you don't know, there are lots of people.|0|look|She can't look for you. Read what's around you before you say 我不知道.
+@look 陈雨欣: 上边有一个很大的数字，你看见了吗？是几？|There's a really big number up above you. Can you see it? What is it?
+> 看见了，是二！|Say you can see it, it's a two.|2|two|看见了 is "I've spotted it". 看 alone only means you looked.
+> 我问一下。……他们说是二号口。|Say you'll ask, then tell her people say it's Exit 2.|2|two|Asking someone is quicker than turning in circles in the rain.
+@two 陈雨欣: 二号口？我在五号口啊！我昨天写了五号口，你没看吗？|Exit 2? I'm at Exit 5! I wrote Exit 5 yesterday. Didn't you read it?
+> 你没写。|Tell her she didn't write that.|0|phone|She did, and it's on both your phones. Check before you say 没.
+> 我看了，可是二号口也很好。|Say you did, but Exit 2 is very nice too.|0|phone|Funny, and it might get a laugh. It doesn't get you any nearer to the dumplings.
+> 对不起，是我看错了。|Apologize: you misread it.|2|rain|看错 = look + wrong. One small word, and she has nothing left to be annoyed about.
+@phone 陈雨欣: 你看看手机。五号口，我写了两次！|Look at your phone. Exit 5. I wrote it twice!
+> 好吧，好吧。|Say all right, all right.|1|rain|It ends the argument, but it sounds as if you're doing her a favor.
+> 啊，真的是五。对不起！|Say oh, it really is a five, and apologize.|2|rain|真的是…… admits that you checked and she was right.
+@rain 陈雨欣: 没事。现在外边下雨呢。你来五号口，还是我去二号口？|No problem. It's raining out there. Will you come to Exit 5, or shall I go to Exit 2?
+> 都可以。|Say either's fine.|1|shoes|She gave you A还是B. 都可以 sounds easy-going but hands the decision, and the rain, back to her.
+> 你来吧，我在这儿吃面包。|Tell her to come. You'll stay here and eat your bread.|0|shoes|You took the wrong exit, and now she gets wet. Your friend will notice.
+> 我去五号口，你在那儿坐一下。|Say you'll go to Exit 5 and she should have a seat.|2|how|Your mistake, so your walk. 坐一下 is a kind little extra.
+@shoes 陈雨欣: 我的鞋是新的，饭店也在五号口这边。|My shoes are new, and the restaurant's on the Exit 5 side anyway.
+> 我的鞋也是新的。|Say your shoes are new too.|0|end-two|Correct use of 也. It's also how two people end up standing at two exits.
+> 好，那我去，你不要来。|Say OK, then you'll go, she shouldn't come.|2|how|那 picks up what she said: "in that case". 不要来 sounds caring here, not bossy.
+@how 陈雨欣: 好。你知道怎么来吗？|OK. Do you know how to get here?
+> 知道，没问题！|Say yes, no problem.|0|end-lost|You don't know. In a station this size, one confident guess costs a quarter of an hour.
+> 不知道。我想坐出租车。|Say no, and that you'd like to take a taxi.|0|taxi|Honest, at least about not knowing. But it's the same station!
+> 不知道。我可以从里边走吗？|Say no, and ask if you can go through the inside.|2|inside|从里边走: 从 + place + 走 tells which way you go. And you'll stay dry.
+@taxi 陈雨欣: 坐出租车？走五分钟就到了！|A taxi? It's a five-minute walk!
+> 可是下雨呢。|Point out that it's raining.|1|inside|Fair point. She has a better answer than a taxi, though.
+> 五分钟？那怎么走？|Say, five minutes? Then how do you get there?|2|inside|怎么走 is the phrase for asking the way on foot. You changed your plan without a fuss.
+@inside 陈雨欣: 你下去，从里边走，里边没有雨。看见“五号口”，再上来。|Go back down and walk through the inside, it's dry there. When you see "Exit 5", come up again.
+> 我下去，看见“五号口”再上来，对吗？|Repeat it: go down, see "Exit 5", then come up, right?|2|order|Repeating directions costs three seconds. 再 here means "and only then".
+> 好好好，再见！|Say OK OK OK, bye!|0|end-lost|You hung up before it had sunk in. Two minutes later all the signs look the same.
+@order 陈雨欣: 对！我现在去点菜。你想吃什么饺子？|Right! I'll go and order now. What kind of dumplings do you want?
+> 我都喜欢，你点吧。|Say you like them all, she can order.|2|end-met|Here 都喜欢 really is helpful: she knows the place, and 你点吧 trusts her.
+> 我想吃面条儿。|Say you'd like noodles.|1|end-met|You're allowed to. But she crossed the city for a dumpling place.
+> 我要很多很多！|Say you want lots and lots!|2|end-met|Doubling 很多 is playful and natural. Not an answer about the filling, but she knows you.
+@end-met! 陈雨欣: 林安，这边！你看，这个是五，那个是二！|Alex, over here! Look, this one's a five, and that one's a two!|You arrive dry and ten minutes late. She orders thirty dumplings and tells the waitress the whole story.
+@end-two! 陈雨欣: 那好吧，我们都不走，看看雨。|Fine, then neither of us moves. We'll watch the rain.|It rains for forty minutes. By then the dumpling place has a line down the street.
+@end-lost! 陈雨欣: 喂？你怎么在九号口？|Hello? Why are you at Exit 9?|You see a lot of the station that day. In the end she comes to get you, new shoes and all.
+
+# s-t3-bus
+title: 这个车去外滩吗？|Right bus, wrong side of the road
+place: lane        cat: daily
+level: 1
+npc: 司机
+background: You want to go to the Bund. A bus with the right number has just pulled up and the doors are open. You've never taken a bus in Shanghai before.
+goal: Find out from the driver whether this bus is going your way, and how to get the right one.
+words: 师傅|polite address for a driver, 外滩|the Bund, 对面|the opposite side, 路|route number, 站|stop
+hint: The same number runs both ways. Ask before the doors close behind you.
+@start 司机: 你好，上车吗？后边还有人呢。|Hello, are you getting on? There are people behind you.
+> 上！|Say yes and get on.|0|on|Quick, but you don't know where it's going. The number alone doesn't tell you the direction.
+> 我去外滩。|Say you're going to the Bund.|1|dir|He can work with that. As a question, 这个车去外滩吗, it would be clearer that you need an answer.
+> 师傅，请问，这个车去外滩吗？|Ask him politely if this bus goes to the Bund.|2|dir|师傅 plus one short question. This is exactly what people in Shanghai call through the door.
+@on 司机: 好，请坐。小朋友，你去哪儿啊？|OK, take a seat. Where are you off to, kid?
+> 我是大学生，不是小朋友。|Say you're a college student, not a kid.|0|dir|小朋友 was meant kindly. And you've answered everything except the question.
+> 我去外滩，对吗？|Say you're going to the Bund, and ask if that's right.|2|dir|对吗 at the end turns your plan into a question. Better late than never.
+@dir 司机: 去外滩？那你坐错车了。我是从外滩来的，现在去火车站。|To the Bund? Then you're on the wrong bus. I've come from the Bund. I'm going to the railway station now.
+> 啊？那我怎么去外滩？|Say, what? Then how do I get to the Bund?|2|cross|You caught 坐错车 and went straight to the useful question.
+> 对不起，请您说慢一点儿，好吗？|Ask him politely to say it more slowly.|2|slow|Good move. 从 and 去 decide everything here, and at bus speed they're easy to miss.
+> 没关系，火车站也很好看。|Say never mind, the railway station's nice to look at too.|0|end-station|A relaxed attitude. It's also a forty-minute ride in the wrong direction.
+@slow 司机: 你看，外滩在后边，我去前边。听懂了吗？|Look, the Bund's behind us. I'm going forward. Did you get that?
+> 听懂了！那您去后边，好吗？|Say yes! Then could he please go backward?|0|back|Grammatically perfect. As a request to a bus driver, less so.
+> 听懂了，我坐错车了。|Say you've got it: you're on the wrong bus.|2|cross|Saying it back in your own words proves that you understood. 听懂了 alone doesn't.
+@back 司机: 哈哈！那车上的人怎么办？他们都去火车站！|Haha! And what about everyone on board? They're all going to the railway station!
+> 他们也可以去外滩。|Say they can go to the Bund too.|0|end-off|One joke is charming. The second one is holding up thirty people.
+> 对不起，对不起！那我怎么去？|Apologize and ask how you should get there.|2|cross|You laughed at yourself and moved on. The whole bus is on your side now.
+@cross 司机: 你下车，去对面坐。对面也有一个车站，看见了吗？|Get off and catch it across the street. There's a stop on that side too. See it?
+> 好，谢谢！|Say OK, thanks.|1|which|Polite, but several buses stop over there. He's just about to tell you which one.
+> “对面”是什么？|Ask what 对面 means.|2|opposite|Take the unknown word and add 是什么. You'll hear 对面 every day in this city.
+> 看见了。那我坐几路车？|Say you see it, and ask which number to take.|2|which|几路 is how you ask for a bus number. You answered him, then asked the next thing you need.
+@opposite 司机: 对面就是那边。你在这边，车站在那边，前边有一个水果店。|Across the street, over there. You're on this side and the stop's on that side, with a fruit shop in front of it.
+> 啊，水果店那儿！我看见了。|Say ah, by the fruit shop, you see it.|2|which|Repeating the landmark shows him you've got the right place.
+> 我不想买水果。|Say you don't want to buy fruit.|0|which|He was giving you a landmark, not a shopping tip.
+@which 司机: 也是二十路，和我这个车一样。不过，是去那边的。|It's also a number 20, same as mine. Only it's going that way.
+> 一样？那我坐您的车。|Say, the same? Then you'll ride with him.|0|end-off|Same number, other direction. That was the part after 不过.
+> 二十路，在对面坐。几站到外滩？|Repeat it: number 20, across the street. Then ask how many stops to the Bund.|2|money|You checked the facts and asked 几站, so you'll know when to stand up.
+> 知道了，二十路。|Say got it, number 20.|1|money|Fine. Asking how many stops would save you from staring at every sign.
+@money 司机: 坐六站。你有两块钱吗？没有的话，手机也可以。|It's six stops. Do you have two kuai? If not, your phone works too.
+> 我有一百块。|Say you have a hundred.|1|change|True, but city buses usually don't give change. That would be a very expensive ride.
+> 我用手机，谢谢师傅！|Say you'll use your phone, and thank him.|2|end-bund|谢谢师傅 on the way out is a small thing that plenty of passengers do. He'll wave.
+@change 司机: 一百？公交车不找钱的。你用手机吧。|A hundred? Buses don't give change. Use your phone.
+> 好，我用手机。谢谢您！|Say OK, you'll use your phone, and thank him.|2|end-bund|不找钱 means "no change given". Now you know it for next time.
+> 那我走路去。|Say then you'll walk.|0|end-walk|You have a phone in your hand and a bus stop thirty meters away.
+@end-bund! 司机: 不客气！看着点儿车，慢慢走！|You're welcome! Watch the traffic, take your time!|You cross at the light, catch the next 20 and count six stops. The river's right there.
+@end-station! 司机: 好吧，那你坐。火车站，最后一站！|All right then, have a seat. Railway station, last stop!|You see a very big clock and a lot of suitcases. Then you ride all the way back.
+@end-off! 司机: 小伙子，快下车吧，我要走了！|Off you get, young man, I have to go!|The doors close behind you and you ask the lady at the fruit shop instead. She walks you to the stop.
+@end-walk! 司机: 走路？要走一个多小时呢！|Walk? That'll take more than an hour!|It takes an hour and twenty minutes. You do find a good bakery on the way.
+
+# s-t3-seat
+title: 这是我的座位吗？|Somebody's in my seat
+place: station        cat: daily
+level: 1
+npc: 先生
+background: Your train to Suzhou leaves in a few minutes. You're sure that seat 8A by the window is yours, but a man is already sitting there with a box of dumplings.
+goal: Find out who's in the wrong place, and get to your seat before the train leaves.
+words: 票|ticket, 座位|seat, 车厢|train car, 前边|ahead, 先生|sir
+hint: Ask before you claim. There's always a small chance that the person in the wrong place is you.
+@start 先生: 你好，有事吗？|Hello, can I help you?
+> 这是我的座位，请你起来。|Say this is your seat and ask him to get up.|0|angry|There's a 请 in it, but it's still an order, and you haven't seen his ticket yet.
+> 不好意思，请问您是几号？|Say excuse me, and ask what his seat number is.|2|his|A question instead of a claim. If one of you is wrong, nobody has lost face yet.
+> 没事，没事。|Say it's nothing.|0|stand|No conflict, but no seat either. You're standing in the aisle with a backpack.
+@angry 先生: 你的座位？我也有票啊！你看！|Your seat? I have a ticket too! Look!
+> 我不看，这是我的！|Say you won't look, it's yours!|0|end-staff|If you won't look at his ticket, all that's left is who can be louder.
+> 对不起，我们看看票，好吗？|Apologize and suggest looking at the tickets.|2|his|我们看看 makes it a job for two people instead of a fight between them.
+@stand 先生: 你的座位在哪儿？你有票吗？|Where's your seat? Do you have a ticket?
+> 有，我是八A。您呢？|Say yes, you're 8A, and ask about him.|2|his|There it is, politely: your number, then 您呢. That was all you needed at the start.
+> 我喜欢站着。|Say you like standing.|0|his|It's half an hour to Suzhou, so you could. But you paid for a window.
+@his 先生: 我是八A，你看，没错啊。|I'm 8A. Look, that's right.
+> 我也是八A！您的车是几点的？|Say you're 8A too, and ask what time his train is.|2|car|Good detective work. Same seat, so check the next thing on the ticket.
+> 那您的票错了。|Tell him that his ticket's wrong, then.|0|car|Tickets are rarely wrong. People often are. You'll want that sentence back in a minute.
+> 两个八A？怎么会？|Say, two 8As? How can that be?|1|car|A natural reaction. Now compare the rest of the ticket.
+@car 先生: 我的是十点十分，去苏州，六号车厢，八A。你的是几号车厢？|Mine's 10:10 to Suzhou, car 6, seat 8A. Which car are you in?
+> 也是六号。|Say you're in car 6 as well.|0|look|You said that without looking. The one number you haven't checked is the one that matters.
+> 我看看……五号车厢。这儿是几号？|Check, say car 5, and ask which car this is.|2|six|我看看 buys you a second, and you asked the right question before he had to.
+@look 先生: 你再看一下。我看见一个“五”。|Look again. I can see a five.
+> 五是我的，不是您的。|Say the five is yours, not his.|1|six|Well, yes. That's what he's trying to tell you.
+> 啊，真的是五号！这儿不是五号吗？|Say oh, it really is car 5. Isn't this car 5?|2|six|不是……吗 asks gently: "isn't this…?" Now he can help you.
+@six 先生: 这儿是六号车厢，五号在前边。|This is car 6. Car 5 is up ahead.
+> 对不起，是我错了！|Apologize: you're the one who's wrong.|2|eat|是我错了 puts the mistake where it belongs. Said quickly and with a smile, it's over at once.
+> 那我可以坐这儿吗？|Ask if you can sit here, then.|0|mine|He has the right ticket and a lap full of dumplings.
+> 哦。|Say oh.|0|eat|A bare 哦 is chilly after he's helped you. Add 不好意思 or 谢谢.
+@mine 先生: 你坐这儿？那我坐哪儿？|You sit here? Then where do I sit?
+> 您说得对，不好意思。|Say he's right, and apologize.|2|eat|您说得对 is a graceful way to climb down.
+> 您坐五号车厢吧。|Say he can sit in car 5.|0|end-staff|You're asking a man with the right ticket to move so you don't have to walk.
+@eat 先生: 没事，我也坐错过。来，吃一个饺子吧！|It's fine, I've sat in the wrong seat before too. Here, have a dumpling!
+> 不吃。|Say no.|0|bag|不吃 is what you'd say to your mom. To a stranger who's being kind: 不用了，谢谢您.
+> 谢谢您！真好吃！|Thank him and say it's delicious.|2|bag|One dumpling, one compliment. Taking a small thing gracefully is good manners too.
+> 谢谢您，我吃饭了。|Thank him and say you've eaten.|2|bag|我吃饭了 is the standard gentle no. Nobody checks.
+@bag 先生: 快去吧，还有两分钟！从里边走，不要下车。|Off you go, two minutes left! Go through the inside. Don't get off the train.
+> 好，我从里边走。谢谢您，再见！|Say OK, you'll go through the inside, thank him and say goodbye.|2|end-seat|You repeated the important bit. That's the difference between hearing advice and taking it.
+> 好，我从外边走，外边没有人。|Say OK, you'll go along the outside, there's nobody there.|0|end-door|There's nobody there because the train is about to leave.
+@end-seat! 先生: 再见！座位是五号车厢，八A！|Bye! Car 5, seat 8A!|8A in car 5 is empty, by the window, with sun on it. You text 陈雨欣 about the dumpling.
+@end-door! 先生: 哎，不要下车！车要开了！|Hey, don't get off! It's about to leave!|You jump back in one second before the doors shut. The conductor has seen it all, and says so.
+@end-staff! 先生: 好吧，我们问一下工作人员。|Right, let's ask the staff.|The conductor reads both tickets aloud, slowly, to the whole car. You walk to car 5 with red ears.
+
+# s-t3-bag
+title: 帮我看一下包，好吗？|Watching a stranger's bag
+place: station        cat: daily
+level: 1
+npc: 女士
+background: You're waiting for a train to Nanjing with a huge backpack, and you need the restroom. The woman beside you looks friendly. There's a soft bag with little holes in it on her lap.
+goal: Get someone to watch your backpack for five minutes without leaving anything valuable in it.
+words: 洗手间|restroom, 看包|watch a bag, 帮|help, 女士|lady, 拿着|be holding
+hint: 看 in the first tone, kān, means to watch over something. In the fourth tone, kàn, it only means to look at it.
+@start 女士: 这儿没有人，你坐吧。|Nobody's sitting here. Have a seat.
+> 你看我的包。|Tell her to look at your bag.|0|look|Said like this, it means "look at my bag!" You need 帮我, 一下 and 好吗, and the first tone.
+> 谢谢！请问，您坐几点的车？|Thank her and ask what time her train is.|2|chat|Friendly, and very clever: you need someone who'll still be here in five minutes.
+> 谢谢。|Thank her and sit down.|1|chat|Fine. She seems happy to talk, so she'll start.
+@look 女士: 你的包？很好看啊，在哪儿买的？|Your bag? It's very nice. Where did you buy it?
+> 在美国买的，三十块。|Say you bought it in America for thirty bucks.|1|chat|You're now having a pleasant chat about backpacks. You still need the restroom.
+> 谢谢！不是，我想去洗手间，您能帮我看一下吗？|Thank her, say that's not it: you'd like to go to the restroom, could she watch it?|2|long|A good rescue: reason first, then 能帮我……吗. Now 看 can only mean one thing.
+@chat 女士: 我坐三点的车去杭州。你呢？|I'm on the three o'clock to Hangzhou. How about you?
+> 我去南京。|Say you're going to Nanjing.|1|need|A proper answer, but the clock is ticking, and so are you.
+> 我去南京，四点的车。我想去一下洗手间，您能帮我看一下包吗？|Say Nanjing at four, then ask if she'd watch your bag while you go to the restroom.|2|long|Small talk, then the favor, with the reason. 去一下 and 看一下 both say "this is quick".
+@need 女士: 南京很好。你怎么了？不舒服吗？|Nanjing's nice. What's wrong? Aren't you feeling well?
+> 没事，没事。|Say it's nothing.|0|end-hold|She handed you the perfect opening. 没事 closes it again.
+> 我想去洗手间，可是包很大。您能帮我看一下吗？|Say you need the restroom but your bag's huge, and ask if she'd watch it.|2|long|Problem, then request. Anyone who has traveled alone understands this one.
+@long 女士: 可以啊。你去多长时间？我三点要走。|Sure. How long will you be? I have to go at three.
+> 一会儿。|Say a little while.|1|exact|一会儿 can be two minutes or forty. She has a train, so give her a number.
+> 我去洗手间，再去吃饭，再喝咖啡。|Say you'll go to the restroom, then eat, then have a coffee.|0|no|She offered to help, not to take a job. Keep a favor small.
+> 五分钟，好吗？|Say five minutes, if that's OK.|2|inside|A number and 好吗. Now she can say yes without worrying about her train.
+@exact 女士: 一会儿是几分钟？|How many minutes is a little while?
+> 五分钟！|Say five minutes!|2|inside|几分钟 wants a number. There it is.
+> 我不知道，要看人多不多。|Say you don't know, it depends how many people there are.|1|inside|Honest. The line in a railway station restroom is a mystery to everyone.
+@no 女士: 那不行，我三点就走了。|Then I can't. I'm leaving at three.
+> 对不起，那我只去洗手间，五分钟。|Apologize and say you'll only go to the restroom, five minutes.|2|inside|You cut the request down to what she offered in the first place. That works.
+> 没关系，包在这儿，您走吧。|Say that's fine, she can leave, the bag will stay here.|0|end-gone|A big bag with no owner in a railway station. Somebody will notice, and it won't be a thief.
+@inside 女士: 好。包里有钱和手机吗？|OK. Is there any money or a phone in it?
+> 您为什么问这个？|Ask why she wants to know.|0|take|It sounds as if you suspect her. She's asking because she doesn't want the responsibility.
+> 没有，钱、手机和护照，我都拿着。|Say no, you've got your money, phone and passport on you.|2|cat|Exactly right. Kind strangers are common, but a passport stays in your pocket.
+> 有，都在里边。|Say yes, it's all in there.|0|take|Trusting, and maybe true. But now she's guarding your whole life while she worries about her train.
+@take 女士: 钱和手机，你都拿着吧。没有了怎么办？|Take your money and phone with you. What if they went missing?
+> 您说得对，我现在拿。|Say she's right, you'll get them now.|2|cat|She's protecting both of you. 您说得对 thanks her for it.
+> 没事，您是好人。|Say it's fine, she's a good person.|0|cat|Sweet, but you've known her for four minutes. She pulls out your wallet and hands it to you.
+@cat 女士: 好，你去吧。你回来以后，也帮我看一下它，好吗？我想去买水。|All right, off you go. When you're back, will you watch this one for me too? I'd like to go buy some water.
+> 它？它是谁？|Ask who "it" is.|2|where|It's 它, the pronoun for animals and things, and you noticed something odd. Look at those little holes.
+> 好，没问题！|Say sure, no problem.|2|end-cat|One favor for another, straight away. You'll find out what "it" is in a moment.
+> 对不起，我很忙。|Say sorry, you're very busy.|0|end-hm|Your train's at four and she just watched your bag. This one will be remembered all the way to Hangzhou.
+@where 女士: 在这个包里，在睡觉呢。它叫米饭。|In this bag, asleep. His name's Rice.
+> 猫！真好看！我五分钟后回来。|Say it's a cat, how pretty, and you'll be back in five minutes.|2|end-cat|You admired the cat and repeated your promise. You now have a friend for life.
+> 它吃人吗？|Ask if it eats people.|2|end-cat|A silly question that everybody with a cat enjoys.
+@end-cat! 女士: 它喜欢你！我去买水，也给你买一个面包。|He likes you! I'll go get water, and I'll get you a bun too.|Your bag's safe, your hands are clean, and there's a fat white cat asleep on your knees until 2:55.
+@end-hm! 女士: ……好吧。你快去快回。|…All right. Be quick, then.|She does watch your bag. When you get back she nods and moves to another seat with her cat.
+@end-hold! 女士: 好吧。你喝水吗？|All right. Would you like some water?|No, you wouldn't. You carry the backpack into a very small stall and get stuck in the door.
+@end-gone! 女士: 哎，不行，不行！你的包！|Hey, no, no! Your bag!|When you come back, two station guards are standing around your backpack. You explain it four times.
+
+# s-t3-ferry
+title: 坐船去对面|The two-kuai ferry
+place: bund        cat: daily
+level: 1
+npc: 工作人员
+background: You've heard that you can cross the Huangpu River on an ordinary ferry for about two yuan. You've found a pier near the Bund, and a man in a blue jacket is standing at the gate.
+goal: Get on the right boat, at the ordinary price, and know how to get back.
+words: 船|boat, 对面|the other side, 工作人员|staff member, 浦东|Pudong, 块|yuan
+hint: There are big sightseeing boats and small ferries. Say where you want to go, not only "boat".
+@start 工作人员: 你好，坐船吗？|Hello, are you taking the boat?
+> 坐。|Say yes.|1|kind|坐 is a complete answer in Chinese, but which boat? He'll have to ask.
+> 你好！我想去对面，坐哪个船？|Say hello, you'd like to get to the other side, which boat is it?|2|kind|Where you're going first, then 哪个. He can't send you to the wrong pier now.
+> 我要大船！|Say you want a big boat!|0|big|You saw the one with the lights. It costs about sixty times as much and brings you back here.
+@kind 工作人员: 大船一百二十块，坐一个小时，再回到外滩。小船两块，去浦东。你坐哪个？|The big boat's 120, it takes an hour and comes back to the Bund. The small one's two kuai and goes to Pudong. Which do you want?
+> 小船，我去浦东。|Say the small one, you're going to Pudong.|2|pay|He gave you two choices, and you answered with the choice and the reason.
+> 大船！|Say the big one!|1|big|A lovely trip, if that's what you want. But it doesn't go to the other side.
+> 一百二十块？太贵了！|Say 120? Too expensive!|1|pay|太……了 is right. But he doesn't set the price, and you haven't told him what you do want.
+@big 工作人员: 大船晚上七点开，在那边坐。现在是下午两点。|The big boat leaves at seven this evening, from over there. It's two in the afternoon now.
+> 那我坐小船。|Say then you'll take the small one.|2|pay|那 shows you've changed your mind because of what he said. Quick and natural.
+> 没关系，我在这儿坐五个小时。|Say that's OK, you'll sit here for five hours.|0|end-sit|Your time expression is perfect. Your afternoon isn't.
+@pay 工作人员: 好，小船两块。你有零钱吗？|OK, the small one's two kuai. Do you have change?
+> 我有一百块。|Say you have a hundred.|0|hundred|零钱 is small money. A hundred for a two-yuan ticket makes nobody happy.
+> “零钱”是什么？|Ask what 零钱 is.|2|hundred|Good question. It's short, and you'll hear it at every fruit stand.
+> 没有。用手机可以吗？|Say no, and ask if you can use your phone.|2|back|Straight answer, then another way. It's what most people here do.
+@hundred 工作人员: 零钱就是一块、五块、十块。一百块的，我没有钱找你。用手机吧。|Change means ones, fives and tens. I can't break a hundred. Use your phone.
+> 好，用手机。|Say OK, your phone, then.|2|back|Short is fine. You're holding a phone and he's holding a scanner.
+> 那我不给钱，可以吗？|Ask if you can just not pay, then.|0|back|He laughs, and points at the code. It's two yuan.
+@back 工作人员: 好了。你今天还回来吗？|Done. Are you coming back today?
+> 不知道。|Say you don't know.|1|last|Fair enough. He's about to tell you why he asked.
+> 回来。几点没有船？|Say yes, and ask what time the boats stop.|2|last|You guessed what was behind the question. 几点没有船 is simple, and it does the job.
+> 你为什么问我？|Ask why he's asking.|0|last|It comes out suspicious. He's only trying to make sure you don't get stuck in Pudong.
+@last 工作人员: 我们这儿晚上九点是最后一个船。九点以后，你坐地铁吧。|The last boat from here is at nine this evening. After nine, take the metro.
+> 九点的船，对吗？我八点半来。|Check: the nine o'clock boat, right? You'll come at half past eight.|2|gate|Checking the time and leaving a margin. Last boats don't wait for anyone.
+> 好，九点以后我坐船回来。|Say OK, you'll take the boat back after nine.|0|night|以后 is "after". You've just planned to take a boat that isn't there.
+@night 工作人员: 不是！九点以后没有船了！|No! There are no boats after nine!
+> 啊，我听错了。九点前回来！|Say oh, you misheard: back before nine!|2|gate|听错 is look-alike cousin 看错 for the ears. 前 fixes the whole plan.
+> 那我在浦东睡觉。|Say you'll sleep in Pudong, then.|1|gate|He laughs. There's a metro line under the river, too.
+@gate 工作人员: 船来了。你看，他们还没下来呢。|Here's the boat. Look, they haven't got off yet.
+> 好，请他们先下。|Say OK, let them off first.|2|side|先 = first. 先下后上, off before on, is written on every metro platform too.
+> 我很小，我可以上去。|Say you're small, you can squeeze on.|0|side|You and a hundred people with e-bikes, going in opposite directions. You wait anyway.
+@side 工作人员: 现在可以上了。里边有椅子，外边有点儿冷。|You can get on now. There are seats inside. It's a bit cold outside.
+> 我坐里边。|Say you'll sit inside.|1|end-in|Warm and sensible. It's a ten-minute crossing, and the view is outside.
+> 在哪儿能看见外滩？|Ask where you can see the Bund from.|2|end-view|Ask the person who does this trip thirty times a day.
+@end-view! 工作人员: 外边，后边！你看，外滩在那儿！|Outside, at the back! Look, there's the Bund!|Ten minutes, two yuan, and the whole skyline to yourself between two delivery riders.
+@end-in! 工作人员: 好，去里边坐吧。|Right, go and sit inside.|You get to Pudong warm and dry, having seen the back of somebody's jacket. On the way home you stand outside.
+@end-sit! 工作人员: 五个小时？好吧，那边有椅子。|Five hours? All right, there are chairs over there.|You see eleven ferries come and go. At six you give up and take one.
+
+# s-t3-boy
+title: 小朋友，你怎么了？|A little boy on his own
+place: mall        cat: daily
+level: 1
+npc: 小朋友
+background: It's Saturday at a busy mall. A small boy in a yellow coat is standing alone by the escalator, crying. Nobody else has stopped.
+goal: Find out who he is and get his mother found, without taking him away from where he is.
+words: 小朋友|kid, 广播|loudspeaker announcement, 哭|cry, 红的|the red one, 找|look for
+hint: Small sentences, a quiet voice, and stay where people can see you. His mother is looking for him too.
+@start 小朋友: 妈妈……妈妈……|Mommy… Mommy…
+> 你好！你怎么了？|Say hi and ask what's wrong.|2|cry|怎么了 is the right question for anyone who looks upset, whether they're five or fifty.
+> 来，和我走。|Tell him to come with you.|0|no|You mean well. But a stranger leading a crying child away is exactly what people worry about.
+> 你妈妈在哪儿？|Ask where his mom is.|1|cry|If he knew that, he wouldn't be crying. Start with him: 你怎么了?
+@no 小朋友: 我不去！妈妈说，不认识的人，我不能和他走！|I'm not going! Mommy says I can't go with people I don't know!
+> 我是好人！|Say you're a good person!|0|name|That's what everybody says. He's five, and he isn't fooled.
+> 你妈妈说得对！我们不走，就在这儿。|Say his mom's right: you're not going anywhere, you're staying right here.|2|name|You took his mother's side, so now you're a little less of a stranger.
+@cry 小朋友: 我看不见妈妈了……|I can't see Mommy anymore…
+> 不要哭了！|Tell him to stop crying!|0|loud|It has never worked on anyone. It works even less on somebody who's five.
+> 没事，我在这儿。你叫什么名字？|Say it's OK, you're here, and ask his name.|2|name|Comfort first, then an easy question that he can answer.
+> 我也看不见我妈妈，她在美国。|Say you can't see your mom either, she's in America.|1|name|Surprisingly effective. He stops crying to think about it.
+@loud 小朋友: 妈妈！妈妈！|Mommy! Mommy!
+> 对不起，对不起。你看，我坐下了。你几岁了？|Apologize, sit down next to him and ask how old he is.|2|name|Getting down to his height does more than any sentence. 几岁 is for children; you'd ask an adult 多大.
+> 你吃苹果吗？|Ask if he'd like an apple.|1|name|Kind, but many parents teach their kids not to take food from strangers. He shakes his head.
+@name 小朋友: 我叫乐乐。你说话很好玩儿。你不是中国人吗？|My name's Lele. You talk funny. Aren't you Chinese?
+> 我问你，你妈妈呢？|Say you're the one asking: where's his mom?|0|mom|He was just starting to like you. A minute of chat is what keeps him calm.
+> 我是美国人。乐乐，你几岁了？|Say you're American, and ask Lele how old he is.|2|age|You answered him seriously and used his name. Now he'll talk to you.
+> 不好玩儿。|Say it's not funny.|0|age|He wasn't being mean. Children say what they hear.
+@age 小朋友: 五岁！我会写我的名字！|Five! I can write my name!
+> 真好！那你知道妈妈的名字吗？|Say that's great, and ask if he knows his mom's name.|2|mom|Praise, then the thing you really need. 那 links the two so smoothly that he doesn't notice.
+> 我也会写我的名字。|Say you can write your name too.|1|mom|You're bonding. But somewhere in this mall a mother is running from store to store.
+@mom 小朋友: 知道！她叫妈妈。|Yes! She's called Mommy.
+> 不对，不是这个名字。|Say no, not that name.|0|phone|From where he stands, it's completely right. Try another way in.
+> 哈哈，好。妈妈的电话是多少，你会说吗？|Laugh, say OK, and ask if he can say his mom's phone number.|2|phone|You didn't correct him, you just tried the next door. Some kids know the number by heart.
+@phone 小朋友: 会！一三八……后边的，我不会了。|Yes! One three eight… I don't know the rest.
+> 你再想想！|Tell him to think again!|0|clothes|Now it's a test, and his lip is starting to tremble. Move on to something he can see in his head.
+> 没关系。妈妈今天穿什么衣服？|Say never mind, and ask what his mom's wearing today.|2|clothes|Perfect. It's something a child can answer, and something other people can look for.
+> 我给一三八打电话。|Say you'll call 138.|0|clothes|Eleven digits in a Chinese cell number. You're eight short.
+@clothes 小朋友: 红的！她的包里有我的面包。|Red! She's got my bun in her bag.
+> 好，我们去外边找妈妈。|Say OK, let's go look for Mommy outside.|0|end-out|Lost children are found faster when they stay put. And you're leading him to the door.
+> 看见那个姐姐了吗？她在这儿上班。我请她来，好吗？|Point out a young woman who works here and ask if you can call her over.|2|guard|You stay together, in full view, and bring in someone with a uniform and a loudspeaker.
+> 我们在这儿坐着，妈妈会来的。|Say you'll sit here, Mommy will come.|1|guard|Staying put is right. Getting a staff member as well makes it much quicker.
+@guard 小朋友: 好。可是，你不要走，好吗？|OK. But don't go away, all right?
+> 我还有课，再见！|Say you have class, bye!|0|end-alone|He's safe with the staff. But you were the one he trusted, and he asked you nicely.
+> 我不走。我们一起听广播，好吗？|Say you're not going: shall we listen for the announcement together?|2|end-mom|You promised, and gave him something to do. Listening for his own name takes his mind off it.
+@end-mom! 小朋友: 妈妈！妈妈！这个哥哥说话很好玩儿！|Mommy! Mommy! This guy talks funny!|His mother arrives in a red coat, out of breath, and thanks you nine times. You're given half a bun.
+@end-alone! 小朋友: 哥哥再见……|Bye…|His mom comes three minutes later. You read about it in his face from the top of the escalator, and wish you'd stayed.
+@end-out! 小朋友: 妈妈！那是我妈妈！|Mommy! That's my mommy!|She sees a stranger walking her son to the exit. It takes ten minutes and a security guard to calm her down.
