@@ -1,0 +1,40 @@
+## goals
+Follow a podcast interview and hear how someone feels about his work
+## scene
+An episode of a podcast about people who work while the city sleeps. You're listening on the way home.
+## words
+面包房|miànbāofáng|n|bakery|楼下的面包房六点就开门了。|The bakery downstairs opens at six.|开面包房, 在面包房工作
+奶奶|nǎinai|n|(here) polite word for an old lady|门口的奶奶每天卖花。|The old lady at the gate sells flowers every day.|老奶奶
+孙子|sūnzi|n|grandson|她孙子今年上小学了。|Her grandson started elementary school this year.|小孙子
+鸡汤|jītāng|n|chicken soup|感冒了就喝点儿鸡汤。|If you've got a cold, have some chicken soup.|一碗鸡汤
+## reading
+title: 夜里两点上班的人|The man who starts work at 2 a.m.|podcast interview
+女主持：今天的客人姓孟，在一家面包房工作。孟师傅，您每天几点上班？|Our guest today is Mr. Meng, who works in a bakery. Mr. Meng, what time do you start work?
+孟师傅：夜里两点。我出门的时候，路上只有我和猫。|Two in the morning. When I leave home, it's just me and the cats on the street.
+女主持：您不累吗？|Don't you get tired?
+孟师傅：第一年特别累，天天想换工作。|The first year was exhausting. I wanted to quit every day.
+女主持：那为什么没换？|So why didn't you?
+孟师傅：因为一位奶奶。她每天早上六点来买一个小面包，走的时候都说：“今天的比昨天的好。”|Because of an old lady. She'd come in at six every morning for one small roll, and every time she left she'd say, "Today's is better than yesterday's."
+孟师傅：有一次我生病了，三天没去。我回来那天，她没买面包，给我带来了一碗鸡汤。|Once I was sick and didn't go in for three days. The day I came back, she didn't buy a roll. She brought me a bowl of chicken soup.
+女主持：真好。那这个工作最难的是什么？|How lovely. So what's the hardest part of the job?
+孟师傅：不是早起，是见不到朋友。他们下班了，我该睡觉了。|It isn't getting up early. It's not seeing my friends. When they get off work, it's my bedtime.
+女主持：那位奶奶现在还来吗？|Does the old lady still come?
+孟师傅：天天来。去年我才知道，她牙不好，不能吃面包，都是给她孙子买的。|Every day. I only found out last year that she has bad teeth and can't eat bread. She buys it for her grandson.
+女主持：那她怎么知道“今天的比昨天的好”？|Then how does she know today's is better than yesterday's?
+孟师傅：我也问了。她说：“我不知道面包好不好。我看你那么累，想让你高兴一下。”|I asked her that too. She said, "I've no idea about the bread. You looked so tired, I wanted to cheer you up."
+## readcheck
+? 孟师傅觉得工作里最难的是什么？|What does Mr. Meng find hardest about his job?
+- 夜里两点起床|Getting up at two
++ 没有时间见朋友|Having no time to see friends
+- 天天做一样的面包|Making the same bread every day
+= 不是早起，是见不到朋友.
+? 他为什么一直没换工作？|Why did he never change jobs?
++ 一位客人让他觉得很高兴|A customer made him feel good
+- 他找不到别的工作|He couldn't find another job
+- 他喜欢晚上安静的路|He likes the quiet streets at night
+= 为什么没换？ 因为一位奶奶.
+? 去年他知道了什么？|What did he find out last year?
+- 奶奶不喜欢他的面包|The old lady doesn't like his bread
+- 奶奶的孙子也做面包|Her grandson makes bread too
++ 奶奶自己没吃过那些面包|The old lady never ate the bread herself
+= 她牙不好，不能吃面包，都是给她孙子买的. She said it to be kind.

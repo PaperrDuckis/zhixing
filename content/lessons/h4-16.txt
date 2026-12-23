@@ -12,7 +12,7 @@ scene: At the hospital, before they see the doctor. Wang Hao has just learned th
 护士: 好了，抽完了。|All right, all done.
 王浩: 好了？我怎么一点儿都不疼？|Done? How come it didn't hurt at all?
 护士: 因为疼的是他。你看看他的胳膊。|Because he's the one who's hurting. Look at his arm.
-林安: ……你的力气，不得不说，真的很大。|… I have to say, you've got quite a grip.
+林安: ……不得不说，你的力气真大。|… I have to say, you've got quite a grip.
 ? 护士在给王浩做什么？|What is the nurse doing to Wang Hao?
 - 打针|Giving him a shot
 + 抽血|Taking blood

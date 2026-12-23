@@ -1,0 +1,45 @@
+## goals
+Note down what to bring and when to arrive
+Follow the exceptions in a spoken announcement
+## scene
+Pick-up time at a kindergarten. The children are still putting on their shoes, and their teacher has come out to talk to the parents.
+## words
+家长|jiāzhǎng|n|parent (of a schoolchild)|老师每个月给家长打一次电话。|The teacher calls the parents once a month.|各位家长
+雨衣|yǔyī|n|raincoat|骑车的时候，穿雨衣比打伞安全。|On a bike, a raincoat's safer than an umbrella.|穿雨衣
+猴子|hóuzi|n|monkey|那只猴子拿走了我的帽子。|That monkey took my hat.|一只猴子
+群|qún|n|(chat) group|时间改了，我在群里说过。|The time's changed. I said so in the group.|家长群, 微信群
+## reading
+title: 明天去动物园|Tomorrow we're going to the zoo|class announcement
+方老师: 各位家长，孩子们还在穿鞋，我先说一下明天去动物园的事。|Parents, while the children are getting their shoes on, let me tell you about tomorrow's trip to the zoo.
+方老师: 八点二十开车，请八点以前送到。平时迟到了我们可以等，明天不行，司机不等。|The bus leaves at eight twenty, so please have them here before eight. We can usually wait if you're late, but not tomorrow. The driver won't.
+方老师: 早饭在家吃，水自己带，午饭我们准备。零食别带，特别是巧克力。去年有个孩子拿巧克力给猴子看，猴子跟了我们一路。|Have breakfast at home and bring your own water. We'll provide lunch. No snacks, and especially no chocolate. Last year a child showed a monkey some chocolate, and it followed us the whole way.
+妈妈: 老师，明天可能下雨，还去吗？|It might rain tomorrow. Are you still going?
+方老师: 小雨照样去，穿雨衣，别带伞。二十五把伞打开，我就看不见孩子了。|If it's light rain, yes. Raincoats, please, not umbrellas. Once twenty-five umbrellas go up, I can't see the children.
+方老师: 要是大雨，就改到星期五。明天早上六点半，我在群里通知大家。|If it's heavy rain, we'll move it to Friday. I'll let everyone know in the group at six thirty tomorrow morning.
+妈妈: 老师，那下午几点来接孩子？|And what time do we pick them up in the afternoon?
+方老师: 三点半，比平时早一个小时，还是在这个门口。|Three thirty, an hour earlier than usual, at this same gate.
+方老师: 最后一件事，家长不能跟着去。去年有一位爷爷，在树后面躲了一天。|One last thing: parents and grandparents can't come along. Last year one grandfather spent the whole day hiding behind trees.
+爷爷: 那是谁啊？这么大年纪，真不像话。|Who was that? Shocking behavior, at his age.
+方老师: 他戴的帽子，跟您今天这顶一样。|He was wearing a hat just like the one you've got on today.
+爷爷: 哦。那我明天换一顶。|Oh. I'll wear a different one tomorrow, then.
+## readcheck
+? 明天最晚几点送孩子？|What's the latest the children can be dropped off tomorrow?
+- 六点半|6:30
++ 八点|8:00
+- 八点二十|8:20
+= 八点二十开车，请八点以前送到. 6:30 is when she'll post about the weather.
+? 明天要是下小雨，怎么办？|What happens if there's light rain tomorrow?
+- 改到星期五去|The trip moves to Friday
+- 带一把伞|Bring an umbrella
++ 穿雨衣，照样去|Wear a raincoat and go anyway
+= 小雨照样去，穿雨衣，别带伞. Only heavy rain moves it to Friday.
+? 孩子明天应该带什么？|What should the children bring tomorrow?
++ 水|Water
+- 午饭|Lunch
+- 零食|Snacks
+= 水自己带，午饭我们准备。零食别带.
+? 爷爷最后一句话说明了什么？|What does Grandpa's last line tell you?
+- 他明天要在家休息|He's staying home tomorrow
++ 他明天还想跟着去|He's planning to follow them again tomorrow
+- 他想送老师一顶帽子|He wants to give the teacher a hat
+= He was the one behind the trees, and 换一顶 is his plan for not being recognized.

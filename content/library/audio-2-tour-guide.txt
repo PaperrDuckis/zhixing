@@ -1,0 +1,36 @@
+## goals
+Remember when and where to be back at the bus
+## scene
+You've joined a one-day bus tour of an old water town. The guide talks fast, and she'll only say this once.
+## words
+导游|dǎoyóu|n|tour guide|导游说这里可以拍照。|The guide says we can take photos here.|女导游, 问导游
+街|jiē|n|street|这条街上有很多小饭馆。|There are lots of little restaurants on this street.|老街, 一条街
+记住|jìzhù|v|to remember; to memorize|你记住他的电话了吗？|Have you memorized his number?|记住号码, 记不住
+车号|chēhào|n|bus or license plate number|你看见那辆车的车号了吗？|Did you see that car's number?|看车号
+## reading
+title: 车号五八二|Bus 582|tour guide talk
+导游：大家看这边！这条老街有六百多年了，两边都是茶店和小饭馆。|Look this way, everyone! This old street goes back more than six hundred years. There are tea shops and little restaurants all along both sides.
+导游：现在是十点一刻。我们十一点半上车，不在这儿，在后门上车！|It's 10:15 now. We get back on the bus at 11:30. Not here: at the back gate!
+导游：我们的车是白色的。外面白色的车有十几辆，所以请记住车号，五八二。|Our bus is white. There are over a dozen white buses out there, so please remember the number: 582.
+导游：想买茶的，别在第一家买，往里走，越走越便宜。|If you want to buy tea, don't buy it at the first shop. Keep walking. The farther you go, the cheaper it gets.
+导游：洗手间在左边。车上没有，现在就去！|The restrooms are on the left. There isn't one on the bus, so go now!
+女生：导游，早上坐我旁边的先生呢？|Excuse me, where's the man who was sitting next to me this morning?
+导游：他刚才没听车号，上了别人的车，现在在去苏州的路上。|He didn't listen for the number and got on somebody else's bus. He's on his way to Suzhou now.
+导游：所以，大家告诉我，车号是多少？|So tell me, everyone, what's our number?
+大家：五八二！|582!
+## readcheck
+? 几点上车，在哪儿？|When and where do you get back on the bus?
+- 十点一刻，后门|10:15, back gate
++ 十一点半，后门|11:30, back gate
+- 十一点半，这里|11:30, right here
+= 我们十一点半上车，不在这儿，在后门上车！ 10:15 is the time now.
+? 想买便宜的茶，去哪儿买？|Where should you buy tea if you want it cheap?
+- 第一家店|The first shop
+- 车上|On the bus
++ 往里走，后面的店|Shops farther in
+= 别在第一家买，往里走，越走越便宜.
+? 早上的那位先生怎么了？|What happened to the man from this morning?
++ 他坐错车了|He got on the wrong bus
+- 他去洗手间了|He went to the restroom
+- 他还在买茶|He's still buying tea
+= 上了别人的车，现在在去苏州的路上.

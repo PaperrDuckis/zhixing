@@ -1,0 +1,35 @@
+## goals
+Decide whether to answer a personal ad
+## scene
+A sheet of paper on the wall by the campus supermarket. Someone has already written on the bottom in pencil.
+## words
+做饭|zuòfàn|v|to cook|今天谁做饭？|Who's cooking today?|会做饭, 学做饭
+英语|Yīngyǔ|n|English|你的英语真好！|Your English is really good!|说英语, 学英语
+上个星期|shàng ge xīngqī|phr|last week|上个星期我们没有课。|We didn't have class last week.|上个星期天
+米饭|mǐfàn|n|rice|再来一个米饭，谢谢！|Another rice, please!|吃米饭, 做米饭
+## reading
+title: 你做饭，我说英语|You cook, I'll speak English|ad
+我是英国人，今年二十二岁，在这儿上大学。|I'm British, twenty-two, and a student here.
+我不会做饭。上个星期，我吃了七天面包。|I can't cook. Last week I ate bread for seven days.
+你会做饭吗？你想学英语吗？|Can you cook? Do you want to learn English?
+你来做晚饭，我和你说一个小时英语。|Come and make dinner, and I'll speak English with you for an hour.
+我不要钱，我要吃米饭！|I don't want money. I want rice!
+我星期二和星期四晚上在家。|I'm home on Tuesday and Thursday evenings.
+请在下边写你的名字和电话。|Please write your name and number below.
+小雨：我想学英语，可是我不会做饭。我们一起吃面包吧！|Xiaoyu: I want to learn English, but I can't cook. Let's eat bread together!
+## readcheck
+? 写这个的人想要什么？|What does the person who wrote this want?
+- 有人和他学做饭|Someone to learn cooking with
+- 有人给他钱|Someone to pay him
++ 有人给他做晚饭|Someone to make him dinner
+= 你来做晚饭，我和你说一个小时英语. And 我不要钱.
+? 你哪天可以去？|Which day could you go?
++ 星期四晚上|Thursday evening
+- 星期二上午|Tuesday morning
+- 星期六晚上|Saturday evening
+= 我星期二和星期四晚上在家.
+? 小雨有什么问题？|What's the problem with Xiaoyu?
+- 她不想学英语|She doesn't want to learn English
++ 她也不会做饭|She can't cook either
+- 她不爱吃面包|She doesn't like bread
+= 我想学英语，可是我不会做饭.

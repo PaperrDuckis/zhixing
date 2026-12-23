@@ -4,7 +4,7 @@ scene: Auntie Wang, who lived upstairs from their old apartment, has given Alex 
 林安: 王阿姨送的票，不能不来。你看，上面写着“艺术与生活：老年京剧演出”。|Auntie Wang gave us the tickets. We couldn't not come. Look, it says "Art and Life: Senior Citizens' Beijing Opera."
 王浩: 老年？这么大的剧院，演的都是爷爷奶奶？|Senior citizens? It's all grandmas and grandpas, in a theater this big?
 林安: 别说话，开始了。|Shh, it's starting.
-旁白: 一位穿红衣服的演员走了出来，一开口，歌声又高又亮。|A performer in red comes out. The moment she opens her mouth, her voice rings out high and bright.
+旁白: 一位穿红衣服的演员走了出来，一开口，声音又高又亮。|A performer in red comes out. The moment she opens her mouth, her voice rings out high and bright.
 王浩: 哇，太精彩了！这位演员有三十岁吗？真美！|Wow, amazing! Is she even thirty? She's beautiful!
 林安: 奇怪，我怎么觉得她一直在看我们？|That's weird. Why do I feel like she keeps looking at us?
 旁白: 演出结束以后，那位演员走到了他们面前。|After the show, the performer walks up to them.
@@ -37,13 +37,13 @@ scene: In the tea house after the museum. Sophie has been drawing on a paper nap
 苏菲: 老师！|Professor Li!
 李老师: 我是说，你下了功夫。这两只眼睛一大一小，画得很巧。|I mean you put real work into it. One eye big, one eye small. That's skillful.
 林安: 老师，您也会画画吗？|Can you draw too, Professor Li?
-李老师: 少年的时候学过，还拿过一个奖。|I took lessons as a boy. I even won a prize.
+李老师: 小时候学过，还拿过一个奖。|I took lessons as a boy. I even won a prize.
 苏菲: 您画的是什么？|What did you draw?
-李老师: 题目叫作“大桥”。当时四十个学生，三十九个画的是桥，只有我画的是桥底下卖西瓜的。|The topic was "The Great Bridge." There were forty of us. Thirty-nine drew the bridge. I was the only one who drew the man selling watermelons under it.
+李老师: 题目叫“大桥”。当时四十个学生，三十九个画的是桥，只有我画的是桥底下卖西瓜的。|The topic was "The Great Bridge." There were forty of us. Thirty-nine drew the bridge. I was the only one who drew the man selling watermelons under it.
 林安: 所以您获奖了？|And that's why you won?
-李老师: 老师说我画错了题目。可是我画得太认真，她就给了我一个“最佳西瓜奖”。|The teacher said I'd missed the topic. But I'd worked so hard on it that she gave me a prize for Best Watermelon.
+李老师: 老师说我没按题目画。可是我画得特别认真，她就给了我一个“最佳西瓜奖”。|The teacher said I'd missed the topic. But I'd worked so hard on it that she gave me a prize for Best Watermelon.
 苏菲: 哈哈，太感人了！那幅画还在吗？|Haha, that's so touching! Do you still have the picture?
-李老师: 仍挂在我母亲的厨房里。她说，每年夏天看着都想吃。|It still hangs in my mother's kitchen. She says that every summer it makes her want some.
+李老师: 还挂在我母亲的厨房里呢。她说，每年夏天看着都想吃。|It still hangs in my mother's kitchen. She says that every summer it makes her want some.
 ? 苏菲画的是什么？|What did Sophie draw?
 - 一只熊|A bear
 + 一只老虎|A tiger
@@ -58,4 +58,4 @@ scene: In the tea house after the museum. Sophie has been drawing on a paper nap
 + 因为他画得很认真|Because he had worked so hard at it
 - 因为他画的桥最好|Because his bridge was the best
 - 因为题目就是西瓜|Because watermelons were the topic
-= 老师说我画错了题目。可是我画得太认真.
+= 老师说我没按题目画。可是我画得特别认真.

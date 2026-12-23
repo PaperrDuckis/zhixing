@@ -1,0 +1,48 @@
+## goals
+Follow a bit of bargaining on the street
+Notice when a conversation changes direction
+## scene
+A man on a three-wheeler rides slowly through the neighborhood with a loudspeaker on the handlebars. A young woman runs out with an old phone.
+## words
+喇叭|lǎba|n|loudspeaker; horn|楼下的喇叭响了一个上午。|That loudspeaker downstairs has been going all morning.|大喇叭
+语音|yǔyīn|n|voice message|开会的时候别给我发语音。|Don't send me voice messages when I'm in a meeting.|发语音, 听语音
+删|shān|v|to delete|这张照片太难看了，快删了吧。|I look awful in this photo. Delete it, quick.|删照片
+丫头|yātou|n|girl (affectionate, from an older relative)|爷爷到现在还叫我丫头。|Grandpa still calls me his little girl.|小丫头
+## reading
+title: 旧手机怎么卖？|What will you give me for an old phone?|street loudspeaker and conversation
+广播: 收旧手机、旧电脑、旧电视、旧冰箱！坏的也要！|Buying old phones, old computers, old TVs, old fridges! Broken ones too!
+女生: 师傅，等一下！这个旧手机您收吗？|Hey, wait! Do you want this old phone?
+师傅: 我看看。这个有七八年了吧？三十块。|Let me see. It's seven or eight years old, isn't it? Thirty yuan.
+女生: 三十？我买的时候三千多呢！|Thirty? I paid more than three thousand for it!
+师傅: 我买这辆车的时候，头发还是黑的呢。三十五，不能再多了。|When I bought this three-wheeler, my hair was still black. Thirty-five. I can't go any higher.
+女生: 行吧，三十五就三十五。|All right, thirty-five it is.
+师傅: 别急着给我。照片、密码，这些都删了吗？没删干净，我不收。|Don't hand it over just yet. Have you deleted everything, your photos, your passwords? If it's not wiped clean, I won't take it.
+女生: 照片早就删了。等等，这儿还有一条语音，是我奶奶的。|I deleted the photos ages ago. Hang on, there's a voice message here. It's from my grandma.
+奶奶: 丫头，下班了没有？奶奶包了饺子，给你留着呢，多晚都等你。|Are you off work yet, sweetheart? Grandma's made dumplings. I'm saving you some. I'll wait up, however late it is.
+师傅: 奶奶身体还好吧？|Is your grandma keeping well?
+女生: 她前年不在了。我都忘了还有这一条。|She passed away the year before last. I'd forgotten this was still here.
+师傅: 那你还卖什么呀？快拿回去，找人把声音存好。三十五块，哪儿都能赚。|Then what are you selling it for? Take it home and get someone to save that recording. You can make thirty-five yuan anywhere.
+女生: 谢谢您。师傅，您喇叭里的声音是谁啊？真好听。|Thank you. Whose voice is that on your loudspeaker? It's lovely.
+师傅: 我爱人。她现在在老家照顾孙子。我带着这个喇叭，就不是一个人干活儿了。|My wife. She's back home looking after our grandson. With this loudspeaker along, I'm not working alone.
+广播: 收旧手机、旧电脑、旧电视、旧冰箱！坏的也要！|Buying old phones, old computers, old TVs, old fridges! Broken ones too!
+## readcheck
+? 师傅收手机以前，要求女生先做什么？|What does the man want her to do before he takes the phone?
+- 找到买手机的发票|Find the receipt for it
++ 把里面的东西删干净|Wipe everything off it
+- 把手机修好|Get it repaired
+= 照片、密码，这些都删了吗？没删干净，我不收.
+? 女生最后把手机卖了多少钱？|How much did she sell the phone for in the end?
+- 三十块|30 yuan
+- 三十五块|35 yuan
++ 没有卖|She didn't sell it
+= They agreed on 35, but after the voice message he tells her 快拿回去.
+? 那条语音为什么很重要？|Why does the voice message matter so much?
++ 奶奶已经去世了|Her grandmother has died
+- 里面有银行密码|It has a bank password in it
+- 奶奶在等她回家吃饭|Her grandmother's waiting for her with dinner
+= 她前年不在了: 不在了 is a gentle way to say someone has died.
+? 师傅为什么喜欢这个喇叭？|Why does the man like his loudspeaker?
+- 声音很大，人人都听得见|It's loud and everyone can hear it
++ 里面是他爱人的声音|It has his wife's voice on it
+- 是他孙子送的|His grandson gave it to him
+= 我带着这个喇叭，就不是一个人干活儿了.

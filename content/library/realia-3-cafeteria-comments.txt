@@ -1,0 +1,40 @@
+## goals
+Read complaints and very short official answers
+## scene
+A notebook hangs on a string by the cafeteria door. Students write in it, and someone from the kitchen answers every single comment.
+## words
+食堂|shítáng|n|cafeteria (school, office)|食堂的早饭又便宜又好吃。|Breakfast in the cafeteria is cheap and good.|学生食堂, 去食堂吃
+意见|yìjiàn|n|comment; complaint|有什么意见，可以直接跟我说。|If you have any complaints, you can tell me directly.|提意见, 意见本
+窗口|chuāngkǒu|n|(service) window|买面条儿在五号窗口。|Noodles are at window five.|三号窗口
+抖|dǒu|v|to shake; to tremble|外面太冷了，他的手一直在抖。|It's so cold out that his hands won't stop shaking.|手抖
+师傅|shīfu|n|cook; skilled worker (also a polite form of address)|师傅，面里别放香菜。|No cilantro in the noodles, please.|李师傅, 做饭的师傅
+## reading
+title: 食堂意见本|The cafeteria comment book|comment book
+学生：西红柿炒鸡蛋里没有鸡蛋！|Student: There's no egg in the tomato and egg!
+食堂：有的，请再找找。|Cafeteria: There is. Please keep looking.
+学生：为什么面条儿越来越少？|Student: Why do we get fewer and fewer noodles?
+食堂：面没少，是新买的碗太大了。从星期一开始，加面不要钱。|Cafeteria: It's the same amount. The new bowls are too big. Starting Monday, extra noodles are free.
+学生：早饭能不能到十点半？我十点才起床。|Student: Could breakfast go on until 10:30? I don't get up until ten.
+食堂：早饭还是到九点。午饭十点四十开始，祝您睡得好。|Cafeteria: Breakfast still ends at nine. Lunch starts at 10:40. Sleep well.
+学生：三号窗口的阿姨怎么了？她的手以前一直抖，这个星期不抖了，给了我好多肉。|Student: What's going on with the lady at window three? Her hand always used to shake, but this week it's steady, and she gave me loads of meat.
+食堂：她女儿今年也上大学了。|Cafeteria: Her daughter started college this year too.
+学生：星期五的饺子跟我奶奶做的一样。我半年没回家了。|Student: Friday's dumplings taste just like my grandma's. I haven't been home in six months.
+食堂：李师傅看了您写的，高兴了一天。他说这个星期五还做，您来了告诉他一声，他多给您五个。|Cafeteria: Mr. Li read your note and was happy all day. He says he's making them again this Friday. Tell him it's you and he'll give you five extra.
+学生：冰激凌什么时候开始卖？|Student: When will you start selling ice cream?
+食堂：上个月。冰箱就在您后面。|Cafeteria: Last month. The freezer's right behind you.
+## readcheck
+? 食堂同意了什么？|What does the cafeteria agree to?
+- 早饭到十点半才结束|Serving breakfast until 10:30
++ 加面不用付钱|No charge for extra noodles
+- 西红柿炒鸡蛋里多放鸡蛋|Putting more egg in the tomato and egg
+= 从星期一开始，加面不要钱. Breakfast 还是到九点.
+? 三号窗口的阿姨为什么给学生更多肉？|Why does the lady at window three give the students more meat?
+- 她的手生病了|There's something wrong with her hand
+- 学生给她提了意见|Students complained about her
++ 她想到了自己的女儿|She's thinking of her own daughter
+= Campus joke: servers' hands "shake" so that meat falls off the spoon. Now 她女儿今年也上大学了.
+? 写饺子的那个学生，心里可能怎么样？|How is the student who wrote about the dumplings probably feeling?
++ 有点儿想家|A little homesick
+- 觉得饺子太少|They think there weren't enough dumplings
+- 不喜欢食堂的饭|They don't like the cafeteria's food
+= The dumplings are like Grandma's, and 我半年没回家了.

@@ -1,0 +1,38 @@
+## goals
+Pick out who is lost and where to go
+## scene
+You're in line at a big supermarket when the music stops and an announcement comes on.
+## words
+小朋友|xiǎopéngyǒu|n|child; kid|小朋友，你几岁了？|How old are you, sweetie?|小朋友们
+宝宝|bǎobao|n|baby; sweetheart|宝宝睡了，我们也睡吧。|The baby's asleep. Let's go to sleep too.|我的宝宝
+老婆|lǎopo|n|wife; honey (informal)|我老婆今天晚上上班。|My wife's working tonight.|他老婆
+一号口|yī hào kǒu|n|Exit 1|我在一号口呢，你在哪儿？|I'm at Exit 1. Where are you?|二号口
+## reading
+title: 他爸爸叫“爸爸”|His dad is called "Dad"|supermarket announcement
+广播: 大家好，有一个小朋友在一号口找爸爸。|Hello, everyone. There is a little boy at Exit 1 looking for his dad.
+广播: 他今年四岁，穿了一件白衣服，有一个小飞机。|He is four years old. He is wearing a white top and has a toy plane.
+广播: 我们问他叫什么，他说他叫“宝宝”。|We asked him his name. He said it's "Baby."
+广播: 爸爸叫什么？他说叫“爸爸”。妈妈呢？他说叫“老婆”。|His dad's name? "Dad," he said. And his mom's? "Honey," he said.
+广播: 这位爸爸，请来一号口！|Would this dad please come to Exit 1!
+广播: 您儿子没哭，他吃了我们三个包子，还想吃。|Your son isn't crying. He has eaten three of our buns, and he wants more.
+## readcheck
+? 爸爸要去哪儿找儿子？|Where should the dad go to find his son?
++ 一号口|Exit 1
+- 三号口|Exit 3
+- 卖包子的店|The store that sells buns
+= 请来一号口！
+? 这个小朋友穿什么？|What is the boy wearing?
+- 小飞机衣服|A top with a plane on it
++ 白衣服|A white top
+- 他们没说|They don't say
+= 穿了一件白衣服. The plane is a toy he has with him.
+? 孩子为什么说妈妈叫“老婆”？|Why does the boy say his mom's name is "Honey"?
+- 妈妈的名字不好听|His mom doesn't like her name
+- 他不认识妈妈|He doesn't know his mom
++ 爸爸在家叫她“老婆”|That's what his dad calls her at home
+= 老婆 is what a husband calls his wife. The boy has never heard another name for her.
+? 孩子现在怎么样？|How is the boy doing?
++ 很好，正在吃东西|Fine; he's eating
+- 不好，他生病了|Not well; he's sick
+- 不好，他要回家|Not well; he wants to go home
+= 您儿子没哭，他吃了我们三个包子，还想吃.

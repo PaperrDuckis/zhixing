@@ -1,0 +1,35 @@
+## goals
+Work out from a row of handwritten notes when a shop will open again
+## scene
+You've come to your usual steamed-bun shop for breakfast, but the door is locked. Four sheets of paper are taped to it, one for each day.
+## words
+生孩子|shēng háizi|phr|to have a baby|我姐姐下个月生孩子。|My sister is having a baby next month.|要生孩子了
+着急|zháojí|adj|anxious; worried|别着急，车还没走呢。|Don't worry, the bus hasn't left yet.|很着急, 别着急
+外公|wàigōng|n|grandpa (mother's father)|外公每天六点去买菜。|Grandpa goes out to buy vegetables at six every day.|我外公
+老板|lǎobǎn|n|boss; store owner|老板今天不在，您明天再来吧。|The owner isn't here today. Please come back tomorrow.|店老板, 找老板
+红鸡蛋|hóng jīdàn|n|red eggs (given out when a baby is born)|他家有了孩子，送了我们两个红鸡蛋。|They've had a baby, and they gave us two red eggs.|送红鸡蛋, 吃红鸡蛋
+## reading
+title: 今天不开门|Closed today|door notes
+星期一：老板的女儿要生孩子了，老板在医院。今天不开门，对不起！|Monday: The owner's daughter is having a baby and the owner's at the hospital. Closed today, sorry!
+星期二：还没生。今天也不开门。老板没睡觉，也没吃饭。|Tuesday: Not yet. Closed again today. The owner hasn't slept or eaten.
+星期三：还没生！医生说快了。请大家别打电话问，老板比你们着急。|Wednesday: Still not yet! The doctor says it'll be soon. Please don't call to ask. The owner is more anxious than you are.
+星期四：生了！是个女孩儿，眼睛很大。妈妈和孩子都很好。|Thursday: She's here! It's a girl, with great big eyes. Mother and baby are both doing well.
+老板今天是外公了，笑了一个上午，现在要回家睡觉。|The owner became a grandpa today. He smiled all morning and now he's going home to sleep.
+明天休息，星期六早上六点开门。|Closed tomorrow. We open at 6 a.m. on Saturday.
+那天来买包子的朋友，一人送两个红鸡蛋，不要钱！|Everyone who comes for buns that day gets two red eggs, free!
+## readcheck
+? 哪天可以来买包子？|When can you come and buy buns?
+- 星期四|Thursday
+- 星期五|Friday
++ 星期六|Saturday
+= The Thursday note says 明天休息，星期六早上六点开门.
+? 老板为什么不想让大家打电话？|Why doesn't the owner want people to call?
++ 他也在等，比大家着急|He's waiting too, and is more anxious than anyone
+- 他在睡觉|He's asleep
+- 他的手机坏了|His phone is broken
+= 请大家别打电话问，老板比你们着急.
+? 那天买包子的人能拿到什么？|What will people who buy buns that day get?
+- 两个包子，不要钱|Two free buns
++ 两个红鸡蛋|Two red eggs
+- 孩子的照片|A photo of the baby
+= 一人送两个红鸡蛋，不要钱. The buns themselves aren't free.

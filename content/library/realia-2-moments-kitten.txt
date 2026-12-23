@@ -1,0 +1,35 @@
+## goals
+Read a week of posts and notice when the writer's words and feelings don't match
+## scene
+Your neighbor Mr. Fang almost never posts anything. This week he has posted every day, always about the same thing.
+## words
+不行|bùxíng|adj|no good; won't do|今天不行，明天可以吗？|Today's no good. Would tomorrow work?|这样不行
+只|zhī|mw|measure word for animals|他家有两只狗。|They have two dogs at home.|一只猫, 两只鸟
+腿|tuǐ|n|leg|坐了五个小时，腿真疼。|After sitting for five hours, my legs really hurt.|腿疼, 长腿
+可能|kěnéng|adv|maybe|他可能不来了。|Maybe he isn't coming.|可能会, 不可能
+## reading
+title: 谁家的小猫？|Whose kitten is this?|social posts
+星期一：下大雨。我家门口有一只小猫，黑色的。谁家的？请来拿！|Monday: Pouring rain. There's a kitten at my door, a black one. Whose is it? Please come and get it!
+星期二：没有人来。我给了它一点儿鱼。就一点儿。|Tuesday: Nobody came. I gave it a little fish. Just a little.
+星期三：我不喜欢猫。它在我腿上睡了三个小时，我不能站起来，也不能去洗手间。|Wednesday: I don't like cats. It slept on my lap for three hours. I couldn't stand up or go to the bathroom.
+星期四：谁想要猫？请给我打电话。|Thursday: Does anyone want a cat? Please call me.
+星期五：三个人打了电话。第一个人家里有两只大狗，不行。第二个人每天很晚回家，不行。|Friday: Three people called. The first has two big dogs. No. The second gets home late every night. No.
+第三个人说，他“可能”喜欢猫。“可能”？不行！|The third said that "maybe" he likes cats. "Maybe"? No!
+星期六：我去买了一张小床。猫的。|Saturday: I went and bought a little bed. For the cat.
+星期日：大家别打电话了。它叫小雨，姓方。|Sunday: No more calls, everyone. Its name is Xiaoyu. Last name Fang.
+## readcheck
+? 第二个人为什么不行？|What was wrong with the second caller?
+- 他家有狗|He has dogs
++ 他回家太晚|He gets home too late
+- 他不喜欢猫|He doesn't like cats
+= 第二个人每天很晚回家. The dogs belong to the first caller.
+? 小猫现在是谁的？|Whose kitten is it now?
++ 方先生的|Mr. Fang's
+- 第三个人的|The third caller's
+- 还没有人要|Still nobody's
+= 它叫小雨，姓方: he has given it his own last name.
+? 方先生说“我不喜欢猫”，是真的吗？|Mr. Fang says he doesn't like cats. Is it true?
+- 是真的，他很生气|Yes, he's very angry
+- 是真的，他怕猫|Yes, he's afraid of cats
++ 不是，他让猫睡在他腿上|No, he lets the cat sleep on his lap
+= He says it on Wednesday, in the same post where he sits still for three hours so the kitten can sleep.

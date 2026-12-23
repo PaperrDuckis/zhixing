@@ -2,11 +2,11 @@ import { beforeAll, describe, expect, it } from 'vitest'
 import './setup'
 import fs from 'node:fs'
 import { boot, C, getUnit, strokeData } from '../src/lib/content'
-import { grade, type Verdict } from '../src/lib/grade'
+import { grade, gradeText, sameSense, type Verdict } from '../src/lib/grade'
 import { assessment, countdown, coverage, dailyPlan, nextStep, readCheck, skillMap, stepDrill, stepsOf } from '../src/lib/study'
 import { FORMAT, paper, PAPERS } from '../src/lib/exam'
 import { AREAS, block, decide, startUnit } from '../src/lib/placement'
-import { grammarEx } from '../src/lib/exercises'
+import { grammarEx, inSentence, wordEx } from '../src/lib/exercises'
 import { db, markProgress } from '../src/lib/db'
 import type { Ex } from '../src/lib/types'
 import { HAN, rng } from '../src/lib/util'
@@ -19,6 +19,13 @@ describe('generated practice', () => {
   it('is answerable for every grammar entry', () => { for (const g of C.grammar) sound(grammarEx(g, rng(1))) })
   it('tests without hints', async () => { const u = await getUnit('h1-05'); for (const x of assessment(u, rng(2))) expect((x as any).hint).toBeUndefined() })
 })
+describe('fairness', () => {
+  it('never shows a blank it could not make', () => { let n = 0; for (const w of C.words) for (const v of [.8, .6]) { const x: any = wordEx(w, v === .8 ? 'rec' : 'rcl', () => v); if (x.blank) { n++; expect(x.t.some((t: any) => t[0] === x.blank), w.w).toBe(true) } else if (inSentence(w)) expect(x.zh ?? '', w.w).not.toBe(w.zh) } expect(n).toBeGreaterThan(3000) })
+  it('always offers four options for word questions', () => { for (const w of C.words) for (const [k, v] of [['rec', .1], ['lis', .1]] as const) expect((wordEx(w, k, () => v) as any).options.length, w.w).toBe(4) })
+  it('accepts every course word with the same gloss', () => { const w = C.words.find(w => w.w === '爸爸' || w.w === '爸')!, x: any = wordEx(w, 'rcl', () => 0); expect(x.accept).toContain(w.w); for (const a of x.accept) expect(grade(x, a).ok).toBe(true) })
+  it('treats 他 她 它 alike by ear only', () => { expect(gradeText('她来了', ['他来了。'], true).ok).toBe(true); expect(gradeText('她来了', ['他来了。']).ok).toBe(false) })
+})
+describe('typed replies in conversations', () => { it('tells yes from no', () => { expect(sameSense('我要去', '我不要去。')).toBe(false); expect(sameSense('没问题，我去', '好，我去。')).toBe(true); expect(sameSense('你去不去？', '你去吗？')).toBe(true); expect(sameSense('我不能不去', '我一定去')).toBe(true) }) })
 describe('practice exams', () => {
   it('has twenty', () => expect(PAPERS.length).toBe(20))
   for (const { id, level } of PAPERS) it(`paper ${id} is complete, solvable and stable`, async () => { const p = await paper(id), f = FORMAT[level]; for (const s of p.sections) { expect(s.items.length, s.id).toBe(f[s.id]); sound(s.items) } const keys = p.sections.flatMap(s => s.items.map(i => i.key)); expect(new Set(keys).size).toBe(keys.length); expect(JSON.stringify(await paper(id))).toBe(JSON.stringify(p)) })

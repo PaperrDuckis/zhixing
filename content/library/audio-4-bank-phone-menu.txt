@@ -1,0 +1,44 @@
+## goals
+Pick the right key in a recorded phone menu
+Save yourself a long wait
+## scene
+You've called your bank. No human being speaks for the first two minutes, so listen for the number you need.
+## words
+余额|yú'é|n|(account) balance|我想查一下卡里的余额。|I'd like to check the balance on my card.|查余额
+人工|réngōng|adj|by a person, not a machine|我不想听录音，我要人工服务。|I don't want a recording. I want to talk to a person.|人工服务
+密码|mìmǎ|n|password; PIN|别把密码告诉别人。|Don't tell anyone your password.|忘记密码
+挂断|guàduàn|v|to hang up|我还没说完，他就挂断了。|He hung up before I'd finished.|马上挂断
+## reading
+title: 请按键选择|Please choose from the following|recorded phone menu
+广播: 您好，欢迎打电话给东湖银行。普通话请按一，英语请按二。|Hello and thank you for calling East Lake Bank. For Mandarin, press 1. For English, press 2.
+广播: 银行卡丢了，请直接按零，不用听完后面的内容。|If you've lost your bank card, press 0 now. You don't need to listen to the rest.
+广播: 查余额，请按一。转账，请按二。信用卡，请按三。|To check your balance, press 1. For transfers, press 2. For credit cards, press 3.
+广播: 改手机号码，请您本人带身份证到银行办理，电话里办不了。|To change your phone number, please visit a branch in person with your ID. This can't be done by phone.
+广播: 忘了密码，请按四。人工服务，请按九。|If you've forgotten your password, press 4. To speak to someone, press 9.
+广播: 您选择的是人工服务。现在打电话的人比较多，您前面还有十八位，大约需要等二十五分钟。|You've chosen to speak to someone. We're receiving a lot of calls at the moment. There are eighteen callers ahead of you, and the wait is about twenty-five minutes.
+广播: 不想等的话，请按一，然后挂断。我们会按照顺序，在今天下午六点以前给您打回去。|If you'd rather not wait, press 1 and hang up. We'll call you back in order, before six this evening.
+广播: 等的时候，请听一条重要提醒。我们的工作人员永远不会问您的密码。|While you wait, here's an important reminder. Our staff will never ask for your password.
+广播: 不管对方说自己是谁，只要问您密码，请马上挂断。|No matter who the caller claims to be, if they ask for your password, hang up immediately.
+广播: 好，已经为您安排了回电。请不要关机。|Thank you. Your callback has been arranged. Please keep your phone on.
+广播: 顺便告诉您，每个月十号以后，打电话的人最少。再见。|By the way, our quietest time is after the tenth of each month. Goodbye.
+## readcheck
+? 银行卡刚刚丢了，应该按什么？|You've just lost your bank card. What should you press?
++ 零|0
+- 三|3
+- 九|9
+= 银行卡丢了，请直接按零. It comes first because it's urgent.
+? 你想改手机号码，怎么办？|You want to change your phone number. What should you do?
+- 按四|Press 4
+- 等人工服务|Wait to speak to someone
++ 自己带身份证去银行|Go to the bank in person with your ID
+= 请您本人带身份证到银行办理，电话里办不了.
+? 不想等二十五分钟，可以怎么做？|What can you do if you don't want to wait twenty-five minutes?
+- 六点以后再打|Call again after six
++ 按一，等银行打回来|Press 1 and wait for the bank to call back
+- 按零，马上有人接|Press 0 to get someone right away
+= 不想等的话，请按一，然后挂断. They call back before six.
+? 有人打电话说自己是银行的，问你密码，应该怎么做？|Someone calls, says they're from the bank and asks for your password. What should you do?
++ 马上挂断电话|Hang up right away
+- 先问他的名字|Ask for their name first
+- 只告诉他一半|Tell them only half of it
+= 不管对方说自己是谁，只要问您密码，请马上挂断.

@@ -1,0 +1,43 @@
+## goals
+Work out the other half of a phone call
+Hear how two people really feel
+## scene
+A café on a Saturday afternoon. At the next table, two people are on a first date. His phone rings, and you can't help hearing.
+## words
+室友|shìyǒu|n|roommate|我室友养了一只猫。|My roommate has a cat.|我的室友
+回头|huítóu|adv|later; some other time|我现在忙，回头再聊。|I'm busy now. Let's talk later.|回头再说
+根本|gēnběn|adv|(not) at all|我根本不认识他。|I don't know him at all.|根本没有
+## reading
+title: 隔壁桌的两个电话|Two phone calls at the next table|overheard in a café
+男生: 不好意思，我室友的电话，我接一下。喂？|Sorry, it's my roommate. I'd better take it. Hello?
+男生: 什么？猫病了？|What? The cat's sick?
+男生: 不吃东西啊。没事儿，它昨天吃多了，少吃一顿挺好的。|It isn't eating? That's all right. It ate too much yesterday. Skipping a meal will do it good.
+男生: 不用不用，你别着急，我也不用回去。|No, no, don't worry, and I don't need to come home.
+男生: 我知道我说过！我说的是，如果需要的话。现在不需要。|I know what I said! I said, if I needed it. I don't need it.
+男生: 嗯，挺好的，特别好。行了，挂了啊，别再打了，谢谢啊。|Mm, good. Really good. OK, I'm hanging up. Don't call again. Thanks, though.
+女生: 你家猫没事吧？要不你先回去看看？|Is your cat OK? Do you want to go home and check?
+男生: 没事，它就是爱吃，身体比我还好。咱们再点个蛋糕吧？|It's fine. It just loves its food. It's in better shape than I am. Shall we order some cake?
+女生: 好啊。等一下，我的手机也响了。喂，姐？|Sure. Hang on, now mine's ringing. Hello? Sis?
+女生: 啊？你忘带钥匙了，进不了门？|What? You forgot your key and can't get in?
+女生: 那你去楼下咖啡馆坐一会儿，喝点儿热的，别等我吃晚饭了。我这边，我这边还早着呢。|Then go sit in the café downstairs, have something hot, and don't wait for me for dinner. I'm going to be... I'm going to be quite a while.
+女生: 不用，真的不用接我。回头再跟你说。|No, you really don't need to pick me up. I'll tell you later.
+男生: 你姐姐一个人在外面，没关系吧？|Is your sister going to be OK out there on her own?
+女生: 没关系，你放心。其实，我根本没有姐姐。|She'll be fine, don't worry. Actually, I don't have a sister.
+男生: 其实，我也没有猫。|Actually, I don't have a cat.
+女生: 那，蛋糕要巧克力的，还是水果的？|So, the cake. Chocolate or fruit?
+## readcheck
+? 男生的室友为什么打来电话？|Why did his roommate call?
+- 猫真的生病了|The cat really was sick
+- 想跟他们一起喝咖啡|He wanted to join them for coffee
++ 给他一个可以离开的理由|To give him an excuse to leave
+= 我说的是，如果需要的话。现在不需要. And at the end: 我也没有猫.
+? 女生对“姐姐”说“还早着呢”，是什么意思？|She tells her "sister" that she'll be quite a while. What does she mean?
+- 她来得太早了|She got there too early
++ 她还想继续约会|She wants the date to go on
+- 她要先回家送钥匙|She has to take the key home first
+= 真的不用接我: she turns down the rescue.
+? 现在两个人觉得约会怎么样？|How do the two of them feel about the date now?
++ 都觉得不错|They both think it's going well
+- 都想早点儿结束|They both want it to end soon
+- 男生满意，女生不满意|He's happy with it and she isn't
+= He says 特别好 on the phone, she refuses to be picked up, and they order cake.

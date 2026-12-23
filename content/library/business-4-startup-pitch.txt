@@ -1,0 +1,91 @@
+## goals
+Present a small business clearly in a few minutes
+Answer investors' questions honestly, including the awkward ones
+## scene
+唐文, who makes tea sets for one, has eight minutes in front of an investor. Alex helped with her slides last night. He was tired, and on slide four he turned twelve thousand of one thing into twelve thousand of another.
+## words
+投资人|tóuzīrén|n|investor|投资人最怕听到“没有竞争”。|"There's no competition" is what investors least want to hear.|见投资人, 找投资人
+融资|róngzī|v|to raise money (for a business)|他们第一次融资五十万。|They raised five hundred thousand in their first round.|融资计划, 需要融资
+股份|gǔfèn|n|share (of a company)|她手里还有百分之七十的股份。|She still holds seventy percent of the shares.|卖股份, 百分之十的股份
+创业|chuàngyè|v|to start a business|他辞了工作，跟朋友一起创业。|He quit his job and started a business with a friend.|大学生创业, 创业故事
+创始人|chuàngshǐrén|n|founder|创始人自己也要去送货。|Even the founder has to make deliveries.|公司创始人, 两位创始人
+模具|mújù|n|mold (for production)|做一套新模具要二十万。|A new set of molds costs two hundred thousand.|新模具, 模具费
+模仿|mófǎng|v|to copy; to imitate|好产品很快就会有人模仿。|A good product soon gets copied.|容易模仿, 被别人模仿
+对手|duìshǒu|n|competitor; rival|对手比我们便宜二十块。|Our competitor's twenty yuan cheaper.|竞争对手, 主要对手
+幻灯片|huàndēngpiàn|n|slide (in a presentation)|幻灯片上的字越少越好。|The fewer words on a slide, the better.|做幻灯片, 第一张幻灯片
+依赖|yīlài|v|to depend on|公司不能只依赖一个客户。|A company mustn't depend on just one client.|太依赖, 依赖平台
+## story
+唐文: 您好，我是唐文。我先问一个问题：您在办公室泡过茶吗？麻烦不麻烦？|Hello, I'm Tang Wen. Let me start with a question: have you ever made tea at the office? Is it a hassle?
+投资人: 麻烦，所以我喝咖啡。|It is. That's why I drink coffee.
+唐文: 谢谢，这就是我要解决的问题。这套茶具一个人用，三分钟泡好，二十秒洗完。|Thank you. That's the problem I want to solve. This tea set is for one person. The tea's ready in three minutes, and it takes twenty seconds to wash.
+投资人: 幻灯片上写着，你们有一万两千位顾客？|The slide says you have twelve thousand customers?
+唐文: 不对，这里写错了。是卖了一万两千套，顾客是八千个人。|No, that's a mistake. We've sold twelve thousand sets. The customers are eight thousand people.
+林安: 对不起，那一页是我做的。|I'm sorry. I made that slide.
+投资人: 一般人都是往多了说，你怎么往少了说？|Most people round their numbers up. Why are you rounding yours down?
+唐文: 因为八千这个数更好。八千个人买了一万两千套，说明有人回来买了第二套。|Because eight thousand is the better number. Eight thousand people bought twelve thousand sets, which means some of them came back for another.
+投资人: 哦？给谁买的？|Oh? Who for?
+唐文: 我们问过，大多数是送给同事的。所以我们几乎没花过广告费。|We asked. Mostly as gifts for coworkers. So we've spent almost nothing on advertising.
+投资人: 有意思。要是大品牌明年也做一样的，你怎么办？|Interesting. What if a big brand makes the same thing next year?
+唐文: 他们一定会做，也一定比我便宜。可是我每天自己回顾客的信，一年改了九次。大公司改一次，要开九个会。|They will, and they'll be cheaper than me. But I answer customers' letters myself every day, and we've improved the product nine times in a year. A big company needs nine meetings to change it once.
+投资人: 哈哈。你想要多少钱？|Ha! How much do you want?
+唐文: 五十万，百分之十的股份。|Five hundred thousand, for ten percent.
+投资人: 我给你两百万，要百分之五十一。|I'll give you two million for fifty-one percent.
+林安: 两百万！唐总，两百万！|Two million! Ms. Tang, two million!
+唐文: 谢谢您。可是那样，公司就不是我的了。我妈管钱，她第一个不同意。|Thank you. But then it wouldn't be my company anymore. My mother handles the money, and she'd be the first to say no.
+投资人: 好，那就先谈五十万。下周二我去你们公司，带上律师，也尝尝你的茶。|All right, let's talk about the five hundred thousand, then. I'll come to your company next Tuesday with my lawyer. And I'll try your tea.
+唐文: 欢迎！不过公司不大，您可能得坐在我妈旁边。|You're welcome to! It's a small place, though. You may have to sit next to my mother.
+## check
+? 幻灯片上的错误是什么？|What was the mistake on the slide?
++ 把卖出的套数写成了顾客的人数|The number of sets sold was given as the number of customers
+- 把价格写错了|The price was wrong
+- 把去年写成了今年|Last year was written as this year
+= 是卖了一万两千套，顾客是八千个人.
+? 唐文为什么觉得“八千”更好？|Why does Tang Wen think "eight thousand" is the better number?
+- 投资人喜欢小公司|The investor likes small companies
++ 它说明有些顾客会再买|It shows that some customers buy again
+- 八千听起来更好听|It sounds nicer
+= 八千个人买了一万两千套，说明有人回来买了第二套.
+? 唐文为什么不要那两百万？|Why does Tang Wen turn down the two million?
+- 她觉得钱太少|She thinks it's too little
+- 她妈妈想要更多|Her mother wants more
++ 那样公司就由别人决定了|Someone else would then control the company
+= 要百分之五十一……公司就不是我的了. More than half the shares normally means control.
+## reading
+title: 一壶茶具：一页纸融资计划|One Pot Tea Sets: our plan on one page|investment summary
+我们是谁：一家成立两年的小公司，一共三个人。创始人唐文做过八年茶具设计。|Who we are: a small company, two years old, with three people. Our founder, Tang Wen, designed tea sets for eight years.
+问题：很多年轻人想在办公室喝茶，可是一般的茶具太大，泡起来麻烦，洗起来更麻烦。|The problem: many young people would like to drink tea at the office, but ordinary tea sets are too big, a hassle to use and even more of a hassle to wash.
+产品：一个人用的茶具，一个茶壶、一个杯子，杯子可以放进壶里。售价一百二十八元。|The product: a tea set for one, with one pot and one cup. The cup fits inside the pot. Price: 128 yuan.
+现在的情况：去年卖了一万两千套，打折以后收入大约一百三十万元。顾客八千人，有人买了不止一套。退货率百分之三。|Where we are: we sold twelve thousand sets last year, for about 1.3 million yuan after discounts. We have eight thousand customers, some of whom have bought more than one set. Our return rate is three percent.
+怎么赚钱：七成收入来自网店，三成来自公司的礼品订单。毛利率大约百分之五十五。|How we make money: seventy percent of our revenue comes from the online store and thirty percent from corporate gift orders. Our gross margin is about fifty-five percent.
+对手：市场上有十几个差不多的牌子，价格比我们低两三成。我们的优势是改得快。|Competitors: there are more than ten similar brands, twenty to thirty percent cheaper than ours. Our advantage is that we improve quickly.
+需要多少钱：五十万元，给投资人百分之十的股份。二十万做新模具，二十万增加库存，十万请一位新同事。|What we need: 500,000 yuan for ten percent of the shares. 200,000 for new molds, 200,000 for more stock, and 100,000 to hire one more person.
+明年的目标：卖三万套，进入二十家商店。|Goal for next year: to sell thirty thousand sets and be in twenty stores.
+主要的风险有三个：|There are three main risks:
+第一，产品容易被模仿。|First, the product is easy to copy.
+第二，我们太依赖一个网上平台。|Second, we depend too much on one online platform.
+第三，创始人要是生病了，没有人能代替她。最后这一点，是我妈让我写的。|Third, if the founder gets sick, nobody can take her place. My mother told me to put that one in.
+## readcheck
+? 五十万元里，多少钱用来请人？|How much of the 500,000 is for hiring?
++ 十万元|100,000 yuan
+- 二十万元|200,000 yuan
+- 三十万元|300,000 yuan
+= 二十万做新模具，二十万增加库存，十万请一位新同事.
+? 按照这个计划，整个公司值多少钱？|According to this plan, how much is the whole company worth?
+- 五十万元|500,000 yuan
+- 一百三十万元|1.3 million yuan
++ 五百万元|5 million yuan
+= Ten percent costs 五十万, so one hundred percent comes to 五百万 (counting the new money).
+? 唐文为什么把风险也写出来？|Why does Tang Wen write down the risks as well?
+- 她不想融资了|She no longer wants to raise money
++ 让投资人看到她清楚自己的问题|To show investors that she knows her own weak points
+- 投资人的律师让她写的|The investor's lawyer told her to
+= An investor will find the risks anyway. Naming them first shows you've thought about them. (Her mother, not a lawyer, asked for the third.)
+## natural
+我们的产品没有竞争对手。|做的人不少，我们跟他们不一样的地方是……|Plenty of people do this. Where we're different is…|没有对手 usually sounds as if you haven't looked. Name one competitor yourself, then the difference.
+这个问题我不知道。|这个数我手上没有，今天晚上查了发给您。|I don't have that figure with me. I'll look it up and send it to you tonight.|Not knowing is fine. Guessing isn't. A time turns the gap into a reason to be in touch again.
+## speak
+Pitch a small business in four sentences: the problem, your product, one number, what you want.|很多留学生离开上海的时候，家具没地方放，只好扔掉。我们把家具收回来，洗干净，再租给新来的学生。试了一个学期，有四十六个人租。我们想要十万块，先租一个小仓库。
+## write
+After a pitch, email the investor: thank her, correct a number you got wrong and confirm the next meeting.|您好！谢谢您今天的时间。有一个数字我想改一下：我们去年的退货率是百分之三，不是百分之二。详细的材料在附件里。下周二下午两点，我在公司等您，地址我也写在附件里了。唐文
+## culture
+Small numbers, real numbers|A public pitch is called 路演, literally "road show", and universities and cities across China hold plenty of them for students and small firms. The culture mixes big talk and hard questions. Promising the moon is teased as 画大饼, "drawing a big flatbread": it looks filling, but you can't eat it. Experienced investors will ask how many customers bought twice, who else does this and what happens if you fall ill. Fifty-one percent is a familiar line, since holding more than half the shares usually means control, though agreements can say otherwise. Anyone raising real money needs a lawyer before a handshake.

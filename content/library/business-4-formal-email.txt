@@ -1,0 +1,90 @@
+## goals
+Open and close a business email at the right level of politeness
+Say clearly who you are, why you're writing and what you're asking for
+## scene
+新月家居 wants a famous potter, 顾老师, to look at three new tea cups before they go into production. Alex wrote to him eight days ago. No answer. Now there are two weeks left, and 刘杰 asks to see the email.
+## words
+尊敬的|zūnjìng de|adj|Dear; respected (in formal greetings)|写给没见过面的长辈，可以用“尊敬的”。|You can use 尊敬的 when writing to an older person you haven't met.|尊敬的客户, 尊敬的老师
+称呼|chēnghu|n/v|form of address; to address|称呼写错了，后面写得再好也没用。|If you get the form of address wrong, it doesn't matter how good the rest is.|合适的称呼, 怎么称呼
+开头|kāitóu|n|opening; beginning|邮件的开头要先说清楚你是谁。|An email should open by making it clear who you are.|信的开头, 写开头
+结尾|jiéwěi|n|ending; closing|结尾一般要写一句祝福。|It's usual to close with a line of good wishes.|邮件的结尾, 写结尾
+主题|zhǔtí|n|subject (line)|主题只写“你好”，别人不知道是什么事。|If the subject line just says "Hello", nobody knows what it's about.|邮件主题, 写清楚主题
+冒昧|màomèi|adj|forward; presumptuous (used to apologize for writing uninvited)|冒昧打扰您，请您原谅。|Please forgive me for writing to you out of the blue.|冒昧打扰, 冒昧地问一句
+语气|yǔqì|n|tone (of speech or writing)|这句话没有错，可是语气太硬了。|There's nothing wrong with the sentence, but the tone's too stiff.|客气的语气, 语气不对
+瓷器|cíqì|n|porcelain; ceramics|他做了一辈子瓷器。|He's been making porcelain all his life.|做瓷器, 一件瓷器
+咨询费|zīxúnfèi|n|consulting fee|请专家提意见，应该付咨询费。|If you ask an expert for advice, you should pay a consulting fee.|付咨询费
+祝好|zhùhǎo|phr|Best wishes (email closing)|给同事写邮件，最后写“祝好”就行。|In an email to a colleague, just close with 祝好.
+## story
+刘杰: 八天了，顾老师还没回信？你是怎么写的？我看看。|It's been eight days and Mr. Gu still hasn't answered? What did you write? Let me see.
+林安: 我写得很礼貌啊。第一句就是“亲爱的建国”。|I was very polite. The first line is "Dear Jianguo".
+刘杰: 亲爱的？！他六十八岁，做了一辈子瓷器，你连面都没见过！|"Dear"?! He's sixty-eight, he's made porcelain all his life, and you've never even met him!
+林安: 可是英文邮件的开头都是“亲爱的”啊。|But that's how every email in English opens.
+刘杰: 中文的“亲爱的”是写给家人和女朋友的。改成“尊敬的顾老师”。|In Chinese, 亲爱的 is for family and girlfriends. Change it to 尊敬的顾老师.
+林安: 那“请你尽快回复”呢？|What about "Please reply as soon as possible"?
+刘杰: 这是老板对员工说话的语气。你是在请他帮忙。|That's how a boss talks to his staff. You're asking him for a favor.
+林安: 其实我又写了一封，特别正式，是从网上学的：“顾老先生，久仰大名，如雷贯耳……”|Actually, I've written another one. It's very formal. I learned it online: "Venerable Mr. Gu, your great name has long resounded in my ears like thunder…"
+刘杰: 停！停！这是电视剧里的人写的信。|Stop, stop! That's a letter from a costume drama.
+林安: 太近了不行，太远了也不行，那到底怎么写？|Too close is wrong, too distant is wrong. So how am I supposed to write it?
+刘杰: 写三件事：你是谁，为什么找他，请他做什么。你的第一封信，我看完了都不知道你要什么。|Write three things: who you are, why him, and what you're asking him to do. I've read your first email, and even I can't tell what you want.
+林安: 我写了“希望有机会合作”。|I wrote "I hope we have a chance to work together".
+刘杰: 合作什么？什么时候？他得猜一个月。|On what? When? He'd need a month to guess.
+林安: 我明白了。请他看三个茶杯的样品，提几条意见，五月二十号以前。|I get it. Ask him to look at samples of three tea cups and give us a few comments, by May 20.
+刘杰: 对，就这么写。|Right. Write exactly that.
+林安: 发了……刘杰！才四十分钟，他就回了！|Sent… Liu Jie! It's only been forty minutes, and he's answered!
+刘杰: 快念念。|Read it out, quick.
+林安: “小林，样品寄来吧。你上次那封信，我爱人也看见了。她想知道，我是谁的‘亲爱的’。”|"Xiao Lin, send the samples. My wife saw your last email too. She'd like to know whose 'dear' I am."
+## check
+? “请你尽快回复”为什么不合适？|Why is "请你尽快回复" unsuitable here?
++ 语气像老板对员工说话|It sounds like a boss talking to staff
+- 语法有错误|The grammar is wrong
+- 时间写得太清楚了|It's too exact about the time
+= 这是老板对员工说话的语气。你是在请他帮忙.
+? 第二封信有什么问题？|What was wrong with the second draft?
+- 太像写给朋友的|It was too much like a letter to a friend
++ 太正式，现在的人不这么写|It was too formal; people don't write like that today
+- 没有写顾老师的名字|It left out Mr. Gu's name
+= 这是电视剧里的人写的信. More formal isn't always more polite.
+? 除了称呼，第一封信最大的问题是什么？|Apart from the greeting, what was the biggest problem with the first email?
+- 写得太长了|It was too long
+- 没有写自己的名字|It didn't give Alex's name
++ 没说清楚想请他做什么|It didn't say clearly what he was being asked to do
+= 我看完了都不知道你要什么.
+## reading
+title: 想请您看看三个茶杯|Would you look at three tea cups?|email
+主题：想请您看看三个茶杯（新月家居 林安）|Subject: Would you look at three tea cups? (Alex Lin, Xinyue Home)
+尊敬的顾老师：|Dear Mr. Gu,
+您好！我是上海新月家居的林安，负责今年秋天的一套新茶杯。冒昧打扰您，请您原谅。|My name is Alex Lin, from Xinyue Home in Shanghai. I'm in charge of a new set of tea cups for this fall. Please forgive me for writing to you out of the blue.
+上个月，我在一个瓷器展上看到了您做的小茶杯。介绍上说，杯子那么薄，拿着却不烫手。我在那儿站了半个小时，一直在想您是怎么做到的。|Last month I saw your small tea cups at a porcelain exhibition. The label said that thin as they are, they don't burn your hand. I stood there for half an hour wondering how you do it.
+我们也做了三个茶杯，样子都不错，可是倒进热水以后，有两个烫得拿不住。|We've made three cups too. They all look nice, but once you pour in hot water, two of them are too hot to hold.
+所以想请您帮一个忙：我把样品寄给您，请您用几天，然后告诉我们哪儿需要改。写几句话、打个电话都可以。|So I'd like to ask a favor. I'd send you the samples, and you'd use them for a few days and tell us what needs changing. A few lines or a phone call would be fine.
+如果能在5月20日以前听到您的意见，就太好了。您要是最近忙，晚几天也没关系。|If we could hear from you before May 20, that would be wonderful. If you're busy, a few days later is no problem.
+当然，我们会付咨询费，请您告诉我您的标准。|We would of course pay a consulting fee. Please tell me your usual rate.
+上一封邮件，我的称呼不合适，事情也没有说清楚，非常抱歉。我还在学习用中文写信。|In my last email I addressed you wrongly and didn't explain myself clearly. I'm very sorry. I'm still learning to write letters in Chinese.
+三个杯子的照片在附件里。不管您方便不方便，都谢谢您看完这封信。|Photos of the three cups are attached. Whether or not this suits you, thank you for reading to the end.
+祝您身体健康！|Wishing you good health,
+新月家居 林安|Alex Lin, Xinyue Home
+## readcheck
+? 林安想请顾老师做什么？|What does Alex ask Mr. Gu to do?
+- 给新月家居做一套茶杯|Make a set of cups for Xinyue Home
++ 用一用样品，然后提意见|Try out the samples and comment on them
+- 来上海参加瓷器展|Come to Shanghai for an exhibition
+= 请您用几天，然后告诉我们哪儿需要改.
+? 林安为什么写那个瓷器展的事？|Why does Alex mention the exhibition?
++ 说明他为什么专门找顾老师|To show why he's asking Mr. Gu in particular
+- 说明自己很懂瓷器|To show that he knows a lot about porcelain
+- 说明展览的介绍写错了|To point out a mistake on the label
+= Mr. Gu's thin cups don't burn your hand, and that's exactly the company's problem.
+? 如果顾老师5月23日才回信，会怎么样？|What if Mr. Gu doesn't answer until May 23?
+- 林安就不需要他的意见了|Alex won't need his comments anymore
+- 他拿不到咨询费|He won't get a fee
++ 也可以，林安说过晚几天没关系|That's fine. Alex said a few days later is no problem
+= 您要是最近忙，晚几天也没关系. A date with some room in it helps a busy person say yes.
+## natural
+希望我们有机会合作。|想请您帮一个忙：看看样品，提几条意见。|I'd like to ask a favor: have a look at the samples and give us a few comments.|希望有机会合作 is a fine last line but an empty first one. Put the request where a busy reader can't miss it.
+此致敬礼|祝您工作顺利！|Wishing you all the best at work,|此致敬礼 still closes formal letters and applications, set on two lines. For everyday email, 祝您工作顺利 suits clients and 祝好 suits colleagues.
+## speak
+Leave a voice message for someone you've never met: who you are, why them, what you'd like.|王老师，您好！我是新月家居的林安，冒昧打扰您。我听了您上周关于茶文化的课，特别喜欢。我们想请您来公司给同事讲一次，大约一个小时，不知道您下个月有没有时间？
+## write
+Rewrite this for a client: "Dear Wang, I need the contract. Reply fast. Alex"|王总，您好！想跟您确认一下合同的事。如果内容没有问题，能不能请您在星期四以前把签好的合同发给我？有需要修改的地方，也请随时告诉我。谢谢您！祝工作顺利！林安
+## culture
+From 尊敬的 to 祝好|A simple scale covers most emails. For someone senior or a stranger, 尊敬的 plus surname and title, then 您好 on the same line or the next. For a client you know, 王总，您好！ For a colleague, just the name or 你好. Close with a wish that fits: 祝您身体健康 for an older person, 祝工作顺利 for a client, 祝好 for almost anybody. 顺祝商祺 is an old-style phrase that some companies still use. You'll be understood without it. Many people now settle everything on WeChat and send email only for files and formal requests, so when you do write one, make it easy to answer.

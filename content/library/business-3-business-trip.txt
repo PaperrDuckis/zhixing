@@ -1,0 +1,86 @@
+## goals
+Prepare a short business trip and check tickets properly
+Solve a travel problem calmly with a colleague
+## scene
+Alex's first business trip: a day in Hangzhou with 刘杰. The client is expecting them at ten thirty. Alex bought the tickets himself, and he's at Hongqiao Station with forty minutes to spare. So is the mistake.
+## words
+出差|chūchāi|v|to travel on business|我下个星期三要去杭州出差。|I'm going to Hangzhou on business next Wednesday.|去外地出差, 第一次出差
+样品|yàngpǐn|n|sample|样品都在这个箱子里，一共六个。|The samples are all in this case. There are six.|带样品, 看样品
+退票|tuìpiào|v|to return a ticket for a refund|开车以前可以在手机上退票。|You can return a ticket on your phone before the train leaves.|退票的钱, 不能退票
+高铁站|gāotiězhàn|n|high-speed rail station|从公司到高铁站要坐一个小时地铁。|It takes an hour by metro from the office to the high-speed rail station.|去高铁站
+当天|dàngtiān|n|the same day|杭州不远，可以当天去，当天回。|Hangzhou isn't far. You can go and come back the same day.|当天回来, 会议当天
+证件|zhèngjiàn|n|ID; identity document|没有证件就进不了站。|You can't get into the station without ID.|带好证件, 检查证件
+报销|bàoxiāo|v|to reimburse; to claim (expenses)|出差的车票，公司给报销。|The company reimburses train tickets for business trips.|报销车票, 不能报销
+充电宝|chōngdiànbǎo|n|power bank|手机快没电了，你带充电宝了吗？|My phone's almost dead. Did you bring a power bank?|带充电宝, 借充电宝
+## story
+刘杰: 林安，我看见你了！还有四十分钟，不着急。票给我看看。|Alex, I see you! We've got forty minutes, no rush. Let me see the tickets.
+林安: 在手机上。我三天以前就买好了。|They're on my phone. I bought them three days ago.
+刘杰: ……等一下。这是从哪儿出发的？|…Wait. Where does this leave from?
+林安: 上海啊。|Shanghai.
+刘杰: 你看，“上海南”！我们在虹桥，车在上海南站！|Look: "Shanghai South"! We're at Hongqiao, and the train's at Shanghai South!
+林安: 什么？上海不是只有一个火车站吗？|What? Doesn't Shanghai have just one train station?
+刘杰: 有好几个！现在去南站，肯定来不及了。|It has several! There's no way we'd make it to Shanghai South now.
+林安: 那怎么办？客户十点半等我们，样品都在我包里！|So what do we do? The client's expecting us at ten thirty, and all the samples are in my bag!
+刘杰: 别急，虹桥去杭州的车很多。先看看有没有票，再把这两张退了。|Don't panic. There are lots of trains from Hongqiao to Hangzhou. See if there are any seats first, then return these two.
+林安: 有！八点二十八的，还有六张。我现在就买。|There are! The 8:28 has six left. I'll buy them now.
+刘杰: 等等，先念给我听。从哪儿到哪儿？|Hold on, read it out to me first. From where to where?
+林安: 从“上海虹桥”到“杭州东”。……客户的公司离杭州东站近吗？|From Shanghai Hongqiao to Hangzhou East. …Is the client's office near Hangzhou East?
+刘杰: 近，坐地铁三站。你看，这次你就问对了。|It is, three stops on the metro. You see? This time you asked the right question.
+林安: 退票的钱应该我来出。是我买错的。|I should pay the refund fee. I'm the one who bought the wrong tickets.
+刘杰: 回去跟经理说清楚就行。我第一次出差，去了“苏州北”，客户在“苏州”站外面等了我一个小时。|Just explain it to the manager when we get back. On my first business trip I went to Suzhou North, and the client waited an hour for me outside Suzhou Station.
+林安: 后来呢？|And then?
+刘杰: 后来，我买票都看三遍。走吧，检票了！|After that, I've checked every ticket three times. Come on, they're letting people through!
+## check
+? 林安买的票有什么问题？|What's wrong with the tickets Alex bought?
+- 时间太晚了|The time is too late
++ 出发的车站不对|The departure station is wrong
+- 去的城市不对|The city is wrong
+= 我们在虹桥，车在上海南站.
+? 他们最后怎么去杭州？|How do they get to Hangzhou in the end?
+- 打车去上海南站|Take a cab to Shanghai South
+- 请客户来上海|Ask the client to come to Shanghai
++ 买新票，从虹桥出发|Buy new tickets and leave from Hongqiao
+= 八点二十八的，还有六张. From 上海虹桥 to 杭州东.
+? 刘杰为什么说自己第一次出差的事？|Why does Liu Jie talk about his own first trip?
++ 他想让林安知道，谁都会错|To show Alex that anyone can make this mistake
+- 他想去苏州看客户|He wants to visit a client in Suzhou
+- 他觉得苏州比杭州远|He thinks Suzhou is farther than Hangzhou
+= He made the same mistake with 苏州北 and 苏州, and learned to check three times.
+## reading
+title: 第二次去杭州出差的安排|Second business trip to Hangzhou: the plan|itinerary
+出差的人：刘杰、林安。|Travelers: Liu Jie, Alex Lin.
+时间：11月18日，星期三。当天去，当天回。|Date: Wednesday, November 18. There and back the same day.
+去：上海虹桥站，8:28开；杭州东站，9:26到。|Out: leave Shanghai Hongqiao 8:28, arrive Hangzhou East 9:26.
+注意：是虹桥站，不是上海南站！请七点五十以前到，在二楼大门口见。|Note: that's Hongqiao, not Shanghai South! Please be there by 7:50. Meet at the main entrance on the second floor.
+10:30到12:00：在客户的办公室开会，介绍第二批样品。样品一共六个，林安带。|10:30 to 12:00: meeting at the client's office to present the second set of samples. There are six, and Alex is bringing them.
+12:00：跟客户吃午饭。客户请客，所以我们带一个小礼物。|12:00: lunch with the client. They're treating us, so we'll bring a small gift.
+14:00到16:00：去看两家商场，看看那儿的杯子怎么卖，卖多少钱。|14:00 to 16:00: visit two malls to see how cups are sold there, and for how much.
+回：杭州东站，17:05开；上海虹桥站，18:10到。|Back: leave Hangzhou East 17:05, arrive Shanghai Hongqiao 18:10.
+要带的东西：证件（刘杰带身份证，林安带护照）、样品、礼物、充电宝和雨伞。那天杭州可能下雨。|Bring: ID (ID card for Liu Jie, passport for Alex), samples, gift, power bank and umbrellas. It may rain in Hangzhou that day.
+报销：车票、打车和吃饭花的钱都要记下来，星期五以前给经理看。|Expenses: write down everything you spend on tickets, cabs and meals, and show it to the manager by Friday.
+路上有急事，请打刘杰的手机。|If anything urgent comes up on the way, please call Liu Jie's cell phone.
+## readcheck
+? 林安一定要带什么？|What does Alex have to bring?
+- 身份证和礼物|His ID card and the gift
++ 护照和样品|His passport and the samples
+- 护照和刘杰的手机|His passport and Liu Jie's phone
+= 林安带护照, and 样品一共六个，林安带. The plan doesn't say who carries the gift.
+? 他们为什么下午要去商场？|Why are they going to the malls in the afternoon?
++ 看看别人的杯子怎么卖|To see how other companies' cups are sold
+- 给客户买礼物|To buy the client a gift
+- 把样品卖出去|To sell the samples
+= 看看那儿的杯子怎么卖，卖多少钱.
+? 刘杰早上八点到车站，行不行？|Would it be all right for Liu Jie to get to the station at eight?
+- 行，车八点二十八才开|Yes, the train doesn't leave until 8:28
+- 行，他们在车上见|Yes, they're meeting on the train
++ 不行，太晚了|No, that's too late
+= 请七点五十以前到. The 8:28 departure isn't the meeting time.
+## natural
+我要去杭州做一次商务旅行。|我去杭州出趟差。|I'm going to Hangzhou on business.|出差 already means a work trip. 商务旅行 belongs in hotel ads. Putting 趟 or 个 in the middle (出趟差) makes it sound everyday.
+祝你旅行愉快！|一路顺利！到了说一声。|Safe trip! Let me know when you get there.|旅行愉快 is for vacations. To a colleague leaving on business, say 一路顺利. 到了说一声 adds real warmth.
+## speak
+Phone a client: you took the wrong train and will be thirty minutes late. Apologize, give a time and say what you'll do.|您好，我是新月家居的林安。真对不起，我们坐错车了，大概十一点才能到，要晚半个小时。到了以后，我们马上开始介绍样品。给您添麻烦了！
+## write
+Message a colleague the evening before a trip: train, station, meeting time and one thing to remember.|刘杰，明天早上的车是八点二十八，从虹桥站出发，不是南站！我们七点五十在二楼大门口见。别忘了带身份证。样品和礼物我来带。
+## culture
+Which station?|Big Chinese cities have several railway stations, often an hour apart. Shanghai has 上海站, 上海南站, 上海虹桥站 and newer ones, and the ticket shows only the name, so read all of it. The same goes for arrival: 苏州 and 苏州北 are different places. Tickets are tied to your ID. Foreign travelers use the passport they booked with and usually go through a staffed gate, so allow extra time. Fees for returning a ticket depend on how close to departure you do it, and the rules are revised now and then, so check the current ones in the official 12306 app before you count on them.

@@ -1,10 +1,10 @@
 import { beforeEach, describe, expect, it, vi } from 'vitest'
 import { files } from './setup'
-import { DB, db, setKv, type CardRow } from '../src/lib/db'
+import { addTime, byDay, DB, db, type CardRow } from '../src/lib/db'
 import { exportAll, mergeRows, restore } from '../src/lib/backup'
-import { signIn, syncNow } from '../src/lib/sync'
-import { isKnown, review, schedule, seedCards, strength } from '../src/lib/srs'
-import { DAY } from '../src/lib/util'
+import { resetPush, signIn, signOut, syncNow, syncState } from '../src/lib/sync'
+import { isFamiliar, isKnown, regrade, review, schedule, seedCards, strength } from '../src/lib/srs'
+import { DAY, today } from '../src/lib/util'
 let n = 0
 const fresh = () => new DB('t' + n++)
 const card = (id: string, updated: number, reps = 1) => ({ id, word: id.split(':')[0], skill: 'rec', due: updated, s: 1, d: 5, reps, lapses: 0, state: 2, last: updated, steps: 0, updated }) as CardRow
@@ -18,6 +18,17 @@ describe('review scheduling', () => {
   })
   it('keeps skills separate', async () => { await review('w', 'rec', 4); expect(await db.cards.get('w:rec')).toBeTruthy(); expect(await db.cards.get('w:rcl')).toBeUndefined(); expect(await db.reviews.count()).toBe(1) })
   it('does not call one success known', () => { const now = Date.now(), c = schedule(undefined, 'x:rec', 'x', 'rec', 3, now); expect(isKnown(c)).toBe(false); expect(strength(c, now + 60 * DAY)).toBeLessThan(strength(c, now + DAY)) })
+  it('calls a word known only after right answers a week or more apart', () => {
+    const now = Date.now(), ago = (d: number) => now - d * DAY, next = (c: any, r: any, at: number) => schedule(c, 'x:rec', 'x', 'rec', r, at)
+    const easy = next(undefined, 4, ago(0)); expect(isFamiliar(easy)).toBe(true); expect(isKnown(easy)).toBe(false) // "Knew it already" is a claim, not evidence
+    expect(isKnown(next(next(undefined, 4, ago(9)), 3, now))).toBe(true)
+    expect(isKnown(next(next(next(undefined, 4, ago(20)), 1, ago(3)), 3, now))).toBe(false) // a lapse starts the week again
+  })
+  it('undoes the lapse when a rejected answer was right', async () => {
+    await review('u', 'rec', 3); const before = (await db.cards.get('u:rec'))!, r = await review('u', 'rec', 1); await regrade(r); const c = (await db.cards.get('u:rec'))!
+    expect(c.lapses).toBe(before.lapses); expect(c.s).toBeGreaterThanOrEqual(before.s); expect((await db.reviews.where('card').equals('u:rec').toArray()).map(x => x.rating)).toEqual([3, 3])
+  })
+  it('adds up the time spent on two devices in one day', async () => { await addTime(30); await addTime(30); const mine = await db.time.toArray(); expect(mine.length).toBe(1); await mergeRows('time', [{ id: today() + '@other', seconds: 100, updated: 1 }]); expect(byDay(await db.time.toArray()).get(today())).toBe(160) })
   it('spreads seeded words over days instead of dumping them at once', () => { const ws = Array.from({ length: 300 }, (_, i) => ({ id: 'w' + i, l: 1 })) as any, cs = seedCards(ws, { rec: 1, lis: 1, rcl: 0, wri: 0 } as any, 60), now = Date.now(); expect(cs.length).toBe(600); expect(cs.filter(c => c.due <= now + DAY / 2).length).toBeLessThanOrEqual(60); expect(cs.every(c => c.seeded)).toBe(true) })
 })
 describe('backup', () => {
@@ -59,8 +70,14 @@ describe('sync between two devices', () => {
   })
   it('pages through a large first sync', async () => { const t = Date.now(); await ipad.cards.bulkPut(Array.from({ length: 2300 }, (_, i) => card(`w${i}:rec`, t))); await syncNow(ipad); await syncNow(phone); expect(await phone.cards.count()).toBe(2300) })
   it('uploads a restored backup even though its rows are old', async () => { await syncNow(ipad); await restore({ app: 'zhixing', version: 1, data: { cards: [card('old:rec', 1000)] } }, ipad); await syncNow(ipad); expect(s.rows.has('cards/old:rec')).toBe(true) })
+  it('never lets a placement guess replace reviews made elsewhere', async () => {
+    const real = { ...card('w1:rec', Date.now() - 9 * DAY, 6) }; await phone.cards.put(real); await syncNow(phone)
+    await syncNow(ipad); await ipad.cards.clear(); await ipad.cards.bulkPut(seedCards([{ id: 'w1', l: 1 }, { id: 'w2', l: 1 }] as any, { rec: 1, lis: 0, rcl: 0, wri: 0 } as any, 60)); await resetPush(ipad); await syncNow(ipad)
+    s.rows.get('cards/w1:rec').data.reps === 6 || expect.unreachable('server copy replaced'); await phone.kv.update('sync', { value: { ...(await syncState(phone))!, pulled: '' } }); await syncNow(phone); expect((await phone.cards.get('w1:rec'))?.reps).toBe(6); expect(s.rows.has('cards/w2:rec')).toBe(true)
+  })
+  it('runs one sync at a time and stays signed out if you sign out during it', async () => { await ipad.cards.put(card('a:rec', Date.now())); const p = syncNow(ipad); expect(syncNow(ipad)).toBe(p); await signOut(ipad); await p; expect(await syncState(ipad)).toBeUndefined() })
+  it('picks up a row whose server stamp was slightly late', async () => { await ipad.cards.put(card('a:rec', Date.now())); await syncNow(ipad); await syncNow(phone); s.rows.set('cards/late:rec', { user_id: 'U', tbl: 'cards', id: 'late:rec', data: card('late:rec', 5), synced_at: new Date(1e12 - 60_000).toISOString() }); await syncNow(phone); expect(await phone.cards.get('late:rec')).toBeTruthy() })
   it('never uploads the sign-in tokens', async () => { await ipad.kv.put({ id: 'settings', value: 1, updated: Date.now() }); await syncNow(ipad); expect([...s.rows.keys()]).toEqual(['kv/settings']) })
   it('refreshes an expired session and reports a wrong password', async () => { s.expire(); await signIn('https://x.example', 'anon', 'a@example.com', 'pw', false, ipad); await syncNow(ipad); expect(s.refreshed).toBe(1); await expect(signIn('https://x.example', 'anon', 'a', 'no', false, phone)).rejects.toThrow('Invalid login') })
   it('leaves local data alone when the server is down', async () => { await phone.cards.put(card('a:rec', Date.now())); vi.stubGlobal('fetch', async () => { throw new TypeError('offline') }); await expect(syncNow(phone)).rejects.toThrow(); expect(await phone.cards.count()).toBe(1) })
 })
-void setKv

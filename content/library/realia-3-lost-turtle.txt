@@ -21,7 +21,7 @@ title: 找乌龟！|Lost turtle!|poster
 ## readcheck
 ? “闪电”是怎么丢的？|How did Lightning get lost?
 - 有一只狗跑过来，它害怕了|A dog ran up and scared him
-+ 小方接电话的时候没看着它|Xiao Fang took a call and wasn't watching him
++ 小方接了个电话，没注意它|Xiao Fang took a call and wasn't watching him
 - 小方出门的时候忘了关门|Xiao Fang left the door open on the way out
 = 我接了一个电话，再一看，它不见了. The dog is only something he's afraid of.
 ? 你今天看见这张纸，应该做什么？|You see this poster today. What should you do?

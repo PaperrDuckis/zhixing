@@ -1,0 +1,45 @@
+## goals
+Pick out the road to avoid and the road to take in a traffic report
+## scene
+A quarter to eight on a weekday morning. You're in a taxi heading across the river, and the driver has the traffic channel on.
+## words
+堵|dǔ|v|to be jammed (traffic); to block|前面堵了，我们走路吧。|It's jammed up ahead. Let's walk.|堵车, 堵住了
+桥|qiáo|n|bridge|过了桥就是我家。|My place is just across the bridge.|大桥, 过桥
+隧道|suìdào|n|tunnel|隧道里手机没有声音了。|The phone went silent in the tunnel.|走隧道, 江边的隧道
+扫|sǎo|v|to sweep|门口的雪扫了没有？|Has anyone swept the snow by the door?|扫地, 扫干净
+## reading
+title: 桥上都是西瓜|Watermelons all over the bridge|radio traffic report
+女主持：早上好，现在是七点四十五分，我们来听听路上怎么样。高先生，今天哪儿最堵？|Good morning, it's 7:45. Let's hear how the roads are doing. Mr. Gao, where's the worst traffic today?
+高先生：东湖大桥。一辆送西瓜的车坏在桥中间了，车上的西瓜到处跑。|East Lake Bridge. A watermelon truck has broken down in the middle of the bridge, and its watermelons are running all over the place.
+女主持：人没事吧？|Is everyone all right?
+高先生：人没事，西瓜有事。工作人员说，大概九点才能扫干净。|The people are fine. The watermelons aren't. The crew says it'll be about nine before it's all swept up.
+女主持：那要过江的朋友，走北边的老桥行吗？|So can people crossing the river use the old bridge to the north?
+高先生：别去。半个小时以前还可以，现在大家都去了，比大桥还慢。|Don't. It was OK half an hour ago, but now everybody's gone there, and it's even slower than the big bridge.
+高先生：走南边的隧道吧，车多，但是一直在动，十五分钟能过去。|Take the tunnel to the south. It's busy, but it keeps moving. You'll be through in fifteen minutes.
+女主持：地铁呢？|And the metro?
+高先生：地铁都正常。我今天就是坐地铁来的。|The metro's all running normally. I came in by metro myself today.
+女主持：你不是天天开车吗？|Don't you drive every day?
+高先生：我爱人今天要用车。她刚给我发了一张照片，她就在那辆西瓜车后面。|My wife needed the car today. She's just sent me a picture. She's right behind that watermelon truck.
+女主持：哎呀，她生气了吗？|Oh no. Is she mad?
+高先生：没有，她问我，晚上想吃几个。|No, she asked me how many I want tonight.
+## readcheck
+? 现在开车过江，走哪儿最好？|What's the best way to drive across the river right now?
+- 东湖大桥|East Lake Bridge
+- 北边的老桥|The old bridge to the north
++ 南边的隧道|The tunnel to the south
+= 走南边的隧道吧，……一直在动，十五分钟能过去.
+? 为什么现在不能走老桥？|Why shouldn't people take the old bridge now?
++ 去的人太多了|Too many people have gone there
+- 桥上也有西瓜|There are watermelons on it too
+- 老桥坏了|The old bridge is damaged
+= 半个小时以前还可以，现在大家都去了.
+? 大桥大概什么时候能好？|About when will the big bridge be clear?
+- 七点四十五分|7:45
++ 九点|9:00
+- 晚上|This evening
+= 大概九点才能扫干净.
+? 高先生的爱人现在怎么样？|How's Mr. Gao's wife doing?
+- 她很生气|She's angry
+- 她在地铁上|She's on the metro
++ 她堵在桥上，但是心情还不错|She's stuck on the bridge, but in a good mood
+= She's behind the truck, and she's asking how many melons he wants tonight.

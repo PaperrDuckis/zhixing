@@ -1,0 +1,35 @@
+## goals
+Follow a series of airport announcements and pick out the gate number
+## scene
+You're sitting at the airport, waiting for your own flight. The same person's name keeps coming over the loudspeaker.
+## words
+登机口|dēngjīkǒu|n|boarding gate|我们的登机口在哪儿？|Where's our gate?|二十一号登机口
+起飞|qǐfēi|v|to take off|飞机几点起飞？|What time does the plane take off?|快要起飞了
+关|guān|v|to close|太冷了，请关一下门。|It's freezing. Please close the door.|关门, 关上
+一个人都没有|yī gè rén dōu méiyǒu|phr|not a single person|早上六点，路上一个人都没有。|At six in the morning there isn't a soul on the street.
+## reading
+title: 王先生，您在哪儿？|Mr. Wang, where are you?|airport announcement
+广播：去成都的王大明先生，您的飞机快要起飞了。请您快去二十一号登机口。|Mr. Wang Daming for Chengdu, your plane is about to take off. Please hurry to Gate 21.
+广播：王大明先生，请您去二十一号登机口。是二十一，不是十一。|Mr. Wang Daming, please go to Gate 21. That's twenty-one, not eleven.
+广播：王大明先生，您妻子已经在飞机上了。她说，您可能在买咖啡。|Mr. Wang Daming, your wife is already on the plane. She says you may be buying coffee.
+广播：她还说，别买了，快来！|She also says: forget the coffee and get here!
+广播：王大明先生，还有五分钟，我们就要关门了。|Mr. Wang Daming, we'll be closing the doors in five minutes.
+王先生：来了来了！对不起！我在十一号门口坐了一个小时，我说呢，怎么一个人都没有！|I'm here, I'm here! Sorry! I sat at Gate 11 for an hour. I was wondering why there was nobody else there!
+工作人员：没关系，您慢点儿跑。您的票呢？|That's all right. Slow down. Where's your ticket?
+王先生：票？票在我妻子那儿！|My ticket? My wife has it!
+## readcheck
+? 王先生要去几号登机口？|Which gate does Mr. Wang need?
+- 十一号|Gate 11
++ 二十一号|Gate 21
+- 十二号|Gate 12
+= 是二十一，不是十一.
+? 王先生刚才在哪儿？|Where was Mr. Wang all this time?
+- 在买咖啡|Buying coffee
+- 在飞机上|On the plane
++ 在十一号门口坐着|Sitting at Gate 11
+= The coffee was only his wife's guess (可能). He says 我在十一号门口坐了一个小时.
+? 王先生现在还有什么问题？|What problem does Mr. Wang still have?
++ 票不在他那儿|He doesn't have his ticket
+- 他妻子不见了|His wife is missing
+- 飞机已经飞走了|The plane has already left
+= 票在我妻子那儿！ And she's already on board.

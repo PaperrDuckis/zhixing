@@ -1,0 +1,36 @@
+## goals
+Sort out the final plan from a string of voice messages
+Hear what someone wants but won't say
+## scene
+You come out of a long meeting on Wednesday and find eight voice messages from your mother. You play them one after another.
+## words
+排骨|páigǔ|n|pork ribs|排骨要做一个小时才好吃。|Ribs need an hour to taste right.|买排骨, 一斤排骨
+酱油|jiàngyóu|n|soy sauce|酱油用完了，下楼买一瓶吧。|We're out of soy sauce. Go down and get a bottle.|一瓶酱油, 放酱油
+钓鱼|diàoyú|v|to go fishing|他爱去钓鱼，可是不爱吃鱼。|He loves going fishing, but he doesn't like eating fish.|去钓鱼, 喜欢钓鱼
+要是|yàoshi|conj|if (spoken)|你要是累了，就先睡。|If you're tired, go to bed.|要是下雨
+## reading
+title: 妈妈的八条语音|Eight voice messages from Mom|voice messages
+妈妈：儿子，这个周末回不回来？我没什么事，就是问问。|Sweetheart, are you coming home this weekend? It's nothing special, I'm just asking.
+妈妈：你要是忙就别回来了，工作重要。|If you're busy, don't come. Work's important.
+妈妈：对了，你爸买了五斤排骨。五斤！我们两个人怎么吃得完？|Oh, by the way, your dad bought five jin of ribs. Five! How are the two of us supposed to finish that?
+妈妈：要是回来，就坐星期六上午十点半的车，别坐八点的，你得多睡一会儿。你爸去车站接你。|If you do come, take the 10:30 on Saturday morning, not the eight o'clock. You need your sleep. Your dad'll pick you up at the station.
+妈妈：什么都不用带，家里都有。啊，酱油没有了，你在楼下买一瓶，要小瓶的。|You don't need to bring anything. We've got everything. Oh, we're out of soy sauce. Pick up a bottle downstairs, a small one.
+妈妈：你爸说他星期六要跟老王去钓鱼，不能接你了。你坐公交车吧，三站就到。|Your dad says he's going fishing with Lao Wang on Saturday, so he can't pick you up. Take the bus. It's only three stops.
+妈妈：你怎么不说话？是不是在开会？那我不说了，你忙吧。|Why aren't you answering? Are you in a meeting? I'll stop, then. You get on with your work.
+妈妈：最后一句。你爸不去钓鱼了，他说还是去车站接你。他现在正在楼下洗车呢，今天才星期三！|One last thing. Your dad isn't going fishing. He says he'll pick you up at the station after all. He's downstairs washing the car right now, and it's only Wednesday!
+## readcheck
+? 妈妈心里最想说什么？|What does Mom really want to say?
+- 工作太忙，别回来了|You're too busy, so don't come
++ 很想让儿子回家|She'd love her son to come home
+- 爸爸买太多东西了|Dad buys too much
+= She says 没什么事 and 别回来了, but she's already planned the train, the pickup and the ribs.
+? 星期六儿子怎么从车站回家？|How will the son get home from the station on Saturday?
++ 爸爸开车去接他|Dad will pick him up by car
+- 自己坐三站公交车|He'll take the bus for three stops
+- 跟老王一起走|He'll go with Lao Wang
+= The last message changes the plan again: 你爸不去钓鱼了，他说还是去车站接你.
+? 儿子要带什么？|What does the son need to bring?
+- 五斤排骨|Five jin of ribs
+- 什么都不用带|Nothing at all
++ 一小瓶酱油|A small bottle of soy sauce
+= Right after 什么都不用带 she remembers: 酱油没有了，你在楼下买一瓶，要小瓶的.

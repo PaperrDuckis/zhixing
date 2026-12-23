@@ -1,0 +1,35 @@
+## goals
+Note three changes at the end of class
+## scene
+The last minute of 李老师's class. People are already putting their coats on.
+## words
+三件事|sān jiàn shì|phr|three things|我今天有三件事要做。|I have three things to do today.|一件事, 这件事
+本子|běnzi|n|notebook|我的本子在你那儿吗？|Do you have my notebook?|新本子, 汉字本子
+句|jù|mw|(for sentences)|这句汉语怎么说？|How do you say this in Chinese?|一句话, 二十句
+听好|tīng hǎo|phr|listen carefully|大家听好，我再说一下。|Listen carefully, everyone. I'll say it again.|请听好
+## reading
+title: 下课前的三件事|Three things before you go|class announcement
+李老师: 还没下课呢！听好，有三件事。|Class isn't over yet! Listen carefully. There are three things.
+李老师: 一、明天的课在五零一，不在这儿。|One: tomorrow's class is in 501, not here.
+李老师: 二、明天九点上课，不是八点。|Two: we start at nine tomorrow, not eight.
+男生: 太好了！|Yes!
+李老师: 三、明天看中国电影，不要书，要一个本子。|Three: we're watching a Chinese movie tomorrow. You don't need your book, but you do need a notebook.
+男生: 老师，看电影的时候可以吃东西吗？|Professor, can we eat during the movie?
+李老师: 可以。看了电影，一个人写二十句话。|You can. After the movie, each of you writes twenty sentences.
+男生: 那我不吃了。|Then I won't bother eating.
+## readcheck
+? 明天几点上课？在哪儿？|What time is class tomorrow, and where?
+- 八点，在五零一|Eight o'clock, in 501
++ 九点，在五零一|Nine o'clock, in 501
+- 九点，在这儿|Nine o'clock, in this room
+= 明天的课在五零一 and 九点上课，不是八点.
+? 明天要有什么？|What do you need tomorrow?
+- 汉语书|Your Chinese book
+- 电脑|A laptop
++ 本子|A notebook
+= 不要书，要一个本子.
+? 男生为什么说“那我不吃了”？|Why does the student say he won't eat after all?
++ 他不想写二十句话|He isn't happy about writing twenty sentences
+- 他不喜欢中国电影|He doesn't like Chinese movies
+- 老师说不能吃|The teacher said no food
+= He was cheerful until he heard 一个人写二十句话.

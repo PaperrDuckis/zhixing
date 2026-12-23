@@ -1,0 +1,43 @@
+## goals
+Follow an argument carried on in handwritten notes
+Work out who's really responsible
+## scene
+Somebody has taped a note to the elevator wall. By the end of the week there are six of them, and everyone in the building is reading.
+## words
+拖|tuō|v|to drag|别拖椅子，把它抬起来。|Don't drag the chair. Pick it up.|拖椅子, 拖箱子
+错怪|cuòguài|v|to blame someone wrongly|我错怪他了，杯子是猫碰倒的。|I blamed him by mistake. It was the cat that knocked the cup over.|错怪别人
+夜班|yèbān|n|night shift|他这个月上夜班，白天睡觉。|He's on nights this month and sleeps during the day.|上夜班
+橙子|chéngzi|n|orange|这箱橙子又大又甜。|The oranges in this box are big and sweet.|一箱橙子
+## reading
+title: 电梯里的六张纸条|Six notes in the elevator|handwritten notes
+第一张，502：请楼上的邻居注意，每天夜里十一点，你家都有人拖椅子，已经一个星期了。我家孩子早上六点半就要起床上学。谢谢！|Note 1, Apt. 502: To our upstairs neighbors: every night at eleven, someone in your place drags chairs around. It's been a week now. Our child has to get up for school at 6:30. Thank you!
+第二张，602：真的不是我们家。我们十点就睡了，而且我们也听得见。我还以为是702呢。|Note 2, Apt. 602: It really isn't us. We're in bed by ten, and we can hear it too. I thought it was 702.
+第三张，702：我出差半个月，昨天刚回来，家里一个人都没有。难道我的椅子会自己走路？|Note 3, Apt. 702: I've been away on business for two weeks and only got back yesterday. There was nobody home. Do you think my chairs walk around by themselves?
+第四张，502：对不起，我错怪你们了。可是声音到底是从哪儿来的？昨天夜里又响了。|Note 4, Apt. 502: I'm sorry, I blamed you both by mistake. But where on earth is the noise coming from? It happened again last night.
+第五张，302：各位邻居，看了你们的纸条，我非常不好意思。我是302的老秦。|Note 5, Apt. 302: Dear neighbors, I've read your notes and I'm very embarrassed. This is Lao Qin in 302.
+我最近上夜班，十一点才到家，到家就洗衣服。洗衣机太旧了，一转起来就在地上跳。|I've been working late shifts. I don't get home until eleven, and then I do my laundry. The washing machine's so old that it jumps around the floor when it spins.
+我一直以为声音只会往下走，还专门去问过202，他们说没关系。没想到，它是往上走的。|I always assumed noise only traveled down, so I even went and asked 202, and they said it was fine. It never occurred to me that it was going up.
+修理师傅星期四上午来。在那以前我不洗衣服了，反正衣服还够穿。|The repairman's coming Thursday morning. I won't do any laundry before then. I've got enough clothes to last me anyway.
+一楼大厅的桌子上有一箱橙子，每家拿几个吧，算是我的道歉。|There's a box of oranges on the table in the lobby. Please take a few for each household, as my apology.
+第六张，字写得很大：秦爷爷，橙子很甜！其实我每天九点就睡着了，什么都没听见。502的孩子。|Note 6, in very large handwriting: Grandpa Qin, the oranges are really sweet! Actually I'm asleep by nine every night and never heard a thing. From the kid in 502.
+## readcheck
+? 夜里的声音是什么？|What was the noise at night?
+- 602的人在拖椅子|People in 602 dragging chairs
+- 702的客人在走路|A guest in 702 walking around
++ 302的洗衣机在响|The washing machine in 302
+= 老秦 says 洗衣机太旧了，一转起来就在地上跳.
+? 老秦为什么没想到会影响502？|Why didn't Lao Qin realize he was disturbing 502?
++ 他以为声音不会往上走|He thought noise didn't travel upward
+- 他以为502没有人住|He thought nobody lived in 502
+- 502告诉他没关系|502 told him it was fine
+= 我一直以为声音只会往下走. It was 202, below him, that said it was fine.
+? 星期四以前，老秦打算怎么做？|What's Lao Qin going to do until Thursday?
+- 早一点儿洗衣服|Do his laundry earlier
++ 先不洗衣服|Not do any laundry
+- 去邻居家洗衣服|Do his laundry at a neighbor's
+= 在那以前我不洗衣服了，反正衣服还够穿.
+? 最后一张纸条为什么好笑？|What's funny about the last note?
+- 孩子不喜欢吃橙子|The child doesn't like oranges
+- 孩子知道是谁的声音|The child knew who was making the noise
++ 孩子根本没被吵醒过|The noise never woke the child at all
+= The first note complained for the child's sake, but the child says 什么都没听见.

@@ -1,0 +1,37 @@
+## goals
+Enjoy a short family anecdote and get the punch line
+## scene
+A small piece from the readers' page of a magazine, the kind people read aloud to each other on the train.
+## words
+机器人|jīqìrén|n|robot|这个机器人会说三种语言。|This robot speaks three languages.|扫地机器人
+喊|hǎn|v|to shout; to call out|别喊了，我听见了。|Stop shouting, I heard you.|大声喊, 喊名字
+碰|pèng|v|to bump into; to touch|桌子上的杯子别碰，很热。|Don't touch the cup on the table. It's hot.|碰到, 碰坏了
+偷偷|tōutōu|adv|secretly; on the quiet|他上课的时候偷偷看手机。|He sneaks looks at his phone in class.|偷偷地问, 偷偷看
+## reading
+title: 我家有两个小王|We have two Xiao Wangs|reader's anecdote
+我爸爸姓王。妈妈从认识他那天开始就叫他“小王”，一直叫了三十年。|My dad's last name is Wang. My mom has called him "Xiao Wang" since the day they met, thirty years ago.
+去年，我给他们买了一个扫地机器人。要先给它一个名字，你一喊，它就开始工作。|Last year I bought them a robot vacuum. You have to give it a name first, and when you call it, it starts working.
+妈妈想都没想，说：“就叫小王。”|Mom didn't think twice. "Xiao Wang," she said.
+第一天，妈妈在厨房里喊：“小王，扫地！”机器人马上动了，爸爸也马上从沙发上站了起来。|On the first day, Mom called from the kitchen, "Xiao Wang, sweep the floor!" The robot started up at once, and at once my dad got up off the sofa.
+他看了看机器人，又坐了回去。我从来没见过他那么高兴。|He looked at the robot and sat back down. I'd never seen him so happy.
+从那以后，妈妈喊“小王”，爸爸连头都不抬。|From then on, when Mom called "Xiao Wang," Dad didn't even look up.
+上个月，机器人坏了。妈妈又喊：“小王，扫地！”|Last month the robot broke down. Mom called again, "Xiao Wang, sweep the floor!"
+屋子里很安静。爸爸看着机器人，妈妈看着爸爸。|The room was very quiet. Dad looked at the robot. Mom looked at Dad.
+现在，爸爸每天早上做的第一件事，就是检查机器人有没有电。|Now the first thing Dad does every morning is check that the robot's charged.
+昨天他还偷偷问我：“有没有会洗碗的？那个也可以叫小王。”|Yesterday he even asked me on the quiet, "Do they make one that does dishes? We could call that one Xiao Wang too."
+## readcheck
+? 第一天，爸爸为什么站起来？|Why did Dad get up on the first day?
++ 他以为妈妈在叫他|He thought Mom was calling him
+- 他想看机器人怎么工作|He wanted to see how the robot worked
+- 他怕机器人碰到他的脚|He was afraid the robot would hit his feet
+= 妈妈 has called him 小王 for thirty years.
+? 机器人坏了以后，谁要扫地？|Who had to sweep after the robot broke?
+- 妈妈|Mom
+- 买机器人的孩子|The child who bought the robot
++ 爸爸|Dad
+= 妈妈看着爸爸: there was only one 小王 left who could do it.
+? 爸爸为什么每天检查机器人？|Why does Dad check the robot every day?
+- 妈妈让他检查|Mom told him to
++ 他不想自己扫地|He doesn't want to sweep himself
+- 他想把它卖了|He wants to sell it
+= If the robot has no power, 小王 means him again.

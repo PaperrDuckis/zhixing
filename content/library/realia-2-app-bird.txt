@@ -1,0 +1,34 @@
+## goals
+Read a string of phone notifications and see what the app wants you to do
+## scene
+Your roommate downloaded a language app last week and hasn't opened it since. These are the notifications on his lock screen.
+## words
+新词|xīn cí|n|new word|今天的新词我都不认识。|I don't know any of today's new words.|学新词, 五个新词
+发|fā|v|to send (a message)|你到了给我发个信息。|Send me a message when you get there.|发信息, 发邮件
+信息|xìnxī|n|message; information|我没看到你的信息。|I didn't see your message.|发信息, 看信息
+## reading
+title: 小鸟英语|Little Bird English|phone notifications
+星期一，早上八点：你好！今天学五个新词，五分钟就行。|Monday, 8 a.m.: Hi! Five new words today. It only takes five minutes.
+星期一，晚上九点：你还没学呢。小鸟在等你。|Monday, 9 p.m.: You haven't studied yet. Little Bird is waiting for you.
+星期二，早上八点：昨天太忙了，是吗？没关系，今天学十个。|Tuesday, 8 a.m.: Busy day yesterday, huh? No problem. Do ten today.
+星期三，早上八点：小鸟不高兴，早饭也没吃。|Wednesday, 8 a.m.: Little Bird is sad. It didn't even eat breakfast.
+星期四，晚上九点：小鸟病了。医生说，你学二十个新词，它就能好。|Thursday, 9 p.m.: Little Bird is sick. The doctor says that if you learn twenty new words, it'll get better.
+星期六，早上八点：我们知道了，你不想学。我们不会再给你发信息了。再见。|Saturday, 8 a.m.: We get it. You don't want to study. We won't send you any more messages. Goodbye.
+星期六，早上八点零五分：真的再见了。|Saturday, 8:05 a.m.: This really is goodbye.
+星期六，早上八点十五分：你怎么还不来？|Saturday, 8:15 a.m.: Why aren't you here yet?
+## readcheck
+? 星期四，要学多少个新词？|How many new words does the app ask for on Thursday?
+- 五个|Five
+- 十个|Ten
++ 二十个|Twenty
+= 你学二十个新词，它就能好. Five was Monday, ten was Tuesday.
+? 小鸟为什么“病了”？|Why is Little Bird "sick"?
++ 他们想让你学英语|They want to get you to study English
+- 它没吃早饭|It skipped breakfast
+- 天气太冷|The weather is too cold
+= The "doctor" says it'll get better if you learn 二十个新词. It's a trick to get you back.
+? 星期六八点以后，他们做了什么？|What did the app do after eight on Saturday?
+- 不发信息了|Stopped sending messages
++ 又发了两次信息|Sent two more messages
+- 给你打了电话|Called you
+= They promise 不会再给你发信息了, then write again at 8:05 and 8:15.

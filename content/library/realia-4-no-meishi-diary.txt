@@ -1,0 +1,45 @@
+## goals
+Follow a personal experiment through one day
+Notice what 没事 hides
+## scene
+A page from a young office worker's diary. Her sister has made her a bet.
+## words
+踩|cǎi|v|to step on|对不起，我踩到你的脚了。|Sorry, I stepped on your foot.|踩脚
+随口|suíkǒu|adv|(say) without thinking|他随口一说，你别当真。|He just said it without thinking. Don't take it seriously.|随口说
+纸巾|zhǐjīn|n|tissue|你有纸巾吗？我想擦擦手。|Do you have a tissue? I want to wipe my hands.|一张纸巾
+打赌|dǎdǔ|v|to bet|我跟你打赌，他今天又会迟到。|I bet you he'll be late again today.|跟朋友打赌
+## reading
+title: 不说“没事”的一天|A day without saying "it's fine"|diary
+8月12日，星期三，多云。|August 12, Wednesday, cloudy.
+昨天姐姐说，我一天要说二十次“没事”。我不信。她说：“那我们打赌，明天你一次都别说。”|Yesterday my sister said I say "it's fine" twenty times a day. I didn't believe her. She said, "Let's bet on it, then. Tomorrow you can't say it even once."
+早上在地铁上，有人踩了我的脚，说了声对不起。我刚想随口回答，马上停住了，最后说：“有点儿疼。”|On the metro this morning someone stepped on my foot and said sorry. I was about to give my automatic answer, caught myself, and finally said, "It hurts a little."
+那个人吓了一跳，又道歉了一次，还给了我一张纸巾。我也不知道纸巾能做什么，但是心里挺舒服的。|The guy was startled. He apologized again and even gave me a tissue. I don't know what the tissue was for, but it felt pretty good.
+十点，同事小孟把一份表格放在我桌子上，问我能不能帮他做。平时我肯定会答应。|At ten my coworker Xiao Meng put a form on my desk and asked if I could do it for him. Normally I'd have said yes, no question.
+今天我说：“我自己的还没做完呢。”他说：“哦，那我自己来。”就这么简单。|Today I said, "I haven't finished my own yet." He said, "Oh, I'll do it myself, then." It was that simple.
+中午，我点了牛肉面，服务员拿来的是鸡蛋面。我请她换了一碗。牛肉面真香。|At lunch I ordered beef noodles and the waitress brought egg noodles. I asked her to change it. The beef noodles were delicious.
+晚上妈妈打来电话，问我最近累不累。我想了半天，说：“挺累的。”|In the evening Mom called and asked if I'd been tired lately. I thought about it for a long time and said, "Yes, pretty tired."
+电话里安静了一会儿。然后她说：“我还以为你永远都不会告诉我呢。”|There was silence on the line. Then she said, "I thought you'd never tell me."
+我们聊了一个多小时。她说，她最近也挺累的。|We talked for more than an hour. She said she'd been pretty tired lately too.
+睡觉以前，姐姐发消息来问：“你赢了。一天不说，难受吗？”|Before bed, my sister messaged me: "You win. Was it hard, not saying it all day?"
+我回答：“没事。”|I answered, "It's fine."
+## readcheck
+? 平时有人踩了她的脚，她会怎么做？|What would she normally do if someone stepped on her foot?
+- 很生气地批评他|Tell him off angrily
++ 说没关系，其实有点儿疼|Say it's nothing, though it hurts a bit
+- 请他给一张纸巾|Ask him for a tissue
+= Her automatic answer is 没事. Today she has to stop herself and say 有点儿疼.
+? 小孟听了她的话以后怎么样？|How did Xiao Meng react?
+- 他很不高兴|He was annoyed
+- 他去找经理了|He went to the manager
++ 他自己去做了|He went and did it himself
+= 哦，那我自己来. She adds 就这么简单.
+? 妈妈的话说明了什么？|What does her mother's remark show?
++ 妈妈早就觉得她没说实话|Her mother had long suspected she wasn't telling the truth
+- 妈妈不关心她的工作|Her mother isn't interested in her job
+- 妈妈今天很忙|Her mother's busy today
+= 我还以为你永远都不会告诉我呢: she'd been waiting to hear it.
+? 日记最后好笑在哪儿？|What's funny about the ending?
+- 她忘了跟姐姐打赌|She forgot about the bet
+- 姐姐不相信她赢了|Her sister doesn't believe she won
++ 她刚赢了，又说了那两个字|She's just won, and then she says the words again
+= Her last word of the day is 没事.

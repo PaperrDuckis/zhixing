@@ -1,0 +1,38 @@
+## goals
+Follow a radio call-in with several speakers and catch the joke
+## scene
+You're having breakfast with the radio on. The morning host has a question for people on their way to work.
+## words
+迟到|chídào|v|to be late|他今天又迟到了十分钟。|He was ten minutes late again today.|上班迟到, 别迟到
+主持人|zhǔchírén|n|host (of a show)|这个主持人说话真有意思。|This host is really funny.|女主持人
+老板|lǎobǎn|n|boss; store owner|老板今天不在，我们早点儿下班吧。|The boss is out today. Let's leave early.|我们老板, 跟老板说
+下一位|xià yī wèi|phr|next (person), please|下一位，请进！|Next, please come in!
+## reading
+title: 你为什么迟到？|Why are you late?|radio show
+主持人：早上好！今天的问题是：上班迟到了，你怎么跟老板说？何女士，您好！|Good morning! Today's question: when you're late for work, what do you tell your boss? Ms. He, hello!
+何女士：我说地铁坏了。但是那天我们老板也坐地铁。|I said the metro broke down. But my boss took the metro that day too.
+主持人：哈哈！下一位，小田。|Haha! Next up, Xiao Tian.
+小田：我说我的狗病了，要去医院。|I say my dog's sick and has to go to the vet.
+主持人：小狗现在好了吗？|Is the dog better now?
+小田：我没有狗。|I don't have a dog.
+主持人：……那你现在到公司了吗？|…And are you at work yet?
+小田：没呢，在出租车上，又晚了二十分钟。|Not yet. I'm in a taxi, twenty minutes late again.
+主持人：好，我们再听一个电话。您好，您是哪位？|OK, let's take one more call. Hello, who's this?
+钱先生：我是小田的老板。小田，今天狗怎么样了？|I'm Xiao Tian's boss. How's the dog today, Xiao Tian?
+主持人：……朋友们，我们来听歌吧！|…Let's have some music, everyone!
+## readcheck
+? 小田现在在哪儿？|Where is Xiao Tian now?
+- 在公司|At the office
++ 在出租车上|In a taxi
+- 在医院|At the vet's
+= 没呢，在出租车上，又晚了二十分钟.
+? 小田的狗怎么样了？|How is Xiao Tian's dog?
+- 病了|It's sick
+- 已经好了|It's better now
++ 她没有狗|She doesn't have a dog
+= 我没有狗: it was an excuse for the boss.
+? 主持人为什么说“我们来听歌吧”？|Why does the host suddenly suggest some music?
++ 老板都听见了，她不知道说什么好|The boss heard everything, and she doesn't know what to say
+- 她很喜欢那个歌|She loves the song
+- 时间到了，要下班了|Time's up and she's going home
+= The last caller is 小田的老板. The host rescues everyone by changing the subject.

@@ -1,0 +1,36 @@
+## goals
+Follow the directions and warnings on a label
+## scene
+You bought a small tin of tea at a market because you liked the picture on it. The back of the tin tells you what you've bought.
+## words
+杯|bēi|mw|cup; glass|请给我一杯热水。|A cup of hot water, please.|一杯茶, 三杯水
+第二杯|dì èr bēi|phr|the second cup|第二杯茶不要钱。|The second cup of tea's free.|喝第二杯
+热|rè|adj|hot|水太热了，现在不能喝。|The water's too hot to drink right now.|很热, 热水
+月|yuè|n|month|他五月回国。|He's going back to his country in May.|五月, 这个月
+## reading
+title: 早上好茶|Good Morning Tea|product label
+早上喝一杯，上午不想睡！|One cup in the morning, and you won't be sleepy before noon!
+怎么喝？|How to drink it
+一、一杯热水，一点儿茶。水不要太热。|1. One cup of hot water, a little tea. The water shouldn't be too hot.
+二、三分钟后可以喝。|2. It's ready to drink in three minutes.
+三、茶还能再喝两杯。第二杯很好喝！|3. The same leaves are good for two more cups. The second cup's delicious!
+小朋友不能喝。|Not for children.
+睡觉前请不要喝。|Please don't drink it before bed.
+今天晚上要读书？那可以喝！|Studying tonight? Then go ahead!
+请在二零二八年五月前喝。|Drink before May 2028.
+## readcheck
+? 谁可以在晚上喝这个茶？|Who can drink this tea in the evening?
++ 晚上要学习的人|People who have to study that night
+- 想早点儿睡的人|People who want an early night
+- 小朋友|Children
+= 今天晚上要读书？那可以喝！ The label warns everyone else off it 睡觉前.
+? 一点儿茶，一共可以喝几杯？|How many cups can you get from the same tea?
+- 一杯|One
+- 两杯|Two
++ 三杯|Three
+= One cup first, and then 还能再喝两杯.
+? 水热了，茶也在杯子里了。现在做什么？|The water's hot and the tea's in the cup. Now what?
+- 现在喝|Drink it right away
++ 三分钟后喝|Drink it in three minutes
+- 再买一杯水|Buy another cup of water
+= 三分钟后可以喝.

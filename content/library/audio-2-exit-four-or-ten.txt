@@ -1,0 +1,38 @@
+## goals
+Tell 四 and 十 apart when it matters
+## scene
+Chen Yuxin and Alex are meeting outside a metro station to see a movie. It starts in fifteen minutes, and one of them is in the wrong place.
+## words
+出口|chūkǒu|n|exit|三号出口在哪边？|Which way is Exit 3?|四号出口, 地铁出口
+好像|hǎoxiàng|adv|it seems|外面好像下雨了。|It looks like it's raining out.|好像是
+面包店|miànbāo diàn|n|bakery|面包店早上七点就开门了。|The bakery opens as early as seven.|一家面包店
+听错|tīngcuò|v|to mishear|我听错了，他说的是明天。|I heard him wrong. He said tomorrow.|没听错
+## reading
+title: 四号还是十号？|Exit 4 or Exit 10?|phone call
+陈雨欣：喂，林安，你在哪儿呢？电影还有十五分钟就开始了！|Hey, Alex, where are you? The movie starts in fifteen minutes!
+林安：我在十号出口啊，没看见你。|I'm at Exit 10. I don't see you.
+陈雨欣：十号口？我说的是四号口！一二三四的四！|Exit 10? I said Exit 4! Four, as in one, two, three, four!
+林安：啊？我听的是“十”。|Huh? I heard "ten."
+陈雨欣：你听：四，十，四，十。不一样吧？|Listen: sì, shí, sì, shí. They're different, right?
+林安：……好像是一个字。|…They sound like the same word.
+陈雨欣：你别动！看看旁边有什么？|Don't move! What's around you?
+林安：一家书店，一家面包店。|A bookstore and a bakery.
+陈雨欣：那很近。你从面包店旁边上楼，往右走，五分钟就到。|Then you're close. Go up the stairs next to the bakery and turn right. It's five minutes.
+林安：好，我跑过去！你买了几张票？|OK, I'll run! How many tickets did you get?
+陈雨欣：两张。这个你没听错吧？|Two. You heard that one right, didn't you?
+## readcheck
+? 陈雨欣在哪个出口？|Which exit is Chen Yuxin at?
++ 四号|Exit 4
+- 十号|Exit 10
+- 二号|Exit 2
+= 我说的是四号口！一二三四的四！ Alex is the one at Exit 10.
+? 林安现在怎么走？|Which way should Alex go now?
+- 从书店旁边下楼，往左走|Down the stairs by the bookstore, then left
+- 从面包店旁边上楼，往左走|Up the stairs by the bakery, then left
++ 从面包店旁边上楼，往右走|Up the stairs by the bakery, then right
+= 你从面包店旁边上楼，往右走，五分钟就到.
+? 他们能赶上电影吗？|Can they still make the movie?
+- 不能，电影已经开始了|No, it's already started
++ 能，还有时间|Yes, there's still time
+- 不能，没有票了|No, there are no tickets left
+= The movie starts in fifteen minutes and he's five minutes away, with two tickets waiting.

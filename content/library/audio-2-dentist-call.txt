@@ -1,0 +1,37 @@
+## goals
+Hear the real reason behind an excuse
+## scene
+A nurse at a dental clinic calls Mr. Gao to confirm tomorrow's appointment. He sounds as if he'd been hoping she wouldn't.
+## words
+看牙|kàn yá|v|to see the dentist|我下午要去看牙，不能喝咖啡了。|I'm seeing the dentist this afternoon, so no coffee for me.|去看牙
+怕|pà|v|to be afraid of|孩子不怕黑，爸爸怕。|The child isn't afraid of the dark. His dad is.|怕疼, 别怕
+换|huàn|v|to change|我们换一家饭馆吧，这里人太多。|Let's go somewhere else to eat. It's too crowded here.|换时间, 换医生
+轻|qīng|adj|light; gentle|说话轻一点儿，孩子在睡觉。|Keep your voice down. The baby's asleep.|手很轻
+## reading
+title: 下个月，行吗？|How about next month?|phone call
+护士：喂，您好，是高先生吗？您明天上午十点来看牙，对吗？|Hello, is this Mr. Gao? You're seeing the dentist at ten tomorrow morning, right?
+高先生：啊，明天……明天我有点儿忙。|Oh, tomorrow… I'm kind of busy tomorrow.
+护士：那今天下午三点，行吗？|How about three this afternoon, then?
+高先生：今天？今天更忙！下个月怎么样？|Today? Today's even busier! How about next month?
+护士：高先生，上个月您也说“下个月”。您是不是怕疼？|Mr. Gao, last month you said "next month" too. Are you afraid it'll hurt?
+高先生：我……我不怕，我就是忙。|I… I'm not afraid. I'm just busy.
+护士：没关系，很多人都怕。我们换了一位女医生，她的手很轻，小孩儿都不哭。|It's OK, lots of people are. We've got a new dentist, and she's very gentle. Even kids don't cry.
+高先生：真的吗？那……我还是明天来吧，十点。|Really? Well… I'll come tomorrow after all, at ten.
+护士：好。来以前请吃早饭，别喝咖啡。|Good. Please eat breakfast before you come, and don't drink coffee.
+高先生：好。对了，我妻子能不能也来？|All right. By the way, can my wife come too?
+## readcheck
+? 高先生最后什么时候去看牙？|When is Mr. Gao going to the dentist in the end?
+- 今天下午三点|At three this afternoon
++ 明天上午十点|At ten tomorrow morning
+- 下个月|Next month
+= 我还是明天来吧，十点: the original time.
+? 他开始的时候为什么不想去？|Why didn't he want to go at first?
+- 他工作太忙|He was too busy at work
+- 他不喜欢那位女医生|He didn't like the new dentist
++ 他怕疼|He was afraid it would hurt
+= He says he's busy, but he relaxes only when he hears that 她的手很轻. And he wants his wife to come along.
+? 明天去以前，他不能做什么？|What mustn't he do before he goes tomorrow?
++ 喝咖啡|Drink coffee
+- 吃早饭|Eat breakfast
+- 喝水|Drink water
+= 来以前请吃早饭，别喝咖啡.

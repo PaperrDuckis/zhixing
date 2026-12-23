@@ -1,0 +1,43 @@
+## goals
+Plan your week around a weather forecast
+Catch the hours, not just the weather
+## scene
+It's been raining for nine days. Nothing in your apartment is dry. The evening forecast comes on the radio.
+## words
+被子|bèizi|n|quilt; duvet|晒过的被子特别舒服。|A quilt that's been out in the sun feels wonderful.|晒被子
+晒|shài|v|to dry or air in the sun|天气好，我们去晒晒太阳吧。|It's nice out. Let's go get some sun.|晒太阳
+预报|yùbào|n|forecast|天气预报说明天有雨。|The forecast says rain tomorrow.|天气预报
+最低|zuìdī|adj|lowest|今天夜里最低三度，多穿点儿。|It'll go down to three degrees tonight. Dress warmly.|最低气温
+## reading
+title: 只有一个上午的太阳|One morning of sun|weather forecast
+主持人: 各位听众晚上好，现在是天气预报。雨已经下了九天，我家的毛巾到现在还没干，我想您家也差不多。|Good evening, listeners. Here's the weather forecast. It's been raining for nine days. My towels still aren't dry, and I expect yours aren't either.
+主持人: 好消息是，明天有太阳。坏消息是，只有一个上午。|The good news is that there'll be sun tomorrow. The bad news is that it's only for the morning.
+主持人: 明天早上七点到中午十二点，晴，最高十八度。想洗衣服、晒被子的朋友，今天晚上就把闹钟定好。|From seven in the morning until noon tomorrow: sunny, with a high of eighteen (64°F). If you want to do laundry or air your quilts, set your alarm tonight.
+主持人: 过了中午，云越来越多，三点以后又要下雨，还会刮大风。被子最晚两点收回来。|After noon it'll cloud over, and after three it'll rain again, with strong winds. Get your quilts in by two at the latest.
+主持人: 白天上班的朋友，请家里的老人或者邻居帮个忙吧。|If you're at work during the day, ask an older relative or a neighbor to help out.
+主持人: 从后天开始，气温会下降十度左右，夜里最低只有三度。已经收起来的大衣，请再拿出来。|From the day after tomorrow, temperatures will drop by about ten degrees, with a low of only three (37°F) at night. If you've put your winter coat away, please get it back out.
+主持人: 雨要下到星期四。星期五开始天晴，周末两天都有太阳。|The rain will last until Thursday. It'll clear up on Friday, and there'll be sun both days of the weekend.
+主持人: 想去爬山的朋友，星期六比星期天合适，因为星期天山上风很大。|If you're planning a hike, Saturday's a better bet than Sunday, because it'll be very windy up in the hills on Sunday.
+主持人: 最后回答一位听众的问题。他问，你们为什么老说“可能”，不能说“一定”吗？|Finally, a question from a listener. He asks, "Why do you always say 'maybe'? Can't you say 'definitely'?"
+主持人: 上个月我说过一次“一定不下雨”。那天下班，我是跑回家的。|Last month I did once say, "It definitely won't rain." After work that day, I had to run home.
+## readcheck
+? 被子最晚应该什么时候收回来？|What's the latest you should bring the quilts in?
+- 中午十二点|Noon
++ 下午两点|2 p.m.
+- 下午三点|3 p.m.
+= 被子最晚两点收回来. The rain comes after three.
+? 后天出门应该注意什么？|What should you keep in mind the day after tomorrow?
+- 早一点儿晒衣服|Hang out your laundry earlier
++ 穿得暖和一点儿|Dress more warmly
+- 太阳很大，要戴帽子|The sun's strong, so wear a hat
+= 气温会下降十度左右…… 大衣，请再拿出来.
+? 哪天去爬山最好？|Which is the best day for a hike?
+- 星期四|Thursday
+- 星期天|Sunday
++ 星期六|Saturday
+= 星期六比星期天合适，因为星期天山上风很大.
+? 主持人为什么不再说“一定”了？|Why doesn't the host say "definitely" anymore?
++ 她说过一次，结果还是下雨了|She said it once, and it rained anyway
+- 听众不喜欢这个词|Listeners don't like the word
+- 她不喜欢跑步|She doesn't like running
+= She said 一定不下雨, and that day 我是跑回家的.

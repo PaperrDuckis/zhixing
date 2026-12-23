@@ -1,0 +1,33 @@
+## goals
+Follow a speaker's week and notice when her opinion changes
+## scene
+A short podcast plays while you brush your teeth. This week the host has been trying something new.
+## words
+起床|qǐchuáng|v|to get out of bed|你星期天几点起床？|What time do you get up on Sundays?|早起床, 六点起床
+第一天|dì yī tiān|phr|the first day|上学的第一天，我很高兴。|I was happy on my first day of school.|第三天
+觉得|juéde|v|to think; to feel|我觉得这个歌很好听。|I think this song's beautiful.|你觉得呢
+又|yòu|adv|again|他今天又没来上课。|He didn't come to class again today.|又睡了, 又吃了
+## reading
+title: 五点起床|Up at five|podcast
+小月: 大家好，我是小月。有人说，早上五点起床，一天能做很多事。|Hi, everyone, I'm Xiaoyue. Some people say that if you get up at five, you can do a lot in a day.
+小月: 第一天，我五点起床，读书，做早饭，学英语。太好了！|Day one: I got up at five, read, made breakfast, and studied English. It was great!
+小月: 第二天，我五点起床，看了两个小时手机。|Day two: I got up at five and looked at my phone for two hours.
+小月: 第三天，我五点起床，喝了牛奶，五点半又睡了。|Day three: I got up at five, had some milk, and was asleep again by five thirty.
+小月: 今天是第四天，我九点起床，现在觉得非常好！|Today's day four. I got up at nine, and I feel fantastic!
+小月: 大家也多睡一点儿吧！|You should all sleep a little more too!
+## readcheck
+? 小月哪天学习了？|On which day did Xiaoyue study?
++ 第一天|Day one
+- 第二天|Day two
+- 第三天|Day three
+= 第一天，我五点起床，读书，做早饭，学英语.
+? 第三天五点半，她在做什么？|What was she doing at five thirty on day three?
+- 看手机|Looking at her phone
+- 喝牛奶|Drinking milk
++ 睡觉|Sleeping
+= 喝了牛奶，五点半又睡了.
+? 现在小月觉得五点起床怎么样？|What does Xiaoyue think now about getting up at five?
+- 很好，大家都要做|It's great, and everyone should do it
++ 不好，多睡觉好|Not good; more sleep is better
+- 五点太晚了|Five is too late
+= She slept until nine, 觉得非常好, and tells everyone to 多睡一点儿.

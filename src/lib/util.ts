@@ -1,7 +1,7 @@
 export const HAN = /[\u3400-\u9fff]/
 export const today = (d = new Date()) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`
 export const DAY = 864e5
-export const dayAgo = (n: number) => today(new Date(Date.now() - n * DAY))
+export const dayAgo = (n: number) => { const d = new Date(); d.setDate(d.getDate() - n); return today(d) }
 export function rng(seed: number) { return () => { seed |= 0; seed = (seed + 0x6d2b79f5) | 0; let t = Math.imul(seed ^ (seed >>> 15), 1 | seed); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296 } }
 export function shuffle<T>(a: readonly T[], r: () => number = Math.random): T[] { const b = [...a]; for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [b[i], b[j]] = [b[j], b[i]] } return b }
 export const sample = <T,>(a: readonly T[], n: number, r?: () => number) => shuffle(a, r).slice(0, n)

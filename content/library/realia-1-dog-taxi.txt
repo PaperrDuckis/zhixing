@@ -1,0 +1,34 @@
+## goals
+Get the facts from a short news item
+## scene
+A small story on your phone, between two serious ones. Somebody took a taxi last night and didn't pay.
+## words
+小狗|xiǎo gǒu|n|little dog; puppy|那只小狗真好看！|What a cute little dog!|一只小狗, 白色小狗
+下车|xiàchē|v|to get out (of a car); to get off|我们在这儿下车吧。|Let's get out here.|请下车, 在哪儿下车
+到家|dàojiā|v|to get home|你到家了吗？|Are you home yet?|晚上到家, 几点到家
+第一次|dì yī cì|phr|the first time|这是我第一次坐飞机。|This is my first time on a plane.|第一次见
+## reading
+title: 小狗坐出租车回家|Dog takes a taxi home|short news item
+昨天晚上十点，开出租车的张先生下班回家。|At ten last night, Mr. Zhang, a taxi driver, was finishing work and heading home.
+他听见后边有东西，一看，是一只小狗！|He heard something behind him and looked. It was a little dog!
+小狗坐在椅子上，不叫，也不下车。|The dog was sitting on the seat. It didn't bark, and it wouldn't get out.
+它穿了一件小衣服，上边有字：“我叫包子”，还有一个电话。|It was wearing a little jacket with the words "My name's Bun" and a phone number.
+张先生打了电话，开车二十分钟，小狗到家了。|Mr. Zhang called the number and drove for twenty minutes, and the dog was home.
+李女士非常高兴，问：“多少钱？”|Ms. Li was overjoyed. "How much is it?" she asked.
+张先生说：“没关系，它第一次坐我的车。”|"Don't worry about it," said Mr. Zhang. "It's a first-time customer."
+## readcheck
+? 张先生怎么找到了小狗的家？|How did Mr. Zhang find the dog's home?
+- 小狗认识家|The dog knew the way
+- 李女士找到了他|Ms. Li found him
++ 小狗的衣服上有电话|There was a phone number on the dog's jacket
+= 上边有字：“我叫包子”，还有一个电话.
+? 李女士是谁？|Who is Ms. Li?
++ 小狗的家人|The dog's owner
+- 开车的人|The driver
+- 张先生的女朋友|Mr. Zhang's girlfriend
+= 小狗到家了, and 李女士 was there, 非常高兴.
+? 李女士要给多少钱？|How much does Ms. Li have to pay?
+- 二十块|20 yuan
++ 不要钱|Nothing
+- 不知道，张先生没说|We don't know; Mr. Zhang didn't say
+= 没关系 is his answer to 多少钱？

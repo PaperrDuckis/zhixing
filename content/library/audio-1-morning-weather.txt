@@ -1,0 +1,34 @@
+## goals
+Decide what to wear from a radio forecast
+## scene
+It's seven on a Friday morning. The sun is out, you're getting dressed, and the radio is on in the kitchen.
+## words
+天气|tiānqì|n|weather|这几天天气非常好。|The weather's been great these past few days.|天气好, 天气冷
+后|hòu|n|after|下班后我们去看电影吧。|Let's go see a movie after work.|三点后, 下课后
+大雨|dà yǔ|n|heavy rain|昨天下大雨，我没出去。|It poured yesterday, so I didn't go out.|下大雨
+多穿|duō chuān|phr|to put on more (clothes)|那儿很冷，你多穿一点儿。|It's cold there. Dress warmly.|多穿衣服
+## reading
+title: 早上天气很好|It's a lovely morning|radio weather report
+广播: 早上好！现在是星期五早上七点。|Good morning! It's seven o'clock on Friday morning.
+广播: 你看一下外边，天气很好，对吧？|Take a look outside. Lovely weather, right?
+广播: 不要太高兴！下午三点后有大雨，晚上会下雪。|Don't celebrate yet! There'll be heavy rain after three, and it'll snow tonight.
+广播: 上班、上学的朋友，请多穿一件衣服。|If you're off to work or school, put on an extra layer.
+广播: 明天一天都有雪，非常冷。|Tomorrow it'll snow all day, and it'll be bitterly cold.
+广播: 明天是星期六，大家在家睡觉吧！|Tomorrow's Saturday, so everybody stay home and sleep!
+广播: 我呢？我明天早上六点上班。|And me? I start work at six tomorrow morning.
+## readcheck
+? 什么时候会下大雨？|When will it rain hard?
+- 今天早上|This morning
++ 今天下午|This afternoon
+- 明天上午|Tomorrow morning
+= 下午三点后有大雨. The snow comes in the evening.
+? 现在天气很好，为什么要多穿衣服？|It's nice out now. So why put on more clothes?
++ 今天晚上会很冷|It'll be cold tonight
+- 早上有雪|It's snowing this morning
+- 公司里很冷|It's cold at the office
+= Rain in the afternoon, and then 晚上会下雪.
+? 说话的人明天做什么？|What's the speaker doing tomorrow?
+- 在家睡觉|Sleeping at home
+- 出去玩|Going out for fun
++ 上班|Working
+= 我明天早上六点上班.

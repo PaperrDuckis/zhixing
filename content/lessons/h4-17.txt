@@ -8,7 +8,7 @@ scene: The night before the job fair, at the Chens' dinner table. Yuxin's mother
 陈叔叔: 付得起，付得起。……要不，我每天再多直播一个小时？|We can, we can. … How about I livestream for one more hour a day?
 陈雨欣: 爸！你别听她的，我现在不想读。|Dad! Don't listen to her. I don't want to go right now.
 妈妈: 那你想干什么？|Then what do you want to do?
-陈雨欣: 在写作方面，我想先干几年看看。明天的招聘会，我一家一家地去应聘。|I want to try working as a writer for a few years. At the job fair tomorrow I'll apply to one company after another.
+陈雨欣: 我想在写作方面先试几年。明天的招聘会，我一家一家地去应聘。|I want to give writing a try for a few years first. At the job fair tomorrow I'll apply to one company after another.
 妈妈: 行吧。那你明天面试穿什么？|All right. So what are you wearing to the interviews tomorrow?
 陈雨欣: ……妈，你刚才不是还反对吗？|… Mom, weren't you against it a minute ago?
 妈妈: 反对是反对。面试的衣服，我上个星期就给你买好了。|I am against it. But I bought your interview outfit last week.
@@ -40,7 +40,7 @@ scene: Yuxin is waiting to hear from the newspaper, so Sophie tries to distract 
 苏菲: 雨欣，该你了。你现在最后悔的事是什么？|Yuxin, your turn. What do you regret most right now?
 陈雨欣: 做这个测试。……等等，我的电话！喂？对，我是。谢谢您，不过，我还有别的安排。|Taking this quiz. … Wait, my phone! Hello? Yes, speaking. Thank you, but I have other plans.
 林安: 是报社吗？|Was that the newspaper?
-陈雨欣: 不是，保险公司。他们问我能否下周上班，工资还挺高。|No, the insurance company. They asked if I could start next week. The pay's pretty good, too.
+陈雨欣: 不是，保险公司。他们问我能不能下周上班，工资还挺高。|No, the insurance company. They asked if I could start next week. The pay's pretty good, too.
 王浩: 你就这么拒绝了？竞争这么大！|And you just turned them down? With all this competition?
 陈雨欣: 对。奇怪，我一点儿也不后悔。|Yes. It's strange. I don't regret it one bit.
 ? 测试说王浩适合做什么？|What job does the quiz recommend for Wang Hao?

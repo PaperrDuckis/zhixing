@@ -1,0 +1,38 @@
+## goals
+Follow a chat where two people can't find each other, and work out why
+## scene
+Xiaoning and Dawei are old classmates who haven't seen each other for a year. They've agreed to meet this Saturday at three, at a coffee chain that looks the same everywhere.
+## words
+晴天|qíngtiān|n|sunny day|明天是晴天，我们去公园吧。|It'll be sunny tomorrow. Let's go to the park.|大晴天
+拍|pāi|v|to take (a photo)|你帮我拍一张，好吗？|Could you take one of me?|拍照, 拍一张
+刚才|gāngcái|n|a moment ago|刚才谁来了？|Who was here just now?|刚才说的话
+等着|děngzhe|v|to wait (and stay put)|你在门口等着，我去买票。|Wait at the entrance and I'll go get the tickets.|等着我
+## reading
+title: 你在哪儿呢？|Where are you?|chat
+小宁：我到咖啡店了，你呢？|Xiaoning: I'm at the coffee shop. You?
+大伟：我也到了，在二楼，门右边。|Dawei: Me too. Second floor, to the right of the door.
+小宁：我也在二楼，门右边。没有你啊。|Xiaoning: I'm on the second floor to the right of the door too. No sign of you.
+大伟：我穿着黑色的衣服，在喝红茶。|Dawei: I'm wearing black and drinking black tea.
+小宁：这儿没有男的。你是不是走错店了？|Xiaoning: There are no guys here. Are you in the wrong shop?
+大伟：没有啊，就是火车站旁边这家。外面雨很大，你别出去找我！|Dawei: No, it's the one by the train station. It's pouring out, so don't go outside looking for me!
+小宁：雨？今天是晴天啊！你看，我刚才拍的。|Xiaoning: Rain? It's sunny today! Look, I took this a moment ago.
+大伟：……小宁，你在哪个火车站？|Dawei: …Xiaoning, which train station are you at?
+小宁：杭州啊。不是你来杭州看我吗？|Xiaoning: Hangzhou. Aren't you coming to Hangzhou to see me?
+大伟：不是你来上海吗？我还买了两张电影票，晚上七点的！|Dawei: Aren't you coming to Shanghai? I even bought two movie tickets, for seven tonight!
+小宁：现在三点二十。你在那儿等着，我去买火车票！|Xiaoning: It's 3:20 now. Wait right there. I'm off to buy a train ticket!
+## readcheck
+? 他们为什么看不见对方？|Why can't they see each other?
+- 一个在一楼，一个在二楼|One is on the first floor, the other on the second
+- 大伟迟到了|Dawei is late
++ 他们在两个城市|They're in two different cities
+= 小宁 is by the station in 杭州; 大伟 says 不是你来上海吗？
+? 大伟那儿天气怎么样？|What's the weather like where Dawei is?
++ 下大雨|Raining hard
+- 晴天|Sunny
+- 下雪|Snowing
+= 大伟 writes 外面雨很大. It's sunny where 小宁 is.
+? 小宁现在要做什么？|What is Xiaoning going to do now?
+- 在杭州看电影|See a movie in Hangzhou
++ 坐火车去上海|Take a train to Shanghai
+- 等大伟来杭州|Wait for Dawei to come to Hangzhou
+= 你在那儿等着，我去买火车票！ The movie in Shanghai is at seven.

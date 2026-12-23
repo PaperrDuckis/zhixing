@@ -37,6 +37,7 @@ const extra = {}
 /** "yǒushíhou" → [yǒu, shí, hou] keeping the marks */
 const splitMarked = py => { const s = [1, 2, 3, 4, 5].map(n => split(py, n)).find(Boolean) ?? []; let r = py.replace(/['’\s]/g, ''); return s.map(x => { const L = x === 'r' ? 1 : x.length - 1, a = r.slice(0, L); r = r.slice(L); return a }) }
 for (const u of [...units, ...library]) for (const w of u.words) for (const v of variants(w.raw)) if (!(v in extra)) { const n = [...v].length, ok = split(w.py, n) ?? (v.endsWith('儿') ? split(w.py, n - 1) : null); if (ok) extra[v] = w.py; else { const p = splitMarked(w.py), full = [...w.raw.replace(/[0-9]+$/, '').replace(/[（(）)]/g, '')], keep = []; let k = 0; for (const c of v) { while (full[k] !== c && k < full.length) k++; keep.push(p[k++] ?? '') } if (p.length === full.length) extra[v] = keep.join('') } }
+extra['有一点儿'] = 'yǒuyìdiǎnr' // listed as 有（一）点儿 yǒudiǎnr
 const lang = new Lang(extra)
 const s2t = OpenCC.Converter({ from: 'cn', to: 't' }), t2s = OpenCC.Converter({ from: 't', to: 'cn' })
 const cum = [new Set(Object.keys(NAMES)), null, null, null, null]

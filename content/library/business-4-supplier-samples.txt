@@ -1,0 +1,93 @@
+## goals
+Find out who really makes a product
+Make sure the goods you receive match the sample you approved
+## scene
+新月家居 is looking for someone to make a bamboo tea tray. Three suppliers have sent samples. The cheapest is also the most beautiful, and Alex can't see what there is to discuss. 周经理 can.
+## words
+供应商|gōngyìngshāng|n|supplier|我们一共联系了三家供应商。|We contacted three suppliers in all.|找供应商, 换供应商
+样品|yàngpǐn|n|sample|样品很好，不等于一千个都很好。|A good sample doesn't mean a thousand good ones.|寄样品, 样品费
+大货|dàhuò|n|bulk goods; the main production run|大货的颜色比样品深一点儿。|The bulk goods are slightly darker than the sample.|大货质量, 做大货
+贸易公司|màoyì gōngsī|n|trading company|贸易公司自己不生产，但是认识很多工厂。|A trading company doesn't make anything itself, but it knows a lot of factories.|一家贸易公司
+手工|shǒugōng|adj/n|handmade; handwork|手工做的，每一个都有一点儿不一样。|When things are made by hand, each one's a little different.|手工制作, 手工费
+封样|fēngyàng|v|to seal a sample as the agreed standard|双方先封样，收货的时候按照它检查。|The two sides seal a sample first and check the delivery against it.|签字封样, 封样两个
+询价|xúnjià|v|to ask for a quotation|询价的时候，要把大小和数量写清楚。|When you ask for a quote, be clear about size and quantity.|向工厂询价, 询价邮件
+托盘|tuōpán|n|tray|这个托盘能放一个茶壶和四个杯子。|This tray holds a teapot and four cups.|竹托盘, 木托盘
+变形|biànxíng|v|to warp; to lose shape|便宜的托盘遇到热水容易变形。|Cheap trays warp easily when hot water gets on them.|不变形, 容易变形
+含税|hánshuì|phr|tax included|这个单价含税，但是不含运费。|This unit price includes tax but not shipping.|含税价, 含不含税
+## story
+林安: 经理，三家的样品都到了。A家的最好看，也最便宜，一个才十八块！|Manager, all three samples are here. Supplier A's looks the best and costs the least: only eighteen yuan each!
+周经理: 又好看又便宜。你不觉得奇怪吗？|Beautiful and cheap. Doesn't that strike you as odd?
+林安: 我应该高兴，还是应该担心？|Should I be happy or worried?
+周经理: 先打个电话，弄清楚三件事：他们是工厂还是贸易公司，样品是谁做的，大货是谁做的。|Make a call first and find out three things: whether they're a factory or a trading company, who made the sample, and who'll make the bulk order.
+林安: 孟经理，您好！样品收到了，做得真漂亮。请问，你们自己有工厂吗？|Hello, Manager Meng! We've received the sample, and it's beautifully made. May I ask, do you have your own factory?
+孟经理: 我们跟很多工厂都是长期合作，您放心，价格一定是最低的。|We have long-term partnerships with many factories. Don't worry, you won't find a lower price.
+林安: 也就是说，你们是贸易公司，对吧？|In other words, you're a trading company, right?
+孟经理: 嗯……可以这么说。|Well… you could say that.
+林安: 没关系，贸易公司也有贸易公司的好处。那这个样品是哪家工厂做的？|That's fine. Trading companies have their advantages too. So which factory made this sample?
+孟经理: 样品是请一位老师傅做的。大货我们会安排工厂做，差不多的。|We had an old craftsman make the sample. We'll arrange for a factory to do the bulk order. It'll be about the same.
+林安: “差不多”，差在哪儿？|"About the same"? Where's the difference?
+孟经理: 样品是手工的，上了三次油；工厂是机器做，上一次。看起来几乎一样！|The sample's handmade, with three coats of oil. The factory uses machines and gives it one coat. They look almost identical!
+林安: 那能不能请工厂先做十个，跟大货完全一样的？样品费我们付。|Then could you have the factory make ten first, exactly the same as the bulk order? We'll pay for the samples.
+孟经理: 时间有点儿紧，我得问问。|Time's a little tight. I'll have to ask.
+林安: 好的。确定以后，我们会封样，收货的时候按照封样一个一个地检查。|OK. Once we've agreed, we'll seal a sample and check the delivery against it, tray by tray.
+孟经理: ……要是都按照这个样品做，十八块恐怕做不了。|…If they all have to be like this sample, I'm afraid we can't do it for eighteen.
+林安: 那多少钱能做？|So what price could you do it for?
+孟经理: 三十二。|Thirty-two.
+周经理: 你看，现在我们才知道真正的价格。那两家，也这样问一遍吧。|You see? Only now do we know the real price. Ask the other two the same questions.
+## check
+? A家的样品为什么又好看又便宜？|Why is Supplier A's sample both beautiful and cheap?
+- 他们有自己的工厂|They have their own factory
++ 样品是手工做的，大货不是|The sample's handmade and the bulk goods won't be
+- 他们卖得多，所以便宜|They sell a lot, so it's cheap
+= 样品是请一位老师傅做的。大货我们会安排工厂做. The price belonged to one tray and the looks to another.
+? 林安为什么说到封样？|Why does Alex mention sealing a sample?
++ 以后收货有一个检查的标准|To have a standard to check the delivery against
+- 他想把样品送给顾客|He wants to give the sample to a customer
+- 他怕样品在路上坏了|He's afraid the sample will break on the way
+= 收货的时候按照封样一个一个地检查.
+? 孟经理最后说的三十二块是什么价格？|What is the thirty-two yuan Manager Meng quotes at the end?
+- 十个样品的价格|The price for ten samples
+- 加上运费的价格|The price with shipping
++ 大货跟样品一样好的价格|The price for bulk goods as good as the sample
+= 要是都按照这个样品做，十八块恐怕做不了.
+## reading
+title: 竹托盘询价|Request for quotation: bamboo tray|request for quotation
+各位供应商：|To our suppliers:
+您好！新月家居计划买一批竹托盘，现在向三家公司询价。请按照下面的要求报价。|Xinyue Home is planning to buy a batch of bamboo trays and is asking three companies for quotations. Please quote according to the requirements below.
+产品：竹托盘，长四十厘米，宽二十八厘米，高两厘米。|Product: bamboo tray, 40 cm long, 28 cm wide, 2 cm high.
+数量：第一批一千个。如果质量稳定，明年大约还需要五千个。|Quantity: one thousand in the first batch. If the quality is consistent, we'll need about five thousand more next year.
+质量：表面光滑；放上装满热水的茶壶，一个小时以后不变形，不变色。|Quality: smooth surface. After an hour under a teapot full of hot water, no warping and no change of color.
+请在报价里写清楚：|Please state clearly in your quotation:
+一、单价，含不含税，含不含到上海的运费。|1. The unit price, and whether it includes tax and shipping to Shanghai.
+二、样品费，做样品需要几天。|2. The cost of samples and how many days they take.
+三、收到定金以后，多少天可以交货。|3. How many days after receiving the deposit you can deliver.
+四、产品由哪家工厂生产。如果您是贸易公司，请直接写明工厂的名字和地址，这不影响我们的选择。|4. Which factory will make the product. If you're a trading company, simply give the factory's name and address. This won't count against you.
+请注意，样品必须跟大货用一样的材料、一样的方法做。确定以后，我们会封样两个，双方各留一个，收货的时候按照封样检查。|Please note that samples must be made with the same materials and by the same method as the bulk goods. Once approved, two will be sealed, one for each side, and the delivery will be checked against them.
+请在6月18日（星期五）以前把报价发到这个邮箱。我们6月25日以前回复每一家，包括没有选上的。|Please send your quotation to this address by Friday, June 18. We'll reply to everyone by June 25, including those not chosen.
+价格不是我们唯一的标准，质量、时间和回复的速度也一样重要。|Price isn't our only criterion. Quality, timing and how quickly you respond matter just as much.
+联系人：市场部 林安|Contact: Alex Lin, Marketing
+## readcheck
+? 贸易公司可以报价吗？|May trading companies send a quotation?
+- 不可以，只要工厂|No, only factories
++ 可以，但是要写清楚哪家工厂生产|Yes, but they must say which factory makes the product
+- 可以，但是价格要低一点儿|Yes, but their price has to be lower
+= 如果您是贸易公司，请直接写明工厂的名字和地址，这不影响我们的选择.
+? 第二个封样为什么留给供应商？|Why does the supplier keep the second sealed sample?
++ 双方用同一个标准检查|So that both sides check against the same standard
+- 供应商可以把它卖掉|So that the supplier can sell it
+- 新月家居只有放一个的地方|Because Xinyue Home has room for only one
+= 双方各留一个. If there's an argument later, two identical samples settle it.
+? 没有选上的公司会怎么样？|What happens to the companies that aren't chosen?
+- 什么消息都收不到|They hear nothing
+- 可以再报一次价|They can quote again
++ 6月25日以前也会收到回复|They'll get a reply by June 25 too
+= 我们6月25日以前回复每一家，包括没有选上的. Next time you need a supplier, they'll remember.
+## natural
+你们是不是真正的工厂？|请问你们是自己生产，还是跟工厂合作？|Do you make it yourselves or work with a factory?|The first version accuses. The second offers two respectable answers, so you're more likely to get the true one.
+大货的质量必须和样品一样。|大货就按这个样品来，对吧？|The bulk order will match this sample, right?|按…来 is how people say "do it like this one". Get the yes on the phone, then put the full sentence in the contract.
+## speak
+Phone a supplier about a sample you like. Praise it, ask who makes it and ask for one from the real production line.|您好，样品收到了，做得很好，谢谢！想问一下，大货也是这家工厂做吗？材料一样不一样？如果可以，我们想先要五个跟大货一样的，样品费我们付。
+## write
+Email a supplier you didn't choose. Thank them, give one honest reason and leave the door open.|孟经理，您好！谢谢您寄来的样品和报价。这次我们选了另外一家，主要是因为他们自己有工厂，时间也比较合适。您的样品做得很漂亮，以后有手工产品的需要，我们一定再跟您联系。祝工作顺利！林安
+## culture
+Factory or trading company?|People new to sourcing in China often want "a real factory" and feel tricked when they reach a trading company. Trading companies can be very useful. They handle small orders, mix products and speak the buyer's language. The trouble starts only when they won't say what they are. Ask early and kindly. You can also look a company up in the public national register of businesses, where the registered scope shows whether it covers manufacturing (生产) or only sales (销售), though that alone isn't proof. For anything large, visit, or pay an inspection company to visit. And a sealed sample with two signatures is cheap insurance.

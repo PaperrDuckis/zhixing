@@ -1,0 +1,96 @@
+## goals
+Read a simple income statement from top to bottom
+Tell profit from money in the bank, and ask for a late payment politely
+## scene
+It's August 12. 白女士's café had its best month yet in July, and the last line of her accounts says she made almost nothing. She has already decided who has to go. Alex has only come in for a coffee.
+## words
+利润表|lìrùnbiǎo|n|income statement; profit and loss|看利润表，要从上往下一行一行地看。|Read an income statement line by line from the top down.|做利润表, 七月的利润表
+营业收入|yíngyè shōurù|n|revenue; sales|营业收入高，不一定赚钱。|High revenue doesn't always mean you're making money.|营业收入增加
+成本|chéngběn|n|cost of goods|咖啡豆和牛奶都算成本。|Coffee beans and milk both count as cost of goods.|营业成本, 成本上涨
+毛利|máolì|n|gross profit|卖一杯咖啡，毛利大概是二十块。|The gross profit on a cup of coffee's about twenty yuan.|毛利增加
+费用|fèiyòng|n|expenses|房租是店里最大的一项费用。|Rent is one of the shop's biggest expenses.|费用太高, 减少费用
+利润|lìrùn|n|profit|这个月的利润还不够买一张桌子。|This month's profit isn't even enough to buy a table.|净利润, 利润下降
+一次性|yīcìxìng|adj|one-time; one-off|换机器是一次性的支出，下个月就没有了。|Replacing the machine is a one-time expense. It won't be there next month.|一次性支出, 一次性杯子
+应收账款|yīngshōu zhàngkuǎn|n|accounts receivable (money owed to you)|应收账款太多，公司手里就没有钱用。|With too much money still owed to it, a company has no cash to work with.|收回应收账款
+催|cuī|v|to press; to chase (for payment or a reply)|钱还没到，你去催一下客户吧。|The money hasn't come. Go and remind the client.|催款, 别催我
+对账|duìzhàng|v|to check accounts against each other|月底对账的时候，发现少了一笔钱。|When we checked the accounts at the end of the month, we found a payment missing.|跟客户对账
+## story
+白女士: 小林，你学商务的，快帮我看看这张表。七月是我开店以来生意最好的一个月，怎么没赚到钱？|Xiao Lin, you study business. Have a look at this, quick. July was the best month since I opened, so why didn't I make any money?
+林安: 利润表啊。我们从上往下看。营业收入九万六，比六月多了一万四。|An income statement. Let's read it from the top. Revenue's 96,000, up 14,000 from June.
+白女士: 对啊！可是你看最下面，利润只有两千！我想好了，让小贝下个月别来了。|Right! But look at the bottom: a profit of just two thousand! I've made up my mind. I'm letting Xiaobei go next month.
+陈雨欣: 小贝？她做的拿铁全店最好喝！|Xiaobei? She makes the best lattes in the place!
+林安: 白女士，先别急。毛利也涨了九千，说明卖咖啡是赚钱的，问题在费用上。这个“修理费九千”是什么？|Hold on, Ms. Bai. Gross profit's up nine thousand too, so selling coffee does make money. The problem's in the expenses. What's this "repairs, 9,000"?
+白女士: 咖啡机坏了，换了一个零件。|The espresso machine broke down. I had to replace a part.
+林安: 那是一次性的，八月不会再有。没有这九千，七月的利润是11,000。|That's a one-off. It won't come up again in August. Without that nine thousand, July's profit is eleven thousand.
+白女士: 11,000？那是六月的四倍多啊！……不对，我银行卡里的钱，怎么比六月底还少了一万多？|Eleven thousand? That's over four times June's! …But wait, then why is there over ten thousand less in my account than at the end of June?
+林安: 这九万六里，有没有还没收到的钱？|In this 96,000, is there any money that hasn't come in yet?
+白女士: 有一家公司订了一万八的下午茶，说好七月底付……|One company ordered 18,000 worth of afternoon tea, and they agreed to pay at the end of July…
+陈雨欣: 今天都八月十二号了！|It's August 12 already!
+林安: 表上已经写成收入了，钱还没到您手里，这叫应收账款。|It's counted as revenue here, but the money hasn't reached you. That's called accounts receivable.
+白女士: 人家是大客户，我不好意思催。|They're a big client. I'm embarrassed to chase them.
+林安: 您就说：“我们在对账，麻烦您帮忙看一下，这笔钱大概哪天能安排？”|Just say, "We're checking our accounts. Could you take a look and tell me roughly when this payment can be arranged?"
+白女士: 这句话好，听着不像要钱。我现在就发。……他回了！“不好意思，忘了，今天就付！”|That's good. It doesn't sound like asking for money. I'll send it now. …He's answered! "So sorry, I forgot. I'll pay today!"
+陈雨欣: 那小贝呢？|And Xiaobei?
+白女士: 小贝？小贝不能走，我还得给她涨工资呢！……等钱到了再涨。|Xiaobei? She isn't going anywhere. I ought to give her a raise! …Once the money's in.
+## check
+? 七月的利润为什么看起来那么低？|Why does July's profit look so low?
+- 咖啡卖得太便宜|The coffee was too cheap
++ 修咖啡机花了九千，是一次性的|Fixing the machine cost nine thousand, a one-off
+- 小贝的工资涨了|Xiaobei got a raise
+= 没有这九千，七月的利润是11,000.
+? 有利润，银行卡里的钱为什么反而少了？|There was a profit, so why was there less money in the bank?
++ 一万八的收入还没有收到|18,000 of the revenue hadn't been received
+- 白女士买了新桌子|Ms. Bai bought new tables
+- 银行算错了|The bank made a mistake
+= 表上已经写成收入了，钱还没到您手里. 2,000 profit minus 18,000 unpaid is 16,000 less in the bank.
+? 林安教白女士的那句话为什么好？|Why is the sentence Alex teaches Ms. Bai a good one?
+- 它说明她很生气|It shows she's angry
+- 它不让客户再来了|It tells the client not to come back
++ 它很客气，但是问了具体的时间|It's polite, but it asks for a specific time
+= 这笔钱大概哪天能安排？ Polite wording with a real question inside.
+## reading
+title: 白女士咖啡馆七月利润表|Ms. Bai's café: income statement for July|income statement
+单位：元。括号里是六月的数字。|In yuan. June figures are in parentheses.
+七月营业三十一天，平均每天卖出六十多杯咖啡。|Open thirty-one days in July, selling an average of more than sixty cups of coffee a day.
+一、营业收入：96,000（82,000）|1. Revenue: 96,000 (82,000)
+其中咖啡61,000，面包和蛋糕17,000，公司订单18,000。|Of which coffee 61,000, bread and cakes 17,000, company orders 18,000.
+二、营业成本：34,000（29,000）|2. Cost of goods sold: 34,000 (29,000)
+包括咖啡豆、牛奶、面包和一次性杯子。|Includes coffee beans, milk, bread and disposable cups.
+三、毛利：62,000（53,000）|3. Gross profit: 62,000 (53,000)
+四、费用：60,000（50,500）|4. Expenses: 60,000 (50,500)
+房租22,000（22,000），员工工资24,000（24,000），水电费3,500（3,000），修理费9,000（0），其他1,500（1,500）。|Rent 22,000 (22,000), wages 24,000 (24,000), utilities 3,500 (3,000), repairs 9,000 (0), other 1,500 (1,500).
+五、利润：2,000（2,500）|5. Profit: 2,000 (2,500)
+说明：|Notes:
+第一，修理费是咖啡机换零件的钱，八月应该不会再有。|First, the repairs were for a new part for the espresso machine. There shouldn't be any in August.
+第二，公司订单的18,000元，到7月31日还没有收到。|Second, the 18,000 from the company order hadn't been received by July 31.
+第三，表里没有算白女士自己的工资、开店时的装修费，也没有算税。所以实际情况没有表上看起来那么好。|Third, the figures leave out Ms. Bai's own pay, the cost of fitting out the café, and tax. So things aren't actually as good as they look here.
+建议：|Suggestions:
+一、公司订单以后先收一半的钱，剩下的在月底以前付清。|1. In future, take half the money for company orders in advance and have the rest paid by the end of the month.
+二、每三个月请师傅检查一次咖啡机，比坏了再修便宜。|2. Have the machine checked every three months. That's cheaper than fixing it once it breaks.
+三、毛利率跟六月差不多，都是百分之六十五左右，所以现在不需要涨价，也不需要减少员工。|3. The gross margin's about the same as in June, around sixty-five percent, so for now there's no need to raise prices or cut staff.
+总的来说，生意在变好。七月的问题只是一台坏了的机器和一笔还没收到的钱。|Overall, business is improving. July's problems were just a broken machine and a payment that hadn't arrived.
+## readcheck
+? 七月哪一项费用比六月增加得最多？|Which expense rose most from June to July?
+- 房租|Rent
+- 水电费|Utilities
++ 修理费|Repairs
+= 修理费9,000（0）. Utilities rose by only 500, and rent stayed the same.
+? 说明里的第三点告诉我们什么？|What does the third note tell us?
++ 实际赚的比表上的还少|The real earnings are even lower than shown
+- 白女士的工资太高了|Ms. Bai pays herself too much
+- 税已经付过了|The tax has already been paid
+= Her own pay, the fitting-out and tax aren't in the table, so 实际情况没有表上看起来那么好.
+? 建议里为什么说不需要减少员工？|Why do the suggestions say there's no need to cut staff?
+- 员工的工资降低了|Wages have gone down
++ 生意本身没有问题，毛利率也没有变|The business itself is healthy, and the gross margin hasn't changed
+- 八月的客人会更少|There'll be fewer customers in August
+= 毛利率跟六月差不多. The July trouble was a broken machine and an unpaid bill.
+## natural
+你们公司为什么还不付钱？|我们这边在对账，您看这笔款大概什么时候方便安排？|We're going over our accounts. When might it be convenient to arrange this payment?|Both ask for the same money. The second gives the client an easy way to say he forgot, which is often true.
+这个月我们实现了较高的利润。|这个月去掉所有费用，净赚11,000元。|After all expenses, we cleared eleven thousand this month.|净赚 jìngzhuàn, "to clear", is what shop owners say. 较高的利润 makes a careful reader ask: how high, exactly?
+## speak
+Explain to a friend in simple words how a shop can make a profit and still have no money.|比如你七月卖了十万块的东西，成本和费用一共八万，表上赚了两万。可是有三万是客户还没付的，所以你手里的钱其实少了一万。赚钱和有钱，不是一回事。
+## write
+A client's payment is ten days late. Write a polite but clear message with the amount and a question.|王经理，您好！我们月底在对账，看到七月的下午茶订单还有18,000元没有收到。麻烦您帮忙查一下，这笔款大概哪天可以安排？发票如果需要重新发，请告诉我。谢谢您！
+## culture
+赚钱 isn't the same as 有钱|Small-business owners in China, like owners anywhere, often run on the balance in their phone and not on a statement. Payment can be slow, especially from larger clients, and people hesitate to chase it for fear of losing face or the customer. That's why reminders are wrapped in 对账 or 财务在问, "Finance is asking". Two reading tips. Chinese figures are often given in 万, so 9.6万 is 96,000. And a formal 利润表 follows national accounting standards, with more lines than this one, so for a real business decision or a tax question, ask an accountant.

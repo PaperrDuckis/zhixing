@@ -1,0 +1,86 @@
+## goals
+Ask colleagues for small favors politely
+Order office supplies in the right quantity
+## scene
+Alex has been trusted with something simple: ordering printer paper. Now a delivery man is at the door with a cart, visitors are due at two, and Alex is about to learn the difference between 包 and 箱.
+## words
+办公用品|bàngōng yòngpǐn|n|office supplies|笔和本子都是办公用品，去前台拿就行。|Pens and notebooks are office supplies. You can get them from the front desk.|买办公用品, 领办公用品
+打印纸|dǎyìnzhǐ|n|printer paper|打印纸没有了，谁去拿一包？|We're out of printer paper. Who'll go and get a pack?|一包打印纸, 一箱打印纸
+打印机|dǎyìnjī|n|printer|打印机又坏了，帮我看一下吧。|The printer's broken again. Could you take a look at it?|用打印机, 新打印机
+前台|qiántái|n|front desk; reception|你的蛋糕放在前台了。|Your cake's at the front desk.|公司前台, 去前台拿
+麻烦|máfan|v|to trouble (someone)|麻烦你帮我开一下门。|Could I trouble you to open the door for me?|麻烦您了, 麻烦别人
+申请|shēnqǐng|v/n|to apply for; application|电脑太旧了，我想申请换一台。|My computer's too old. I'd like to apply for a new one.|写申请, 申请办公用品
+退|tuì|v|to return (goods)|没打开的箱子可以退。|Boxes that haven't been opened can be returned.|退回去, 能不能退
+白板笔|báibǎnbǐ|n|whiteboard marker|会议室的白板笔都写不出字了。|None of the whiteboard markers in the meeting room write anymore.|红色的白板笔
+## story
+送货师傅: 新月家居吗？打印纸到了，放哪儿？|Xinyue Home? Here's your printer paper. Where do you want it?
+林安: 放在我桌子旁边吧，谢谢！|Next to my desk, please. Thank you!
+送货师傅: 桌子旁边？小伙子，一共二十箱，还有十八箱在电梯里呢。|Next to your desk? Young man, there are twenty boxes. Eighteen of them are still in the elevator.
+林安: 二十箱？我要的是二十包啊！|Twenty boxes? I wanted twenty packs!
+小吴: 你看，你写的是“箱”。一箱五包，你买了一百包！|Look, you wrote 箱. There are five packs in a box. You've bought a hundred packs!
+林安: 糟了，两点客人就来了，可是现在门都快看不见了。|Oh no. The visitors will be here at two, and you can hardly see the door.
+小吴: 师傅，麻烦您帮个忙，没打开的能退吗？|Excuse me, could you do us a favor? Can we return the ones we haven't opened?
+送货师傅: 能退，可是我现在得去下一家，四点才能回来拿。|You can, but I have to get to my next stop now. I can't come back for them until four.
+林安: 四点？那客人怎么进来啊？|Four? Then how will the visitors get in?
+刘杰: 我回来了。……咦，这儿什么时候多了一面墙？|I'm back. …Hey, since when is there a wall here?
+林安: 刘杰，不好意思，能不能帮我搬一下箱子？就十分钟。|Liu Jie, I'm sorry, could you help me move some boxes? It'll only take ten minutes.
+刘杰: 行，搬哪儿去？|Sure. Where to?
+小吴: 等等！十一楼的公司昨天还找我借纸呢。我打个电话问问他们。|Wait! The company on the eleventh floor was asking to borrow paper from me only yesterday. Let me call them.
+小吴: 他们要十箱，现在就上来搬！|They want ten boxes, and they're coming up for them right now!
+林安: 小吴，太谢谢你了！那我们留四箱，正好二十包，四点再退六箱。|Xiao Wu, thank you so much! Then we'll keep four boxes, which is exactly twenty packs, and return six at four o'clock.
+刘杰: 林安，以后买东西，先看“包”还是“箱”，再看多少。|Alex, next time you order something, check whether it's packs or boxes first, and then how many.
+## check
+? 林安买错了什么？|What did Alex get wrong?
+- 纸的大小|The size of the paper
++ “包”和“箱”|Packs and boxes
+- 送货的地方|The delivery address
+= 我要的是二十包啊! He wrote 二十箱.
+? 十一楼的公司为什么上来？|Why do people from the eleventh floor come up?
++ 他们正好需要打印纸|They happen to need printer paper
+- 他们觉得太吵了|They think it's too noisy
+- 他们要见两点的客人|They're meeting the two o'clock visitors
+= 十一楼的公司昨天还找我借纸呢……他们要十箱.
+? 四点的时候，送货师傅要拿走几箱？|How many boxes will the delivery man take away at four?
+- 四箱|Four
+- 十箱|Ten
++ 六箱|Six
+= Twenty minus ten for the eleventh floor minus the four they keep leaves six.
+## reading
+title: 办公用品怎么拿？|How to get office supplies|office notice
+各位同事：|To all colleagues:
+最近，办公用品不是太多，就是太少。上个星期，我们还收到了二十箱打印纸。|Lately we've had either too many office supplies or too few. Last week we even received twenty boxes of printer paper.
+为了大家方便，从12月1日开始，请这样做：|To make things easier for everyone, please do the following from December 1:
+一、笔、本子和白板笔都在前台后面的柜子里。自己拿，然后在纸上写下名字和拿了几个。|1. Pens, notebooks and whiteboard markers are in the cabinet behind the front desk. Help yourself, then write your name and how many you took on the sheet.
+二、打印纸一次最多拿两包。看到柜子里只有五包了，请告诉小吴。|2. Take no more than two packs of printer paper at a time. If you see that only five packs are left in the cabinet, please tell Xiao Wu.
+三、别的东西要写申请。请写清楚：要什么、要多少、哪天要。|3. For anything else, please write a request. Make it clear what you need, how many, and by what day.
+请看下面这个例子：|Here's an example:
+申请人：林安。东西：红色白板笔。多少：六支（不是六盒！）。哪天要：12月9日。|Requested by: Alex Lin. Item: red whiteboard markers. Quantity: six (not six boxes!). Needed by: December 9.
+两百块以下的，小吴同意就可以买；两百块以上的，还要请经理签字。|For anything under 200 yuan, Xiao Wu's approval is enough. Over 200 yuan, the manager has to sign as well.
+东西一般三天到。急着用的，可以先问问别的同事能不能借。|Things usually arrive in three days. If you need something in a hurry, first ask whether a colleague can lend it to you.
+借了，记得还。|If you borrow it, remember to give it back.
+小吴|Xiao Wu
+## readcheck
+? 林安要两支黑色的笔，他应该怎么做？|Alex needs two black pens. What should he do?
+- 写申请，等三天|Write a request and wait three days
++ 自己去拿，再写下来|Take them himself and write it down
+- 请经理签字|Have the manager sign
+= 笔、本子和白板笔都在前台后面的柜子里。自己拿.
+? 一个三百块的灯，谁要同意？|Who has to approve a 300-yuan lamp?
+- 只要小吴|Only Xiao Wu
+- 谁都不用|Nobody
++ 小吴和经理|Xiao Wu and the manager
+= 两百块以上的，还要请经理签字. 还要 means on top of 小吴's approval.
+? 为什么例子里写着“不是六盒”？|Why does the example say "not six boxes"?
++ 小吴怕有人又买得太多|Xiao Wu's afraid somebody will order far too much again
+- 白板笔没有盒子|The markers don't come in boxes
+- 林安只想要一盒|Alex wants just one box
+= It's a wink at last week's 二十箱打印纸.
+## natural
+请给我一支笔。|能借我支笔用一下吗？|Could I borrow a pen for a second?|请给我 is what you'd say at a counter. Between colleagues, a question with 一下 is lighter. In quick speech 一 often drops out before the measure word: 借我支笔.
+你必须今天帮我做这个。|这个有点儿急，你今天方便帮我看一下吗？|This is a bit urgent. Would you have a chance to look at it for me today?|必须 is for rules. Saying why it's urgent and asking 方便吗 gets better results, even from people you could order around.
+## speak
+The printer isn't working and you have a meeting in ten minutes. Ask a colleague for help.|小吴，不好意思，麻烦你一下。打印机不动了，我十分钟以后要开会，这几张纸能不能用你的打印机打一下？太谢谢你了！
+## write
+Write a request for supplies: three packs of printer paper and two blue markers, needed by Wednesday. Say what for.|申请人：林安。东西：打印纸三包，蓝色白板笔两支。哪天要：星期三以前。为什么要：星期四上午客户来开会，要打印二十份介绍。谢谢小吴！
+## culture
+The price of a favor|Small favors keep an office running, and Chinese has a set of softeners for them: 麻烦你, 帮个忙, 不好意思 at the front, 一下 after the verb, and 辛苦了 when it's done. 麻烦你了 works as both "please" and "thanks for the trouble". With people you see every day, long formal thanks can feel distant, so many colleagues return the favor in small ways instead: a milk tea, some fruit from a trip, help when it's their turn. Delivery and repair people are called 师傅. Use it freely for drivers, movers and electricians. It's respectful, and it gets a smile.

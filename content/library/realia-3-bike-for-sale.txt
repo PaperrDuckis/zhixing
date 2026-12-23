@@ -20,7 +20,7 @@ title: 卖自行车，好的坏的都告诉你|Bike for sale: the good and the b
 问：一百行吗？|Q: Would you take a hundred?
 答：不行。|A: No.
 问：我是新生，真的没什么钱。二百五，行不行？|Q: I'm a freshman and I really don't have much money. How about 250?
-答：你说谁是二百五？二百六，今天晚上来骑走。|A: Who are you calling a 250? Make it 260 and you can ride it away tonight.
+答：你说谁是二百五？二百六，今晚就来骑走。|A: Who are you calling a 250? Make it 260 and you can ride it away tonight.
 问：好！七点见！|Q: Deal! See you at seven!
 ## readcheck
 ? 这辆自行车有什么问题？|What's wrong with the bike?
@@ -34,7 +34,7 @@ title: 卖自行车，好的坏的都告诉你|Bike for sale: the good and the b
 - 他女朋友想买新的|His girlfriend wants a new one
 = 我下个月毕业，要回南方, and he can't take it on the train.
 ? 他为什么说二百六，不说二百五？|Why does he say 260 and not 250?
-- 他想多赚五十块|He wants to make fifty yuan more
+- 他忘了自己写的价格|He forgot the price he wrote
 + “二百五”也是说一个人笨|"250" also means someone's an idiot
 - 雨衣要十块钱|The poncho costs ten yuan
 = 你说谁是二百五？ As a number it's fine; said about a person it means "idiot," so people joke their way around that price.

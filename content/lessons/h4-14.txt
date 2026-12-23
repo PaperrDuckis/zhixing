@@ -30,7 +30,7 @@ scene: A few days before the talk, Alex asks Professor Li about something he has
 ## c
 scene: After the talk the dean keeps his word and takes everyone to the cafeteria.
 院长: 大家随便点，别客气。|Order whatever you like, everyone. Don't be shy.
-王浩: 谢谢院长！两份红烧肉，一份鱼，再来三碗米饭。|Thank you, sir! Two orders of braised pork, one fish, and three bowls of rice.
+王浩: 谢谢院长！两份红烧肉，一份鱼，再来三碗米饭。|Thank you, sir! Two orders of braised pork, one of fish, and three bowls of rice.
 陈雨欣: 王浩！院长请客，不是请一个球队！|Wang Hao! He's treating us, not a whole team!
 院长: 没关系，学体育的，多吃一点儿很科学。|It's fine. He studies sports. Eating a lot is perfectly scientific.
 林安: 院长，您平常也在食堂吃吗？|Do you usually eat in the cafeteria too, sir?

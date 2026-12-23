@@ -1,17 +1,17 @@
 ## a
 scene: Alex comes home to find Wang Hao standing in front of his door with a guilty look.
 王浩: 林安，我得向你道个歉。|Alex, I owe you an apology.
-林安: 你又把什么弄破了？|What did you break this time?
-王浩: 没破！是你的快递，我以为是我的，就打开了。|Nothing! It's your package. I thought it was mine, so I opened it.
+林安: 你又把什么弄坏了？|What did you break this time?
+王浩: 没有没有！是你的快递，我以为是我的，就打开了。|Nothing! It's your package. I thought it was mine, so I opened it.
 林安: 没事儿，里面不就是一把椅子吗？|That's OK. It's just a chair, isn't it?
 王浩: 现在还不是椅子。另外，盒子和袋子，我全都扔了。|It isn't a chair yet. Also, I threw out the box and the bags. All of them.
 林安: 说明书呢？难道也扔了？|What about the instructions? Don't tell me you threw those out too?
 王浩: 说明书……在盒子里。|The instructions… were in the box.
 林安: 王浩！|Wang Hao!
-王浩: 不就是四条腿吗？实际上，不用看说明书。|It's just four legs, right? You don't actually need the instructions.
+王浩: 不就是四条腿吗？实际上，根本不用看说明书。|It's just four legs, right? You don't actually need the instructions.
 林安: 既然不用看，那就麻烦你了。你来，我坐着看。|Well, since you don't need them, go right ahead. You do it. I'll sit and watch.
 旁白: 一个小时以后。|An hour later.
-王浩: 好了！你看，整个椅子都没问题！|Done! See? The whole chair's perfect!
+王浩: 好了！你看，整把椅子一点儿问题都没有！|Done! See? The whole chair's perfect!
 林安: 那你手里的那条腿是谁的？|Then whose leg is that in your hand?
 王浩: ……实在抱歉。|… I'm really sorry.
 ? 王浩为什么打开了林安的快递？|Why did Wang Hao open Alex's package?
@@ -39,7 +39,7 @@ scene: The next morning, Alex brings the other twenty cups to Ms. Bai's café. I
 林安: 三条都没回？这个问题太严重了，我回去就跟经理说。|None of the three? That's serious. I'll tell my manager as soon as I get back.
 白女士: 我知道他们不是故意的，可是真的让人很失望。|I know they don't do it on purpose, but it's really disappointing.
 林安: 我理解。换了我，我也会很烦。|I understand. I'd be annoyed too.
-白女士: 不过昨天看见你抱着箱子跑进来，我的气就没了。|But when I saw you run in yesterday with those boxes in your arms, I stopped being angry.
+白女士: 不过昨天看见你抱着箱子跑进来，我的气就消了一半。|But when I saw you run in yesterday with those boxes in your arms, I was only half as mad.
 林安: 那……投诉信您还写吗？|Then… are you still going to write that letter of complaint?
 白女士: 写，当然写！不过，既然你帮我抬了桌子，我就写得客气一点儿。|I am, of course I am! But since you helped me with the table, I'll make it a little more polite.
 林安: ……谢谢您。|… Thank you.

@@ -1,0 +1,36 @@
+## goals
+Find out when your building has no water, and plan around it
+## scene
+A notice in the dorm lobby on Monday evening. You live in Building 6, and you like to shower after your run.
+## words
+停水|tíng shuǐ|v|to cut off the water|明天停水，今天晚上洗衣服吧。|The water's off tomorrow, so let's do laundry tonight.|停水通知
+洗澡|xǐzǎo|v|to take a shower or bath|他在洗澡，没听见电话。|He's in the shower and didn't hear the phone.|去洗澡, 洗个澡
+关|guān|v|to turn off; to close|出门的时候，别忘了关灯。|Don't forget to turn off the lights when you go out.|关灯, 关门
+水管|shuǐguǎn|n|water pipe|水管坏了，家里都是水。|The pipe burst and there's water all over the apartment.|水管坏了
+## reading
+title: 星期三停水|No water on Wednesday|dorm notice
+同学们：|Dear students,
+学校里的水管坏了。星期三这些楼没有水：|A water pipe on campus is broken. On Wednesday there will be no water in these buildings:
+三号楼、五号楼：上午九点到晚上八点。|Buildings 3 and 5: 9 a.m. to 8 p.m.
+六号楼：上午九点到下午一点。|Building 6: 9 a.m. to 1 p.m.
+别的楼都有水。|All other buildings will have water.
+请大家星期二晚上准备好喝的水。|Please get some drinking water ready on Tuesday night.
+想洗澡，可以去体育馆，那天不要钱，拿着学生证就行。|If you want a shower, you can use the gym. It's free that day. Just bring your student card.
+最重要的事情：没有水的时候，也请看看水关了没有！|Most important of all: even when there's no water, check that your faucet is turned off!
+去年有位同学忘了关。水来的时候，他在上课。他住四楼，三楼的同学在床上洗了澡。|Last year someone forgot. When the water came back on, he was in class. He lived on the fourth floor. The people on the third floor had a shower in bed.
+## readcheck
+? 星期三下午三点，六号楼有水吗？|Is there water in Building 6 at three on Wednesday afternoon?
++ 有|Yes
+- 没有，晚上八点才有|No, not until 8 p.m.
+- 没有，星期四才有|No, not until Thursday
+= 六号楼：上午九点到下午一点. By three it's back. Eight o'clock is for Buildings 3 and 5.
+? 星期三上午想洗澡，去哪儿？|Where can you shower on Wednesday morning?
+- 三号楼|Building 3
++ 体育馆|The gym
+- 五号楼|Building 5
+= 想洗澡，可以去体育馆，那天不要钱.
+? 去年三楼的同学怎么了？|What happened to the students on the third floor last year?
+- 他们去四楼洗澡了|They went to the fourth floor to shower
+- 他们忘了关水|They forgot to turn off the water
++ 楼上的水下来了|Water came down from upstairs
+= The student on the fourth floor left his faucet open, so 三楼的同学在床上洗了澡: that's a joke about water coming through the ceiling.

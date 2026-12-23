@@ -1,0 +1,38 @@
+## goals
+Get the hours, the pay and one important rule from a job call
+## scene
+小雪 has applied for a Saturday job. Her phone rings while you're having lunch together, and she puts it on speaker.
+## words
+上班|shàngbān|v|to go to work; to be at work|你星期天也上班吗？|Do you work on Sundays too?|去上班, 上班时间
+下班|xiàbān|v|to finish work|妈妈六点下班。|Mom finishes work at six.|下班后, 早下班
+午饭|wǔfàn|n|lunch|今天的午饭我请你！|Lunch is on me today!|吃午饭, 做午饭
+不能|bù néng|phr|can't; not allowed to|上课的时候不能睡觉。|You can't sleep in class.|不能看, 不能说
+## reading
+title: 你喜欢看书吗？|Do you like reading?|phone call
+老板: 喂，你是小雪吗？我是大学书店的。|Hello, is this Xiaoxue? I'm calling from the university bookstore.
+小雪: 是我！您好！|Speaking! Hello!
+老板: 你星期六能来上班吗？上午九点到下午五点。|Can you work on Saturdays? Nine in the morning to five in the afternoon.
+小雪: 能！一个小时多少钱？|Yes! How much is it an hour?
+老板: 二十五块，午饭我们请。|Twenty-five yuan, and lunch is on us.
+小雪: 太好了！|Great!
+老板: 你喜欢看书吗？|Do you like reading?
+小雪: 非常喜欢！|I love it!
+老板: 上班的时候不能看。|You can't read at work.
+小雪: 下班后呢？|What about after work?
+老板: 下班后可以看，不要钱！|After work you can, for free!
+## readcheck
+? 小雪星期六几点下班？|What time does Xiaoxue finish on Saturday?
+- 上午九点|9 a.m.
+- 中午十二点|Noon
++ 下午五点|5 p.m.
+= 上午九点到下午五点.
+? 中午她要买午饭吗？|Does she have to buy lunch?
+- 要，二十五块|Yes, 25 yuan
++ 不要，书店请她吃|No, the bookstore pays
+- 不要，她回家吃|No, she eats at home
+= 午饭我们请. 二十五块 is her pay for an hour.
+? 小雪什么时候可以在店里看书？|When can Xiaoxue read in the store?
+- 上班的时候|While she's working
++ 五点后|After five
+- 吃午饭的时候|At lunchtime
+= 上班的时候不能看, but 下班后可以看，不要钱！

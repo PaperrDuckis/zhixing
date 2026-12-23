@@ -1,0 +1,34 @@
+## goals
+Read a shop sign and work out what you can and can't do
+## scene
+The glass door of a small bookstore near campus. A sign hangs at knee height, and something furry is asleep behind it.
+## words
+书店|shūdiàn|n|bookstore|这家书店晚上也开。|This bookstore's open in the evening too.|一家书店, 大学书店
+工作|gōngzuò|n|work; job|你的工作是什么？|What's your job?|找工作, 新工作
+牛奶|niúnǎi|n|milk|这杯牛奶是你的吗？|Is this glass of milk yours?|喝牛奶, 热牛奶
+听我的|tīng wǒ de|phr|do as I say|今天听我的，我们坐出租车去！|We're doing it my way today: we'll take a taxi!|都听我的
+## reading
+title: 我是店里的猫|I'm the store cat|shop sign
+大家好！我叫米饭，今年三岁。|Hi, everyone! My name's Rice, and I'm three.
+我在这家书店工作，星期天也上班。|I work at this bookstore, Sundays included.
+我的工作是在桌子上睡觉。我工作的时候，请不要叫我。|My job is sleeping on the table. Please don't wake me while I'm working.
+你可以看我，也可以和我说话。|You can look at me, and you can talk to me.
+请不要给我喝牛奶，我喝了会生病。|Please don't give me milk. It makes me sick.
+我会看着你，说：“我今天没吃饭！”|I'll look at you and say, "I haven't eaten today!"
+不要听我的！我早上吃了，中午也吃了。|Don't listen to me! I ate this morning, and I ate at noon too.
+## readcheck
+? 米饭是谁？|Who is Rice?
+- 一个三岁的孩子|A three-year-old child
++ 一只猫|A cat
+- 书店的老师|A teacher at the bookstore
+= The title says 我是店里的猫, and its "job" is 在桌子上睡觉.
+? 在这家书店，什么不可以做？|What aren't you allowed to do in this bookstore?
+- 和米饭说话|Talk to Rice
+- 看米饭睡觉|Watch Rice sleep
++ 给米饭牛奶|Give Rice milk
+= 请不要给我喝牛奶，我喝了会生病. Looking and talking are both fine.
+? 米饭说它没吃饭。是真的吗？|Rice says it hasn't eaten. Is that true?
++ 不是，它吃了|No, it has eaten
+- 是，它中午没吃|Yes, it had no lunch
+- 是，它生病了|Yes, it's sick
+= 不要听我的！我早上吃了，中午也吃了.

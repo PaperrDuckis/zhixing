@@ -1,0 +1,36 @@
+## goals
+Pull the changes out of a teacher's email the night before an exam
+## scene
+It's the evening before the Chinese exam. Professor Li has just written to the whole class, and he has changed two things.
+## words
+同学们|tóngxuémen|n|students (used to address a class)|同学们，请坐！|Sit down, everyone!|同学们好
+空调|kōngtiáo|n|air conditioner|房间太热了，开空调吧。|It's too hot in here. Let's turn on the air conditioner.|开空调, 空调坏了
+放|fàng|v|to put|书放在桌子上就行。|Just put the book on the table.|放在桌子上, 放好
+支|zhī|mw|measure word for pens|我就有一支笔，给你用吧。|I only have one pen. You use it.|一支笔, 三支笔
+## reading
+title: 明天的考试|Tomorrow's exam|email
+同学们：|Dear students,
+明天考试，有两件事情要告诉你们。|I have two things to tell you about tomorrow's exam.
+第一，时间。不是九点，是十点。你可以多睡一个小时，也可以多学一个小时。你自己想。|First, the time. It's at ten, not nine. You can sleep an extra hour or study an extra hour. Think it over.
+第二，教室。我们教室的空调坏了，太冷，大家去五楼，五零六。|Second, the room. The air conditioner in our classroom is broken and it's freezing, so go to the fifth floor, Room 506.
+每个人准备两支笔。上次有六个人问我要笔，我就有三支。|Everyone should bring two pens. Last time six people asked me for one, and I only had three.
+手机放在前面的桌子上。它们也要休息。|Phones go on the desk at the front. They need a rest too.
+有人问我：“老师，考试难不难？”学过的人都说不难。|Someone asked me, "Professor, is the exam hard?" The people who studied all say it isn't.
+考完了，我请大家喝奶茶。考得不好的，也有。|When it's over, I'm buying everyone bubble tea. Yes, even if it went badly.
+李老师|Professor Li
+## readcheck
+? 明天几点考试，在哪儿？|What time is the exam tomorrow, and where?
+- 九点，五零六|Nine, Room 506
++ 十点，五零六|Ten, Room 506
+- 十点，他们自己的教室|Ten, in their own classroom
+= 不是九点，是十点, and 大家去五楼，五零六.
+? 为什么不在他们的教室考试？|Why isn't the exam in their usual room?
++ 教室里太冷|It's too cold in there
+- 教室太小|The room is too small
+- 有别的班在上课|Another class is using it
+= 我们教室的空调坏了，太冷.
+? 考试难不难，李老师是什么意思？|What does Professor Li mean about how hard the exam is?
+- 考试很难，谁都不会|It's so hard nobody can do it
+- 他不知道难不难|He doesn't know
++ 你学了，就不难|If you've studied, it isn't hard
+= 学过的人都说不难: he's telling them, dryly, to study.

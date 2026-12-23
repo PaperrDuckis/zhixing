@@ -1,0 +1,92 @@
+## goals
+Ask precise questions about an offer before you sign
+Point out a problem in a document without accusing anyone
+## scene
+方晓 has the job. All she has to do is sign. Her mother told her not to ask too many questions, but last night she read the draft contract twice and put a small pencil mark next to one line.
+## words
+月薪|yuèxīn|n|monthly salary|月薪九千，不包括奖金。|The monthly salary is nine thousand, not including bonuses.|税前月薪, 月薪多少
+税前|shuìqián|adj|before tax|广告上写的工资一般是税前的。|The pay in job ads is usually before tax.|税前工资, 税前还是税后
+试用期|shìyòngqī|n|probation period|试用期里，双方都在看合适不合适。|During probation, both sides are seeing whether it's a good match.|过了试用期, 试用期工资
+转正|zhuǎnzhèng|v|to become a regular employee after probation|他上个月转正了，工资也涨了。|He passed probation last month, and his pay went up too.|提前转正, 转正以后
+社保|shèbǎo|n|social insurance|公司和员工都要交社保。|Both the company and the employee pay into social insurance.|交社保, 社保卡
+公积金|gōngjījīn|n|housing fund|很多人用公积金买房或者付房租。|Many people use their housing fund to buy a home or pay rent.|交公积金, 住房公积金
+补贴|bǔtiē|n|allowance; subsidy|公司每个月有五百块的交通补贴。|The company gives a transportation allowance of five hundred a month.|租房补贴, 午餐补贴
+模板|múbǎn|n|template|合同模板太旧了，得改一改。|The contract template's out of date and needs changing.|用模板, 合同模板
+年终奖|niánzhōngjiǎng|n|year-end bonus|年终奖多少，要看公司这一年赚没赚钱。|How big the year-end bonus is depends on whether the company made money this year.|发年终奖
+口头|kǒutóu|adj|oral; spoken|口头答应的事，最好写下来。|If something's been agreed out loud, it's best to put it in writing.|口头答应, 口头通知
+## story
+许经理: 方晓，恭喜你！这是录用通知和合同，没问题的话就签字吧。|Congratulations, Fang Xiao! Here's your offer letter and contract. If everything's fine, go ahead and sign.
+方晓: 谢谢许经理！签字以前，我能问几个问题吗？|Thank you, Manager Xu! Before I sign, may I ask a few questions?
+许经理: 当然，问清楚再签。|Of course. Sign when it's all clear.
+方晓: 月薪九千，是税前还是税后？|Nine thousand a month: is that before or after tax?
+许经理: 税前。扣掉社保、公积金和税，拿到手大概七千四。|Before. After social insurance, the housing fund and tax, you'll take home about 7,400.
+方晓: 试用期呢？|And during probation?
+许经理: 打八折，税前七千二。|Eighty percent, so 7,200 before tax.
+方晓: 明白了。还有一个地方我不太懂。合同是一年的，试用期写的是三个月。我查了一下，一年的合同，试用期好像最多两个月？|I see. There's one more thing I don't quite understand. The contract's for one year, and it says three months' probation. I looked it up, and for a one-year contract it seems the maximum is two months?
+许经理: 是吗？我看看……你说得对。这是三年合同的模板，我忘了改。|Is it? Let me see… You're right. This is the template for three-year contracts. I forgot to change it.
+方晓: 没关系，我也是昨天晚上才查到的。|That's all right. I only found out last night myself.
+许经理: 我马上改成两个月。还有别的吗？|I'll change it to two months right away. Anything else?
+方晓: 还有一点。我刚毕业，租房一下子要付四个月的钱，试用期打八折，有点儿紧张。工资能不能不打折？|One more thing. I've just graduated, and renting a place means paying four months' money up front. At eighty percent during probation, it's a bit tight. Could I have full pay?
+许经理: 工资的标准我改不了。不过，我可以帮你申请租房补贴，每个月八百，一共六个月。|The pay scale isn't something I can change. But I can apply for a housing allowance for you: eight hundred a month for six months.
+方晓: 太谢谢您了！这个能写进录用通知吗？|Thank you so much! Could that go into the offer letter?
+许经理: 怎么，我口头答应的，你不放心？|What, my word isn't good enough?
+方晓: 对您我放心。可是许经理，您也会休假啊。|I trust you completely. But you do go on vacation, Manager Xu.
+许经理: 哈哈，写，都写上！你还没入职，就让我改了两次文件。|Ha! All right, it's all going in. You haven't even started, and you've already made me change the paperwork twice.
+方晓: 周经理说，她就是因为这个才要我的。|Manager Zhou says that's exactly why she wanted me.
+## check
+? 方晓怎么指出合同里的问题？|How does Fang Xiao point out the problem in the contract?
+- 她说公司想骗她|She says the company's trying to cheat her
++ 她说自己不太懂，再说查到的内容|She says she doesn't quite understand, then says what she found
+- 她让周经理去说|She has Manager Zhou bring it up
+= 还有一个地方我不太懂……好像最多两个月？ The facts are firm and the tone leaves room for a simple mistake.
+? 许经理同意了什么？|What does Manager Xu agree to?
++ 改试用期，再申请租房补贴|Changing the probation period and applying for a housing allowance
+- 试用期工资不打折|Full pay during probation
+- 把合同改成三年|Making it a three-year contract
+= 工资的标准我改不了. When one door is closed, another kind of help may be possible.
+? 方晓为什么说“您也会休假啊”？|Why does Fang Xiao say "you do go on vacation"?
+- 她想知道自己有几天假|She wants to know how many days off she gets
+- 她觉得许经理太累了|She thinks Manager Xu is overworked
++ 她想把补贴写下来，换了人也清楚|She wants the allowance in writing, so it's clear whoever is in the office
+= It's a friendly way of saying that spoken promises depend on who's around to remember them.
+## reading
+title: 录用通知书|Letter of offer|offer letter
+方晓女士：|Dear Ms. Fang,
+您好！很高兴通知您，您已经通过面试。欢迎您加入新月家居！具体内容如下：|We're delighted to tell you that you've passed the interview. Welcome to Xinyue Home! The details are as follows:
+一、岗位：市场部专员。您的直接领导是周经理。|1. Position: marketing specialist. You'll report directly to Manager Zhou.
+二、入职时间：8月2日（星期一）上午九点，请到十二层前台。|2. Start date: Monday, August 2, 9:00 a.m., at the front desk on the 12th floor.
+三、合同：一年。试用期两个月，从8月2日到10月1日。|3. Contract: one year. Probation: two months, from August 2 to October 1.
+四、工资：转正以后，月薪九千元；试用期月薪七千二百元，都是税前。每月十五日发上个月的工资。|4. Pay: 9,000 yuan a month after probation and 7,200 a month during probation, both before tax. Each month's salary is paid on the fifteenth of the following month.
+五、租房补贴：每月八百元（税前），从入职的那个月开始，一共六个月，试用期也有。|5. Housing allowance: 800 yuan a month (before tax) for six months from the month you start, including during probation.
+六、社保和公积金：从入职的那个月开始，按照国家和上海市的规定交。|6. Social insurance and housing fund: paid from the month you start, according to national and Shanghai regulations.
+七、工作时间：周一到周五，上午九点到下午六点，中午休息一个小时。|7. Working hours: Monday to Friday, 9:00 a.m. to 6:00 p.m., with an hour's lunch break.
+八、年终奖：根据公司的情况和个人的表现决定，不保证每年都有。|8. Year-end bonus: depends on the company's results and your performance. It isn't guaranteed every year.
+入职那天请带身份证、毕业证书、银行卡和最近三个月的体检报告。|On your first day, please bring your ID card, diploma, bank card and a medical report from the last three months.
+请在7月23日（星期五）以前回复邮件确认。如果到时候没有收到回复，我们会认为您放弃了这个机会。|Please confirm by email by Friday, July 23. If we haven't heard from you by then, we'll assume you've decided not to take the job.
+如果这里写的跟您听到的不一样，请马上告诉我们。|If anything here differs from what you were told, please let us know at once.
+新月家居人事部 许静|Xu Jing, Human Resources, Xinyue Home
+## readcheck
+? 试用期里，加上补贴，方晓一个月税前一共有多少钱？|During probation, how much does Fang Xiao get a month before tax, including the allowance?
+- 七千二百元|7,200 yuan
++ 八千元|8,000 yuan
+- 九千八百元|9,800 yuan
+= 七千二百 plus 八百. The allowance applies 试用期也有.
+? 八月的工资什么时候发？|When is the August salary paid?
+- 8月15日|August 15
+- 8月31日|August 31
++ 9月15日|September 15
+= 每月十五日发上个月的工资. Plan for six weeks without pay at the start.
+? 关于年终奖，下面哪句话是对的？|Which statement about the year-end bonus is true?
++ 可能有，也可能没有|There may be one, or there may not
+- 每年都有一个月的工资|It's one month's salary every year
+- 试用期以后一定有|It's certain after probation
+= 不保证每年都有. Don't count it as income until it's in the bank.
+## natural
+你们给我多少钱？|这个岗位的工资范围大概是多少？|What's the pay range for this position?|范围, "range", keeps the question open for both sides. It's normal to ask it at the end of a first interview or when HR brings up pay.
+我不同意这一条。|这一条我想再确认一下。|I'd like to check this clause again.|Use 不同意 when you've truly reached the end. 再确认一下 opens the same door and lets the other side correct it themselves.
+## speak
+HR offers you eight thousand a month. You'd hoped for nine. Respond politely with one reason and one question.|谢谢您！我对这份工作很感兴趣。因为我能负责英文网站和国外客户，我原来希望的是九千左右。请问还有没有商量的空间？或者试用期以后能不能再谈一次？
+## write
+Reply to the offer letter: accept, confirm the start date, and check one detail.|许经理，您好！录用通知收到了，谢谢您，我很高兴能加入新月家居。我确认8月2日上午九点入职。还想跟您确认一下：体检报告是用学校的可以，还是要去医院重新做？谢谢！方晓
+## culture
+Reading an offer|A Chinese salary is normally quoted per month and before tax. The employee's share of social insurance and the housing fund comes off first, then income tax, so ask what 到手 (take-home) pay will be. As general background, labor law ties the length of probation to the length of the contract. For a contract of at least one year but less than three, probation can't exceed two months, and probation pay can't be lower than eighty percent of the agreed wage. Rules get updated and foreign employees need a work permit, so check the current position with a professional or the local labor office before you rely on any of this.

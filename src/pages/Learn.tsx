@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react'
+import { useMemo, useRef, useState } from 'react'
 import { db, markProgress, setKv } from '../lib/db'
 import { C, LEVEL, getUnit } from '../lib/content'
 import { PASS, finishBlock, readCheck, stepDrill, stepWords, stepsOf } from '../lib/study'
@@ -67,9 +67,9 @@ const Produce = ({ title, ls, speak }: { title: [string, string]; ls: Unit['spea
 export function Task({ l, speak }: { l: Unit['speak'][0]; speak?: boolean }) { const [open, so] = useState(false), [x, sx] = useState(''); return <div className="mb-4"><p className="mb-3">{l.en}</p>{speak ? <Recorder /> : <textarea className="field" rows={4} lang="zh-CN" value={x} onChange={e => sx(e.target.value)} aria-label={t('Your text', '你的作文')} />}{open ? <div className="card mt-3 p-3"><LineView l={{ zh: l.zh, en: '', t: l.t }} /></div> : <button className="btn sm mt-3" onClick={() => so(true)}>{t('Compare with a model', '对比参考')}</button>}</div> }
 /** meet each word: see it, hear it, use it, then say whether it was already yours */
 export function Intro({ ws, done }: { ws: Word[]; done: () => void }) {
-  const [i, si] = useState(0), w = ws[i]
+  const [i, si] = useState(0), w = ws[i], busy = useRef(-1)
   if (!w) return <button className="btn go" onClick={done}>{t('Continue', '继续')}</button>
-  const go = async (known: boolean) => { if (known) { await review(w.id, 'rec', 4); await review(w.id, 'lis', 3) } if (i + 1 < ws.length) { si(i + 1); scrollTo(0, 0); play(ws[i + 1].w) } else done() }
+  const go = async (known: boolean) => { if (busy.current === i) return; busy.current = i; if (known) { await review(w.id, 'rec', 4); await review(w.id, 'lis', 3) } if (i + 1 < ws.length) { si(i + 1); scrollTo(0, 0); play(ws[i + 1].w) } else done() }
   return <><div className="mb-4 flex items-center gap-3"><div className="flex-1"><Bar v={i / ws.length} /></div><span className="small muted">{i + 1}/{ws.length}</span></div><WordCard key={w.id} w={w} /><div className="sticky bottom-[calc(var(--nav)+env(safe-area-inset-bottom))] mt-5 flex gap-2 bg-bg py-3 lg:bottom-0"><button className="btn flex-1" onClick={() => go(true)}>{t('Knew it already', '早就会')}</button><button className="btn go flex-1" onClick={() => go(false)}>{t('New or forgotten', '生词 / 忘了')}</button></div></>
 }
 export const Drills = ({ d }: { d: Unit['drills'] }) => { const sets = [...new Set(d.map(x => x.set))]; return <>{sets.map(s => <section key={s} className="mb-6"><h2 className="mb-2 text-lg">{s}</h2><div className="grid grid-cols-2 gap-2 sm:grid-cols-3">{d.filter(x => x.set === s).map((x, i) => <button key={i} className="card flex items-center gap-3 p-3 text-left" onClick={() => play(x.zh)}><span className="text-jade"><Icon n="play" s={16} /></span><span><span className="zh sm" lang="zh">{x.zh}</span> <span className="text-jade">{x.py}</span><span className="small muted block">{x.en}</span></span></button>)}</div></section>)}</> }

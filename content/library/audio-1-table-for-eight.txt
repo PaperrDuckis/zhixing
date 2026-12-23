@@ -1,0 +1,35 @@
+## goals
+Book a table when the first choice isn't possible
+## scene
+You're waiting at the front desk of a restaurant while the waiter takes a call. You can hear both sides.
+## words
+服务员|fúwùyuán|n|waiter; waitress|服务员，我们想点菜。|Excuse me, we'd like to order.|饭店服务员
+桌子|zhuōzi|n|table|外边的桌子没有人。|The tables outside are free.|大桌子, 小桌子
+可以吗|kěyǐ ma|phr|is that OK?|我们明天去，可以吗？|Can we go tomorrow?|这个可以吗
+行|xíng|v|OK; will do|行，八点见！|OK, see you at eight!|不行
+## reading
+title: 八个人，两个桌子|Eight people, two tables|phone call
+服务员: 您好，大山饭店。|Hello, Dashan Restaurant.
+女士: 您好！今天晚上六点还有桌子吗？我们八个人。|Hi! Do you have a table for six tonight? There are eight of us.
+服务员: 对不起，六点没有大桌子了，八点有。|Sorry, there are no large tables left at six. We have one at eight.
+女士: 八点太晚了，孩子们九点要睡觉。|Eight's too late. The children have to be in bed at nine.
+服务员: 六点有两个小桌子，一个在里边，一个在外边，可以吗？|At six we have two small tables, one inside and one outside. Would that be OK?
+女士: 外边冷吗？|Is it cold outside?
+服务员: 有点儿冷。|A little.
+女士: 行！孩子们坐里边，爸爸们坐外边！|We'll take them! The kids can sit inside, and the dads can sit outside!
+## readcheck
+? 他们今天晚上几点吃饭？|What time are they eating tonight?
++ 六点|Six
+- 八点|Eight
+- 九点|Nine
+= 八点太晚了. She takes the two small tables at six.
+? 她为什么不要大桌子？|Why doesn't she want the large table?
+- 大桌子在外边|It's outside
+- 大桌子太贵|It costs too much
++ 时间太晚|It's too late
+= The large table is only free at eight, and 孩子们九点要睡觉.
+? 谁会有点儿冷？|Who's going to be a little cold?
+- 孩子们|The kids
++ 爸爸们|The dads
+- 服务员|The waiter
+= The outside table is 有点儿冷, and 爸爸们坐外边.

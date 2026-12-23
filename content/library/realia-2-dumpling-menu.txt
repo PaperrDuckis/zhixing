@@ -1,0 +1,40 @@
+## goals
+Order from a menu when one of you doesn't eat meat
+## scene
+It's 11:30 and you're at a small dumpling place with a friend who doesn't eat meat or fish. The menu is one laminated sheet, and somebody has been adding to it by hand.
+## words
+饺子汤|jiǎozi tāng|n|the water dumplings were boiled in, served as a drink|吃完饺子，喝点儿饺子汤。|After the dumplings, have a little of the cooking water.|喝饺子汤
+白菜|báicài|n|napa cabbage|妈妈买了一个很大的白菜。|Mom bought a huge napa cabbage.|白菜饺子, 炒白菜
+打包|dǎbāo|v|to box up food to take away|没吃完的菜可以打包。|You can take home what you didn't finish.|打包带走
+盒子|hézi|n|box|这个盒子里是什么？|What's in this box?|一个盒子
+## reading
+title: 好朋友饺子馆|Good Friends Dumplings|menu
+饺子（十五个）|Dumplings (15 pieces)
+牛肉的，二十二块。卖得最快，想吃请早点儿来。|Beef, ¥22. These sell out first, so come early if you want them.
+鸡肉的，十八块。|Chicken, ¥18.
+鱼肉的，二十六块。（今天没有。鱼太贵，老板不高兴。）|Fish, ¥26. (None today. Fish is too expensive and the boss isn't happy.)
+白菜鸡蛋的，十四块。|Cabbage and egg, ¥14.
+汤|Soup
+鸡蛋汤，八块。|Egg soup, ¥8.
+饺子汤，不要钱，想喝多少喝多少。|Dumpling water, free. Drink as much as you like.
+请看这里|Please note
+中午十一点到十二点来，每个人少三块钱。|Come between 11 and noon and each person gets ¥3 off.
+打包，一个盒子一块钱。|Takeout: ¥1 per box.
+您点了我们再做，要等十五分钟。|We make them after you order. It takes fifteen minutes.
+您问一次“好了吗”，是十五分钟。您问五次，也是十五分钟。|Ask "Are they ready?" once and it takes fifteen minutes. Ask five times and it still takes fifteen minutes.
+## readcheck
+? 你的朋友可以吃哪种饺子？|Which dumplings can your friend eat?
+- 鸡肉的|The chicken ones
+- 鱼肉的|The fish ones
++ 白菜鸡蛋的|The cabbage and egg ones
+= Your friend doesn't eat meat or fish, and 白菜鸡蛋的 is the only kind with neither.
+? 现在是十一点半。你一个人吃鸡肉的，喝饺子汤，在店里吃，多少钱？|It's 11:30. You alone have the chicken dumplings and dumpling water, eating in. How much is it?
++ 十五块|¥15
+- 十八块|¥18
+- 二十三块|¥23
+= 18 yuan minus the 3 yuan off before noon (每个人少三块钱). 饺子汤 is free; the 8-yuan soup is 鸡蛋汤.
+? 最后那句话是什么意思？|What is the last line really saying?
+- 您可以问五次|You may ask five times
++ 别一直问，问了也不会快|Don't keep asking; it won't make them faster
+- 等五分钟就好了|They'll be ready in five minutes
+= One question or five, 也是十五分钟: asking doesn't speed anything up.

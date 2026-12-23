@@ -1,0 +1,46 @@
+## goals
+Choose a route from a traffic report
+Follow a live call-in
+## scene
+Seven forty in the morning, in the back of a taxi. The driver turns up the radio.
+## words
+高架|gāojià|n|elevated expressway|早上高架上全是车。|In the morning the expressway's nothing but cars.|上高架, 高架路
+主持人|zhǔchírén|n|host; presenter|我喜欢这位主持人，她很幽默。|I like this host. She's funny.|电台主持人
+吵架|chǎojià|v|to argue; to quarrel|别吵架了，有话好好说。|Stop arguing and talk it over.|跟人吵架
+车道|chēdào|n|traffic lane|右边的车道不能走。|You can't use the right lane.|右边两条车道
+中山路|Zhōngshān Lù|n|Zhongshan Road (a street name)|从中山路走，不堵车。|Take Zhongshan Road. There's no traffic.|走中山路
+## reading
+title: 高架上的老同学|Old classmates on the expressway|traffic radio
+主持人: 早上七点四十，这里是交通广播，先说大家最关心的。|It's 7:40 a.m. and this is Traffic Radio. Let's start with what you all want to know.
+主持人: 南北高架，往北方向，有两辆车碰到了一起。没有人受伤，但是右边两条车道过不去，已经堵了三公里。|On the North-South Expressway, northbound, two cars have bumped into each other. Nobody's hurt, but the two right lanes are blocked, and traffic's backed up for three kilometers.
+主持人: 赶火车的朋友千万别上高架，走中山路，能省半个小时。|If you've got a train to catch, stay off the expressway. Take Zhongshan Road and you'll save half an hour.
+司机: 主持人你好，我姓彭，开出租车的。我就在高架上，在最前面，看得很清楚。|Hello there. My name's Peng and I drive a taxi. I'm up on the expressway, right at the front, and I can see everything.
+主持人: 彭师傅，现在什么情况？|What's happening there, Mr. Peng?
+司机: 两位司机刚才吵架吵得很厉害，现在不吵了，聊上了。原来他们是中学同学，二十年没见了。|The two drivers were having a real shouting match. Now they've stopped and they're chatting. It turns out they went to middle school together and haven't seen each other in twenty years.
+主持人: 那车呢？|And the cars?
+司机: 车还在路中间呢！他们正忙着加微信。|Still in the middle of the road! They're busy adding each other on WeChat.
+主持人: 麻烦您帮我喊一声，先把车开到路边，再聊。|Could you do me a favor and yell at them to pull over first and chat later?
+司机: 我喊了三遍了。哎，等等，交警来了，车动了。|I've yelled three times. Oh, hang on, the traffic police are here. The cars are moving.
+主持人: 太好了。估计八点十分左右能恢复正常。已经在高架上的朋友，再等一会儿。|Great. We expect things to be back to normal around 8:10. If you're already on the expressway, hang in there.
+主持人: 还有，今天下午四点以后有大雨，下班别骑车了。|One more thing: heavy rain after four this afternoon, so don't plan on biking home.
+## readcheck
+? 你现在要去火车站，应该怎么走？|You need to get to the train station now. Which way should you go?
++ 走中山路|Take Zhongshan Road
+- 上高架，走左边的车道|Take the expressway and use the left lane
+- 等到八点十分再出发|Wait until 8:10 to leave
+= 赶火车的朋友千万别上高架，走中山路.
+? 两位司机为什么不吵了？|Why did the two drivers stop arguing?
+- 交警来了|The traffic police arrived
++ 他们发现以前是同学|They found out they used to be classmates
+- 彭师傅喊了他们|Mr. Peng yelled at them
+= 原来他们是中学同学，二十年没见了. The police came later.
+? 八点十分左右会怎么样？|What will happen around 8:10?
+- 开始下大雨|Heavy rain will start
+- 高架会关闭|The expressway will close
++ 高架上不堵了|The expressway will clear
+= 估计八点十分左右能恢复正常.
+? 主持人为什么说下班别骑车？|Why does the host say not to bike home?
++ 下午会下大雨|There'll be heavy rain this afternoon
+- 晚上路上车太多|There'll be too much traffic tonight
+- 骑车不能上高架|Bikes aren't allowed on the expressway
+= 今天下午四点以后有大雨.

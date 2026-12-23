@@ -1,0 +1,86 @@
+## goals
+Set up, move and confirm an appointment
+Tell "earlier" from "later" when a time is changed
+## scene
+周经理 is due to see a client, 王总, at three on Thursday. Then his assistant calls. Alex hears the word "forward" and heads confidently in the wrong direction.
+## words
+约|yuē|v|to arrange (a time to meet)|我跟客户约了星期三下午两点。|I've arranged to meet the client at two on Wednesday.|约时间, 约客户见面
+提前|tíqián|v|to move earlier; to do ahead of time|会议提前了一个小时，九点就开始。|The meeting's been moved up an hour. It starts at nine.|提前一天, 提前到
+推迟|tuīchí|v|to put off; to move later|因为下大雪，会议推迟了一个星期。|Because of the heavy snow, the meeting's been put off for a week.|推迟两天, 推迟到
+助理|zhùlǐ|n|assistant|王总很忙，有事可以先找他的助理。|Mr. Wang's very busy. You can talk to his assistant first.|经理助理, 当助理
+确认|quèrèn|v|to confirm|请您再确认一下地点。|Please confirm the place once more.|确认时间, 还没确认
+取消|qǔxiāo|v|to cancel|客人生病了，今天的晚饭取消了。|The guest's ill, so tonight's dinner is off.|取消会议, 临时取消
+往前提|wǎng qián tí|phr|to move (a time) up; to make earlier|星期四的会往前提一天，星期三开。|Thursday's meeting's been moved up a day. It'll be on Wednesday.|往前提一天, 往前提一个小时
+来得及|láidejí|v|to have enough time (to do something)|现在打车去，还来得及。|If we take a cab now, there's still time.|来得及准备, 来不及了
+## story
+高小姐: 您好，我是王总的助理，姓高。王总星期四要去北京，见面的时间能不能往前提一天？|Hello, this is Ms. Gao, Mr. Wang's assistant. Mr. Wang has to go to Beijing on Thursday. Could we move the meeting up a day?
+林安: 往前提一天……那就是星期五，对吗？|Forward a day… so that's Friday, right?
+高小姐: 不是，是星期三。往前提就是提前，早一天。|No, Wednesday. 往前提 means earlier, one day earlier.
+林安: 对不起！英语里的“往前”，有时候是晚一天。|I'm sorry! In English, "forward" can sometimes mean a day later.
+高小姐: 还好你问了。星期五来，你们就见不到他了，他下个月才回上海。|I'm glad you asked. If you'd come on Friday, you wouldn't have seen him. He won't be back in Shanghai until next month.
+林安: 那就是星期三下午三点？|So it's Wednesday at three?
+高小姐: 三点他有会。一点半，行吗？|He has a meeting at three. How about one thirty?
+林安: 我看看周经理的时间……她那天上午在浦东，一点半可能来不及。两点行不行？|Let me look at Manager Zhou's schedule… She's in Pudong that morning, and she might not make it by one thirty. Would two work?
+高小姐: 两点到三点，一个小时够吗？|Two to three. Is an hour enough?
+林安: 够了，我们只看三个杯子。我去问一下周经理，十分钟以内给您发微信。|Plenty. We're only looking at three cups. I'll ask Manager Zhou and message you on WeChat within ten minutes.
+高小姐: 好，我等你的消息。|OK, I'll wait to hear from you.
+周经理: 星期三两点？可以。你没先告诉她“行”吧？|Two on Wednesday? That's fine. You didn't tell her yes first, did you?
+林安: 没有，我说的是“我去问一下周经理”。|No, I said, "I'll ask Manager Zhou."
+周经理: 这句话说得好。快去回她吧，你还有三分钟。|That was the right thing to say. Go and answer her. You've got three minutes left.
+## check
+? “往前提一天”，星期四变成了星期几？|If Thursday is moved 往前提一天, what day does it become?
++ 星期三|Wednesday
+- 星期五|Friday
+- 还是星期四|It's still Thursday
+= 往前提就是提前，早一天. In Chinese time, 前 is always the earlier side.
+? 如果他们星期五去，会怎么样？|What would have happened if they'd gone on Friday?
+- 王总在开会|Mr. Wang would have been in a meeting
++ 他们见不到王总|They wouldn't have seen Mr. Wang
+- 周经理在浦东|Manager Zhou would have been in Pudong
+= 星期五来，你们就见不到他了，他下个月才回上海.
+? 周经理觉得林安什么地方做得好？|What does Manager Zhou think Alex did well?
+- 他马上同意了新时间|He agreed to the new time right away
+- 他只用了七分钟|He took only seven minutes
++ 他先问她，再回答客户|He asked her before giving the client an answer
+= “我去问一下周经理”……这句话说得好.
+## reading
+title: 见面时间改到星期三|The meeting has been moved to Wednesday|email
+高小姐：|Dear Ms. Gao,
+您好！谢谢您今天上午打来电话。周经理同意改时间。|Thank you for calling this morning. Manager Zhou agrees to the change.
+我把新的时间和地点写在下面，请您看看对不对。|I've written the new time and place below. Please check that they're right.
+以前的时间：10月15日，星期四，下午三点。|Old time: Thursday, October 15, 3:00 p.m.
+新的时间：10月14日，星期三，下午两点到三点。|New time: Wednesday, October 14, 2:00 to 3:00 p.m.
+地点：没有变，还是你们公司八楼的会议室。|Place: no change, still the meeting room on the eighth floor of your building.
+参加的人：王总、您、周经理和我。|Attending: Mr. Wang, you, Manager Zhou and me.
+我们会带三个新杯子，请王总试一试。|We'll bring three new cups for Mr. Wang to try.
+还有两件小事：|Two small points:
+第一，周经理那天上午在浦东。如果路上车太多，我会马上给您打电话。|First, Manager Zhou is in Pudong that morning. If traffic is heavy, I'll call you right away.
+第二，如果王总的时间又有变化，请您在星期二下午五点以前告诉我们，这样还来得及再约。|Second, if Mr. Wang's schedule changes again, please tell us before 5:00 p.m. on Tuesday, so there's still time to arrange something else.
+如果都没有问题，请您回两个字：“确认”。|If everything's fine, just reply with one word: "Confirmed."
+谢谢您！|Thank you!
+新月家居 林安|Alex Lin, Xinyue Home
+## readcheck
+? 改时间以后，什么没有变？|What stayed the same after the change?
+- 几月几号|The date
+- 几点见面|The hour
++ 见面的地点|The place
+= 地点：没有变. Both the day and the hour are new.
+? 王总的时间又变了，高小姐应该什么时候说？|If Mr. Wang's schedule changes again, by when should Ms. Gao say so?
++ 10月13日下午五点以前|Before 5:00 p.m. on October 13
+- 10月14日下午两点以前|Before 2:00 p.m. on October 14
+- 10月15日下午三点以前|Before 3:00 p.m. on October 15
+= 星期二下午五点以前. Wednesday is the 14th, so Tuesday is the 13th.
+? 如果没有问题，高小姐要做什么？|If all is well, what does Ms. Gao need to do?
+- 再打一个电话|Make another phone call
++ 回“确认”两个字|Reply "Confirmed"
+- 带三个杯子来|Bring three cups
+= 请您回两个字：“确认”. An easy reply is one you'll actually get.
+## natural
+您星期三有没有时间？|您星期三方便吗？|Would Wednesday suit you?|有没有时间 asks for a fact. 方便吗 leaves the other person room to say no without explaining.
+我不能去了，我们换一个时间吧。|不好意思，我这边临时有点儿事，能不能改个时间？|I'm sorry, something's come up. Could we change the time?|临时有点儿事 is the standard reason, and nobody asks what the 事 is. Offer a new time in the same message.
+## speak
+Phone a client: you need to move Thursday's meeting an hour earlier. Apologize, suggest the new time and check it.|您好，我是新月家居的林安。真不好意思，星期四的会，我们想提前一个小时，改到下午两点。您那天两点方便吗？如果不方便，我们再约。
+## write
+Write a WeChat message that puts off a lunch until next week and offers two possible days.|孙女士，您好！真对不起，我明天要去宁波，午饭能不能推迟几天？下个星期二和星期三中午我都可以。您看哪天方便？这次我请您！
+## culture
+Which way is forward?|English speakers disagree about what "move the meeting forward" means, so it's no wonder Alex got lost. Chinese is steadier: 前 and 上 are earlier (前天, 上个月), 后 and 下 are later (后天, 下个月). 往前提 or 提前 is always earlier, and 往后推 or 推迟 is always later. The real trap is 下周三. Said on a Monday, most people take it as the Wednesday of next week, with 这周三 for the one two days away, but not everybody does. For anything that matters, add the date: 下周三，14号. No one will find it fussy, and people who arrange meetings for a living do it all the time.

@@ -1,0 +1,32 @@
+## goals
+Read short reviews and decide whose opinion to trust
+## scene
+You're thinking about seeing a movie tonight with a friend and her six-year-old. You check what other people wrote.
+## words
+服务员|fúwùyuán|n|waiter; waitress; clerk|服务员，我们要两杯茶。|Excuse me, two teas, please.|叫服务员
+星|xīng|n|star (rating)|这家店是五星的，我们试试。|This place has five stars. Let's try it.|五星, 四星半
+坐不住|zuòbuzhù|phr|can't sit still|电影太长，我坐不住了。|The movie's too long. I can't sit still anymore.|孩子坐不住
+哭|kū|v|to cry|他看电影的时候哭了三次。|He cried three times during the movie.|别哭, 哭了
+## reading
+title: 《三个人的晚饭》好看吗？|"Dinner for Three": is it any good?|movie reviews
+小夏（五星）：爸爸妈妈十年没一起吃饭了，因为女儿生日，三个人又坐在了一起。我哭了。看完就给我爸打了电话。|Xiaoxia, five stars: Mom and Dad haven't eaten together in ten years, but for their daughter's birthday the three of them sit down at one table again. I cried. I called my dad as soon as it was over.
+老马（一星）：我买错票了。我想看飞机的电影，这个里面没有飞机。|Lao Ma, one star: I bought the wrong ticket. I wanted a movie about airplanes. There are no airplanes in this one.
+想睡觉的人（四星）：电影院的椅子真舒服。我妻子说电影也不错。|Sleepyhead, four stars: The seats at the theater are really comfortable. My wife says the movie's not bad either.
+文文（三星）：有意思，但是太慢，两个半小时都在吃饭。小孩儿坐不住，别带他们去。|Wenwen, three stars: Interesting, but slow. It's two and a half hours of people eating. Kids won't sit still for it, so don't take them.
+李大姐（五星）：我儿子在里面！他是服务员，就说了一句话：“鱼来了。”说得真好！我看了四次。|Mrs. Li, five stars: My son's in it! He's the waiter and he has just one line: "Here's your fish." He says it so well! I've seen it four times.
+## readcheck
+? 你们有一个六岁的孩子。谁写的对你最有用？|You'll have a six-year-old with you. Whose review helps you most?
+- 老马的|Lao Ma's
++ 文文的|Wenwen's
+- 李大姐的|Mrs. Li's
+= 文文 says 小孩儿坐不住，别带他们去.
+? 老马为什么就给一星？|Why did Lao Ma give only one star?
++ 他想看的不是这个电影|It wasn't the movie he wanted to see
+- 电影太慢|The movie was too slow
+- 椅子不舒服|The seats were uncomfortable
+= 我买错票了. It says nothing about how good the movie is.
+? 李大姐为什么看了四次？|Why has Mrs. Li seen it four times?
+- 她也有十年没和家人吃饭|She hasn't eaten with her family in ten years either
+- 她喜欢吃鱼|She likes fish
++ 她想看她儿子|She wants to see her son
+= 我儿子在里面！ He has one line, and she thinks he says it beautifully.

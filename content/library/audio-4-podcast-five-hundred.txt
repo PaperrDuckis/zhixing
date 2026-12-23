@@ -1,0 +1,47 @@
+## goals
+Follow two people who disagree
+Catch the moment a general topic turns personal
+## scene
+A podcast called "After Dinner". A listener has written in about money, and one of the hosts has been waiting for exactly this question.
+## words
+小气|xiǎoqi|adj|stingy; petty|他不是小气，他是真的没钱。|He isn't stingy. He really doesn't have the money.|太小气
+提醒|tíxǐng|v|to remind|谢谢你提醒我，我差点儿忘了。|Thanks for reminding me. I nearly forgot.|提醒朋友
+行李费|xínglǐfèi|n|baggage fee|箱子太重，要多付行李费。|Your suitcase is too heavy. There's an extra baggage fee.|付行李费
+听众|tīngzhòng|n|listener; audience|有位听众给节目写了信。|A listener wrote in to the show.|各位听众
+## reading
+title: 五百块，要不要提？|Five hundred yuan: do you bring it up?|podcast
+唐哥: 欢迎收听《晚饭以后》。今天有位听众问，朋友借了他五百块，三个月没还，要不要提醒？|Welcome to After Dinner. Today a listener asks: a friend borrowed five hundred yuan from him and hasn't paid it back in three months. Should he remind him?
+阿宁: 当然要。钱是他借的，为什么不好意思的是我？|Of course he should. The other guy's the one who borrowed it. Why should I be the one who's embarrassed?
+唐哥: 可是你一提，人家会觉得你小气。|But the moment you mention it, he'll think you're stingy.
+阿宁: 正好相反。你不提，心里又老想着，见了面还得笑，这才影响感情呢。|It's just the opposite. If you don't mention it, it's always on your mind, and you still have to smile when you see him. That's what hurts a friendship.
+唐哥: 有道理。那怎么说才不难听？|Good point. So how do you say it without sounding bad?
+阿宁: 越简单越好。上次那五百，方便的时候转给我。就这一句，别解释。也许他真的忘了。|The simpler, the better. "That five hundred from last time, send it over when it's convenient." Just that one sentence. Don't explain. Maybe he really did forget.
+唐哥: 真的会忘吗？|Do people really forget?
+阿宁: 会啊。借别人钱的，常常忘了；把钱借给别人的，记得最清楚。|Sure. People who borrow money often forget. People who lend it remember perfectly.
+唐哥: 好，那我说了啊。阿宁，去年十一月，在机场，我替你付过行李费，三百二。|OK, then here goes. Ning, last November, at the airport, I paid your baggage fee. Three hundred and twenty.
+阿宁: 有这回事吗？|Did that happen?
+唐哥: 你看，真的会忘。|See? People really do forget.
+阿宁: 等一下，你等了八个月，就为了录这期节目？|Wait a minute. You waited eight months just so you could record this episode?
+唐哥: 也不是。我请你吃过三次饭，每次都说，机场的东西真贵啊。你都没听懂。|Not exactly. I took you to dinner three times, and every time I said, "Things at the airport are so expensive." You never got it.
+阿宁: 转了，转了！三百五，多的算我请你喝咖啡。各位听众，学会了吧？直接说，最省事。|I'm sending it, I'm sending it! Three fifty. The extra's a coffee on me. So, listeners, have you learned your lesson? Just say it. It's the easiest way.
+## readcheck
+? 阿宁觉得应该怎么提醒朋友？|How does Ning think you should remind a friend?
+- 先请他吃饭|Take him out to dinner first
++ 用一句话直接说|Say it directly in one sentence
+- 好好解释为什么急着用钱|Explain carefully why you need the money
+= 越简单越好……就这一句，别解释.
+? 阿宁认为什么会影响朋友的感情？|What does Ning think hurts a friendship?
+- 跟朋友提钱的事|Bringing up money with a friend
+- 借钱给朋友|Lending a friend money
++ 心里不高兴，又不说|Being unhappy and not saying so
+= 你不提，心里又老想着，见了面还得笑，这才影响感情呢.
+? 唐哥为什么要讲机场的事？|Why does Tang bring up the airport?
++ 阿宁欠他钱，而且忘了|Ning owes him money and forgot
+- 他想说机场的东西太贵|He wants to complain about airport prices
+- 他想感谢阿宁|He wants to thank Ning
+= 我替你付过行李费，三百二. He uses her own advice on her.
+? 唐哥以前是怎么提醒阿宁的？|How had he tried to remind her before?
+- 给她发过消息|He'd sent her messages
+- 请听众告诉她|He'd asked a listener to tell her
++ 吃饭的时候说机场的东西贵|He'd said over dinner how expensive airports are
+= 每次都说，机场的东西真贵啊。你都没听懂.

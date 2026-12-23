@@ -1,0 +1,43 @@
+## goals
+Remember where and when to meet
+Sort a guide's useful tips from the jokes
+## scene
+An old canal town, just after nine in the morning. Your guide has a small flag, a loud voice and no interest in selling you tea.
+## words
+集合|jíhé|v|to gather; to meet up|我们十点在门口集合。|We meet at the entrance at ten.|集合时间
+石桥|shíqiáo|n|stone bridge|过了石桥就到了。|It's just past the stone bridge.|一座石桥
+点心|diǎnxin|n|pastries; snacks|这家的点心又便宜又好吃。|The pastries here are cheap and delicious.|买点心
+皇帝|huángdì|n|emperor|皇帝住在北京的故宫里。|The emperor lived in the Forbidden City in Beijing.|古代的皇帝
+古镇|gǔzhèn|n|old town|古镇里到处都是小桥。|There are little bridges all over the old town.|逛古镇
+## reading
+title: 不卖茶叶的导游|The guide who doesn't sell tea|tour guide talk
+导游: 大家往我这边靠一靠。我姓裴，今天带大家逛古镇。先说时间，再说好玩儿的。|Come in a little closer, everyone. My name's Pei and I'll be showing you around the old town today. First the times, then the fun stuff.
+导游: 现在九点二十，我们十一点四十集合，就在这座石桥上。记住，是石桥，不是前面那座木头的。|It's nine twenty now, and we'll meet again at eleven forty, right here on this stone bridge. Remember, the stone one, not the wooden one up ahead.
+导游: 去年有位大哥在木桥上等了一个小时，还打电话问我，你们怎么都丢了？|Last year a gentleman waited on the wooden bridge for an hour, and then called to ask me how we'd all managed to get lost.
+导游: 往前走，左手边第三家，是这儿最有名的点心店，天天排队。告诉大家一个秘密，右边小路里王奶奶家的点心，是同一个厨房做的，便宜一半。|Walk on, and the third place on your left is the most famous pastry shop in town. There's a line every day. Let me tell you a secret: the pastries at Granny Wang's, down the little lane on the right, come from the same kitchen and cost half as much.
+导游: 您问我怎么知道？那个厨房是我舅舅的。|How do I know? The kitchen's my uncle's.
+导游: 茶叶可以闻，可以喝，别着急买。谁跟您说这是皇帝喝过的茶，您就问他，皇帝是哪年来的。历史书上说，他没来过。|You can smell the tea and you can taste it, but don't rush to buy it. If anyone tells you the emperor used to drink this tea, ask them what year he came. According to the history books, he never did.
+导游: 想坐船的，现在就去。十点以后人多，至少要等四十分钟。|If you want to take a boat, go now. After ten it gets busy, and you'll wait at least forty minutes.
+导游: 博物馆今天就别去了，星期一不开门。这个我得说声对不起，日子是公司定的，不是我定的。|Don't bother with the museum today. It's closed on Mondays. I do apologize for that, but the company picked the date, not me.
+导游: 好，十一点四十，石桥，然后去吃饭。饭馆不是我家亲戚开的，所以好不好吃，我不敢保证。|Right then: eleven forty, the stone bridge, and then lunch. The restaurant doesn't belong to anyone in my family, so I can't promise it's any good.
+## readcheck
+? 大家在哪儿集合？|Where does the group meet?
+- 前面的木桥上|On the wooden bridge ahead
+- 点心店门口|Outside the pastry shop
++ 现在站的石桥上|On the stone bridge where they're standing
+= 就在这座石桥上。记住，是石桥.
+? 导游建议去哪儿买点心？|Where does the guide suggest buying pastries?
++ 右边小路里的王奶奶家|Granny Wang's, down the lane on the right
+- 左边第三家|The third place on the left
+- 中午的饭馆|The restaurant at lunch
+= 是同一个厨房做的，便宜一半.
+? 你想坐船，什么时候去最好？|When's the best time to take a boat?
++ 现在|Now
+- 十点以后|After ten
+- 吃完饭以后|After lunch
+= 想坐船的，现在就去。十点以后人多.
+? 导游对“皇帝喝过的茶”是什么态度？|What does the guide think of "the tea the emperor drank"?
+- 觉得很值得买|It's well worth buying
++ 觉得是骗人的话|It's just a sales line
+- 觉得味道不好|It doesn't taste good
+= 历史书上说，他没来过.

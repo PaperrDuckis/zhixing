@@ -1,0 +1,88 @@
+## goals
+Look after visitors at an exhibition booth
+Notice when a conversation gives away more than it brings in
+## scene
+新月家居 has a booth at a big trade fair, and 刘杰 has gone to fetch more brochures. Alex is alone when a friendly woman starts asking very good questions about the thermos lid, the one part nobody else has managed to copy.
+## words
+展位|zhǎnwèi|n|booth; stand|我们的展位在二号馆，靠近门口。|Our booth's in Hall 2, near the entrance.|订展位, 展位号
+参展商|cānzhǎnshāng|n|exhibitor|参展商八点半就可以进馆。|Exhibitors can enter the hall as early as eight thirty.|参展商名单
+同行|tóngháng|n|person or company in the same line of work|来问价的不一定是客户，也可能是同行。|Someone asking about prices isn't always a customer. It could be a competitor.|认识同行, 同行之间
+宣传册|xuānchuáncè|n|brochure|宣传册上有我们所有的产品。|All our products are in the brochure.|发宣传册, 一本宣传册
+胸牌|xiōngpái|n|name badge|请把胸牌戴在外面，让人看得见。|Please wear your badge on the outside where people can see it.|戴胸牌, 参展商胸牌
+成本|chéngběn|n|cost (of production)|客户问成本，你可以只谈价格。|If a client asks about costs, you can just talk about the price.|降低成本, 成本价
+保密|bǎomì|v|to keep secret|这个设计还没公开，请大家保密。|This design hasn't been made public yet. Please keep it confidential.|替我保密, 需要保密
+布展|bùzhǎn|v|to set up a booth|我们提前两天去布展。|We're going two days early to set up.|布展时间
+撤展|chèzhǎn|v|to take down a booth|最后一天下午三点以后才能撤展。|You can't take down your booth until after three on the last day.|提前撤展
+意向|yìxiàng|n|intention; interest (in a deal)|有三家公司表示了合作意向。|Three companies said they were interested in working with us.|合作意向, 意向客户
+## story
+刘杰: 我去拿宣传册，十分钟就回来。记住，先问客人是哪家公司的，再介绍产品。|I'm going for more brochures. Back in ten minutes. Remember: ask which company they're from first, then talk about the product.
+林安: 放心吧。|Don't worry.
+参观者: 你好！这个保温杯太漂亮了。盖子是你们自己设计的吗？|Hello! This thermos is gorgeous. Did you design the lid yourselves?
+林安: 是的！我们改了四次，现在一只手就能打开。|We did! We changed it four times, and now you can open it with one hand.
+参观者: 真厉害！哪家工厂做的？在宁波吗？|Amazing! Which factory makes it? Is it in Ningbo?
+林安: 对，在……您对工厂很了解啊？|Yes, it's in… You know a lot about factories, don't you?
+参观者: 还行。这种盖子，一个的成本得七八块吧？|A fair bit. A lid like this must cost, what, seven or eight yuan to make?
+林安: 您问得真专业。不好意思，我还没问，您是哪家公司的？|That's a very professional question. I'm sorry, I haven't asked: which company are you with?
+参观者: 我啊，随便看看。我能拍一下盖子里面吗？|Me? Oh, I'm just looking around. May I take a picture of the inside of the lid?
+林安: 对不起，里面不能拍。要不，我们交换一下名片？|I'm sorry, no photos of the inside. Why don't we exchange cards?
+参观者: 哎呀，真不巧，名片刚发完。|Oh, what a pity, I've just given out my last one.
+林安: 没关系，我看看您的胸牌……“远山杯业，产品经理”。原来是同行！|No problem, let me look at your badge… "Yuanshan Cups, Product Manager". So we're in the same business!
+参观者: 哈哈，被你发现了。大家互相学习嘛。|Ha, you've caught me. We can all learn from each other, can't we?
+林安: 欢迎欢迎。那我也学习一下：你们的盖子，是哪家工厂做的？|You're very welcome. Then let me learn something too: which factory makes your lids?
+参观者: ……我先去那边看看。再见！|…I'll just have a look over there. Goodbye!
+刘杰: 我回来了。刚才那位聊了那么久，是大客户？|I'm back. You two talked for a long time. Is she a big client?
+林安: 是大同行。差一点儿，我就把工厂的名字告诉她了。|A big competitor. I very nearly told her the name of our factory.
+刘杰: 差一点儿就好，不是差很多。她说什么了？|Nearly is fine. What did she say?
+林安: 什么都没说。可是她问的都是盖子，说明他们也想做，还没做出来。|Nothing. But all her questions were about the lid. That means they want to make one too, and they haven't managed it yet.
+## check
+? 林安忘了刘杰提醒的什么事？|Which of Liu Jie's reminders does Alex forget?
+- 给客人发宣传册|To give visitors a brochure
++ 先问客人是哪家公司的|To ask which company the visitor is from first
+- 十分钟以后去找他|To come and find him after ten minutes
+= 先问客人是哪家公司的，再介绍产品. He asks only after three questions about the lid.
+? 参观者为什么说名片发完了？|Why does the visitor say she's out of cards?
+- 她今天见了太多客户|She's met too many clients today
+- 她不喜欢用名片|She doesn't like using cards
++ 她不想让林安知道她是同行|She doesn't want Alex to know she's a competitor
+= Her badge says 产品经理 at a cup company, and she'd said she was 随便看看.
+? 林安从这次谈话里知道了什么？|What does Alex learn from this conversation?
++ 远山杯业很可能也在做这种盖子|Yuanshan Cups is probably working on a lid like this too
+- 远山杯业的工厂在宁波|Yuanshan's factory is in Ningbo
+- 远山杯业想买他们的保温杯|Yuanshan wants to buy their thermoses
+= 她问的都是盖子，说明他们也想做，还没做出来. Questions carry information too.
+## reading
+title: 参展商须知|Information for exhibitors|notice
+欢迎参加本届家居用品展！请各位参展商注意下面几点：|Welcome to this year's Home Products Fair! Exhibitors, please note the following:
+一、时间。布展：9月7日和8日，9:00到20:00。展览：9月9日到11日，9:00到17:00，最后一天15:00结束。|1. Times. Set-up: September 7 and 8, 9:00 to 20:00. Exhibition: September 9 to 11, 9:00 to 17:00, closing at 15:00 on the last day.
+二、胸牌。每个展位可以免费领四个，请带身份证或者护照到北门办理。胸牌不能借给别人。丢了可以重新办，一个五十元。|2. Badges. Each booth can collect four free of charge. Please bring an ID card or passport to the North Gate. Badges may not be lent to others. A lost badge can be replaced for 50 yuan.
+三、进馆。参展商每天8:30进馆，比观众早半个小时。货车请走西门，并且提前一天在网上预约。|3. Entry. Exhibitors may enter from 8:30 each day, half an hour before visitors. Trucks should use the West Gate and must book online one day in advance.
+四、展位。请不要把箱子和样品放在路中间。展览的时候，每个展位至少要留一个人。用电比较多的，请提前一个星期申请。|4. Booths. Please don't leave boxes or samples in the aisles. During the exhibition, at least one person must stay at each booth. If you need a lot of electricity, please apply a week in advance.
+五、拍照。拍别人的产品以前，请先得到对方的同意。|5. Photos. Please get permission before photographing other exhibitors' products.
+六、安全。馆内禁止吸烟。晚上请把贵重的样品带走，如果丢失，主办方不负责。|6. Safety. No smoking in the halls. Please take valuable samples with you at night. The organizer isn't responsible for losses.
+七、撤展。最后一天15:00以后才能开始收拾。还有观众的时候就撤展，对客人不礼貌，也会影响您明年报名。|7. Taking down. You may not start packing up until 15:00 on the last day. Leaving while there are still visitors is impolite to them and will affect your registration next year.
+有问题请到一号馆服务台。祝您参展顺利！|If you have questions, please come to the service desk in Hall 1. We wish you a successful fair!
+## readcheck
+? 小王买了9月11日下午两点半的火车票回家，有什么问题？|Xiao Wang's train home is at 2:30 p.m. on September 11. What's the problem?
+- 那天火车站人太多|The station will be too crowded that day
++ 三点以后才能撤展|He can't take down the booth until after three
+- 那天没有展览|There's no exhibition that day
+= 最后一天15:00以后才能开始收拾. At 2:30 the fair's still open.
+? 展位上来了六个同事，胸牌怎么办？|Six colleagues are working at one booth. What about badges?
++ 只有四个是免费的，也不能借来借去|Only four are free, and they can't be passed around
+- 六个都免费|All six are free
+- 四个人用，另外两个人借|Four people use them and lend them to the other two
+= 每个展位可以免费领四个……不能借给别人.
+? 按照须知，那位参观者想拍盖子，应该怎么做？|According to the notice, what should the visitor do if she wants to photograph the lid?
+- 晚上没人的时候拍|Take it at night when nobody's there
+- 先付五十元|Pay 50 yuan first
++ 先问展位上的人同意不同意|Ask the people at the booth for permission first
+= 请先得到对方的同意. To her credit, she did ask.
+## natural
+欢迎光临，请随便看看。|您好，您是做零售的，还是做酒店的？|Hello, are you in retail or hotels?|欢迎光临 is for stores. At a fair, an either-or question about the visitor's business starts a real conversation and tells you who you're talking to.
+这是商业秘密，我不能告诉你。|这个不太方便说，不过价格我可以给您介绍一下。|I can't really go into that, but I'm happy to talk you through our prices.|不太方便 closes a subject softly, and the 不过 that follows opens a safer one.
+## speak
+Greet someone who's stopped at your booth. Find out what they do, show one feature and offer a next step.|您好！您平时主要卖什么产品？……那这个杯子您可以试试，一只手就能打开。如果您有兴趣，我加您微信，下周给您寄一个样品，好吗？
+## write
+Write a follow-up message to a real client two days after the fair. Mention what you discussed and give a date.|孙女士，您好！我是新月家居的林安，前天我们在二号馆聊过保温杯。您说饭馆需要大一点儿的，我们正好有一种750毫升的。样品明天寄出，您星期四能收到。用了以后，很想听听您的意见。
+## culture
+Three days on your feet|China hosts some of the world's largest trade fairs. The Canton Fair in Guangzhou runs every spring and fall, and Shanghai has fairs for nearly every trade. Visitors at a booth come in several kinds: buyers, people collecting brochures, students, and competitors, who are there quite openly. Being polite to all of them costs nothing, but costs, factory names and unreleased designs should stay at home. Most contacts are made by scanning a WeChat code, so add a note at once, with the hall and what the person wanted. By the third evening you'll have two hundred new contacts called Wang.

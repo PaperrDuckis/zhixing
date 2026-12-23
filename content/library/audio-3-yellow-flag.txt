@@ -1,0 +1,38 @@
+## goals
+Hold on to a time, a gate and a bus number while a guide keeps talking
+## scene
+A day-trip bus is ten minutes away from an old water town. The guide picks up her microphone.
+## words
+导游|dǎoyóu|n|tour guide|这位导游会说四种语言。|This guide speaks four languages.|当导游, 女导游
+古镇|gǔzhèn|n|old (historic) town|古镇里的路很窄，车进不去。|The lanes in the old town are too narrow for cars.|参观古镇, 江南古镇
+旗子|qízi|n|flag|人太多了，我看不见导游的旗子。|There are too many people. I can't see the guide's flag.|黄旗子
+厕所|cèsuǒ|n|restroom|请问，厕所在几楼？|Excuse me, what floor is the restroom on?|上厕所, 找厕所
+硬|yìng|adj|hard (not soft)|这个面包硬得像石头。|This bread's as hard as a rock.|很硬
+## reading
+title: 是一点十分，不是一点半|Ten past one, not half past|tour guide on a bus
+导游：大家好，我们还有十分钟就到古镇了。我先说几件重要的事，请别睡了。|Hello, everyone. We'll be at the old town in ten minutes. I have a few important things to say first, so please wake up.
+导游：现在是十点。进去以后大家自己玩儿，下午一点十分在车上见。|It's ten now. Once we're inside you're free to look around. We meet back on the bus at 1:10 p.m.
+导游：是一点十分，不是一点半。上次有两位客人听错了，最后是打车回上海的。|That's ten past one, not half past. Last time two guests heard it wrong and ended up taking a cab back to Shanghai.
+导游：我们在北门下车，可是北门不让停车，所以下午在南门上车。南门！|We get off at the north gate, but buses can't park there, so in the afternoon you get on at the south gate. South!
+导游：我们的车是白色的，那里白色的车有二十多辆，请记住最后三个数字：六一八。|Our bus is white, and there'll be more than twenty white buses there, so please remember the last three digits: 618.
+导游：找不到路也没关系，看见河，就一直往南走。|If you get lost, don't worry. When you see the river, just keep walking south.
+导游：想坐船的，请先去坐，十一点以后人就多了。|If you want a boat ride, do that first. It gets crowded after eleven.
+导游：门口卖的那种糖，很好吃，也很硬。我的一颗牙现在还在古镇呢。|That candy they sell at the gate is delicious. It's also very hard. One of my teeth is still in this town.
+导游：下车以后跟着我的黄旗子走。前面那个团也是黄旗子，别跟错了。|When we get off, follow my yellow flag. The group ahead of us has a yellow flag too, so don't follow the wrong one.
+导游：还有问题吗？没有？那我先回答了：厕所在北门左边。|Any questions? No? Then I'll answer it now: the restrooms are to the left of the north gate.
+## readcheck
+? 下午几点、在哪儿上车？|When and where do you get on the bus in the afternoon?
+- 一点半，南门|1:30, south gate
+- 一点十分，北门|1:10, north gate
++ 一点十分，南门|1:10, south gate
+= 一点十分在车上见, and 下午在南门上车. The north gate is only for getting off.
+? 想坐船的人应该怎么做？|What should people who want a boat ride do?
++ 十一点以前去|Go before eleven
+- 十一点以后去|Go after eleven
+- 跟着黄旗子去|Follow the yellow flag
+= 请先去坐，十一点以后人就多了.
+? 导游为什么说到自己的牙？|Why does the guide mention her tooth?
+- 她要去看医生|She needs to see a doctor
++ 告诉大家那种糖很硬|To warn everyone that the candy's hard
+- 告诉大家糖不好吃|To say the candy tastes bad
+= 很好吃，也很硬: it tastes good, but she lost a tooth to it.

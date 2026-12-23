@@ -2,7 +2,7 @@
 scene: Alex and Wang Hao take the trash downstairs, and the volunteer by the bins wants to see what's in the bag.
 志愿者: 小伙子，等一下，你这袋是什么垃圾？|Hold on, young man. What kind of trash is in that bag?
 王浩: 就是……普通的垃圾。|Just… ordinary trash.
-志愿者: 按照规定，垃圾要分四种。打开我看看。|According to the rules, trash gets sorted into four kinds. Open it and let me see.
+志愿者: 按照规定，垃圾要分成四种。打开我看看。|According to the rules, trash gets sorted into four kinds. Open it and let me see.
 林安: 一个奶茶杯，里面还剩一点儿。|A milk tea cup with a little left in it.
 志愿者: 剩的先倒掉，杯子和盖子要分开扔。|Pour out what's left first. The cup and the lid go in separate bins.
 王浩: 一杯奶茶要扔三次？|You have to throw out one milk tea three times?
@@ -10,7 +10,7 @@ scene: Alex and Wang Hao take the trash downstairs, and the volunteer by the bin
 林安: 那这个呢？一棵……以前是绿色的植物。|And this? It's a plant… that used to be green.
 志愿者: 叶子和花盆也得分开。它是怎么死的？|The leaves and the pot have to be separated too. How did it die?
 王浩: 我忘了给它喝水。|I forgot to give it water.
-志愿者: 一棵植物都保护不好，还说保护大自然呢！|You can't even protect one plant, and you talk about protecting nature!
+志愿者: 一棵植物都保护不好，还怎么保护大自然啊！|You can't even protect one plant. How are you going to protect nature?
 林安: 阿姨，作为他的室友，我可以证明，他每天都对它说“加油”。|Ma'am, as his roommate, I can testify that he told it "you can do it!" every day.
 ? 志愿者让他们怎么扔奶茶杯？|How does the volunteer want the milk tea thrown out?
 - 直接放进一个桶里|Straight into one bin
@@ -35,10 +35,10 @@ scene: It's 97 degrees outside, and nobody in the office can agree about the air
 林安: 要不分两个小组？怕冷的坐那边，怕热的坐这边。|How about two groups? If you get cold, sit over there. If you get hot, sit over here.
 周经理: 你们不工作，在讨论什么？|You're not working. What are you discussing?
 林安: 经理，我们在讨论全球气候。|The global climate.
-周经理: 哦？讨论出什么了？|Oh? And what have you concluded?
+周经理: 哦？讨论出什么结果了？|Oh? And what have you concluded?
 刘杰: 二十八度太热，二十度又太浪费。|Twenty-eight is too hot, and twenty is a waste.
 周经理: 那就二十六度，各让一步。怕冷的加件衣服，怕热的多喝水。|Then it's twenty-six, and each side gives a little. If you're cold, put on another layer. If you're hot, drink more water.
-市场部同事: 那您办公室的气温是多少度？|And what's the temperature in your office?
+市场部同事: 那您办公室开多少度？|And what do you set yours to in your office?
 周经理: 我不开空调。随着年龄增长，我养成了喝热茶的习惯。|I don't turn it on. As I've gotten older, I've gotten into the habit of drinking hot tea.
 刘杰: ……三十六度喝热茶！难怪谁都不敢跟她说热。|… Hot tea at thirty-six degrees! No wonder nobody dares tell her it's hot.
 ? 市场部同事为什么把空调开到二十八度？|Why did the marketing colleague set it to 28?

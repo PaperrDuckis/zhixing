@@ -1,0 +1,48 @@
+## goals
+Follow a recipe in order
+Judge which online comments are worth trusting
+## scene
+You want to cook something warm on a cold evening. The recipe is short. The comments under it are longer.
+## words
+土豆|tǔdòu|n|potato|土豆切小一点儿，熟得快。|Cut the potatoes smaller and they'll cook faster.|两个土豆
+酱油|jiàngyóu|n|soy sauce|酱油放多了，菜都黑了。|Too much soy sauce. The whole dish has gone black.|放酱油
+洋葱|yángcōng|n|onion|他每次切洋葱都流眼泪。|He cries every time he cuts an onion.|炒洋葱
+煮|zhǔ|v|to boil; to cook in water|鸡蛋再煮三分钟就好了。|Boil the eggs three more minutes and they're done.|煮面, 煮鸡蛋
+炒|chǎo|v|to stir-fry|这个菜炒两分钟就能吃。|Stir-fry this for two minutes and it's ready.|炒菜, 炒鸡蛋
+蛋炒饭|dànchǎofàn|n|egg fried rice|我只会做蛋炒饭。|Egg fried rice is the only thing I can make.|一份蛋炒饭
+## reading
+title: 土豆牛肉：做法和评论|Beef and potatoes: recipe and comments|recipe page
+材料：牛肉一斤，土豆两个，洋葱一个，酱油两勺，糖半勺。|Ingredients: 500 grams of beef, two potatoes, one onion, two spoonfuls of soy sauce, half a spoonful of sugar.
+一、把牛肉切成大块，放进冷水里，水开以后拿出来洗干净。|1. Cut the beef into big chunks and put them in cold water. Once it boils, take them out and rinse them.
+二、锅里放油，先炒洋葱，闻到香味以后再放牛肉，炒两分钟。|2. Heat some oil in a pot and fry the onion first. When it smells good, add the beef and fry for two minutes.
+三、放酱油、糖和热水，水要比肉高一点儿，用小火煮一个小时。|3. Add the soy sauce, sugar and enough hot water to cover the meat, and simmer for an hour.
+四、放土豆，再煮二十分钟。最后尝一尝，不够咸再放盐。|4. Add the potatoes and cook for another twenty minutes. Taste it at the end, and add salt if it needs it.
+提醒：土豆千万别放得太早，要不然你会找不到它们。|Warning: don't put the potatoes in too early, or you won't be able to find them.
+下面是大家的评论。|Comments:
+老齐，五颗星：我按照您的方法做的，一次就成功了！我妻子说，以后家里的饭都由我来做。现在我有点儿后悔。|Lao Qi, five stars: I followed your recipe and got it right the first time! My wife says I'll be doing all the cooking from now on. I'm starting to regret it.
+小米，四颗星：我没听您的，跟牛肉一起放的土豆，真的找不到了。不过汤很好喝。|Xiaomi, four stars: I didn't listen and put the potatoes in with the beef. I really couldn't find them. The broth was delicious, though.
+飞飞，一颗星：我不吃牛肉，换成了鸡蛋。家里没有土豆，换成了米饭。水也没放。五分钟就做好了，跟照片完全不一样，太失望了！|Feifei, one star: I don't eat beef, so I used eggs instead. We didn't have any potatoes, so I used rice. I left out the water too. It was done in five minutes and looked nothing like the photo. So disappointing!
+作者回复飞飞：您做的这个菜，叫蛋炒饭。|Author's reply to Feifei: The dish you made is called egg fried rice.
+飞飞：难怪味道还不错。那请问，蛋炒饭的做法在哪儿？|Feifei: No wonder it tasted pretty good. So where can I find the recipe for egg fried rice?
+作者：您已经会了。|Author: You already know it.
+## readcheck
+? 土豆应该什么时候放？|When should you add the potatoes?
+- 跟牛肉一起放|Together with the beef
+- 炒洋葱以前|Before frying the onion
++ 牛肉煮了一个小时以后|After the beef has simmered for an hour
+= Step 4 comes after 用小火煮一个小时.
+? “你会找不到它们”是什么意思？|What does "you won't be able to find them" mean?
++ 土豆煮得太久，就没有形状了|Cooked too long, potatoes fall apart
+- 土豆会变得跟牛肉一样黑|The potatoes will turn as dark as the beef
+- 别人会先把土豆吃完|Somebody will eat the potatoes first
+= 小米 put them in early, 真的找不到了, but the broth was good: they'd dissolved.
+? 老齐为什么后悔？|Why is Lao Qi regretting it?
+- 牛肉太贵了|Beef's too expensive
++ 以后他要天天做饭|He'll have to cook every day now
+- 他妻子不爱吃|His wife doesn't like it
+= 以后家里的饭都由我来做.
+? 飞飞给的一颗星有没有参考价值？|Is Feifei's one star any use to you?
+- 有，说明做法太难|Yes, it shows the recipe's too hard
+- 有，说明照片是假的|Yes, it shows the photo's fake
++ 没有，她做的是别的菜|No, she made a different dish
+= Eggs, rice and no water: 您做的这个菜，叫蛋炒饭.

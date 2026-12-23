@@ -1,0 +1,84 @@
+## goals
+Answer an office phone and take a message
+Read back names, times and numbers so that mistakes come out early
+## scene
+刘杰 is out, his cell phone is busy, and his desk phone won't stop ringing. Alex picks it up. Two thousand bowls depend on what he writes down.
+## words
+留言|liúyán|v/n|to leave a message; message|他不在，您要不要留言？|He isn't in. Would you like to leave a message?|给他留言, 电话留言
+转告|zhuǎngào|v|to pass on (a message)|请您转告他，会议改到四点了。|Please tell him the meeting's been moved to four.|转告经理, 请转告
+占线|zhànxiàn|v|(of a phone line) to be busy|我打了五次，一直占线。|I called five times and the line was always busy.|电话占线, 一直占线
+稍等|shāoděng|v|to wait a moment (polite)|请稍等，我找一支笔。|One moment, please. I'll find a pen.|请稍等, 您稍等一下
+仓库|cāngkù|n|warehouse|新杯子还在仓库里。|The new cups are still in the warehouse.|去仓库, 公司的仓库
+送货|sònghuò|v|to deliver goods|他们早上七点就来送货。|They deliver as early as seven in the morning.|送货公司, 送货的司机
+修路|xiūlù|v|to repair the road|前面在修路，大车过不去。|They're repairing the road ahead, and big trucks can't get through.|正在修路
+回电话|huí diànhuà|phr|to call back|您三点以前给她回电话吧。|Call her back before three.|给客户回电话, 忘了回电话
+## story
+林安: 您好，新月家居市场部。|Hello, Xinyue Home, marketing department.
+章经理: 你好，麻烦找一下刘杰。我打他手机，一直占线。|Hello, could I speak to Liu Jie? I've tried his cell phone, but the line's always busy.
+林安: 他在外面，三点以后才回来。请问您是哪位？|He's out and won't be back until after three. May I ask who's calling?
+章经理: 我姓章，是送货公司的。|My name's Zhang, from the delivery company.
+林安: 张经理，您要不要留言？我转告他。|Manager Zhang, would you like to leave a message? I'll pass it on.
+章经理: 好。明天早上七点，我们给你们仓库送两千个碗。请他在四十号门等我们。|Yes, please. At seven tomorrow morning we're delivering two thousand bowls to your warehouse. Please have him wait for us at Gate 40.
+林安: 请稍等，我写一下。……我再说一遍，您听听对不对：明天早上七点，两千个碗，在十四号门等。|One moment, I'm writing it down. …Let me read it back, and tell me if it's right: seven tomorrow morning, two thousand bowls, wait at Gate 14.
+章经理: 不对不对！是四十，不是十四！十四号门前面在修路，大车进不去！|No, no! Forty, not fourteen! They're repairing the road in front of Gate 14, and a big truck can't get in!
+林安: 啊，对不起！四十，四个十，对吧？|Oh, I'm sorry! Forty. Four tens, right?
+章经理: 对，四个十。上次就是走错了门，司机多等了两个小时，还下着雨。|Right, four tens. Last time the driver went to the wrong gate and had to wait two extra hours, in the rain.
+林安: 这次不会了。您的姓是弓长张，对吗？|That won't happen this time. And your name's 张, the one written with 弓 and 长, right?
+章经理: 是立早章。没关系，十个人里有九个写错。|It's 章, with 立 and 早. Don't worry, nine people out of ten get it wrong.
+林安: 改好了。他一回来，我就请他给您回电话。|I've fixed it. I'll have him call you back as soon as he's in.
+章经理: 谢谢你，小伙子。还好你又说了一遍。|Thank you, young man. It's a good thing you read it back.
+## check
+? 林安第一次把什么写错了？|What did Alex write down wrong the first time?
+- 送货的时间|The delivery time
++ 门的号码|The gate number
+- 碗有多少个|The number of bowls
+= 是四十，不是十四! The two sound alike on the phone, so saying 四个十 settles it.
+? 大车为什么不能走十四号门？|Why can't a big truck use Gate 14?
+- 门太小|The gate's too small
+- 那儿没有人|There's nobody there
++ 门前面在修路|The road in front is being repaired
+= 十四号门前面在修路，大车进不去.
+? 章经理为什么谢谢林安？|Why does Manager Zhang thank Alex?
++ 他把留言又说了一遍，发现了错误|He read the message back, and that brought out the mistake
+- 他自己去仓库等车|He's going to wait for the truck himself
+- 他知道她的姓怎么写|He knew how to write her surname
+= 还好你又说了一遍.
+## reading
+title: 给刘杰的电话留言|A phone message for Liu Jie|phone message
+刘杰：|Liu Jie,
+下午一点四十，送货公司的章经理来电话找你。是立早章，不是弓长张。|At 1:40 this afternoon Manager Zhang from the delivery company called for you. That's 章 with 立 and 早, not 张 with 弓 and 长.
+她打你的手机，一直占线，所以打到办公室来了。|Your cell phone was busy the whole time, so she called the office.
+她说了下面几件事：|This is what she said:
+一、明天（星期三）早上七点，他们给仓库送两千个碗。|1. Tomorrow (Wednesday) at seven in the morning they're delivering two thousand bowls to the warehouse.
+二、请在四十号门等他们。我又问了一遍，是四十，四个十。十四号门前面在修路。|2. Please wait for them at Gate 40. I checked again: it's forty, four tens. The road in front of Gate 14 is being repaired.
+三、碗很重，最好找三个人一起搬。司机只管开车，不管搬东西。|3. The bowls are heavy, so it's best to have three people move them. The driver only drives. He doesn't unload.
+请你今天五点半以前给章经理回电话，告诉她明天谁在门口等车，还有那个人的手机号。|Please call Manager Zhang back before 5:30 today and tell her who'll be waiting at the gate tomorrow, and that person's cell phone number.
+五点半以后她就下班了。她说你有她的号码。|She leaves work after 5:30. She says you have her number.
+还有一件事我没有回答：她问，下个月能不能改成下午送货。这个我不知道，你跟她说吧。|There's one thing I didn't answer. She asked if deliveries could be moved to the afternoon next month. I don't know about that, so please talk to her yourself.
+四十号门的照片，我发到你的微信了。|I've sent a photo of Gate 40 to your WeChat.
+林安|Alex
+## readcheck
+? 刘杰最晚应该什么时候回电话？|What's the latest Liu Jie should call back?
++ 今天下午五点半以前|Before 5:30 this afternoon
+- 今天下午一点四十|1:40 this afternoon
+- 明天早上七点|Seven tomorrow morning
+= 请你今天五点半以前给章经理回电话. After that she's gone for the day.
+? 为什么要找三个人？|Why are three people needed?
+- 四十号门很远|Gate 40 is far away
++ 碗很重，司机也不帮忙搬|The bowls are heavy, and the driver won't help move them
+- 有三辆车要来|Three trucks are coming
+= 碗很重，最好找三个人一起搬。司机只管开车，不管搬东西.
+? 林安没有回答章经理的哪个问题？|Which of Manager Zhang's questions did Alex leave unanswered?
+- 仓库在哪儿|Where the warehouse is
+- 她的姓怎么写|How to write her surname
++ 能不能改成下午送货|Whether deliveries can move to the afternoon
+= 这个我不知道，你跟她说吧. Saying what you didn't answer is part of a good message.
+## natural
+请问您是谁？|请问您是哪位？|May I ask who's calling?|On the phone, 您是谁 sounds suspicious. 哪位 is the normal polite word.
+他现在不在办公室里。|他这会儿不在，您有什么事，我帮您转告。|He's not in right now. If you tell me what it's about, I'll let him know.|Stopping at 他不在 leaves the caller stuck. Add what you can do.
+## speak
+You call a client's office and she's out. Leave a message: who you are, what it's about and when you can be reached.|您好，我是新月家居的林安。麻烦您转告孙女士，新碗的照片我已经发到她的邮箱了。她下午五点以前可以给我回电话，谢谢您！
+## write
+A caller named 章 wants 周经理 to call back before noon tomorrow about the price of the bowls. Write the message.|周经理：上午十点，商场的章女士（立早章）来电话，想问问碗的价格。请您明天中午以前给她回电话。她的号码我写在下面了。林安
+## culture
+弓长张, 立早章|Many Chinese surnames sound alike, so people spell them out by taking the character apart: 弓长张 (the common Zhang), 立早章 (the rare one), 木子李, 耳东陈, 双口吕. Asking 哪个章？ is normal and never rude. With numbers, two habits help. The digit 1 is usually read yāo in phone and room numbers, because yī is easy to confuse with qī. And in many southern accents sh and s sound close together, so 四十 and 十四 are easy to mix up on a bad line. Reading a number back in another form, 四个十 or 一个四，一个零, catches the mistake.

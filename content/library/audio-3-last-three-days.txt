@@ -1,0 +1,43 @@
+## goals
+Understand a shop's recorded sales loop, and what it leaves out
+## scene
+A shoe shop on a side street. A loudspeaker by the door plays the same recording all day long.
+## words
+老板|lǎobǎn|n|shop owner; boss|老板，这个怎么卖？|Excuse me, how much is this?|鞋店老板
+原价|yuánjià|n|original price|原价三百，现在一百五。|It was three hundred. Now it's a hundred and fifty.|原价多少
+错过|cuòguò|v|to miss (a chance)|这么好的机会，别错过。|It's such a good chance. Don't miss it.|错过机会, 错过末班车
+吃亏|chīkuī|v|to lose out; to get a bad deal|多问几家店，就不会吃亏。|Ask in a few shops and you won't get a bad deal.|怕吃亏, 吃了亏
+上当|shàngdàng|v|to be fooled; to be ripped off|网上买东西，小心上当。|Be careful not to get ripped off when you shop online.|容易上当, 上了当
+## reading
+title: 最后三天！|Last three days!|shop loudspeaker
+广播：最后三天，最后三天！本店要关门了，全部便宜卖！|Last three days, last three days! We're closing down! Everything must go!
+广播：皮鞋、运动鞋，原价两百，现在都只要五十！|Leather shoes, sneakers, were two hundred, now only fifty!
+广播：五十块钱，买不了吃亏，买不了上当！走过路过，不要错过！|Fifty yuan! You can't lose, you can't go wrong! If you're passing by, don't pass it up!
+女生：老板，真的只有三天了吗？|Excuse me, is it really only three more days?
+老板：真的，星期日就关门。|Really. We close on Sunday.
+女生：可是我去年来的时候，你也说最后三天。|But when I came last year, you said last three days then too.
+老板：那是去年的最后三天。|That was last year's last three days.
+女生：好吧。这双白的有三十八号吗？|OK. Do you have these white ones in a 38?
+老板：有！最后一双，就是在等你呢。|I do! The last pair. It's been waiting just for you.
+女生：五十，对吧？|Fifty, right?
+老板：这双是新来的，一百二。五十的在那边。|Those just came in. They're a hundred and twenty. The fifty-yuan ones are over there.
+女生：那边的都是四十五号！我爸爸都穿不了。|Those are all size 45! They'd be too big even for my dad.
+老板：你可以多穿两双袜子。|You could wear a couple of extra pairs of socks.
+女生：我再想想吧。我下个月还来。|Let me think about it. I'll be back next month.
+老板：行，下个月我还在。……不是，我是说，你快点儿来！|Sure, I'll be here next month. ...I mean, hurry up and come!
+## readcheck
+? 哪种鞋真的只要五十块？|Which shoes really cost only fifty yuan?
++ 特别大的鞋|The very large ones
+- 所有的运动鞋|All the sneakers
+- 白色的新鞋|The new white ones
+= 五十的在那边, and 那边的都是四十五号.
+? 这家店星期日会关门吗？|Will the shop really close down on Sunday?
+- 会，老板要搬家|Yes, the owner's moving
+- 会，鞋快卖完了|Yes, the shoes are nearly sold out
++ 大概不会|Probably not
+= It said the same thing last year, and he slips: 下个月我还在.
+? 女生最后买鞋了吗？|Did the girl buy any shoes in the end?
+- 买了一双白的|Yes, a white pair
++ 没买|No
+- 给爸爸买了一双|Yes, a pair for her dad
+= 我再想想吧 is a polite way out of a shop.

@@ -1,0 +1,43 @@
+## goals
+Catch who an announcement is for
+Follow a problem through three announcements
+## scene
+You're waiting for your bag at the airport. The same calm voice comes on three times in fifteen minutes.
+## words
+箱子|xiāngzi|n|suitcase; box|你的箱子怎么这么重？|Why's your suitcase so heavy?|黑色的箱子
+转盘|zhuànpán|n|baggage carousel|我们的行李在六号转盘。|Our luggage is on carousel 6.|行李转盘
+带子|dàizi|n|strap; ribbon|箱子上有一条红带子。|There's a red strap on the suitcase.|一条带子
+演出服|yǎnchūfú|n|stage costume|孩子们已经换好演出服了。|The children have already changed into their costumes.|穿演出服
+## reading
+title: 谁拿错了黑箱子？|Who took the wrong black suitcase?|airport announcement
+广播: 各位旅客，从广州来的航班，请到六号转盘取行李。不是三号，是六号。|Attention, please. Passengers from Guangzhou, please collect your luggage at carousel 6. Not 3, carousel 6.
+广播: 现在找一位旅客。刚才在六号转盘拿走黑色箱子的先生，请您看一下，箱子上写的是不是您的名字。|We're looking for a passenger. Would the gentleman who just took a black suitcase from carousel 6 please check whether it has your name on it?
+广播: 如果不是，请您马上回来。您自己的箱子还在这儿。它也是黑色的，上面有一条红色的带子。|If it doesn't, please come back right away. Your own suitcase is still here. It's black too, and it has a red strap on it.
+广播: 各位旅客，再找一次。拿错黑箱子的先生，您还没有离开机场吧？|Attention, please. Once again: to the gentleman with the wrong black suitcase, you haven't left the airport yet, have you?
+广播: 那个箱子的主人是一位小学音乐老师。箱子里没有钱，也没有电脑，只有二十件孩子们的演出服。|The suitcase belongs to an elementary school music teacher. There's no money in it and no computer, just twenty children's costumes.
+广播: 演出今天晚上七点开始，现在是四点一刻。|The show starts at seven tonight. It's now a quarter past four.
+广播: 如果您已经坐上了出租车，请打箱子上的电话。车费由机场付。|If you're already in a taxi, please call the number on the suitcase. The airport will pay the fare.
+广播: 各位旅客，好消息。那位先生已经回来了，演出服来得及送到学校。|Good news, everyone. The gentleman has come back, and the costumes will get to the school in time.
+广播: 他让我替他说一声对不起。他说，红带子是他妻子昨天刚加上的，就是怕他拿错，可是他忘了。|He's asked me to apologize for him. He says his wife put the red strap on only yesterday, so that he wouldn't take the wrong one, but he forgot about it.
+广播: 还在等行李的旅客，拿箱子以前，请您再看一眼。|If you're still waiting for your luggage, please take a second look before you pick it up.
+## readcheck
+? 从广州来的旅客应该去哪儿拿行李？|Where should passengers from Guangzhou pick up their luggage?
+- 三号转盘|Carousel 3
+- 服务台|The service desk
++ 六号转盘|Carousel 6
+= 不是三号，是六号.
+? 为什么这件事很急？|Why is it so urgent?
++ 晚上的演出要用里面的衣服|The clothes inside are needed for tonight's show
+- 箱子里有很多钱|There's a lot of money in the suitcase
+- 老师的飞机快起飞了|The teacher's plane is about to leave
+= 二十件孩子们的演出服, and 演出今天晚上七点开始.
+? 他要是已经坐上出租车，应该怎么办？|What should he do if he's already in a taxi?
+- 自己把箱子送到学校|Take the suitcase to the school himself
++ 打箱子上的电话|Call the number on the suitcase
+- 第二天再送回来|Bring it back the next day
+= 请打箱子上的电话。车费由机场付.
+? 他的妻子为什么加了红带子？|Why did his wife put on the red strap?
+- 因为红色好看|Because red looks nice
+- 因为箱子坏了|Because the suitcase was broken
++ 为了让他认出自己的箱子|So he'd recognize his own suitcase
+= 就是怕他拿错，可是他忘了.

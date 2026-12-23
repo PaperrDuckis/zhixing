@@ -1,0 +1,35 @@
+## goals
+Read a postcard and work out where the writer is now
+## scene
+Alex finds a postcard with a picture of the Great Wall in the dorm mailbox. He knows that handwriting.
+## words
+长城|Chángchéng|n|the Great Wall|明天我们去看长城！|We're going to see the Great Wall tomorrow!|看长城, 去长城
+下雪|xiàxuě|v|to snow|外边下雪了，多穿点儿！|It's snowing outside. Dress warmly!|下大雪, 下雪天
+前边|qiánbian|n|in front; ahead|你前边那个人是谁？|Who's that in front of you?|在前边, 学校前边
+第三天|dì sān tiān|phr|the third day|第三天，我们去看了大学。|On the third day we went to see the university.|第一天, 第二天
+## reading
+title: 我在北京！|I'm in Beijing!|postcard
+林安，你好！|Hi, Alex!
+今天是我在北京的第三天。这儿下雪了，非常漂亮，也非常冷！|It's my third day in Beijing. It's snowing here. It's beautiful, and freezing!
+昨天我去看长城。前边是人，后边也是人。|Yesterday I went to see the Great Wall. There were people in front of me and people behind me.
+我看见了很多漂亮的衣服，没看见长城。|I saw lots of pretty jackets. I didn't see the wall.
+店里的人说，这些字七天后能到上海。|The man in the store says these words will reach Shanghai in seven days.
+可是我五天后回上海！|But I'll be back in Shanghai in five!
+你看见这些字了？那我也在上海了！来找我吧，我有北京的好茶！|You're seeing these words? Then I'm in Shanghai too! Come and find me. I have good tea from Beijing!
+苏菲|Sophie
+## readcheck
+? 林安读这些字的时候，苏菲在哪儿？|Where is Sophie when Alex reads this?
+- 在北京|In Beijing
++ 在上海|In Shanghai
+- 在飞机上|On a plane
+= The card takes 七天, but she's back in 五天. 那我也在上海了！
+? 苏菲为什么没看见长城？|Why didn't Sophie see the Great Wall?
++ 人太多了|There were too many people
+- 下大雪了|It was snowing hard
+- 她没去|She didn't go
+= 前边是人，后边也是人. All she saw was clothes.
+? 苏菲请林安做什么？|What does Sophie invite Alex to do?
+- 去北京玩|Visit Beijing
+- 给她写字|Write to her
++ 去她那儿喝茶|Come over for tea
+= 来找我吧，我有北京的好茶！

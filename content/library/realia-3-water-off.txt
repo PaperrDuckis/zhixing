@@ -1,0 +1,39 @@
+## goals
+Find what a building notice means for your own apartment
+## scene
+You live in Building 6. You come home on Wednesday night to find this on the front door.
+## words
+停水|tíngshuǐ|v|to cut off the water supply|停水了，没办法洗澡。|The water's off. There's no way to shower.|停水通知, 停水一天
+水管|shuǐguǎn|n|water pipe|厨房的水管坏了，地上都是水。|The kitchen pipe's broken and there's water all over the floor.|换水管, 修水管
+水龙头|shuǐlóngtóu|n|faucet|水龙头没关好，一直有声音。|The faucet isn't closed properly. It keeps making a noise.|打开水龙头, 关水龙头
+桶|tǒng|n|bucket|用桶接点儿水放在这儿。|Fill a bucket with water and leave it here.|水桶, 一个桶
+物业|wùyè|n|building management|灯坏了，给物业打个电话。|The light's broken. Call building management.|物业办公室, 找物业
+## reading
+title: 停水通知|Water shutoff notice|notice
+各位邻居：|Dear neighbors,
+小区要换地下的旧水管，明天，也就是星期四，要停水。|The old underground pipes in our complex are being replaced, so the water will be off tomorrow, Thursday.
+一号楼到四号楼：上午九点到下午两点。|Buildings 1 to 4: 9 a.m. to 2 p.m.
+五号楼到八号楼：下午一点到晚上八点。|Buildings 5 to 8: 1 p.m. to 8 p.m.
+请大家提前接好水，做饭、喝水和卫生间都要用。|Please fill containers ahead of time. You'll need water for cooking, drinking and the bathroom.
+水不够用也别着急，小区门口有一辆送水车，中午十二点到晚上八点都在。请自己带桶。|If you run short, don't worry. There'll be a water truck at the main gate from noon to 8 p.m. Please bring your own bucket.
+家里有老人，或者腿脚不方便的，请给物业打电话，我们送上去。|If there are elderly people at home, or anyone who has trouble walking, call the management office and we'll bring water up.
+出门以前，一定要检查水龙头关好没有。|Before you go out, be sure to check that your faucets are closed.
+去年停水，有一家打开水龙头，看见没水，就去上班了。晚上水来了，他们楼下的客厅变成了游泳池。|During last year's shutoff, one family turned on the faucet, saw there was no water and went to work. That evening the water came back, and the living room below them turned into a swimming pool.
+水刚来的时候可能是黄的，请先放三五分钟，变干净了再用。|When the water comes back it may be yellow. Let it run for a few minutes and use it once it's clear.
+给大家带来麻烦了，谢谢！物业办公室|We're sorry for the trouble. Thank you! The management office
+## readcheck
+? 你住在六号楼。星期四什么时候家里没有水？|You live in Building 6. When will you have no water on Thursday?
+- 上午九点到下午两点|9 a.m. to 2 p.m.
+- 中午十二点到晚上八点|Noon to 8 p.m.
++ 下午一点到晚上八点|1 p.m. to 8 p.m.
+= 六号楼 is in 五号楼到八号楼. Noon to eight is when the water truck is there.
+? 去年那家人做错了什么？|What did that family do wrong last year?
++ 没关水龙头就出门了|They went out without closing the faucet
+- 忘了提前接水|They forgot to store water
+- 用了黄色的水|They used the yellow water
+= They turned it on, 看见没水，就去上班了, and the water came back that evening.
+? 水来了以后，应该先做什么？|What should you do first when the water comes back?
+- 给物业打电话|Call the management office
++ 让水流几分钟|Let it run for a few minutes
+- 去小区门口还桶|Return the bucket at the main gate
+= 请先放三五分钟，变干净了再用.

@@ -1,0 +1,35 @@
+## goals
+Pick out a description and a place from a mall announcement
+## scene
+You're shopping on the third floor of a mall when the music stops. A woman next to you suddenly puts down the dress she's holding.
+## words
+服务台|fúwùtái|n|service desk|你去服务台问问吧。|Go and ask at the service desk.|一楼服务台
+丢|diū|v|to lose; to get lost|我的手机丢了！|I've lost my phone!|走丢了, 丢了东西
+各位|gèwèi|pron|everyone (polite, when addressing a group)|各位朋友，大家好！|Hello, everyone!|各位客人, 各位旅客
+哭|kū|v|to cry|别哭了，妈妈马上就来。|Don't cry. Mommy will be right here.|他哭了
+## reading
+title: 妈妈走丢了|Mom got lost|mall announcement
+广播：各位客人，请注意！一楼服务台有一位小朋友，在等他妈妈。|Attention, customers. There's a little boy at the first-floor service desk, waiting for his mother.
+广播：他今年五岁，姓马，穿着绿色的衣服，手里拿着一个小飞机。|He's five years old and his last name is Ma. He's wearing green and holding a toy airplane.
+广播：他说，他没走丢，是妈妈走丢了。|He says he isn't lost. It's his mom who's lost.
+广播：他还说，他妈妈很漂亮，一看衣服就忘了时间。|He also says that his mom is very pretty, and that she forgets the time when she's looking at clothes.
+广播：请他妈妈快来一楼服务台，在大门右边，水果店前面。|Would his mother please come quickly to the first-floor service desk. It's to the right of the main entrance, in front of the fruit store.
+妈妈：来了，我来了！宝宝，你哭了没有？|I'm here, I'm here! Did you cry, sweetie?
+小朋友：没哭。妈妈，你别怕，我找到你了。|No. Don't be scared, Mommy. I found you.
+服务员：他真的没哭，他吃了我三个苹果。|He really didn't cry. He ate three of my apples.
+## readcheck
+? 妈妈要去哪儿？|Where does the mother need to go?
++ 一楼，大门右边|First floor, right of the main entrance
+- 一楼，大门左边|First floor, left of the main entrance
+- 三楼的衣服店|The clothing store on the third floor
+= 一楼服务台，在大门右边，水果店前面.
+? 小朋友手里有什么？|What is the boy holding?
+- 一个苹果|An apple
+- 妈妈的包|His mom's bag
++ 一个小飞机|A toy airplane
+= 穿着绿色的衣服，手里拿着一个小飞机. The apples he has already eaten.
+? 小朋友觉得是谁走丢了？|Who does the boy think was lost?
+- 他自己|He was
++ 妈妈|His mom
+- 服务员|The clerk
+= 他没走丢，是妈妈走丢了, and at the end he tells her 我找到你了.

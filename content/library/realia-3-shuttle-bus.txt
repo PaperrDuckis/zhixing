@@ -6,7 +6,7 @@ Your university has two campuses, forty minutes apart. The shuttle timetable is 
 校区|xiàoqū|n|campus (one of several)|我们学校有三个校区。|Our university has three campuses.|南校区, 新校区
 校车|xiàochē|n|school bus; campus shuttle|校车每天早上七点到小区门口。|The school bus gets to the gate of our complex at seven every morning.|坐校车
 座位|zuòwèi|n|seat|后面还有座位，进来吧。|There are still seats at the back. Come on in.|有座位, 没有座位
-刷卡|shuākǎ|v|to tap or swipe a card|进图书馆要先刷卡。|You have to tap your card to get into the library.|刷校园卡
+刷|shuā|v|to tap or swipe (a card)|进图书馆要刷校园卡。|You have to tap your campus card to get into the library.|刷卡, 刷手机
 免费|miǎnfèi|adj|free of charge|六岁以下的孩子免费。|Children under six are free.|学生免费
 ## reading
 title: 校车时间表|Campus shuttle timetable|timetable

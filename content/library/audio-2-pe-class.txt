@@ -1,0 +1,37 @@
+## goals
+Catch a change of place in a class announcement
+## scene
+End of PE class. The coach shouts across the field about tomorrow while everyone is packing up.
+## words
+教练|jiàoliàn|n|coach|教练让我们再跑两圈。|The coach is making us run two more laps.|游泳教练, 足球教练
+体育馆|tǐyùguǎn|n|gym; sports center|体育馆里有人在打篮球。|Some people are playing basketball in the gym.|二号体育馆
+脚|jiǎo|n|foot|我的脚太大，买不到鞋。|My feet are too big. I can't find shoes that fit.|脚疼
+带|dài|v|to bring; to take along|外面下雨了，你带雨衣了吗？|It's raining. Did you bring a raincoat?|带水, 带手机
+## reading
+title: 明天不在外面跑步|No running outside tomorrow|class announcement
+教练：大家听我说！明天有雨，我们不在外面跑步了，去打篮球。|Listen up, everyone! It's going to rain tomorrow, so no running outside. We're playing basketball.
+教练：在二号体育馆。听见了吗？二号！一号明天有考试，别进去。|In Gym 2. Did you hear me? Two! There's an exam in Gym 1 tomorrow, so don't go in there.
+女生：时间呢？还是两点吗？|What about the time? Still two o'clock?
+教练：还是两点。水自己带。|Still two. Bring your own water.
+男生：教练，我脚疼，明天能不能不来？|Coach, my foot hurts. Can I skip tomorrow?
+教练：脚疼？那你别打球，你坐在旁边，帮我看包。|Your foot hurts? Then don't play. You can sit on the side and watch everyone's bags for me.
+男生：看两个小时吗？|For two hours?
+教练：对。手机也不能看。|That's right. And no phone.
+男生：……教练，我的脚好像不疼了。|…Coach, I don't think my foot hurts anymore.
+教练：真快！那明天见！|That was quick! See you tomorrow, then!
+## readcheck
+? 明天的体育课在哪儿上？|Where is PE class tomorrow?
+- 外面|Outside
+- 一号体育馆|Gym 1
++ 二号体育馆|Gym 2
+= 在二号体育馆. There's an exam in Gym 1.
+? 时间改了吗？|Has the time changed?
++ 没有，还是两点|No, it's still two
+- 改了，是一点|Yes, it's at one
+- 改了，是四点|Yes, it's at four
+= 女生 asks and he says 还是两点. Only the place and the sport are different.
+? 男生的脚为什么“不疼了”？|Why does the boy's foot suddenly stop hurting?
+- 他吃了药|He took some medicine
++ 他不想坐着看包|He doesn't want to sit and watch bags
+- 他休息了两个小时|He rested for two hours
+= Two hours with no phone sounds worse than basketball.

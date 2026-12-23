@@ -70,7 +70,7 @@ Read: every line of the 48 lesson files (96 dialogues), all 14 missions (290 exe
 | m-last-week | 我没赶上过火车 → 我误过火车 | The original can mean "I've never once caught a train" |
 | m-last-week | Power bank rule | Now also tells the learner to check the airline's size limit |
 
-Accepted answers were added to 14 `type` exercises (forms with 您好, 不好意思, 马上, 能不能 and so on). Every answer is stored as option 0; the app shuffles the options, so this is fine.
+Accepted answers were added to 17 `type` exercises (forms with 您好, 不好意思, 马上, 能不能 and so on). Every answer is stored as option 0; the app shuffles the options, so this is fine.
 
 ## Pinyin
 Narrow fixes are in `content/readings/rev-les.txt`: 还给 huán, 的话 de huà, 再说 zài shuō, V得到 de dào, 十分 shí fēn, 倒水 dào, 一头 yī tóu, 只要 zhǐ yào, and capitals for 王, 张, 方, 小雨 and 虹桥.

@@ -1,0 +1,35 @@
+## goals
+Read a review and work out what the writer really thinks
+## scene
+You're looking up a noodle place near campus. One review gives it a single star out of five, so you read on.
+## words
+一星|yī xīng|phr|one star|这家店一星？我不去了。|One star? I'm not going.|一星店, 五星
+非常|fēicháng|adv|very; extremely|昨天的电影非常好看。|Yesterday's movie was really good.|非常好, 非常忙
+椅子|yǐzi|n|chair|这个椅子有人坐吗？|Is anyone sitting here?|坐椅子, 小椅子
+人太多|rén tài duō|phr|too many people; too crowded|星期天人太多，我们星期一去吧。|It's too crowded on Sundays. Let's go on Monday.|人太多了
+## reading
+title: 大家不要来！|Don't come here, anyone!|online review
+一星！|One star!
+我在这家店吃了三年面条儿。|I've been eating noodles at this place for three years.
+面条儿非常好吃，也很便宜，老板是个好人。|The noodles are delicious and cheap, and the owner's a good person.
+可是上个星期，有人在手机上说这家店好。|But last week somebody online said this place was good.
+现在人太多了！店里有八个椅子，外边有四十个人！|Now it's packed! There are eight chairs inside and forty people outside!
+昨天我十二点到，两点吃到了面条儿。|Yesterday I got there at twelve and got my noodles at two.
+请大家去学校前边的饭店，那儿椅子多。|Please go to the restaurant in front of the school, everyone. It has plenty of chairs.
+我明天中午还来。|I'll be back tomorrow at noon.
+## readcheck
+? 他觉得这家店的面条儿怎么样？|What does he think of the noodles here?
++ 好吃，也不贵|Tasty, and not expensive
+- 好吃，可是太贵|Tasty, but too expensive
+- 不好吃，也不便宜|Not tasty, and not cheap
+= 面条儿非常好吃，也很便宜.
+? 他为什么写一星？|Why did he give it one star?
+- 老板不好|The owner isn't nice
+- 店里没有椅子|There are no chairs
++ 他不想大家都来|He doesn't want everyone coming
+= 请大家去学校前边的饭店. He wants his seat back, and he's going again tomorrow.
+? 昨天他几点吃饭？|What time did he eat yesterday?
+- 十二点|Twelve
++ 两点|Two
+- 四点|Four
+= 我十二点到，两点吃到了面条儿.

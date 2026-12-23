@@ -1,0 +1,35 @@
+## goals
+Read a teacher's email and hear the raised eyebrow
+## scene
+The whole class wrote a short piece called "My Family." The next evening, everybody gets the same email from 李老师.
+## words
+只|zhī|mw|(for cats, dogs, birds)|我家有两只狗。|We have two dogs.|一只猫, 几只狗
+写|xiě|v|to write|这个字怎么写？|How do you write this character?|写字, 写汉字
+真|zhēn|adv|really|今天真冷！|It's really cold today!|真好, 真漂亮
+一下|yīxià|phr|a little; for a moment (softens a verb)|请来一下我的房间。|Could you come to my room for a moment?|看一下, 说一下
+## reading
+title: 八只“饺子”|Eight Dumplings|email
+同学们好！|Hello, everyone!
+我看了大家写的《我的家》。大家的汉字都很好看。|I've read your "My Family" pieces. Everyone's characters look very nice.
+有八个同学写：“我家有一只狗，它叫饺子。”|Eight of you wrote: "We have a dog. Its name is Dumpling."
+八个家，八只狗，都叫饺子？|Eight families, eight dogs, all called Dumpling?
+我想，这是电脑写的吧？|I suspect a computer wrote this.
+明天上课，请这八个同学说一下自己的家。不能看手机！|In class tomorrow, I'd like these eight people to tell us about their own families. No looking at your phones!
+你家真有狗，它真叫饺子？太好了，我想认识它！|You really have a dog, and it's really called Dumpling? Wonderful. I'd love to meet it!
+李老师|Professor Li
+## readcheck
+? 李老师觉得那八个同学怎么了？|What does Professor Li think those eight students did?
+- 他们的汉字不好看|They wrote ugly characters
++ 他们没有自己写|They didn't write it themselves
+- 他们都买了狗|They all bought dogs
+= 我想，这是电脑写的吧？
+? 那八个同学明天要做什么？|What do those eight have to do tomorrow?
+- 再写一个《我的家》|Write "My Family" again
+- 给老师看狗|Show the teacher their dogs
++ 在课上说自己的家|Talk about their families in class
+= 请这八个同学说一下自己的家. No phones allowed.
+? 李老师真觉得有八只“饺子”吗？|Does Professor Li really believe in eight Dumplings?
++ 不觉得|No
+- 觉得，他认识它们|Yes, he knows them
+- 觉得，他家也有一只|Yes, he has one too
+= 八个家，八只狗，都叫饺子？ is a question he already knows the answer to.

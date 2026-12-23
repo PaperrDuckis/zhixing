@@ -1,0 +1,35 @@
+## goals
+Tell a joke from a real offer in a social media post
+## scene
+陈雨欣 has posted a photo on her Moments: her cat, lying across her keyboard next to an empty plate. The comments come fast.
+## words
+朋友圈|péngyouquān|n|WeChat Moments (friends' feed)|你看我的朋友圈了吗？|Did you see my Moments?|发朋友圈, 看朋友圈
+卖|mài|v|to sell|这家店也卖茶。|This store sells tea too.|卖东西, 卖水果
+不卖了|bù mài le|phr|not selling anymore|老板说今天不卖了。|The owner says they're done selling for today.|今天不卖了
+包子|bāozi|n|steamed bun|早上的包子是热的。|The buns are hot in the morning.|买包子, 两个包子
+## reading
+title: 卖猫！|Cat for sale!|social post
+陈雨欣：卖猫！六岁，很漂亮，非常会睡觉。|Yuxin: Cat for sale! Six years old, very pretty, extremely good at sleeping.
+陈雨欣：今天早上，它坐在我的电脑上，吃了我的早饭。|Yuxin: This morning it sat on my computer and ate my breakfast.
+苏菲：多少钱？|Sophie: How much?
+陈雨欣：不要钱！你现在能来吗？|Yuxin: It's free! Can you come right now?
+爸爸：不卖！猫是我的！|Dad: Not for sale! That's my cat!
+陈雨欣：爸，那我的早饭呢？|Yuxin: Then what about my breakfast, Dad?
+爸爸：桌子上有包子，猫还没看见。|Dad: There are steamed buns on the table. The cat hasn't seen them yet.
+陈雨欣：不卖了。包子真好吃！|Yuxin: No longer for sale. These buns are so good!
+## readcheck
+? 陈雨欣为什么说“卖猫”？|Why does Yuxin say she's selling the cat?
+- 她没有钱了|She has no money left
+- 猫生病了|The cat's sick
++ 猫吃了她的早饭|The cat ate her breakfast
+= 它坐在我的电脑上，吃了我的早饭.
+? 爸爸觉得怎么样？|How does her dad feel about it?
++ 他不想卖猫|He doesn't want to sell the cat
+- 他想要很多钱|He wants a lot of money for it
+- 他也不喜欢猫|He doesn't like the cat either
+= 不卖！猫是我的！
+? 现在猫在谁家？|Whose home is the cat in now?
+- 苏菲家|Sophie's
++ 陈雨欣家|Yuxin's
+- 同学家|A classmate's
+= She got her breakfast and wrote 不卖了, so the cat stays.

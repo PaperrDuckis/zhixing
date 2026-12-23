@@ -1,0 +1,87 @@
+## goals
+Read the main clauses of a simple purchase contract
+Ask for changes to wording without starting a fight
+## scene
+Twenty-four display shelves for three new stores, 120,000 yuan. The seller wants the contract signed today, because wood goes up tomorrow. Alex, reading slowly, finds what he takes for a typo.
+## words
+甲方|jiǎfāng|n|Party A (usually the buyer or client)|合同里的甲方是我们，乙方是工厂。|In the contract we're Party A and the factory is Party B.|甲方签字
+乙方|yǐfāng|n|Party B (usually the seller or supplier)|乙方应该在八月二十号以前交货。|Party B must deliver by August 20.|乙方负责
+定金|dìngjīn|n|deposit that binds both sides|付了定金又不买，定金一般拿不回来。|If you pay a binding deposit and then don't buy, you generally don't get it back.|付定金, 双倍返还定金
+订金|dìngjīn|n|advance payment (sounds the same as 定金, but weaker in law)|老板说这是订金，不买可以退。|The owner said it was just an advance payment, refundable if we didn't buy.|付订金, 退订金
+违约|wéiyuē|v|to break a contract|哪一方违约，哪一方就要赔钱。|Whichever side breaks the contract has to pay.|违约责任, 算不算违约
+验收|yànshōu|v|to inspect and accept (goods)|货到了以后，三天内要验收。|The goods must be inspected and accepted within three days of arrival.|验收合格, 参加验收
+盖章|gàizhāng|v|to stamp with a company seal|只签字还不够，还要盖章。|A signature isn't enough. It needs the company seal too.|签字盖章, 盖公司的章
+生效|shēngxiào|v|to take effect|合同从签字那天开始生效。|The contract takes effect from the day it's signed.|正式生效, 还没生效
+条款|tiáokuǎn|n|clause|付款条款我看了三遍。|I've read the payment clause three times.|合同条款, 修改条款
+协商|xiéshāng|v|to settle by discussion; to consult|有问题，双方先协商。|If there's a problem, the two sides discuss it first.|友好协商, 协商解决
+## story
+林安: 刘杰，合同里有一个错字。“订金”，应该是“定金”吧？|Liu Jie, there's a typo in the contract. 订金 should be 定金, shouldn't it?
+刘杰: 我看看……这可能不是错字。|Let me see… That may not be a typo.
+林安: 不是一个意思吗？读音完全一样！|Don't they mean the same thing? They sound exactly alike!
+刘杰: 差远了。付了“定金”，对方要是不交货，一般得还你双倍。“订金”呢，多半只是先付一部分，不交货，退给你就行了。|Far from it. With 定金, if the other side doesn't deliver, they generally have to pay you back double. 订金 is mostly just part of the price paid early. If they don't deliver, they return it and that's that.
+林安: 所以我们付两万四，他们要是不做了，也只还两万四。可是三家新店九月一号就开门了！|So if we pay 24,000 and they decide not to do it, 24,000 is all we get back. But three new stores open on September 1!
+刘杰: 没有柜子，杯子放地上卖吗？你快给他们打电话。|And with no shelves, do we sell cups off the floor? Call them, quick.
+钱经理: 林先生，合同看完了吧？今天签了，明天就能安排工人。明天木头又要涨价了。|Mr. Lin, you've read the contract, haven't you? Sign today, and I can put people on it tomorrow. Wood's going up again tomorrow.
+林安: 钱经理，有两个地方，我想跟您确认一下。第一，“订金”能不能改成“定金”？|Manager Qian, there are two places I'd like to check with you. First, could 订金 be changed to 定金?
+钱经理: 哎呀，这两个词不是都一样嘛！我们跟谁都是这么签的。|Oh, come on, those two words are the same! That's how we sign with everybody.
+林安: 既然都一样，那改一个字，应该也没关系吧？|Well, since they're the same, changing one character shouldn't matter, should it?
+钱经理: ……这个，我得问问老板。第二个呢？|…I'd have to ask my boss about that. And the second?
+林安: 合同上写“尽快交货”。“尽快”是哪一天？|The contract says "deliver as soon as possible". What date is "as soon as possible"?
+钱经理: 一般二十天左右吧。|Usually around twenty days.
+林安: 那就请您写“8月20日以前”。|Then please write "by August 20".
+钱经理: 小伙子，你是学法律的吧？|Young man, you study law, don't you?
+林安: 不是，我是学中文的，一个字一个字学的。|No, I study Chinese. One character at a time.
+周经理: 两个地方都改好了？好，先请公司的律师看一遍，再盖章。木头明天涨价，我们也不差这一天。|Both changed? Good. Have the company's lawyer read it, and then we'll stamp it. Even if wood goes up tomorrow, we can spare a day.
+## check
+? “订金”和“定金”，对买方来说哪个更安全？为什么？|Which is safer for the buyer, 订金 or 定金, and why?
+- 订金，因为可以少付一点儿|订金, because you pay less
++ 定金，因为对方不交货一般要还双倍|定金, because a seller who doesn't deliver generally owes double
+- 都一样，因为读音一样|They're the same, because they sound the same
+= 付了“定金”，对方要是不交货，一般得还你双倍.
+? 林安怎么让钱经理很难拒绝改字？|How does Alex make it hard for Manager Qian to refuse the change?
++ 他用了钱经理自己的那句话|He used Manager Qian's own words
+- 他说不改就不买了|He said he wouldn't buy otherwise
+- 他说自己是学法律的|He said he studied law
+= 既然都一样，那改一个字，应该也没关系吧？
+? 林安为什么不喜欢“尽快交货”？|Why doesn't Alex like "deliver as soon as possible"?
+- 他觉得二十天太短|He thinks twenty days is too short
+- 他不想那么快收到货|He doesn't want the goods so soon
++ 没有写清楚是哪一天|It doesn't name a date
+= “尽快”是哪一天？ You can't be late for a date that isn't there.
+## reading
+title: 展示柜采购合同（节选）|Display shelf purchase contract (excerpt)|contract
+甲方（买方）：新月家居有限公司|Party A (buyer): Xinyue Home Co., Ltd.
+乙方（卖方）：大木家具有限公司|Party B (seller): Damu Furniture Co., Ltd.
+第一条 产品：乙方为甲方制作展示柜二十四个，大小和颜色见附件一。|Article 1. Product: Party B shall make twenty-four display shelves for Party A. For size and color, see Appendix 1.
+第二条 价格：每个五千元，一共十二万元，含税，含送货和安装。|Article 2. Price: 5,000 yuan each, 120,000 in total, including tax, delivery and installation.
+第三条 付款：合同签订以后三日内，甲方付定金两万四千元。全部验收合格以后十日内，甲方付清剩下的九万六千元。|Article 3. Payment: Party A shall pay a deposit (定金) of 24,000 yuan within three days of signing. Party A shall pay the remaining 96,000 within ten days of all the goods passing inspection.
+第四条 交货：乙方应在8月20日以前，把展示柜送到甲方的三家店，并且安装好。|Article 4. Delivery: Party B shall deliver the shelves to Party A's three stores and install them by August 20.
+第五条 验收：安装以后三日内，甲方进行检查。有质量问题的，乙方应在五日内免费修理或者更换。|Article 5. Inspection: Party A shall inspect the goods within three days of installation. If there are quality problems, Party B shall repair or replace the goods free of charge within five days.
+第六条 违约责任：乙方不交货的，应双倍返还定金。甲方不按照合同购买的，无权要求返还定金。乙方晚交货的，每晚一天，付合同总价的千分之三。|Article 6. Breach: If Party B fails to deliver, it shall return double the deposit. If Party A fails to buy as agreed, it has no right to ask for the deposit back. If Party B delivers late, it shall pay 0.3 percent of the contract total for each day of delay.
+第七条 双方有不同意见的，应先协商；协商不成的，由甲方所在地的法院处理。|Article 7. The parties shall first try to settle any disagreement by discussion. If this fails, it shall be handled by the court where Party A is located.
+第八条 本合同一式两份，双方各留一份，签字并盖章以后生效。|Article 8. This contract is made in two copies, one for each party, and takes effect when signed and stamped.
+## readcheck
+? 如果乙方一个柜子都没做，应该付给甲方多少钱？|If Party B never makes a single shelf, how much must it pay Party A?
+- 两万四千元|24,000 yuan
+- 十二万元|120,000 yuan
++ 四万八千元|48,000 yuan
+= 应双倍返还定金: twice 24,000.
+? 柜子8月30日才送到，晚了十天，乙方要付多少？|The shelves arrive on August 30, ten days late. How much does Party B owe?
+- 三百六十元|360 yuan
++ 三千六百元|3,600 yuan
+- 三万六千元|36,000 yuan
+= 千分之三 is 0.3 percent. 120,000 × 0.003 = 360 a day, times ten.
+? 双方都签了字，但是没有盖章。按照第八条，合同生效了吗？|Both sides have signed but not stamped. Under Article 8, is the contract in effect?
++ 还没有|Not yet
+- 已经生效了|Yes, already
+- 付了定金就生效|It takes effect once the deposit is paid
+= 签字并盖章以后生效. 并 means both are needed.
+## natural
+这个条款不公平，我们不接受。|这一条能不能再商量一下？|Could we talk about this clause again?|Save 不公平 for when you mean to walk away. In most talks you point at the line, not at the person: 这一条, 这个地方, 这几个字.
+请尽快交货。|具体哪一天能到？写上日期，我们双方都放心。|Exactly what date will it arrive? If we write it down, we can both relax.|双方都放心 turns a demand into something that protects both sides.
+## speak
+The contract says "Party A pays on time". Ask the other side to make that exact, and explain why it helps both of you.|钱经理，第三条写着“按时付款”，我想跟您确认一下，“按时”是哪一天？能不能写成“验收合格以后十天内”？这样您知道什么时候收钱，我们也知道什么时候准备钱。
+## write
+Email the seller two changes you'd like in the contract. Number them and stay friendly.|钱经理，您好！合同我们看完了，大部分都没有问题，只有两个地方想请您修改。一、第三条的“订金”改成“定金”。二、第四条的“尽快”改成“8月20日以前”。改好以后请发给我，我们马上请律师看。谢谢您！林安
+## culture
+One sound, two deposits|定金 and 订金 are pronounced the same, and many honest shopkeepers mix them up. In law they aren't the same. As general background: under China's Civil Code, a party that paid 定金 and then backs out loses it, and one that received it and doesn't perform owes double. The amount that counts as 定金 is capped at twenty percent of the contract price. 订金 has no such rule. Notice, too, the red company seal, the 公章: in China it can matter as much as a signature, so check that the name on it matches the contract. None of this is legal advice. For real money, have a qualified lawyer read the Chinese version.

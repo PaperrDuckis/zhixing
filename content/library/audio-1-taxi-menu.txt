@@ -1,0 +1,33 @@
+## goals
+Choose the right number in a recorded phone menu
+## scene
+You left your schoolbooks in a taxi this morning. You call the company, and a recorded voice picks up.
+## words
+请按|qǐng àn|phr|please press|去三号房间，请按三。|For room 3, press 3.|请按一, 请按零
+要车|yào chē|phr|to order a taxi|您好，我现在要车。|Hello, I'd like a taxi now.|明天要车
+公司|gōngsī|n|company|我们公司有六个人。|There are six people at our company.|出租车公司, 大公司
+再听一次|zài tīng yī cì|phr|to listen once more|这个歌真好听，我想再听一次。|What a great song. I want to hear it again.|再说一次
+## reading
+title: 请按一|Press one|recorded phone menu
+广播: 您好，这里是天天出租车公司。|Hello. You have reached Tiantian Taxi Company.
+广播: 现在要车，请按一。明天要车，请按二。|For a taxi now, press 1. For a taxi tomorrow, press 2.
+广播: 您的东西还在我们的车上，请按三。|If you left something in one of our cars, press 3.
+广播: 想来我们公司开车，请按四。|If you would like to drive for us, press 4.
+广播: 想和人说话，请按零。现在打电话的人很多，您要听四十分钟的歌。|To speak to a person, press 0. We are receiving a lot of calls. You will be listening to music for forty minutes.
+广播: 想再听一次，请按九。|To hear this again, press 9.
+## readcheck
+? 你的书在他们的车上。你按几？|Your books are in one of their cars. What do you press?
++ 三|3
+- 一|1
+- 四|4
+= 您的东西还在我们的车上，请按三.
+? 你明天早上六点要去机场。你按几？|You have to get to the airport at six tomorrow morning. What do you press?
+- 一|1
+- 九|9
++ 二|2
+= 明天要车，请按二. 一 is for a car right now.
+? 想和人说话，有什么问题？|What's the catch if you want to talk to a person?
+- 要给四十块钱|It costs 40 yuan
++ 要听歌四十分钟|You have to listen to music for forty minutes
+- 要明天再打电话|You have to call back tomorrow
+= 您要听四十分钟的歌: a joke about the hold music.

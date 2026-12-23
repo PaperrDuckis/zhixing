@@ -899,7 +899,7 @@ title: 退房和押金|Moving out: the deposit
 place: apartment        cat: living
 level: 4
 npc: 房东
-background: Your lease ends today and the apartment is empty and clean. The landlord is walking around it with a pen. Your deposit is 3,500 yuan.
+background: A rehearsal, apart from the main story. Your lease ends today and the apartment is empty and clean. The landlord is walking around it with a pen. Your deposit is 3,500 yuan.
 goal: Get as much of your deposit back as is fair, and leave on good terms.
 words: 押金|deposit, 退房|move out of a rented apartment, 扣钱|deduct money, 合同|contract, 墙|wall
 hint: Photos and the contract are stronger than a raised voice. Know which damage really is yours.

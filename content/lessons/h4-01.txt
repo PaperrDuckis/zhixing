@@ -7,7 +7,7 @@ scene: Sunday night. Alex takes the minutes for the first time tomorrow, so Wang
 林安: 我们部门？什么部门？|My department? What department?
 王浩: 厨房部。负责人就是你。|The kitchen department. You're the head of it.
 林安: 等等，水池里都是你的碗！我要提意见！|Hold on, those are all your bowls in the sink! I have an objection!
-王浩: 可以提，下次开会再讨论。最后，今天的碗由林安负责，十点以前洗完。你把这条记一下。|Noted. We'll discuss it next meeting. Finally, Alex is in charge of today's dishes, to be done by ten. Write that one down.
+王浩: 可以提，下次开会再讨论。最后，今天的碗由林安负责，十点以前洗完。你把这条记一下。|Go ahead and object. We'll discuss it next meeting. Finally, Alex is in charge of today's dishes, to be done by ten. Write that one down.
 林安: 经理安排任务，不用听听大家的看法吗？|Doesn't the manager want to hear what people think before he hands out tasks?
 王浩: 不用。好，现在你把今天的重点总结一下。|Nope. Now, sum up today's main points.
 林安: 重点只有一个：经理很懒。|There's only one: the manager is lazy.
@@ -37,23 +37,23 @@ scene: After the "two points" mix-up, Alex is printing the notice for next Monda
 林安: 糟了！我怎么又这么粗心！|Oh no! How could I be so careless again?
 刘杰: 别急，先把它停下来。通知的内容你看过了吧？别再有误会了。|Relax, stop the printer first. You did check the notice, right? We don't want another misunderstanding.
 林安: 我把它看了三遍！时间、地点，都没问题。|I read it through three times! The time and the place are both right.
-刘杰: 那日期呢？下星期一是十八号，你写的是十七号。|And the date? Next Monday's the eighteenth. You wrote the seventeenth.
+刘杰: 那日期呢？下星期一是十七号，你写的是十八号。|And the date? Next Monday's the seventeenth. You wrote the eighteenth.
 林安: ……还好你及时发现，要不大家星期天就都来了。|… Good thing you caught it in time, or everyone would have shown up on Sunday.
 刘杰: 星期天好啊，座位随便选。|Sunday's great. You can sit anywhere you like.
 林安: 那这九十张纸怎么办？|So what do I do with these ninety sheets?
-刘杰: 后面还能写字。你一年的会议记录都够用了。|You can still write on the back. That's enough for a year of minutes.
+刘杰: 背面还能写字，够你写一年的会议记录了。|You can still write on the back. That's enough for a year of minutes.
 ? 打印的时候出了什么问题？|What went wrong with the printing?
 + 份数太多了|Too many copies came out
 - 打印机没纸了|The printer ran out of paper
 - 字太小，看不清楚|The print was too small to read
 = He wanted 九份 and typed 九十份.
-? 通知上什么写错了？|What was wrong on the notice?
+? 通知上把什么写错了？|What was wrong on the notice?
 - 开会的地点|The place
 - 开会的时间|The time of day
 + 开会的日期|The date
-= 下星期一是十八号，你写的是十七号.
-? 刘杰觉得那些纸怎么办好？|What does Liu Jie suggest doing with the paper?
+= 下星期一是十七号，你写的是十八号.
+? 刘杰觉得那些纸应该怎么办？|What does Liu Jie suggest doing with the paper?
 - 发给别的部门|Give it to other departments
-+ 留着，在后面写字|Keep it and write on the back
++ 留着，在背面写字|Keep it and write on the back
 - 都扔掉|Throw it all away
-= 后面还能写字。你一年的会议记录都够用了.
+= 背面还能写字，够你写一年的会议记录了.

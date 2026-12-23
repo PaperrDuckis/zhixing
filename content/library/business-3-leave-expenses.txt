@@ -1,0 +1,86 @@
+## goals
+Claim expenses with the right kind of receipt
+Ask for time off with a clear reason and a plan for your work
+## scene
+The company owes Alex 640 yuan for cabs and samples, and his rent is due on Friday. The finance office closes this month's claims at five today. It's two o'clock, and 沈姐 has just handed back his form.
+## words
+发票|fāpiào|n|official invoice (for tax and expenses)|没有发票，公司不给报销。|Without an official invoice, the company won't pay you back.|开发票, 一张发票
+开发票|kāi fāpiào|phr|to issue an invoice|能开发票吗？公司要报销。|Can you give me an invoice? My company needs it.|请商店开发票, 重新开发票
+小票|xiǎopiào|n|store receipt|小票别丢，换东西的时候要用。|Don't lose the receipt. You'll need it if you exchange anything.|超市小票, 看小票
+抬头|táitóu|n|name of the payer on an invoice|发票抬头请写公司的名字。|Please put the company's name on the invoice.|发票抬头, 抬头写错了
+税号|shuìhào|n|tax ID number|开发票的时候，别忘了写税号。|When you have an invoice made out, don't forget the tax number.|公司税号, 填税号
+财务|cáiwù|n|finance; finance staff|财务说，钱下个星期五到。|Finance says the money will arrive next Friday.|财务部, 找财务
+房租|fángzū|n|rent|我每个月五号交房租。|I pay my rent on the fifth of every month.|交房租, 这个月的房租
+签字|qiānzì|v|to sign|请在这儿签字，再写上今天几号。|Please sign here and add today's date.|请经理签字, 忘了签字
+居留许可|jūliú xǔkě|n|residence permit|我的居留许可下个月就到期了。|My residence permit expires next month.|办居留许可
+## story
+沈姐: 林安，你的报销单，我不能收。|Alex, I can't take your expense form.
+林安: 为什么？钱我都花了，票也都在这儿。|Why not? I've spent the money, and here are all the receipts.
+沈姐: 这张是小票，不是发票。这张是发票，可是抬头写的是“林安”。|This one's a store receipt, not an official invoice. This one is an invoice, but it's made out to "Lin An".
+林安: 林安不就是我吗？|But isn't that me?
+沈姐: 你给公司买东西，抬头就要写公司的名字，还有税号。|If you're buying for the company, it has to be made out to the company, with the tax number.
+林安: 那怎么办？今天五点以前交不了，我就得等下个月，可是星期五我要交房租！|What should I do? If I can't hand it in by five today, I'll have to wait until next month, and my rent's due on Friday!
+沈姐: 现在才两点。你给商店打电话，请他们重新开一张，发到你的邮箱，不用跑过去。|It's only two. Call the store and ask them to issue a new one and email it to you. You don't have to go there.
+林安: 打车的呢？|What about the cabs?
+沈姐: 打车的，在手机上自己就能开。税号我发给你。|For those you can do it yourself on your phone. I'll send you the tax number.
+林安: 太好了，谢谢沈姐！……四点半，都好了！一共六百四十块。|Great, thank you! …Four thirty, and it's all done! 640 yuan in total.
+沈姐: 我看看。这张是什么？“牛肉面，二十八元”？|Let me see. What's this one? "Beef noodles, 28 yuan"?
+林安: 那天去送样品，我没时间回来吃午饭……|I was delivering samples that day and didn't have time to come back for lunch…
+沈姐: 出差才有饭钱，在上海送样品没有。六百一十二，签字吧。|Meals are only for business trips, not for delivering samples in Shanghai. 612. Sign here.
+林安: 好。对了，明天下午我想请半天假，去办居留许可，也找您吗？|OK. By the way, I'd like tomorrow afternoon off to see about my residence permit. Do I ask you for that too?
+沈姐: 请假找周经理。你放心，她只看日子，不看牛肉面。|Ask Manager Zhou about leave. Don't worry, she only looks at dates, not beef noodles.
+## check
+? 写着“林安”的那张发票，为什么不行？|Why isn't the invoice made out to "Lin An" any good?
+- 他的名字写错了|His name was misspelled
++ 上面应该写公司的名字|It should have the company's name on it
+- 他没有签字|He didn't sign it
+= 你给公司买东西，抬头就要写公司的名字.
+? 林安怎么拿到商店的新发票？|How does Alex get the new invoice from the store?
++ 打电话，请商店发到他的邮箱|He phones, and the store emails it
+- 打车去商店拿|He takes a cab to the store
+- 请沈姐帮他开|He asks Shen to issue it
+= 请他们重新开一张，发到你的邮箱，不用跑过去.
+? 为什么最后是六百一十二块，不是六百四十？|Why is it 612 yuan in the end and not 640?
+- 打车的发票丢了|The cab invoices were lost
+- 商店少开了二十八块|The store billed 28 yuan too little
++ 那碗牛肉面不能报销|The beef noodles can't be claimed
+= 出差才有饭钱，在上海送样品没有. 640 minus 28 is 612.
+## reading
+title: 十一月报销通知|November expense claims|notice
+各位同事：|To all staff:
+这个月要报销的，请在11月24日（星期二）下午五点以前交给财务部。晚了，就要等到下个月。|If you have expenses to claim this month, please hand them in to Finance by 5:00 p.m. on Tuesday, November 24. Anything later will have to wait until next month.
+交以前，请检查一下：|Before you hand them in, please check:
+一、有没有发票？小票和手机付款的照片都不行。|1. Do you have an official invoice? Store receipts and screenshots of phone payments won't do.
+二、发票的抬头对不对？要写“新月家居有限公司”，不能写你自己的名字。|2. Is it made out to the right name? It should say "新月家居有限公司", not your own name.
+三、五百块以上的东西，买以前问过经理吗？买了再问，可能就报销不了了。|3. For anything over 500 yuan, did you ask your manager before buying? If you ask afterward, we may not be able to pay you back.
+四、出差吃饭，一个人一天最多报销一百块。|4. For meals on business trips, the limit is 100 yuan per person per day.
+发票丢了怎么办？先找商店，请他们再发一次。|Lost your invoice? Ask the store to send it again first.
+如果商店也没办法，就来找我们，别自己着急。|If they can't help, come and see us. Don't worry about it on your own.
+交了以后，钱大概十个工作日到你的银行卡上。|The money should reach your bank card about ten working days after you hand in your claim.
+每个月最后一天，我们门口都像火车站。请大家早点儿来！|On the last day every month, it looks like a train station outside our door. Please come early!
+财务部|Finance Department
+## readcheck
+? 一个同事想买六百块的灯，他应该先做什么？|A colleague wants to buy a 600-yuan lamp. What should he do first?
+- 先买，再开发票|Buy it, then get an invoice
++ 先问经理|Ask his manager
+- 先给财务部打电话|Call Finance
+= 五百块以上的东西，买以前问过经理吗？
+? 出差一天，吃饭花了一百三十块，能报销多少？|You spend 130 yuan on meals in one day of a business trip. How much can you claim?
+- 一百三十块|130 yuan
+- 三十块|30 yuan
++ 一百块|100 yuan
+= 一个人一天最多报销一百块.
+? 11月25日才交，会怎么样？|What happens if you hand it in on November 25?
++ 要等下个月再报销|It has to wait until next month
+- 钱十天以后就到|The money comes ten days later
+- 不能再报销了|You can no longer claim it at all
+= 晚了，就要等到下个月. Late doesn't mean never.
+## natural
+请给我一张收据。|麻烦开一张发票，抬头是新月家居。|Could I have an invoice, please, made out to Xinyue Home?|收据 is any receipt. For a claim you need a 发票, and the cashier's next question will be 抬头是什么？, so say it right away.
+我明天下午不来上班。|周经理，我明天下午想请半天假，您看可以吗？|Manager Zhou, I'd like to take tomorrow afternoon off. Would that be all right?|The first version announces. 您看可以吗 leaves the decision with her, even when you both know she'll say yes.
+## speak
+Ask your manager for Friday morning off. Give a reason and say what happens to your work.|周经理，星期五上午我想请半天假，去办居留许可。客户的邮件我星期四就回完，下午一点以前我回公司。您看可以吗？
+## write
+Write a WeChat message to a store: you need the invoice reissued with your company's name, sent to your email today.|您好！我昨天在你们店买了三个杯子，发票的抬头写错了。能不能请您重新开一张？抬头是“新月家居有限公司”，税号我发在下面。我今天下午要用，请发到我的邮箱。麻烦您了！
+## culture
+Why everyone asks for a 发票|A 发票 isn't just a receipt. It's an official invoice recorded in the tax system, and companies generally need one before they can treat a payment as a business cost. That's why finance staff care so much about the name and tax number at the top. Nearly all of them are electronic now, sent by email or downloaded from an app. Asking is normal anywhere: 能开发票吗？ Rules inside companies differ, for example on meal limits or how old an invoice may be, so read your own firm's notice before you spend. If you study in China, office time off for permits and visas is an ordinary request. Bring the date, not a long story.

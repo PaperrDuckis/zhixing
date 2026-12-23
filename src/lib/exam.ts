@@ -1,6 +1,6 @@
 import type { Ex, Unit } from './types'
 import { C, getUnit } from './content'
-import { grammarEx, quizEx, sentenceOrder } from './exercises'
+import { grammarEx, inSentence, quizEx, sentenceOrder } from './exercises'
 import { rng, sample, shuffle } from './util'
 /* Section sizes and times follow third-party descriptions of the 2026 format (docs/SOURCES.md); the official outline could not be opened during development.
    The items are written for this course. They are not official questions and picture-matching parts are replaced by text. */
@@ -17,8 +17,8 @@ export async function paper(id: string): Promise<Paper> {
   const conv = rot(us, 4).flatMap(u => u.check.slice(0, 4).map((q, i) => quizEx(q, `x${id}/l${u.id}${i}`, r, { audio: u.story, skill: 'lis', cat: 'listening' } as any))).slice(0, Math.round(f.lis * .5)), heard: Ex[] = []
   while (heard.length < f.lis - conv.length) { const w = next(), near = [...C.words].filter(x => x.l === level && x.id !== w.id).sort((a, b) => sim(b.zh, w.zh) - sim(a.zh, w.zh)).slice(0, 3); heard.push({ key: `x${id}/h${heard.length}`, word: w.id, skill: 'lis', type: 'choice', label: ['Which sentence did you hear?', '你听到的是哪一句？'], say: w.zh, cat: 'listening', why: w.ex, ...zhOpts(w.zh, near.map(x => x.zh)) }) }
   // reading: words in context, grammar in context, passages
-  const pas = rot([...us].reverse(), 4).flatMap(u => (u.reading?.check ?? []).map((q, i) => quizEx(q, `x${id}/r${u.id}${i}`, r, { passage: u.reading!.lines } as any))).slice(0, Math.round(f.rea * .4)), gr = sample(C.grammar.filter(g => g.level === level), Math.round(f.rea * .25), r).map(g => ({ ...sample(grammarEx(g, r).filter(x => x.type === 'choice'), 1, r)[0] })).filter(x => x.key), gap: Ex[] = []
-  while (gap.length < f.rea - pas.length - gr.length) { const w = next(); if (w.zh.split(w.w).length !== 2) continue; gap.push({ key: `x${id}/g${gap.length}`, word: w.id, skill: 'rea', type: 'choice', label: ['Choose the word that fits', '选词填空'], zh: w.zh, t: w.tk, blank: w.w, cat: 'vocabulary', why: w.ex, ...zhOpts(w.w, sample(C.words.filter(x => x.l === level && x.pos === w.pos && x.w !== w.w), 3, r).map(x => x.w)) }) }
+  const pas = rot([...us].reverse(), 4).flatMap(u => (u.reading?.check ?? []).map((q, i) => quizEx(q, `x${id}/r${u.id}${i}`, r, { passage: u.reading!.lines } as any))).slice(0, Math.round(f.rea * .4)), gr = sample(C.grammar.filter(g => g.level === level), Math.round(f.rea * .25), r).map(g => ({ ...sample(grammarEx(g, r).filter(x => x.type === 'choice' && x.options.length >= 3), 1, r)[0] })).filter(x => x.key), gap: Ex[] = []
+  while (gap.length < f.rea - pas.length - gr.length) { const w = next(); if (!inSentence(w)) continue; const alike = C.words.filter(x => x.l === level && x.w !== w.w && [...x.w].length === [...w.w].length), others = [...new Set([...shuffle(alike.filter(x => x.pos === w.pos), r), ...shuffle(alike, r), ...shuffle(C.words, r)].map(x => x.w))].filter(x => x !== w.w).slice(0, 3); gap.push({ key: `x${id}/g${gap.length}`, word: w.id, skill: 'rea', type: 'choice', label: ['Choose the word that fits', '选词填空'], zh: w.zh, t: w.tk, blank: w.w, cat: 'vocabulary', why: w.ex, ...zhOpts(w.w, others) }) }
   const wri: Ex[] = []; const open = level === 4 ? 1 : 0
   while (wri.length < f.wri - open) { const w = next(), x = sentenceOrder(w, r); if (x.type === 'order' && x.parts.length >= 4 && x.parts.length <= 10) wri.push({ ...x, key: `x${id}/w${wri.length}`, en: undefined }) }
   if (open) { const five = sample(mine, 5, r); wri.push({ key: `x${id}/essay`, skill: 'wri', type: 'open', mode: 'write', label: ['Write at least 80 characters using all five words', '用下面五个词写一段话，不少于80字'], zh: five.map(w => w.w).join('　'), model: us[(n * 3) % us.length]?.write[0]?.zh ?? '', cat: 'vocabulary' }) }

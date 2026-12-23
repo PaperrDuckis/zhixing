@@ -1,0 +1,34 @@
+## goals
+Follow a short diary and what it doesn't quite say
+## scene
+The little boy next door shows you his school diary. He's very proud of the red comment at the bottom.
+## words
+超市|chāoshì|n|supermarket|超市里的水果很便宜。|The fruit in the supermarket's cheap.|去超市, 大超市
+叫|jiào|v|to tell or ask (someone to do something)|妈妈叫你回家吃饭。|Mom says to come home and eat.|叫他来, 叫我去
+还有|hái yǒu|phr|and also|我买了书，还有两个本子。|I bought books, and two notebooks as well.|还有人吗
+老师的话|lǎoshī de huà|phr|the teacher's words; teacher's comment|孩子爱听老师的话。|Kids like to do what the teacher says.|听老师的话
+## reading
+title: 我和爸爸去超市|Dad and I go to the supermarket|child's diary
+今天是星期六。妈妈叫我和爸爸去超市买鸡蛋。|Today's Saturday. Mom told Dad and me to go to the supermarket and buy eggs.
+超市很大，东西很多。爸爸买了茶，我买了小飞机，还有很多好吃的。|The supermarket's big and has lots of things. Dad bought tea. I bought a toy plane and lots of yummy things.
+一共两百块钱。爸爸说：“不要和妈妈说！”|It was 200 yuan altogether. Dad said, "Don't tell Mom!"
+回家后，妈妈问：“鸡蛋呢？”|When we got home, Mom asked, "Where are the eggs?"
+爸爸看我，我看爸爸。|Dad looked at me. I looked at Dad.
+晚上，爸爸请我们去饭店吃饭。|That evening, Dad took us out to dinner.
+老师的话：写得很好！我不会和你妈妈说。|Teacher's comment: Very well written! I won't tell your mom.
+## readcheck
+? 他们没买什么？|What didn't they buy?
+- 茶|Tea
++ 鸡蛋|Eggs
+- 小飞机|A toy plane
+= 妈妈问：“鸡蛋呢？” and nobody answered.
+? 爸爸不想和妈妈说什么？|What doesn't Dad want Mom to know?
+- 超市很大|That the supermarket's big
+- 晚上在饭店吃饭|That they're eating out tonight
++ 他们买了两百块钱的东西|That they bought 200 yuan worth of stuff
+= 一共两百块钱。爸爸说：“不要和妈妈说！”
+? 老师怎么做？|What will the teacher do?
++ 不和他妈妈说|Not tell his mom
+- 给他妈妈打电话|Call his mom
+- 叫他再写一个|Make him write another one
+= 我不会和你妈妈说.

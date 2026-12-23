@@ -1,20 +1,20 @@
 ## a
 scene: Ten o'clock on the night before the launch. The tea shop is closed, but instead of going to bed in the back room, Alex is sitting at a table with his script.
 陈叔叔: 这么晚了，怎么还不睡觉？|It's so late. Why aren't you in bed?
-林安: 睡不着。稿子我背了二十遍，仍然会忘。|I can't sleep. I've gone over this script twenty times and I still forget it.
-陈叔叔: 紧张很正常。我第一次面对手机，准备了三天，就说出来一句“这个是茶”。|Being nervous is normal. The first time I faced that phone, I'd prepared for three days, and all I got out was "This is tea."
+林安: 睡不着。稿子我背了二十遍，还是会忘。|I can't sleep. I've gone over this script twenty times and I still forget it.
+陈叔叔: 紧张很正常。我第一次面对手机的时候，准备了三天，就说出来一句“这个是茶”。|Being nervous is normal. The first time I faced that phone, I'd prepared for three days, and all I got out was "This is tea."
 林安: 可是您后来成功了啊。|But you made it in the end.
-陈叔叔: 前十次，有八次都是失败的。有一回我讲了半个小时，才发现手机没打开。|Of the first ten, eight were failures. Once I talked for half an hour before I found out the phone wasn't on.
+陈叔叔: 直播以前，我自己练了十次，八次都是失败的。有一回我讲了半个小时，才发现手机没打开。|Before I went live I practiced ten times on my own, and eight were failures. Once I talked for half an hour before I found out the phone wasn't on.
 林安: 啊？那怎么办？|What? What did you do?
 陈叔叔: 重新讲一遍呗。第二遍往往比第一遍好。|Did it all over again. The second time usually goes better than the first.
 林安: 要是明天也出问题呢？|What if something goes wrong tomorrow too?
 陈叔叔: 肯定会出问题。你放心吧。|Something definitely will. So relax.
 旁白: 这时候，林安的手机响了，是刘杰。|Just then Alex's phone rings. It's Liu Jie.
-刘杰: 你也没睡？正好！明天的过程，我又重新写了一遍。细是细，就是有点儿长。|You're up too? Perfect! I've rewritten the plan for tomorrow. It's thorough, all right, it's just a little long.
+刘杰: 你也没睡？正好！明天的计划，我又重新写了一遍。细是细，就是有点儿长。|You're up too? Perfect! I've rewritten the plan for tomorrow. It's thorough, all right, it's just a little long.
 林安: 多长？|How long?
 刘杰: 二十六页。|Twenty-six pages.
-? 陈叔叔第一次直播怎么样？|How did Uncle Chen's first livestream go?
-- 一下就成功了|It was an instant success
+? 陈叔叔第一次面对手机的时候怎么样？|How did it go the first time Uncle Chen faced the phone?
+- 说得非常好|He spoke very well
 + 他只说出来一句话|He managed only one sentence
 - 他忘了打开手机|He forgot to turn on the phone
 = 就说出来一句“这个是茶”. The phone that wasn't on was another time.
@@ -37,10 +37,10 @@ scene: Two days after the launch, Alex calls Mr. Zhao at the factory with good n
 林安: 三千个。|Three thousand.
 赵师傅: 三千个算“稍微”？！|You call three thousand "slightly"?!
 林安: 原来定的一万个不变，把其中三千个换成绿色就行。|The ten thousand we agreed on stays the same. Just switch three thousand of them to green.
-赵师傅: 说得简单！换一次颜色，机器得全洗一遍，温度也得再调。|Easy for you to say! Every time we change colors, we have to wash out the whole machine and reset the temperature.
+赵师傅: 说得简单！换一次颜色，机器得全洗一遍，温度也得重新调。|Easy for you to say! Every time we change colors, we have to wash out the whole machine and reset the temperature.
 旁白: 林安没有说话。五秒，十秒……|Alex doesn't say anything. Five seconds, ten…
 赵师傅: 喂？小林？信号又不好了？|Hello? Alex? Is the signal bad again?
-林安: 信号好是好，就是我在等您算时间。|The signal's fine. It's just that I'm waiting for you to work out the timing.
+林安: 信号好得很，我在等您算时间呢。|The signal's great. I'm waiting for you to work out the timing.
 赵师傅: 哈哈，跟你们经理学的吧！结果每次都是我让步。行，十月二十号，三千个绿的！|Haha, you learned that from your manager! And every time I end up being the one who gives in. All right, October 20, three thousand green ones!
 林安: 太谢谢您了！|Thank you so much!
 赵师傅: 再说，我爱人也要一个绿的。你给我留好了！|Besides, my wife wants a green one too. Make sure you save me one!
@@ -52,8 +52,8 @@ scene: Two days after the launch, Alex calls Mr. Zhao at the factory with good n
 ? 换颜色为什么麻烦？|Why is changing colors a hassle?
 - 绿色的材料太贵|Green material costs too much
 - 工人不喜欢绿色|The workers don't like green
-+ 要洗机器，还要再调温度|The machine has to be washed and the temperature reset
-= 机器得全洗一遍，温度也得再调.
++ 要洗机器，还要重新调温度|The machine has to be washed and the temperature reset
+= 机器得全洗一遍，温度也得重新调.
 ? 林安为什么不说话？|Why does Alex go silent?
 + 他在学周经理的办法|He's using Manager Zhou's method
 - 电话信号不好|The phone signal is bad

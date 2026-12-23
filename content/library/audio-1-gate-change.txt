@@ -1,0 +1,33 @@
+## goals
+Catch a new time and a new gate in an airport announcement
+## scene
+You're at the airport with a ticket to Beijing. It's half past two, you're sitting at Gate 8, and the plane should leave at three.
+## words
+登机口|dēngjīkǒu|n|boarding gate|请问，六号登机口在哪儿？|Excuse me, where's Gate 6?|八号登机口, 去登机口
+起飞|qǐfēi|v|to take off|我们的飞机几点起飞？|What time does our plane take off?|八点起飞, 不能起飞
+大雪|dà xuě|n|heavy snow|外边在下大雪，不能开车。|It's snowing hard outside. We can't drive.|下大雪
+登机|dēngjī|v|to board a plane|现在可以登机了吗？|Can we board now?|请登机
+## reading
+title: 去北京的飞机|The plane to Beijing|airport announcement
+广播: 坐飞机去北京的女士们、先生们，请听一下。|Ladies and gentlemen flying to Beijing, may we have your attention, please.
+广播: 北京正在下大雪，飞机三点不能起飞。|It is snowing heavily in Beijing, and your plane cannot take off at three.
+广播: 新的时间是下午四点四十分。|The new departure time is 4:40 p.m.
+广播: 新的登机口是十八号，不是八号。|Your new gate is 18, not 8.
+广播: 十八号登机口在书店后边。请在四点十分登机。|Gate 18 is behind the bookstore. Please board at 4:10.
+广播: 请大家再听一下：四点十分，十八号登机口。谢谢！|Once again: 4:10, Gate 18. Thank you!
+## readcheck
+? 你现在要去哪儿？|Where do you need to go now?
+- 八号登机口|Gate 8
++ 十八号登机口|Gate 18
+- 四号登机口|Gate 4
+= 新的登机口是十八号，不是八号.
+? 几点登机？|What time is boarding?
+- 三点|3:00
++ 四点十分|4:10
+- 四点四十分|4:40
+= 请在四点十分登机. 四点四十分 is when the plane takes off.
+? 飞机为什么三点不能起飞？|Why can't the plane leave at three?
++ 北京天气不好|The weather in Beijing is bad
+- 有的人还没到|Some people haven't arrived
+- 飞机还没来|The plane isn't here yet
+= 北京正在下大雪.

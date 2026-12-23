@@ -1,0 +1,35 @@
+## goals
+Follow step-by-step instructions and the comments people have added
+## scene
+There's a new coffee machine in the office kitchen, with a sheet of instructions above it. Your coworkers have been writing on the sheet.
+## words
+咖啡机|kāfēijī|n|coffee machine|咖啡机里没有水了。|The coffee machine is out of water.|开咖啡机, 用咖啡机
+声音|shēngyīn|n|sound; noise|这是什么声音？|What's that noise?|声音很大, 听见声音
+按|àn|v|to press|去五楼，请按“五”。|For the fifth floor, press 5.|按一下
+冰箱|bīngxiāng|n|refrigerator|冰箱里还有两个苹果。|There are two more apples in the fridge.|放在冰箱里, 开冰箱
+## reading
+title: 咖啡机怎么用？|How to use the coffee machine|office instructions
+一、看看里面有没有水。没有水，别开。|1. Check that there's water in it. If there isn't, don't turn it on.
+二、把杯子放在下面。（真的有人忘过。两次。）|2. Put your cup underneath. (Yes, someone has forgotten. Twice.)
+三、小杯按左边，大杯按右边。|3. For a small cup press left, for a large cup press right.
+四、等一分钟。声音很大，但是它没坏，别给小吴打电话。|4. Wait one minute. It's loud, but it isn't broken. Don't call Xiao Wu.
+五、看见绿色的灯，就可以拿杯子了。|5. When you see the green light, you can take your cup.
+六、喝完请洗杯子。杯子不会自己洗。|6. Wash your cup when you're done. Cups don't wash themselves.
+（黑色的笔写的：）冰箱里的牛奶是我的，请别喝。小何|(In black pen:) The milk in the fridge is mine. Please don't drink it. Xiao He
+（红色的笔写的：）小何，没有人想喝。你看过上面的时间吗？是去年的。|(In red pen:) Nobody wants to, Xiao He. Have you looked at the date on it? It's from last year.
+## readcheck
+? 你想喝一大杯咖啡，按哪边？|You want a large coffee. Which side do you press?
+- 左边|The left
++ 右边|The right
+- 两边都按|Both
+= 小杯按左边，大杯按右边.
+? 咖啡机的声音很大，你要做什么？|The machine is making a lot of noise. What should you do?
++ 等一分钟|Wait a minute
+- 给小吴打电话|Call Xiao Wu
+- 马上拿走杯子|Take your cup away at once
+= 声音很大，但是它没坏: just wait for the green light.
+? 为什么没有人想喝小何的牛奶？|Why doesn't anyone want Xiao He's milk?
+- 大家都不喜欢牛奶|Nobody likes milk
+- 他们怕小何不高兴|They're afraid of upsetting him
++ 牛奶是去年的，坏了|It's from last year and has gone bad
+= The red note: 你看过上面的时间吗？是去年的.

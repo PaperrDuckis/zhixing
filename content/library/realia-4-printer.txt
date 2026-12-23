@@ -1,0 +1,45 @@
+## goals
+Follow step-by-step instructions on a machine
+Know what to do when something goes wrong
+## scene
+The self-service printer on the first floor of a university library. Somebody on the staff has been adding to the instructions.
+## words
+原件|yuánjiàn|n|original (document)|复印完了，别忘了拿原件。|Don't forget the original when you've finished copying.|带原件
+玻璃|bōli|n|glass|小心，那块玻璃碎了。|Careful, that glass is broken.|玻璃杯
+结婚证|jiéhūnzhèng|n|marriage certificate|他们昨天领了结婚证。|They got their marriage certificate yesterday.|领结婚证
+论文|lùnwén|n|thesis; paper|她的毕业论文写了半年。|She spent six months on her graduation thesis.|写论文, 毕业论文
+彩色|cǎisè|n|color (not black and white)|彩色的比黑白的贵。|Color costs more than black and white.|彩色照片
+## reading
+title: 自己打印，请看这里|How to use the self-service printer|instructions
+一、用手机扫机器上的码，把文件发过来。|1. Scan the code on the machine with your phone and send over your file.
+二、选择黑白或者彩色，看清楚以后再点“确定”。黑白一张一毛，彩色一张一块。|2. Choose black-and-white or color, and check before you tap OK. Black-and-white is 0.1 yuan a page, color is 1 yuan.
+三、用手机付钱。付完以后，机器要准备十秒钟左右才开始打印。|3. Pay with your phone. After you've paid, the machine needs about ten seconds before it starts printing.
+在这十秒钟里，请不要着急，不要再点一次。再点一次，就会再打一份，也会再收一次钱。|During those ten seconds, please be patient and don't tap again. If you do, it'll print another copy and charge you again.
+四、复印证件的时候，打开上面的盖子，把证件放在玻璃上，有字的一面向下。|4. To copy an ID, open the lid and place it on the glass, printed side down.
+五、复印完了，请再打开盖子，把原件拿走。|5. When you've finished, please open the lid again and take your original.
+第五条最重要。从去年九月到现在，我们在玻璃上一共发现了三十四张身份证、十一本护照和一本结婚证。|Number 5 is the most important. Since last September we've found thirty-four ID cards, eleven passports and one marriage certificate on the glass.
+丢了证件的同学，请到二楼服务台找胡老师。结婚证也还在，已经五个月了，我们都有点儿担心。|If you've lost an ID, see Ms. Hu at the second-floor service desk. The marriage certificate is still there too. It's been five months, and we're all a little worried.
+如果没有纸了，下面第二个盒子里有，请自己加，不用关机。|If it's out of paper, there's more in the second tray down. Please add some yourself. You don't need to turn the machine off.
+如果纸出不来，别拉，也别打它。请打2046，早上八点到晚上十点都有人接。|If the paper's stuck, don't pull it, and don't hit the machine. Call 2046. Someone will answer from 8 a.m. to 10 p.m.
+每年五月最后一个星期，大家都来打毕业论文，常常要排一个多小时。请提前几天来。|In the last week of May every year, everybody comes to print their graduation thesis and the wait's often more than an hour. Please come a few days early.
+## readcheck
+? 付了钱，机器没有马上动，应该怎么办？|You've paid and nothing happens right away. What should you do?
+- 再点一次“确定”|Tap OK again
+- 打2046找人|Call 2046 for help
++ 等十秒钟左右|Wait about ten seconds
+= 机器要准备十秒钟左右才开始打印. Tapping again means paying again.
+? 大家最容易忘记什么？|What do people most often forget?
+- 付钱|To pay
++ 拿走证件的原件|To take their original ID
+- 加纸|To add paper
+= 第五条最重要, followed by the list of forgotten documents.
+? 胡老师他们为什么“有点儿担心”？|Why are Ms. Hu and the others "a little worried"?
++ 没有人来找那本结婚证|Nobody has come for the marriage certificate
+- 有人用别人的护照|Someone's using another person's passport
+- 学校不让学生结婚|The university doesn't let students marry
+= 结婚证也还在，已经五个月了. The joke is that the marriage may be in trouble.
+? 你五月要打毕业论文，最好怎么做？|You have a thesis to print in May. What's the best plan?
++ 提前几天去|Go several days early
+- 五月最后一天才去|Leave it until the last day of May
+- 先给胡老师打电话|Call Ms. Hu first
+= In the last week 常常要排一个多小时, so 请提前几天来.

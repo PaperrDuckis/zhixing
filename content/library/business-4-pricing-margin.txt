@@ -1,0 +1,91 @@
+## goals
+Tell margin from markup and work out what a sale really earns
+Recommend a price in writing, with the risks
+## scene
+Double Eleven is a month away. Alex has set a sale price for the breakfast set, two plates and two bowls, and he's in a wonderful mood. By his calculation the company is about to earn a fortune.
+## words
+定价|dìngjià|v/n|to set a price; pricing|定价太低，顾客反而不放心。|If you price it too low, customers actually get suspicious.|重新定价, 定价方案
+售价|shòujià|n|selling price|这套盘子平时的售价是八十块。|The regular price of this set of plates is eighty yuan.|售价八十元, 降低售价
+毛利|máolì|n|gross profit|毛利是售价减去进货的成本。|Gross profit is the selling price minus the cost of the goods.|毛利很低, 算毛利
+毛利率|máolìlǜ|n|gross margin (gross profit as a percentage of price)|毛利率高，不等于最后赚得多。|A high gross margin doesn't mean you make a lot in the end.|提高毛利率, 毛利率百分之五十
+加价|jiājià|v|to mark up; to raise the price|他们在成本上加价一倍卖。|They mark it up a hundred percent over cost.|加价一倍, 加价率
+佣金|yòngjīn|n|commission|每卖一件，平台收百分之五的佣金。|The platform takes a five percent commission on every item sold.|平台佣金, 付佣金
+优惠券|yōuhuìquàn|n|coupon|这张优惠券只能用一次。|This coupon can only be used once.|送优惠券, 十块钱的优惠券
+赚|zhuàn|v|to earn; to make a profit|卖了一千套，一共才赚三百块。|We sold a thousand sets and made only three hundred yuan.|赚钱, 赚了多少
+亏|kuī|v|to lose money|这个价格卖一件亏一件。|At this price, we lose money on every single one.|亏钱, 亏了五千
+保本|bǎoběn|v|to break even|至少卖六百套才能保本。|We need to sell at least six hundred sets to break even.|保本价, 保本销量
+## story
+林安: 经理，双十一的定价我算好了！早餐盘进货四十，平时卖八十，毛利率百分之百！|Manager, I've worked out the Double Eleven pricing! The breakfast set costs us forty and normally sells for eighty. That's a gross margin of one hundred percent!
+周经理: 你再说一遍，毛利率多少？|Say that again. A gross margin of what?
+刘杰: 林安，毛利率是毛利除以售价，不是除以成本。四十除以八十，百分之五十。|Alex, gross margin is gross profit divided by the selling price, not by the cost. Forty divided by eighty is fifty percent.
+林安: 那百分之百是什么？|So what's the one hundred percent?
+刘杰: 那叫加价率。这两个数差一倍，老板听错了，会以为自己发财了。|That's the markup. One figure's double the other. If the boss mixes them up, she'll think she's rich.
+周经理: 我没有发财。活动价多少？|I'm not rich. What's the sale price?
+林安: 打八折，六十四，再送一张十块的优惠券，就是五十四。还能赚十四块，不错吧？|Twenty percent off makes sixty-four, and with a ten-yuan coupon on top it's fifty-four. We still make fourteen yuan. Not bad, right?
+周经理: 平台的佣金呢？|And the platform's commission?
+林安: 百分之五……两块七。|Five percent… 2.70.
+刘杰: 运费八块，包装三块。|Shipping's eight, packaging's three.
+林安: 十四减两块七，减八块，减三块……三毛钱？！|Fourteen minus 2.70, minus eight, minus three… 0.30 yuan?!
+周经理: 一套赚三毛。一万套呢？|0.30 yuan a set. And ten thousand sets?
+林安: 三千块。|Three thousand yuan.
+周经理: 广告费已经定了，五千。|The advertising's already been fixed at five thousand.
+林安: 所以卖了一万套，我们累得要死，还亏两千块。|So we'd sell ten thousand sets, work ourselves to death, and lose two thousand yuan.
+刘杰: 那就别送优惠券了。|Then forget the coupon.
+林安: 不送券，送一双筷子呢？成本一块五，放在早餐盘旁边，看起来像十块钱的东西。|What if we give a pair of chopsticks instead? They cost us 1.50, but next to the breakfast set they look like ten yuan's worth.
+周经理: 算。|Work it out.
+林安: 六十四减四十，减佣金三块二，减八块，减三块，再减一块五……八块三！|Sixty-four minus forty, minus 3.20 commission, minus eight, minus three, minus 1.50… 8.30!
+周经理: 这次对了。写成一页纸给我，每一步都要写上。以后谁想打折，先看这一页。|That's right this time. Put it on one page for me, with every step. From now on, anyone who wants a discount reads that page first.
+## check
+? 进货四十、售价八十，毛利率是多少？|Cost forty, price eighty. What's the gross margin?
+- 百分之四十|Forty percent
++ 百分之五十|Fifty percent
+- 百分之百|One hundred percent
+= 毛利率是毛利除以售价: 40 ÷ 80. One hundred percent is the markup, 40 ÷ 40.
+? 林安第一次算的“还能赚十四块”，漏了什么？|What did Alex leave out of his first "we still make fourteen yuan"?
++ 佣金、运费和包装|Commission, shipping and packaging
+- 进货的成本|The cost of the goods
+- 十块钱的优惠券|The ten-yuan coupon
+= Fifty-four minus forty is fourteen, but 两块七, 八块 and 三块 still have to come off.
+? 送筷子为什么比送优惠券好？|Why are chopsticks better than a coupon?
+- 顾客都需要筷子|Every customer needs chopsticks
+- 筷子没有成本|Chopsticks cost nothing
++ 公司花得少，顾客却觉得值|They cost the company little but seem worth a lot to the customer
+= 成本一块五……看起来像十块钱的东西. The coupon costs nearly ten yuan every time.
+## reading
+title: 双十一早餐盘定价建议|Double Eleven: pricing the breakfast set|pricing memo
+收件人：周经理。写的人：林安。日期：10月12日。|To: Manager Zhou. From: Alex Lin. Date: October 12.
+产品：早餐盘一套，两个盘子、两个碗，平时售价八十元，进货成本四十元。|Product: one breakfast set, two plates and two bowls. Regular price 80 yuan, cost 40 yuan.
+方案一：打八折，再送十元优惠券，顾客付五十四元。减去成本、佣金2.7元、运费8元和包装3元，每套只赚0.3元。|Plan 1: twenty percent off plus a 10-yuan coupon. The customer pays 54 yuan. After the cost, 2.70 commission, 8 shipping and 3 packaging, we make only 0.30 a set.
+方案二：打八折，送一双筷子，顾客付六十四元。减去成本、佣金3.2元、运费、包装和筷子1.5元，每套赚8.3元。|Plan 2: twenty percent off plus a pair of chopsticks. The customer pays 64 yuan. After the cost, 3.20 commission, shipping, packaging and 1.50 for the chopsticks, we make 8.30 a set.
+广告费一共五千元。按照方案一，大约要卖一万六千七百套才能保本；按照方案二，只要六百零三套。|Advertising comes to 5,000 yuan in total. Under Plan 1 we'd have to sell about 16,700 sets to break even. Under Plan 2, just 603.
+去年双十一，我们卖了两千一百套。|Last Double Eleven we sold 2,100 sets.
+所以我建议选方案二。|I therefore recommend Plan 2.
+可能的问题：别的牌子有一套差不多的，只卖五十九元，不过他们的盘子小一些。|Possible problem: another brand has a similar set for only 59 yuan, though its plates are smaller.
+办法：第一张图片上就写明盘子的大小，并且把筷子也拍进去。|What we can do: give the size of the plates in the very first picture and show the chopsticks in it too.
+如果前三天卖不到三百套，我们再讨论，但是先不要降价。|If we sell fewer than 300 sets in the first three days, we'll talk again, but shouldn't cut the price yet.
+说明：这里没有算税，也没有算退货。去年每一百套大约退六套，所以实际赚的会少一些。|Note: tax and returns aren't included. Last year about six sets in every hundred came back, so the real profit will be a little lower.
+## readcheck
+? 如果今年也卖两千一百套，哪个方案能赚钱？|If they sell 2,100 sets again this year, which plan makes money?
+- 两个都能|Both
++ 只有方案二|Only Plan 2
+- 两个都不能|Neither
+= Break-even is about 16,700 sets for Plan 1 and 603 for Plan 2. 2,100 lies in between.
+? 别的牌子更便宜，林安打算怎么办？|Another brand is cheaper. What does Alex plan to do?
+- 也卖五十九元|Sell at 59 yuan too
+- 把盘子做得小一点儿|Make the plates smaller
++ 让顾客看到盘子更大，还送筷子|Show customers that the plates are bigger and chopsticks are included
+= 第一张图片上就写明盘子的大小，并且把筷子也拍进去. A higher price needs a visible reason.
+? 实际赚的钱为什么会比8.3元少？|Why will the real profit be less than 8.30 a set?
++ 还有税和退货|There are also tax and returns
+- 广告费可能会涨|Advertising may cost more
+- 筷子可能不够|They may run out of chopsticks
+= 这里没有算税，也没有算退货.
+## natural
+这个产品的利润空间很小。|这个卖一个就赚几毛钱，不值得做。|We make a few cents on each one. It isn't worth it.|利润空间 is the phrase for reports. Around the table, a plain figure in 毛 wakes everybody up.
+请问可以给我更低的价格吗？|这已经是活动价了，再低我们就亏了。|This is already the sale price. Any lower and we'd lose money.|The seller's standard reply. It sounds true more often when you can say what the price includes.
+## speak
+A colleague wants to give every customer a ten-yuan coupon. Explain with numbers why that's a problem and offer something else.|这套盘子打八折以后，扣掉成本、佣金、运费和包装，只能赚十块左右。再送十块的券，就几乎不赚钱了。要不我们送一双筷子？成本才一块五，顾客也会觉得划算。
+## write
+Write three lines for a pricing memo: the price, what's left after costs, and the break-even number.|方案：售价六十四元，送一双筷子。减去进货、佣金、运费、包装和筷子的成本，每套赚8.3元。广告费五千元，卖出六百零三套就能保本，去年同一时间我们卖了两千一百套。
+## culture
+打八折 is not eighty percent off|A Chinese discount tells you what you still pay: 打八折 means paying eighty percent, so twenty percent off, and 打七五折 means paying seventy-five. During big online sales the discounts pile up: a sale price, a coupon, then 满减, money off when the total passes a certain amount. Shoppers get out their calculators, and so should sellers. In meetings keep 毛利率 (profit over price) and 加价率 (profit over cost) apart. If someone just says 五十个点, fifty points, ask which one they mean. Nobody minds the question, and plenty of people in the room will be glad you asked it.

@@ -10,20 +10,20 @@ You're choosing a place for lunch. A noodle shop near you has hundreds of good r
 湖南|Húnán|n|Hunan, a province known for spicy food|湖南菜常常比四川菜还辣。|Hunan food is often even spicier than Sichuan food.|湖南人, 湖南菜
 ## reading
 title: 一颗星|One star|review with owner's reply
-客人“小鹿”，一颗星：|Customer "Little Deer," one star:
+客人“小熊”，一颗星：|Customer "Little Bear," one star:
 太辣了！我才吃了两口，眼泪就下来了，喝了三瓶水也没用。服务员还笑我。再也不来了！|Way too spicy! Two bites in I had tears running down my face, and three bottles of water didn't help. And the server laughed at me. Never again!
 老板回答：|Reply from the owner:
-您好，我记得您。星期二中午，您跟女朋友一起来的。|Hello. I remember you. You came in with your girlfriend on Tuesday at lunchtime.
+您好，我记得您。星期二中午，您是跟女朋友来的。|Hello. I remember you. You came in with your girlfriend on Tuesday at lunchtime.
 我们的面有四种：“不辣”“有点儿辣”“很辣”和“你别点”。您点的是“你别点”。|Our noodles come in four kinds: "Not Spicy," "A Bit Spicy," "Very Spicy" and "Don't Order This." You ordered "Don't Order This."
 服务员问了您三遍，您说：“没问题，我是湖南人。”|The server asked you three times. You said, "No problem, I'm from Hunan."
 她没有笑您，她是担心您。那三瓶水，我们也没要钱。|She wasn't laughing at you. She was worried about you. And we didn't charge you for those three bottles of water.
 欢迎您再来，下次我请您吃“不辣”的。|Please come again. Next time I'll treat you to a "Not Spicy."
-小鹿又写：|Little Deer added:
+小熊又写：|Little Bear added:
 对不起，我不是湖南人，我女朋友是。那天我们第一次一起吃饭。|I'm sorry. I'm not from Hunan. My girlfriend is. It was the first time we'd eaten out together.
-面其实很香，我剩下的那碗，她一个人吃完了。现在换成五颗星。|The noodles actually smelled great. She finished the rest of mine all by herself. I'm changing this to five stars.
+面其实很好吃，我那碗她也吃完了。现在换成五颗星。|The noodles are actually really good. She finished my bowl too. I'm changing this to five stars.
 请别告诉她我哭了。|Please don't tell her I cried.
 ## readcheck
-? 小鹿的面为什么那么辣？|Why were Little Deer's noodles so spicy?
+? 小熊的面为什么那么辣？|Why were Little Bear's noodles so spicy?
 - 服务员拿错了|The server brought the wrong bowl
 + 他自己点了最辣的|He ordered the spiciest kind himself
 - 这家店只有辣的|The shop only does spicy noodles
@@ -34,7 +34,7 @@ title: 一颗星|One star|review with owner's reply
 - 他的家真的在湖南|His family really is in Hunan
 = 我不是湖南人，我女朋友是, and it was their first meal together.
 ? 关于水，哪个是对的？|Which is true about the water?
-- 小鹿觉得水太贵|Little Deer thought it was too expensive
+- 小熊觉得水太贵|Little Bear thought it was too expensive
 - 女朋友喝了三瓶|His girlfriend drank three bottles
 + 店里没要他的钱|The shop didn't charge him for it
 = 那三瓶水，我们也没要钱.

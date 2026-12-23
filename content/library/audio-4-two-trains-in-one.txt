@@ -1,0 +1,43 @@
+## goals
+Check that you're in the right car
+Catch where and when you can still change
+## scene
+You're on a high-speed train out of Shanghai. You've just put your bag up when the announcement starts, and people begin to look at their tickets.
+## words
+青岛|Qīngdǎo|n|Qingdao (coastal city in Shandong)|青岛的啤酒很有名。|Qingdao is famous for its beer.|去青岛
+烟台|Yāntái|n|Yantai (coastal city in Shandong)|烟台的苹果又大又甜。|Yantai apples are big and sweet.|去烟台
+车厢|chēxiāng|n|(train) car|我们在同一节车厢。|We're in the same car.|八号车厢
+济南|Jǐnán|n|Jinan (capital of Shandong)|我在济南读了四年大学。|I went to college in Jinan for four years.|到济南
+站台|zhàntái|n|platform|站台很长，走过去要五分钟。|The platform's so long that it takes five minutes to walk down it.|去站台
+## reading
+title: 一趟车，两个方向|One train, two destinations|train announcement
+广播: 各位旅客，欢迎乘坐本次列车。本次列车从上海开往青岛和烟台。请注意，是两个不同的方向。|Ladies and gentlemen, welcome aboard. This train is bound for Qingdao and Yantai. Please note that these are two different destinations.
+广播: 一到八号车厢去青岛，九到十六号车厢去烟台。|Cars 1 to 8 go to Qingdao. Cars 9 to 16 go to Yantai.
+广播: 八号和九号车厢中间没有门，不能通过。请您现在就看一下车票，确认自己没有坐错。|There's no door between cars 8 and 9, and you can't walk through. Please check your ticket now and make sure you're in the right place.
+广播: 如果坐错了，请不要着急。下一站是南京南站，停车六分钟。请您带好行李下车，从站台走到正确的车厢。|If you're in the wrong section, don't worry. The next stop is Nanjing South, where we stop for six minutes. Please take your luggage, get off, and walk along the platform to the correct car.
+广播: 列车到了济南，前后两部分就要分开，到那个时候再换就来不及了。|At Jinan the front and rear sections will separate, and it'll be too late to change.
+广播: 另外，餐车在五号车厢。九号以后的旅客过不去，可以用手机点餐，我们给您送到座位上。|The dining car is car 5. Passengers in cars 9 and above can't get to it, but you can order on your phone and we'll bring your meal to your seat.
+广播: 各位旅客，南京南站马上就要到了。需要换车厢的旅客，请提前到车门口等候。|Ladies and gentlemen, we'll shortly be arriving at Nanjing South. If you need to change cars, please go to the door now.
+广播: 再说一遍，去青岛，一到八号。去烟台，九到十六号。|Once again: for Qingdao, cars 1 to 8. For Yantai, cars 9 to 16.
+广播: 最后，请七号车厢的雷先生注意。您的朋友刚刚发现，他坐在十四号车厢。他行李很多，请您去站台接他一下。|Finally, would Mr. Lei in car 7 please note: your friend has just discovered that he's in car 14. He has a lot of luggage. Please meet him on the platform.
+## readcheck
+? 你要去烟台，现在坐在六号车厢，应该怎么办？|You're going to Yantai and you're sitting in car 6. What should you do?
+- 从车里走到九号车厢|Walk through the train to car 9
++ 在南京南站下车，走到后面的车厢|Get off at Nanjing South and walk to a rear car
+- 到济南再换|Change at Jinan
+= Yantai is cars 9 to 16, there's no way through, and at Jinan 就来不及了.
+? 车在南京南站停多长时间？|How long does the train stop at Nanjing South?
++ 六分钟|Six minutes
+- 八分钟|Eight minutes
+- 十六分钟|Sixteen minutes
+= 下一站是南京南站，停车六分钟. Eight and sixteen are car numbers.
+? 十号车厢的旅客想吃饭，怎么办？|What can a passenger in car 10 do to get a meal?
+- 去五号车厢|Go to car 5
+- 到南京南站下车买|Get off at Nanjing South to buy something
++ 用手机点，等人送来|Order by phone and have it brought
+= 九号以后的旅客过不去，可以用手机点餐.
+? 雷先生的朋友要去哪儿？|Where's Mr. Lei's friend going?
+- 烟台|Yantai
++ 青岛|Qingdao
+- 南京|Nanjing
+= He has to move from car 14 to join 雷先生 in car 7, in the Qingdao half.

@@ -945,11 +945,11 @@ hint: One specific memory says more than three big adjectives.
 @start 李老师: 来了？听说你星期天就要走了。|There you are. I hear you're leaving on Sunday.
 > 对，我来跟您说再见。|Say yes, you've come to say goodbye.|1|sit|Correct and simple. 告别 or 来看看您 would feel warmer for a farewell visit.
 > 是啊，时间过得真快。走以前，我想来看看您。|Say yes, time has flown, and you wanted to see the professor before leaving.|2|sit|来看看您 is what people say when they visit someone they respect. It makes the visit about the person, not the goodbye.
-> 对，终于可以回家了！|Say yes, you can finally go home!|0|finally|终于 says you've been longing for this day. Fine for a finished exam, less so to the person who taught you for a year.
+> 对，终于可以回家了！|Say yes, you can finally go home!|0|finally|终于 says you've been longing for this day. Fine for a finished exam, less so to the person who taught you for two years.
 @finally 李老师: 终于？看来我的作业真的太多了。|Finally? It seems I really did give you too much homework.
 > 不是不是，我是想家了，可是也舍不得走。|Say no, no, you're homesick but you don't want to leave either.|2|sit|舍不得走 is the word for this moment. Both feelings are true, and saying both is honest.
 > 是有点儿多。|Say it was a bit much, yes.|1|sit|Professor Li likes honesty, and this got half a smile. It's risky with a teacher who doesn't joke.
-@sit 李老师: 坐吧。这一年，你觉得自己最大的变化是什么？|Have a seat. What do you think has changed most about you this year?
+@sit 李老师: 坐吧。这两年，你觉得自己最大的变化是什么？|Have a seat. What do you think has changed most about you in these two years?
 > 我的汉语已经很好了。|Say your Chinese is already very good.|0|thanks|It may be, but let someone else say so. 进步了一些 or 比以前敢说了 sounds truer and more likeable.
 > 以前我怕说错，现在我先说，再说对。|Say you used to be afraid of mistakes, and now you speak first and correct yourself later.|2|thanks|You quoted the professor's own rule, 先说，再说对. No thank-you could be clearer.
 > 我胖了五公斤。|Say you've put on five kilos.|2|thanks|A joke at your own expense, and an entirely fair comment on Auntie Zhang's noodles. Humor fits this professor well.

@@ -1,0 +1,85 @@
+## goals
+Introduce yourself and your company in plain words
+Win back a listener who has stopped following you
+## scene
+A buyer from a department store arrives ten minutes early. 周经理 is still on the phone, so Alex has the visitor to himself, along with a company introduction he learned by heart last night.
+## words
+市场部|shìchǎngbù|n|marketing department|市场部一共有八个人。|There are eight people in the marketing department.|在市场部工作, 市场部经理
+实习生|shíxíshēng|n|intern|这个夏天，公司来了三个实习生。|Three interns joined the company this summer.|新来的实习生, 当实习生
+客户|kèhù|n|client; customer|下午有一位客户来看新杯子。|A client's coming this afternoon to look at the new cups.|老客户, 见客户
+产品|chǎnpǐn|n|product|我们的产品都是家里用的东西。|All our products are things you use at home.|新产品, 介绍产品
+负责|fùzé|v|to be responsible for|我负责给客户回邮件。|I'm in charge of answering clients' emails.|负责网站, 由谁负责
+成立|chénglì|v|to be founded; to set up|这家公司是十年前成立的。|This company was founded ten years ago.|刚成立, 成立公司
+久等|jiǔděng|v|to wait a long time (in apologies)|对不起，让您久等了。|I'm sorry to have kept you waiting.|让您久等了
+您贵姓|nín guìxìng|phr|May I ask your surname? (polite)|请问您贵姓？我记一下。|May I ask your surname? I'll write it down.|请问您贵姓
+## story
+林安: 您好！我叫林安，是市场部的实习生。请问您贵姓？|Hello! I'm Alex Lin, an intern in the marketing department. May I ask your name?
+孙女士: 我姓孙，是东方商场的。我来早了。|I'm Ms. Sun, from Dongfang Department Store. I'm early.
+林安: 孙女士，您请坐。周经理还在打电话。我先给您介绍一下我们公司吧。|Please have a seat, Ms. Sun. Manager Zhou is still on the phone. Let me tell you a bit about our company first.
+孙女士: 好，你说。|Sure, go ahead.
+林安: “新月家居是一家关心生活、关心家、关心明天的公司。我们相信，世界因为家而不同……”|"Xinyue Home is a company that cares about life, about home and about tomorrow. We believe that home makes the world different…"
+孙女士: 等一下。小林，你们卖什么？|Hold on. Xiao Lin, what do you sell?
+林安: 啊？|Sorry?
+孙女士: 你说了半天，我还不知道你们卖什么。|You've been talking for quite a while, and I still don't know what you sell.
+林安: 对不起，这段话我昨天练了一个晚上。简单地说，我们卖碗、杯子和勺子，都是家里每天用的东西。|I'm sorry, I spent all evening practicing that. Put simply, we sell bowls, cups and spoons, things people use at home every day.
+孙女士: 这样我就明白了。你们的碗跟别人的有什么不同？|Now I understand. How are your bowls different from everybody else's?
+林安: 我们的碗很轻，也不容易坏。我室友洗碗的时候掉了三次，那个碗现在还在用。|They're light, and they don't break easily. My roommate's dropped one three times doing the dishes, and we're still using it.
+孙女士: 哈哈，三次！那你在公司负责什么？|Ha, three times! And what do you do at the company?
+林安: 我负责听客人说话。有客人说勺子太大，放不进嘴里，我就告诉经理，后来我们做了小的。|I'm in charge of listening to customers. Some of them said our spoons were too big to fit in their mouths, so I told the manager, and later we made smaller ones.
+周经理: 孙女士，不好意思，让您久等了！|Ms. Sun, I'm so sorry to have kept you waiting!
+孙女士: 没关系，小林介绍得很清楚。我想先看看那个掉了三次的碗。|Not at all. Xiao Lin explained everything very clearly. I'd like to start with the bowl that was dropped three times.
+## check
+? 孙女士为什么说“等一下”？|Why does Ms. Sun say "hold on"?
+- 她觉得林安说得太快|She thinks Alex is talking too fast
++ 她没听出来公司卖什么|She couldn't tell what the company sells
+- 她不想等周经理了|She doesn't want to wait for Manager Zhou anymore
+= 你说了半天，我还不知道你们卖什么.
+? 林安怎么说明他们的碗不容易坏？|How does Alex show that their bowls don't break easily?
++ 他说了室友洗碗的事|He tells her about his roommate doing the dishes
+- 他让孙女士试了三次|He lets Ms. Sun try three times
+- 他说碗比别人的贵|He says the bowls cost more than others
+= 我室友洗碗的时候掉了三次，那个碗现在还在用. One real example does more than ten fine words.
+? 林安在公司负责什么？|What is Alex's job at the company?
+- 做新勺子|Making new spoons
+- 帮周经理接电话|Answering Manager Zhou's phone
++ 听客人的想法，再告诉经理|Hearing what customers think and telling the manager
+= 我负责听客人说话……我就告诉经理.
+## reading
+title: 新月家居：家里每天用的东西|Xinyue Home: things you use at home every day|company profile
+新月家居是一家上海公司，刚成立的时候只卖一种碗。|Xinyue Home is a Shanghai company. When it was first founded, it sold just one kind of bowl.
+现在我们卖碗、盘子、杯子、勺子和筷子。简单地说，就是你家厨房里每天都要用的东西。|Now we sell bowls, plates, cups, spoons and chopsticks. Put simply, they're the things your kitchen needs every day.
+我们的产品有三个好处。|Our products have three things going for them.
+第一，轻。老人和孩子都拿得动。|First, they're light. Older people and children can lift them easily.
+第二，好洗。我们不做口特别小的杯子，因为手放不进去。|Second, they're easy to wash. We don't make cups with very narrow mouths, because you can't get your hand in.
+第三，不贵。一个碗二十五块，坏了也不用难过。|Third, they aren't expensive. A bowl is twenty-five yuan, so there's no need to be sad if it breaks.
+新产品是怎么来的？每个月，我们请十位客人到公司喝茶，聊聊家里的碗和杯子。|Where do our new products come from? Every month we invite ten customers to the office for tea, and we chat about the bowls and cups they have at home.
+他们觉得哪儿不方便，我们就改哪儿。|Whatever they find inconvenient, we change.
+我们的客户有商场、饭馆和学校，也有很多家庭。|Our clients include department stores, restaurants and schools, as well as many families.
+您想看产品，可以去我们的店，也可以上网看。|To see our products, visit one of our stores or look online.
+如果您想跟我们见面，请给市场部打电话，或者写邮件。|If you'd like to meet us, please call or email the marketing department.
+办公室在十二层，电梯出来往左走。欢迎您来喝茶！|The office is on the twelfth floor. Turn left out of the elevator. Come and have tea with us!
+## readcheck
+? 新月家居为什么不做口特别小的杯子？|Why doesn't Xinyue Home make cups with very narrow mouths?
+- 不好看|They don't look nice
+- 太贵|They're too expensive
++ 不好洗|They're hard to wash
+= 第二，好洗……因为手放不进去.
+? 公司每个月请客人喝茶，是为了什么？|Why does the company invite customers to tea every month?
++ 想知道产品哪儿需要改|To find out what needs changing in its products
+- 想卖茶给他们|To sell them tea
+- 想请他们来公司工作|To offer them jobs
+= 他们觉得哪儿不方便，我们就改哪儿.
+? 一家饭馆想跟公司见面，应该怎么做？|A restaurant would like a meeting. What should it do?
+- 去店里等经理|Wait for the manager in a store
++ 给市场部打电话或者写邮件|Call or email the marketing department
+- 每个月来喝一次茶|Come for tea once a month
+= 如果您想跟我们见面，请给市场部打电话，或者写邮件.
+## natural
+我在新月家居公司的市场部工作。|我是新月家居的，做市场。|I'm with Xinyue Home, in marketing.|Company first, then what you do: 我是…的，做… is how people introduce themselves out loud. 做市场, 做设计 and 做销售 all work.
+你叫什么名字？|您怎么称呼？|What should I call you?|With a client, asking 你叫什么名字 can sound like a teacher or a police officer. 您怎么称呼 or 您贵姓 lets the other person choose how to be addressed.
+## speak
+A visitor asks what your company does. Say who you are, what it sells and one real example of why it's good.|您好，我是新月家居的林安，做市场的。我们卖碗和杯子，都是家里每天用的东西。我们的碗特别轻，我家那个掉了三次都没坏。
+## write
+Write a three-sentence introduction of yourself for a new work group chat: name, department, what people can ask you about.|大家好，我是市场部新来的实习生林安，星期一到星期三在公司。我负责给国外客户回邮件，有英语方面的问题可以找我。请大家多多关照！
+## culture
+What do you actually sell?|Company introductions in China, as in most places, can float off into big words about dreams, quality and service. A buyer hears several of them every day. The sentence that works begins 简单地说, "put simply", followed by nouns: bowls, cups, spoons. As for names, the polite answer to 您贵姓 is 我姓林. Older people may say 免贵姓林, a modest set phrase, but nobody expects it from you. People in the office will then call you 小林 if you're young, and you can call them surname plus title. If you don't know the title, 孙女士 or 孙先生 is safe.

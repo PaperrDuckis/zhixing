@@ -1,0 +1,46 @@
+## goals
+Ask for a repair politely and firmly
+Agree on who pays, and how
+## scene
+何苗 rents a small apartment. The hot water stopped yesterday, and her landlord isn't in any hurry.
+## words
+热水器|rèshuǐqì|n|water heater|热水器坏了，今天洗不了澡。|The water heater's broken. No showers today.|修热水器
+合同|hétong|n|contract|租房以前，要把合同看清楚。|Read the contract carefully before you rent.|租房合同, 签合同
+零件|língjiàn|n|part; component|这个零件太小，很难找。|This part's so small, it's hard to find.|换零件
+发票|fāpiào|n|official receipt; invoice|师傅，请给我开一张发票。|Could you write me an official receipt, please?|开发票
+## reading
+title: 热水器坏了|The water heater's broken|chat with a landlord
+何苗，周一20:15：孙先生，您好！热水器从昨天开始就没有热水了。您看什么时候能找人来修一下？|He Miao, Monday 8:15 p.m.: Hello Mr. Sun! There's been no hot water since yesterday. When could you get someone to come and fix the water heater?
+孙先生，21:40：现在天气这么热，洗冷水澡对身体好，哈哈。|Mr. Sun, 9:40 p.m.: It's so hot these days. Cold showers are good for you, haha.
+何苗：我也想身体好。可是我妈妈明天来住一个星期，她六十五岁了。|He Miao: I'd love to be healthy too. But my mother's coming tomorrow for a week, and she's sixty-five.
+孙先生：热水器是去年刚换的，不应该坏啊。是不是你使用的方法不对？|Mr. Sun: That heater was new last year. It shouldn't be broken. Maybe you're not using it right?
+何苗：您看这张照片，上面一直写着“E3”。说明书上说，E3是机器内部的问题，跟使用方法没有关系。|He Miao: Take a look at this photo. It keeps showing "E3". According to the manual, E3 is an internal fault and has nothing to do with how it's used.
+何苗：另外，合同第六条说，家里的电器自己坏了，由房东负责修理。|He Miao: Also, clause 6 of the contract says that if an appliance breaks down on its own, the landlord is responsible for the repair.
+孙先生：你看得真仔细。|Mr. Sun: You've certainly read it carefully.
+孙先生：这样吧，我认识一个师傅，周四能来。钱你先付，下个月从房租里减。|Mr. Sun: Here's what we'll do. I know a repairman who can come Thursday. You pay him first and take it off next month's rent.
+何苗：从房租里减没问题，但是周四太晚了。如果我自己找人，明天上午就能来，行吗？|He Miao: Taking it off the rent is fine, but Thursday's too late. If I find someone myself, they can come tomorrow morning. Is that OK?
+孙先生：不超过三百就行，超过了先给我打电话。记得要发票。|Mr. Sun: Fine as long as it's no more than 300. If it is, call me first. And make sure you get a receipt.
+何苗，周二11:20：修好了！换了一个小零件，一共一百六。这是发票。|He Miao, Tuesday 11:20 a.m.: It's fixed! They replaced one small part, 160 in all. Here's the receipt.
+孙先生：才一百六？！我那个师傅每次都收我三百五！|Mr. Sun: Only 160?! My guy charges me 350 every time!
+孙先生：小何，快把你这个师傅的电话发给我。|Mr. Sun: Xiao He, quick, send me your repairman's number.
+## readcheck
+? 何苗怎么证明不是她的错？|How does He Miao show it isn't her fault?
++ 她查了说明书上“E3”的意思|She looked up "E3" in the manual
+- 她说热水器太旧了|She says the heater's too old
+- 她请师傅写了说明|She got a repairman to write a statement
+= 说明书上说，E3是机器内部的问题，跟使用方法没有关系.
+? 修热水器的钱最后由谁出？|Who ends up paying for the repair?
+- 何苗，因为是她找的师傅|He Miao, because she found the repairman
+- 两个人一人一半|They split it
++ 房东，从下个月的房租里减|The landlord, through next month's rent
+= She pays first, but it comes off the rent (从房租里减).
+? 何苗为什么不同意周四修？|Why won't He Miao wait until Thursday?
+- 周四她要上班|She has to work on Thursday
++ 妈妈周二就来了|Her mother's arriving on Tuesday
+- 房东的师傅太贵了|The landlord's repairman is too expensive
+= On Monday she says 我妈妈明天来住一个星期. She only learns his price later.
+? 孙先生最后为什么要电话？|Why does Mr. Sun want the number at the end?
++ 他以后也想找便宜的师傅|He wants to use the cheaper repairman himself
+- 他想问修得好不好|He wants to ask whether the job was done well
+- 他不相信发票|He doesn't trust the receipt
+= 我那个师傅每次都收我三百五！

@@ -1,0 +1,37 @@
+## goals
+Read a postcard and notice who gets home first, the writer or the card
+## scene
+Your friend Xiaomin spent a winter week in Harbin and mailed this card to her grandmother. Her grandmother shows it to you.
+## words
+哈尔滨|Hā'ěrbīn|n|Harbin (a cold city in northeast China)|哈尔滨的冬天非常冷。|Winters in Harbin are extremely cold.|去哈尔滨
+零下|língxià|n|below zero|今天零下五度，多穿点儿。|It's five below today. Bundle up.|零下二十度
+冰灯|bīngdēng|n|ice lantern; lit-up ice sculpture|我们明天去看冰灯吧。|Let's go see the ice lanterns tomorrow.|看冰灯
+明信片|míngxìnpiàn|n|postcard|我给你写了一张明信片。|I wrote you a postcard.|写明信片, 一张明信片
+冰棍|bīnggùn|n|ice pop; popsicle|天太热了，我们去买冰棍吧！|It's so hot. Let's go buy popsicles!|吃冰棍
+拍|pāi|v|to take (photos)|别拍我，我还没准备好呢。|Don't take my picture, I'm not ready.|拍照, 多拍几张
+## reading
+title: 给奶奶的明信片|A postcard to Grandma|postcard
+奶奶：|Dear Grandma,
+您好吗？我在哈尔滨！今天零下二十二度。|How are you? I'm in Harbin! It's -22°C today.
+我穿了三条裤子，走路很慢，也坐不下来。|I'm wearing three pairs of pants. I walk very slowly and I can't sit down.
+昨天晚上看了冰灯，红的、绿的、黄的，真漂亮！我想多拍几张，但是手机也怕冷，一拿出来就没电了。|Last night I saw the ice lanterns, red and green and yellow. So beautiful! I wanted to take more photos, but my phone hates the cold too. It died as soon as I took it out.
+这儿的人在外面吃冰棍，边走边吃。我也吃了一个，不冷，真的！|People here eat ice pops outdoors, walking down the street. I had one too. It wasn't cold, honest!
+我星期天坐飞机回家。明信片走得慢，它到的时候，我可能已经在您旁边吃饺子了。|I'm flying home on Sunday. Postcards are slow. By the time this gets there, I may already be sitting next to you eating dumplings.
+那时候您别说“我知道了”，我还想再给您说一次。|When it does, please don't say "I know." I'll want to tell you all of it again.
+小敏|Xiaomin
+## readcheck
+? 她为什么没拍很多照片？|Why didn't she take many photos?
+- 冰灯不好看|The ice lanterns weren't pretty
++ 手机太冷，没电了|Her phone got too cold and died
+- 她忘了拿手机|She forgot her phone
+= 手机也怕冷，一拿出来就没电了.
+? 小敏觉得谁先到家？|Who does Xiaomin think will get home first?
++ 她自己|She will
+- 明信片|The postcard
+- 一样快|They'll arrive at the same time
+= 明信片走得慢，它到的时候，我可能已经在您旁边吃饺子了.
+? 她想让奶奶做什么？|What does she want Grandma to do?
+- 来哈尔滨找她|Come and join her in Harbin
+- 别告诉别人|Not tell anyone
++ 再听她说一次|Listen to it all again
+= 您别说“我知道了”，我还想再给您说一次.

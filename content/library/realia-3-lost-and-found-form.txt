@@ -1,0 +1,45 @@
+## goals
+Read a filled-in lost property form
+## scene
+A lost property form at a metro station. The top half was filled in by a ten-year-old, the bottom half by the staff.
+## words
+失物|shīwù|n|lost property|失物都放在二号口的办公室。|Lost property is kept in the office at Exit 2.|找失物, 失物登记
+登记|dēngjì|v|to register; to sign in|进楼以前请先登记。|Please sign in before you enter the building.|登记姓名, 登记表
+车厢|chēxiāng|n|train car|最后一节车厢人最少。|The last car is the least crowded.|第一节车厢
+扔|rēng|v|to throw away|那个旧箱子别扔，我还要用。|Don't throw that old box away. I still need it.|扔东西, 扔了
+## reading
+title: 地铁失物登记表|Metro lost property form|form
+姓名：周小天。年龄：十岁。|Name: Zhou Xiaotian. Age: ten.
+丢了什么：蓝色书包一个，上面有一只大熊猫。|Item lost: one blue backpack with a giant panda on it.
+什么时候丢的：星期一下午四点半。|When: Monday, 4:30 p.m.
+在哪儿丢的：八号线第三节车厢。我下车的时候只记得拿足球。|Where: Line 8, third car. When I got off I only remembered my soccer ball.
+包里有什么：两本书、六支铅笔、半个面包、一把伞，还有数学作业。|Contents: two books, six pencils, half a bread roll, an umbrella and my math homework.
+数学作业我已经全做完了，做得很认真。请你们一定要告诉我的老师。|I'd already finished all my math homework, and I did it very carefully. Please be sure to tell my teacher.
+找到以后给谁打电话：妈妈。请不要打给爸爸。|Who to call when it's found: Mom. Please don't call Dad.
+下面由工作人员填写：|Staff use only:
+星期一晚上八点，在最后一站找到了书包。书、铅笔和伞都在。|Backpack found at the last station, Monday, 8 p.m. Books, pencils and umbrella all there.
+面包不能放到明天，我们扔了。|The bread wouldn't keep until tomorrow, so we threw it out.
+数学作业也在，一共十二道题，一个字都没写。|The math homework's there too. Twelve problems, not a word written.
+已经给妈妈打了电话。明天早上七点到晚上九点，请带这张表来二号口拿。|We've called his mom. Please bring this form to Exit 2 tomorrow, between 7 a.m. and 9 p.m., to pick it up.
+作业的事，我们没跟妈妈说。小天，今天晚上快写吧。|We didn't mention the homework to your mom. Xiaotian, get it done tonight.
+## readcheck
+? 哪个东西小天拿不回来了？|Which thing won't Xiaotian get back?
+- 伞|The umbrella
+- 数学作业|The math homework
++ 面包|The bread
+= 面包不能放到明天，我们扔了. Everything else is still in the bag.
+? 工作人员发现小天说错了什么？|What did the staff find wasn't true?
++ 他的作业没有做|His homework wasn't done
+- 他在别的车厢丢了包|He lost the bag in a different car
+- 包里没有铅笔|There were no pencils in the bag
+= He wrote 已经全做完了, but the staff found 一个字都没写.
+? 妈妈现在知道什么？|What does Mom know now?
+- 作业没写，但是书包找到了|The homework isn't done, but the backpack's been found
++ 书包找到了|The backpack's been found
+- 小天的足球丢了|Xiaotian's soccer ball is lost
+= 已经给妈妈打了电话, but 作业的事，我们没跟妈妈说.
+? 去拿书包的时候要带什么？|What do you need to bring to pick up the backpack?
+- 妈妈的手机|Mom's phone
+- 学生证|A student ID
++ 这张表|This form
+= 请带这张表来二号口拿.

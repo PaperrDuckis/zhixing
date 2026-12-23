@@ -1,5 +1,5 @@
 import { useEffect } from 'react'
-import { db, getKv } from '../lib/db'
+import { byDay, db, getKv } from '../lib/db'
 import { C } from '../lib/content'
 import { coverage, skillMap, streak, todaysPlan, weakest, type Profile } from '../lib/study'
 import { t, useLive, useSettings, set, pledged } from '../lib/store'
@@ -13,7 +13,7 @@ export default function Today() {
   const s = useSettings()
   const d = useLive(async () => {
     const [plan, time, profile, st, weak, map, leave, last] = await Promise.all([getKv<any>('today', null), db.time.toArray(), getKv<Profile | null>('profile', null), streak(), weakest(), skillMap(), getKv<string>('departure', ''), getKv<{ href: string; title: string } | null>('last', null)])
-    const tm = new Map(time.map(r => [r.id, r.seconds])), now = Date.now(), due = await db.cards.where('due').below(now).count()
+    const tm = byDay(time), now = Date.now(), due = await db.cards.where('due').below(now).count()
     return { plan, sec: tm.get(today()) ?? 0, week: Array.from({ length: 7 }, (_, i) => tm.get(dayAgo(6 - i)) ?? 0), profile, st, weak, cov: coverage(map), n: map.size, leave, last, due }
   }, [s.goal, s.path], null as any)
   const fresh = d?.plan?.day === today() && d.plan.min === s.goal && d.plan.path === s.path
@@ -22,7 +22,7 @@ export default function Today() {
   const h = new Date().getHours(), hi = h < 5 ? ['夜深了', 'Up late'] : h < 11 ? ['早上好', 'Good morning'] : h < 13 ? ['中午好', 'Good day'] : h < 18 ? ['下午好', 'Good afternoon'] : ['晚上好', 'Good evening']
   const next = d.plan.blocks.find((b: any) => !d.plan.done.includes(b.kind)), lv = Math.max(1, Math.min(4, d.profile?.levels.rec ?? 1)), pool = C.words.filter(w => w.l === lv && [...w.w].every(c => HAN.test(c))), w = pool[Math.floor(Date.now() / DAY) % Math.max(1, pool.length)]
   const days = d.leave ? Math.ceil((+new Date(d.leave + 'T00:00') - Date.now()) / DAY) : 0
-  return <main className="page wide">
+  return <main id="main" tabIndex={-1} className="page wide">
     <header className="mb-6 flex items-start justify-between gap-2"><div><h1 className="text-[2.1rem]" lang="zh" style={{ fontFamily: 'var(--zhserif)' }}>{hi[0]}{s.name ? `，${s.name}` : ''}</h1><p className="muted">{t(hi[1] + '. ', '')}{fmtMin(d.sec)} / {s.goal} min{s.game && d.st > 0 ? t(` · ${d.st}-day streak`, ` · 连续 ${d.st} 天`) : ''}{days > 0 ? t(` · ${days} days to Shanghai`, ` · 离上海还有 ${days} 天`) : ''}</p></div><div className="flex"><a className="icon" href="#/search" aria-label={t('Search', '搜索')}><Icon n="search" /></a><a className="icon" href="#/settings" aria-label={t('Settings', '设置')}><Icon n="gear" /></a></div></header>
     {pledged() && <a href="#/pledge" className="mb-5 block rounded-xl bg-goldbg px-4 py-3">只说中文！{t('', '语言誓约进行中')}</a>}
     <div className="grid gap-x-8 lg:grid-cols-[3fr_2fr]"><div>

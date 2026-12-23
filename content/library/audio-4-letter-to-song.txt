@@ -1,0 +1,43 @@
+## goals
+Pick practical notices out of a radio program
+Follow a small mystery to its answer
+## scene
+Lunchtime on a university campus. The student radio station is on in the cafeteria, and gradually people stop talking.
+## words
+广播站|guǎngbōzhàn|n|(campus) radio station|她每天中午在广播站工作。|She works at the campus radio station every lunchtime.|校园广播站
+信封|xìnfēng|n|envelope|信封上没有写地址。|There's no address on the envelope.|一个信封
+礼堂|lǐtáng|n|auditorium|今天的晚会在礼堂举行。|This evening's show is in the auditorium.|学校礼堂
+猜|cāi|v|to guess|你猜这是谁写的？|Guess who wrote this.|猜对了
+## reading
+title: 一封给小宋的信|A letter for Xiao Song|campus radio
+主持人: 同学们中午好，这里是校园广播站。先说两个通知，再说一封信。|Good afternoon, everyone. This is campus radio. Two notices first, and then a letter.
+主持人: 第一，今天晚上礼堂的电影改到明天，还是七点，票不用换。|First, tonight's movie in the auditorium has been moved to tomorrow. It's still at seven, and your ticket's still good.
+主持人: 第二，北门外面今天下午两点开始修路，骑车的同学请走东门。|Second, roadwork starts outside the north gate at two this afternoon. If you're on a bike, please use the east gate.
+主持人: 现在说信。今天早上，图书馆的阿姨在一本书里发现了一封信，信封上写着，给小宋。没有写是谁给的。|Now, the letter. This morning one of the library cleaners found a letter inside a book. The envelope says "To Xiao Song". It doesn't say who it's from.
+主持人: 请放心，我们没有打开。不过，全校姓宋的同学有两百多位。请写信的人下午五点以前来拿，我们不问名字，也不笑。|Don't worry, we haven't opened it. But there are more than two hundred students named Song on campus. Would the writer please pick it up before five? We won't ask your name, and we won't laugh.
+主持人: 好，先听一首歌。|All right, here's a song.
+主持人: 我们又回来了。写信的人没来，姓宋的来了四位，都说信是给自己的。|We're back. The writer hasn't turned up, but four Songs have, and they all say the letter's for them.
+主持人: 我们就问，信在哪本书里？三位猜是小说，只有一位女生说，是法语词典，因为她每天都借那一本。|So we asked, "Which book was it in?" Three of them guessed a novel. Only one, a young woman, said it was the French dictionary, because that's the one she uses every day.
+主持人: 信给她了。她看完以后，请我们帮她回一句话。|We gave it to her. When she'd read it, she asked us to pass on a reply.
+主持人: 她说，好，星期六见。还有，下次直接发微信，不用等我查到那一页。|She said, "OK, see you Saturday. And next time just message me. Don't wait for me to look up a word on that page."
+## readcheck
+? 今天晚上的电影怎么了？|What's happened to tonight's movie?
+- 取消了，可以退票|It's canceled and you can get a refund
++ 改到明天晚上七点|It's been moved to seven tomorrow evening
+- 换到图书馆去放|It's been moved to the library
+= 改到明天，还是七点，票不用换.
+? 今天下午骑车应该走哪个门？|Which gate should cyclists use this afternoon?
+- 北门|The north gate
+- 哪个门都可以|Either one
++ 东门|The east gate
+= 北门外面今天下午两点开始修路，骑车的同学请走东门.
+? 他们怎么知道信是给那位女生的？|How did they know the letter was for that student?
++ 她知道信在哪本书里|She knew which book it was in
+- 信封上有她的照片|Her photo was on the envelope
+- 她认识写信的人的字|She recognized the handwriting
+= The others guessed. She said 法语词典，因为她每天都借那一本.
+? 她对写信的人是什么态度？|How does she feel about the writer?
+- 她很生气，不想见他|She's angry and won't see him
++ 她愿意跟他见面|She's happy to meet him
+- 她不知道他是谁|She has no idea who he is
+= 好，星期六见. And she tells him to message her next time.

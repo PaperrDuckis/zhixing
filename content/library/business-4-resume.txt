@@ -1,0 +1,87 @@
+## goals
+Describe your experience with facts and numbers, not big words
+Write a cover note in Chinese
+## scene
+苏菲 has found an internship she really wants, with a company that imports wine. Applications close tonight. Her résumé is beautiful, and about half of it is true.
+## words
+求职信|qiúzhíxìn|n|cover letter|求职信要写得短，一页就够了。|Keep a cover letter short. One page is enough.|写求职信, 一封求职信
+简历|jiǎnlì|n|résumé|她花了一个晚上改简历。|She spent a whole evening revising her résumé.|改简历, 中文简历
+精通|jīngtōng|v|to have mastered; to be expert in|他精通三种语言，一直做翻译。|He's mastered three languages and has always worked as a translator.|精通中文, 精通电脑
+熟练|shúliàn|adj|skilled; proficient|用了半年，她现在做表格很熟练。|After six months she's very good at making spreadsheets.|熟练使用, 不太熟练
+经历|jīnglì|n|experience|工作经历从最近的一份开始写。|List your work experience starting with the most recent job.|实习经历, 工作经历
+组织|zǔzhī|v|to organize|去年的运动会是她组织的。|She organized last year's sports day.|组织活动, 组织比赛
+赞助|zànzhù|v|to sponsor|这次晚会是三家公司赞助的。|Three companies sponsored the show.|找人赞助, 提供赞助
+证件照|zhèngjiànzhào|n|ID-style photo|简历上最好用证件照。|It's best to use an ID-style photo on a résumé.|拍证件照, 一张证件照
+夸大|kuādà|v|to exaggerate|简历可以写得好看，但是不能夸大。|A résumé can look good, but it mustn't exaggerate.|夸大事实, 夸大能力
+酒类|jiǔlèi|n|alcoholic drinks (as a category)|酒类产品不能卖给孩子。|Alcoholic drinks can't be sold to children.|酒类市场, 酒类公司
+## story
+苏菲: 简历写好了！一页，很漂亮吧？今天晚上十二点以前就得发出去。|My résumé's done! One page. Beautiful, isn't it? It has to go out by midnight tonight.
+林安: “精通中文、英文和西班牙语。”苏菲，你会说西班牙语？|"Mastery of Chinese, English and Spanish." Sophie, you speak Spanish?
+苏菲: 去年夏天，我去那儿玩了两个星期。|I went there for two weeks last summer.
+陈雨欣: 那叫旅游，不叫精通。面试官要是忽然跟你说西班牙语，怎么办？|That's called a vacation, not mastery. What if the interviewer suddenly speaks Spanish to you?
+苏菲: 我就笑。我笑得很好看。|I'll smile. I have a lovely smile.
+陈雨欣: 我写了三年文章，都不敢说自己“精通中文”。|I've been writing articles for three years, and even I wouldn't dare say I've "mastered" Chinese.
+林安: 不如写你真正能做的事，比如“能用中文开会、写邮件”。|You'd do better to say what you can actually do, like "can take part in meetings and write emails in Chinese".
+苏菲: 可是别人都写得那么厉害。我写得这么老实，谁会看啊？|But everybody else makes themselves sound so impressive. If I'm this honest, who's going to read it?
+陈雨欣: 用数字啊。你这儿写着“组织过活动”，什么活动？来了多少人？|Use numbers. It says here "organized an event". What event? How many people came?
+苏菲: 法国电影周。五个晚上，六百多个学生。钱不够，我一家一家地跑，找了三家餐厅赞助。|A French film week. Five evenings, over six hundred students. We didn't have enough money, so I went from restaurant to restaurant and got three to sponsor us.
+林安: 这么厉害的事，你只写了五个字？|You did something that impressive and gave it five characters?
+苏菲: 我以为那个不重要。我把地方留给照片了。|I didn't think it mattered. I left the space for my photo.
+林安: 对了，这张照片……你戴着太阳镜，后面是海。|Speaking of which, this photo… You're in sunglasses, with the sea behind you.
+陈雨欣: 好看是好看，可是你应聘的是卖酒，不是卖太阳镜。换成证件照，电影周放在最上面。|It's a nice photo, but you're applying to sell wine, not sunglasses. Use an ID photo instead, and put the film week at the top.
+苏菲: 好吧，都改。那西班牙语呢？|All right, I'll change everything. What about the Spanish?
+林安: 写“会用西班牙语点菜”。|Put "can order food in Spanish".
+陈雨欣: 苏菲，别听他的，删掉。|Sophie, don't listen to him. Delete it.
+## check
+? 陈雨欣说“我都不敢说自己精通中文”，是什么意思？|What does Chen Yuxin mean by "even I wouldn't dare say I've mastered Chinese"?
+- 她的中文不好|Her Chinese isn't good
++ “精通”这个词太大，不能随便用|精通 is too big a word to use lightly
+- 简历上不应该写语言|Languages don't belong on a résumé
+= 我写了三年文章，都不敢说. If a native-speaking writer hesitates, a learner should too.
+? 为什么电影周应该放在最上面？|Why should the film week go at the top?
++ 它最能说明苏菲的能力|It shows best what Sophie can do
+- 卖酒的公司喜欢电影|The wine company likes movies
+- 它是最近的一次旅游|It was her most recent trip
+= Five evenings, six hundred students, three sponsors: facts that anyone can picture and check.
+? 照片有什么问题？|What's wrong with the photo?
+- 苏菲不好看|Sophie doesn't look good in it
+- 照片太旧了|It's too old
++ 不适合用在简历上|It isn't suitable for a résumé
+= 好看是好看，可是……换成证件照.
+## reading
+title: 应聘市场部实习生：苏菲|Application for marketing intern: Sophie|cover note (email)
+尊敬的招聘负责人：|Dear Hiring Manager,
+您好！我叫苏菲，法国人，现在在上海学习中文和商务。我在招聘网站上看到贵公司正在招市场部实习生，很想申请这个岗位。|My name is Sophie. I'm French, and I'm studying Chinese and business in Shanghai. I saw on a job site that you're looking for a marketing intern, and I'd very much like to apply.
+我认为自己适合这份工作，原因有三个。|I believe I'm right for the job, for three reasons.
+第一，我组织过大活动。今年三月，我在学校办了五个晚上的法国电影周，一共来了六百二十位学生。钱不够，我联系了十一家餐厅，其中三家愿意赞助，一共八千元。|First, I've organized a large event. This March I ran a five-evening French film week at my university, and 620 students came. We were short of money, so I contacted eleven restaurants. Three agreed to sponsor us, for a total of 8,000 yuan.
+第二，我从小就听家里人谈酒，知道哪些话普通顾客听不懂，应该怎么说得简单一点儿。|Second, I grew up hearing my family talk about wine. I know which words ordinary customers don't understand and how to put them more simply.
+第三，我能用中文工作。开会、写邮件都没有问题，不过写长报告的时候，还需要同事帮我检查。|Third, I can work in Chinese. Meetings and emails are no problem, though I still need a colleague to check my longer reports.
+我也有不足：我没有做过销售，对中国的酒类市场了解得也不够。所以最近我把贵公司网店的顾客评价读了一遍，整理出了二十条有用的意见。如果有机会，希望能当面跟您聊聊。|I have gaps too. I've never worked in sales, and I don't know enough about the Chinese wine market. So I've been reading the customer reviews in your online store and have picked out twenty useful comments. I'd be glad to discuss them with you in person.
+我每周可以工作三天，至少半年。实习需要的手续，我会先跟学校确认。|I can work three days a week for at least six months. I'll check with my university first about the paperwork an internship requires.
+简历在附件里。感谢您抽时间看我的邮件，期待您的回复！|My résumé is attached. Thank you for taking the time to read this. I look forward to hearing from you.
+苏菲|Sophie
+## readcheck
+? 苏菲联系的餐厅里，有多少家没有赞助？|How many of the restaurants Sophie contacted didn't sponsor her?
+- 三家|Three
++ 八家|Eight
+- 十一家|Eleven
+= 我联系了十一家餐厅，其中三家愿意赞助. Eleven minus three.
+? 关于自己的中文，苏菲怎么写？|What does Sophie say about her Chinese?
+- 她精通中文|That she's mastered it
+- 她只会聊天儿|That she can only chat
++ 能开会、写邮件，长报告要别人检查|She can handle meetings and emails, but needs someone to check long reports
+= 开会、写邮件都没有问题，不过写长报告的时候，还需要同事帮我检查.
+? 她怎么让“不了解市场”听起来没那么糟？|How does she make "I don't know the market" sound less bad?
++ 她说明自己已经开始学了|She shows she's already started learning
+- 她说这一点不重要|She says it doesn't matter
+- 她说公司会教她|She says the company will teach her
+= 所以最近我把贵公司网店的顾客评价读了一遍. A gap followed by 所以 becomes a plan.
+## natural
+我具有很强的沟通能力。|我每周要跟三个部门开会，把他们的意见整理成一页纸。|Every week I meet with three departments and turn their comments into one page.|沟通能力强 is on nearly every résumé. Describe one thing you did, and readers will come up with the phrase themselves.
+我想要这份工作。|我对这个岗位很感兴趣。|I'm very interested in this position.|想要 sounds like a child in a toy store. 对…很感兴趣 is the standard phrase in a cover note, and 希望能有机会加入贵公司 is a good way to close.
+## speak
+"Tell me about something you organized." Answer with numbers.|去年我组织了一次法国电影周，一共五个晚上，来了六百多个学生。最难的是钱不够，我跑了十一家餐厅，找到了三家愿意赞助的。后来学校问我明年还办不办。
+## write
+Write a three-sentence message to a recruiter on a job site: who you are, one relevant fact, one question.|您好！我是美国留学生林安，学商务，在上海的新月家居实习了一年，负责英文网站和国外客户的邮件。看到贵公司在招海外市场实习生，我很感兴趣。请问这个岗位每周需要来几天？
+## culture
+What goes on a Chinese résumé|A Chinese résumé often carries more personal detail than an American one: an ID-style photo, date of birth, hometown, sometimes height or political affiliation. How much is needed depends on the employer. State-owned companies may have a form with a box for everything, while many international and tech firms want a single page without a photo. If you're unsure, a neat photo does no harm and your ID number should stay off. As for language level, an HSK result is clearer than 精通 or 流利. Many applications go through chat-style job apps, where your first message counts for more than the file.

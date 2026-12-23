@@ -1,0 +1,45 @@
+## goals
+Read an invitation and find the version that counts
+## scene
+Your colleague's daughter 朵朵 is turning eight. She wrote the invitation herself, in purple. Her mother has gone through it with a black pen.
+## words
+邀请|yāoqǐng|v|to invite|他邀请我们去他家过年。|He's invited us to his home for Chinese New Year.|邀请朋友, 收到邀请
+过敏|guòmǐn|v|to be allergic|我对牛奶过敏，不能喝奶茶。|I'm allergic to milk, so I can't drink milk tea.|对鸡蛋过敏
+家长|jiāzhǎng|n|parent (of a schoolchild)|老师请家长星期五去学校。|The teacher's asked the parents to come in on Friday.|学生家长
+羡慕|xiànmù|v|to envy|我真羡慕你，星期一不用上班。|I really envy you. You don't have to work on Mondays.|羡慕别人, 很羡慕
+## reading
+title: 我八岁了！|I'm turning eight!|invitation with corrections
+朵朵：亲爱的同学，这个星期六是我的生日，我邀请你来我家！|Duoduo: Dear classmate, This Saturday is my birthday and I'm inviting you to my house!
+朵朵：时间是下午两点到晚上十二点。|Duoduo: It's from 2 in the afternoon to 12 at night.
+妈妈：到下午五点。|Mom: To 5 p.m.
+朵朵：请带一个很大很大的礼物。|Duoduo: Please bring a really, really big present.
+妈妈：请不要买礼物。画一张画儿送给她就很好。|Mom: Please don't buy a present. A picture you've drawn for her would be lovely.
+朵朵：我们只吃蛋糕、糖和冰激凌。|Duoduo: We're only having cake, candy and ice cream.
+妈妈：也有饺子和水果。对牛奶或者鸡蛋过敏的小朋友，请家长先告诉我。|Mom: And dumplings and fruit. If your child is allergic to milk or eggs, please let me know first.
+朵朵：我家有一只大狗，你们可以骑它。|Duoduo: We have a big dog. You can ride him.
+妈妈：不能骑。怕狗的小朋友别担心，那天下午它在奶奶家。|Mom: No riding. If you're scared of dogs, don't worry. He'll be at Grandma's that afternoon.
+朵朵：吃完饭我们在沙发上跳！|Duoduo: After we eat we're going to jump on the sofa!
+妈妈：吃完饭我们去楼下的花园玩儿，请穿运动鞋。下雨的话，就在家看电影。|Mom: After we eat we're going down to play in the garden, so please wear sneakers. If it rains, we'll watch a movie at home.
+爸爸：家长可以留下来喝茶，也可以放下孩子就跑，五点再回来。我羡慕你们。|Dad: Parents can stay for tea, or drop the kids and run, and come back at five. I envy you.
+妈妈：能不能来，请星期四以前告诉我。|Mom: Please let me know by Thursday if you can come.
+## readcheck
+? 送朵朵什么礼物最合适？|What's the best present for Duoduo?
+- 一个很大的蛋糕|A very big cake
++ 自己画的一张画儿|A picture you've drawn yourself
+- 一双运动鞋|A pair of sneakers
+= Mom's pen wins: 请不要买礼物。画一张画儿送给她就很好.
+? 你的孩子怕狗，怎么办？|Your child is afraid of dogs. What should you do?
+- 星期六别去了|Stay home on Saturday
+- 让孩子在楼下等|Have your child wait downstairs
++ 不用担心，狗不在家|Don't worry, the dog won't be there
+= 那天下午它在奶奶家.
+? 星期六天气很好，吃完饭他们做什么？|The weather's nice on Saturday. What do they do after eating?
++ 去花园玩儿|Play in the garden
+- 在家看电影|Watch a movie at home
+- 在沙发上跳|Jump on the sofa
+= 去楼下的花园玩儿. The movie is only for rain, and the sofa was never allowed.
+? 爸爸说“我羡慕你们”，他想说什么？|Dad says "I envy you." What does he mean?
+- 他也想八岁|He wishes he were eight too
++ 他也想放下孩子就跑|He'd like to drop the kids and run too
+- 他想喝你们的茶|He wants to drink your tea
+= He says it right after telling parents they can 放下孩子就跑.

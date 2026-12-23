@@ -1,0 +1,46 @@
+## goals
+Read house rules in a room ad
+Work out whether you'd fit in
+## scene
+You're looking for a room near the metro. Most of the ads are four lines long. This one is different.
+## words
+室友|shìyǒu|n|roommate|我的新室友特别安静。|My new roommate's really quiet.|找室友
+平方米|píngfāngmǐ|mw|square meter|这个房间只有十平方米。|This room's only ten square meters.|十四平方米
+夜班|yèbān|n|night shift|她昨天上夜班，现在在睡觉。|She worked the night shift and she's asleep now.|上夜班
+舍不得|shěbude|v|to hate to part with|要搬走了，我真舍不得这里。|I'm moving out, and I hate to leave this place.|舍不得走
+## reading
+title: 找一位室友，经理同意才行|Roommate wanted, subject to the manager's approval|room ad
+我们是两个女生，一个做广告，一个当护士。第三个房间空了，想找一位室友。|We're two women, one in advertising and one a nurse. Our third room's empty, and we're looking for a roommate.
+先说清楚，家里真正的主人不是我们，是一只八岁的白猫，名字叫经理。|Let's be clear from the start: we don't run this place. An eight-year-old white cat does. Her name's Manager.
+房间十四平方米，窗户很大，有床和桌子。房租每个月两千一，水费和电费三个人平分。走路八分钟到地铁站。|The room is 14 square meters (150 sq. ft.) with a big window, a bed and a desk. Rent is 2,100 a month, with water and electricity split three ways. It's an eight-minute walk to the metro.
+我们希望你：|We'd like you to:
+一、不抽烟。|1. Not smoke.
+二、用完厨房当天收拾。是当天，不是“明天一定”。|2. Clean up the kitchen the same day you use it. The same day, not "tomorrow, I promise".
+三、白天说话小声一点儿。小季经常上夜班，早上八点到下午三点要睡觉。|3. Keep your voice down in the daytime. Xiao Ji often works nights and sleeps from 8 a.m. to 3 p.m.
+四、不怕猫。经理每天早上六点要检查所有的房间，门关着，它就一直叫。|4. Not be afraid of cats. Manager inspects every room at six each morning, and if a door's closed, she meows until it opens.
+我们不要求你会做饭，也不要求你跟我们做好朋友。早上见面打个招呼，就很好了。|You don't have to be able to cook, and you don't have to be our best friend. Saying good morning is plenty.
+以前的室友住了三年，上个月结婚搬走了。她说，她最舍不得经理。当时我们俩也在旁边。|Our last roommate stayed three years and moved out last month to get married. She said the one she'd miss most was Manager. We were both standing right there.
+看房时间：星期六下午两点到五点。最好别穿黑裤子。|Viewings: Saturday, 2 to 5 p.m. Black pants not recommended.
+最后由经理决定。它坐到谁的包上，就是谁。|Manager makes the final decision. Whoever's bag she sits on gets the room.
+更新：房间已经租出去了。来了六个人，经理马上就选好了。后来我们才知道，那个包里有一条鱼。|Update: the room's taken. Six people came, and Manager made up her mind at once. We found out later that there was a fish in that bag.
+## readcheck
+? 为什么白天要小声？|Why do you need to be quiet in the daytime?
++ 有人晚上工作，白天睡觉|Someone works at night and sleeps in the day
+- 猫白天要休息|The cat rests during the day
+- 有人白天在家开会|Someone has meetings at home in the day
+= 小季经常上夜班，早上八点到下午三点要睡觉.
+? 哪种人不适合住这里？|Who wouldn't suit this apartment?
+- 不会做饭的人|Someone who can't cook
+- 不太爱聊天儿的人|Someone who isn't very talkative
++ 喜欢第二天再洗碗的人|Someone who likes to leave the dishes until the next day
+= 用完厨房当天收拾. Cooking and friendship are both under 不要求.
+? 为什么最好别穿黑裤子？|Why are black pants not recommended?
+- 经理害怕黑色|Manager's afraid of black
++ 白猫的毛会很明显|White cat hair will show up on them
+- 房间里太暗|The room's too dark
+= The ad doesn't explain, but the cat is 白猫, and she gets close to visitors.
+? 经理为什么选了那个人？|Why did Manager pick that person?
++ 因为包里的东西|Because of what was in the bag
+- 因为她最安静|Because she was the quietest
+- 因为她第一个来|Because she came first
+= 那个包里有一条鱼.

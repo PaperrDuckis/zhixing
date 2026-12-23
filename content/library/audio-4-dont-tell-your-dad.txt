@@ -1,0 +1,42 @@
+## goals
+Piece together a story from voice messages
+Hear what someone wants when they say they don't
+## scene
+小然 works in another city. She comes out of a meeting to find nine voice messages, some from her mother and some from her father. Neither knows about the other's.
+## words
+摔|shuāi|v|to fall|下雪了，走路小心，别摔了。|It's snowing. Careful you don't fall.|摔下来, 摔倒
+骨折|gǔzhé|v|to break a bone|他踢球的时候腿骨折了。|He broke his leg playing soccer.|胳膊骨折
+单位|dānwèi|n|workplace|妈妈的单位离家不远。|Mom's workplace isn't far from home.|送到单位
+躲|duǒ|v|to hide; to avoid|你为什么老躲着我？|Why do you keep avoiding me?|躲着人
+## reading
+title: 你就当不知道|Pretend you don't know|voice messages
+妈妈: 小然，没什么大事，你先忙，忙完了再听。|Xiaoran, it's nothing serious. Finish your work first, then listen to this.
+妈妈: 就是你爸，昨天换客厅的灯，从椅子上摔下来了，左胳膊骨折了。医生说，得休息六个星期。|It's just that your dad fell off a chair yesterday changing the living room light, and he's broken his left arm. The doctor says he has to rest for six weeks.
+妈妈: 你千万别着急，也别请假回来。他不让我告诉你，你就当不知道。给他打电话的时候，问问天气什么的就行。|Now don't you worry, and don't take time off to come home. He told me not to tell you, so pretend you don't know. When you call him, just ask about the weather or something.
+爸爸: 小然啊，爸爸问你一件事。网上买的东西，怎么才能送到你妈单位去？|Xiaoran, a quick question. If I buy something online, how do I get it delivered to your mom's work?
+爸爸: 下星期二是她生日，我本来想自己去买蛋糕，可是最近，最近有点儿忙，出不了门。|It's her birthday next Tuesday. I was going to go buy a cake myself, but lately, well, lately I've been a little busy. I can't get out.
+爸爸: 对了，你妈要是跟你说了什么，你别信啊。我好着呢，昨天还换灯呢。|Oh, and if your mom tells you anything, don't believe her. I'm fine. I was changing a light just yesterday.
+爸爸: 蛋糕的事，你也别告诉她。|And don't tell her about the cake.
+妈妈: 小然，还有一件事。你爸这两天打电话老躲着我，一看见我就挂。你知道他在忙什么吗？|Xiaoran, one more thing. The last couple of days your dad's been hiding from me when he's on the phone. He hangs up the moment he sees me. Do you know what he's up to?
+妈妈: 算了，你也别问他。你下星期二要是能回来吃个饭，就好了。我不是让你回来啊，我就是随便说说。|Never mind, don't ask him. It'd be nice if you could come home for dinner next Tuesday. I'm not telling you to come, mind you. I'm just saying.
+## readcheck
+? 爸爸怎么了？|What's happened to Dad?
+- 工作太忙，累病了|He's worn himself out at work
+- 出门买蛋糕的时候摔了|He fell while out buying a cake
++ 换灯的时候摔伤了胳膊|He hurt his arm changing a light
+= 换客厅的灯，从椅子上摔下来了，左胳膊骨折了.
+? 爸爸想让小然帮什么忙？|What does Dad want Xiaoran's help with?
+- 帮他请六个星期的假|Getting him six weeks off work
++ 把礼物送到妈妈单位|Getting a present delivered to Mom's work
+- 找人来换客厅的灯|Finding someone to change the light
+= 网上买的东西，怎么才能送到你妈单位去？ He wants to send her a cake.
+? 爸爸为什么一看见妈妈就挂电话？|Why does Dad hang up when he sees Mom?
++ 他在准备她的生日|He's planning something for her birthday
+- 他在跟医生说话|He's talking to the doctor
+- 他还在生她的气|He's still angry with her
+= 蛋糕的事，你也别告诉她. It's a surprise.
+? 妈妈最后真正的想法是什么？|What does Mom really want at the end?
++ 很希望小然下星期二回家|For Xiaoran to come home next Tuesday
+- 小然不用回来|For Xiaoran to stay where she is
+- 希望小然去问爸爸|For Xiaoran to ask Dad about it
+= 要是能回来吃个饭，就好了. The 我就是随便说说 after it is only to take the pressure off.

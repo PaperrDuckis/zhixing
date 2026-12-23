@@ -1,0 +1,41 @@
+## goals
+Report an emergency and follow safety instructions
+## scene
+A delivery rider is alone in the elevator of an apartment building when it stops with a bump. He presses the yellow button.
+## words
+中间|zhōngjiān|n|between; the middle|车停在两个站中间，不动了。|The train's stopped between two stations.|两楼中间
+墙|qiáng|n|wall|别靠着那面墙，刚刷过。|Don't lean on that wall. It's just been painted.|靠着墙, 墙上
+修|xiū|v|to repair|电脑修好了，一百块。|Your computer's fixed. That's a hundred yuan.|修电梯, 修好了
+空气|kōngqì|n|air|开开窗户，换换空气。|Open the window and let some air in.|新鲜空气
+香菜|xiāngcài|n|cilantro|有人觉得香菜特别难吃。|Some people think cilantro tastes awful.|不要香菜, 放香菜
+## reading
+title: 停在八楼和九楼中间|Stuck between eight and nine|emergency call
+外卖员：喂？喂？有人吗？电梯不动了！|Hello? Hello? Anyone there? The elevator's stopped!
+女工作人员：您好，我听得见。您在几号楼？里面有几个人？|Hello, I can hear you. Which building are you in? How many people are in there?
+外卖员：三号楼，就我一个，送外卖的。停在八楼和九楼中间了。|Building 3. Just me, I'm delivering food. It's stuck between eight and nine.
+女工作人员：好，您别着急。请不要用手开门，也不要跳。|OK, stay calm. Please don't try to open the door with your hands, and don't jump.
+外卖员：灯还亮着，就是有点儿热。空气够不够？|The light's still on. It's just a bit hot. Is there enough air?
+女工作人员：够，电梯里一直有新鲜空气。您靠着墙坐下，修电梯的王师傅十五分钟以后到。|There's plenty. Fresh air comes in all the time. Sit down with your back to the wall. Mr. Wang, who fixes the elevators, will be there in fifteen minutes.
+外卖员：十五分钟？这碗面已经晚了十分钟了，客人会生气的！|Fifteen minutes? These noodles are already ten minutes late. The customer's going to be mad!
+女工作人员：您告诉我客人是谁，我帮您打电话。|Tell me who the customer is, and I'll call for you.
+外卖员：谢谢！姓王，十二楼的办公室。电话最后四个数字是五五二零。|Thanks! The last name's Wang, in the office on twelve. The last four digits of the phone number are 5520.
+女工作人员：五五二零？是不是牛肉面，不要香菜？|5520? Is it beef noodles, no cilantro?
+外卖员：对啊，您怎么知道？|Yeah. How do you know?
+女工作人员：那是王师傅的午饭。我现在就告诉他。|That's Mr. Wang's lunch. I'll tell him right now.
+女工作人员：……好了，他说五分钟就到。|...OK, he says he'll be there in five minutes.
+## readcheck
+? 等人来的时候，他应该做什么？|What should he do while he waits?
+- 用手把门打开|Open the door with his hands
++ 靠着墙坐下|Sit down against the wall
+- 跳几下，让电梯动|Jump to get the elevator moving
+= 请不要用手开门，也不要跳. 您靠着墙坐下.
+? 电梯停在哪儿？|Where is the elevator stuck?
+- 三楼|The third floor
+- 十二楼|The twelfth floor
++ 八楼和九楼中间|Between eight and nine
+= 停在八楼和九楼中间了. Three is the building, and twelve is where the customer works.
+? 王师傅为什么来得更快了？|Why is Mr. Wang coming faster now?
++ 他的午饭在电梯里|His lunch is in the elevator
+- 电梯里太热了|It's too hot in the elevator
+- 送外卖的人生气了|The delivery rider got angry
+= 那是王师傅的午饭: fifteen minutes becomes five as soon as he hears.

@@ -1,0 +1,37 @@
+## goals
+Follow a chat and spot where it goes wrong
+## scene
+A student gets a message from a number that isn't saved on his phone. It's four in the afternoon and he's hungry.
+## words
+儿子|érzi|n|son|她儿子今年上小学了。|Her son started elementary school this year.|大儿子, 小儿子
+饺子|jiǎozi|n|dumplings|我妈妈做的饺子很好吃。|My mom's dumplings are delicious.|做饺子, 吃饺子
+新号|xīn hào|phr|new number|这是我的新号，请写一下。|This is my new number. Please write it down.|手机新号
+您是谁|nín shì shéi|phr|who are you? (polite)|对不起，请问您是谁？|Sorry, may I ask who this is?
+## reading
+title: 你是谁？|Who are you?|chat
+女士：儿子，今天回家吃晚饭吗？|Woman: Son, are you coming home for dinner?
+学生：回！我想吃饺子！|Student: Yes! I want dumplings!
+女士：好。你几点到家？|Woman: OK. What time will you be home?
+学生：六点半。妈，这是你的新号吗？|Student: Six thirty. Is this your new number, Mom?
+女士：不是新的。我多做一些，你弟弟也爱吃。|Woman: No, it's not new. I'll make extra. Your brother loves them too.
+学生：谁？我没有弟弟！|Student: Who? I don't have a brother!
+女士：你是谁？|Woman: Who are you?
+学生：我是学生。您是谁？|Student: I'm a student. Who are you?
+女士：对不起！我不是你妈妈！|Woman: I'm so sorry! I'm not your mom!
+学生：没关系。那饺子还有吗？|Student: No problem. So are there still dumplings?
+## readcheck
+? 学生怎么知道她不是妈妈？|How does the student find out she isn't his mom?
+- 她的号是新的|Her number is new
++ 她说他有弟弟|She says he has a brother
+- 她不会做饺子|She can't make dumplings
+= 你弟弟也爱吃 / 我没有弟弟！
+? 女士想找谁？|Who was the woman trying to reach?
++ 她儿子|Her son
+- 她弟弟|Her brother
+- 一个学生的妈妈|A student's mother
+= Her first message starts with 儿子.
+? 学生现在想要什么？|What does the student want now?
+- 女士的电话|The woman's phone number
+- 回学校|To go back to school
++ 吃她的饺子|To eat her dumplings
+= Even after the mix-up he asks 那饺子还有吗？

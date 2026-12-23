@@ -1,0 +1,38 @@
+## goals
+Hear what a street sales loop promises, and decide whether to believe it
+## scene
+A clothing shop on a side street is playing the same recording over and over. You stop outside with a friend. An old lady is sitting on a chair by the door.
+## words
+最后三天|zuìhòu sān tiān|phr|last three days (sales pitch)|最后三天，大家快来看看！|Last three days! Come and take a look!
+走过路过，不要错过|zǒuguò lùguò, búyào cuòguò|phr|don't just walk by, don't miss it (street-seller's rhyme)|走过路过，不要错过，十块钱三个！|Don't walk on by, don't miss out! Three for ten yuan!
+不开了|bù kāi le|phr|to close for good (of a store)|学校旁边的书店不开了。|The bookstore by the school has closed down.
+老板|lǎobǎn|n|boss; store owner|老板，有没有大一点儿的？|Excuse me, do you have a bigger one?|店老板, 找老板
+## reading
+title: 最后三天！|Last three days!|street sales recording and conversation
+广播：最后三天，最后三天！老板要回家了，这个店不开了！|Last three days, last three days! The owner is going home and this shop is closing down!
+广播：裤子三十块一条，五十块两条！什么颜色都有！|Pants thirty yuan a pair, fifty for two! Every color!
+广播：走过路过，不要错过！|Don't just walk on by, don't miss it!
+女生：就三天了，我们快进去看看吧！|Only three days left. Quick, let's go in and look!
+奶奶：不着急，慢慢看。去年他们也说“最后三天”。|No rush, take your time. They said "last three days" last year too.
+女生：啊？那老板没回家吗？|Huh? So the owner didn't go home?
+奶奶：回啊，每天都回。他家就在楼上。|Oh, he does. Every day. He lives upstairs.
+女生：您怎么知道？|How do you know?
+奶奶：他是我儿子。|He's my son.
+女生：哈哈！那裤子好不好？|Haha! So are the pants any good?
+奶奶：裤子是真好，你看，我穿的就是！|The pants really are good. Look, I'm wearing a pair!
+## readcheck
+? 买两条裤子多少钱？|How much are two pairs of pants?
+- 三十块|¥30
++ 五十块|¥50
+- 六十块|¥60
+= 三十块一条，五十块两条.
+? 三天以后，这个店会怎么样？|What will probably happen to the shop in three days?
++ 还开着|It'll still be open
+- 不开了|It'll have closed down
+- 去别的地方开|It'll have moved
+= 去年他们也说“最后三天”, and the shop is still here.
+? 奶奶觉得他们的裤子怎么样？|What does the old lady think of the pants?
+- 太贵|Too expensive
+- 不太好，别买|Not very good, don't buy them
++ 很好，她自己也穿|Very good. She wears them herself
+= 裤子是真好，你看，我穿的就是！

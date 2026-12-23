@@ -1,0 +1,40 @@
+## goals
+Follow an office email thread and see who was meant to read what
+## scene
+A hot week in July at 新月家居. 周经理 has written to the whole office about the air conditioner, and 刘杰 is a little too quick with his answer.
+## words
+收件人|shōujiànrén|n|recipient ("To:")|你先看看收件人对不对。|Check that the recipient's right first.|写收件人
+全体|quántǐ|n|all; the whole (group)|全体同学明天八点在校门口见。|All students, please meet at the school gate at eight tomorrow.|全体同事, 全体学生
+毛衣|máoyī|n|sweater|这么热，你怎么还穿毛衣？|Why are you still wearing a sweater in this heat?|穿毛衣, 一件毛衣
+电风扇|diànfēngshàn|n|electric fan|房间里没有空调，只有电风扇。|There's no air conditioning in the room, just a fan.|开电风扇, 买电风扇
+座位|zuòwèi|n|seat|我想换一个离窗户近的座位。|I'd like to change to a seat near the window.|换座位
+## reading
+title: 关于办公室的空调|About the office air conditioner|office emails
+周经理写给全体同事：|From Manager Zhou to all staff:
+各位同事：最近有人说办公室太冷，也有人说太热。从明天开始，空调一直开二十六度，请不要自己换。|Dear all, Some of you have said the office is too cold, and others that it's too hot. Starting tomorrow the air conditioner stays at 26 degrees. Please don't change it yourselves.
+怕热的可以坐在空调下面，怕冷的可以坐在窗户旁边。想换座位的，请今天下班以前告诉小吴。|If you run hot, you can sit under the air conditioner. If you run cold, you can sit by the window. To change seats, please tell Xiao Wu before the end of the day.
+刘杰写给全体同事：|From Liu Jie to all staff:
+林安，二十六度！我会热死的。其实最怕冷的就是周经理，她夏天还在办公室里穿毛衣。下班以后陪我去买个电风扇吧。|Alex, 26 degrees! I'm going to melt. You know, the one who really can't take the cold is Manager Zhou. She wears a sweater in the office in summer. Come with me to buy a fan after work.
+林安写给刘杰：|From Alex to Liu Jie:
+你看看收件人。|Look at who you sent that to.
+刘杰写给全体同事：|From Liu Jie to all staff:
+对不起！上一封发错了，请大家别看！|Sorry! That last one went to the wrong people. Please don't read it, anyone!
+周经理写给全体同事：|From Manager Zhou to all staff:
+我已经看了。电风扇可以买，公司付钱，买两个。刘杰从明天开始坐在空调下面。|I've already read it. You can get a fan, and the company will pay. Get two. Starting tomorrow, Liu Jie sits under the air conditioner.
+还有，那件毛衣是我女儿送的，我不冷也会穿。|And my daughter gave me that sweater. I'd wear it even if I weren't cold.
+## readcheck
+? 刘杰的第一封邮件本来想给谁看？|Who was Liu Jie's first email meant for?
++ 林安一个人|Just Alex
+- 周经理和小吴|Manager Zhou and Xiao Wu
+- 办公室的每一个人|Everyone in the office
+= It starts 林安 and asks him to come shopping. Then he says 上一封发错了.
+? 想坐在窗户旁边的人应该怎么做？|What should someone who wants to sit by the window do?
+- 给全体同事写邮件|Write to all staff
++ 今天下班以前告诉小吴|Tell Xiao Wu before the end of the day
+- 明天早一点儿来办公室|Come to the office early tomorrow
+= 想换座位的，请今天下班以前告诉小吴.
+? 周经理看了邮件以后怎么样？|How did Manager Zhou react to the email?
+- 她很生气，不让买电风扇|She was angry and said no to the fan
+- 她说以后不穿那件毛衣了|She said she'd stop wearing the sweater
++ 她让公司付钱买电风扇|She had the company pay for fans
+= 电风扇可以买，公司付钱，买两个. She doesn't change the temperature, or her sweater.

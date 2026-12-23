@@ -1,0 +1,34 @@
+## goals
+Buy something from a stall when nobody is there
+## scene
+Lunchtime at the fruit stall outside the dorms. The fruit is here and the owner isn't. There's a note under a paper cup.
+## words
+放|fàng|v|to put|你的书放在椅子上了。|I put your book on the chair.|放在桌子上, 放钱
+零钱|língqián|n|change; small bills|我没有零钱，可以用手机吗？|I don't have any change. Can I pay by phone?|有零钱, 找零钱
+水果|shuǐguǒ|n|fruit|晚上少吃一点儿水果。|Go easy on the fruit in the evening.|买水果, 新水果
+多了|duō le|phr|too many; extra|饺子多了，我们吃不了。|There are too many dumplings. We can't finish them.|钱多了, 人多了
+## reading
+title: 我两点回来|Back at two|handwritten note
+对不起，我女儿生病了，我去学校看她。|Sorry! My daughter's sick, so I've gone to see her at school.
+水果都在这儿，想买可以买。|The fruit's all here, so go ahead and buy some.
+小苹果两块钱一个，大苹果三块。|Small apples are 2 yuan each, large ones 3.
+钱请放在杯子里。|Please put the money in the cup.
+没有零钱？没关系，明天给我。|No change? That's OK, pay me tomorrow.
+昨天我也不在，杯子里的钱多了二十块。|I was out yesterday too, and there was 20 yuan too much in the cup.
+这二十块是谁的？请下午来找我！|Whose 20 yuan is it? Come and see me this afternoon!
+## readcheck
+? 老板现在在哪儿？|Where is the owner now?
+- 在医院|At the hospital
++ 在女儿的学校|At her daughter's school
+- 在家休息|Resting at home
+= 我女儿生病了，我去学校看她.
+? 你想买一个大苹果，可是没有零钱。你怎么做？|You want a large apple but have no change. What do you do?
+- 下午两点再来买|Come back at two to buy it
+- 买一个小的|Buy a small one
++ 今天吃，明天给钱|Eat it today and pay tomorrow
+= 没有零钱？没关系，明天给我.
+? 杯子里为什么多了二十块？|Why was there 20 yuan too much in the cup?
++ 有人给的钱太多了|Someone paid too much
+- 今天的苹果很贵|Apples are expensive today
+- 她女儿给了她二十块|Her daughter gave her 20 yuan
+= 这二十块是谁的？ A customer overpaid while she was out, and she wants to give it back.

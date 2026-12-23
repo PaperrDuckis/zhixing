@@ -1,0 +1,34 @@
+## goals
+Follow a long voice message and find out where your things are
+## scene
+It's two in the afternoon and class is over. Your classmate finds a voice message his mom sent at noon, and he plays it for you.
+## words
+喂|wéi|intj|hello (on the phone)|喂，你到了吗？|Hello? Are you there yet?|喂，你好
+包子|bāozi|n|steamed bun|这个包子里是什么？|What's in this bun?|热包子, 吃包子
+女同学|nǚ tóngxué|n|female classmate|我们的女同学很多。|There are lots of girls in our class.|男同学
+听见了吗|tīngjiàn le ma|phr|did you hear me?|明天早一点儿来，听见了吗？|Come a bit early tomorrow, you hear?|你听见了吗
+## reading
+title: 妈妈来过了|Mom was here|voice message
+妈妈: 喂，儿子！我在你学校呢，你在上课吧？|Hello, son! I'm at your school. You're in class, right?
+妈妈: 我给你做了包子，还买了苹果。|I made you some steamed buns, and I bought apples too.
+妈妈: 学校太大了，我不知道你住哪儿。|The campus is too big. I don't know where you live.
+妈妈: 我问了一个女同学，她说她认识你！|I asked a girl, and she said she knows you!
+妈妈: 东西都在她那儿，你去找她。|She has everything. Go and find her.
+妈妈: 她叫小文，很漂亮，也很会说话。|Her name's Xiaowen. She's pretty, and such a nice talker.
+妈妈: 我坐一点的火车回家。你晚上给我打电话，说一下小文，听见了吗？|I'm taking the one o'clock train home. Call me tonight and tell me about Xiaowen, you hear?
+## readcheck
+? 包子现在在哪儿？|Where are the buns now?
+- 在他房间里|In his room
+- 在妈妈那儿|With his mom
++ 在小文那儿|With Xiaowen
+= 东西都在她那儿，你去找她.
+? 他现在能在学校见到妈妈吗？|Can he still catch his mom on campus?
++ 不能，她坐火车了|No, she's on the train
+- 能，她在外边坐着|Yes, she's sitting outside
+- 能，她和小文吃饭呢|Yes, she's eating with Xiaowen
+= 我坐一点的火车回家, and it's already two.
+? 妈妈晚上想听什么？|What does his mom want to hear about tonight?
+- 他今天的课|His classes today
++ 小文的事|Xiaowen
+- 包子好不好吃|Whether the buns were good
+= 你晚上给我打电话，说一下小文.

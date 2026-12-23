@@ -1,0 +1,32 @@
+## goals
+Pick the right bus from a timetable
+## scene
+A timetable by the campus gate for the shuttle to the train station. Your train leaves at three on Saturday afternoon.
+## words
+校车|xiàochē|n|school bus; campus shuttle|校车来了，我们上车吧！|The shuttle's here. Let's get on!|坐校车, 等校车
+火车站|huǒchēzhàn|n|train station|火车站里人非常多。|The train station's packed.|去火车站, 到火车站
+等|děng|v|to wait|他在外边等你呢。|He's outside waiting for you.|等车, 等人
+## reading
+title: 去火车站的校车|Shuttle to the train station|timetable
+星期一到星期五：早上七点、上午十点、下午两点、下午五点半|Monday to Friday: 7:00 a.m., 10:00 a.m., 2:00 p.m., 5:30 p.m.
+星期六、星期天：上午九点、下午一点|Saturday and Sunday: 9:00 a.m., 1:00 p.m.
+到火车站要四十分钟。下雪天要一个小时。|The trip takes forty minutes, or an hour when it's snowing.
+学生不要钱。家人和朋友，一个人五块。|Students ride free. Family and friends, 5 yuan each.
+请早一点儿来，校车不等人！|Please come a little early. The shuttle waits for no one!
+这个星期二下午两点没有车，开车的王先生要去看病。|No 2:00 p.m. bus this Tuesday: Mr. Wang, our driver, has a doctor's appointment.
+## readcheck
+? 你坐星期六下午三点的火车。你可以坐几点的校车？|You're taking the three o'clock train on Saturday. Which shuttle can you catch?
+- 下午两点|2:00 p.m.
++ 下午一点|1:00 p.m.
+- 上午十点|10:00 a.m.
+= On 星期六 there are only two: 上午九点 and 下午一点. The other times are for weekdays.
+? 今天下雪。九点的校车几点能到火车站？|It's snowing today. When will the nine o'clock shuttle reach the station?
+- 九点四十|9:40
+- 九点半|9:30
++ 十点|10:00
+= 下雪天要一个小时, not the usual forty minutes.
+? 这个星期二下午两点为什么没有校车？|Why is there no two o'clock shuttle this Tuesday?
++ 王先生要去医院|Mr. Wang has to go to the hospital
+- 天气不好|The weather's bad
+- 坐车的人太少|Too few people take it
+= 开车的王先生要去看病. In China you usually see a doctor at a hospital.

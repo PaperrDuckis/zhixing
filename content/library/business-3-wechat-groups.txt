@@ -1,0 +1,83 @@
+## goals
+Use a work group chat politely and clearly
+Put things right after sending a message to the wrong group
+## scene
+Alex belongs to eleven work groups on WeChat. At 6:20 p.m. he types a complaint for his team, presses send, and sees whose group he's in. The client's order for five thousand cups isn't confirmed yet.
+## words
+消息|xiāoxi|n|message; news|这条消息是发给谁的？|Who's this message for?|发消息, 一条消息
+撤回|chèhuí|v|to recall (a sent message)|他把那句话撤回了，可是我看见了。|He recalled that message, but I'd seen it.|撤回消息, 来不及撤回
+私聊|sīliáo|v|to message privately|这件事别在群里说，我们私聊吧。|Let's not discuss this in the group. Message me privately.|跟他私聊
+笑脸|xiàoliǎn|n|smiley face|经理只发了一个笑脸，我不懂是什么意思。|The manager just sent a smiley face. I don't know what it means.|发笑脸, 一个笑脸
+建群|jiànqún|v|to set up a group chat|先建群，再把照片发到群里吧。|Set up a group first, then post the photos there.|帮我们建群
+急事|jíshì|n|urgent matter|有急事请打电话，别发微信。|If it's urgent, call. Don't use WeChat.|有急事, 一件急事
+合同|hétong|n|contract|合同要用邮件发，不能只发在群里。|The contract has to go by email, not just in the group.|看合同, 一份合同
+通知|tōngzhī|n/v|notice; to notify|通知在最上面，你看见了吗？|The notice is at the very top. Did you see it?|发通知, 收到通知
+## story
+林安: 刘杰，糟了！我把消息发错群了！|Liu Jie, this is bad! I sent a message to the wrong group!
+刘杰: 别急，发到哪儿了？|Take it easy. Where did it go?
+林安: 客户的群！我写的是：“马总又要改颜色，这是第四次了！”|The client's group! I wrote: "Mr. Ma wants to change the color again. That's the fourth time!"
+刘杰: 快撤回！两分钟以内都可以。|Recall it, quick! You can do that within two minutes.
+林安: 撤回了。可是群里写着：“林安撤回了一条消息。”大家都能看到！|I have. But now the group says, "林安 recalled a message." Everyone can see that!
+刘杰: 马总说什么了？|Has Mr. Ma said anything?
+林安: 什么也没说，只发了一个笑脸。就是不像真笑的那个。|Not a word. He just sent a smiley face. The one that doesn't look like a real smile.
+周经理: 我也看见了。林安，你打算怎么办？|I saw it too. Alex, what do you plan to do?
+林安: 我想说，我说的是别的马总……|I was going to say I meant a different Mr. Ma…
+周经理: 别。错了就说错了。短一点儿，别写十个“对不起”。|Don't. If you made a mistake, say so. Keep it short, and don't write "sorry" ten times.
+林安: 那这样行吗？“马总，刚才那句话是我不对，对不起。四种颜色的照片，我明天上午都发给您，您慢慢选。”|Is this all right, then? "Mr. Ma, I shouldn't have said that just now, and I'm sorry. I'll send you photos of all four colors tomorrow morning. Please take your time choosing."
+周经理: 可以，发吧。|That'll do. Send it.
+马总: 哈哈，没关系，小林。我爱人也说我改得太多了。不用发了，还是用第一次的蓝色吧。|Ha, that's all right, Xiao Lin. My wife also says I keep changing my mind. Don't bother with the photos. Let's go with the blue we had the first time.
+刘杰: 第一次的？那我们这一个月都在忙什么啊？|The first one? Then what have we been doing all month?
+周经理: 刘杰，这句话可别发到群里。|Liu Jie, just don't send that one to the group.
+## check
+? 林安撤回以后，群里的人能看到什么？|After Alex recalls the message, what can the group see?
+- 什么都看不到|Nothing at all
++ 能看到他撤回了消息|That he recalled a message
+- 还能看到那句话|The message itself
+= “林安撤回了一条消息。”大家都能看到.
+? 周经理让林安怎么做？|What does Manager Zhou tell Alex to do?
++ 简单地说自己错了|Say briefly that he was wrong
+- 说他写的是另一个人|Say he meant someone else
+- 等明天上午再回|Wait until tomorrow morning to reply
+= 错了就说错了。短一点儿.
+? 马总最后选了什么颜色？|Which color does Mr. Ma pick in the end?
+- 第四次说的颜色|The one he asked for the fourth time
+- 他爱人喜欢的颜色|The one his wife likes
++ 第一次的蓝色|The blue from the first time
+= 还是用第一次的蓝色吧. That's why 刘杰 groans.
+## reading
+title: 进群以后，请先看这里|New to the group? Read this first|group notice
+各位好！建这个群，是为了大家工作方便。请注意下面几点：|Hello, everyone! This group is here to make work easier for all of us. Please note the following:
+一、名字。进群以后，请把群里的名字改成“公司加姓名”，比如“新月林安”。|1. Names. When you join, please change your name in the group to company plus full name, such as "新月林安".
+二、时间。工作日早上九点到晚上七点，可以在群里说事情。别的时间有急事，请打电话。|2. Hours. Workdays from 9:00 a.m. to 7:00 p.m. are fine for group messages. If it's urgent at any other time, please call.
+三、回答。看到通知，请回“收到”。通知里写着“不用回”的，就别回了，要不然，三十个“收到”，谁也找不到通知。|3. Replies. When you see a notice, please answer 收到. If it says "no reply needed", don't answer. With thirty 收到s, nobody can find the notice.
+四、一次说完。别先发“在吗”，再等别人回答。|4. Say it all at once. Don't send "Are you there?" and wait for an answer.
+五、只跟一个人有关的事，请私聊。|5. If something concerns only one person, message that person privately.
+六、价格和合同，一定要再发一次邮件。群里消息太多，过两天就找不到了。|6. Prices and contracts must also be sent by email. There's so much chat here that you can't find anything after two days.
+七、发以前，先看一眼这是哪个群。这一点是昨天新加的，谢谢林安。|7. Before you send, check which group you're in. This point was added yesterday, thanks to Alex.
+这个通知不用回。|No reply needed to this notice.
+市场部 周经理|Manager Zhou, Marketing
+## readcheck
+? 星期六晚上有急事，应该怎么办？|It's Saturday evening and something urgent comes up. What should you do?
+- 在群里发“在吗”|Send "Are you there?" to the group
++ 打电话|Make a phone call
+- 等到星期一再说|Leave it until Monday
+= 别的时间有急事，请打电话.
+? 看到这个通知以后，大家应该回什么？|How should people reply to this notice?
+- 回“收到”|With 收到
+- 回自己的名字|With their own name
++ 什么都不用回|They don't need to reply
+= 这个通知不用回. The usual 收到 doesn't apply here.
+? 为什么价格还要再发一次邮件？|Why do prices have to be emailed as well?
++ 过几天在群里就很难找到|After a few days they're hard to find in the group
+- 群里不能发数字|You can't send numbers in the group
+- 有的人没有微信|Some people don't have WeChat
+= 群里消息太多，过两天就找不到了.
+## natural
+我已经看到了您的消息。|收到，我马上看。|Got it. I'll look at it right away.|收到 on its own tells people the message arrived. Adding what you'll do next is better still. To a senior person, 好的，收到 is a little warmer than a bare 收到.
+你为什么还没有回答我？|不好意思催一下，那个颜色您定了吗？|Sorry to chase you. Have you decided on the color?|催 cuī means "to hurry someone". Naming what you're doing and apologizing for it keeps the reminder friendly.
+## speak
+You've sent a photo of your lunch to the client group. Say something short and natural to put it right.|不好意思，发错群了！这是我的午饭，不是我们的新产品。新杯子的照片，我下午两点以前发给大家。
+## write
+Announce in a work group that tomorrow's meeting moves from ten to two, same room, and say what to bring. No reply needed.|各位好！明天的会从上午十点改到下午两点，还是在三号会议室。请大家带上自己的笔记本电脑。这个通知不用回，谢谢！
+## culture
+收到 and the clock|In many Chinese companies the work group is the office: files, decisions and lunch orders all pass through it, and clients are often in one too. 收到, "received", shows that you've read something. It doesn't mean you agree. How late people write varies. Some teams stop at six, others don't, and a message at ten at night may only mean that the sender wants it off her mind. Reply in the morning unless she says it's urgent. WeChat lets you recall a message for about two minutes, but everyone sees that you did. If anyone may have read it, one honest sentence is better than silence.

@@ -1,0 +1,41 @@
+## goals
+Explain where you are to a driver who can't find you
+## scene
+Ten past five on a Friday. A young woman with a suitcase has ordered a car to the train station. The app says it has arrived. She can't see it.
+## words
+招手|zhāoshǒu|v|to wave|她在窗户里跟我们招手。|She's waving to us from the window.|向我招手, 招一下手
+来得及|láidejí|v|to be in time; there's still time|现在出门还来得及。|We can still make it if we leave now.|还来得及
+水果店|shuǐguǒdiàn|n|fruit shop|水果店的老板送了我一个苹果。|The owner of the fruit shop gave me an apple.|一家水果店
+东湖|Dōng Hú|n|East Lake (here: a neighborhood name)|东湖路上有三家书店。|There are three bookstores on East Lake Road.|东湖路
+## reading
+title: 我在北门，你在哪儿？|I'm at the north gate. Where are you?|phone call with a driver
+司机：喂，您好，我到了，您在哪儿？|Hello, I'm here. Where are you?
+女生：我就在北门，水果店前面。|I'm right at the north gate, in front of the fruit shop.
+司机：我也在北门啊，没有水果店，我旁边是银行。|I'm at the north gate too. There's no fruit shop. I'm next to a bank.
+女生：我这儿没有银行。您的车是白色的吗？|There's no bank here. Is your car white?
+司机：对，白色的，灯都开着呢。您招一下手。|Yes, white. I've got all my lights on. Can you wave?
+女生：我在招手。……大家都在看我。|I'm waving. ...Everyone's looking at me.
+司机：我还是看不见。您是在东湖大学的北门吧？|I still can't see you. You are at the north gate of East Lake University, right?
+女生：不是大学，是东湖中学！|Not the university! East Lake Middle School!
+司机：哎呀，您叫车的时候选的是大学。|Oh no. You picked the university when you ordered the car.
+女生：那是我选错了，真对不起。远不远？我的火车六点半开。|Then it's my mistake. I'm so sorry. Is it far? My train's at 6:30.
+司机：不远，八分钟就到。从您那儿到火车站半个小时，来得及。|It isn't far. I'll be there in eight minutes. It's half an hour from there to the station. You'll make it.
+司机：北门那条路不让停车，您往右走一点儿，在公交车站后面等我。|There's no stopping on the road by the north gate. Walk a little to the right and wait for me behind the bus stop.
+女生：好，公交车站后面。要我招手吗？|OK, behind the bus stop. Do you want me to wave?
+司机：不用了，这次我一定能看见您。|No need. This time I'll see you for sure.
+## readcheck
+? 司机为什么找不到她？|Why can't the driver find her?
+- 北门的人太多|There are too many people at the north gate
++ 她选错了地方|She picked the wrong place
+- 司机走错了路|The driver took a wrong turn
+= 您叫车的时候选的是大学, but she's at the middle school.
+? 她应该在哪儿等车？|Where should she wait for the car?
+- 水果店前面|In front of the fruit shop
+- 银行旁边|Next to the bank
++ 公交车站后面|Behind the bus stop
+= 北门那条路不让停车, so she walks right and waits 在公交车站后面.
+? 她能坐上火车吗？|Will she catch her train?
++ 应该能|She should
+- 一定不能|Definitely not
+- 要换晚一点儿的车|She'll have to change to a later one
+= It's about 5:10. Eight minutes plus half an hour leaves plenty of time before 六点半: 来得及.

@@ -1,0 +1,35 @@
+## goals
+Get through a recorded phone menu to the thing you need
+## scene
+You left your black backpack at the movie theater last night. You call their number and press 4 when you hear the right option.
+## words
+按|àn|v|to press|想听中文，请按一。|For Chinese, press 1.|请按二, 按错了
+遍|biàn|mw|time (from beginning to end)|我没听懂，请再说一遍。|I didn't catch that. Please say it again.|再听一遍, 看一遍
+找到|zhǎodào|v|to find|你的手表找到了吗？|Did you find your watch?|找到了, 找不到
+主人|zhǔrén|n|owner|这只小狗的主人在哪儿？|Where's this puppy's owner?|小狗的主人
+## reading
+title: 找东西，请按四|For lost items, press 4|recorded phone menu
+广播：您好，这里是大山电影院。|Hello, this is the Dashan Movie Theater.
+广播：想知道今天有什么电影，请按一。想买票，请按二。买错票了，请按三。找东西，请按四。|To find out what's playing today, press 1. To buy tickets, press 2. If you bought the wrong ticket, press 3. For lost items, press 4.
+广播：昨天我们找到了两个手机、一个黑色的书包和一条裤子。|Yesterday we found two phones, a black backpack and a pair of pants.
+广播：对，是裤子。我们也不知道为什么。|Yes, pants. We don't know why either.
+广播：东西都在一楼卖票的地方。每天上午十点到晚上九点，您可以来拿。|Everything is at the ticket desk on the first floor. You can pick things up every day from 10 a.m. to 9 p.m.
+广播：来的时候，请告诉我们里面有什么。|When you come, please tell us what's inside.
+广播：想再听一遍，请按九。想和人说话，请早上十点以后再打。|To hear this again, press 9. To speak to a person, please call back after 10 a.m.
+广播：裤子的主人，您还好吗？请快来。|Owner of the pants: are you all right? Please come soon.
+## readcheck
+? 你的书包找到了吗？|Has your backpack been found?
++ 找到了，在一楼|Yes, it's on the first floor
+- 找到了，在二楼|Yes, it's on the second floor
+- 没找到|No
+= The list includes 一个黑色的书包, and 东西都在一楼卖票的地方.
+? 去拿书包的时候，你要做什么？|What will you have to do when you pick up your bag?
+- 给他们看电影票|Show them your movie ticket
++ 告诉他们书包里有什么|Tell them what's in it
+- 早上九点到|Be there at 9 a.m.
+= 来的时候，请告诉我们里面有什么. They open at ten, not nine.
+? 如果没听懂，按几？|If you didn't catch it all, what do you press?
+- 三|3
+- 四|4
++ 九|9
+= 想再听一遍，请按九.

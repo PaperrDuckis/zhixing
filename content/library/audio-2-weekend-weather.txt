@@ -1,0 +1,34 @@
+## goals
+Use a forecast to choose the right half-day for a plan
+## scene
+It's Thursday evening. You want to go cycling with friends this weekend, and the weather report has just started on the radio.
+## words
+阴天|yīntiān|n|cloudy, overcast day|今天是阴天，但是不会下雨。|It's overcast today, but it isn't going to rain.|大阴天
+度|dù|mw|degree|今天二十度，真舒服。|It's 20 degrees today, so comfortable.|十五度, 几度
+周末|zhōumò|n|weekend|这个周末你有事吗？|Do you have anything on this weekend?|周末快乐, 上个周末
+结婚|jiéhūn|v|to get married|他们下个月结婚。|They're getting married next month.|结婚了
+## reading
+title: 周末天气怎么样？|What's the weekend weather like?|weather report
+主持人：晚上好！我们来看看周末的天气。|Good evening! Let's have a look at the weekend weather.
+主持人：明天星期五，白天阴天，晚上开始下雨。下班早的朋友，快点儿回家。|Tomorrow, Friday, will be cloudy during the day, with rain starting in the evening. If you finish work early, head straight home.
+主持人：星期六下一天雨，上午最大，也最冷，就八度。|It'll rain all day Saturday, heaviest in the morning. It'll be the coldest day too, only 8°C.
+主持人：星期日早上还有小雨，十点以后天就晴了，下午有十六度。|There'll still be light rain early on Sunday, but it'll clear up after ten, with 16°C in the afternoon.
+主持人：想出去玩儿的、想洗衣服的，都请等到星期日下午。|If you want to go out, or do laundry, please wait until Sunday afternoon.
+主持人：我妹妹星期六上午结婚。她问我：“你能不能让雨别下了？”|My sister is getting married on Saturday morning. She asked me, "Can't you make it stop raining?"
+主持人：妹妹，天气的事，我就会说，不会做。|Sis, when it comes to the weather, I just talk about it. I don't make it.
+## readcheck
+? 什么时候去骑车最好？|When's the best time to go cycling?
+- 星期六上午|Saturday morning
+- 星期日早上|Early Sunday morning
++ 星期日下午|Sunday afternoon
+= 十点以后天就晴了，下午有十六度. Early Sunday still has light rain.
+? 哪天最冷？|Which day will be the coldest?
+- 星期五|Friday
++ 星期六|Saturday
+- 星期日|Sunday
+= 星期六下一天雨…也最冷，就八度.
+? 主持人的妹妹想要什么？|What does the host's sister want?
++ 星期六不下雨|No rain on Saturday
+- 星期日结婚|To get married on Sunday
+- 姐姐别去上班|Her sister to take the day off
+= She's getting married on Saturday morning, when the rain will be heaviest: 你能不能让雨别下了？

@@ -1013,7 +1013,7 @@ ex: 工作是工作，朋友是朋友，别混在一起。|Work is work and frie
 ex: 生意不好做，卖一个是一个吧。|Business is tough. Every one we sell counts.
 ex: 你说是说，做是做，别光说不做。|Talking's one thing and doing's another. Don't just talk.
 ex: 汉字太多了，学一个是一个，别急。|There are so many characters. Learn one at a time, no rush.
-ex: 贵是贵，就是质量真好，我还是买了。|It's expensive, sure, but the quality's so good I bought it anyway.
+ex: 贵是贵，可是质量真好，我还是买了。|It's expensive, sure, but the quality's so good I bought it anyway.
 ex: 他现在情况不好，过一天是一天。|He's in a bad way at the moment, just getting by from day to day.
 wrong: 工作和朋友是不同，别混在一起。|工作是工作，朋友是朋友，别混在一起。/ 工作和朋友是不同的，别混在一起。/ 工作和朋友不同，别混在一起。|是不同 needs 的. Better still, to keep two things apart, repeat each word: X是X，Y是Y.
 wrong: 学一个和一个，别急。|学一个是一个，别急。|The pattern repeats 一 + measure word on both sides of 是.

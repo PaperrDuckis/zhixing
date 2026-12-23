@@ -1,0 +1,35 @@
+## goals
+Follow a short news story from the problem to the ending
+## scene
+A short item from the local news app that a friend has forwarded to you with the comment "read to the end."
+## words
+住院|zhùyuàn|v|to be in the hospital|他爷爷住院了，他今天不能来。|His grandpa's in the hospital, so he can't come today.|生病住院
+孙女|sūnnǚ|n|granddaughter (son's daughter)|孙女在教他用手机。|His granddaughter is teaching him to use his phone.|小孙女
+护士|hùshi|n|nurse|护士让我多喝水。|The nurse told me to drink more water.|女护士, 问护士
+看懂|kàndǒng|v|to understand (by reading or watching)|这本书太难了，我看不懂。|This book's too hard. I can't understand it.|看不懂, 看懂了
+张|zhāng|mw|measure word for paper, tickets, beds|这张纸上写了什么？|What's written on this piece of paper?|一张纸, 两张票
+## reading
+title: 七十六岁，他开始学写字|At 76, he started learning to write|news story
+高大爷今年七十六岁，家在南京。他小时候没上过学，不认识字。|Mr. Gao is 76 and lives in Nanjing. He never went to school as a child and couldn't read.
+去年，他妻子生病住院了，家里人不能进去看她。|Last year his wife was in the hospital, and family weren't allowed in to see her.
+妻子写了一张纸，让护士给他。高大爷看了半天，看不懂，也不好意思问别人。|She wrote him a note and asked a nurse to pass it on. Mr. Gao looked at it for a long time. He couldn't read it, and he was too embarrassed to ask anyone.
+妻子回家以后，他说：“我要学写字。”|When his wife came home, he said, "I'm going to learn to read and write."
+他的老师是他八岁的孙女。她说：“爷爷学得很慢，但是每天都学。”|His teacher is his eight-year-old granddaughter. "Grandpa learns slowly," she says, "but he studies every day."
+现在，高大爷认识六百多个字了。上个月，他又拿出了那张纸。|Mr. Gao now knows more than six hundred characters. Last month he took out that note again.
+这次他看懂了。上面写着：“鸡蛋在桌子下面，别忘了吃饭。”|This time he could read it. It said, "The eggs are under the table. Don't forget to eat."
+## readcheck
+? 高大爷为什么要学写字？|Why did Mr. Gao want to learn to read and write?
+- 他想上大学|He wanted to go to college
++ 他看不懂妻子写的东西|He couldn't read what his wife had written
+- 孙女让他学|His granddaughter told him to
+= 高大爷看了半天，看不懂. When she came home he said 我要学写字.
+? 那时候他为什么不问别人？|Why didn't he ask someone at the time?
++ 他不好意思|He was embarrassed
+- 旁边没有人|There was nobody around
+- 护士太忙|The nurse was too busy
+= 看不懂，也不好意思问别人.
+? 妻子那张纸是什么意思？|What was his wife's note about?
+- 她想吃鸡蛋|She wanted some eggs
+- 她要回家了|She was coming home
++ 她怕他不好好儿吃饭|She was worried he wouldn't eat properly
+= 鸡蛋在桌子下面，别忘了吃饭: she was the one in the hospital, and she was worrying about him.

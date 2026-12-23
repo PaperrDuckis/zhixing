@@ -5,12 +5,12 @@ scene: Six in the morning. Manager Zhou is picking Alex up at half past to drive
 林安: 今天去宁波！经理把时间提前了，六点半在楼下等我！|We're going to Ningbo today! The manager moved the time up. She'll be downstairs at six thirty!
 王浩: 再给我十分钟，我保证！|Ten more minutes, I promise!
 林安: 五分钟！|Five!
-王浩: 实在快不了，我刚洗头。咱们商量一下，八分钟。|I really can't, I just started on my hair. Let's talk about this. Eight minutes.
+王浩: 实在快不了，我头才洗了一半。咱们商量一下，八分钟。|I really can't, I'm only half done with my hair. Let's talk about this. Eight minutes.
 林安: 六分钟！否则我就把热水关了！|Six! Or else I turn off the hot water!
 王浩: 好好好，我答应你！不过有一个条件：晚上你得带点儿宁波好吃的回来。|OK, OK, deal! But on one condition: you bring back something good to eat from Ningbo tonight.
 林安: 行行行，你赶快！|Fine, fine, just hurry!
 王浩: 林安，要是工厂那边不答应，你怎么办？|Alex, what'll you do if the factory doesn't agree?
-林安: 我现在没空想工厂！还有三分钟！|I have no time to think about the factory right now! Three minutes!
+林安: 我现在没空想工厂的事！还有三分钟！|I have no time to think about the factory right now! Three minutes!
 王浩: 你今天肯定没问题。你看，我的速度都让你加快了一倍。|You'll definitely be fine today. Look, you've already doubled my speed.
 ? 林安今天为什么这么着急？|Why is Alex in such a hurry today?
 - 他九点要上班|He starts work at nine
@@ -30,9 +30,9 @@ scene: Six in the morning. Manager Zhou is picking Alex up at half past to drive
 ## c
 scene: Saturday, at a secondhand bike stand near campus. Alex has decided to try out what he learned from Manager Zhou.
 林安: 老板，这辆自行车怎么卖？|Hi, how much is this bike?
-老板: 三百。骑两年，一公里都不会坏。|Three hundred. Ride it for two years, it won't let you down for a single kilometer.
+老板: 三百。骑几千公里都不会坏。|Three hundred. You can ride it thousands of kilometers and it won't break down.
 林安: 能打折吗？|Can you give me a discount?
-老板: 二百八，直接骑走。有了它，再堵车你也不怕。|Two eighty and you can ride it straight home. With this you'll never worry about traffic jams again.
+老板: 二百八，直接骑走。有了它，路上再堵你也不怕。|Two eighty and you can ride it straight home. With this you'll never worry about traffic jams again.
 旁白: 林安想起周经理的办法，不说话了。五秒，十秒……|Alex remembers Manager Zhou's method and stops talking. Five seconds, ten…
 老板: ……小伙子，你没事儿吧？|… You all right, young man?
 旁白: 二十秒。林安还是不说话。|Twenty seconds. Alex still says nothing.
@@ -52,7 +52,7 @@ scene: Saturday, at a secondhand bike stand near campus. Alex has decided to try
 - 很会买东西|He's a skilled bargainer
 - 不喜欢这辆车|He doesn't like the bike
 = 你没事儿吧？ and 你是不是有什么困难？
-? 沉默的二十秒让价格低了多少？|How much did the twenty seconds of silence save him?
+? 林安不说话的那二十秒，让价格降了多少？|How much did the twenty seconds of silence save him?
 - 二十块|20 yuan
 + 两块|2 yuan
 - 二十二块|22 yuan

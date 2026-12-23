@@ -1,0 +1,35 @@
+## goals
+Listen for your number, not only your name
+## scene
+A hospital waiting area. An old man stands up when he hears his name and goes into room 3. The door stays open.
+## words
+医生|yīshēng|n|doctor|医生，我能吃鸡蛋吗？|Doctor, can I eat eggs?|看医生, 女医生
+看病|kànbìng|v|to see a doctor|他上午去看病了。|He went to see a doctor this morning.|去看病, 给人看病
+早饭|zǎofàn|n|breakfast|早饭我吃了两个包子。|I had two buns for breakfast.|吃早饭, 做早饭
+岁|suì|mw|years old|我女儿今年八岁了。|My daughter's eight this year.|六岁, 几岁
+## reading
+title: 六岁的王小雨|Six-year-old Wang Xiaoyu|at the hospital
+广播: 二十六号，王小雨，请到三号房间。|Number 26, Wang Xiaoyu, please go to room 3.
+医生: 请坐。小雨，今年六岁，不想吃早饭，也不想上学，对吗？|Have a seat. Xiaoyu, six years old. You don't want to eat breakfast and you don't want to go to school. Is that right?
+先生: 医生，我今年六十八岁。|Doctor, I'm sixty-eight.
+医生: 啊？您也叫王小雨？您是几号？|What? Your name's Wang Xiaoyu too? What's your number?
+先生: 二十九号。|Twenty-nine.
+医生: 对不起，请您在外边再坐一下。|I'm sorry. Please have a seat outside for a little longer.
+先生: 没关系。我也不想上学！|That's all right. I don't want to go to school either!
+广播: 二十六号，六岁的王小雨，请到三号房间。|Number 26, six-year-old Wang Xiaoyu, please go to room 3.
+## readcheck
+? 先生为什么去了三号房间？|Why did the man go into room 3?
++ 他也叫王小雨|His name's Wang Xiaoyu too
+- 他也是二十六号|He's number 26 too
+- 他是孩子的爸爸|He's the child's father
+= 您也叫王小雨？ He has the same name but a different number.
+? 先生现在要做什么？|What should the man do now?
+- 去看孩子|Go and see the child
+- 回家吃早饭|Go home for breakfast
++ 在外边坐，还没到二十九号|Sit outside; it isn't number 29's turn yet
+= He's 二十九号, and the doctor says 请您在外边再坐一下.
+? 先生不高兴吗？|Is the man annoyed?
+- 不高兴，他要回家了|Yes, he's going home
++ 没有，他说没关系|No, he says it's all right
+- 不高兴，他没吃早饭|Yes, he hasn't had breakfast
+= 没关系。我也不想上学！ He's even joking about it.

@@ -1,0 +1,35 @@
+## goals
+Enjoy a child's diary and see what the writer is really up to
+## scene
+You're helping your neighbor's son, who is eight, with his homework. The teacher asked for one hundred characters about Sunday, and he has already handed it in.
+## words
+写完|xiěwán|v|to finish writing|我写完了，可以出去玩儿吗？|I've finished writing. Can I go out and play?|写完字
+条|tiáo|mw|measure word for fish and other long things|这条鱼有多大？|How big is this fish?|一条鱼, 两条裤子
+跳|tiào|v|to jump|孩子们高兴得跳了起来。|The children jumped for joy.|跳起来
+洗澡|xǐzǎo|v|to take a shower or bath|小狗不喜欢洗澡。|The puppy doesn't like baths.|洗个澡
+## reading
+title: 我的星期天|My Sunday|school diary
+老师说，要写一百个字。|The teacher says we have to write one hundred characters.
+早上我起床，吃早饭。早饭很好吃，很好吃，很好吃。|In the morning I got up and ate breakfast. Breakfast was yummy, yummy, yummy.
+上午我和爸爸去买鱼。爸爸买了一条鱼，很大，很大，很大，很大，很大。|In the morning Dad and I went to buy fish. Dad bought a fish. It was big, big, big, big, big.
+在车上，鱼跳起来了！爸爸叫了一声，我笑了一路。|In the car, the fish jumped! Dad screamed, and I laughed all the way home.
+回家以后，妈妈看了看鱼，说它的眼睛真好看，不能吃。|When we got home, Mom looked at the fish and said its eyes were too pretty and we couldn't eat it.
+现在鱼住在洗手间里，我们都没洗澡。|Now the fish lives in the bathroom, and none of us have had a bath.
+好了，一百个字了，我写完了。|OK, that's a hundred characters. I'm done.
+老师的话：写得很有意思！“很大”写一次就行了。鱼还好吗？|Teacher's comment: Very funny! You only need to write "big" once. How is the fish?
+## readcheck
+? 他为什么写了五次“很大”？|Why did he write "big" five times?
+- 鱼真的非常大|The fish really was enormous
++ 他想快点儿写到一百个字|He wanted to reach a hundred characters quickly
+- 老师让他这么写|The teacher told him to
+= He starts with 要写一百个字 and stops the moment he gets there. The teacher noticed too.
+? 他们为什么没吃鱼？|Why didn't they eat the fish?
++ 妈妈觉得它太好看了|Mom thought it was too pretty
+- 鱼坏了|The fish had gone bad
+- 爸爸不爱吃鱼|Dad doesn't like fish
+= 妈妈…说它的眼睛真好看，不能吃.
+? 他们为什么都没洗澡？|Why haven't any of them had a bath?
+- 家里没有水|There's no water at home
+- 今天太冷|It's too cold today
++ 鱼在洗手间里|The fish is in the bathroom
+= 现在鱼住在洗手间里.

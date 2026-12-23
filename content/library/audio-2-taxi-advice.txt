@@ -1,0 +1,39 @@
+## goals
+Hear why a driver suggests you leave his taxi
+## scene
+You're sharing a taxi to the airport with a coworker, Mr. Ding, who made the booking. It's rush hour, and the cars ahead have stopped moving.
+## words
+师傅|shīfu|n|driver (polite way to address a driver or skilled worker)|师傅，去火车站，谢谢。|To the train station, please.|司机师傅
+箱子|xiāngzi|n|suitcase|这个箱子太大了，拿不动。|This suitcase is too big. I can't lift it.|大箱子, 拿箱子
+赶不上|gǎnbushàng|v|can't make it in time for; to miss|快跑，要赶不上火车了！|Run! We're going to miss the train!|赶不上飞机
+赚|zhuàn|v|to earn; to make (money)|他白天上课，晚上开车赚钱。|He goes to class in the daytime and drives for money at night.|赚钱, 赚得不多
+听我的|tīng wǒ de|phr|take my advice; do as I say|听我的，今天别开车去。|Take my advice and don't drive there today.|别听他的
+## reading
+title: 您下车吧|You'd better get out|taxi conversation
+丁先生：师傅，我们的飞机六点半起飞，能赶上吗？|Driver, our plane leaves at six thirty. Will we make it?
+司机：现在四点四十。平时没问题，今天前面车太多，可能要两个小时。|It's 4:40 now. Usually that's no problem, but there's too much traffic today. It could take two hours.
+丁先生：两个小时？那怎么办？|Two hours? What do we do?
+司机：听我的，你们在前面下车，坐地铁，五十分钟就到机场了。|Take my advice. Get out up ahead and take the metro. You'll be at the airport in fifty minutes.
+丁先生：可是我们有两个大箱子。|But we have two big suitcases.
+司机：箱子大没关系，赶不上飞机，关系就大了！|A big suitcase is a small problem. Missing your plane is a big one!
+丁先生：那您今天就少赚钱了。|But then you'll make less money today.
+司机：没事儿。上个星期有位先生不听我的，一定要坐到机场。|That's OK. Last week a man wouldn't listen to me and insisted on going all the way to the airport.
+丁先生：他赶上飞机了吗？|Did he make his flight?
+司机：没有。他坐我的车去，又坐我的车回来了。|No. He rode there in my taxi, and he rode back in my taxi.
+丁先生：哈哈！好，我们在这儿下！|Haha! OK, we'll get out here!
+## readcheck
+? 如果一直坐出租车，大概几点到机场？|If they stay in the taxi, about when will they reach the airport?
+- 五点半|5:30
+- 六点|6:00
++ 六点四十|6:40
+= It's 4:40 now and it could take 两个小时. The plane leaves at 6:30.
+? 司机让他们怎么去机场？|How does the driver tell them to get to the airport?
++ 坐地铁|By metro
+- 坐公交车|By bus
+- 坐别的出租车|In another taxi
+= 你们在前面下车，坐地铁，五十分钟就到机场了.
+? 上个星期那位先生怎么了？|What happened to the man last week?
+- 他坐地铁，赶上飞机了|He took the metro and made his flight
++ 他没听司机的，没赶上飞机|He didn't listen to the driver and missed his flight
+- 他没给司机钱|He didn't pay the driver
+= 他坐我的车去，又坐我的车回来了: he missed the plane and had to come home again.

@@ -2,13 +2,15 @@
 """Synthesize every clip listed in build/audio-jobs.json → public/audio/xx/<id>.mp3 and public/audio/index.json.
    python tools/tts.py --models <dir> [--engine narrator|cast] [--limit N] [--procs 4]
 The voice is given exact syllables and tones from the compiled pinyin, so the audio says what the screen shows.
-narrator = Matcha zh-baker (fast, one voice); cast = Kokoro v1.1-zh (slow, a voice for each character)."""
+narrator = Matcha zh-baker (fast, one voice); cast = Kokoro v1.1-zh (slow, a voice for each character).
+Run tools/patch-narrator.py first: it repairs the neutral-tone syllables Matcha never learned. A narrator line that is still misheard
+after two tries goes to a fixed Kokoro voice."""
 import argparse, glob, hashlib, json, os, re, subprocess, sys, tempfile, time
 from multiprocessing import Pool
 import numpy as np
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, 'public/audio')
-A = argparse.ArgumentParser(); A.add_argument('--models', required=True); A.add_argument('--engine', default=''); A.add_argument('--limit', type=int, default=0); A.add_argument('--procs', type=int, default=4); A.add_argument('--out', default=OUT); A.add_argument('--ids', default='')
+A = argparse.ArgumentParser(); A.add_argument('--models', required=True); A.add_argument('--engine', default=''); A.add_argument('--limit', type=int, default=0); A.add_argument('--procs', type=int, default=4); A.add_argument('--out', default=OUT); A.add_argument('--ids', default=''); A.add_argument('--index', action='store_true', help='only rewrite index.json from the clips that exist')
 a = A.parse_args() if __name__ == '__main__' else None
 VOICES = json.load(open(os.path.join(ROOT, 'tools/voices.json')))
 
@@ -41,6 +43,7 @@ def lexicons(models):
     return table, d
 
 def voice(who):
+    if not who: return VOICES['narrator']
     if who in VOICES['cast']: return VOICES['cast'][who]
     male = who in VOICES['male'] or bool(re.search(r'大爷|大叔|叔|先生|师傅|小伙|男|总$|厂长|司机|保安|教练|房东|爸|哥|弟', who))
     pool = VOICES['pool_m'] if male else VOICES['pool_f']
@@ -55,7 +58,7 @@ def engine(kind):
     if kind not in tts:
         if kind == 'narrator':
             d = glob.glob(f'{MM}/m/*/')[0]
-            c = s.OfflineTtsModelConfig(matcha=s.OfflineTtsMatchaModelConfig(acoustic_model=d + 'model-steps-3.onnx', vocoder=f'{MM}/vocos-22khz-univ.onnx', lexicon=LD + '/m.txt', tokens=d + 'tokens.txt'), num_threads=1)
+            c = s.OfflineTtsModelConfig(matcha=s.OfflineTtsMatchaModelConfig(acoustic_model=d + 'narrator.onnx', vocoder=f'{MM}/vocos-22khz-univ.onnx', lexicon=LD + '/m.txt', tokens=d + 'tokens.txt'), num_threads=1)
         else:
             d = glob.glob(f'{MM}/kokoro*/')[0]
             c = s.OfflineTtsModelConfig(kokoro=s.OfflineTtsKokoroModelConfig(model=d + 'model.onnx', voices=d + 'voices.bin', tokens=d + 'tokens.txt', data_dir=d + 'espeak-ng-data', lexicon=d + 'lexicon-us-en.txt,' + LD + '/k.txt'), num_threads=1)
@@ -92,7 +95,7 @@ def last_part(x, sr):
     if len(seg) < 2 or not .1 < (seg[-1][1] - seg[-1][0]) / 100 < 1.6: return None
     return x[max(0, seg[-1][0] - 4) * w:(seg[-1][1] + 12) * w]
 
-def kind(j): return os.environ['FORCE'] if os.environ.get('FORCE') else 'cast' if j['who'] or re.search('[A-Za-z]', ' '.join(x for x in j['say'] if not re.fullmatch(r'[a-z]+\d', x))) else 'narrator'
+def kind(j): return os.environ.get('FORCE') or ('cast' if j['who'] or any(re.search('[A-Za-z]', x) for x in j['say'] if not re.fullmatch(r'[a-z]+\d', x)) else 'narrator')
 
 def asr():
     import sherpa_onnx as s
@@ -127,21 +130,21 @@ def one(j):
         k = kind(j); n = len(re.findall(r'[\u3400-\u9fff]', t))
         if t[-1] not in '。？！': t += '。'
         want = [{'shei': 'shui'}.get(y, y) for y in (re.sub(r'r?\d$', '', x) if x[:2] != 'er' else 'er' for x in j['say'] if re.fullmatch(r'[a-z]+\d', x))]
-        latin = bool(re.search('[A-Za-z]', t)); sid = 0 if k == 'narrator' else voice(j['who'])
-        base = .82 if k == 'narrator' else .94
+        latin = bool(re.search('[A-Za-z]', t))
         # short words are said after a lead-in and cut out; every clip is listened back to and retried if it was misheard
         A1 = T['zhe4'] + T['ge5'] + T['ci2'] + T['shi4'] + '，'; A2 = T['qing3'] + T['ting1'] + '，'; A3 = T['wo3'] + T['shuo1'] + '，'
-        tries = [(A1, base), (A2, base), (A3, base * .9), ('', base * .85)] if n <= 3 else [('', base), ('', base * .93), ('', base * 1.05)]
-        best = None
-        for lead, sp in tries:
-            g = engine(k).generate(lead + t, sid=sid, speed=sp); x = np.array(g.samples, dtype=np.float32)
+        tries = [(A1, 1), (A2, 1), (A3, .9), ('', .85)] if n <= 3 else [('', 1), ('', .93), ('', 1.05)]
+        best = None; plan = [(k, x) for x in (tries[:2] if k == 'narrator' else tries)] + ([('cast', x) for x in tries] if k == 'narrator' else [])
+        for e, (lead, sp) in plan:
+            if e != k and best and best[0] == 0: break
+            g = engine(e).generate(lead + t, sid=0 if e == 'narrator' else voice(j['who']), speed=sp * (.82 if e == 'narrator' else .94)); x = np.array(g.samples, dtype=np.float32)
             if lead: x = last_part(x, g.sample_rate)
             if x is None or not len(x): continue
             x = trim(x, g.sample_rate); d, h = heard(x, g.sample_rate, want)
-            if best is None or d < best[0]: best = (d, h, x, g.sample_rate)
-            if d == 0 or latin or (n > 3 and d / n <= .1): break
+            if best is None or d < best[0]: best = (d, h, x, g.sample_rate, e)
+            if d == 0 or latin or (e == 'cast' and n > 3 and d / n <= .1): break
         if best is None: return j['id'], 'empty', None
-        d, h, x, sr = best; p = np.percentile(np.abs(x), 99) + 1e-6; x = np.clip(x * min(.5 / p, 6), -.97, .97)
+        d, h, x, sr, k = best; p = np.percentile(np.abs(x), 99) + 1e-6; x = np.clip(x * min(.5 / p, 6), -.97, .97)
         os.makedirs(os.path.dirname(f), exist_ok=True)
         r = subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', str(sr), '-ac', '1', '-i', '-', '-ar', '22050', '-c:a', 'libmp3lame', '-b:a', '24k', '-f', 'mp3', f + '.part'], input=x.tobytes(), capture_output=True)
         if r.returncode: return j['id'], r.stderr.decode()[:200], None
@@ -152,8 +155,9 @@ if __name__ == '__main__':
     jobs = json.load(open(ROOT + '/build/audio-jobs.json')); table, d = lexicons(a.models); out = a.out
     want = set(a.ids.split(',')) if a.ids else None
     todo = [j for j in jobs if (not a.engine or kind(j) == a.engine) and (want is None or j['id'] in want) and (want or not os.path.exists(f"{out}/{j['id'][:2]}/{j['id']}.mp3"))]
-    todo.sort(key=lambda j: ['F', 'L1', 'L2', 'L3', 'talk', 'L4', 'lib'].index(j['pack']))
+    todo.sort(key=lambda j: ['F', 'L1', 'L2', 'L3', 'L4', 'talk', 'lib'].index(j['pack']))
     if a.limit: todo = todo[:a.limit]
+    if a.index: todo = []
     print(len(todo), 'clips to make', flush=True); t0 = time.time(); bad = []; log = open(ROOT + '/build/tts-log.jsonl', 'a') if out == OUT else open(out + '.jsonl', 'w')
     with Pool(a.procs, init, (a.models, d, table, out)) as p:
         for i, (id, e, info) in enumerate(p.imap_unordered(one, todo, chunksize=4), 1):

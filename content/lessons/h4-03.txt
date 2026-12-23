@@ -5,7 +5,7 @@ scene: In the office kitchen, a few days before the ad meeting, Liu Jie tries to
 刘杰: 我想洗杯子，手进去了，出不来了。|I was trying to wash it. My hand went in and it won't come out.
 林安: 放点儿水试试？|Try running some water in?
 刘杰: 试过了，没效果。别光看着，你给我出个主意啊！|Tried it. No effect. Don't just stand there, think of something!
-林安: 等一下，你别动，我先拍一张图片。|Wait, don't move. Let me take a picture first.
+林安: 等一下，你别动，我先拍张照片。|Wait, don't move. Let me take a picture first.
 刘杰: 我都这样了，你还拍？|Look at the state I'm in, and you're taking pictures?
 林安: 这就是我们的广告！不仅幽默，而且特别吸引人。市场部想请演员，我们不用，你就是演员！|This is our ad! It's not only funny, it really grabs you. Marketing wants to hire an actor. We don't need one. You're the actor!
 刘杰: 这不是演员的手，而是我吃饭的手！|This isn't an actor's hand, it's the hand I eat with!
@@ -17,7 +17,7 @@ scene: In the office kitchen, a few days before the ad meeting, Liu Jie tries to
 + 在杯子里出不来了|It's stuck in a cup
 - 被破杯子弄伤了|He cut it on a broken cup
 = 我想洗杯子，手进去了，出不来了.
-? 林安为什么先拍图片？|Why does Alex take a picture first?
+? 林安为什么先拍照片？|Why does Alex take a picture first?
 - 他想发给朋友看|He wants to send it to friends
 - 他想给工厂看问题|He wants to show the factory the problem
 + 他觉得这可以做广告|He thinks it would make a good ad
@@ -33,14 +33,14 @@ scene: The day the ad comes out, Alex drags Chen Yuxin to a metro station to loo
 陈雨欣: 这就是刘杰的手啊？样子是挺好笑的。|So that's Liu Jie's hand? It does look pretty funny.
 林安: 你别光看手。牌子看清楚了没有？文字够不够大？|Don't just look at the hand. Can you read the brand? Are the words big enough?
 陈雨欣: 看清楚了，“新月”。优点是有趣，我一出地铁就看见了。|I can read it: "Xinyue." Its strong point is that it's fun. I saw it the second I got off the train.
-林安: 那缺点呢？你是学新闻的，眼睛比我强。|And the weak point? You study journalism. You've got a better eye than I do.
+林安: 那缺点呢？你是学新闻的，这方面比我强。|And the weak point? You study journalism. You're better at this than I am.
 陈雨欣: 缺点是前面老站着一个人，别人都看不见。|The weak point is that there's always some guy standing in front of it, so nobody else can see.
 林安: 谁啊？……哦，我啊。对不起！|Who? … Oh, me. Sorry!
 陈雨欣: 你看，那个阿姨停下来了，还拿出手机了！|Look, that lady stopped. She's even getting her phone out!
 林安: 真的？她在拍我们的广告？|Really? Is she taking a picture of our ad?
 陈雨欣: 不是，她拍的不是广告，而是旁边的地铁图。|No. It's not the ad she's photographing, it's the metro map next to it.
-林安: 没关系，广告有效没效，要看两个星期。……哎，那个小朋友怎么把手放进水杯里了？|That's OK. It takes two weeks to tell if an ad works. … Hey, why is that kid sticking his hand in his cup?
-陈雨欣: 恭喜你，他肯定记住了，尤其是他妈妈。|Congratulations. He'll definitely remember it. Especially his mom.
+林安: 没关系，广告有没有效，得过两个星期才知道。……哎，那个小朋友怎么把手放进水杯里了？|That's OK. It takes two weeks to tell if an ad works. … Hey, why is that kid sticking his hand in his cup?
+陈雨欣: 恭喜你，他们肯定都记住了，尤其是他妈妈。|Congratulations. They'll both remember it for sure. Especially his mom.
 ? 陈雨欣说的“缺点”是什么？|What "weak point" does Chen Yuxin mention?
 - 文字太小了|The words are too small
 + 林安站在广告前面|Alex is standing in front of the ad

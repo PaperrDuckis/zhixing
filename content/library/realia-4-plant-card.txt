@@ -1,0 +1,45 @@
+## goals
+Follow care instructions with conditions
+Decide when to act and when to wait
+## scene
+You've bought your first plant. The flower shop ties a small card to the pot, written by somebody who has seen a lot of plants die.
+## words
+浇水|jiāoshuǐ|v|to water (plants)|我出差的时候，请帮我给花浇水。|Please water my plants while I'm away.|给花浇水
+湿|shī|adj|wet; damp|别坐，椅子还是湿的。|Don't sit there. The chair's still wet.|湿毛巾
+土|tǔ|n|soil; earth|花盆里的土太干了。|The soil in the pot's too dry.|土里
+尺子|chǐzi|n|ruler|借我用一下你的尺子。|Can I borrow your ruler?|一把尺子
+虎皮兰|hǔpílán|n|snake plant|虎皮兰放在办公室也能活。|A snake plant can survive even in an office.|养虎皮兰
+## reading
+title: 虎皮兰：懒人也能养的植物|The snake plant: even lazy people can keep one|plant care card
+这种植物叫虎皮兰，因为叶子上的颜色有点儿像老虎。它不容易死，不过也请您看完这张卡。|This plant is called hǔpílán, "tiger skin", because the pattern on its leaves looks a little like a tiger. It's hard to kill, but please read this card anyway.
+一、少浇水。很多植物不是渴死的，是主人太爱它，浇水太多死的。夏天两个星期一次，冬天一个月一次。|1. Don't overwater. Many plants don't die of thirst. They die because their owners love them too much and water them too often. Every two weeks in summer, once a month in winter.
+二、不知道该不该浇水的时候，把一根筷子放进土里。拿出来是干的，就浇；是湿的，再等几天。|2. If you aren't sure whether to water it, push a chopstick into the soil. If it comes out dry, water. If it's damp, wait a few more days.
+三、放在亮的地方，但是夏天中午不要直接晒太阳，叶子会变黄。|3. Keep it somewhere bright, but out of direct sun at midday in summer, or the leaves will turn yellow.
+四、没有窗户的办公室也可以放，不过每个星期要带它出去见见阳光。您自己也一样。|4. It can live in an office without windows, but take it out to see some sunlight every week. The same goes for you.
+五、它长得很慢，一年可能只多两三片叶子。请不要每天用尺子量。|5. It grows slowly, maybe two or three new leaves a year. Please don't measure it every day.
+六、家里有猫或者狗，请放高一点儿，它们吃了叶子会不舒服。|6. If you have a cat or dog, put it up high. Eating the leaves will make them sick.
+七、出差一个月，不用找人照顾它。|7. If you're away for a month, you don't need to find anyone to look after it.
+有问题，请拍照片发给我们。|If you have a problem, send us a photo.
+上个月有位顾客问：“我浇了半年水，它一点儿都没长，是不是病了？”我们看了照片，那是塑料的。|Last month a customer asked, "I've been watering it for six months and it hasn't grown at all. Is it sick?" We looked at the photo. It was plastic.
+所以还有第八条：浇水以前，先用手摸一摸。|So there's also a number 8: before you water it, touch it.
+## readcheck
+? 筷子拿出来是湿的，应该怎么办？|The chopstick comes out damp. What should you do?
+- 马上浇水|Water it right away
++ 过几天再看|Check again in a few days
+- 放到太阳底下|Put it in the sun
+= 是湿的，再等几天.
+? 这种植物最怕什么？|What's most likely to kill this plant?
+- 主人经常出差|An owner who travels a lot
+- 办公室没有窗户|An office with no windows
++ 主人浇水太多|An owner who waters it too much
+= 是主人太爱它，浇水太多死的. A month alone is fine (第七条).
+? “您自己也一样”是什么意思？|What does "the same goes for you" mean?
++ 人也应该出去晒晒太阳|People need to get out in the sun too
+- 您也要少喝水|You should drink less water too
+- 您也长得很慢|You grow slowly too
+= It follows 每个星期要带它出去见见阳光.
+? 那位顾客的植物为什么没长？|Why hadn't that customer's plant grown?
+- 它生病了|It was sick
++ 它不是真的植物|It wasn't a real plant
+- 他忘了浇水|He forgot to water it
+= 我们看了照片，那是塑料的.

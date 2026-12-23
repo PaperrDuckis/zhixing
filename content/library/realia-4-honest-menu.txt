@@ -1,0 +1,45 @@
+## goals
+Choose a dish that suits you from a menu
+Read an owner's jokes and find the real information in them
+## scene
+Four tables, one cook, no pictures. The menu is handwritten, and the owner clearly has opinions.
+## words
+招牌菜|zhāopáicài|n|signature dish|他们家的招牌菜是鱼。|Their signature dish is fish.|本店招牌菜
+豆腐|dòufu|n|tofu|这个豆腐看着不辣，其实很辣。|This tofu doesn't look spicy, but it is.|吃豆腐, 一块豆腐
+花生|huāshēng|n|peanut|这个菜里有花生吗？|Are there peanuts in this dish?|花生油
+过敏|guòmǐn|v|to be allergic|我对鸡蛋过敏。|I'm allergic to eggs.|对花生过敏
+苦瓜|kǔguā|n|bitter melon|很多小孩子不爱吃苦瓜。|A lot of kids don't like bitter melon.|炒苦瓜
+## reading
+title: 老板自己写的菜单|A menu the owner wrote himself|menu
+本店有四张桌子、一个厨师。厨师就是我。赶时间的客人，隔壁有快餐店，味道也不错。|We have four tables and one cook. The cook is me. If you're in a hurry, there's a fast-food place next door, and it isn't bad.
+招牌菜，红烧肉，五十八元。每天只做二十份，卖完就没有了。我妈来了也得排队。|Signature dish: red-braised pork, 58 yuan. I make only twenty portions a day, and when it's gone, it's gone. My own mother has to wait in line.
+酸菜鱼，六十八元，两个人的量。一个人请不要点，吃不完浪费。|Fish with pickled greens, 68 yuan, serves two. Please don't order it if you're alone. You won't finish it, and it'll go to waste.
+麻婆豆腐，二十二元。旁边写着“有一点儿辣”，那是按照我的标准写的。我是四川人，请您想清楚。|Mapo tofu, 22 yuan. It says "slightly spicy", but that's by my standards. I'm from Sichuan. Think it over.
+西红柿鸡蛋面，十八元。没什么特别的，可是来了三年的老顾客都点这个。|Tomato and egg noodles, 18 yuan. Nothing special, but it's what the regulars of three years all order.
+今日青菜，十六元。早上市场里哪种最新鲜，就是哪种，点菜的时候请问一下。|Greens of the day, 16 yuan. Whatever was freshest at the market this morning. Ask when you order.
+炒苦瓜，十六元。苦。真的很苦。因为苦要求退钱的，不退。|Stir-fried bitter melon, 16 yuan. It's bitter. It really is bitter. No refunds on the grounds of bitterness.
+米饭一元一碗，吃完可以免费加。|Rice, 1 yuan a bowl, free refills.
+请注意：酸菜鱼和麻婆豆腐里都有花生，对花生过敏的客人千万别点。|Please note: there are peanuts in both the fish and the tofu. If you're allergic to peanuts, don't order either one.
+营业时间：上午十一点到下午两点，下午五点到晚上九点。星期二休息，因为我也想吃别人做的饭。|Hours: 11 a.m. to 2 p.m. and 5 p.m. to 9 p.m. Closed Tuesdays, because I like eating other people's cooking too.
+觉得好吃，请告诉朋友。觉得不好吃，请告诉我。|If you like the food, tell your friends. If you don't, tell me.
+## readcheck
+? 你一个人来，对花生过敏，也想吃饱，点什么最合适？|You're alone, allergic to peanuts, and want a filling meal. What's the best choice?
+- 酸菜鱼|Fish with pickled greens
+- 麻婆豆腐|Mapo tofu
++ 西红柿鸡蛋面|Tomato and egg noodles
+= The fish and the tofu both contain peanuts, and the fish is for two people.
+? 老板说豆腐“有一点儿辣”，他真正的意思是什么？|The owner says the tofu is "slightly spicy". What does he really mean?
++ 很多客人会觉得很辣|Many customers will find it very spicy
+- 今天的豆腐没放辣|There's no chili in it today
+- 怕辣的人可以放心点|People who don't like spice can safely order it
+= 那是按照我的标准写的。我是四川人，请您想清楚 is a warning.
+? 哪种情况下可能吃不到红烧肉？|When might you not be able to get the pork?
++ 来得太晚|If you come too late
+- 没有提前打电话|If you haven't called ahead
+- 一个人来吃饭|If you're eating alone
+= 每天只做二十份，卖完就没有了.
+? 星期二中午能来吃饭吗？|Can you eat here at noon on a Tuesday?
+- 能，十一点就开门|Yes, it opens at eleven
++ 不能，老板休息|No, the owner has the day off
+- 能，但是只有面条儿|Yes, but there are only noodles
+= 星期二休息，因为我也想吃别人做的饭.

@@ -1,0 +1,46 @@
+## goals
+Catch three instructions at the end of class
+## scene
+Two minutes before the end of 李老师's class. Half the room is already packing up.
+## words
+博物馆|bówùguǎn|n|museum|下雨天去博物馆最合适。|A museum is perfect for a rainy day.|历史博物馆, 参观博物馆
+闪光灯|shǎnguāngdēng|n|flash (camera)|你的手机闪光灯怎么关？|How do you turn off the flash on your phone?|开闪光灯, 关闪光灯
+参观|cānguān|v|to visit (a place)|我们参观了一家茶叶工厂。|We visited a tea factory.|参观学校
+屋顶|wūdǐng|n|roof|猫又跑到屋顶上去了。|The cat's gone up on the roof again.|屋顶上
+## reading
+title: 先别走，我说三件事|Don't go yet: three things|class announcement
+李老师：大家先别走，我说三件事，只要一分钟。|Don't go yet, everyone. I have three things to say. It'll only take a minute.
+李老师：第一，星期四不在教室上课，我们去参观历史博物馆。早上八点半在东门上车。|First, no class in the classroom on Thursday. We're visiting the history museum. The bus leaves from the east gate at 8:30 a.m.
+李老师：是八点半上车，不是八点半起床。|That's on the bus at 8:30, not out of bed at 8:30.
+李老师：第二，每个人都要带护照，照片不行。去年有一位同学带了健身房的卡，他在门口等了我们两个小时。|Second, everyone has to bring a passport. A photo of it won't do. Last year one student brought his gym card, and he waited for us outside for two hours.
+苏菲：老师，里面能拍照吗？|Can we take pictures inside?
+李老师：能，但是必须关了闪光灯。|You can, but the flash has to be off.
+李老师：第三，作业。选一件你最喜欢的东西，下个星期一用中文给大家介绍三分钟。|Third, homework. Choose the object you like best, and next Monday tell the class about it in Chinese for three minutes.
+林安：要写下来吗？|Do we have to write it down?
+李老师：不用写。先说，再说对。|No writing. Speak first, then speak correctly.
+苏菲：如果星期四下雨呢？|What if it rains on Thursday?
+李老师：博物馆有屋顶。|The museum has a roof.
+李老师：好，下课！林安，你等一下。你的护照现在在哪儿？|OK, class dismissed! Alex, one moment. Where's your passport right now?
+林安：在家……大概在家。|At home... Probably at home.
+李老师：今天晚上找到它，给我发张照片。|Find it tonight and send me a picture of it.
+## readcheck
+? 星期四早上同学们应该在哪儿见？|Where should the students meet on Thursday morning?
+- 教室|In the classroom
+- 博物馆门口|Outside the museum
++ 学校东门|At the east gate of the school
+= 早上八点半在东门上车.
+? 没带护照的人会怎么样？|What happens to anyone without a passport?
++ 进不去，只能在外边等|They can't go in and have to wait outside
+- 可以用照片|They can use a photo
+- 可以用健身房的卡|They can use a gym card
+= 照片不行, and the student with the gym card 在门口等了我们两个小时.
+? 下个星期一的作业是什么？|What's the homework for next Monday?
+- 写一篇关于博物馆的文章|Write an essay about the museum
++ 用中文介绍一件东西|Talk about one object in Chinese
+- 给老师发照片|Send the teacher some photos
+= 用中文给大家介绍三分钟，……不用写. The passport picture is only for Alex, tonight.
+? 如果下雨，星期四怎么办？|What happens on Thursday if it rains?
+- 在教室上课|They'll have class in the classroom
+- 换一天去|They'll go another day
++ 还是去博物馆|They'll still go to the museum
+= 博物馆有屋顶 is his way of saying that the plan doesn't change.

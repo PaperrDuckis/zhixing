@@ -9,7 +9,7 @@ import { Zh } from './Zh'
 import { Recorder } from './Runner'
 export const RATES = [.6, .75, .9, 1, 1.25]
 /** Story and reading player: sentence highlighting, speed, sentence pauses, repeat, shadowing, hidden transcript, highlights and bookmarks. */
-export function Player({ lines, prose, first, id, split }: { lines: Line[]; prose?: boolean; first?: boolean; id?: string; split?: boolean }) {
+export function Player({ lines, prose, first, id, mark, split }: { mark?: string; lines: Line[]; prose?: boolean; first?: boolean; id?: string; split?: boolean }) {
   const s = useSettings(), [at, sa] = useState(-1), [on, so] = useState(false), [hide, sh] = useState(!!first), [aid, sd] = useState<Aid>(s.aid), [mode, sm] = useState<'flow' | 'pause' | 'loop' | 'shadow'>('flow'), [en, se] = useState<number[]>([]), run = useRef(0), M = useRef(mode), [none, sn] = useState(false), [loop, sl] = useState<[number, number] | null>(null)
   M.current = mode; const LP = useRef(loop); LP.current = loop
   useEffect(() => () => { run.current++; stop() }, [])
@@ -17,7 +17,7 @@ export function Player({ lines, prose, first, id, split }: { lines: Line[]; pros
   const from = async (i: number) => {
     const me = ++run.current; so(true)
     while (i < lines.length && run.current === me) {
-      sa(i); document.getElementById('ln' + i)?.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); const t0 = performance.now(), r = await play(lines[i].zh, { who: lines[i].who }); if (run.current !== me) return; if (r === 'none') { sn(true); break }
+      sa(i); document.getElementById('ln' + i)?.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); const t0 = performance.now(), r = await play(lines[i].zh, { who: lines[i].who }); if (run.current !== me) return; if (r === 'none') sn(true); if (r === 'none' || r === 'blocked' || r === 'stopped') break
       const dur = performance.now() - t0; if (M.current === 'loop') { await wait(500); continue }
       await wait(M.current === 'shadow' ? dur * 1.3 + 400 : M.current === 'pause' ? 1800 : 320)
       const L = LP.current; i = L && i >= L[1] ? L[0] : i + 1
@@ -26,7 +26,7 @@ export function Player({ lines, prose, first, id, split }: { lines: Line[]; pros
   }
   const halt = () => { run.current++; stop(); so(false) }
   const jump = (d: number) => from(Math.min(lines.length - 1, Math.max(0, at + d)))
-  const marks = (l: Line) => id ? () => db.notes.put({ id: `mark:${id}:${lines.indexOf(l)}`, text: l.zh, updated: Date.now() }) : undefined
+  const marks = (l: Line) => id ? () => db.notes.put({ id: `mark:${mark ?? id}:${lines.indexOf(l)}`, text: l.zh, updated: Date.now() }) : undefined
   const body = lines.map((l, i) => { const show = aid === 'english' || aid === 'both' || en.includes(i), cls = 'rounded-lg transition-colors ' + (i === at && (on || !prose) ? 'bg-sage' : loop && i >= loop[0] && i <= loop[1] ? 'bg-goldbg' : ''); return prose
     ? <span key={i} id={'ln' + i} className={cls} onDoubleClick={() => from(i)}><Zh tk={l.t} aid={aid} />{show && <span className="small muted block pb-2">{l.en}</span>}</span>
     : <div key={i} id={'ln' + i} className={'flex items-start gap-1 px-1 py-1 ' + cls}><button className="icon !h-9 !w-9" aria-label={t('Play from here', '从这里播放')} onClick={() => from(i)}><Icon n="play" s={15} /></button><div className="min-w-0 flex-1">{l.who && <span className={'small mr-2 font-semibold ' + (l.who === '旁白' ? 'muted' : 'text-jade')}>{l.who === '旁白' ? t('Narrator', '旁白') : l.who}</span>}<Zh tk={l.t} aid={aid} />{show ? <p className="small muted">{l.en}</p> : null}</div>{!show && <IconBtn n="eye" s={16} label={t('Show English', '显示英文')} onClick={() => se([...en, i])} />}{id && <IconBtn n="flag" s={16} label={t('Bookmark this sentence', '收藏句子')} onClick={() => marks(l)!()} />}</div> })

@@ -2,7 +2,8 @@ import { Suspense, lazy, useEffect, useState, type ComponentType } from 'react'
 import { useRegisterSW } from 'virtual:pwa-register/react'
 import { addTime, setKv } from './lib/db'
 import { syncNow } from './lib/sync'
-import { callHelp, helping, pledged, t, useSettings } from './lib/store'
+import { activity } from './lib/audio'
+import { bootSettings, callHelp, helping, pledged, t, useSettings } from './lib/store'
 import { WordSheet } from './ui/Zh'
 import { Empty, Loading, Page } from './ui/ui'
 import Today from './pages/Today'
@@ -35,9 +36,9 @@ export default function App() {
   useEffect(() => { const f = () => sh(location.hash); addEventListener('hashchange', f); return () => removeEventListener('hashchange', f) }, [])
   useEffect(() => { if (RESUME.includes(r.p[0]) && r.p[1]) { const k = setTimeout(() => setKv('last', { href: h, title: document.title.replace(' · 知行', '') }), 4000); return () => clearTimeout(k) } }, [h])
   useEffect(() => { // study time: counts only while the page is visible and touched within the last 90 seconds
-    let last = Date.now(), act = Date.now(); const poke = () => { act = Date.now() }, evs = ['pointerdown', 'keydown', 'scroll'] as const; evs.forEach(e => addEventListener(e, poke, { passive: true, capture: true })); document.addEventListener('play', poke, true)
-    const iv = setInterval(() => { const n = Date.now(), d = (n - last) / 1000; last = n; if (!document.hidden && n - act < 90_000 && d < 30) addTime(Math.round(d)) }, 10_000)
-    const sync = () => { if (navigator.onLine) syncNow().catch(() => { }) }, vis = () => { if (document.hidden) sync(); else last = Date.now() }; sync(); const s = setInterval(sync, 300_000); document.addEventListener('visibilitychange', vis); addEventListener('online', sync)
+    let last = Date.now(), act = Date.now(); const poke = () => { act = Date.now() }, evs = ['pointerdown', 'keydown', 'scroll'] as const; evs.forEach(e => addEventListener(e, poke, { passive: true, capture: true }));
+    const iv = setInterval(() => { const n = Date.now(), d = (n - last) / 1000; last = n; if (!document.hidden && n - Math.max(act, activity.at) < 90_000 && d < 30) addTime(Math.round(d)) }, 10_000)
+    const sync = () => { if (navigator.onLine) syncNow().then(r => r?.down ? bootSettings() : undefined).catch(() => { }) }, vis = () => { if (document.hidden) sync(); else last = Date.now() }; sync(); const s = setInterval(sync, 300_000); document.addEventListener('visibilitychange', vis); addEventListener('online', sync)
     return () => { clearInterval(iv); clearInterval(s); evs.forEach(e => removeEventListener(e, poke, true)); document.removeEventListener('visibilitychange', vis); removeEventListener('online', sync) }
   }, [])
   const { needRefresh: [need], updateServiceWorker } = useRegisterSW()

@@ -1,0 +1,35 @@
+## goals
+Follow slow, calm speech, right to the surprise at the end
+## scene
+You can't sleep. A friend recommended a bedtime podcast called "Sister Moon," so you put your phone on the pillow and turn off the light.
+## words
+晚安|wǎn'ān|phr|good night|我要睡觉了，晚安！|I'm going to bed. Good night!|说晚安
+步|bù|n|step|到我家，走几步就到了。|My place is just a few steps away.|走一步, 几步路
+睡着|shuìzháo|v|to fall asleep|孩子睡着了，别说话。|The baby's asleep. Don't talk.|睡不着, 睡着了
+关灯|guān dēng|v|to turn off the light|太晚了，关灯睡觉吧。|It's late. Turn off the light and go to sleep.|别关灯
+## reading
+title: 月亮姐姐说晚安|Sister Moon says good night|podcast
+月亮姐姐：晚上好，我是月亮姐姐。现在十一点了，你在床上了吧？|Good evening, this is Sister Moon. It's eleven o'clock. You're in bed by now, aren't you?
+月亮姐姐：关灯，手机别看了，听我说话就行。|Turn off the light and put your phone down. All you have to do is listen.
+月亮姐姐：今天累不累？没关系，今天已经过去了。明天的事，明天再想。|Are you tired today? It's all right. Today is over. Tomorrow can wait until tomorrow.
+月亮姐姐：现在我们一起走一走。路很长，外面下着小雨。|Now let's take a walk together. The road is long, and a light rain is falling.
+月亮姐姐：前面有一只小猫，它也想睡觉。它走一步，休息一会儿。再走一步，再休息一会儿。|There's a kitten up ahead, and it's sleepy too. It takes one step and rests a while. It takes another step and rests a while.
+月亮姐姐：它不走了，它睡着了。你呢？|It has stopped walking. It's asleep. And you?
+月亮姐姐：……你也睡着了吧？太好了。|…You're asleep too, aren't you? Wonderful.
+月亮姐姐：那我去吃饭了，我还没吃晚饭呢，真想吃牛肉面！晚安。|Then I'm off to eat. I haven't had dinner yet, and I'm dying for some beef noodles! Good night.
+## readcheck
+? 月亮姐姐让你做什么？|What does Sister Moon tell you to do?
+- 起来走一走|Get up and walk around
+- 看着手机|Look at your phone
++ 关灯，听她说话|Turn off the light and listen to her
+= 关灯，手机别看了，听我说话就行. The walk is only in your imagination.
+? 小猫最后怎么了？|What happens to the kitten in the end?
++ 睡着了|It falls asleep
+- 回家了|It goes home
+- 去吃饭了|It goes to eat
+= 它不走了，它睡着了.
+? 她为什么在最后说牛肉面？|Why does she bring up beef noodles at the end?
+- 她想请你吃饭|She wants to treat you to dinner
++ 她觉得你睡着了，听不见了|She thinks you're asleep and can't hear her
+- 小猫想吃牛肉面|The kitten wants beef noodles
+= 你也睡着了吧？太好了. She thinks nobody is listening anymore.

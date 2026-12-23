@@ -9,7 +9,7 @@ scene: The evening before the wedding. Wang Hao's grandpa has just arrived from 
 爷爷: 她性格活泼，爱笑。我不爱说话，家里有一个会说的就够了。|She was lively, and she loved to laugh. I'm not much of a talker. One is enough in a family.
 王浩: 那奶奶到底喜欢您什么？|Then what on earth did Grandma like about you?
 爷爷: 她说我帅。|She said I was handsome.
-王浩: ……爷爷，也许那天晚上太黑了。|… Maybe it was really dark that night, Grandpa.
+王浩: ……爷爷，也许那天天太黑了，她没看清楚。|… Maybe it was really dark that day, Grandpa, and she didn't get a good look.
 爷爷: 你这孩子！大家都说，你长得最像我！|You rascal! Everyone says you're the one who looks most like me!
 林安: 王浩，现在我问你，你爷爷到底帅不帅？|So let me ask you now, Wang Hao: is your grandpa handsome or not?
 王浩: 帅！特别帅！|He is! Extremely!
@@ -30,13 +30,13 @@ scene: The evening before the wedding. Wang Hao's grandpa has just arrived from 
 = 你长得最像我: to insult Grandpa's looks is to insult his own.
 ## c
 scene: After the banquet, Wang Hao, Alex and Chen Yuxin walk to the metro. Very slowly.
-王浩: 不行了，我得把这双皮鞋脱了。|I can't take it. I have to get these dress shoes off.
+王浩: 不行了，这双皮鞋太小，我得把它脱了。|I can't take it. These dress shoes are too small. They're coming off.
 陈雨欣: 在大街上脱？|In the middle of the street?
 王浩: 不脱，我也走不到地铁站了。|If I don't, I won't make it to the metro.
 林安: 给，酒店送的拖鞋，我帮你拿了一双。|Here, hotel slippers. I grabbed you a pair.
 王浩: 林安，你对我真好，我又要哭了。|You're so good to me, Alex, I'm going to cry again.
 陈雨欣: 说到哭，你表哥结婚，你伤心什么？|Speaking of crying, it was your cousin's wedding. What were you so sad about?
-王浩: 我不是伤心。我童年的时候，天天跟着他，他做什么我吃什么。|I wasn't sad. When I was a kid I followed him around every day. Whatever he cooked, I ate.
+王浩: 我不是伤心。我小时候天天跟着他，他做什么我吃什么。|I wasn't sad. When I was a kid I followed him around every day. Whatever he cooked, I ate.
 林安: 哦，所以你哭的不是表哥，是你的厨师。|Oh, so it's not your cousin you were crying over. It's your chef.
 王浩: 你们不懂，这叫感情！……可惜今天那条鱼，我光哭了，没吃几口。|You don't get it, that's called love! … Shame about that fish today, though. I was so busy crying that I barely had any.
 陈雨欣: 走，我们陪你再吃一顿，庆祝庆祝。|Come on, we'll keep you company for another meal. Let's celebrate.
@@ -47,12 +47,12 @@ scene: After the banquet, Wang Hao, Alex and Chen Yuxin walk to the metro. Very 
 - 鞋里进了水|There's water in them
 - 天气太热了|It's too hot
 + 鞋太小，脚疼|They're too small and his feet hurt
-= 不脱，我也走不到地铁站了. He was already limping at the wedding.
+= 这双皮鞋太小, and he says he can't make it to the metro in them. He couldn't feel his feet at the wedding, either.
 ? 王浩为什么哭？|Why did Wang Hao cry?
 + 他跟表哥感情很深|He's very close to his cousin
 - 他也想结婚|He wants to get married too
 - 他没吃到鱼|He didn't get any fish
-= 我童年的时候，天天跟着他……这叫感情！ The fish is a separate regret.
+= 我小时候天天跟着他……这叫感情！ The fish is a separate regret.
 ? 他们现在要去做什么？|What are they going to do now?
 - 回酒店拿东西|Go back to the hotel for something
 + 再去吃一顿|Go and eat again

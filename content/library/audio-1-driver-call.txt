@@ -1,0 +1,34 @@
+## goals
+Sort out a mix-up about where to meet
+## scene
+Alex has called a taxi and is standing outside. His phone rings.
+## words
+司机|sījī|n|driver|司机说他五分钟后到。|The driver says he'll be here in five minutes.|出租车司机, 女司机
+白|bái|adj|white|那个穿白衣服的人是谁？|Who's the person in white?|白衣服, 白猫
+哪个|nǎge|pron|which one|你坐哪个车去？|Which bus are you taking?|哪个超市, 哪个字
+等|děng|v|to wait|等一下，我也去！|Wait a second, I'm coming too!|等我, 等车
+## reading
+title: 我也在超市前边|I'm outside the supermarket too|phone call
+司机: 喂，您好，我到了。您在哪儿？|Hello, I'm here. Where are you?
+林安: 我在超市前边。|I'm in front of the supermarket.
+司机: 我也在超市前边，没看见您啊。|So am I, but I don't see you.
+林安: 我穿白衣服，正在打电话。|I'm wearing white, and I'm on the phone.
+司机: 这儿有五个穿白衣服的，都在打电话！|There are five people in white here, and they're all on the phone!
+林安: 您在哪个超市？我在大学外边的这个。|Which supermarket are you at? I'm at the one outside the university.
+司机: 啊，我在大学里边！您等一下，我三分钟到。|Oh, I'm inside the university! Hang on. I'll be there in three minutes.
+## readcheck
+? 司机现在在哪儿？|Where is the driver now?
+- 大学外边的超市|At the supermarket outside the university
++ 大学里边的超市|At the supermarket inside the university
+- 还在家里|Still at home
+= 啊，我在大学里边！ There are two supermarkets.
+? 林安现在要做什么？|What should Alex do now?
+- 去大学里边找车|Go into the university to find the car
+- 再叫一个出租车|Call another taxi
++ 在那儿等一下|Wait there for a bit
+= 您等一下，我三分钟到.
+? 林安说他穿白衣服，司机为什么还找不到他？|Alex says he's in white. Why does that not help the driver?
++ 那儿穿白衣服的人很多|There are lots of people in white there
+- 司机没听见|The driver didn't hear
+- 林安穿的不是白衣服|Alex isn't wearing white
+= 这儿有五个穿白衣服的，都在打电话！ And Alex isn't one of them.

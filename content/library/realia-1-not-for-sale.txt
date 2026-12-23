@@ -1,0 +1,36 @@
+## goals
+Follow a funny story to its punch line
+## scene
+A waitress at a small family restaurant has posted this about one of yesterday's customers. You have a feeling he might be from your dorm.
+## words
+菜单|càidān|n|menu|请给我们看一下菜单。|Could we see the menu, please?|看菜单, 中文菜单
+外国|wàiguó|n|foreign country|我爸爸在外国工作。|My dad works abroad.|外国人, 外国学生
+卖|mài|v|to sell|这些杯子怎么卖？|How much are these cups?|不卖, 卖东西
+这个|zhège|pron|this one|这个是什么？可以吃吗？|What's this? Can you eat it?|我要这个
+## reading
+title: 我要一个这个|I'd like one of these|funny story
+我在爸爸的饭店工作。|I work at my dad's restaurant.
+昨天来了一个外国学生，他想自己点菜。|Yesterday a foreign student came in. He wanted to order by himself.
+他不看菜单，看我后边的字。|He didn't look at the menu. He looked at the characters behind me.
+那两个字很大，也很好看。|Those two characters are big, and nice-looking too.
+他说：“你好，我要一个这个。”|He said, "Hello, I'd like one of these."
+我说：“对不起，这个不卖。”|I said, "Sorry, that's not for sale."
+他问：“今天没有了吗？”|He asked, "Are you out of it today?"
+我说：“有，他在里边做饭呢。那是我爸爸的名字！”|I said, "No, he's in the back, cooking. That's my dad's name!"
+爸爸听见了，请他吃了一个菜。|Dad heard us, and gave him a dish for free.
+## readcheck
+? 那两个字是什么？|What do those two characters say?
+- 一个菜|A dish
+- 饭店的电话|The restaurant's phone number
++ 一个人的名字|A person's name
+= 那是我爸爸的名字！
+? 学生为什么觉得那是菜？|Why might the student have thought it was a dish?
++ 他不认识那两个字|He couldn't read the two characters
+- 菜单上也有|It was on the menu too
+- 有人在吃|Someone was eating it
+= 他不看菜单，看我后边的字. He pointed at 这个 without knowing what it said.
+? 爸爸觉得怎么样？|How did her dad take it?
+- 他不高兴|He was unhappy
+- 他很忙，没听见|He was busy and didn't hear
++ 他很高兴，请学生吃菜|He was pleased, and gave the student a dish
+= 爸爸听见了，请他吃了一个菜.

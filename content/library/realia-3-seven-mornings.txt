@@ -1,0 +1,35 @@
+## goals
+Read a diary with a plan, a bet and some excuses
+## scene
+王浩 has made a bet with Alex that he can get up at six for a whole week. He writes one entry a day on his phone.
+## words
+闹钟|nàozhōng|n|alarm clock|我的闹钟响了三遍，我都没听见。|My alarm went off three times and I didn't hear it once.|定闹钟, 闹钟响了
+火锅|huǒguō|n|hotpot|这么冷的天，应该吃火锅。|Weather this cold calls for hotpot.|吃火锅, 请吃火锅
+厨房|chúfáng|n|kitchen|厨房的灯怎么还开着？|Why's the kitchen light still on?|在厨房里, 打扫厨房
+响|xiǎng|v|to ring; to go off|你的手机一直在响。|Your phone won't stop ringing.|电话响了, 闹钟响
+## reading
+title: 早起七天|Seven early mornings|diary
+星期一：我跟林安说好了，我七天都六点起床，他就请我吃火锅。有一天起不来，我请他。今天是第一天，起来了！|Monday: Alex and I have a deal. If I get up at six for seven days, he buys me hotpot. If I miss a day, I buy. Today was day one, and I got up!
+星期二：六点起床，跑了五公里。早上的公园真安静，我觉得自己变成了另一个人。|Tuesday: Up at six, ran five kilometers. The park's so quiet in the morning. I feel like a different person.
+星期三：六点起床，外面下雨，就在沙发上坐了一会儿。再看手机，九点了。沙发不是床，所以没关系。|Wednesday: Up at six. It was raining, so I sat on the sofa for a bit. Next time I looked at my phone it was nine. A sofa isn't a bed, so that's fine.
+星期四：六点起床。起得太早，饿得也早，吃了两次早饭。|Thursday: Up at six. Up too early means hungry too early. Had breakfast twice.
+星期五：我把闹钟放在冰箱里了，这样我必须走到厨房去关。六点，我关了闹钟，看见了昨天的饺子。很好吃。|Friday: I put my alarm clock in the fridge, so I'd have to walk to the kitchen to turn it off. At six I turned it off and saw yesterday's dumplings. They were very good.
+星期六：闹钟响了，我没听见。林安听见了，因为他的房间就在厨房旁边。他起来关的。|Saturday: The alarm went off and I didn't hear it. Alex did, because his room's right next to the kitchen. He was the one who got up and turned it off.
+星期日：六点起床。林安不在家！七点他跑完步回来，说这个星期他天天被我的闹钟叫起来，已经习惯了。|Sunday: Up at six. Alex wasn't home! At seven he came back from a run. He said my alarm had been getting him up every single day this week, and now he's used to it.
+所以，七天都早起的人是他，不是我。火锅我请。|So the one who got up early all seven days was him, not me. Hotpot's on me.
+## readcheck
+? 王浩哪一天没有六点起床？|On which day did Wang Hao not get up at six?
+- 星期三|Wednesday
+- 星期五|Friday
++ 星期六|Saturday
+= 闹钟响了，我没听见. On Wednesday he did get up, then fell asleep on the sofa.
+? 他为什么把闹钟放在冰箱里？|Why did he put the alarm clock in the fridge?
++ 想让自己下床走一走|To make himself get out of bed and walk
+- 不想让林安听见|So that Alex wouldn't hear it
+- 想早点儿吃饺子|To eat the dumplings sooner
+= 这样我必须走到厨房去关. The dumplings were a bonus.
+? 林安这个星期怎么样？|How was Alex's week?
+- 他一直没听见闹钟|He never heard the alarm
++ 他也天天早起|He got up early every day too
+- 他每天跟王浩去跑步|He went running with Wang Hao every day
+= 他天天被我的闹钟叫起来，已经习惯了.

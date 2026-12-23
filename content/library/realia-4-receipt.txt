@@ -1,0 +1,47 @@
+## goals
+Read a supermarket receipt line by line
+Check what you were charged and what you can return
+## scene
+A receipt on the kitchen table. The front is printed. The back has turned into a conversation between a husband and wife.
+## words
+小票|xiǎopiào|n|receipt (till slip)|换东西的时候要带小票。|Bring the receipt if you want to exchange something.|购物小票
+收银台|shōuyíntái|n|checkout counter|收银台前面排了很长的队。|There was a long line at the checkout.|三号收银台
+半价|bànjià|n|half price|第二杯半价，我们一人一杯吧。|The second cup's half price. Let's get one each.|第二件半价
+退换|tuìhuàn|v|to return or exchange|打开过的食品不能退换。|Food that's been opened can't be returned or exchanged.|退换商品
+## reading
+title: 一张超市小票|A supermarket receipt|receipt
+满满超市，三号收银台。6月14日，19:42。|Manman Supermarket, checkout 3. June 14, 7:42 p.m.
+酸奶，六杯一盒，买了两盒。每盒15.80元，第二盒半价，一共23.70元。|Yogurt, pack of six, two packs. 15.80 yuan each, second pack half price: 23.70 yuan.
+牙膏，三支，每支12.00元，一共36.00元。|Toothpaste, three tubes at 12.00 yuan: 36.00 yuan.
+西红柿，0.80千克，每千克9.00元，一共7.20元。|Tomatoes, 0.80 kg at 9.00 yuan per kilo: 7.20 yuan.
+巧克力饼干，一盒，原价18.00元，会员价13.50元。|Chocolate cookies, one box, regular price 18.00 yuan, member price 13.50 yuan.
+塑料袋，一个，0.50元。|Plastic bag, one: 0.50 yuan.
+总共80.90元，手机支付。您是我们的会员，这次为您节约了4.50元。|Total 80.90 yuan, paid by phone. As a member, you saved 4.50 yuan today.
+退换说明：如果商品有质量问题，请在七天之内带着小票到服务台办理。食品打开以后，没有质量问题，不能退换。|Returns: if there's a problem with the quality of an item, bring it to the service desk with this receipt within seven days. Opened food can't be returned or exchanged unless there's something wrong with it.
+活动：今天买三支牙膏，送牙刷一把，请在收银台领取。|Special offer: buy three tubes of toothpaste today and get a free toothbrush. Please collect it at the checkout.
+小票后面，两个人用笔写了几句话。|On the back, two people have written a few lines in pen.
+妻子：我只让你买一支牙膏，怎么变成三支了？是不是多扫了两次？你明天去问问。|Wife: I asked you to buy one tube of toothpaste. How did it turn into three? Did they scan it two extra times? Go ask them tomorrow.
+丈夫：没扫错，是我买的。你看前面，买三支送牙刷，多合适！|Husband: It's not a mistake. I bought them. Look at the front: buy three, get a toothbrush. What a deal!
+妻子：看见了。三支牙膏，我们得用到明年。那牙刷呢？|Wife: I see it. Three tubes will last us until next year. So where's the toothbrush?
+丈夫：我现在就去超市。|Husband: I'm going back to the supermarket right now.
+## readcheck
+? 哪一样东西是因为会员才便宜的？|Which item was cheaper because of the membership?
++ 饼干|The cookies
+- 酸奶|The yogurt
+- 牙膏|The toothpaste
+= 会员价13.50元 instead of 18.00: exactly the 4.50 yuan saved. The yogurt offer was second pack half price.
+? 丈夫为什么买了三支牙膏？|Why did the husband buy three tubes of toothpaste?
+- 妻子让他买三支|His wife told him to
++ 想要送的牙刷|He wanted the free toothbrush
+- 收银员扫错了|The cashier scanned wrong
+= 买三支送牙刷，多合适！
+? 他现在为什么要回超市？|Why is he going back to the supermarket now?
+- 他要退两支牙膏|He wants to return two tubes
+- 他忘了付钱|He forgot to pay
++ 他忘了拿牙刷|He forgot to pick up the toothbrush
+= She asks 那牙刷呢？ and he has no answer: it had to be collected at the checkout.
+? 饼干打开吃了，觉得不好吃，能退吗？|You've opened the cookies and don't like them. Can you return them?
++ 不能，味道不是质量问题|No, not liking the taste isn't a quality problem
+- 能，七天之内都可以|Yes, any time within seven days
+- 能，但是只能换别的|Yes, but only for something else
+= 食品打开以后，没有质量问题，不能退换.

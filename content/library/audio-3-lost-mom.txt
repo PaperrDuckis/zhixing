@@ -1,0 +1,44 @@
+## goals
+Understand a public announcement about a lost child
+## scene
+Saturday afternoon in a crowded shopping mall. The music stops, and a voice comes over the speakers.
+## words
+服务台|fúwùtái|n|service desk|东西找不到了，去服务台问问。|If you can't find something, ask at the service desk.|一楼服务台
+恐龙|kǒnglóng|n|dinosaur|他认识五十多种恐龙。|He knows more than fifty kinds of dinosaurs.|玩具恐龙
+饼干|bǐnggān|n|cookie; cracker|饼干放在哪儿，孩子都能找到。|Wherever you put the cookies, the kids will find them.|一块饼干, 吃饼干
+走丢|zǒudiū|v|to wander off; to get lost|人多，拉着我的手，别走丢了。|It's crowded. Hold my hand and don't get lost.|孩子走丢了
+## reading
+title: 妈妈走丢了|Mom got lost|mall announcement
+广播：各位客人，请注意。一楼服务台有一位小朋友，五岁左右，男孩儿，穿黄色上衣，拿着一只绿色的恐龙。|Attention, shoppers. We have a little boy at the service desk on the first floor. He's about five, wearing a yellow top and holding a green dinosaur.
+广播：他告诉我们，他没有走丢，是他妈妈走丢了。|He tells us he isn't lost. His mother is.
+广播：他妈妈的名字叫“妈妈”，头发很长，今天很漂亮，但是有点儿生气。|His mother's name is "Mom." She has long hair, and today she looks very pretty but a little angry.
+广播：请这位妈妈马上到一楼服务台来，就在咖啡店对面。|Would this mother please come to the service desk on the first floor right away? It's across from the coffee shop.
+广播：小朋友很好，请不要着急。他正在吃第三块饼干。|He's fine, so please don't worry. He's on his third cookie.
+妈妈：您好！我是他妈妈！我在三楼试鞋，一回头，他就不见了！|Hello! I'm his mom! I was trying on shoes on the third floor, I turned around, and he was gone!
+服务员：别着急，他在这儿呢，一直没哭。|It's all right, he's right here. He hasn't cried once.
+男孩儿：妈妈！你去哪儿了？我找了你好久！|Mom! Where did you go? I've been looking for you forever!
+妈妈：对不起，是妈妈不好。以后找不到我，你就站在那儿别动，等我来找你，好不好？|I'm sorry, it's my fault. If you can't find me next time, stay right where you are and wait for me to find you, OK?
+男孩儿：不好。|No.
+妈妈：为什么？|Why not?
+男孩儿：站在那儿没有饼干。|There aren't any cookies there.
+## readcheck
+? 听到广播，这位妈妈应该去哪儿？|Where should the mother go when she hears this?
+- 三楼的鞋店|The shoe shop on the third floor
++ 一楼，咖啡店对面|The first floor, across from the coffee shop
+- 商场门口|The mall entrance
+= 请这位妈妈马上到一楼服务台来，就在咖啡店对面.
+? 这个孩子现在怎么样？|How is the boy now?
+- 一直在哭|He's been crying the whole time
+- 饿了，想回家|He's hungry and wants to go home
++ 很好，在吃东西|He's fine and having a snack
+= 小朋友很好……他正在吃第三块饼干, and the clerk says 一直没哭.
+? 孩子是怎么走丢的？|How did the boy get lost?
++ 妈妈试鞋的时候，他走开了|He wandered off while his mom was trying on shoes
+- 妈妈去买咖啡了|His mom went to buy coffee
+- 他在找他的恐龙|He was looking for his dinosaur
+= 我在三楼试鞋，一回头，他就不见了.
+? 他为什么说“不好”？|Why does he say "No"?
+- 他还在生妈妈的气|He's still angry with his mom
++ 他觉得服务台更好，有饼干|He prefers the service desk because there are cookies
+- 他不喜欢一个人站着|He doesn't like standing alone
+= 站在那儿没有饼干.

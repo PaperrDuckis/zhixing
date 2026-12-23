@@ -23,8 +23,8 @@ hint: Kids can tell when a question is only polite. Play along, or let them be t
 > 我不知道。|Say you don't know.|0|end-hide|You do know! And to a seven-year-old these are the three scariest words there are.
 > 他去买水了！你看，他在那儿呢。|Say he's buying water, and point: look, he's right there.|2|shy|在那儿呢 has a reassuring 呢: "see, he's right there". Pointing beats explaining.
 @shy 弟弟: 哦。……你怎么这么高？|Oh. … How come you're so tall?
-> 因为我爸爸也很高。|Because your dad's tall too.|1|age|Correct, and as interesting as a science lesson. He was giving you a chance to be silly.
 > 我每天吃很多饭！你呢，你能吃几碗？|Say you eat a lot every day, and ask how many bowls he can eat.|2|eat|The best answer to a child's question often ends in another one. 你呢 hands him the turn.
+> 因为我爸爸也很高。|Because your dad's tall too.|1|age|Correct, and as interesting as a science lesson. He was giving you a chance to be silly.
 > 你怎么这么小？|Ask him how come he's so small.|0|age|怎么这么 works for any adjective, but not on the smallest person here. No seven-year-old wants to be called 小.
 @age 弟弟: 我七岁了！你几岁？|I'm seven! How old are you?
 > 我二十岁。|Say you're twenty.|1|bag|A clear answer. He asks 几岁 because that's what kids ask each other; for an adult, people say 你多大.
@@ -33,8 +33,8 @@ hint: Kids can tell when a question is only polite. Play along, or let them be t
 > 哈哈，五十是我爸爸！我二十岁。|Laugh and say fifty is your dad. You're twenty.|2|bag|You correct him without making him wrong. Twenty and fifty are the same age when you're seven.
 > 五十？你说什么？！|Pretend to be shocked: fifty? What did you say?!|1|bag|Funny with a big smile. With a straight face, 你说什么 is what angry adults say.
 @eat 弟弟: 我能吃三碗！……不对，十碗！|I can eat three bowls! … No, ten!
-> 十碗？太厉害了！你最喜欢吃什么？|Ten? Amazing! Ask what he likes best.|2|bag|太……了 at full volume is just what he was after. Then a real question keeps him going.
 > 你不能吃十碗。|Tell him he can't eat ten bowls.|0|bag|You're right, and he knows it. Correcting a boast ends the fun.
+> 十碗？太厉害了！你最喜欢吃什么？|Ten? Amazing! Ask what he likes best.|2|bag|太……了 at full volume is just what he was after. Then a real question keeps him going.
 @bag 弟弟: 你看，我的书包上有恐龙！你知道这个叫什么吗？|Look, there's a dinosaur on my backpack! Do you know what this one's called?
 > 知道！这是一只大狗。|Say you know: it's a big dog.|2|end-dog|Wrong on purpose. Nothing makes a child talk faster than an adult who has it all wrong.
 > 我不喜欢恐龙。|Say you don't like dinosaurs.|0|end-shoes|He showed you his favorite thing. You can dislike dinosaurs privately.
@@ -55,37 +55,37 @@ words: 咬|to bite, 可乐|cola, 牵|to lead by a leash or by the hand, 可爱|c
 hint: The way you talk to someone's dog is the way you talk to them.
 @start 同学: 你来了！别怕，它不咬人。|You're here! Don't be scared, it doesn't bite.
 > 走开！|Tell the dog to go away.|0|scared|走开 is what you shout at something dangerous. If you're nervous, say 我有点儿怕狗. She'll take care of it.
-> 它是男的还是女的？|Ask if it's male or female, as if it were a person.|1|boy|男的 and 女的 are for people. For animals it's 公的 and 母的, though owners love to say 男孩儿 and 女孩儿.
 > 我不怕，我家也有狗。它想做什么？|Say you're not scared, you have a dog too, and ask what it wants.|2|want|You relax her and share something about yourself in one breath. 也 is already building a bridge.
+> 它是男的还是女的？|Ask if it's male or female, as if it were a person.|1|boy|男的 and 女的 are for people. For animals it's 公的 and 母的, though owners love to say 男孩儿 and 女孩儿.
 @scared 同学: 哎，你别跑！你一跑，它也跑！|Hey, don't run! If you run, it runs too!
 > 好，我不跑了。它想做什么？|Stop, and ask what it wants.|2|want|了 at the end: you were running, and now you're not. Good news for all three of you.
 > 你快把它带走！|Tell her to take it away, quick.|0|end-far|It's a complete order with no 请 and no reason. She lives here, and so does the dog.
 @boy 同学: 哈哈，它是男孩儿！狗，我们说“公的”。|Haha, he's a boy! For a dog we say "gōng de".
-> 公的，我记住了。它想做什么？|Repeat it, say you'll remember, and ask what he wants.|2|want|记住了 means it's now safely in your head. Repeating the word first helps to put it there.
 > 男的女的，都一样。|Say male or female, same thing.|0|want|Not for a person or a dog! She was sharing something fun, and you waved it away.
+> 公的，我记住了。它想做什么？|Repeat it, say you'll remember, and ask what he wants.|2|want|记住了 means it's now safely in your head. Repeating the word first helps to put it there.
 @want 同学: 它想认识你。你坐下来，慢慢的。……你看，它也坐了！|He wants to get to know you. Sit down, slowly. … See, he's sitting too!
-> 我还是站着吧。|Say you'd rather keep standing.|1|name|还是……吧 is a soft way to choose the safer option. Fine for you; the dog looks a little let down.
 > 真的！你好，你叫什么名字？|Say wow, then ask the dog his name.|2|name|You asked the dog, and the owner will answer for him. That's how it works in every country.
+> 我还是站着吧。|Say you'd rather keep standing.|1|name|还是……吧 is a soft way to choose the safer option. Fine for you; the dog looks a little let down.
 @name 同学: 它叫可乐！|His name's Cola!
+> 名字不错。|Say it's a good name.|1|age|Kind and correct. But didn't you leave out something rather amazing?
 > 我不喝，谢谢。|Say no thanks, you won't have any.|0|drink|You caught 可乐 and missed 它叫. When a word makes no sense, listen again to the verb in front of it.
 > 什么？我家的狗也叫可乐！|What? Your dog at home is called Cola too!|2|same|也 does all the work here. Finding a shared silly fact is the fastest friendship there is.
-> 名字不错。|Say it's a good name.|1|age|Kind and correct. But didn't you leave out something rather amazing?
 @drink 同学: 不是喝的可乐，是它！可乐，过来！|Not the drink, him! Cola, come here!
 > 哦，它叫可乐！我家的狗也叫可乐！|Oh, he's Cola! And so is your dog at home!|2|same|A misunderstanding and a coincidence in ten seconds. She'll be telling this story all week.
 > 哦，对不起。|Say oh, sorry.|1|age|No harm done, and nothing to be sorry for. 哦，是他！ with a laugh would be plenty.
 @same 同学: 真的吗？你有没有照片？|Really? Do you have a picture?
-> 有！你看，这是我妹妹，这是可乐。|Yes! Show her: this is your sister, this is Cola.|2|age|这是……，这是…… is all you need to walk someone through a photo. And now she knows your family, too.
 > 有，可是我手机没电了。|Yes, but your phone's dead.|1|age|没电了 is a phrase you'll use forever. A shame, though. Promise to send it: 晚上我发给你.
+> 有！你看，这是我妹妹，这是可乐。|Yes! Show her: this is your sister, this is Cola.|2|age|这是……，这是…… is all you need to walk someone through a photo. And now she knows your family, too.
 @age 同学: 我们可乐十二岁了，走路很慢。它是老爷爷了。|My Cola's twelve now, and he walks slowly. He's an old grandpa.
+> 没关系，那我们也慢慢走。|Say that's fine, you'll walk slowly too.|2|walk|慢慢 before a verb slows the whole sentence down. You've just changed your pace for her old friend.
 > 十二岁？太老了！|Twelve? Too old!|0|old|太……了 can sound like a complaint. To say it gently about age, people use 年纪大了.
-> 没关系，那我们也慢慢走。|Say that's fine, you'll walk slowly too.|2|walk|慢慢走 before a verb slows the whole sentence down. You've just changed your pace for her old friend.
 > 它真可爱。|Say he's really cute.|1|walk|Always welcome. It would land even better after a word about what she just told you.
 @old 同学: 它身体还很好呢。|He's still in good health, you know.
-> 对，你看它的眼睛，多漂亮！|Agree, and tell her to look at his beautiful eyes.|2|walk|多……！ is warm praise, like "how beautiful!". You heard the small worry in her 还很好呢.
 > 狗都活不了很多年。|Say dogs never live many years.|0|end-quiet|She knows. She thinks about it every time he takes the stairs.
+> 对，你看它的眼睛，多漂亮！|Agree, and tell her to look at his beautiful eyes.|2|walk|多……！ is warm praise, like "how beautiful!". You heard the small worry in her 还很好呢.
 @walk 同学: 你想不想牵一会儿？|Do you want to hold the leash for a while?
-> 不要。|Say you don't want to.|0|end-quiet|不要 pushes the offer away. A soft no would be 不用了，你牵吧, with a pat for the dog.
 > 我怕它不喜欢我。|Say you're afraid he doesn't like you.|1|end-sit|Honest and a little sweet. 我怕 here means "I'm worried that", not that you're scared.
+> 不要。|Say you don't want to.|0|end-quiet|不要 pushes the offer away. A soft no would be 不用了，你牵吧, with a pat for the dog.
 > 好啊！我拿着这个，对吗？|Yes! Check: you hold it here, right?|2|end-walk|Checking with 对吗 shows her that you'll be careful. That matters more than enthusiasm.
 @end-walk! 同学: 对！哎，可乐，那是我朋友，你慢一点儿！|Right! Hey, Cola, that's my friend, slow down!|The old grandpa turns out to have one fast walk left in him. You send 林美 a picture that night. She can't believe his name.
 @end-sit! 同学: 不喜欢你？你看，它坐在你脚上了！|Doesn't like you? Look, he's sitting on your feet!|You can't move, and you don't want to. You've been chosen.
@@ -97,34 +97,34 @@ title: 一把花伞|Room under the umbrella
 place: campus        cat: social
 level: 1
 npc: 女生
-background: You come out of the library and it's pouring. Your own umbrella is with 王浩 again, so you're carrying the one 张阿姨 lent you: pink, with big flowers. A girl by the door is looking up at the rain.
+background: You come out of the library and it's pouring. 王浩 still has your own umbrella, so you're carrying the one 张阿姨 lent you: pink, with big flowers. A girl by the door is looking up at the rain.
 goal: Get both of you across campus without making the offer feel strange.
 words: 伞|umbrella, 湿|wet, 麻烦|to trouble someone, 食堂|dining hall
 hint: Say where you're going. An offer with a direction in it is easier to accept.
 @start 女生: 哎呀，雨这么大！怎么办？|Oh no, it's raining so hard! What do I do?
 > 你没有伞吗？|Ask if she has no umbrella.|1|no|She clearly doesn't, but it's a gentle way in. Follow it quickly with an offer.
-> 你怎么不看天气？|Ask why she didn't check the weather.|0|cross|Even if you only wonder, 你怎么不…… sounds like blame. She's already wet and annoyed.
 > 你去哪儿？我有伞，一起走吧。|Ask where she's going, and offer to walk together under your umbrella.|2|where|Question, fact, offer. 一起走吧 with a light 吧 leaves her free to say no.
+> 你怎么不看天气？|Ask why she didn't check the weather.|0|cross|Even if you only wonder, 你怎么不…… sounds like blame. She's already wet and annoyed.
 @cross 女生: 我看了！手机上说今天不下雨！|I did! My phone said no rain today!
 > 我的手机也这么说！来，我有伞，一起走吧。|Say yours said the same, and offer to share.|2|where|Now the phone is the bad guy, and the two of you are on the same side.
-> 那你也没有伞吗？|Ask whether she has no umbrella either, then.|1|no|A gentle question, though you can see the answer. She's still standing in the rain, so offer soon.
+> 那你没有伞吗？|Ask whether she has no umbrella, then.|1|no|A gentle question, though you can see the answer. She's still stuck at the door, so offer soon.
 @no 女生: 没有，忘在宿舍了。|No, I left it in the dorm.
-> 你去哪儿？我们一起走吧。|Ask where she's going and suggest walking together.|2|where|Ask first, then offer. If she's going the other way, she can say so without refusing you.
 > 哦，那我走了。再见！|Say oh, well, you're off. Bye!|0|end-alone|You asked about her umbrella, showed her yours, and left. The question sounded like an offer.
+> 你去哪儿？我们一起走吧。|Ask where she's going and suggest walking together.|2|where|Ask first, then offer. If she's going the other way, she can say so without refusing you.
 @where 女生: 真的吗？我去食堂。你呢？|Really? I'm going to the dining hall. How about you?
-> 我不去食堂，不过我可以送你。|Say you're not, but you can walk her there.|1|trouble|Generous, but starting with 我不去 tells her she's a detour. Say 我送你吧，不远 and leave the rest out.
 > 我也去那边，走吧！|Say you're going that way too. Let's go!|2|under|那边 is pleasantly vague: "that way". She doesn't have to feel she's putting you out.
 > 去哪儿都可以，我没事做。|Say anywhere's fine, you have nothing to do.|0|trouble|A bit strange from a stranger. People feel safer when you have somewhere to be.
+> 我不去食堂，不过我可以送你。|Say you're not, but you can walk her there.|1|trouble|Generous, but starting with 我不去 tells her she's a detour. Say 我送你吧，不远 and leave the rest out.
 @trouble 女生: 啊，那太麻烦你了。我等一会儿吧。|Oh, that's too much trouble for you. I'll just wait a bit.
-> 不麻烦！走五分钟就到了。|Say it's no trouble, it's only five minutes.|2|under|不麻烦 answers her word with the same word, and 就 makes the five minutes feel short.
 > 好，那你等吧。|OK, you wait, then.|0|end-alone|太麻烦你了 is often politeness, not a decision. One friendly round of "no trouble" is expected.
+> 不麻烦！走五分钟就到了。|Say it's no trouble, it's only five minutes.|2|under|不麻烦 answers her word with the same word, and 就 makes the five minutes feel short.
 @under 女生: 谢谢你！你这把伞……很漂亮啊。|Thank you! This umbrella of yours is… very pretty.
 > 你笑什么？|Ask what she's laughing at.|0|wet|It can be playful, but it's also what people say before a fight. Join the joke instead.
 > 不是我的！是面馆阿姨的。我的伞，同学拿走了。|Say it's not yours! It belongs to the noodle shop auntie. Your classmate took yours.|2|wet|A small, true, silly story. Notice 我的伞 at the front: topic first, then what happened to it.
 > 谢谢！我也喜欢这些花。|Thank her, and say you like the flowers too.|2|wet|No explaining, no blushing. Wearing a pink umbrella proudly is also a personality.
 @wet 女生: 哈哈！哎，你的衣服都湿了！|Haha! Hey, your clothes are all wet!
-> 没事，我不怕雨。|Say it's fine, you're not afraid of rain.|1|there|Brave, with half of you soaked. She'll feel bad all the way there.
 > 那我们走慢一点儿，你拿伞，我拿包。|Suggest slowing down: she takes the umbrella, you take the bags.|2|there|你……，我…… divides a job in six words. Now she's helping too, and that's more comfortable for her.
+> 没事，我不怕雨。|Say it's fine, you're not afraid of rain.|1|there|Brave, with half of you soaked. She'll feel bad all the way there.
 @there 女生: 到了！太谢谢你了。我请你喝杯热奶茶吧？|Here we are! Thank you so much. Can I buy you a hot bubble tea?
 > 不用不用，再见！|Say no need, bye!|1|end-bye|Polite and modest. But she'd like to give something back, and you're wet and cold. You're allowed to say yes.
 > 今天我得去上课，下次吧！你叫什么名字？|Say you have class today, next time! And ask her name.|2|end-name|下次吧 alone often means no. Asking her name shows that this one means yes.
@@ -143,30 +143,30 @@ background: 王浩 is in the shower and his phone won't stop ringing. It's a vid
 goal: Keep her happy until he's out of the shower, without telling her anything you'll regret.
 words: 洗澡|to take a shower, 零下|below zero, 穿|to wear, 干净|clean
 hint: You can call a friend's grandmother 奶奶, just as he does. And yes, it should be 您.
-@start 奶奶: 喂？喂？你是谁啊？我的王浩呢？|Hello? Hello? Who are you? Where's my Wang Hao?
-> 奶奶好！我是林安，王浩的同学。他在洗澡呢。|Greet her as Grandma, say who you are, and that he's in the shower.|2|eaten|奶奶好 puts you in the family at once. 在……呢 tells her he's busy with it right now.
+@start 奶奶: 喂？喂？你是谁啊？我们家王浩呢？|Hello? Hello? Who are you? Where's my Wang Hao?
 > 你找谁？|Ask who she's looking for.|0|who|She said it in her first breath. 你找谁 is for wrong numbers, and with 你 it's cold, too.
+> 奶奶好！我是林安，王浩的同学。他在洗澡呢。|Greet her as Grandma, say who you are, and that he's in the shower.|2|eaten|奶奶好 puts you in the family at once. 在……呢 tells her he's busy with it right now.
 > 你好，王浩的奶奶。|Say hello, Wang Hao's grandmother.|1|eaten|She understands, but it sounds like a label. Leave out 王浩的 and use 您: 奶奶，您好！
 @who 奶奶: 我找我孙子！哎呀，我打错了？|I'm looking for my grandson! Oh no, did I dial wrong?
 > 没打错，奶奶！我是他同学，他在洗澡呢。|Say no, Grandma, you're his classmate and he's in the shower.|2|eaten|没打错 is what she needs first. Now she can stop looking for her glasses.
 > 对，打错了。|Say yes, wrong number.|0|end-again|She'll call again. She'll call all night, in fact.
 @eaten 奶奶: 哎哟，是你啊！孩子，吃饭了吗？|Oh my, it's you! Have you eaten, child?
 > 还没呢，我不饿。|Say not yet, you're not hungry.|1|hungry|Honest, but 吃饭了吗 is mostly a way to say "I care about you". 没吃 brings an investigation.
-> 吃了，奶奶！您吃了吗？|Say you have, and ask if she has.|2|cold|吃了 plus the same question back. It's a greeting, and you've returned it perfectly.
 > 您要请我吃饭吗？|Ask if she's inviting you to eat.|0|hungry|She'd love to, but she's two thousand kilometers away. Here 吃饭了吗 is closer to "how are you?".
-@hungry 奶奶: 不饿也要吃！八点了，怎么还不吃饭？|Hungry or not, you have to eat! It's eight o'clock, why haven't you eaten?
-> 我不想吃。|Say you don't feel like it.|0|cold|A small sentence with a big effect: in her head you're now ill. She'll bring it up with 王浩.
+> 吃了，奶奶！您吃了吗？|Say you have, and ask if she has.|2|cold|吃了 plus the same question back. It's a greeting, and you've returned it perfectly.
+@hungry 奶奶: 还没吃？都八点了！不饿也要吃饭！|You haven't eaten? It's eight o'clock already! Hungry or not, you have to eat!
 > 好好好，奶奶，我们一会儿就去吃！|Say yes, yes, Grandma, you'll go and eat in a minute.|2|cold|Three 好 in a row mean "you're right, I give in". Grandmothers accept nothing less.
+> 我不想吃。|Say you don't feel like it.|0|cold|A small sentence with a big effect: in her head you're now ill. She'll bring it up with 王浩.
 @cold 奶奶: 上海冷不冷？你穿得太少了！|Is it cold in Shanghai? You're not wearing enough!
 > 不冷，今天十五度。|Say no, it's fifteen degrees today.|1|temp|A fact against a feeling. She isn't really asking about the temperature.
-> 我不冷，您别说了。|Say you're not cold, and to stop talking about it.|0|temp|您别说了 means "stop talking", even with a polite 您. Say 您放心, "don't worry", instead.
 > 您放心，我穿了三件！您那儿冷吗？|Tell her not to worry, you have three layers on, and ask if it's cold there.|2|temp|您放心 answers the worry, not the weather. Then she gets to talk about snow.
+> 我不冷，您别说了。|Say you're not cold, and to stop talking about it.|0|temp|您别说了 means "stop talking", even with a polite 您. Say 您放心, "don't worry", instead.
 @temp 奶奶: 我们这儿零下二十度！……什么？你说什么？我听不见！|It's twenty below here! … What? What did you say? I can't hear you!
-> 没什么。|Say nothing.|0|room|It sounds as if you've given up on her. When someone can't hear, say it shorter, not less.
 > 我说，您也多穿点儿！|You said: you wrap up too!|2|room|我说 starts the replay. 多 before the verb is "more": 多穿点儿, 多吃点儿. You're speaking Grandma now.
+> 没什么。|Say nothing.|0|room|It sounds as if you've given up on her. When someone can't hear, say it shorter, not less.
 @room 奶奶: 好孩子，好孩子！我问你，你们的房间干净吗？你跟奶奶说真的。|Good boy, good boy! Tell me, is your room clean? The truth, now.
-> 很干净！|Say it's very clean.|1|show|It's loyal. It's also a video call, and she can see a sock behind your head.
 > 不干净，王浩的衣服都在地上。|Say no, Wang Hao's clothes are all over the floor.|0|end-told|She asked for the truth, but you've told on your roommate to his grandmother. He can hear you.
+> 很干净！|Say it's very clean.|1|show|It's loyal. It's also a video call, and she can see a sock behind your head.
 > 奶奶，您问他吧，他来了！|Say she can ask him, here he comes!|2|end-pass|The most elegant answer is somebody else. 您问他吧 hands over the phone and the problem.
 @show 奶奶: 真的？那你给我看看！|Really? Then show me!
 > 奶奶，我听不见了！喂？喂？|Say you can't hear her anymore. Hello? Hello?|1|end-lost|A very old trick, and she's older. She'll call back in a minute.
@@ -182,7 +182,7 @@ title: 电梯里的小老师|English lesson in the elevator
 place: apartment        cat: living
 level: 1
 npc: 小朋友
-background: The elevator in your building is slow. A girl of about six gets in with a violin case and her grandpa's shopping, looks up at you, and takes a deep breath.
+background: 刘杰 is away for two weeks and you're watering his plants. The elevator in his building is slow. A girl of about six gets in with a violin case and her grandpa's shopping, looks up at you, and takes a deep breath.
 goal: Let her show off her English, and part as friends.
 words: 叔叔|uncle; what kids call a grown man, 电梯|elevator, 英语|English, 棒|great
 hint: Her English doesn't need a teacher. It needs an audience.
@@ -191,24 +191,24 @@ hint: Her English doesn't need a teacher. It needs an audience.
 > 叔叔？我才二十岁！叫哥哥吧。|Uncle? You're only twenty! Ask her to call you big brother.|2|cat|才 before a number says "only". And 哥哥 is what a girl her age would call a college student. Usually.
 > 是吗？你说，我听。|Oh yeah? Tell her to go ahead, you're listening.|2|cat|你说，我听 is four syllables of pure attention. That's all she wanted.
 @cat 小朋友: “猫”是“cat”，“狗”是“dog”！我说得对吗？|"Māo" is "cat", "gǒu" is "dog"! Did I get it right?
+> 太棒了！你还会说什么？|Say great! And ask what else she can say.|2|fish|还 means "what more?". Praise is nice, but asking for more is the real compliment.
 > 对。|Say yes.|1|fish|She's right, but one syllable is a small prize for so much courage. Try 对！太棒了！
 > 不太对，你的老师不是英国人吧？|Say not quite, and that her teacher surely isn't British.|0|sad|She got both words right. Picking at a six-year-old's accent teaches her one thing: don't try.
-> 太棒了！你还会说什么？|Say great! And ask what else she can say.|2|fish|还 means "what more?". Praise is nice, but asking for more is the real compliment.
 @sad 小朋友: 可是老师说我说得很好……|But my teacher says I speak very well…
 > 你的老师也错了。|Say her teacher's wrong as well.|0|end-back|She trusts two people about English, and you've just taken one away.
 > 老师说得对！是我没听好。你再说一次，好吗？|Say the teacher's right, you didn't hear properly, and ask her to say it again.|2|fish|没听好 puts the mistake in your ears, where it can't hurt her.
 @fish 小朋友: 那我问你！“鱼”，英语怎么说？|Now I'll ask you! How do you say "yú" in English?
-> 啊，这个太难了！怎么说？|Say oh, that's too hard! Ask how you say it.|2|teach|You know, she knows you know, and it's still wonderful. 怎么说 is the question you usually ask her side.
-> “鱼”是“fish”。|Give the right answer.|1|teach|Full marks, no fun. She was hoping to be the one who knew.
 > 你问我？我是美国人！|You're asking me? You're American!|0|teach|She knows. That's exactly why beating you would have been so good.
+> “鱼”是“fish”。|Give the right answer.|1|teach|Full marks, no fun. She was hoping to be the one who knew.
+> 啊，这个太难了！怎么说？|Say oh, that's too hard! Ask how you say it.|2|teach|You know, she knows you know, and it's still wonderful. 怎么说 is the question you usually ask her side.
 @teach 小朋友: 哈哈，是“fish”！我教你！那“电梯”呢？老师没教。|Haha, it's "fish"! I'll teach you! What about "diàntī"? My teacher didn't teach us that.
 > 你不用学这个词。|Tell her she doesn't need that word.|0|floor|She's standing in one! The words around you are the best ones to learn, at six or at twenty.
 > 是“elevator”。来，我们慢慢说一次。|Say it's "elevator", and offer to say it slowly together.|2|floor|来 gets her ready, and 我们 means you're not testing her. Four syllables, one floor each.
 > 你爷爷知道吗？|Ask if her grandpa knows.|1|floor|Sweet, and it brings him in. He shakes his head. He was hoping you'd know.
 @floor 小朋友: 到了！哥哥，你明天也坐电梯吗？|We're here! Are you riding the elevator tomorrow too?
-> 不一定。|Say maybe, maybe not.|1|end-maybe|Accurate. But she's not asking about your schedule, she's asking if you'll play again.
 > 坐！明天你教我一个汉字，好不好？|Yes! And ask her to teach you a character tomorrow.|2|end-deal|好不好 asks for her agreement as an equal. You'll both be studying tonight.
 > 我天天坐电梯，没意思。|Say you ride it every day, it's boring.|0|end-maybe|没意思 is about the elevator, but she'll hear that it's about her.
+> 不一定。|Say maybe, maybe not.|1|end-maybe|Accurate. But she's not asking about your schedule, she's asking if you'll play again.
 @end-deal! 小朋友: 好！我教你写“猫”！你要带笔！|OK! I'll teach you to write "cat"! Bring a pen!|The next morning a small piece of paper is stuck beside the elevator button. It says 猫, with a drawing in case you forget.
 @end-maybe! 小朋友: 哦……爷爷，他明天可能不来。|Oh… Grandpa, he might not come tomorrow.|The doors close. You find yourself taking the elevator at four o'clock the next day, just in case.
 @end-back! 小朋友: 爷爷，我不想说英语了。|Grandpa, I don't want to speak English anymore.|Three quiet floors. Next time you meet, ask her for a word. She'll forgive you faster than an adult would.
@@ -223,35 +223,39 @@ goal: Agree on a movie you can both follow and both enjoy.
 words: 鬼片|ghost movie, 字幕|subtitles, 害怕|to be scared, 哭|to cry
 hint: "Anything's fine" is polite once. After that it's just more work for the other person.
 @start 王浩: 看电影吧！你想看什么？|Let's watch a movie! What do you want to see?
-> 都可以。|Say anything's fine.|1|any|Easygoing, but it hands the whole decision back. In a group of two, somebody has to want something.
+> 看中文的吧，可是不要太难。|Suggest a Chinese one, but not too hard.|2|long|吧 suggests, 可是 sets the limit. Now he has something to work with.
 > 看英语的吧，今天不想学中文了。|Suggest one in English; you're done with Chinese for today.|0|english|You've earned a rest, but his English isn't up to a movie. He'd spend two hours looking at faces.
-> 看中文的吧，可是不要太难。|Suggest a Chinese one, but not too hard.|2|ghost|吧 suggests, 可是 sets the limit. Now he has something to work with.
+> 都可以。|Say anything's fine.|1|any|Easygoing, but it hands the whole decision back. In a group of two, somebody has to want something.
 @any 王浩: 又是“都可以”！你每次都说“都可以”！|"Anything's fine" again! You say that every time!
 > 真的，都可以。|Really, anything's fine.|0|sport|He asked for help twice and got the same three syllables. Even a bad idea would be more useful.
-> 好好好，那看好玩儿的吧！|OK, OK, something fun, then!|2|ghost|One adjective and the search is ten times shorter. 好玩儿的 is short for "a fun one".
+> 好好好，那看个有意思的吧！|OK, OK, something fun, then!|2|long|One adjective and the search is ten times shorter. 有意思的 is short for "a fun one".
 @english 王浩: 那我听不懂啊！有字幕吗？|But I won't understand it! Are there subtitles?
-> 没有。你也要学英语！|Say no, he should learn English too!|0|sport|A fair point on a Monday morning. On Saturday night, nobody wants homework.
 > 那我们看中文的吧，有字幕，我也能看懂。|Suggest a Chinese one: with subtitles you can follow too.|2|ghost|能看懂 is "able to understand by reading". Chinese movies nearly always have subtitles, so you both win.
+> 没有。你也要学英语！|Say no, he should learn English too!|0|sport|A fair point on a Monday morning. On Saturday night, nobody wants homework.
 @sport 王浩: 那就看篮球！三个小时！|Then it's basketball! Three hours of it!
-> 等一下！我们还是看电影吧。|Wait! Say you'd rather watch a movie after all.|2|ghost|还是……吧 means you've thought again. He never wanted the game; he wanted you to choose.
 > 行，看吧。|Fine, put it on.|1|end-ball|行 is agreement without joy. You gave him no ideas, so he used his own.
+> 等一下！我们还是看电影吧。|Wait! Say you'd rather watch a movie after all.|2|ghost|还是……吧 means you've thought again. He never wanted the game; he wanted you to choose.
+@long 王浩: 行！要长的还是短的？我明天早上还要打篮球呢。|OK! Long or short? I've got basketball tomorrow morning.
+> 短一点儿的吧，早点儿睡。|A shorter one, so you can both get to bed early.|2|ghost|短一点儿的 is all you need, since you both know it's a movie. And you thought about his morning.
+> 你几点打篮球？|Ask what time he's playing.|1|ghost|A good question to ask before you choose. It would help even more with an answer attached.
+> 长的！越长越好！|A long one! The longer the better!|0|ghost|He's just mentioned basketball. That wasn't small talk, that was a hint.
 @ghost 王浩: 哎，这个怎么样？《三点的电话》，鬼片！|Hey, how about this? "Three O'Clock Call", a ghost movie!
 > 我不看。|Say you're not watching it.|0|other|Three hard syllables. Give him the reason and it turns friendly: 我怕，看别的吧.
 > “鬼片”是什么？|Ask what "guǐpiàn" is.|2|what|Always ask before you agree to two hours of something. It's also a good word to know in October.
 > 好啊！你不怕吗？|Sure! Ask if he isn't scared.|2|brave|不……吗 expects a certain answer, and it teases him just enough. Watch his face.
 @what 王浩: 就是……晚上，家里没有人，可是电话响了……|It's like… it's night, nobody's home, but the phone rings…
-> 好听！看这个吧！你怕不怕？|Say it sounds good, let's watch it, and ask if he's scared.|1|brave|好听 is for music. For a story that sounds interesting, say 听起来不错.
+> 好听！看这个吧！你怕不怕？|Say it sounds good, let's watch it, and ask if he's scared.|1|brave|好听 is for songs, and for stories told out loud. For a movie that sounds interesting, say 听起来不错.
 > 啊，我怕！看别的吧。|Eek, you're scared! Suggest something else.|2|other|我怕 costs you nothing and saves you a night with the lights on. Look, he's nodding very fast.
 @brave 王浩: 我？我不怕！……我们开着灯看，好吗？|Me? I'm not scared! … Let's keep the lights on, OK?
 > 哈哈，你怕了！|Haha, you're scared!|1|other|了 marks the change: he was brave a moment ago. Fair teasing between roommates, but he'll remember it.
 > 还是看别的吧，我也有点儿怕。|Suggest something else, since you're a little scared too.|2|other|也 is the kind word here. You've seen that he's scared, and you put yourself next to him.
 > 好，开着灯，再买点儿吃的！|OK, lights on, and get some snacks!|2|end-ghost|开着 means they stay on. You take his condition seriously and nobody has to explain it.
 @other 王浩: 那这个呢？一只狗找不到家了，走了两千公里。|How about this one, then? A dog can't find its home and walks two thousand kilometers.
-> 好看吗？|Ask if it's good.|1|good|A natural question. Remember 好看 for a movie, 好听 for a song.
 > 就看这个！我最喜欢狗。|That's the one! You love dogs.|2|end-dog|就 ends the search: "this one and no other". After thirty minutes, it's the best word in the language.
+> 好看吗？|Ask if it's good.|1|good|A natural question. Remember 好看 for a movie, 好听 for a song.
 @good 王浩: 我妈妈看了三次，哭了三次！|My mom watched it three times and cried three times!
-> 那我不看了。|Then you're not watching it.|0|end-ball|That was his third idea. Two people who only say no end up watching basketball.
-> 那我去拿纸，你开电影！|Say you'll get the tissues while he starts the movie.|2|end-dog|纸 is all you need to say for tissues here. A job for you, a job for him, and you're off.
+> 那我不看了。|Then you're not watching it.|0|end-ball|And he was so close to a yes. Two people who only say no end up watching basketball.
+> 那我去拿纸，你放电影！|Say you'll get the tissues while he starts the movie.|2|end-dog|纸 is all you need to say for tissues here. A job for you, a job for him, and you're off.
 @end-dog! 王浩: 我没哭！是……是瓜子太咸了。|I'm not crying! It's… the sunflower seeds are too salty.|The dog gets home. Neither of you says anything for a while. Then 王浩 calls his mother.
 @end-ghost! 王浩: 啊！！！……谁的电话？是你的电话！|AAH!!! … Whose phone is that? It's your phone!|It's your sister, calling at the worst possible second. The lights stay on until morning.
 @end-ball! 王浩: 好球！林安，你看见了吗？……林安？|What a shot! Alex, did you see that? … Alex?|You're asleep in the second quarter. Next Saturday, have one idea ready.
@@ -263,30 +267,30 @@ level: 1
 npc: 邻居
 background: You're cooking eggs and tomatoes, and 陈雨欣 is on the phone telling you to add sugar. You have no sugar. You do have a neighbor, though you've never spoken to her.
 goal: Come home with sugar, and not with something else.
-words: 糖|sugar (táng), 汤|soup (tāng), 勺|spoon, 西红柿|tomato
+words: 糖|sugar (táng), 汤|soup (tāng), 勺|spoon, 西红柿|tomato, 烫|burning hot
 hint: 糖 rises and 汤 stays high and flat. Only one of them goes in your pan.
 @start 邻居: 谁啊？|Who is it?
-> 是我。|It's me.|0|who|It works for your mother. A neighbor who has never heard your voice needs a little more.
-> 您好！我住在您旁边，三零二。|Say hello, you live next door in 302.|2|door|Through a closed door, your apartment number is your best ID. 您 adds the smile she can't see.
 > 你好，开门！|Hello, open the door!|0|who|Only the police say 开门 like that. Tell her who you are and she'll open it herself.
+> 您好！我住在您旁边，五零二。|Say hello, you live next door in 502.|2|door|Through a closed door, your apartment number is your best ID. 您 adds the smile she can't see.
+> 是我。|It's me.|0|who|It works for your mother. A neighbor who has never heard your voice needs a little more.
 @who 邻居: 你是谁啊？我不认识你。|Who are you? I don't know you.
-> 对不起！我住在您旁边，三零二，我叫林安。|Apologize, and say you live next door in 302 and your name's Lin An.|2|door|Now she has a place and a name. 我住在您旁边 is the key that opens this door.
+> 对不起！我住在您旁边，五零二，我叫林安。|Apologize, and say you live next door in 502 and your name's Lin An.|2|door|Now she has a place and a name. 我住在您旁边 is the key that opens this door.
 > 我想要糖。|Say you want sugar.|0|end-closed|A stranger's voice outside, wanting sugar. Would you open the door?
 @door 邻居: 哦，是你啊！有什么事吗？|Oh, it's you! What can I do for you?
-> 给我一点儿糖。|Give me a little sugar.|0|how|Without 请 or a reason, it's an order. Start with 不好意思 and turn it into a question.
 > 您有汤吗？|Ask if she has any… soup.|1|soup|You asked perfectly politely for the wrong thing. 汤 is high and flat, 糖 goes up.
 > 不好意思，您家有糖吗？我想借一点儿。|Say sorry to bother her, and ask to borrow a little sugar.|2|how|不好意思 opens, the reason follows. 借 is polite here, though nobody expects the sugar back.
+> 给我一点儿糖。|Give me a little sugar.|0|how|Without 请 or a reason, it's an order. Start with 不好意思 and turn it into a question.
 @soup 邻居: 汤？有啊！鸡汤，刚做好！你饿了吧？|Soup? Sure! Chicken soup, just made! You must be hungry.
+> 不是汤，是糖！喝咖啡放的那个糖。|Not soup, sugar! The kind you have with coffee.|2|how|不是……，是…… fixes a mix-up fast, and the coffee makes it impossible to miss.
 > 好，谢谢您！|Say great, thank you!|1|end-soup|You came for sugar and you're leaving with soup. As mistakes go, it's one of the better ones.
-> 不是汤，是糖！喝咖啡的那个糖。|Not soup, sugar! The kind you have with coffee.|2|how|不是……，是…… fixes a mix-up fast, and the coffee makes it impossible to miss.
 @how 邻居: 哈哈，糖啊，有有有！你做什么菜？要多少？|Haha, sugar! Yes, yes, I have some! What are you making? How much do you need?
+> 我也不知道。|Say you don't know either.|1|salt|Honest, and she'll be happy to decide for you. Be ready for a lot of advice.
 > 很多。|Say a lot.|0|salt|She can't pour "a lot". Give her a number and something to count: 两勺.
 > 两勺就可以。我做西红柿鸡蛋。|Two spoons is enough. You're making eggs and tomatoes.|2|salt|就可以 says "that's all I need". 勺 works as a measure word here, so no 个.
-> 我也不知道。|Say you don't know either.|1|salt|Honest, and she'll be happy to decide for you. Be ready for a lot of advice.
 @salt 邻居: 西红柿鸡蛋放糖？我是北方人，我们家放盐，不放糖！|Sugar in eggs and tomatoes? I'm from the north. We use salt in my family, not sugar!
 > 我朋友是上海人，她说要放糖。|Say your friend's from Shanghai and she says to add sugar.|1|bag|You've blamed 陈雨欣, which is fair. This argument is older than both of you, so stay out of it.
-> 您做得不对。|Tell her she makes it wrong.|0|cold|There's no right way with this dish, only everybody's mother's way. And you came to borrow.
 > 是吗？那下次我也放盐，试一试。|Really? Then next time you'll try it with salt too.|2|bag|You don't pick a side, you just get hungry. 试一试 is a peace treaty.
+> 您做得不对。|Tell her she makes it wrong.|0|cold|There's no right way with this dish, only everybody's mother's way. And you came to borrow.
 @cold 邻居: 不对？我做了四十年了！|Wrong? I've been making it for forty years!
 > 对不起，我不会做饭。您教我吧！|Apologize: you can't cook. Ask her to teach you.|2|bag|对不起 plus the truth. Then 您教我吧 turns forty years into something she can enjoy.
 > 可是手机上说放糖。|But your phone says sugar.|0|end-cool|Forty years at the stove against one website. You can't win, and you wouldn't want to.
@@ -295,7 +299,7 @@ hint: 糖 rises and 汤 stays high and flat. Only one of them goes in your pan.
 > 太多了！我拿两勺，做好了给您送一点儿来！|That's too much! You'll take two spoons and bring her some when it's done.|2|end-taste|You take only what you need, and something comes back. That's how neighbors turn into friends.
 @end-taste! 邻居: 好啊！那我也给你送一点儿，我放盐的！|Great! And I'll bring you some of mine, with salt!|At seven o'clock two plates cross in the hallway. You try both and tell each cook that hers is better.
 @end-new! 邻居: 不用不用！糖有什么好还的！|No, no! Who gives back sugar?|You leave a new bag at her door the next day. The day after, there's a bag of apples at yours. This may never end.
-@end-soup! 邻居: 来，拿好，很热！年轻人要多吃！|Here, careful, it's hot! Young people should eat more!|Your eggs have no sugar, but there's chicken soup. When 陈雨欣 hears why, she makes you say táng and tāng ten times each.
+@end-soup! 邻居: 来，拿好，小心烫！年轻人要多吃！|Here, careful, it's hot! Young people should eat more!|Your eggs have no sugar, but there's chicken soup. When 陈雨欣 hears why, she makes you say táng and tāng ten times each.
 @end-cool! 邻居: 那你问手机借糖吧。|Then go borrow sugar from your phone.|She's half joking, but only half. Take her some fruit and ask how she makes it.
 @end-closed! 邻居: 糖？我不买东西！|Sugar? I'm not buying anything!|She thinks you're selling something. Your eggs are getting cold, so start with your apartment number next time.
 
@@ -309,9 +313,9 @@ goal: Buy a green notebook without starting a war with the cat.
 words: 本子|notebook, 猫|cat, 醒|to wake up, 生气|to get angry
 hint: In a small shop, the cat is staff. Ask the owner, not the cat.
 @start 老板: 你好！买什么？|Hi! What are you looking for?
-> 我想买那只猫。|Say you want to buy that cat.|1|joke|The measure word 只 is perfect. He may need a second to see that you're joking.
-> 我先看看。|Say you'll just look around first.|1|look|Useful in every shop. 先 tells him you might need him in a minute.
 > 我要一个绿色的本子，有吗？|Say you'd like a green notebook, and ask if he has one.|2|under|What you want, then 有吗. Short is polite enough in a shop this small.
+> 我先看看。|Say you'll just look around first.|1|look|Useful in every shop. 先 tells him you might need him in a minute.
+> 我想买那只猫。|Say you want to buy that cat.|1|joke|The measure word 只 is perfect. He may need a second to see that you're joking.
 @joke 老板: 哈哈，猫不卖！它是我们的老板！|Haha, the cat's not for sale! It's the boss here!
 > 五百块，卖不卖？|Five hundred kuai. Will you sell?|0|under|The first time was a joke. With a price on it, he starts to wonder about you.
 > 那我问问老板：我想买一个绿色的本子。|Then ask the boss: you'd like a green notebook.|2|under|You keep his joke alive and get to business at the same time. He likes you already.
@@ -323,14 +327,18 @@ hint: In a small shop, the cat is staff. Ask the owner, not the cat.
 > 哦。我要绿色的本子。|Say oh. You want a green notebook.|1|under|Clear, but he just told you the best joke he has. A 哈哈 costs nothing.
 @under 老板: 绿色的有，八块钱。可是……在猫下面呢。它三点才醒。|I have green ones, eight kuai. But… they're under the cat. It doesn't wake up until three.
 > 猫，起床了！|Tell the cat to get up.|0|angry|起床了 is what your roommate hears at eight. The cat has different hours, and claws.
-> 我可以慢慢拿一本吗？|Ask if you can slowly slide one out.|2|slow|可以……吗 asks permission, and 慢慢 tells him how you'll do it. He can say yes to that.
 > 有没有别的颜色？|Ask if there are other colors.|1|white|A sensible way around a cat. 别的 is "other", good for sizes, colors and seats.
+> 我可以慢慢拿一本吗？|Ask if you can slowly slide one out.|2|warn|可以……吗 asks permission, and 慢慢 tells him how you'll do it. He can say yes to that.
 @angry 老板: 哎，别！……你看，它生气了。|Hey, don't! … See, now it's angry.
-> 它是猫，没关系。|It's a cat, it doesn't matter.|0|end-out|It matters to the cat, and it matters to the man who named it Boss.
 > 对不起，老板！对不起，老板！|Say sorry, Boss! And sorry, Boss!|2|slow|One for each. He laughs, the cat yawns, and you're allowed to stay.
+> 它是猫，没关系。|It's a cat, it doesn't matter.|0|end-out|It matters to the cat, and it matters to the man who named it Boss.
 @white 老板: 有白色的，也是八块。它不喜欢白色，不在那儿睡。|There's white, also eight kuai. It doesn't like white, it never sleeps there.
 > 那我买白色的吧。|Then you'll take the white one.|1|end-white|吧 here says "all right, I've decided", with a very small sigh.
 > 我跟它一样，喜欢绿色。我能慢慢拿一本吗？|Say you're like the cat, you like green. Ask if you can slide one out slowly.|2|slow|跟……一样 compares two things that are the same. You and the cat agree about something.
+@warn 老板: 可以是可以，不过你要小心啊。上次有个学生不小心，你看……它不高兴了。|You can, but be careful. Last time a student wasn't careful, and, well… the boss got upset.
+> 没事，我不怕猫。|It's fine, you're not afraid of cats.|0|slow|He's worried about the cat, not about you. Tell him you'll be gentle, and he'll relax.
+> 它咬人吗？|Ask if it bites.|1|slow|Sensible. He holds up one finger with a small bandage on it. That's your answer.
+> 好，我一定小心，很慢很慢。|OK, you'll be careful, very, very slow.|2|slow|一定 is a promise. And 很慢很慢, said very slowly, is the sound of a careful person.
 @slow 老板: 这样吧，我给它吃的，你拿本子。一、二、三！|How about this: I give it a snack, you take the notebook. One, two, three!
 > 拿到了！给您八块。|Got it! Here's eight kuai.|2|end-green|到 after 拿 tells him the grab worked: 拿到了. Just 拿了 would only say that you took it.
 > 啊，我拿了两本！两本都买吧。|Oh, you grabbed two! You'll buy both.|2|end-two|本 is right here, with no 个. Going back in for a second try would be dangerous.
@@ -348,12 +356,12 @@ level: 2
 npc: 王浩
 background: 陈雨欣 and 苏菲 are coming for dinner at seven. 王浩, who learned from his grandmother in Harbin, has made the dough and the filling. You've made promises.
 goal: Learn how to do it, and get dumplings on the table on time.
-words: 包|to wrap, 皮|(dumpling) wrapper, 煮|to boil, 锅|pot
+words: 包|to wrap, 皮|(dumpling) wrapper, 煮|to boil, 锅|pot, 醋|vinegar, 番茄酱|ketchup
 hint: Ask about amounts and order: how much, and what comes next. That's where dumplings go wrong.
 @start 王浩: 面和肉都准备好了！你以前包过饺子吗？|The dough and the meat are ready! Have you ever made dumplings before?
-> 包过，很简单！|Say you have, it's easy!|1|proud|过 is right for experience. The experience, however, will now be tested.
 > 没包过，你教我吧。|Say you haven't, and ask him to teach you.|2|first|没……过, "never have". It's also exactly what someone who learned from his grandmother wants to hear.
 > 我们去买饺子吧，快一点儿。|Suggest buying dumplings, it's faster.|0|buy|He's got flour up to his elbows. This idea is two hours too late.
+> 包过，很简单！|Say you have, it's easy!|1|proud|过 is right for experience. The experience, however, will now be tested.
 @buy 王浩: 买？！我奶奶听见会哭的！|Buy them?! My grandma would cry if she heard that!
 > 你奶奶在哈尔滨，听不见。|Say his grandma's in Harbin, she can't hear.|1|first|Funny, and 听不见 is just right. Now pick up a wrapper before he calls her.
 > 好好好，自己包！你先包一个，我看着。|OK, OK, homemade! Ask him to make one while you watch.|2|first|看着 means you'll keep your eyes on it. In a kitchen, watching is the best question.
@@ -367,9 +375,13 @@ hint: Ask about amounts and order: how much, and what comes next. That's where d
 > 那我少放一点儿，再包一个。|Say you'll put in less and make another one.|2|shape|少放 is the mirror image of 多放. 再 plus one more try is the whole art.
 > 没事，都能吃。|Say it's fine, you can eat them all the same.|1|shape|True. But if it opens in the pot, you're all having meat soup.
 @shape 王浩: 这个好多了！不过它怎么站不起来？你看，我的都站着呢。|This one's much better! But how come it can't stand up? See, mine are all standing.
-> 我的累了，让它休息一会儿吧。|Say yours is tired, let it rest a bit.|2|time|Treating a dumpling like a person is very much in the spirit of this kitchen. 让 plus who plus what they do.
-> 因为你的面不好。|Because his dough's no good.|0|time|Blaming the teacher's dough on day one is bold. He'll let it go. His grandmother wouldn't.
-> 没关系，好吃就行。|Say never mind, as long as it tastes good.|1|time|……就行 means "that's good enough". Right about yours; just don't say it about his.
+> 因为你的面不好。|Because his dough's no good.|0|dip|Blaming the teacher's dough on day one is bold. He'll let it go. His grandmother wouldn't.
+> 我的累了，让它休息一会儿吧。|Say yours is tired, let it rest a bit.|2|dip|Treating a dumpling like a person is very much in the spirit of this kitchen. 让 plus who plus what they do.
+> 没关系，好吃就行。|Say never mind, as long as it tastes good.|1|dip|……就行 means "that's good enough". Right about yours; just don't say it about his.
+@dip 王浩: 对了，家里还有醋吗？吃饺子没有醋可不行！|Oh, do we have any vinegar? You can't eat dumplings without vinegar!
+> 好像没有了。我下楼买一瓶，五分钟就回来！|You think it's all gone. You'll run down for a bottle and be back in five minutes!|2|time|好像 is "it seems", honest when you aren't sure. Then you're already putting your shoes on.
+> 没有。用番茄酱行吗？|No. Would ketchup do?|0|time|There's a long silence. Never ask this in Harbin.
+> 你去看看吧。|He should go and look.|1|time|Reasonable, but both his hands are covered in dough. You're the one with clean fingers.
 @time 王浩: 糟了，六点半了！还有四十个没包呢！|Oh no, it's half past six! There are still forty left to make!
 > 你包，我去看手机。|He wraps, you'll go look at your phone.|0|boil|We hope you mean for the recipe. When a friend says 糟了, look for a job, not a chair.
 > 我们分一下：你做皮，我来包。|Split it up: he makes the wrappers, you fill them.|2|boil|分一下 is short and efficient. And 我来 means "I'll take this one".
@@ -379,8 +391,8 @@ hint: Ask about amounts and order: how much, and what comes next. That's where d
 > 不记得了，你再说一次吧。|Say no, and ask him to tell you again.|2|water|The 了 says you knew it once. Better to ask twice than to serve soup.
 @water 王浩: 水开了就加一点儿冷水，加三次就好了。……哎，有人来了！|When it boils, add a little cold water. Do that three times and they're done. … Hey, somebody's here!
 > 太好了，我们都去开门吧！|Great, let's both go open the door!|0|end-soup|Nobody's watching the pot. 都 is a warm word in the wrong place.
-> 你看着锅，我去开门。|He watches the pot, you get the door.|2|end-table|看着锅 is the most important job in the apartment, and you gave it to the expert.
 > 门没关，你们进来吧！|Shout that the door's open, come on in!|1|end-table|It works for close friends. For a first dinner, a person at the door is warmer than a shout from the kitchen.
+> 你看着锅，我去开门。|He watches the pot, you get the door.|2|end-table|看着锅 is the most important job in the apartment, and you gave it to the expert.
 @end-table! 王浩: 站着的是我包的，躺着的是林安包的！|The ones standing are mine, and the ones lying down are Alex's!|Everybody can tell. 陈雨欣 eats eleven of the lying ones and says that they're the most relaxed dumplings she's ever had.
 @end-party! 王浩: 雨欣，你包得比我奶奶还快！|Yuxin, you're even faster than my grandma!|You eat at half past eight, covered in flour. 苏菲's dumplings look like croissants, and they're the first to go.
 @end-soup! 王浩: 糟了，锅！……来来来，今天我们喝肉汤！|Oh no, the pot! … Come on, everyone, tonight we're having meat soup!|It's very good soup. You're asked never to tell anyone in Harbin.
@@ -395,9 +407,9 @@ goal: Guide her around a kitchen you can't see, and keep it in one piece.
 words: 盐|salt, 柜子|cupboard, 锅|pan, 烟|smoke, 关火|to turn off the burner
 hint: On the phone, 这儿 and 那儿 mean nothing. Name a big thing she can see, then go left, right, up or down from there.
 @start 苏菲: 喂，林安？我在你家厨房呢。盐在哪儿？|Hello, Alex? I'm in your kitchen. Where's the salt?
-> 就在那儿啊。|It's right there.|0|there|In your head it's perfectly clear. She can't see where you're looking.
-> 在冰箱旁边，上面的柜子里。|Next to the fridge, in the upper cupboard.|2|two|From big to small: fridge, beside it, up, inside. That's the natural order in Chinese.
 > 你找一找吧。|Tell her to have a look.|1|there|找一找 sounds friendly, but she's been doing that for ten minutes. That's why she called.
+> 在冰箱旁边，上面的柜子里。|Next to the fridge, in the upper cupboard.|2|two|From big to small: fridge, beside it, up, inside. That's the natural order in Chinese.
+> 就在那儿啊。|It's right there.|0|there|In your head it's perfectly clear. She can't see where you're looking.
 @there 苏菲: 我找了半天了！你说清楚一点儿嘛！|I've been looking forever! Can you be a bit clearer?
 > 对不起！冰箱右边有一个柜子，你打开看看。|Sorry! There's a cupboard to the right of the fridge. Open it and look.|2|two|Place first, then 有, then the thing. It introduces something she hasn't found yet.
 > 就是平时放盐的地方。|The place where the salt usually goes.|0|two|A perfect circle. It only helps someone who already knows.
@@ -406,22 +418,26 @@ hint: On the phone, 这儿 and 那儿 mean nothing. Name a big thing she can see
 > 左边的是盐，右边的是糖。|The left one's salt, the right one's sugar.|2|pan|的 alone can stand for the jar. Both sides named, no room for a mistake.
 > 你尝一下就知道了。|Say she'll know if she tastes it.|2|pan|……就知道了 is "and then you'll know". Practical, and it works even if someone has moved the jars.
 @sweet 苏菲: 啊！鸡蛋是甜的！|Ugh! The eggs are sweet!
-> 我开玩笑的！左边的才是盐。再做一次吧。|You were joking! The left one's the salt. Suggest making them again.|2|pan|才 says "that one, not the other". The apology for the eggs can wait until you're home.
 > 甜的也可以吃。|Say sweet is edible too.|1|pan|也可以 is generous with somebody else's lunch. She's a cook with pride.
+> 我开玩笑的！左边的才是盐。再做一次吧。|You were joking! The left one's the salt. Suggest making them again.|2|pan|才 says "that one, not the other". The apology for the eggs can wait until you're home.
 @pan 苏菲: 好了。那大一点儿的锅呢？|Done. Now where's the bigger pan?
 > 在王浩的房间里。|It's in Wang Hao's room.|1|why|True, clear, and it raises more questions than it answers.
 > 我不知道，你问王浩。|Say you don't know, ask Wang Hao.|0|why|You do know. And she isn't sure he's even home.
-> 王浩拿走了。你敲一下他的门，他在家。|Wang Hao took it. Tell her to knock on his door, he's home.|2|smoke|You tell her where, who, and how to get it. 敲一下 keeps it light.
+> 王浩拿走了。你敲一下他的门，他在家。|Wang Hao took it. Tell her to knock on his door, he's home.|2|oil|You tell her where, who, and how to get it. 敲一下 keeps it light.
 @why 苏菲: 锅怎么会在王浩那儿？|How come Wang Hao has the pan?
-> 他昨天晚上用锅吃面。你敲一下门就行。|He ate noodles out of it last night. She just has to knock.|2|smoke|用 plus tool plus verb: 用锅吃面. No further explanation is possible, or needed.
-> 别问了，你快进去拿吧。|Tell her not to ask, just go in and get it.|0|smoke|别问了 is impatient, and it's noon on a Saturday. She should knock first, for everyone's sake.
-@smoke 苏菲: 拿到了！……哎，厨房里怎么有烟？林安，有烟！|Got it! … Hey, why's there smoke in the kitchen? Alex, there's smoke!
-> 怎么会有烟呢？|How can there be smoke?|0|red|She's asking you! In a hurry, skip the why and say what to do.
+> 他昨天晚上用锅吃面。你敲一下门就行。|He ate noodles out of it last night. She just has to knock.|2|oil|用 plus tool plus verb: 用锅吃面. No further explanation is possible, or needed.
+> 别问了，你快进去拿吧。|Tell her not to ask, just go in and get it.|0|oil|别问了 is impatient, and it's noon on a Saturday. She should knock first, for everyone's sake.
+@oil 苏菲: 拿到了，他还在睡觉呢！现在放多少油？|Got it, he's still asleep! How much oil do I put in now?
+> 多放点儿，油多好吃！|Lots, it tastes better with more oil!|0|smoke|A happy philosophy, and the reason there's about to be smoke.
+> 两勺就够了，火开小一点儿。|Two spoonfuls is enough, and keep the heat low.|2|smoke|就够了 sets the amount, and 开小一点儿 turns down the flame. Good advice. Let's hope she heard the second half.
+> 你看着放吧。|She can use her own judgment.|1|smoke|看着放 is what every Chinese mother says about oil and salt. It assumes thirty years of practice.
+@smoke 苏菲: 好！我去拿盘子。……哎，厨房里怎么有烟？林安，有烟！|OK! I'll get the plates. … Hey, why's there smoke in the kitchen? Alex, there's smoke!
 > 先关火，再打开窗户！|First turn off the burner, then open the window!|2|safe|先……，再…… is the emergency pattern. Two short steps in the right order.
-> 你快出来！|Get out of there!|1|safe|Right for a real fire. For a smoking pan, the burner comes first.
+> 怎么会有烟呢？|How can there be smoke?|0|red|She's asking you! In a hurry, skip the why and say what to do.
+> 你快出去！|Get out of there!|1|safe|Right for a real fire. For a smoking pan, the burner comes first.
 @red 苏菲: 我不知道啊！我现在做什么？|I don't know! What do I do now?
-> 关火！那个红色的，往左转！|Turn it off! The red one, turn it to the left!|2|safe|Short, loud and exact. 往左转 needs no polite words when something's burning.
 > 你别着急，别着急。|Tell her not to panic.|1|safe|It's what everyone says, and it has never cooled a pan. Add what to do: 先关火.
+> 关火！那个红色的，往左转！|Turn it off! The red one, turn it to the left!|2|safe|Short, loud and exact. 往左转 needs no polite words when something's burning.
 @safe 苏菲: 关了，关了，没事了。可是鸡蛋都黑了……|It's off, it's off. It's OK now. But the eggs are all black…
 > 我的锅没坏吧？|Ask if your pan's all right.|0|end-pan|吧 shows you're hoping. But ask about the cook before you ask about the pan.
 > 你没事就好！我十分钟就到，我们一起再做一次。|As long as she's OK! You'll be there in ten minutes and you'll make it again together.|2|end-again|你没事就好 puts first things first. Then 就到 makes ten minutes sound like nothing.
@@ -440,8 +456,8 @@ goal: Split the work fairly tonight, and still be friends at midnight.
 words: 检查|to inspect, 垃圾|trash, 赢|to win, 输|to lose, 脏|dirty
 hint: Talk about jobs, not about whose fault it is. The floor doesn't care who dropped it.
 @start 王浩: 糟了！明天早上八点，老师要来检查房间！|Oh no! They're coming to inspect the room at eight tomorrow morning!
-> 都是你的东西，你打扫吧。|It's all his stuff, so he can clean it.|0|blame|都 is a dangerous word when there's a cup of yours on the windowsill.
 > 没事，我的桌子很干净。|No worries, your desk is clean.|1|mine|Your desk is one square meter of a shared room. They don't inspect desks.
+> 都是你的东西，你打扫吧。|It's all his stuff, so he can clean it.|0|blame|都 is a dangerous word when there's a cup of yours on the windowsill.
 > 那我们现在就打扫吧！你想做什么？|Let's clean up right now, then! Ask which job he wants.|2|pick|现在就 beats 明天 every time. Letting him choose first is generous. Watch what he does with it.
 @blame 王浩: 都是我的？那这个绿茶瓶子是谁的？|All mine? Then whose is this green tea bottle?
 > 啊……是我的。好吧，我们一起打扫。|Oh… it's yours. OK, let's clean up together.|2|pick|One honest 是我的 is worth more than an hour of counting bottles.
@@ -450,8 +466,8 @@ hint: Talk about jobs, not about whose fault it is. The floor doesn't care who d
 > 你的，你的，还是你的！|His, his, and also his!|0|end-fight|还是 here means "still". So is the mess, and it's getting late.
 > 别看了，都十点半了！我们分一下吧。|Stop, it's already half past ten! Let's just split it up.|2|pick|都……了 says it's later than you'd like. A clock is the one thing you can't argue with.
 @mine 王浩: 可是老师看的是我们的房间，不是你的桌子啊！|But they're looking at our room, not at your desk!
-> 那我帮你打扫吧。|Say you'll help him clean, then.|1|pick|Kind, but 帮你 makes it his job and your favor. It's your floor, too.
 > 你说得对。那我们怎么分？|He's right. Ask how you should split it.|2|pick|Short and fair. 怎么分 moves you both from talking to doing.
+> 那我帮你打扫吧。|Say you'll help him clean, then.|1|pick|Kind, but 帮你 makes it his job and your favor. It's your floor, too.
 @pick 王浩: 那我擦桌子，你打扫洗手间，怎么样？|How about I wipe the desks and you do the bathroom?
 > 好吧。|OK.|1|bag|吧 lets him hear that you're not happy. He's hoping you won't say it in words.
 > 你想得美！洗手间最累！|In your dreams! The bathroom's the worst job!|2|fair|你想得美 is a classic between friends: "nice try!". Never use it on your professor.
@@ -464,16 +480,20 @@ hint: Talk about jobs, not about whose fault it is. The floor doesn't care who d
 > 三次！赢两次才算！|Best of three!|1|bag|才算 means "only then does it count". Everyone tries this, in every language, after losing.
 > 好吧，我去。那你把垃圾拿下去。|OK, you'll do it. But he takes the trash down.|2|bag|You lose well and still share the work. 把垃圾拿下去 says what should happen to it.
 @bag 王浩: 好！那这些衣服呢？哪些干净，哪些不干净，我也不知道。|OK! And these clothes? I don't know which are clean and which aren't.
+> 你闻一闻就知道了。|Tell him to smell them, then he'll know.|2|rest|The most scientific method available at eleven at night. 闻一闻 keeps it light.
+> 都洗了吧。|Wash them all.|1|rest|Very thorough. But at eight tomorrow you'll have a clean room full of wet T-shirts.
 > 都放到床下面吧，老师看不见。|Put them all under the bed, no one will see.|0|under|看不见, "can't be seen". Every generation of students believes that it had this idea first.
-> 你闻一闻就知道了。|Tell him to smell them, then he'll know.|2|late|The most scientific method available at eleven at night. 闻一闻 keeps it light.
-> 都洗了吧。|Wash them all.|1|late|Very thorough. But at eight tomorrow you'll have a clean room full of wet T-shirts.
 @under 王浩: 去年老师第一个看的就是床下面！|Last year, under the bed was the first place they looked!
+> 那不行。干净的放好，脏的我们明天洗。|No good, then. Put the clean ones away and wash the dirty ones tomorrow.|2|rest|那不行 drops a bad idea fast. Two piles and two verbs, and the floor is back.
 > 今年不会看的。|They won't look this year.|0|end-bed|不会……的 sounds very sure. What it's based on is hope.
-> 那不行。干净的放好，脏的我们明天洗。|No good, then. Put the clean ones away and wash the dirty ones tomorrow.|2|late|那不行 drops a bad idea fast. Two piles and two verbs, and the floor is back.
+@rest 王浩: 十一点了，我饿了！先吃点儿东西再打扫吧？|It's eleven and I'm hungry! How about we eat something first and then go on?
+> 你吃吧，我来打扫。|He can eat, you'll clean.|1|late|Noble, and tomorrow you'll be annoyed about it. 我来 is generous, but do it only if you mean it.
+> 先打扫完再吃，我请你吃面！|Finish first and then eat. The noodles are on you!|2|late|先……再…… puts things in order, and the noodles make the order attractive. 完 says it has to be finished.
+> 好啊，吃什么？|Sure, what are you having?|0|late|Sunflower seeds, it turns out. On the floor you've just swept.
 @late 王浩: 十二点了，终于干净了！我们的房间怎么好像大了？|It's midnight, and it's finally clean! How come our room looks bigger?
-> 是啊，你以后别这么脏了。|Yeah, so he should stop being so dirty from now on.|0|end-fight|You were nearly finished! After two hours of teamwork, he'll remember only this line.
 > 以后我们每个星期天打扫一次吧。|Suggest cleaning once every Sunday from now on.|2|end-plan|以后 opens the future, and 我们 keeps it fair. Good ideas are easy to sell at midnight.
 > 快睡吧！明天早上别在床上吃东西！|Go to sleep! And no eating in bed tomorrow morning!|1|end-crumbs|You know him well. 别 is fine between roommates, and still you worry.
+> 是啊，你以后别这么脏了。|Yeah, so he should stop being so dirty from now on.|0|end-fight|You were nearly finished! After two hours of teamwork, he'll remember only this line.
 @end-plan! 王浩: 行！星期天下午，我买水果，你放音乐！|Deal! Sunday afternoons. I'll bring fruit, you do the music!|At eight the teacher looks around, looks at the door number, and looks around again. "608?" You pass.
 @end-crumbs! 王浩: 知道了，知道了！……那饼干呢？|I know, I know! … What about cookies?|At 7:58 there's one cookie on his pillow. He eats the evidence at 7:59. You pass.
 @end-bed! 老师: 嗯，很干净。床下面是什么？|Mm, very clean. What's that under the bed?|Two bags of laundry, one basketball and, to everyone's surprise, your lost charger. You get a week to try again.
@@ -496,27 +516,31 @@ hint: "It's nice" is a start. Say why, and she'll believe you.
 > 眼睛？你昨天晚上没睡好吗？|Her eyes? Did she sleep badly last night?|0|eyes|You may be worried about her, but you've just told her that she looks tired.
 > 啊，头发短了！|Oh, her hair's shorter!|2|how|短了, "it's become short": an adjective plus 了 is all you need for a change.
 @eyes 陈雨欣: 林安！不是眼睛！再往上！|Alex! Not my eyes! Higher!
-> 你头上没有东西啊。|There's nothing on her head.|0|end-sigh|She's giving you the answer with both hands. There is something on her head, and it cost her eighty kuai.
 > 头发！对不起，我的眼睛才有问题。|Her hair! Sorry, you're the one with bad eyes.|2|how|才 turns it around: not hers, yours. A joke at your own expense is the best way back.
-@how 陈雨欣: 你终于看见了！那……好看吗？|You finally noticed! So… does it look good?
+> 你头上没有东西啊。|There's nothing on her head.|0|end-sigh|She's giving you the answer with both hands. There is something on her head, and it cost her eighty kuai.
+@how 陈雨欣: 你终于看出来了！那……好看吗？|You finally noticed! So… does it look good?
 > 很特别。|It's very unusual.|1|special|特别 can be praise, but alone, and after a pause, it's what people say about a strange soup.
-> 好看！看起来很有精神！|Yes! It makes her look full of energy!|2|before|有精神 is a compliment you'll hear all the time in China: fresh, awake, lively. And it gives a reason.
 > 比以前好看多了！|Much better than before!|1|before|You mean it well, and the grammar is excellent. Now listen to what she does with 以前.
+> 好看！看起来很有精神！|Yes! It makes her look full of energy!|2|before|有精神 is a compliment you'll hear all the time in China: fresh, awake, lively. And it gives a reason.
 @special 陈雨欣: “很特别”是什么意思？不好看？|What does "unusual" mean? It doesn't look good?
 > 不是不是！我是说，很适合你！|No, no! You mean that it suits her!|2|short|我是说 lets you try again. 适合你 is about her, so it's worth more than 好看.
 > 就是……跟别人不一样。|It's just… different from other people's.|0|short|You're explaining the word, and she wants to know about the hair.
 @before 陈雨欣: 哦？那我以前不好看吗？|Oh? So I didn't look good before?
-> 以前也好看，现在更好看！|She looked good before too, and now even better!|2|short|也 for then, 更 for now. This sentence has saved many people, so keep it handy.
 > 以前还可以。|Before, it was OK.|0|short|还可以 is "not bad" for a cafeteria lunch. Nobody wants to have been 还可以.
-> 我没说以前！|You didn't mention before!|1|short|Maybe not, but getting nervous makes you look guilty. Give her the compliment and move on.
+> 以前也好看，现在更好看！|She looked good before too, and now even better!|2|short|也 for then, 更 for now. This sentence has saved many people, so keep it handy.
+> 我没说以前不好看啊！|You never said she didn't look good before!|1|short|Maybe not, but getting nervous makes you look guilty. Give her the compliment and move on.
 @short 陈雨欣: 其实我觉得太短了。你说真话！|Actually, I think it's too short. Tell me the truth!
-> 一点儿都不短！|It isn't short at all!|1|mom|Warm, but she has a mirror. If you agree with one small part, she'll believe the rest.
-> 没事，一个月就长了。|Don't worry, it'll grow back in a month.|0|mom|It's kind to say this about a disaster. Now she knows that you think it's one.
-> 是有点儿短，可是真的很适合你。|It is a bit short, but it really suits her.|2|mom|是 with a stress admits the small thing, and 可是 brings the important one. Now you sound honest.
+> 是有点儿短，可是真的很适合你。|It is a bit short, but it really suits her.|2|barber|是 with a stress admits the small thing, and 可是 brings the important one. Now you sound honest.
+> 没事，一个月就长回来了。|Don't worry, it'll grow back in a month.|0|barber|It's kind to say this about a disaster. Now she knows that you think it's one.
+> 一点儿都不短！|It isn't short at all!|1|barber|Warm, but she has a mirror. If you agree with one small part, she'll believe the rest.
+@barber 陈雨欣: 我跟理发师说“剪一点儿”，他就剪成这样了！|I told the hairdresser "just a little", and he cut it like this!
+> 你应该说清楚一点儿。|She should have been clearer.|0|mom|She said 剪一点儿, and that's very clear. Don't be on the hairdresser's side today.
+> 理发师的“一点儿”，跟我们的不一样！|A hairdresser's "a little" isn't the same as yours!|2|mom|The whole world knows this truth. 跟……不一样 compares two kinds of "a little", and now she's laughing.
+> 你怎么不给他看照片？|Ask why she didn't show him a picture.|1|mom|Useful for next time. But next time is two months away, and today she wants company.
 @mom 陈雨欣: 我妈妈说，我现在像个男孩儿。|My mom says I look like a boy now.
-> 我看，你像一个记者！|You think she looks like a journalist!|2|end-you|我看 is "if you ask me". You found the one word that she'd rather hear than "pretty".
-> 哈哈，真的有点儿像！|Haha, she does a little!|0|end-hat|像 was her mother's word, and she told you so that you'd disagree.
 > 你妈妈说得不对。|Say her mom's wrong.|1|end-photo|You're on her side, though it's not ideal to say someone's mother is wrong. 我不觉得 is softer.
+> 哈哈，真的有点儿像！|Haha, she does a little!|0|end-hat|像 was her mother's word, and she told you so that you'd disagree.
+> 我看，你像一个记者！|You think she looks like a journalist!|2|end-you|我看 is "if you ask me". You found the one word that she'd rather hear than "pretty".
 @end-you! 陈雨欣: 真的？……好，今天我请你喝咖啡！|Really? … OK, coffee's on me today!|She walks faster all afternoon. That night her profile picture changes to one with short hair and a notebook.
 @end-photo! 陈雨欣: 哈哈，你别告诉她！来，给我拍一张！|Haha, don't tell her that! Come on, take a picture of me!|You take thirty-one. She keeps two and sends one to her mother, who writes back: 其实不错.
 @end-hat! 陈雨欣: 林安，你的帽子给我。|Alex, give me your hat.|She wears it for three weeks. You don't get it back until her hair has grown.
@@ -532,12 +556,12 @@ goal: Find out what his hometown is like, and tell him something real about your
 words: 老家|hometown; where one's family is from, 河|river, 湖|lake, 辛苦|hard (of work); tiring
 hint: 老家 isn't always where someone lives. It's where the family is, and people light up when you ask.
 @start 保安: 小林，回来了？今天这么晚啊！|Xiao Lin, you're back? You're late today!
-> 嗯。|Mm.|0|curt|回来了 is a greeting. It doesn't want a report, but it does want more than a grunt.
-> 对，去吃面了。您今天也上晚班啊？|Yeah, you went for noodles. Ask if he's on the night shift too.|2|shift|One small detail, one question back, and 您. It's the first real sentence he's had from you.
 > 您为什么问这个？|Ask him why he wants to know.|0|curt|He doesn't, really. 回来了 and 去哪儿啊 mean "I see you, hello".
+> 对，去吃面了。您今天也上夜班啊？|Yeah, you went for noodles. Ask if he's on the night shift too.|2|shift|One small detail, one question back, and 您. It's the first real sentence he's had from you.
+> 嗯。|Mm.|0|curt|回来了 is a greeting. It doesn't want a report, but it does want more than a grunt.
 @curt 保安: 没事，我随便问问。外面冷，快上去吧。|No reason, just asking. It's cold out, go on up.
-> 好，再见。|OK, bye.|0|end-up|Polite, and that's that for another three months.
 > 您也冷吧？您是哪里人？|He must be cold too. Ask where he's from.|2|anhui|It's never too late to start. 哪里人 asks where someone's from, more warmly than 哪儿来的.
+> 好，再见。|OK, bye.|0|end-up|Polite, and that's that for another three months.
 @shift 保安: 对，上到明天早上六点。习惯了。|Yeah, until six tomorrow morning. I'm used to it.
 > 哦。那您忙吧，我上去了。|Oh. Say you'll let him get on with it, you're going up.|0|end-up|您忙吧 is a polite way to leave. But he isn't busy: he has six hours, a pot of tea and nobody to talk to.
 > 您辛苦了！您是哪里人？|Say that's hard work! And ask where he's from.|2|anhui|辛苦了 has no good English translation. It says "I see how hard you work", and everyone likes to hear it.
@@ -546,27 +570,27 @@ hint: 老家 isn't always where someone lives. It's where the family is, and peo
 > 安徽离上海远吗？|Ask if Anhui's far from Shanghai.|2|train|离 for the distance between two places. Simple, polite, and it leads to the real story.
 > 您说说，那儿是什么样的？|Ask him to tell you what it's like there.|2|river|什么样的 lets him decide what matters. 说说 is relaxed: just talk a little.
 @train 保安: 不远，坐火车四个小时。可是我一年只回去一次。|Not far, four hours by train. But I only go back once a year.
-> 四个小时很近啊，您应该多回去。|Four hours is close. He should go more often.|0|family|He knows. Money and shifts make four hours far. Be careful with 应该 when you don't know someone's life.
 > 过年的时候回去吧？家里还有谁？|At New Year, right? Ask who's still at home.|2|family|You guess with 吧 and ask about people, not about trains. That's the question behind the distance.
+> 四个小时很近啊，您应该多回去。|Four hours is close. He should go more often.|0|family|He knows. Money and shifts make four hours far. Be careful with 应该 when you don't know someone's life.
 @river 保安: 我们那儿有一条河，小时候我天天在河里游泳。现在年轻人都出来工作了。|There's a river where I come from. I swam in it every day as a kid. Now the young people have all left to work.
 > 那儿现在没什么意思吧？|It must be pretty boring there now?|0|family|He's just shown you his river. Even if he says it's quiet, he won't like it from you.
 > 真好！您的家人还在那儿吗？|How nice! Ask if his family's still there.|2|family|You catch the sad part: everyone left. 还在 asks who stayed.
 @family 保安: 我女儿在老家上高中，明年考大学。她想来上海。|My daughter's in high school back home. She takes the college exam next year, and she wants to come to Shanghai.
-> 上海的大学很难考。|Shanghai's universities are hard to get into.|0|you|He's thought about it every night in that booth. He doesn't need the reminder.
 > 太好了！她来了，您就能常常见到她了。|Great! Once she's here, he'll be able to see her often.|2|you|You've understood what he's really hoping for. 就能 ties her coming to his happiness.
+> 上海的大学很难考。|Shanghai's universities are hard to get into.|0|you|He's thought about it every night in that booth. He doesn't need the reminder.
 > 她喜欢上海什么？|Ask what she likes about Shanghai.|1|you|Friendly and easy to answer. He thinks for a moment: "She says it's where Dad is."
-@you 保安: 嗯！你呢？你老家是什么样的？|Yes! And you? What's your hometown like?
+@you 保安: 嗯……那你呢？你老家是什么样的？|Mm… And how about you? What's your hometown like?
 > 芝加哥，很大，很冷。|Chicago. It's big and cold.|1|better|Correct, like a line in a schoolbook. He gave you a river, so give him something back.
-> 我家在芝加哥，旁边有一个湖，大得像海一样！|You're from Chicago, and there's a lake there as big as the sea!|2|better|大得像海一样 paints a picture. Now he has your lake and you have his river.
 > 就是一个城市，没什么特别的。|Just a city, nothing special.|0|better|Modest, but it closes the door just when he's opened his. Every hometown has one thing.
+> 我家在芝加哥，旁边有一个湖，大得像海一样！|You're from Chicago, and there's a lake there as big as the sea!|2|better|大得像海一样 paints a picture. Now he has your lake and you have his river.
 @better 保安: 那你说，老家好还是上海好？|So tell me, which is better: home or Shanghai?
-> 上海好玩儿，可是老家有妈妈做的饭。|Shanghai's fun, but home has Mom's cooking.|2|end-food|You don't choose, you say what each one has. Everyone living far from home knows this sentence.
 > 当然是我老家好！|Your hometown, of course!|1|end-home|Said with a laugh, he'll fully agree. About his own, that is.
+> 上海好玩儿，可是老家有妈妈做的饭。|Shanghai's fun, but home has Mom's cooking.|2|end-food|You don't choose, you say what each one has. Everyone living far from home knows this sentence.
 > 都差不多。|They're about the same.|0|end-same|差不多 is useful for prices and sizes. For this question it's a way of not answering.
 @end-food! 保安: 哈哈，你说得太对了！来，喝杯茶，这是我们老家的茶。|Haha, you're so right! Here, have some tea. It's from back home.|It's half past midnight when you go up. From now on he keeps your packages behind his chair, where they can't get wet.
 @end-home! 保安: 哈哈，我也是这么想的！我老家最好！|Haha, that's what I think too! Mine's the best!|You argue happily about a river and a lake until his phone rings. It's his daughter, still up studying.
 @end-same! 保安: 是吗……好，早点儿休息吧。|Is that so… Well, get some rest.|A nice talk with a flat ending. Tomorrow, ask him if his daughter studied late.
-@end-up! 保安: 好，慢走。|OK, take care.|慢走, he says, as he always does. You realize in the elevator that you don't know his name.
+@end-up! 保安: 好，慢走。|OK, take care.|慢走, he says, as he always does. You realize on the stairs that you don't know his name.
 
 # s-s3-cup
 title: 我把你的杯子打破了|The blue cup
@@ -578,81 +602,93 @@ goal: Tell her the truth yourself, and find out what the cup means to her.
 words: 打破|to break, 不小心|accidentally, 修|to repair, 胶水|glue
 hint: Say what happened before she finds it. Then listen before you offer money.
 @start 苏菲: 我回来了！咦，我的杯子呢？|I'm back! Huh, where's my cup?
-> 什么杯子？|What cup?|0|lie|You've bought ten seconds, and they'll cost you. She's looking at the wet spot on the table.
-> 杯子坏了。|The cup's broken.|1|how|True, but nobody's in this sentence. She'll want to know who did it.
 > 苏菲，对不起，我把你的杯子打破了。|Sophie, I'm sorry, I broke your cup.|2|which|Name, apology, 我, 把. The person who did it stands right at the front of the sentence.
+> 杯子坏了。|The cup's broken.|1|how|True, but nobody's in this sentence. She'll want to know who did it.
+> 什么杯子？|What cup?|0|lie|You've bought ten seconds, and they'll cost you. She's looking at the wet spot on the table.
 @how 苏菲: 坏了？怎么坏的？|Broken? How?
-> 是我不小心打破的。对不起！|You broke it by accident. You're sorry!|2|which|是……的 answers "how did it happen", and 不小心 comes after you've said 我.
 > 它自己掉下去的。|It fell down on its own.|0|lie|Cups don't jump. In any language, this is the sentence children try first.
+> 是我不小心打破的。对不起！|You broke it by accident. You're sorry!|2|which|是……的 answers "how did it happen", and 不小心 comes after you've said 我.
 @lie 苏菲: 就是蓝色的那个，刚才还在这儿呢。……哎，你的手怎么了？|The blue one. It was here a moment ago. … Hey, what happened to your hand?
-> 没什么。|It's nothing.|0|floor|She's worried about you, and you're hiding the reason. This is getting expensive.
 > 好吧，是我打破的。我刚才不敢说。|OK, you broke it. You were too scared to say so.|2|which|不敢 means "didn't dare". Admitting that you were afraid is braver than it sounds.
+> 没什么。|It's nothing.|0|floor|She's worried about you, and you're hiding the reason. This is getting expensive.
 @floor 苏菲: 那地上这个蓝色的是什么？|Then what's this blue thing on the floor?
 > 不知道，是王浩的吧。|No idea. Probably Wang Hao's.|0|end-lie|王浩 hasn't been in this room all week. You've now broken two things.
 > 对不起，是你的杯子。我应该早点儿说。|Sorry, it's your cup. You should have said so sooner.|2|which|应该早点儿说 is about what you did after the accident. That's what needed the apology.
 @which 苏菲: 啊……是那个蓝色的？那是我奶奶给我的。|Oh… the blue one? My grandmother gave me that.
 > 没关系，我给你买一个新的！|Never mind, you'll buy her a new one!|0|new|没关系 is hers to say, not yours. And a new one can't come from her grandmother.
-> 对不起。你一定很难过。|You're sorry. She must be very sad.|2|hand|You stop and let it be sad for a moment. 一定 shows you're thinking about how she feels.
 > 多少钱？我给你。|How much was it? You'll pay.|0|new|Paying feels like putting things right, but 多少钱 turns her grandmother's present into something from a store.
+> 对不起。你一定很难过。|You're sorry. She must be very sad.|2|hand|You stop and let it be sad for a moment. 一定 shows you're thinking about how she feels.
 @new 苏菲: 买不到的。那是她自己做的。|You can't buy it. She made it herself.
 > 那我给你两百块，好吗？|Then you'll give her two hundred kuai, OK?|0|end-money|She's talking about her grandmother and you're talking about money. Put your wallet away and listen.
 > 对不起，我不知道。你奶奶会做杯子？|You're sorry, you didn't know. Her grandmother makes cups?|2|hand|You leave the price and ask about the person. It's the only thing you can give her right now.
 @hand 苏菲: 她八十岁了，还每天做呢……哎，你的手真的没事吗？|She's eighty and still makes them every day… Hey, is your hand really OK?
-> 没事，一点儿小伤。这个杯子还能修吗？|It's fine, just a scratch. Ask if the cup can still be fixed.|2|glue|能修吗 is the first hopeful question in this conversation. She hadn't thought of it.
-> 很疼！|It hurts a lot!|1|glue|If it's true, say so. But for a small cut, this is a strange moment to need looking after.
-@glue 苏菲: 破成几块了？|How many pieces is it in?
+> 没事，一点儿小伤。这个杯子还能修吗？|It's fine, just a scratch. Ask if the cup can still be fixed.|2|bandage|能修吗 is the first hopeful question in this conversation. She hadn't thought of it.
+> 很疼！|It hurts a lot!|1|bandage|If it's true, say so. But for a small cut, this is a strange moment to need looking after.
+@bandage 苏菲: 先别管杯子，给我看看你的手。……来，我这儿有创可贴。|Forget the cup for a second, let me see your hand. … Here, I've got a Band-Aid.
+> 不用不用，我自己来。|No need, you'll do it yourself.|0|glue|You feel you don't deserve it. But she's offering you peace, in the shape of a Band-Aid. Take it.
+> 谢谢你。你真好，我更不好意思了。|Thank her. She's so nice that you feel even worse.|2|glue|更 says that her kindness makes it worse, and that makes her smile. It's a thank-you and an apology in one.
+> 你不生气吗？|Isn't she angry?|1|glue|It's what you want to know, but it asks her to make you feel better. Give her time and she'll tell you.
+@glue 苏菲: 好了。那杯子呢？破成几块了？|There. Now, the cup. How many pieces is it in?
 > 就三块，都在这儿，我没扔。|Just three. They're all here, you didn't throw them away.|2|try|就 makes it sound possible. Keeping the pieces tells her that you knew it mattered.
 > 很多块，我不想数了。|Lots. You don't feel like counting.|0|end-flower|Three isn't lots. She asked because she wants to save it, and you sound tired of the subject.
 @try 苏菲: 三块？那我们试试，看能不能把它修好。|Three? Then let's try and see if we can fix it.
-> 好！我现在就去买胶水！|Great! You'll go and buy glue right now!|2|end-glue|现在就 is worth more than another 对不起. Now you're doing something.
 > 修好了也不能喝水了。|Even if it's fixed, it won't hold water.|1|end-flower|Probably true. She knows, and she wasn't thinking about water.
+> 好！我现在就去买胶水！|Great! You'll go and buy glue right now!|2|end-glue|现在就 is worth more than another 对不起. Now you're doing something.
 @end-glue! 苏菲: 等等，我也去。我们先给我奶奶打个电话，她知道用什么胶水！|Wait, I'm coming too. Let's call my grandmother first, she'll know what glue to use!|An eighty-year-old woman in France teaches you both to mend a cup over video. She laughs when she hears who broke it, and says it looks better now.
 @end-flower! 苏菲: ……那就放一朵花吧。|…Then I'll put a flower in it.|The cup stands on her shelf in its three pieces, with a dried flower inside. She isn't angry. Tomorrow, bring the glue without being asked.
 @end-money! 苏菲: 我不要你的钱，林安。|I don't want your money, Alex.|She sweeps up the pieces herself. Tomorrow, leave the money at home and ask her about her grandmother.
 @end-lie! 苏菲: 林安，你的手上也是蓝色的。|Alex, there's blue on your hand, too.|She'd have forgiven the cup in a minute. The rest will take longer. Start with 对不起，我没说真话.
 
 # s-s3-surprise
-title: 星期六你有事吗？|What's everyone doing Saturday?
+title: 星期天你有事吗？|What's everyone doing Sunday?
 place: campus        cat: social
 level: 2
 npc: 陈雨欣
-background: Saturday is 陈雨欣's birthday, and you, 王浩 and 苏菲 are throwing her a surprise party at 老张面馆 at seven. She sits down across from you with a coffee and a suspicious look.
+background: Sunday is 陈雨欣's birthday. Last year you surprised her in the dorm; this year you, 王浩 and 苏菲 are planning a party at 老张面馆 at seven. She sits down across from you with a coffee and a suspicious look.
 goal: Get her to the noodle shop at seven without giving the party away.
 words: 秘密|secret, 紧张|nervous, 接|to pick someone up, 蜡烛|candle
 hint: You don't have to lie much. Say true things, just not all of them.
-@start 陈雨欣: 真奇怪，星期六王浩有事，苏菲也有事。你呢？|It's so strange. Wang Hao's busy Saturday, and so is Sophie. What about you?
-> 我们要给你……没什么。|We're going to give you… Nothing.|0|slip|给你 was two words too many. 没什么 has never made anyone less curious.
+@start 陈雨欣: 真奇怪，星期天王浩有事，苏菲也有事。你呢？|It's so strange. Wang Hao's busy Sunday, and so is Sophie. What about you?
 > 白天有点儿事。你呢？|You have something on during the day. Ask about her.|2|her|True! And 你呢 turns the light around. A vague 有点儿事 is normal, so people don't ask further.
 > 我要去买东西。|You're going shopping.|1|what|Also true, since you're buying the cake. But shopping is something a friend could join.
+> 我们要给你……没什么。|We're going to give you… Nothing.|0|slip|给你 was two words too many. 没什么 has never made anyone less curious.
 @slip 陈雨欣: 给我什么？你说完啊！|Give me what? Finish your sentence!
-> 我说错了！我的中文还不行。|You said it wrong! Your Chinese isn't good enough yet.|2|her|The one excuse that only you have. Use it rarely. She's your language partner and she knows your level.
 > 给你……给你买蛋糕！|Buy you… a cake!|0|end-told|You were looking for a lie and found the truth. 蛋糕 finishes the puzzle.
+> 我说错了！我的中文还不行。|You said it wrong! Your Chinese isn't good enough yet.|2|her|The one excuse that only you have. Use it rarely. She's your language partner and she knows your level.
 @what 陈雨欣: 买什么？我跟你一起去吧，我正好没事！|Buy what? I'll come with you, I'm free anyway!
-> 不行不行！你不能去！|No, no! You can't come!|0|why|Twice 不行 and once 不能, for a trip to the store. You could just as well draw her a map.
 > 很快就买完了，没意思。晚上一起吃面吧？|It won't take long, it'd be boring. Suggest noodles together in the evening.|2|where|没意思 cools the idea down, and the evening gives her something better. Well played.
+> 不行不行！你不能去！|No, no! You can't come!|0|why|Twice 不行 and once 不能, for a trip to the store. You could just as well draw her a map.
 @why 陈雨欣: 你怎么这么紧张？你们有秘密，是不是？|Why are you so nervous? You guys have a secret, don't you?
 > 没有没有！没有秘密！|No, no! There's no secret!|0|sad|Three times 没有 is a yes. Now she thinks it's something bad, and that hurts.
-> 有，可是我现在不能说。|Yes, but you can't tell her now.|1|her|Honest and brave. She'll be curious until Saturday, but not hurt.
-@her 陈雨欣: 我？我没什么事。那天是我生日，不过你们都忙，没关系。|Me? Nothing much. It's my birthday that day, but you're all busy, so it's fine.
-> 啊？是你的生日？我忘了！|What? It's your birthday? You forgot!|0|sad|It keeps the secret and costs too much. She'll believe it for four long days.
+> 有，可是我现在不能说。|Yes, but you can't tell her now.|2|her|Honest and brave. She'll be curious until Sunday, but not hurt.
+@her 陈雨欣: 好吧。我星期天没什么事。那天是我生日，不过你们都忙，没关系。|All right. I don't have anything on Sunday. It's my birthday that day, but you're all busy, so it's fine.
 > 我没忘！晚上我请你吃面，好不好？|You didn't forget! Ask to take her out for noodles in the evening.|2|where|You save her birthday and the secret in one line, and every word of it is true.
+> 啊？是你的生日？我忘了！|What? It's your birthday? You forgot!|0|sad|It keeps the secret and costs too much. She'll believe it for four long days.
 @sad 陈雨欣: 没事，我一个人去看电影。七点的，票很便宜。|It's OK, I'll go to the movies by myself. There's one at seven, the tickets are cheap.
-> 别一个人去！七点跟我去吃面吧，我请你。|Don't go alone! Come for noodles with you at seven, your treat.|2|where|Just in time. 别一个人 tells her what she needed to hear: somebody remembered her.
 > 好，那你好好看！|OK, enjoy the movie!|0|end-movie|At seven? Think of the people who'll be hiding under the tables at 老张面馆.
+> 别一个人去！七点跟我去吃面吧，我请你。|Don't go alone! Come for noodles with you at seven, your treat.|2|where|Just in time. 别一个人 tells her what she needed to hear: somebody remembered her.
 @where 陈雨欣: 好啊！那几点，在哪儿见？|Great! So what time, and where do we meet?
+> 我六点半去你家接你，我们一起走。|You'll pick her up at home at 6:30 and go together.|2|invite|接你 is kind, and clever as well: now you decide when she walks in.
 > 七点，老张面馆。你别来得太早啊！|Seven, at Lao Zhang's. And don't come too early!|1|early|Time and place are clear. The last part is one sentence more than you needed.
-> 我六点半去你家接你，我们一起走。|You'll pick her up at home at 6:30 and go together.|2|bag|接你 is kind, and clever as well: now you decide when she walks in.
 @early 陈雨欣: 为什么不能太早？|Why not too early?
 > 他们还没准备好……|They won't be ready…|0|end-told|Who's 他们? She's going to be a journalist. She heard it.
-> 因为我常常迟到，不想让你等。|Because you're often late and don't want her to wait.|2|bag|Laughing at yourself hides the secret nicely. 让你等 is "make you wait".
+> 因为我常常迟到，不想让你等。|Because you're often late and don't want her to wait.|2|invite|Laughing at yourself hides the secret nicely. 让你等 is "make you wait".
+@invite 陈雨欣: 要不要问问王浩和苏菲？他们晚上可能没事了。|Should we ask Wang Hao and Sophie? Maybe they're free by evening.
+> 我来问吧，你别管了。|You'll ask them, she needn't bother.|2|wear|我来 takes the job out of her hands, and she doesn't have to be lied to four times.
+> 不行，他们也在……他们很忙。|No, they'll be there t… They're very busy.|0|wear|也在 slipped out, "they'll be there too". You turned it into 很忙, but she's looking at you very hard.
+> 好啊，你问问他们。|Sure, she can ask them.|1|wear|Natural. But now 王浩 has to make up a story, and you know what his stories are like.
+@wear 陈雨欣: 行。就是吃个面，那我随便穿了啊？|OK. It's only noodles, so I'll just wear whatever, all right?
+> 随便！|Whatever!|1|bag|Safe today. On Monday she'll see the photos, in her oversized gray sweatshirt, and ask why you said nothing.
+> 穿漂亮一点儿，要拍很多照片呢！|Wear something nice, there'll be lots of pictures!|0|bag|A lot of pictures, of two people and a bowl of noodles? She raises one eyebrow.
+> 穿那件红的吧，过生日嘛！|Wear the red one. It's her birthday, after all!|2|bag|嘛 says that the reason's obvious, and it is. She'll look great in the pictures she doesn't know about.
 @bag 陈雨欣: 好吧。……哎，你包里是什么？蜡烛？|OK. … Hey, what's that in your bag? Candles?
-> 你别看！|Don't look!|0|end-almost|Now she's seen the candles and your face. 别看 is an invitation.
+> 我们家晚上没有电。|There's no power at your place at night.|1|end-almost|A creative answer. She was at your apartment last night, with the lights on.
 > 对，张阿姨让我买的。|Yes, Auntie Zhang asked you to buy them.|2|end-safe|Completely true! 让 means she asked you to. Nobody questions 张阿姨.
-> 宿舍晚上没有电。|There's no power in the dorm at night.|1|end-almost|A creative answer. She was in your dorm last night, with the lights on.
-@end-safe! 陈雨欣: 哦，张阿姨啊。那星期六见！|Oh, Auntie Zhang. See you Saturday, then!|On Saturday at seven the lights go on, and fourteen people shout at once. She says nothing for ten whole seconds. That has never happened before.
-@end-almost! 陈雨欣: 嗯……好，我不看。我什么都没看见。|Mm… OK, I'm not looking. I didn't see a thing.|She knows something, and she doesn't ask. On Saturday she acts surprised so well that only you can tell.
+> 你别看！|Don't look!|0|end-almost|Now she's seen the candles and your face. 别看 is an invitation.
+@end-safe! 陈雨欣: 哦，张阿姨啊。那星期天见！|Oh, Auntie Zhang. See you Sunday, then!|On Sunday at seven the lights go on, and fourteen people shout at once. She says nothing for ten whole seconds. That has never happened before.
+@end-almost! 陈雨欣: 嗯……好，我不看。我什么都没看见。|Mm… OK, I'm not looking. I didn't see a thing.|She knows something, and she doesn't ask. On Sunday she acts surprised so well that only you can tell.
 @end-told! 陈雨欣: 林安……你们是不是要给我过生日？|Alex… Are you guys doing something for my birthday?|There's no way back now. Her eyes are shining, though. You both promise never to tell 王浩 that she knows.
-@end-movie! 陈雨欣: 好。那我去买票了。|OK. I'll go get my ticket, then.|You look at your phone: 14 people, one cake, no birthday girl. You have until Saturday to think of something.
+@end-movie! 陈雨欣: 好。那我去买票了。|OK. I'll go get my ticket, then.|You look at your phone: 14 people, one cake, no birthday girl. You have until Sunday to think of something.
 
 # s-s3-undercover
 title: 谁是卧底？|Who's the spy?
@@ -661,38 +697,38 @@ level: 3
 npc: 小高
 background: It's raining, and 小高 wants everyone to play 谁是卧底, a party game with secret words. You've never played. When the slips are handed out, yours will say 饺子, dumplings.
 goal: Understand the rules before the game starts, then describe your word without giving yourself away.
-words: 卧底|undercover agent; spy, 规则|rules, 词|word, 投票|to vote, 局|round (of a game)
+words: 卧底|undercover agent; spy, 规则|rules, 词|word, 投票|to vote, 局|round (of a game), 混|to blend in, 出局|to be out (of a game)
 hint: Check the rules by saying them back in your own words. If you got them wrong, you'll find out before it matters.
 @start 小高: 来，玩“谁是卧底”！规则特别简单，我一说你就懂。|Come on, let's play "Who's the spy"! The rules are super simple. You'll get it as soon as I tell you.
 > 懂了懂了，开始吧！|Say you've got it, let's start!|0|fake|He hasn't explained anything yet. Confidence is good, but it won't tell you what to do.
 > “卧底”是什么意思？|Ask what "wòdǐ" means.|2|spy|Start with the word you don't know. It's the title of the game, so it's probably important.
 > 好啊，不过你得说慢一点儿。|Sure, but he has to speak slowly.|2|rules|不过 plus one clear request. People who love a game always explain it too fast.
 @spy 小高: 就是混在大家中间的那个人。比如五个人玩，四个人的词一样，只有卧底的词不一样。|It's the person hiding among the others. Say five people play: four have the same word, and only the spy's is different.
-> 那我怎么知道谁是假的？|Then how do you know who the fake one is?|1|know|A fair question, a little early. First find out what each player knows.
 > 哦，词不一样的那个人就是卧底。那他自己知道吗？|Oh, the one with the different word is the spy. Does he know it himself?|2|know|You repeat the rule with 就是 and then ask the smartest question in the game.
+> 那我怎么知道谁是假的？|Then how do you know who the fake one is?|1|know|A fair question, a little early. First find out what each player knows.
 @rules 小高: 好。每个人拿一张纸，上面有一个词。四个人的词一样，卧底的词不一样。|OK. Everyone takes a slip of paper with a word on it. Four people have the same word, and the spy's is different.
-> 卧底知道自己是卧底吗？|Does the spy know that he's the spy?|2|know|自己 points back at the spy. The whole game hangs on this answer.
 > 好，我记住了。|OK, you'll remember that.|1|know|Fine, but he's only told you the first half. Ask what happens next.
+> 卧底知道自己是卧底吗？|Does the spy know that he's the spy?|2|know|自己 points back at the spy. The whole game hangs on this answer.
 @fake 小高: 这么厉害？那你给大家讲讲规则吧！|That good, huh? Then you explain the rules to everyone!
-> 规则就是……大家一起玩，很开心。|The rules are… everyone plays together and is happy.|0|rules|Beautiful, and true of every game ever made. Nobody's any wiser, you included.
 > 好吧，其实我一点儿都没懂。你再讲一遍吧。|OK, actually you didn't understand a thing. Ask him to go over it again.|2|rules|一点儿都没 is "not even a little". 一遍 means from beginning to end, and that's how you need it.
+> 规则就是……大家一起玩，很开心。|The rules are… everyone plays together and is happy.|0|rules|Beautiful, and true of every game ever made. Nobody's any wiser, you included.
 @know 小高: 问得好！谁都不知道。所以你要一边说，一边听，想想自己是不是那个卧底。|Good question! Nobody knows. So you talk and listen at the same time, and work out whether you're the spy.
 > 那我不说话，只听，行吗？|Can you just listen and not say anything, then?|1|describe|A good strategy for language class, and against the rules here. Still, you did ask first with 行吗.
 > 说什么呢？直接说那个词吗？|Say what? Just say the word itself?|2|describe|直接 means "straight out". You've found the one mistake every beginner makes, before making it.
 @describe 小高: 每个人说一句，但是不能说出那个词！来，看看自己的纸，别给别人看。林安，你先说！|Everyone says one sentence, but you can't say the word itself! OK, look at your own slip and don't show anyone. Alex, you go first!
-> 这个东西是可以吃的。|This is something you can eat.|2|hint|True of ten thousand things. When you go first, boring is brilliant.
 > 是饺子！|It's dumplings!|0|end-out|不能说出那个词 was the only rule. Your Chinese was perfect, and so was the disaster.
 > 在北方，很多人过年的时候吃这个。|In the north, a lot of people eat this at New Year.|1|suspect|A lovely sentence and far too exact. If the others have a different word, you've just told them so.
+> 这个东西是可以吃的。|This is something you can eat.|2|hint|True of ten thousand things. When you go first, boring is brilliant.
 @hint 小高: 哈哈，说了跟没说一样！我的呢，是圆的，早上常常吃。|Haha, you might as well have said nothing! Mine's round, and people often have it for breakfast.
-> 圆的？我的不是圆的啊！|Round? Yours isn't round!|0|suspect|You've worked out who the spy is, and in the same second you've told everybody.
 > 对对对，我早上也常常吃。|Right, right, you often have it for breakfast too.|2|vote|You've realized your word isn't theirs, and you follow along. That's the game. 也 is your disguise.
+> 圆的？我的不是圆的啊！|Round? Yours isn't round!|0|suspect|You've worked out who the spy is, and in the same second you've told everybody.
 @suspect 小高: 等一下……林安，你的词跟我们的好像不太一样啊！|Hang on… Alex, your word seems a bit different from ours!
+> 你怎么知道的？|How did he know?|0|end-out|怎么知道的 admits that it's true and asks only for the details. That's a confession.
 > 哪儿不一样？里面都有肉，对不对？|Different how? They've all got meat inside, right?|2|vote|You answer with something that fits both words. 都 puts you back in the group.
 > 我觉得你才是卧底！|You think he's the spy!|1|vote|才 throws the word right back. Loud, fun, and it only works if you aren't blushing.
-> 你怎么知道的？|How did he know?|0|end-out|怎么知道的 admits that it's true and asks only for the details. That's a confession.
 @vote 小高: 好，现在大家投票！林安，你觉得谁是卧底？|OK, now everyone vote! Alex, who do you think the spy is?
-> 我觉得……是我。|You think… it's you.|0|end-self|Probably correct! But you win by not getting caught, and you've just caught yourself.
 > 王浩！他一直不说话，还笑。|Wang Hao! He hasn't said a word, and he keeps smiling.|2|end-win|You give evidence, and it's true of 王浩 in every game. 一直 makes him sound very suspicious.
+> 我觉得……是我。|You think… it's you.|0|end-self|Probably correct! But you win by not getting caught, and you've just caught yourself.
 > 我不好意思说。|You're embarrassed to say.|1|end-lose|Polite, but pointing at friends is what this game is for. Silence looks like guilt.
 @end-win! 小高: 三票给王浩……错了！卧底是林安！你也太会骗人了吧！|Three votes for Wang Hao… wrong! The spy's Alex! You're way too good at this!|Their word was 包子. 王浩 was only smiling because he was hungry. Next round, everybody watches you.
 @end-lose! 小高: 不好意思说？那就是你！三票，林安出局！|Embarrassed? Then it's you! Three votes, Alex is out!|Their word was 包子. You lose, but now you know how to play, and you've got the rest of the rainy afternoon.
@@ -706,32 +742,36 @@ level: 3
 npc: 大爷
 background: Every morning a few older men hang their birdcages in the trees of a small park on your way to class. All the birds are singing except one. Its owner notices you watching.
 goal: Find out why the bird has stopped singing, and leave the old man a little happier.
-words: 笼子|cage, 唱歌|to sing, 视频|video (call), 下棋|to play chess, 老刘|Old Liu
+words: 笼子|cage, 唱歌|to sing, 视频|video (call), 下棋|to play (Chinese) chess, 伴儿|companion, 老刘|Old Liu
 hint: He's talking about the bird. Listen for who else he might be talking about.
 @start 大爷: 小伙子，你在这儿站了半天了。喜欢鸟？|You've been standing here for quite a while, young man. Do you like birds?
 > 您为什么把鸟放在笼子里？它不自由。|Ask why he keeps it in a cage. It isn't free.|0|free|You may care about this, but it's the first thing you've ever said to him, and it's a judgment.
+> 喜欢！别的鸟都在唱，它怎么不唱？|Yes! Ask why it isn't singing when all the others are.|2|guess|You noticed something about his bird in particular. That's better than any compliment.
 > 我只是路过。|You're just passing by.|1|pass|A polite step back. But you've been "passing by" for ten minutes, and he's seen it.
-> 喜欢！别的鸟都在唱，它怎么不唱？|Yes! Ask why it isn't singing when all the others are.|2|quiet|You noticed something about his bird in particular. That's better than any compliment.
 @free 大爷: 年轻人都这么说。它是在笼子里出生的，放出去活不了三天。|All the young people say that. It was born in a cage. Out there it wouldn't last three days.
-> 那您当时就不应该买。|Then he shouldn't have bought it in the first place.|0|end-cage|You might win a debate with this. You're not in a debate, you're in a park at seven in the morning.
 > 是这样啊，我以前不知道。它怎么不唱歌？|Oh, you didn't know that. Ask why it isn't singing.|2|quiet|是这样啊 takes in what he said without giving up your own view. Then you ask about the bird, which is what you both care about.
+> 那您当时就不应该买。|Then he shouldn't have bought it in the first place.|0|end-cage|You might win a debate with this. You're not in a debate, you're in a park at seven in the morning.
 @pass 大爷: 路过也可以看看嘛！我这只啊，不爱说话。|You can have a look while you're passing! Mine here isn't much of a talker.
-> 它平时唱得好听吗？|Ask if it normally sings well.|2|quiet|平时 asks about the good days. He'll be proud to tell you, and then he'll tell you the rest.
 > 它是不是病了？|Ask if it's sick.|1|quiet|A caring question, though 病了 is a worrying word to hear about something you love. 它怎么了 is gentler.
-@quiet 大爷: 以前它唱得最好！可是这一个月，一声都没唱过。|It used to be the best singer here! But this whole month, not a single note.
+> 它平时唱得好听吗？|Ask if it normally sings well.|2|quiet|平时 asks about the good days. He'll be proud to tell you, and then he'll tell you the rest.
+@guess 大爷: 你也听出来了？它叫老白，你猜它几岁了？|You noticed too? His name's Old White. Guess how old he is.
+> 两岁？|Two?|1|quiet|A wrong guess is perfect: he gets to say 六岁了 with great pride. Add 是不是 and it's friendlier.
+> 不知道。|You don't know.|0|quiet|你猜 isn't a test, it's an invitation. Any number at all would do.
+> 我不会看鸟，猜不出来。它的眼睛真亮！|You don't know birds, so you can't guess. But what bright eyes!|2|quiet|猜不出来 is "I can't guess", not "I won't". And then you give him something he can be proud of.
+@quiet 大爷: 六岁了，以前这儿就数它唱得好！可是这一个月，一声都没唱过。|Six, and it used to be the best singer here! But this whole month, not a single note.
+> 一个月以前发生什么事了？|Ask what happened a month ago.|2|friend|You heard the clue in 这一个月 and followed it. A good listener is half a detective.
 > 那您换一只吧。|Then he should swap it for another one.|0|change|换 is for shirts and phone plans. Six years of mornings can't be exchanged.
 > 它可能老了。|Maybe it's getting old.|1|friend|Possible. But look who you're saying it to, and choose your 老 carefully.
-> 一个月以前发生什么事了？|Ask what happened a month ago.|2|friend|You heard the clue in 这一个月 and followed it. A good listener is half a detective.
 @change 大爷: 换？我养了它六年了，你说换就换？|Swap it? I've had it for six years, and you say just swap it?
-> 对不起，我说得太随便了。它是什么时候开始不唱的？|You're sorry, that was thoughtless. Ask when it stopped singing.|2|friend|随便 is honest about what went wrong: you spoke without thinking. Then a real question, to show that now you are.
 > 那就没办法了。|Then nothing can be done.|0|end-cage|没办法 closes the subject. For him it isn't closed at all.
+> 对不起，我说得太随便了。它是什么时候开始不唱的？|You're sorry, that was thoughtless. Ask when it stopped singing.|2|friend|随便 is honest about what went wrong: you spoke without thinking. Then a real question, to show that now you are.
 @friend 大爷: 以前老刘天天带着他的鸟来，两只鸟一起唱。上个月，老刘搬到加拿大去了，跟儿子住。|Old Liu used to bring his bird every day, and the two would sing together. Last month he moved to Canada to live with his son.
+> 您也想老刘了吧？|He must miss Old Liu too?|1|miss|You're right, and it's kind. But some people find it easier to talk about the bird first.
 > 加拿大？那儿的冬天可冷了！|Canada? The winters there are freezing!|0|old|True, and he worries about that as well. But you've answered the word "Canada" and missed everything else.
 > 所以它是想它的朋友了。|So it misses its friend.|2|old|You say it about the bird. He can nod without having to say anything about himself.
-> 您也想老刘了吧？|He must miss Old Liu too?|1|miss|You're right, and it's kind. But some people find it easier to talk about the bird first.
 @miss 大爷: 我？我想他干什么！他下棋总是输，输了还不高兴。|Me? Why would I miss him! He always loses at chess, and then he sulks.
-> 您就是想他了，别不好意思。|Say he does miss him, and not to be embarrassed.|0|old|You've won the point and lost the moment. Let him say it in his own way.
 > 哈哈，他一共输了多少次？|Haha, how many times has he lost altogether?|2|old|Now he can talk about 老刘 for as long as he likes. Complaining is often how people say "I miss him".
+> 您就是想他了，别不好意思。|Say he does miss him, and not to be embarrassed.|0|old|You've won the point and lost the moment. Let him say it in his own way.
 @old 大爷: 嗯……鸟跟人一样，没有伴儿，就不想开口了。|Mm… Birds are like people. With no company, they don't feel like opening their mouths.
 > 那以后我每天早上来跟您聊几句吧，我上课都从这儿走。|Then you'll come and chat with him for a bit every morning. It's on your way to class.|2|end-morning|You don't solve it, you show up. 聊几句 is small enough to keep, and he knows it.
 > 您别难过了。|Tell him not to be sad.|1|phone|Kind, but he hasn't said that he's sad, and now he has to say he isn't.
@@ -755,37 +795,41 @@ goal: Say how it feels, and find out what's really going on.
 words: 演出|show; performance, 打工|to work part-time, 发工资|to pay wages, 欠|to owe
 hint: Someone who cancels again and again usually has one reason, and it's rarely the one they give you.
 @start 朋友: 林安，真不好意思，今天晚上我可能又去不了了……|Alex, I'm so sorry, I might not be able to make it again tonight…
-> 又？你上次也是这么说的。|Again? She said the same thing last time.|1|sorry|Honest, and she did say 又 herself. But it only tells her that you're counting.
-> 没事没事，下次吧！|No problem, next time!|1|next|Easy to hear and easy to say. That's why it's happened three times.
 > 你还好吧？这是第三次了，我有点儿担心你。|Is she OK? This is the third time, and you're a bit worried about her.|2|why|The number is there, but it comes with worry, not with anger. 还好吧 leaves her room to answer.
+> 没事没事，下次吧！|No problem, next time!|1|next|Easy to hear and easy to say. That's why it's happened three times.
+> 又？你上次也是这么说的。|Again? She said the same thing last time.|1|sorry|Honest, and she did say 又 herself. But it only tells her that you're counting.
 @next 朋友: 好，下次一定！下个星期六怎么样？|OK, next time for sure! How about next Saturday?
 > 好啊，那下个星期六见！|Sure, see you next Saturday, then!|0|end-loop|You both know how next Saturday will go. Somebody has to ask the question.
 > 可以。不过我想先问一句，是不是有什么事？|All right. But first you'd like to ask: is something the matter?|2|why|先问一句 keeps the question small. 是不是 lets her answer with one word if she's shy.
 @sorry 朋友: 我知道，是我不好。你生气了吧？|I know, it's my fault. You're mad, aren't you?
-> 没生气。随便你。|You're not mad. Whatever.|0|cold|随便你 is ice cold. It means "do what you want, I've stopped caring", and everyone hears it.
 > 有一点儿。不过我更想知道为什么。|A little. But you'd rather know why.|2|why|You answer truthfully and move on. 更想 shows which of the two matters more to you.
+> 没生气。随便你。|You're not mad. Whatever.|0|cold|随便你 is ice cold. It means "do what you want, I've stopped caring", and everyone hears it.
 @cold 朋友: “随便你”……你这是真生气了。|"Whatever"… So you really are mad.
-> 对不起，我刚才那么说不好。到底怎么了？|You're sorry, you shouldn't have put it like that. Ask what's really going on.|2|why|到底 asks for the real answer. After an apology it sounds warm rather than pushy.
 > 你自己想吧。|She can work that out for herself.|0|end-silent|Now she has a riddle and a bad conscience, and the call is nearly over.
+> 对不起，我刚才那么说不好。到底怎么了？|You're sorry, you shouldn't have put it like that. Ask what's really going on.|2|why|到底 asks for the real answer. After an apology it sounds warm rather than pushy.
 @why 朋友: 其实……不是我不想去。|Actually… it's not that I don't want to go.
+> 你是不是不喜欢跟我们一起玩儿？|Does she not like hanging out with you guys?|0|money|You're worried, but now she has to look after your feelings before her own.
 > 那你就来啊！|Then come!|1|money|Friendly, but you've jumped over the pause in 其实……. There's something behind it.
 > 那是因为什么？没关系，你慢慢说。|Then what is it? It's OK, take your time.|2|money|慢慢说 gives her time, and it's what people say when they're ready to listen.
-> 你是不是不喜欢跟我们一起玩儿？|Does she not like hanging out with you guys?|0|money|You're worried, but now she has to look after your feelings before her own.
 @money 朋友: 你们每次不是吃火锅就是看演出，一次两三百块。我打工的钱还没发呢。|With you guys it's always either hotpot or a show, two or three hundred kuai each time. I haven't been paid for my part-time job yet.
 > 你怎么不早说？|Why didn't she say so earlier?|1|shy|You mean "you could have told us". She may hear that she's done something wrong again.
-> 没事，票我请你，来吧！|No problem, the ticket's on you, come on!|1|treat|Generous! But being paid for can be exactly the feeling she's been avoiding.
 > 是这样啊。那今天我们去江边走走，不花钱。|So that's it. Suggest a walk along the river tonight. It's free.|2|plan|You don't pity her and you don't pay for her. You change the plan, and the problem's gone.
+> 没事，票我请你，来吧！|No problem, the ticket's on you, come on!|1|treat|Generous! But being paid for can be exactly the feeling she's been avoiding.
 @shy 朋友: 说这个多不好意思啊……|It's so embarrassing to say…
 > 有什么不好意思的？今天我们去江边走走，不花钱。|What's embarrassing about that? Tonight you'll walk by the river, it's free.|2|plan|有什么……的 waves the shame away: "what's there to be shy about?". A cheap plan proves you mean it.
 > 你应该少花一点儿钱。|She should spend a little less.|0|end-silent|She's been trying to! That's why she's been canceling. She told you a secret and got advice.
 @treat 朋友: 不行不行，我不想总是欠别人的。|No, no, I don't want to always owe people.
-> 那你请我喝一杯奶茶，我们就不欠了。|Then she can buy you a bubble tea, and you're even.|2|end-tea|Now it goes both ways, and each of you pays what you can. That's a fair price for dignity.
 > 没关系，我有钱。|It's fine, you have money.|0|end-silent|You meant "don't worry about me". What she hears is that you have it and she doesn't.
+> 那你请我喝一杯奶茶，我们就不欠了。|Then she can buy you a bubble tea, and you're even.|2|end-tea|Now it goes both ways, and each of you pays what you can. That's a fair price for dignity.
 @plan 朋友: 江边好啊！可是你的票怎么办？|The river sounds great! But what about your ticket?
-> 只能浪费了，没办法。|It'll just have to go to waste, nothing to be done.|0|ask|True, perhaps, but she'll be carrying that ticket along the river all evening.
-> 给王浩！他早就想去了。|Give it to Wang Hao! He's been dying to go.|2|ask|早就 means he's wanted to for ages. Problem solved, and nobody owes anybody anything.
+> 给王浩！他早就想去了。|Give it to Wang Hao! He's been dying to go.|2|food|早就 means he's wanted to for ages. Problem solved, and nobody owes anybody anything.
+> 只能浪费了，没办法。|It'll just have to go to waste, nothing to be done.|0|food|True, perhaps, but she'll be carrying that ticket along the river all evening.
+@food 朋友: 太好了！那吃的呢？我……我可以从家里带一点儿。|Great! And what about food? I… I could bring something from home.
+> 不用，你人来就行。|No need, she only has to come herself.|1|ask|你人来就行 is a warm, very natural line. But she wants to bring something. Let her.
+> 好啊！你带什么我就吃什么。|Great! Whatever she brings, you'll eat.|2|ask|什么……什么…… again: whatever she brings is right. Now it isn't your treat, it's both of yours.
+> 江边有很多饭馆，到了再说吧。|There are lots of restaurants by the river, you can see when you get there.|0|ask|A riverside restaurant is the most expensive kind. She's just offered you a way around it.
 @ask 朋友: 还有……你别告诉别人为什么，行吗？|And… don't tell anyone why, OK?
-> 放心吧，我不说。以后我们多去几个便宜的地方。|Don't worry, you won't. From now on you'll all go to more cheap places.|2|end-river|放心吧 is the promise, and the second sentence is what makes it useful. No one will notice why.
+> 放心吧，我不说。以后我们多去便宜点儿的地方。|Don't worry, you won't. From now on you'll all go to more cheap places.|2|end-river|放心吧 is the promise, and the second sentence is what makes it useful. No one will notice why.
 > 他们不会笑你的，说了也没关系。|They won't laugh at her. It'd be fine to tell them.|1|end-think|You may be right about them. But it's her story, and she decides who hears it.
 @end-river! 朋友: 谢谢你，林安。那七点，江边见。这次我一定到！|Thanks, Alex. Seven o'clock by the river, then. This time I'll be there for sure!|She's ten minutes early, with two baked sweet potatoes. In the group chat you suggest dumplings at your place next week. Everyone says yes.
 @end-tea! 朋友: 说好了！最大杯的，加珍珠！|Deal! The biggest one, with pearls!|She comes, and she sings along to everything. The bubble tea costs eighteen kuai, and she's very proud to pay for it.
@@ -803,19 +847,19 @@ goal: Get him to understand "dibs", and survive the moment when he does.
 words: 规则|rule, 举个例子|to give an example, 抢|to grab; to fight over, 占|to claim (a seat)
 hint: When a word has no twin in the other language, don't hunt for one. Tell a tiny story.
 @start 王浩: 你刚才喊的那个“dibs”，到底是什么意思？|That "dibs" you yelled just now, what does it actually mean?
-> 就是“我要”的意思。|It just means "I want".|1|want|Short, and half right. It leaves out the part that makes it magic: saying it first.
+> 中文里没有一样的词，我给你举个例子吧。|There's no Chinese word that matches, so you'll give him an example.|2|example|举个例子 is the most useful phrase there is for explaining things. It works for his words, too.
 > 你查一下词典吧。|He should look it up.|0|dict|Dictionaries are good at tables and chairs. For a word like this, he needs you.
-> 没有一样的中文词，我给你举个例子吧。|There's no Chinese word that matches, so you'll give him an example.|2|example|举个例子 is the most useful phrase there is for explaining things. It works for his words, too.
+> 就是“我要”的意思。|It just means "I want".|1|want|Short, and half right. It leaves out the part that makes it magic: saying it first.
 @dict 王浩: 查了，上面写的是“对某物的权利”。……这是什么意思啊？|I did. It says "a right to something". … What's that supposed to mean?
 > 就是这个意思，词典没错。|That's what it means. The dictionary's right.|0|example|Correct and useless. If the explanation is harder than the word, it hasn't explained anything.
 > 太复杂了！别看了，我给你举个例子。|Too complicated! He should forget it, you'll give him an example.|2|example|别看了 rescues him from the dictionary. Everything's easier with something to picture.
 @want 王浩: 那我去商店，对老板说“dibs”，他就给我了？|So I go to a store, say "dibs" to the owner, and he gives it to me?
-> 你可以试试！|He could try!|0|end-shop|You're picturing it, and so are we. But he'll really do it. You know he will.
 > 不行！买东西不能这么说，只能跟朋友说。|No! You can't say it when you're buying things, only with friends.|2|example|只能 draws the line. When you teach a word, who you can say it to is half the meaning.
+> 你可以试试！|He could try!|0|end-shop|You're picturing it, and so are we. But he'll really do it. You know he will.
 @example 王浩: 好，你说吧。|OK, go ahead.
-> 比如桌子上只有一块蛋糕了，谁先说“dibs”，蛋糕就是谁的。|Say there's only one piece of cake left on the table. Whoever says "dibs" first gets it.|2|rule|谁……谁…… is made for this: whoever does it, gets it. Your example has cake, so he's listening.
-> 比如我想要你的手机，我就说“dibs”。|Say you want his phone, so you say "dibs".|0|phone|A bad example teaches faster than a good one. He's just moved his phone to his other pocket.
 > 跟排队差不多，先来的人先买。|It's like standing in line: first come, first served.|1|queue|A decent comparison. It shows the "first" part, but in a line you have to stand there.
+> 比如我想要你的手机，我就说“dibs”。|Say you want his phone, so you say "dibs".|0|phone|A bad example teaches faster than a good one. He's just moved his phone to his other pocket.
+> 比如桌子上只有一块蛋糕了，谁先说“dibs”，蛋糕就是谁的。|Say there's only one piece of cake left on the table. Whoever says "dibs" first gets it.|2|rule|谁……谁…… is made for this: whoever does it, gets it. Your example has cake, so he's listening.
 @queue 王浩: 可是排队要等半天，这个说一个词就行了？|But in a line you wait forever, and with this you just say one word?
 > 对，不用等，谁先说就是谁的。|Right, no waiting. Whoever says it first gets it.|2|rule|不用等 fixes the weak spot in your comparison. That's how explanations get better.
 > 差不多吧。|More or less.|1|rule|差不多 closes the topic. He's looking at the chicken in the fridge with a strange expression, so be careful.
@@ -823,17 +867,21 @@ hint: When a word has no twin in the other language, don't hunt for one. Tell a 
 > 对，美国就是这样的。|Yes, that's how it is in America.|0|end-war|You've just made the United States sound terrifying, and given him a very powerful word.
 > 不不不！别人的东西不行，只能说大家都可以拿的。|No, no! Not other people's things, only things that anyone could take.|2|rule|You correct yourself and find the real rule. 大家都可以拿的 is the heart of it.
 @rule 王浩: 懂了。那要是两个人一起说呢？|Got it. And if two people say it at the same time?
-> 那就石头、剪刀、布。|Then it's rock, paper, scissors.|2|chicken|One system for everything. He nods: now it's a serious law, with a court.
-> 那就看谁的声音大。|Then it depends on who's louder.|0|chicken|Think about who you live with. He grew up shouting across basketball courts.
+> 那就石头、剪刀、布。|Then it's rock, paper, scissors.|2|forever|One system for everything. He nods: now it's a serious law, with a court.
+> 那就看谁的声音大。|Then it depends on who's louder.|0|forever|Think about who you live with. He grew up shouting across basketball courts.
+@forever 王浩: 那我说了以后，能管多长时间？比如沙发，以后就永远是我的了？|And once I've said it, how long does it last? Say it's the sofa. Is it mine forever?
+> 看情况吧。|It depends.|1|chicken|看情况 is a great phrase and a terrible rule. He'll be the one who decides on the situation.
+> 对，永远是你的。|Yes, his forever.|0|chicken|You've just lost the sofa. He won't forget this, he's writing it down.
+> 就这一次，你一站起来就没了。|Just this once. As soon as he stands up, it's gone.|2|chicken|一……就…… gives you a clean, fair law. You can see him planning never to stand up.
 @chicken 王浩: 我全懂了！冰箱里的那个鸡腿，dibs！|I totally get it! That chicken leg in the fridge, dibs!
-> 你学得真快！不过那是我买的，不算。|He learns fast! But you bought that, so it doesn't count.|2|limit|Praise, then the brakes. 不算 is a strong little word in every game: "doesn't count".
 > 哎，那是我的鸡腿！|Hey, that's your chicken leg!|1|mine|A cry from the heart. But he can now answer it with your own rule.
+> 你学得真快！不过那是我买的，不算。|He learns fast! But you bought that, so it doesn't count.|2|limit|Praise, then the brakes. 不算 is a strong little word in every game: "doesn't count".
 @mine 王浩: 可是你没先说啊！|But you didn't say it first!
-> 好吧，你吃吧。|Fine, eat it.|0|end-gone|He'd have stopped at one more sentence. By tomorrow the whole fridge will be his.
 > 自己买的不用说，这也是规则。|You don't have to say it for things you bought. That's a rule too.|2|limit|不用说 closes the hole. All good laws are written after somebody eats somebody else's chicken.
+> 好吧，你吃吧。|Fine, eat it.|0|end-gone|He'd have stopped at one more sentence. By tomorrow the whole fridge will be his.
 @limit 王浩: 规则真多！其实中文也有差不多的说法。|So many rules! Actually, we have something a bit like it in Chinese.
-> 真的？怎么说？你教教我！|Really? How do you say it? Ask him to teach you!|2|end-word|You explained your word for ten minutes, and now you get one back. That's the best trade in language learning.
 > 还是说“dibs”吧，好玩儿。|You'd rather just say "dibs", it's fun.|1|end-dibs|It is fun. But he was about to give you something you won't find in a dictionary.
+> 真的？怎么说？你教教我！|Really? How do you say it? Ask him to teach you!|2|end-word|You explained your word for ten minutes, and now you get one back. That's the best trade in language learning.
 @end-word! 王浩: 比如占座位，我们就说：“我先占了！”……林安，那个沙发，我先占了！|For a seat, say, we go: "I claimed it first!" … Alex, that sofa, I claimed it first!|The apartment is now bilingual. You get the chair, he gets the sofa, and the chicken leg gets cut in half.
 @end-dibs! 王浩: 好！电视，dibs！沙发，dibs！明天的早饭，dibs！|OK! TV, dibs! Sofa, dibs! Tomorrow's breakfast, dibs!|You've created a monster. By the weekend the entire basketball team is saying it.
 @end-shop! 王浩: 好，我现在就去！|OK, I'm going right now!|He comes back in five minutes with no ice cream and a question: "Why did the owner ask me if I was feeling all right?"
@@ -860,12 +908,12 @@ hint: 咱们 means "you and me together". On a night like this it's worth more t
 > 听起来有点儿像感恩节。那咱们也过一个吧！|It sounds a bit like Thanksgiving. Suggest that you two celebrate as well!|2|who|像 connects his holiday with yours. Now it means something to both of you.
 > 那你一个人怎么办？|Then what will he do, all alone?|1|who|You're worried about him, but 一个人 makes him sound lonelier than he was a minute ago.
 @who 王浩: 好啊！那叫上谁呢？|Sure! So who should we invite?
-> 就咱们两个吧，人多太累。|Just the two of you. Lots of people is tiring.|1|food|Peaceful. But there may be others in the city staring at the same moon on their own.
-> 叫刘杰和苏菲吧，他们也回不了家。|Invite Liu Jie and Sophie. They can't get home either.|2|food|也 collects everybody who's in the same boat. That's a real Mid-Autumn table.
 > 叫雨欣吧，让她晚上早点儿过来。|Invite Yuxin, and tell her to come over early in the evening.|0|yuxin|You like her company, but think about where she lives and who's waiting at the table.
+> 叫刘杰和苏菲吧，他们也回不了家。|Invite Liu Jie and Sophie. They can't get home either.|2|food|也 collects everybody who's in the same boat. That's a real Mid-Autumn table.
+> 就咱们两个吧，人多太累。|Just the two of you. Lots of people is tiring.|1|food|Peaceful. But there may be others in the city staring at the same moon on their own.
 @yuxin 王浩: 中秋节晚上？她得陪她爸妈吃饭啊！|On the evening of Mid-Autumn? She has to have dinner with her parents!
-> 她天天都见她爸妈。|She sees her parents every day.|0|food|That's true, and it isn't the point. Tonight the table's supposed to be full.
 > 也是。那问问她，吃完饭能不能过来看月亮。|Good point. Then ask if she can come for the moon after dinner.|2|food|也是 is a quick, graceful "you're right". You keep the friend and respect the family.
+> 她天天都见她爸妈。|She sees her parents every day.|0|food|That's true, and it isn't the point. Tonight the table's supposed to be full.
 @food 王浩: 行！那月饼我来买，五仁的，怎么样？|OK! I'll buy the mooncakes. Five-nut ones, how about it?
 > 五仁是什么？|What's "wǔrén"?|2|nuts|Always ask before mooncakes. They're the size of a fist, and there's no polite way out.
 > 千万别买五仁的！|Whatever he does, not the five-nut ones!|1|fight|千万别 is a big warning. It's also a national joke, since half the internet hates 五仁. He may not be in that half.
@@ -877,14 +925,14 @@ hint: 咱们 means "you and me together". On a night like this it's worth more t
 > 啊，奶奶寄的肯定好吃！那我得多吃两块。|Oh, if they're from Grandma they must be delicious! You'll have to eat an extra one or two.|2|moon|One word, 奶奶, and you change your mind completely. That's not weakness, that's wisdom.
 > 网上的人都说难吃。|Everyone online says they're awful.|0|moon|The internet has never met his grandmother.
 @moon 王浩: 那去哪儿看月亮？咱们家的窗户外面只有别人家的厨房。|And where do we watch the moon? All we can see from our windows is other people's kitchens.
+> 在手机上看吧，更清楚。|Watch it on a phone, it's clearer.|0|call|The moon's 380,000 kilometers away and you'd like to save yourself the stairs.
 > 去江边吧，那儿看得最清楚。|Go to the river, you get the best view there.|1|call|Beautiful, along with half the city. Go early, or you'll be looking at the backs of heads.
 > 我去问问保安，咱们能不能上楼顶。|You'll ask the guard if you can go up on the roof.|2|call|You offer to do it yourself, and you ask first. The guard's working on a family holiday, so bring him a mooncake.
-> 在手机上看吧，更清楚。|Watch it on a phone, it's clearer.|0|call|The moon's 380,000 kilometers away and you'd like to save yourself the stairs.
 @call 王浩: 行！对了，看完月亮我得给我奶奶打个电话。你呢？|OK! Oh, and after the moon I have to call my grandma. What about you?
-> 我爸妈不过中秋节。|Your parents don't celebrate Mid-Autumn.|1|end-later|True. But 王浩 isn't asking about the holiday, he's asking who you'll be thinking of.
 > 我也打。芝加哥是早上，看不到月亮，我拍给他们看。|You'll call too. It's morning in Chicago and there's no moon, so you'll take a picture for them.|2|end-moon|拍给他们看, "photograph it for them to see": three verbs and a family. That's what the holiday is about.
 > 太麻烦了，不打了。|It's too much trouble, you won't.|0|end-quiet|It may be easier not to call when you're homesick. He sees more than you think.
-@end-moon! 王浩: 哎，出来了，出来了！快，都别说话，看！|Hey, it's out, it's out! Quick, nobody talk, look!|Five people, one roof, eleven mooncakes. In Chicago, 林美 holds the phone up to the window and shows you the sun.
+> 我爸妈不过中秋节。|Your parents don't celebrate Mid-Autumn.|1|end-later|True. But 王浩 isn't asking about the holiday, he's asking who you'll be thinking of.
+@end-moon! 王浩: 哎，出来了，出来了！快，都别说话，看！|Hey, it's out, it's out! Quick, nobody talk, look!|One roof, eleven mooncakes, and a guard who brings his own tea. In Chicago, 林美 holds the phone up to the window and shows you the sun.
 @end-later! 王浩: 那也打一个嘛，就说你今天吃了什么。|Call them anyway. Just tell them what you ate.|You do, at half past nine. Your mother asks about the five nuts for twenty minutes. You're surprised by how glad you are.
 @end-quiet! 王浩: ……那你跟我奶奶说几句吧，她老问你。|…Then say a few words to my grandma. She's always asking about you.|She wants to know if you've eaten. You have to look at the moon for a while before you answer.
 
@@ -898,18 +946,18 @@ goal: Tell him what people really eat where you come from, and make him laugh at
 words: 汉堡|hamburger, 披萨|pizza, 奶酪|cheese, 烤|to roast, 左宗棠鸡|General Tso's chicken
 hint: Nobody eats "American food" at home. They eat what their family makes, so talk about yours.
 @start 陈叔叔: 小林，我一直想问你，美国人是不是天天吃汉堡啊？|Xiao Lin, I've always wanted to ask you: do Americans really eat hamburgers every day?
-> 当然不是！您这么说不对。|Of course not! He's wrong to say that.|0|hurt|He asked, he didn't accuse. If someone asks a simple question, a simple answer is enough.
 > 有人常吃，不过我们家一个月才吃一两次。|Some people do, but in your family it's only once or twice a month.|2|home|有人, "some people", keeps you from speaking for 300 million, and 我们家 gives him something true.
 > 对，早上、中午、晚上都吃！|Yes, morning, noon and night!|1|joke|He has the driest face in Hongkou, and now you do too. Don't wait too long to laugh.
+> 当然不是！您这么说不对。|Of course not! He's wrong to say that.|0|hurt|He asked, he didn't accuse. If someone asks a simple question, a simple answer is enough.
 @joke 陈叔叔: 啊？那身体受得了吗？|What? Can the body take that?
 > 习惯了就好。|You get used to it.|0|home|You're still joking, and he's now worried about your heart. One more second and he'll call his wife.
 > 开玩笑的！我爸是医生，他不让我们多吃。|Just kidding! Your dad's a doctor, he doesn't let you eat too many.|2|home|不让 means "doesn't allow". The joke's over in time, and he learns something about your family.
 @hurt 陈叔叔: 哎，我就是随便问问，没有别的意思。|Oh, I was just asking. I didn't mean anything by it.
-> 没关系，我原谅您。|That's all right, you forgive him.|0|home|He explained, he didn't apologize. Forgiving someone who's done nothing makes it worse.
 > 不好意思，很多人问过我，我有点儿着急了。|Sorry, a lot of people have asked you that, and you got a bit worked up.|2|home|An honest reason, not an excuse. He probably gets asked whether all Chinese people know kung fu.
+> 没关系，我原谅您。|That's all right, you forgive him.|0|home|He explained, he didn't apologize. Forgiving someone who's done nothing makes it worse.
 @home 陈叔叔: 那你们家平时都吃什么？|So what does your family normally eat?
 > 什么都吃。|Everything.|1|pizza|It's true of most families, and it tells him nothing. One dish is worth more than 什么都.
-> 平时吃鸡肉、面条儿，周末我爸在院子里烤肉。|Chicken and noodles on normal days, and at weekends your dad grills in the backyard.|2|bbq|平时……，周末…… gives him a whole week in one sentence, and now he can see your father.
+> 平时吃鸡肉、面条儿，周末我爸在院子里烤肉。|Chicken and noodles on normal days, and on weekends your dad grills in the backyard.|2|bbq|平时……，周末…… gives him a whole week in one sentence, and now he can see your father.
 @bbq 陈叔叔: 烤肉？是不是像新疆的羊肉串那样？|Grilled meat? Like lamb skewers from Xinjiang?
 > 不太一样，是一大块肉，慢慢地烤七八个小时。|Not quite. It's one big piece of meat, roasted slowly for seven or eight hours.|2|pizza|不太一样 is a polite no, and the hours do the rest. He respects anything that takes that long.
 > 差不多。|Pretty much.|0|pizza|He offered you a comparison so that you'd tell him the difference. It's a good difference, too.
@@ -917,19 +965,272 @@ hint: Nobody eats "American food" at home. They eat what their family makes, so 
 > 披萨。您知道披萨吧？|Pizza. He knows pizza, right?|1|cake|He's from Shanghai, there are five pizza places on this street. Tell him what's special about yours.
 > 有一种披萨特别厚，像蛋糕一样，吃两块就饱了。|There's a kind of pizza that's really thick, like a cake. Two slices and you're full.|2|cake|像……一样 borrows something he knows. It isn't perfect, but he can already see it.
 @cake 陈叔叔: 像蛋糕？那是甜的吗？|Like a cake? So is it sweet?
-> 您没听懂。|He didn't understand.|0|tso|He understood you perfectly. It was your cake. Try 我没说清楚, "I didn't make it clear".
 > 不是甜的，是像蛋糕那么厚，里面都是奶酪。|Not sweet, just as thick as a cake, and full of cheese.|2|tso|像……那么厚 says exactly which part is like a cake. Comparisons need a little fence around them.
+> 您没听懂。|He didn't understand.|0|tso|He understood you perfectly. It was your cake. Try 我没说清楚, "I didn't make it clear".
 @tso 陈叔叔: 哈哈，那我吃一块就行了！那美国的中国菜呢，好吃吗？|Haha, one slice would do me! And what about Chinese food in America, is it good?
-> 跟这儿的完全不一样！比如“左宗棠鸡”，您听说过吗？|It's nothing like the food here! For example, General Tso's chicken. Has he heard of it?|2|general|You don't say good or bad, you bring him a mystery. 听说过吗 makes him part of it.
 > 那不是真正的中国菜。|That's not real Chinese food.|0|real|You want to praise the cooking here, but you're judging the work of thousands of families you've never met.
+> 跟这儿的完全不一样！比如“左宗棠鸡”，您听说过吗？|It's nothing like the food here! For example, General Tso's chicken. Has he heard of it?|2|general|You don't say good or bad, you bring him a mystery. 听说过吗 makes him part of it.
 @real 陈叔叔: 哦？我有个亲戚就在美国开饭馆，做了三十年了。|Oh? I have a relative who runs a restaurant over there. He's been at it for thirty years.
 > 啊，是我说得不对。他会不会做“左宗棠鸡”？|Oh, you shouldn't have said that. Ask if he makes General Tso's chicken.|2|general|是我说得不对 is clean and quick. Then you ask about the relative's cooking, and that's the best apology.
 > 可是味道真的不一样啊。|But it really does taste different.|0|end-tea|You're right about the taste. He's talking about thirty years of somebody's life.
 @general 陈叔叔: 左宗棠？那是清朝的一位将军啊！他跟鸡有什么关系？|Zuo Zongtang? He was a general in the Qing dynasty! What's he got to do with chicken?
 > 我也一直想知道！咱们查一下吧。|You've always wondered too! Suggest that you look it up together.|2|end-search|Not knowing is no shame, and 咱们 makes it a project. The two of you put your glasses on.
-> 没什么关系，他自己肯定没吃过！|Nothing at all. He definitely never ate it himself!|2|end-cook|Funny, and as far as anyone knows, true. The dish is about a hundred years younger than he is.
+> 没什么关系，他自己肯定没吃过！|Nothing at all. He definitely never ate it himself!|2|end-cook|Funny, and as far as anyone knows, true. The dish is more than a hundred years younger than he is.
 > 我不知道，反正很甜。|No idea. It's sweet, anyway.|1|end-tea|反正 means "in any case", and shrugs off the best question of the afternoon.
 @end-cook! 陈叔叔: 哈哈哈！那你哪天做给我尝尝，我替他吃！|Hahaha! Then make it for me one day, and I'll eat it for him!|He tells every customer that week about a general and a chicken. You go home and look for a recipe, a little nervous.
 @end-search! 陈叔叔: 你看，是一位湖南厨师做出来的，后来去了纽约。真有意思！|Look, a chef from Hunan came up with it, and later he went to New York. How interesting!|Two hours, five cups of tea and one long article later, you both know more about chicken than you ever planned to.
 @end-tea! 陈叔叔: 嗯……来，喝茶吧，茶要凉了。|Mm… Come on, drink your tea, it's getting cold.|He's still friendly, but the questions have stopped. Next time bring him something to taste. It explains better than words.
 
+# s-s3-secret
+title: 他到底怎么了？|A secret that isn't yours
+place: campus        cat: social
+level: 4
+npc: 小高
+background: 王浩 has hurt his knee and is waiting for the scan results. He told you, and asked you not to tell the basketball team until he knows more. Today 小高, his teammate, sits down next to you with a serious face.
+goal: Keep the secret without lying, and help 小高 do something useful with his worry.
+words: 训练|training; practice, 退队|to quit the team, 膝盖|knee, 传|to spread (news)
+hint: "I can't say" and "I don't know" are different sentences. One of them is true.
+@start 小高: 王浩三天没来训练了。你跟他住一起，你肯定知道他怎么了。|Wang Hao hasn't been to practice for three days. You live with him, so you must know what's up.
+> 他不让我说。|He told you not to say.|1|aha|Honest! But now there's officially a secret, and nothing makes people more curious than that.
+> 我不太清楚。|You're not really sure.|1|unsure|A common way to avoid a question, and he knows it. You've also just closed the honest way out.
+> 这件事你最好直接问他。|He'd better ask Wang Hao directly.|2|direct|You don't pretend not to know, and you don't tell. 最好 makes it advice, not a wall.
+@unsure 小高: 不清楚？你们天天住在一起，怎么可能不清楚？|Not sure? You two live together. How could you not be sure?
+> 他可能就是太忙了吧。|He's probably just busy.|0|busy|One small lie now needs a second one to stand on. 可能 doesn't make it any less of a lie.
+> 好吧，我知道一点儿，但是这不应该由我来说。|OK, you know a bit, but it's not for you to tell.|2|direct|由我来说 is about whose job it is. It turns "I'm hiding something" into "I'm respecting someone".
+@busy 小高: 忙？他昨天晚上还给我发了五个猫的视频！|Busy? He sent me five cat videos last night!
+> 哈哈，这很像他。那你就直接问他嘛，别问我了。|Haha, that's him all right. Then he should just ask him, not you.|2|direct|You laugh, drop the excuse and point to the right person. 嘛 says it's the obvious thing to do.
+> 我真的不知道，你别再问了。|You really don't know, and he should stop asking.|0|end-doubt|Now it's a real lie, with 真的 in it. When the truth comes out, he'll remember this sentence.
+@aha 小高: 不让你说？那就是真有事！是不是跟教练吵架了？|Told you not to say? So there is something! Did he fight with the coach?
+> 不是，跟教练没关系。|No, it's nothing to do with the coach.|0|guess|You wanted to be fair to the coach. But every "no" brings him one step closer to the "yes".
+> 你别猜了，猜对了我也不会告诉你。|He should stop guessing. Even if he's right, you won't say.|2|direct|It works because it's true for every guess. Said with a smile, it ends the game.
+@guess 小高: 那是家里出事了？还是受伤了？|Something at home, then? Or did he get hurt?
+> 不玩了，你猜什么我都不回答。|Game over. Whatever he guesses, you won't answer.|2|direct|什么……都不…… covers every question he hasn't asked yet. A little late, but it holds.
+> ……你怎么猜到的？|…How did he guess?|0|end-leak|You haven't said a single word about the knee, and you've told him everything.
+@direct 小高: 我问过他了，他就回了两个字：“没事。”我是真的担心他。|I did ask. He wrote back two characters: "I'm fine". I'm really worried about him.
+> 那我帮你问问他愿不愿意说吧。|You'll ask Wang Hao if he's willing to talk about it.|1|close|Kind and correct, since it's up to 王浩. It does leave you in the middle, though.
+> 我看得出来。你就这么告诉他，别问“怎么了”，说“我担心你”。|You can tell. He should say just that to him: not "what's wrong", but "I'm worried about you".|2|close|You can't give him the facts, but you can give him a better sentence. That's real help.
+> 他说没事，那就是没事。|If he says he's fine, he's fine.|0|close|You know that isn't so, and he's just opened up to you. It's a door shut in a friendly face.
+@close 小高: 他是不是觉得我这个朋友不够好，所以才不告诉我？|Does he think I'm not a good enough friend? Is that why he won't tell me?
+> 不是。有时候越是好朋友，越不好开口。|No. Sometimes the better the friend, the harder it is to say.|2|match|越……越…… carries a real truth here. You comfort one friend without giving away the other.
+> 你别想太多。|He shouldn't overthink it.|1|match|Common and well meant, but it tells him that his feeling is the problem.
+> 可能吧，你问他。|Maybe. He should ask Wang Hao.|0|match|You're tired of being asked, but this wasn't a question about 王浩. It was about himself.
+@match 小高: 那星期六的比赛怎么办？我总得知道他来不来吧。|But what about Saturday's game? I do have to know if he's coming.
+> 你先多准备一个人吧。|Have an extra player ready, just in case.|1|rumor|Practical, and a pretty big hint. He'll think about why you said it all the way home.
+> 你跟他说，星期四以前给你一个回答就行。|Tell him he only needs to give an answer by Thursday.|2|rumor|A real problem gets a real solution: a date. 王浩 keeps his secret, and the team can plan.
+> 他肯定来不了。|He definitely can't make it.|0|end-leak|来不了 means he isn't able to come. 小高 is already looking at your knees and thinking of his.
+@rumor 小高: 行。可是队里已经有人说他想退队了。要是真的，我得赶紧告诉大家。|OK. But there's already someone on the team saying he wants to quit. If that's true, I need to tell everyone right away.
+> 没弄清楚的事，先别往外传。|If it isn't clear yet, he shouldn't spread it.|2|team|弄清楚 is "get it clear". Without confirming anything, you've stopped the rumor where it stands.
+> 没有的事！他只是……|No such thing! It's just that he…|0|almost|You're defending your friend, and your mouth is ahead of your promise. Rumors are very good at this.
+> 这话是谁说的？|Who said that?|1|team|It's natural to be angry. But finding out who said it won't help 王浩 tonight.
+@almost 小高: 只是什么？你说啊！|He's just what? Say it!
+> 只是膝盖疼，在等检查结果。你千万别告诉别人！|His knee hurts and he's waiting for the scan results. He absolutely mustn't tell anyone!|0|end-leak|千万别告诉别人 is exactly what 王浩 said to you. You can hear how well it works.
+> 只是需要几天时间。别的你得听他自己说。|He just needs a few days. The rest should come from him.|2|team|You land the sentence somewhere safe. 需要时间 is true and tells nobody anything about knees.
+@team 小高: 你说得对，是我太着急了。那我能为他做点儿什么？|You're right, I got carried away. Is there anything I can do for him?
+> 先等一等吧，他想说的时候会说的。|Wait a little. He'll tell people when he wants to.|1|end-wait|Patient and true. 会……的 sounds sure and calm. Still, a friend with too much energy likes to have a job.
+> 你别到处说就行了。|He just shouldn't go around talking.|0|end-doubt|He asked how to help, and you've told him that you don't trust him.
+> 晚上来我们家吃饭吧，带点儿他爱吃的，先别提打球。|Come over for dinner, bring something he likes, and don't mention basketball for now.|2|end-dinner|先别提 is a small hint and a kind one. Food first, and 王浩 can decide the rest himself.
+@end-dinner! 小高: 行！我买烤鸭，两只！别的我什么都不问。|OK! I'll get roast duck. Two of them! And I won't ask a thing.|Halfway through the second duck, 王浩 puts down his chopsticks and says, "So, about my knee." You go and wash a bowl that's already clean.
+@end-wait! 小高: 好吧，我等。你告诉他，球队给他留着位置呢。|OK, I'll wait. Tell him we're keeping his spot on the team.|You pass that on word for word. 王浩 says nothing, but that evening he writes to 小高 himself.
+@end-doubt! 小高: 好，我不问了。你们俩都有秘密，行了吧。|Fine, I won't ask. You two and your secrets.|王浩's secret is safe, but 小高 walks off hurt. Next time, tell him that you know something and can't say it.
+@end-leak! 小高: 受伤了？！严重吗？我得告诉教练！|He's hurt?! Is it bad? I have to tell the coach!|By dinner the whole team has written to 王浩. He turns his phone face down and looks at you. Say sorry before he asks.
+
+# s-s3-matchmaker
+title: 阿姨给你介绍一个！|The matchmaker downstairs
+place: apartment        cat: social
+level: 4
+npc: 热心阿姨
+background: The woman from the second floor has caught you between the mailboxes and the stairs. She has a bag of oranges, a phone full of photos, and all the time in the world.
+goal: Get out of a blind date and stay on good terms with a neighbor you'll meet every day.
+words: 介绍|to introduce, 侄女|niece (brother's daughter), 孝顺|good to one's parents, 户口|household registration, 耽误|to waste someone's time; to hold back
+hint: Thank her for caring, then make the reason about you, never about the girl.
+@start 热心阿姨: 小林啊，有女朋友了吗？没有的话，阿姨给你介绍一个！|Xiao Lin, have you got a girlfriend yet? If not, I'll introduce you to someone!
+> 谢谢阿姨关心！不过我现在还没想过这件事。|Thank her for caring, but say you haven't thought about it yet.|2|niece|Thanks first, then 还没. "Not yet" is much easier to accept than "no", and it's true.
+> 这是我的私事。|That's a private matter.|0|private|In English it's a fair boundary. In this hallway it turns a warm auntie into a stranger in one line.
+> 有了有了！|Yes, yes, you have one!|1|photo|The classic escape. It works for about four seconds, until the next question.
+@private 热心阿姨: 哟，阿姨是关心你，又不是要查你的户口！|My, I'm only looking out for you, I'm not checking your papers!
+> 我们好像也不太熟吧。|You two don't really know each other that well.|0|end-cold|Correct, and you'll be meeting this sentence on the stairs for a year.
+> 我知道您是好意，是我说得太直接了。|You know she means well. You were too blunt.|2|niece|好意 is "good intentions". You accept those first, and you can still turn down the date.
+@photo 热心阿姨: 真的？哪儿的人？有照片吗？给阿姨看看！|Really? Where's she from? Got a picture? Show me!
+> 好吧阿姨，我说实话，没有。我是不好意思拒绝您。|OK, the truth is you don't have one. You were just too embarrassed to say no to her.|2|niece|说实话 clears the table. And telling her why you lied is almost a compliment.
+> 她……她不喜欢拍照。|She… she doesn't like having her picture taken.|0|caught|The story's growing and you haven't even given her a name. Get out while it's still small.
+@caught 热心阿姨: 现在还有不喜欢拍照的姑娘？你这孩子，骗阿姨呢！|A girl who doesn't like pictures, these days? You're pulling my leg, child!
+> 真的有，她在国外。|There really is one, she's abroad.|0|niece|There's always one abroad. She's heard that from every young man in the building.
+> 被您看出来了！其实我是不好意思直接说不要。|She's seen through you! You were too shy to say no straight out.|2|niece|被您看出来了 gives her the win. She likes you more now than before you lied.
+@niece 热心阿姨: 你先听听嘛！我侄女，二十六，在银行上班，又漂亮又孝顺！|Just listen first! My niece is twenty-six, works at a bank, pretty, and so good to her parents!
+> 她自己知道您在帮她介绍吗？|Does she know you're setting her up?|2|know|A wonderful question. There's a second young person in this story, and nobody has asked her.
+> 她条件这么好，应该有很多人喜欢她吧？|With all that going for her, lots of people must like her?|1|praise|Polite about the niece, which is right. But praise is fuel. Keep the next sentence ready.
+> 二十六？比我大六岁呢！|Twenty-six? That's six years older than you!|0|age|You've made her age the problem. The niece would hate that, and her aunt has an answer for it.
+@praise 热心阿姨: 可不是嘛！就这个星期六，你们见个面，喝杯茶！|Exactly! This Saturday, you two meet and have a cup of tea!
+> 好吧，那就喝杯茶。|OK, just a cup of tea, then.|0|end-date|吧 can't save you here. For her it's a yes, for her sister-in-law it's news, and for the niece it's a surprise.
+> 阿姨，我可能明年就回美国了，不想耽误人家。|You may go back to the US next year, and you don't want to waste her time.|2|type|不想耽误人家 is the perfect phrase: you say no in order to protect her. Hard to argue with.
+@age 热心阿姨: 大六岁怎么了？女大三，抱金砖！大六岁，抱两块！|So what? "A wife three years older is a bar of gold", they say! Six years, two bars!
+> 哈哈，两块金砖，我也抱不动啊！|Haha, two gold bars? You couldn't lift them!|2|type|You answer the saying inside its own picture. 抱不动 says no and makes her laugh.
+> 这种说法太老了。|That's a very old-fashioned saying.|0|end-cold|It is. So are the building, the stairs and the mailboxes, and she likes them all.
+@know 热心阿姨: 她？她叫我别管，说工作忙。可是我能不急吗？|Her? She tells me to keep out of it, she's busy with work. But how can I not worry?
+> 那您就别管了。|Then she should keep out of it.|1|type|The niece would thank you. But you're agreeing with one side of a family argument, and it isn't yours.
+> 她忙，说明她过得不错。您有这么好的侄女，放心吧！|If she's busy, she must be doing well. With such a great niece, there's no need to worry!|2|type|You answer the worry, not the plan. 说明 turns "too busy" into good news.
+@type 热心阿姨: 那你告诉阿姨，你喜欢什么样的？阿姨心里好有个数。|Then tell me, what type do you like? Just so I have an idea.
+> 我喜欢……不着急的。|You like… girls who aren't in a hurry.|2|parents|不着急的 describes the girl, and also the aunt you wish you had. She gets it, and pokes you with an orange.
+> 要高的，漂亮的，会说英语的。|Tall, pretty, and she has to speak English.|0|parents|You were joking, but she's writing it down. You've just placed an order.
+> 我也说不清楚，看感觉吧。|You can't really say, it's a matter of feeling.|1|parents|说不清楚 is honest, and 看感觉 is what everybody your age says. Nothing to write down, either.
+@parents 热心阿姨: 你爸妈也不着急？我儿子像你这么大的时候，我天天睡不着！|And your parents aren't worried? When my son was your age, I couldn't sleep at night!
+> 那您儿子现在结婚了吗？|So is her son married now?|1|last|Clever, but dangerous. If the answer's no, you'll be here until the oranges go bad.
+> 他们着急的是我的成绩！|What they're worried about is your grades!|2|last|The 的 puts the stress on what comes after 是: not girls, grades. Parents everywhere are on her side in this.
+> 美国的父母从来不管这种事。|American parents never interfere in things like that.|0|last|从来不 is a big claim, and your own grandmother would laugh at it. It also tells her that she's interfering.
+@last 热心阿姨: 唉，你们年轻人都一样。那加个微信，交个朋友，总可以吧？|Oh, you young people are all the same. Then add her on WeChat, just as a friend. That's all right, surely?
+> 要不您给王浩介绍一个？他比我会聊天儿。|How about setting up Wang Hao instead? He's better at talking than you are.|1|end-wanghao|Effective, funny, and a terrible thing to do to a roommate. You owe him dinner.
+> 行，您把她的微信给我吧。|OK, she can give you her WeChat.|0|end-date|The niece still hasn't been asked. And adding someone after this talk isn't "just as a friend".
+> 这样吧，您先问问她。她愿意的话，我再加。|How about this: she asks her niece first, and if she's willing, you'll add her.|2|end-ask|先……再…… puts the niece in charge. You haven't refused, and you can guess what she'll say.
+@end-ask! 热心阿姨: 行，我问！……你这孩子，比我儿子还懂事。来，拿几个橘子！|OK, I'll ask! … You're more thoughtful than my own son. Here, have some oranges!|The answer comes the next day: the niece says no, thank you, and please thank the boy upstairs. You eat her oranges with a clear conscience.
+@end-wanghao! 热心阿姨: 王浩？就是那个高个子？他喜欢吃什么？|Wang Hao? The tall one? What does he like to eat?|On Saturday there's a knock at the door. 王浩 opens it. You hear 哎哟，小王啊 and go out through the kitchen, or you would if there were a door.
+@end-date! 热心阿姨: 太好了！星期六下午三点，你穿那件蓝衬衫！|Wonderful! Saturday at three, and wear that blue shirt!|You both turn up out of politeness. She's funny, she's seeing someone, and you spend an hour planning what to tell her aunt.
+@end-cold! 热心阿姨: 好好好，阿姨不说了。你上楼吧。|All right, all right, I'll say no more. Go on up.|She stays by the mailboxes until you're gone. You'll be passing her door every day, so tomorrow, carry her shopping and ask about the oranges.
+
+# s-s3-politics
+title: 你支持谁？|Politics, money and other appetizers
+place: restaurant        cat: social
+level: 4
+npc: 刘杰的朋友
+background: 刘杰 has brought you to dinner with his old college friends. The cold dishes have just arrived, and the man on your left has been waiting to sit next to an American.
+goal: Say no more than you want to about politics and money, and keep him as good company.
+words: 总统|president, 政治|politics, 收入|income, 外交官|diplomat, 实习|internship
+hint: You can decline a question without declining the person. A joke, a small true thing, and a question back usually do it.
+@start 刘杰的朋友: 难得碰到美国人，我一定得问问：你们那个总统，你支持不支持？|I hardly ever meet an American, so I have to ask: that president of yours, do you support him?
+> 我不谈政治。|You don't talk about politics.|1|flat|Your right, and very clear. It's a bit heavy for the cold dishes, so soften it with a reason.
+> 哎，这个问题，我们家过节的时候都不敢问！|Oh, even your own family's afraid to ask that one at the holidays!|2|family|You don't answer, and still you give him something true. Every family has one of those tables.
+> 你先说说，你怎么看你们国家的政治？|He should go first: what does he think of politics in his own country?|0|hot|You only want to be fair, but in company he can't answer that easily. Now two people are stuck.
+@hot 刘杰的朋友: 呃……这个嘛……来，先吃菜，吃菜。|Uh… well… come on, let's eat first.
+> 哈哈，你看，这种问题谁都不好回答！|Haha, see, nobody finds that kind of question easy!|2|family|谁都 includes the two of you. You make the point without pushing it, and he can laugh, too.
+> 你怎么不敢说了？|What, is he scared to say?|0|end-cold|You've won, in front of all his friends, and everyone at the table is suddenly very interested in the cucumber.
+@flat 刘杰的朋友: 别紧张嘛，就是随便聊聊！|Relax, we're just chatting!
+> 随便聊聊也不行。|Not even just chatting.|0|family|Consistent, and as stiff as a passport office. There's a way of keeping the line with a smile.
+> 我不是紧张，是怕我一说就停不下来，菜都凉了。|You're not nervous. You're afraid that once you start you won't stop, and the food will get cold.|2|family|一……就…… and a joke against yourself. Still a no, but now it's one that people enjoy.
+@family 刘杰的朋友: 哈哈，看来哪儿都一样！那你就说一句：中国好还是美国好？|Haha, it's the same everywhere, then! Just tell me one thing: which is better, China or America?
+> 各有各的好处。|Each has its good points.|1|which|A fine sentence for an essay. At dinner it sounds as if you're reading it out.
+> 当然是中国好！|China, of course!|0|which|He likes it for a second, and then he wonders. Flattery is an answer, too, but no one believes it.
+> 吃饭的时候中国好，想妈妈的时候美国好。|At dinnertime, China. When you miss your mom, America.|2|money|You refuse to rank them and tell him something about yourself instead. ……的时候 does it twice, like a song.
+@which 刘杰的朋友: 你这是外交官的回答！说句心里话！|That's a diplomat's answer! Tell me what you really think!
+> 心里话？我最喜欢的面馆在上海，我妈在芝加哥。所以很难说。|Really? Your favorite noodle shop's in Shanghai and your mom's in Chicago. So it's hard to say.|2|money|Two places, two loves. Small and personal, and it tells him more than any opinion would.
+> 我说的就是心里话。|That is what you really think.|0|money|就是 insists, and you may mean it. But he's asking for something only you could say.
+@money 刘杰的朋友: 说得好！哎，那你爸是做什么工作的？一个月挣多少钱？|Well said! So what does your dad do? How much does he make a month?
+> 这个我不太方便说。|You'd rather not say.|1|turn|不太方便 is the standard polite no: soft, clear, and nobody asks further. Add a smile and the job.
+> 他是医生。挣多少嘛，他从来不告诉我，怕我跟他要！|He's a doctor. As for how much, he never tells you. He's afraid you'll ask him for some!|2|turn|You answer the easy half and joke about the other half. 嘛 marks the exact spot where you turn off the road.
+> 大概两万美元吧。|About twenty thousand dollars.|0|gasp|You may find it easier just to say it. But there are eight people at this table, and they can all multiply by seven.
+@gasp 刘杰的朋友: 多少？！一个月？！那今天这顿你请！|How much?! A month?! Then dinner's on you tonight!
+> 哈哈，那是他的钱！我还在食堂吃八块钱的面呢！|Haha, that's his money! You're still eating eight-kuai noodles in the cafeteria!|2|turn|You put some distance between you and the number. The eight-kuai noodles bring you back to the same table.
+> 其实没那么多，税很高，房子也很贵……|It isn't really that much. Taxes are high, houses are expensive…|0|turn|All true, and each sentence brings the subject back to money. You can't explain your way out of this one.
+@turn 刘杰的朋友: 哈哈哈！那你呢？你实习，一个月给你多少？|Hahaha! And you? How much do they pay you for the internship?
+> 不多，够用就行。|Not much, but it's enough.|1|stay|Modest, natural and finished. Many people answer just like this, and it's a good one to keep handy.
+> 够吃面，不够买房！|Enough for noodles, not enough for an apartment!|2|stay|够……不够…… answers in noodles. Everyone in Shanghai knows precisely what you mean.
+> 你为什么总是问钱？|Why does he keep asking about money?|0|sorry|You've had enough, which is fair. But 总是 is a complaint about him, not about the question.
+@stay 刘杰的朋友: 哈哈，我也差不多！那你毕业以后留在中国，还是回美国？|Haha, same here! So after you graduate, are you staying in China or going back?
+> 先把这条鱼吃完再说！|First let's finish this fish!|2|topic|先……再说 puts off the future with a pair of chopsticks. It's the lightest way there is to say "I don't know yet".
+> 还没想好，我还有很多课要上呢。|You haven't decided. You've still got a lot of classes ahead of you.|1|topic|True, polite, complete. 还没想好 is a sentence you'll need at every dinner until you're thirty.
+> 这跟你有什么关系？|What's that got to do with him?|0|sorry|After the presidents and the salaries, it was the most harmless question of the evening.
+@sorry 刘杰的朋友: 啊，不好意思，我跟朋友聊惯了，没想那么多。|Oh, sorry. I'm so used to talking like this with my friends, I didn't think.
+> 下次注意就好。|As long as he's more careful next time.|0|end-cold|This is what a boss says after a mistake. He apologized, and you gave him a warning.
+> 没事，是我说得太急了。来，我敬你一杯茶！|No problem, you were too sharp. Come on, a toast to him, with tea!|2|topic|Each of you takes back a little, and then you lift a cup. 敬 fixes a lot at a Chinese table.
+@topic 刘杰的朋友: 你这个人有意思！问你什么你都笑，可是什么都没说！|You're a funny guy! Whatever I ask, you laugh, and you haven't told me a thing!
+> 因为你问得太多了。|Because he asks too much.|0|end-cold|He was laughing about it with you. This takes the laugh away and leaves the criticism.
+> 有些事，咱们熟了再聊。|Some things you two can talk about when you know each other better.|1|end-later|熟了再聊 is honest and leaves the door open. It's slightly serious for this moment, but he'll respect it.
+> 被你发现了！那换我问你：今天哪个菜最好吃？|He's caught you! Now it's your turn to ask: which dish is best tonight?|2|end-food|被你发现了 admits it cheerfully, and 换我 takes over the questions. Food is a topic nobody has ever refused.
+@end-food! 刘杰的朋友: 这你就问对人了！来，先尝这个，再尝那个，那个别吃！|Now you've asked the right person! Here, try this first, then that, and don't touch that one!|He talks about fish for forty minutes and fills your bowl six times. On the way home 刘杰 says, "He likes you. He usually asks people's blood type, too."
+@end-later! 刘杰的朋友: 行，那咱们得快点儿熟起来！下个星期六，我家，吃火锅！|OK, then we'd better get to know each other fast! Next Saturday, my place, hotpot!|So this is how it works: you put off one question and win a dinner. You'll need a few new jokes by Saturday.
+@end-cold! 刘杰的朋友: 哦……对，对。来，大家吃菜。|Oh… right, right. Come on, everyone, eat.|He's polite to you for the rest of the evening, and turns to the person on his other side. 刘杰 tops up your tea and says nothing.
+
+# s-s3-lend
+title: 你手头方便吗？|A loan you can't make
+place: cafe        cat: social
+level: 4
+npc: 小高
+background: 小高 asked you out for coffee, which he never does, and paid, which he never does either. He's stirred his cup for five minutes and still hasn't drunk any of it.
+goal: Say no to the loan clearly and kindly, and find out what he's gotten into.
+words: 手头|money on hand (lit. "at hand"), 投|to invest, 赚|to make (money), 截图|screenshot, 取|to withdraw
+hint: You can say no to the money and yes to the person in the same sentence.
+@start 小高: 林安，有件事我不知道怎么开口……你最近手头方便吗？|Alex, there's something I don't know how to say… Are you okay for money these days?
+> 手头？我的手没事啊，很方便。|At hand? Your hands are fine, they work well.|1|hands|手头方便 means "have some money to spare". Your answer's about fingers, but it breaks the ice.
+> 方便！你说吧。|Sure! Go ahead.|0|amount|You've just said "yes, I have money" before hearing how much, or what for. Friendship made you quick.
+> 你先说是什么事，我听听。|He should tell you what it's about first.|2|amount|先 keeps you free: you'll listen, and you haven't promised. It's the wisest answer to any 方便吗.
+@hands 小高: 啊？不是……我是想问，你能不能借我点儿钱。|What? No… I wanted to ask if you could lend me some money.
+> 哦，是这个意思！出什么事了？|Oh, that's what it means! Ask what's happened.|2|amount|You've learned a phrase and asked the right question. 出什么事了 puts him before the money.
+> 不能。|No.|0|amount|能不能 looks as if it wants one word, but he took five minutes to ask this. Give him a little more than one.
+@amount 小高: 我想借五千块。有个项目，现在投五千，三个月就变成一万！|I want to borrow five thousand. There's this project: put in five thousand now, and in three months it's ten!
+> 五千我真没有，不好意思。|You really don't have five thousand, sorry.|1|less|Polite, but it makes the amount the problem. He'll simply try a smaller one.
+> 这是骗人的！你怎么这么笨？|It's a scam! How can he be so stupid?|0|angry|You're probably right about the project, and now he can't hear it. People defend themselves before they think.
+> 三个月翻一倍？你不觉得有点儿奇怪吗？|Double in three months? Doesn't he find that a bit strange?|2|proof|A question lets him do the thinking. 你不觉得……吗 says what you think and leaves him his pride.
+@angry 小高: 你凭什么说我笨？我都算过了！|What gives you the right to call me stupid? I've done the math!
+> 我收回那句话。我不是笑你，是担心你。|You take that back. You're not laughing at him, you're worried about him.|2|proof|收回 means "take back". 不是……是…… shows him where it came from.
+> 算过了你还信？|He did the math and he still believes it?|0|end-fight|It's a good line, and it's a line for winning. He'll go straight from here to someone who agrees with him.
+@less 小高: 那两千呢？一千也行！我下个月就还你！|How about two thousand? Even one would do! I'll pay you back next month!
+> 那……一千吧。|Well… a thousand, then.|0|end-lent|You've bought your way out of an awkward minute, and helped him deeper into trouble.
+> 不是多少的问题。我跟朋友之间不借钱，但是这件事我想帮你看看。|It's not about how much. You don't lend money to friends, but you'd like to help him take a look at this.|2|proof|A rule isn't personal: it's for all your friends. And 但是 brings the offer that matters.
+@proof 小高: 可这是真的！我朋友已经赚了三万，他都给我看了！|But it's real! My friend's already made thirty thousand. He showed me!
+> 他给你看的是钱，还是截图？|Did he show him money, or a screenshot?|2|friend|One small, concrete question does more than ten warnings. Watch his face while he thinks about it.
+> 那让你朋友借给你嘛。|Then his friend can lend it to him.|1|friend|Perfect logic, and he has no answer. It's a little sharp, but the 嘛 takes the edge off.
+> 那都是假的，你别信！|It's all fake, he shouldn't believe it!|0|friend|Very likely. But you haven't seen it and he has, so he'll trust his own eyes over your voice.
+@friend 小高: 呃……就是一张截图。不过他是我高中同学，不会骗我的。|Uh… just a screenshot. But he's my high school classmate, he wouldn't cheat me.
+> 同学才最会骗人呢。|Classmates are the best at cheating people.|0|site|He's sitting across from a classmate right now. Think about what you've just said about yourself.
+> 他可能不是在骗你，是他自己也被骗了。|Maybe he isn't cheating him. Maybe he's been cheated himself.|2|site|Now he doesn't have to choose between you and his old friend. 也被骗了 leaves everybody some dignity.
+@site 小高: 可是他们的网站做得特别好，还有客服，天天跟我聊天儿，叫我“高哥”。|But their website's really well made, and there's a customer service lady who chats with me every day. She calls me "Brother Gao".
+> 天天聊天儿？我的银行可从来没这么热情过。|Every day? Your bank has never been that friendly.|2|paid|The 可 adds "I can tell you that much". You make it funny, and he hears how strange it is.
+> 你就是喜欢别人叫你“哥”。|He just likes being called "Brother".|0|paid|You may have hit the truth, and that's exactly why it stings. He looks into his cup.
+> 网站谁都会做。|Anyone can make a website.|1|paid|True and calm. It answers the website, but not the part he really likes: someone talks to him every day.
+@paid 小高: ……其实，我上个星期已经投了两千。|…Actually, I already put in two thousand last week.
+> 算了，两千块，就当交学费了。|Oh well, two thousand kuai. Call it tuition.|1|end-lesson|交学费 is what people say when a mistake costs money and teaches something. Comforting, but it gives up too early.
+> 谢谢你告诉我。现在就试试能不能取出来，我陪你。|Thank him for telling you. Try right now to get it out, and you'll stay with him.|2|end-help|You reward the honesty first. 取出来 is the test: real money comes out. And 我陪你 means that he's not alone with it.
+> 什么？！你疯了吗？|What?! Is he crazy?|0|shame|It's out before you can stop it. But that was the hardest sentence he's said all day.
+@shame 小高: 我就知道不该告诉你。|I knew I shouldn't have told you.
+> 对不起，我是吓了一跳。走，我们先去报警，看看怎么办。|Sorry, you were just shocked. Come on, you'll go to the police first and see what can be done.|2|end-help|吓了一跳 explains the shouting. 走 and 我们 get him out of the chair. This is the moment for action.
+> 你早就该告诉我了！|He should have told you ages ago!|0|end-fight|You mean "I'd have helped". What arrives is one more thing he's done wrong.
+@end-help! 小高: “暂时不能取款，请再存三千”……林安，还好我先来找你了。|"Withdrawals unavailable. Please deposit 3,000 more"… Alex, I'm so glad I came to you first.|You go to the police station together. The officer has seen the same screenshot four times this month. The two thousand may be gone, but the five thousand isn't, and neither is he.
+@end-lesson! 小高: 学费……这个学校也太贵了。|Tuition… That's one expensive school.|He laughs a little and drinks his cold coffee. But it isn't too late to report it. That evening, send him two numbers: 110 for the police and 96110, the anti-fraud hotline.
+@end-lent! 小高: 谢谢！你放心，三个月以后我还你两千！|Thanks! Don't worry, in three months I'll give you back two thousand!|In three weeks the app stops opening. He can't look at you in the hallway, and it isn't about the money.
+@end-fight! 小高: 行，算我没说。|Fine. Forget I said anything.|He leaves. The project's still on his phone, and now nobody knows about it but him. Write to him tonight, and start with 对不起.
+
+# s-s3-makeup
+title: 没有“可是”|Making up
+place: lane        cat: social
+level: 4
+npc: 陈雨欣
+background: Last Friday 陈雨欣 came an hour late to a group dinner. In front of everyone you said, "You never take other people's time seriously." She said something back and left. That was five days ago. Now you're outside her family's tea shop with a bubble tea in each hand.
+goal: Apologize for your part, let both of you say what hurt, and end up friends.
+words: 当着……的面|in front of (someone), 过分|going too far, 水管|water pipe, 人情味|human warmth
+hint: A good apology says what you did, and then it stops.
+@start 陈雨欣: ……你怎么来了？|…What are you doing here?
+> 我路过，顺便来看看。|You were passing by and thought you'd drop in.|0|pass|顺便 is "while I'm at it". After five days of silence, she'd like to be more than on your way.
+> 我是来道歉的。那天当着大家的面那么说你，是我不对。|You've come to apologize. It was wrong to say that about her in front of everyone.|2|hurt|You name exactly what you did. 当着大家的面 shows that you know which part of it hurt.
+> 你还在生气啊？|Is she still mad?|1|still|You're only testing the water. But 还 hints that she should have finished by now.
+@pass 陈雨欣: 路过？你家在同济大学旁边，这儿是虹口。|Passing by? You live next to Tongji. This is Hongkou.
+> 好吧，我是专门来的。我想跟你道歉。|OK, you came specially. You want to apologize.|2|hurt|专门 is the opposite of 顺便: "for this and nothing else". It's the word she was waiting for.
+> 那……我走了？|Then… should you go?|0|end-door|She caught your excuse, and you're offering to leave. Somebody has to be brave, and you brought the tea.
+@still 陈雨欣: “还在”？你的意思是，我不应该生气？|"Still"? You mean I shouldn't be?
+> 都已经五天了嘛。|Well, it's been five days.|0|end-door|Anger has no expiration date. She spent those five days waiting for you to write.
+> 不是。你应该生气，我那句话太过分了。|No. She should be mad. What you said went too far.|2|hurt|You take her side against yourself. 太过分了 is what her friends have been telling her all week.
+@hurt 陈雨欣: 你知道我最难受的是什么吗？不是你说我迟到，是大家都在笑。|You know what hurt the most? Not that you said I was late. It was everybody laughing.
+> 我那时候只想着自己，没看到你有多难受。|You were only thinking about yourself, and didn't see how much it hurt.|2|shop|No excuse, no "but". You say what you missed, and that means you see it now.
+> 对不起，可是你真的迟到了一个小时。|You're sorry, but she really was an hour late.|0|but|Everything before 可是 has just disappeared. The hour can wait for another sentence, or another day.
+> 他们不是在笑你。|They weren't laughing at her.|1|shop|You want it to be true, and maybe it is. But she was there, and she knows what it felt like.
+@but 陈雨欣: 你看，你每次道歉，后面都有一个“可是”。|See? Every time you apologize, there's a "but" at the end.
+> 可是……|But…|0|end-door|It just came out. She looks at you, you look at the bubble tea, and the door starts to move.
+> 你说得对。重来一次：对不起。没有“可是”。|She's right. Try again: you're sorry. No "but".|2|shop|重来一次 is allowed in friendships. The shortest apology you've ever made is also the best.
+@shop 陈雨欣: 那天我爸的店里出了点儿事，我走不开。你连问都没问。|Something happened at my dad's shop that day and I couldn't get away. You didn't even ask.
+> 店里怎么了？叔叔没事吧？|What happened at the shop? Is her dad all right?|2|pipe|This is the question she needed five days ago. 连问都没问, she said, so you ask.
+> 那你为什么不给我发个信息？|Then why didn't she text you?|1|text|A fair question on any other day. Just now it sounds as if the trial's starting again.
+@text 陈雨欣: 手机没电了。……好吧，这一点是我不好，我可以借别人的。|My phone was dead. … OK, that part's on me. I could have borrowed one.
+> 你看，你也有错吧。|See, it was her fault too.|0|pipe|She gave you that point freely, and you're waving it like a flag. Let it lie on the table.
+> 没事，都过去了。叔叔的店后来怎么样了？|It's fine, it's over. Ask how things turned out at the shop.|2|pipe|都过去了 closes the matter, and the question about 陈叔叔 opens a better one.
+@pipe 陈雨欣: 水管坏了，茶叶湿了一半。……其实我也说了难听的话，说你“一点儿人情味都没有”。|A pipe burst and half the tea got wet. … And I said something nasty too, that you "have no human warmth at all".
+> 没关系，我早就忘了。|That's OK, you forgot about it long ago.|1|sorry|Generous, and not quite true. You were able to repeat that sentence word for word last night.
+> 你说得对，我就是没有人情味。|She's right, you have none.|0|sorry|It sounds modest, but now she has to comfort you, and it was her turn to apologize.
+> 说真的，那句话我想了好几天。|To be honest, you thought about that one for days.|2|sorry|You don't attack, you just let her know that it landed. Friends need to hear that as well.
+@sorry 陈雨欣: 对不起，我不是真的那么想的。……你手里拿的是什么？|I'm sorry. I didn't really mean it. … What's that you're holding?
+> 没什么，买多了一杯。|Nothing, you just bought one too many.|0|again|You carried it all the way here on the metro! Being cool is what got you into this.
+> 你的奶茶，三分糖，少冰。冰都快没了。|Her bubble tea: 30 percent sugar, light ice. The ice is nearly gone.|2|again|You remembered her order. That's 人情味, in a paper cup.
+@again 陈雨欣: 你还记得啊。……那以后我们再吵架，怎么办？|You remembered. … So what do we do the next time we fight?
+> 我们以后不会再吵了。|You two won't ever fight again.|1|end-tea|A sweet promise that no two people have ever kept. She gives it about three weeks.
+> 那你下次别迟到就行了。|She just shouldn't be late next time.|0|end-almost|You were on the last step. It could even be a joke, but today isn't the day to test it.
+> 有话就单独说，别当着别人的面。还有，别等五天。|If there's something to say, say it in private, not in front of people. And don't wait five days.|2|end-rule|单独 means "just the two of us". Two small rules, both learned the hard way, and both good for years.
+@end-rule! 陈雨欣: 好，最多一天。来，进来吧，我爸正在晒茶叶，缺人！|Deal. One day at the most. Come on in, my dad's drying tea leaves and we're short of hands!|You spend the afternoon turning over tea leaves with a small brush. 陈叔叔 asks no questions, and pours you a cup that tastes a little of water pipe.
+@end-tea! 陈雨欣: 不会再吵？你想得美！……这奶茶还挺好喝的。|Never fight again? Dream on! … This is pretty good, actually.|You sit on the step and drink your tea. Three weeks later you argue about a movie, and it takes you both ten minutes to get over it.
+@end-almost! 陈雨欣: 林安！……算了，今天看在奶茶的面子上。|Alex! … Never mind. I'll let that go today, for the sake of the bubble tea.|She's smiling, but only just. You're friends again, with one sentence still sitting between you.
+@end-door! 陈雨欣: 你先回去吧，我还得帮我爸的忙。|You'd better go home. I have to help my dad.|The bell on the door rings as it shuts. You leave her tea on the step. When you look back from the corner, it's gone, so try again tomorrow.

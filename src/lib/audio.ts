@@ -9,18 +9,22 @@ export const clipUrl = (text: string, who = '') => { const a = clipId(text, who)
 const el = typeof Audio === 'undefined' ? null : new Audio()
 let token = 0
 export const stop = () => { token++; el?.pause(); try { speechSynthesis.cancel() } catch { } }
-export type Src = 'clip' | 'device' | 'none'
+/** none = this device has nothing to play; blocked = the browser wants a tap first; stopped = something else took over */
+export type Src = 'clip' | 'device' | 'none' | 'blocked' | 'stopped'
+/** last moment audio was playing, so listening counts as study time */
+export const activity = { at: 0 }
+/** Media requests are partial, which caches refuse. Store the whole file once so a clip heard online works offline too. */
+async function keep(url: string) { try { if (!('caches' in globalThis)) return; const c = await caches.open('zx-audio'), u = new URL(url, location.href).href; if (await c.match(u)) return; const r = await fetch(u); if (r.status === 200 && !(await c.match(u))) await c.put(u, r) } catch { } }
 const zhVoice = () => { try { const v = speechSynthesis.getVoices().filter(v => /zh[-_](CN|Hans)/i.test(v.lang)); return v.find(x => /ting|premium|enhanced/i.test(x.name)) ?? v[0] } catch { return undefined } }
 /** Plays the bundled clip, or the device's own Mandarin voice if there is no clip. Resolves when finished. */
 export function play(text: string, o: { who?: string; rate?: number } = {}): Promise<Src> {
   stop(); const me = token, rate = o.rate ?? settings().rate, url = clipUrl(text, o.who)
-  return new Promise(res => {
-    const device = () => { const v = zhVoice(); if (!v) return res('none'); const u = new SpeechSynthesisUtterance(text); u.voice = v; u.lang = v.lang; u.rate = rate; u.onend = () => res('device'); u.onerror = () => res('none'); speechSynthesis.speak(u) }
+  return new Promise(resolve => {
+    let over = false; const iv = setInterval(() => { activity.at = Date.now(); if (token !== me) res('stopped') }, 100), res = (r: Src) => { if (over) return; over = true; clearInterval(iv); resolve(token === me ? r : 'stopped') }
+    let fell = false; const device = () => { if (fell || over) return; fell = true; if (token !== me) return res('stopped'); const v = zhVoice(); if (!v) return res('none'); const u = new SpeechSynthesisUtterance(text); u.voice = v; u.lang = v.lang; u.rate = rate; u.onend = () => res('device'); u.onerror = e => res(e.error === 'not-allowed' ? 'blocked' : 'none'); speechSynthesis.speak(u) }
     if (!url || !el) return device()
-    el.src = url; el.playbackRate = rate; (el as any).preservesPitch = true
-    const done = () => { clearInterval(iv); res('clip') }, iv = setInterval(() => { if (token !== me) done() }, 100)
-    el.onended = done; el.onerror = () => { clearInterval(iv); if (token === me) device() }
-    el.play().then(() => { el.playbackRate = rate }).catch(() => { clearInterval(iv); if (token === me) device(); else res('none') })
+    el.onended = () => { res('clip'); keep(url) }; el.onerror = device; el.src = url; el.playbackRate = rate; (el as any).preservesPitch = true
+    el.play().then(() => { el.playbackRate = rate }).catch(e => e?.name === 'NotAllowedError' ? res('blocked') : device())
   })
 }
 export async function download(ids: string[], onProgress: (n: number) => void, signal: AbortSignal) {

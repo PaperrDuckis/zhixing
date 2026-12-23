@@ -1,0 +1,43 @@
+## goals
+Compare reviews written on different dates
+Work out what happened between them
+## scene
+You're choosing a guesthouse in the mountains. The reviews are short, so you read them all, in order.
+## words
+公鸡|gōngjī|n|rooster|公鸡一叫，天就亮了。|The rooster crows and it's daylight.|一只公鸡
+闹钟|nàozhōng|n|alarm clock|我的闹钟没响，所以迟到了。|My alarm didn't go off, so I was late.|定闹钟
+推荐|tuījiàn|v|to recommend|你能推荐一家旅馆吗？|Can you recommend a hotel?|强烈推荐
+评价|píngjià|n|review; comment|订房间以前，我先看评价。|I read the reviews before I book a room.|客人评价
+## reading
+title: 山里小院：客人评价|A little house in the mountains: guest reviews|reviews
+小鹿，5月2日，三颗星：房间很干净，窗户外面就是山，老板也热情。就是有一只公鸡，每天早上四点半准时叫，比我的闹钟还响。住了两个晚上，都没睡好。|Xiaolu, May 2, three stars: The room was very clean, there were mountains right outside the window, and the owner was friendly. The one problem is a rooster that crows at exactly 4:30 every morning, louder than my alarm clock. I stayed two nights and didn't sleep well either time.
+老板回复：非常抱歉！城里来的客人都这么说。我们一定想办法。|Owner's reply: So sorry! All our guests from the city say the same. We'll definitely do something about it.
+大程，5月5日，四颗星：风景太美了。公鸡确实厉害，我录了音，以后用来叫孩子起床。这里离车站有点儿远，走路要四十分钟，最好请老板开车来接。|Da Cheng, May 5, four stars: The scenery's gorgeous. That rooster really is something. I recorded it to get my kids out of bed. It's a bit far from the station, forty minutes on foot, so you're better off asking the owner to pick you up.
+老板回复：谢谢理解！接客人不收费，请提前一天打电话。|Owner's reply: Thanks for understanding! Pick-up is free. Please call a day ahead.
+周游，5月9日，五颗星：来以前看了评价，很担心那只公鸡。结果夜里特别安静，我一直睡到九点！晚饭的鸡汤太香了，我喝了三碗，强烈推荐。|Zhou You, May 9, five stars: I read the reviews before I came and was worried about that rooster. It turned out to be wonderfully quiet at night, and I slept until nine! The chicken soup at dinner was so good that I had three bowls. Highly recommended.
+老板回复：谢谢！这两件事是有关系的。|Owner's reply: Thank you! Those two things are connected.
+小鹿，5月10日，补充评价：……老板，我不是这个意思。|Xiaolu, May 10, follow-up: ...That's not what I meant.
+老板回复：没关系，它年纪也大了。|Owner's reply: Don't worry, he was getting old anyway.
+乐乐妈妈，5月20日，两颗星：看了评价，专门带孩子来听公鸡叫。孩子四点就起来了，在院子里等到六点，什么都没听见。鸡呢？|Lele's mom, May 20, two stars: After reading the reviews I brought my son here specially to hear the rooster. He got up at four and waited in the yard until six, and heard nothing at all. Where's the rooster?
+老板回复：真对不起！下个月来两只新的。|Owner's reply: I'm really sorry! We're getting two new ones next month.
+## readcheck
+? 5月9日的客人为什么睡得那么好？|Why did the guest on May 9 sleep so well?
+- 他住的房间离院子远|His room was far from the yard
++ 公鸡已经被做成了汤|The rooster had been made into soup
+- 公鸡那天忘了叫|The rooster forgot to crow that day
+= The quiet night and the 鸡汤: 这两件事是有关系的.
+? 小鹿说“我不是这个意思”，她心里怎么想？|Xiaolu says "That's not what I meant." How does she feel?
++ 觉得公鸡有点儿可怜|Rather sorry for the rooster
+- 觉得老板做得很对|Pleased with what the owner did
+- 觉得汤不应该收费|Annoyed that the soup wasn't free
+= She only complained about the noise. The …… shows she's shocked at the result.
+? 不想走四十分钟的路，应该怎么办？|What should you do if you don't want to walk forty minutes?
+- 到了车站再叫出租车|Call a taxi when you get to the station
+- 付钱请大程来接|Pay Da Cheng to pick you up
++ 提前一天给老板打电话|Call the owner a day ahead
+= 接客人不收费，请提前一天打电话.
+? 你睡觉怕吵，什么时候去最好？|You're a light sleeper. When's the best time to go?
+- 五月初|The beginning of May
++ 五月底|The end of May
+- 六月以后|After June begins
+= The rooster was there until about May 5, and two new ones arrive 下个月, in June.

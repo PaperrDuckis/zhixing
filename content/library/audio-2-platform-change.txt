@@ -1,0 +1,36 @@
+## goals
+Catch a new time and platform, and avoid the wrong train
+## scene
+You're at the train station with a ticket for Train 327 to Hangzhou. You're standing on Platform 3 when the loudspeaker comes on.
+## words
+站台|zhàntái|n|platform|火车在五站台，我们往右走。|The train's at Platform 5. We go right.|几站台, 三站台
+旅客|lǚkè|n|passenger; traveler|请旅客们准备上车。|Passengers, please get ready to board.|各位旅客
+次|cì|mw|number (of a train)|我坐六一五次火车去南京。|I'm taking Train 615 to Nanjing.|三二七次火车
+晚点|wǎndiǎn|v|to be behind schedule (trains, planes)|下雪了，飞机可能会晚点。|It's snowing, so the plane may be delayed.|晚点十分钟, 飞机晚点
+## reading
+title: 不是这辆车|Not this train|station announcement
+广播：各位旅客，请注意！去杭州的三二七次火车晚点二十五分钟。|Attention, passengers! Train 327 to Hangzhou is running twenty-five minutes late.
+广播：现在的开车时间是十点四十，不是十点一刻。|It will now leave at 10:40, not 10:15.
+广播：这次车不在三站台了，在七站台。请从前面下楼，往左走。|It will not be at Platform 3 but at Platform 7. Please go down the stairs ahead of you and turn left.
+广播：现在进站的是五一八次，去南京，在三站台。去杭州的旅客，请别上车！|The train now arriving at Platform 3 is Train 518 to Nanjing. Passengers for Hangzhou, please do not board!
+阿姨：请问，这是去杭州的车吗？|Excuse me, is this the train to Hangzhou?
+先生：不是，这是去南京的。去杭州的在七站台，还有半个小时呢。|No, this one's for Nanjing. The Hangzhou train is at Platform 7. You've still got half an hour.
+阿姨：谢谢，谢谢！我去年就坐错了，在南京玩儿了两天。|Thank you, thank you! I got on the wrong one last year and spent two days in Nanjing.
+先生：好玩儿吗？|Was it fun?
+阿姨：好玩儿！但是我女儿在杭州等我呢。|It was! But my daughter was waiting for me in Hangzhou.
+## readcheck
+? 你的火车现在几点开？|What time does your train leave now?
+- 十点一刻|10:15
+- 十点二十五|10:25
++ 十点四十|10:40
+= 现在的开车时间是十点四十，不是十点一刻. Twenty-five is how many minutes late it is.
+? 你要去哪个站台？|Which platform do you need?
+- 三站台|Platform 3
++ 七站台|Platform 7
+- 五站台|Platform 5
+= 这次车不在三站台了，在七站台.
+? 现在来的火车去哪儿？|Where is the train that's arriving now going?
++ 南京|Nanjing
+- 杭州|Hangzhou
+- 上海|Shanghai
+= 现在进站的是五一八次，去南京. This is the trap: it stops right where you're standing.

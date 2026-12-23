@@ -1,5 +1,5 @@
 import type { PlanUnit, Skill, Unit, Word, Ex } from './types'
-import { db, getKv, setKv, type CardRow } from './db'
+import { byDay, db, getKv, setKv, type CardRow } from './db'
 import { C, getUnit } from './content'
 import { DAY, HAN, dayAgo, rng, sample, shuffle, today } from './util'
 import { SKILLS, isKnown, strength } from './srs'
@@ -45,9 +45,9 @@ export async function finishBlock(kind: Block['kind']) { const k = await getKv<a
 export type SkillMap = Map<string, Partial<Record<Skill, CardRow>>>
 export async function skillMap(): Promise<SkillMap> { const m: SkillMap = new Map(); for (const c of await db.cards.toArray()) { const x = m.get(c.word) ?? {}; x[c.skill] = c; m.set(c.word, x) } return m }
 /** share of a level's words with lasting evidence of recall, per skill. Seeded cards count only after a real review. */
-export function coverage(m: SkillMap) { return [1, 2, 3, 4].map(l => { const ws = C.words.filter(w => w.l === l); return { l, n: ws.length, by: Object.fromEntries(SKILLS.map(k => [k, ws.filter(w => { const c = m.get(w.id)?.[k]; return c && !(c.seeded && c.reps <= 1) && isKnown(c) }).length])) as Record<Skill, number> } }) }
-export async function weakest(): Promise<Skill | null> { const a = (await db.attempts.where('at').above(Date.now() - 21 * DAY).toArray()), s = SKILLS.map(k => { const x = a.filter(r => r.skill === k); return { k, n: x.length, acc: x.filter(r => r.ok).length / (x.length || 1) } }).filter(x => x.n >= 12).sort((a, b) => a.acc - b.acc); return s[0]?.k ?? null }
-export async function streak(): Promise<number> { const t = new Map((await db.time.toArray()).map(r => [r.id, r.seconds])); let n = 0; for (let i = 0; ; i++) { if ((t.get(dayAgo(i)) ?? 0) >= 120) n++; else if (i > 0) return n } }
+export function coverage(m: SkillMap) { return [1, 2, 3, 4].map(l => { const ws = C.words.filter(w => w.l === l); return { l, n: ws.length, by: Object.fromEntries(SKILLS.map(k => [k, ws.filter(w => { const c = m.get(w.id)?.[k]; return isKnown(c) }).length])) as Record<Skill, number> } }) }
+export async function weakest(): Promise<Skill | null> { const a = (await db.attempts.where('at').above(Date.now() - 21 * DAY).toArray()).filter(a => a.type !== 'open'), s = SKILLS.map(k => { const x = a.filter(r => r.skill === k); return { k, n: x.length, acc: x.filter(r => r.ok).length / (x.length || 1) } }).filter(x => x.n >= 12).sort((a, b) => a.acc - b.acc); return s[0]?.k ?? null }
+export async function streak(): Promise<number> { const t = byDay(await db.time.toArray()); let n = 0; for (let i = 0; ; i++) { if ((t.get(dayAgo(i)) ?? 0) >= 120) n++; else if (i > 0) return n } }
 /* ---------------- session builders ---------------- */
 export async function reviewQueue(limit: number, filter?: (c: CardRow) => boolean, r = Math.random): Promise<Ex[]> {
   const cs = (await db.cards.where('due').below(Date.now()).toArray()).filter(c => C.byId.has(c.word) && (!filter || filter(c))).sort((a, b) => strength(a) - strength(b)).slice(0, limit * 2)

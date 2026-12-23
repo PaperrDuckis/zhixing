@@ -1,6 +1,6 @@
 ## a
 scene: Lunchtime, right after the meeting about colors. Alex calls Chen Yuxin.
-林安: 雨欣，我今天开会的时候反对经理了。|Yuxin, I disagreed with my manager in a meeting today.
+林安: 雨欣，我今天开会的时候，当面反对经理了。|Yuxin, I disagreed with my manager to her face in a meeting today.
 陈雨欣: 挺勇敢啊！你怎么说的？|That's brave! What did you say?
 林安: 我说：“这两个颜色太无聊了！”|I said, "Those two colors are so boring!"
 陈雨欣: ……你现在还有工作吗？|… Do you still have a job?
@@ -10,9 +10,9 @@ scene: Lunchtime, right after the meeting about colors. Alex calls Chen Yuxin.
 陈雨欣: 那是去年！现在我会说：“你进步很大，不过第三声还可以再改一改。”|That was last year! Now I'd say, "You've made great progress, but your third tone could still use a little work."
 林安: 这两句话的意思完全相同啊！|Those two sentences mean exactly the same thing!
 陈雨欣: 意思相同，可是第二句你听了没生气，对不对？|Same meaning, but the second one didn't make you mad, did it?
-林安: 对……那我下午去她办公室，先说支持，再说建议。|No… OK, then this afternoon I'll go to her office. First what I support, then what I suggest.
+林安: 对……那我下午去她办公室，先说我支持的地方，再说我的建议。|No… OK, then this afternoon I'll go to her office. First what I support, then what I suggest.
 陈雨欣: 聪明！不过你跟她说话，第三声真的要注意。|Smart! But when you talk to her, really do watch that third tone.
-? 开会的时候，大家听了林安的话怎么样？|How did people react to Alex in the meeting?
+? 开会的时候，林安说完以后，大家怎么样？|How did people react to Alex in the meeting?
 - 都支持他|They all backed him
 + 都不敢看他|Nobody dared look at him
 - 都批评他|They all criticized him
@@ -20,23 +20,23 @@ scene: Lunchtime, right after the meeting about colors. Alex calls Chen Yuxin.
 ? 陈雨欣为什么说到林安的发音？|Why does Chen Yuxin bring up Alex's pronunciation?
 + 她想说明，说法不同，感觉就不同|To show that how you say it changes how it feels
 - 她不想谈他的工作|She doesn't want to talk about his job
-- 她想现在教他第三声|She wants to teach him the third tone right now
+- 她现在就想教他第三声|She wants to teach him the third tone right now
 = 意思相同，可是第二句你听了没生气.
 ? 林安下午打算怎么做？|What does Alex plan to do in the afternoon?
 - 给经理写一封信|Write the manager a letter
 - 再开会的时候反对她|Object again at the next meeting
 + 去办公室跟经理谈|Talk to the manager in her office
-= 我下午去她办公室，先说支持，再说建议.
+= 我下午去她办公室，先说我支持的地方，再说我的建议.
 ## c
 scene: That evening, Wang Hao announces a plan for the living room. Alex decides to use what he learned at work.
 王浩: 我决定了！咱们在客厅里养鱼，我要买一个一米五的鱼缸！|I've decided! We're keeping fish in the living room. I'm getting a five-foot tank!
 林安: 嗯……养鱼确实有好处，看着心情好。|Hm… Fish do have their benefits. They're relaxing to look at.
 王浩: 你也这么想？太好了！|You think so too? Great!
-林安: 不过，我有点儿怕。上次那盆花，你也说会天天浇水。|I do have one worry, though. You said you'd water that plant every day too.
+林安: 不过，我怕你忘了喂。上次那盆花，你也说会天天浇水。|I'm just afraid you'd forget to feed them. You said you'd water that plant every day too.
 王浩: 我没有放弃那盆花，是它放弃了我。|I didn't give up on that plant. It gave up on me.
 林安: 你真正喜欢的是鱼吗？|Is it really fish that you like?
 王浩: 说实话……不是，是鱼缸在打折。|Honestly… no. The tank's on sale.
-林安: 你很诚实。关键是，咱们客厅一共才三米。|I appreciate your honesty. The key point is, our whole living room is only ten feet long.
+林安: 你很诚实。关键是，咱们客厅一共才三米宽。|I appreciate your honesty. The key point is, our whole living room is only ten feet wide.
 王浩: 你今天怎么这么有耐心？我都开始怀疑了。|Why are you so patient today? I'm starting to get suspicious.
 林安: 我的建议是，先养一条小的，要是一个月以后它还在，我们再买大的。|My suggestion is, start with one small fish. If it's still around in a month, we'll get the big tank.
 王浩: 行！……等等。尽管你没说“不”，我却觉得你拒绝我了。|OK! … Wait. You never said "no," and yet I feel like you turned me down.

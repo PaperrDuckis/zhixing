@@ -1,0 +1,44 @@
+## goals
+Read a short local news story
+Tell the facts from people's comments
+## scene
+A small item at the bottom of the city page. It's about a checkout line where nobody's in a hurry.
+## words
+收银台|shōuyíntái|n|checkout counter|五个收银台，只开了两个。|There are five checkouts and only two are open.|在收银台付钱
+收银员|shōuyínyuán|n|cashier|收银员问我有没有会员卡。|The cashier asked if I had a membership card.|超市收银员
+催|cuī|v|to rush; to urge|别催我，我马上就好。|Don't rush me. I'm nearly done.|催别人
+葱|cōng|n|scallion|妈妈让我下楼买一根葱。|Mom told me to go down and buy a scallion.|一根葱
+队伍|duìwu|n|line (of people)|队伍一直排到了门外。|The line stretched all the way out the door.|排队的队伍
+## reading
+title: 超市开了一个“不着急收银台”|Supermarket opens a "no hurry" checkout|news item
+上个月，白塔市的一家超市开了一个特别的收银台。上面的牌子写着：“不着急收银台。您可以慢慢来，也可以聊聊天儿。”|Last month a supermarket in Baita opened an unusual checkout. The sign above it reads: "No-hurry checkout. Take your time. Feel free to chat."
+负责人董女士介绍，这个主意跟一位七十九岁的老顾客有关。|According to the manager, Ms. Dong, the idea came from a regular customer, aged seventy-nine.
+“他每天都来，有时候只买一根葱。后来我们才知道，他一天里只跟收银员说话。”|"He comes every day, sometimes just for a single scallion. We found out later that the cashier's the only person he talks to all day."
+在这里，找零钱、找眼镜、找会员卡，都没有人催。收银员一个小时要服务多少人，这里也没有要求。|Here, nobody rushes you while you look for your change, your glasses or your membership card. And the cashier has no hourly target to meet.
+开始的时候，有人担心队伍会越来越慢。实际上，因为不着急的人都去了那边，其他收银台反而快了一些。|At first, some people worried that the lines would get slower and slower. In fact, because everyone who isn't in a hurry goes there, the other checkouts have become a little faster.
+最让超市吃惊的是，来这里排队的不全是老年人。晚上七点以后，队伍里有一半是年轻人。|What surprised the supermarket most is that it isn't only older people who use it. After seven in the evening, half the line is young.
+一位刚下班的女士说：“我开了一天的会，没有一个人问过我今天怎么样。这里的阿姨问了。”|One woman who had just left work said, "I was in meetings all day and not one person asked me how my day was. The lady here did."
+记者也找到了那位七十九岁的老人，问他对新收银台有什么意见。|Our reporter also found the seventy-nine-year-old and asked what he thought of the new checkout.
+他想了想，说：“好是好，就是现在排队的人太多，轮到我的时候，她都快下班了。”|He thought for a moment. "It's nice, but there are so many people in line now that by the time it's my turn, she's about to go home."
+董女士表示，超市正在考虑开第二个。|Ms. Dong says the supermarket is considering opening a second one.
+## readcheck
+? 超市为什么开这个收银台？|Why did the supermarket open this checkout?
+- 收银员不够|It was short of cashiers
+- 年轻人觉得买东西太慢|Young people found shopping too slow
++ 有的顾客想有人说说话|Some customers want someone to talk to
+= The idea came from a man who 一天里只跟收银员说话.
+? 其他收银台有什么变化？|What's changed at the other checkouts?
++ 比以前快了一点儿|They're a little faster than before
+- 比以前更慢了|They're slower than before
+- 都关了|They've all closed
+= 其他收银台反而快了一些, because the unhurried customers moved over.
+? 什么事让超市没有想到？|What did the supermarket not expect?
++ 很多年轻人也来排队|Plenty of young people line up too
+- 老人不喜欢用|Older people don't like using it
+- 很多人只买一根葱|Many people buy only one scallion
+= 最让超市吃惊的是…… 晚上七点以后，队伍里有一半是年轻人.
+? 那位老人现在有什么不满意？|What isn't the old man happy about now?
+- 收银员不愿意聊天儿|The cashier doesn't want to chat
++ 等的时间太长|He has to wait too long
+- 超市离他家太远|The supermarket's too far from home
+= 现在排队的人太多，轮到我的时候，她都快下班了.

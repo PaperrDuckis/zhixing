@@ -1,0 +1,34 @@
+## goals
+Remember when to be back and which bus is yours
+## scene
+Your tour bus has just parked beside five others, all white. The guide picks up her microphone before anyone can stand up.
+## words
+导游|dǎoyóu|n|tour guide|我们的导游会说法语。|Our guide speaks French.|女导游, 找导游
+上车|shàngchē|v|to get on (a bus, car)|请大家上车吧。|Please get on the bus, everybody.|快上车, 上车睡觉
+号|hào|n|number|你住几号房间？|What's your room number?|三十六号, 电话号
+饭店|fàndiàn|n|hotel; restaurant|我们的饭店在一家超市后边。|Our hotel's behind a supermarket.|大饭店, 住饭店
+## reading
+title: 我们是三十六号车|We're bus 36|tour guide
+导游: 大家听一下！现在十点，我们十一点半上车。|Listen up, everyone! It's ten now. Be back on the bus at eleven thirty.
+导游: 我们的车是三十六号。请看一下号，再上车！|Our bus is number 36. Please check the number before you get on!
+导游: 上个星期，有个先生上了三十八号车。|Last week a gentleman got on bus 38.
+导游: 车上的人很好，请他喝茶，请他吃水果。|The people on it were very nice. They gave him tea, and they gave him fruit.
+导游: 两个小时后，他问：“我们的饭店在哪儿？”|Two hours later he asked, "Where's our hotel?"
+导游: 他们说：“在北京！”|They said, "In Beijing!"
+导游: 好，大家说，我们是几号车？|All right, everybody, what number are we?
+## readcheck
+? 你几点要回到车上？|What time do you have to be back on the bus?
+- 十点|10:00
++ 十一点半|11:30
+- 十二点|12:00
+= 现在十点，我们十一点半上车.
+? 你们的车是几号？|What number is your bus?
++ 三十六号|36
+- 三十八号|38
+- 十一号|11
+= 我们的车是三十六号. Number 38 is the one the gentleman got on by mistake.
+? 导游为什么说那个先生的事？|Why does the guide tell the story about the gentleman?
+- 她想请大家喝茶|She wants to treat everyone to tea
+- 她想去北京|She wants to go to Beijing
++ 她不想有人上错车|She doesn't want anyone on the wrong bus
+= Right before the story: 请看一下号，再上车！

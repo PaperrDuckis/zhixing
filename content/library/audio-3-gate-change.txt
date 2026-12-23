@@ -1,0 +1,39 @@
+## goals
+Catch a gate change and a new departure time at a train station
+## scene
+A big railway station on a rainy afternoon. You're on train 7126 to Nanjing, and so are the two students next to you.
+## words
+检票口|jiǎnpiàokǒu|n|ticket gate; boarding gate (trains)|检票口在二楼，我们上去吧。|The gate's on the second floor. Let's go up.|十二号检票口
+列车|lièchē|n|train (used in announcements)|列车马上就要出发了。|The train's about to depart.|一次列车
+旅客|lǚkè|n|passenger; traveler|请各位旅客拿好自己的行李。|Passengers, please keep hold of your luggage.|各位旅客
+预计|yùjì|v|to expect; to estimate|这场雨预计下到明天中午。|The rain is expected to last until noon tomorrow.|预计到站时间
+## reading
+title: 十二号，还是二十三号？|Gate 12 or Gate 23?|station announcements
+广播：各位旅客，请注意。开往南京的七一二六次列车，因为大雨晚点。|Attention, passengers. Train 7126 to Nanjing is delayed due to heavy rain.
+广播：现在预计下午三点二十分到站，比原来晚四十分钟。|It's now expected at 3:20 p.m., forty minutes later than scheduled.
+广播：检票口也有变化，从十二号换到了二十三号。二十三号检票口在二楼东边。|The gate has also changed, from Gate 12 to Gate 23. Gate 23 is on the second floor, at the east end.
+女生：你听见了吗？是不是我们的车？|Did you hear that? Is that our train?
+男生：是。晚四十分钟，够我去买一碗面了。|Yeah. Forty minutes late. That's enough time for me to get a bowl of noodles.
+女生：先去二十三号吧，到那边再买。|Let's go to Gate 23 first. You can get some over there.
+男生：那边只有咖啡店。你去等着，我十分钟就回来。|There's only a coffee shop over there. You go and wait. I'll be back in ten minutes.
+广播：各位旅客，七一二六次列车现在开始检票，请到二十三号检票口。|Attention, passengers. Train 7126 is now boarding at Gate 23.
+广播：列车只停三分钟，请提前去站台等车。|The train will stop for only three minutes. Please be on the platform before it arrives.
+女生：喂，你在哪儿呢？已经开始检票了！|Hey, where are you? They've started boarding!
+男生：我知道，我听见了！可是十二号这边怎么一个人都没有？|I know, I heard! But how come there's nobody here at Gate 12?
+女生：……是二十三号，在楼上！面别要了，快跑！|...It's Gate 23. Upstairs! Forget the noodles and run!
+## readcheck
+? 去南京的旅客应该在哪儿检票？|Where should passengers for Nanjing board?
+- 一楼，十二号|First floor, Gate 12
++ 二楼，二十三号|Second floor, Gate 23
+- 二楼，十二号|Second floor, Gate 12
+= 从十二号换到了二十三号. 二十三号检票口在二楼东边.
+? 列车原来应该几点到？|What time was the train originally due?
++ 两点四十|2:40
+- 三点二十|3:20
+- 四点|4:00
+= It's now expected at 三点二十分, which is 晚四十分钟.
+? 男生现在的问题是什么？|What's the male student's problem now?
+- 他买不到面|He can't get any noodles
+- 他没听见广播|He didn't hear the announcement
++ 他在错的检票口|He's at the wrong gate
+= He heard that boarding had started, but he's at 十二号: 一个人都没有.

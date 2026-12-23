@@ -7,12 +7,12 @@ scene: Alex is about to move into the spare room behind the tea shop, and Uncle 
 陈叔叔: 都写在合同里了。雨欣说，要正式一点儿。|It's all in the contract. Yuxin said we should make it official.
 林安: “此房间租给林安使用，房租每月五百元。”五百？！在这条街租房，三千都租不到！|"This room is rented to Alex Lin for 500 yuan a month." Five hundred?! You can't get a room on this street for three thousand!
 陈叔叔: 往下看。|Keep reading.
-林安: “第四条：每个星期天下午，陪房东下一次棋。”……这也是法律规定的？|"Clause 4: Every Sunday afternoon the tenant shall play one game of chess with the landlord." … Is that required by law too?
+林安: “第四条：每个星期天下午，陪房东下一盘棋。”……这也是法律规定的？|"Clause 4: Every Sunday afternoon the tenant shall play one game of chess with the landlord." … Is that required by law too?
 陈叔叔: 是我规定的。|It's required by me.
 林安: “第五条：直播的时候，由林安负责抱猫。”|"Clause 5: During livestreams, Alex shall be in charge of holding the cat."
 陈叔叔: 这条最重要。怎么样，签不签？|That one's the most important. So, are you signing?
 林安: 签！不过我下棋下得不好，恐怕赢不了您。|I am! But I'm not good at chess. I'm afraid I can't beat you.
-陈叔叔: 太好了！今天就入住！|Perfect! Move in today!
+陈叔叔: 太好了！今天就搬进来！|Perfect! Move in today!
 ? 林安为什么问厕所的门？|Why does Alex ask about the bathroom door?
 - 他看见门坏了|He can see it's broken
 + 以前的房子，门关不上|At his last place, the door wouldn't close
@@ -30,9 +30,9 @@ scene: Alex is about to move into the spare room behind the tea shop, and Uncle 
 = 恐怕赢不了您 — 太好了！
 ## c
 scene: Moving day. Wang Hao has tied everything he owns onto a borrowed electric scooter, and the guard at the gate stops him.
-保安: 小伙子，停一下！小区内不允许在这儿停电动车。|Hold it, young man! You're not allowed to park an e-bike here in the complex.
+保安: 小伙子，停一下！小区有规定，这儿不允许停电动车。|Hold it, young man! You're not allowed to park an e-bike here in the complex.
 王浩: 我马上就走，再搬一个箱子就收拾完了！|I'm just leaving. One more box and we're all packed!
-保安: 车位在三号楼底下。再说，你这个放法也不正确啊。|The parking spaces are under Building 3. Besides, that's no way to load it.
+保安: 车位在三号楼底下。再说，你这个放法也不安全啊。|The parking spaces are under Building 3. Besides, it isn't safe loaded like that.
 林安: 两个箱子、一把椅子，还有一个鱼缸……是有点儿多。|Two suitcases, a chair, and a fish tank… It is kind of a lot.
 保安: 你一出门，警察第一个管你！|The second you're out the gate, you'll be the first person the police stop!
 王浩: 那怎么办？今天叫不到车，我也不能不搬啊。|Then what do I do? I can't get a van today, and I can't not move.
@@ -45,7 +45,7 @@ scene: Moving day. Wang Hao has tied everything he owns onto a borrowed electric
 + 那儿不能停电动车|E-bikes can't be parked there
 - 他没有带证件|He doesn't have his ID with him
 - 他拿了别人的东西|He took someone else's things
-= 小区内不允许在这儿停电动车.
+= 小区有规定，这儿不允许停电动车.
 ? 保安给他出了什么主意？|What does the guard suggest?
 - 明天再搬|Move tomorrow instead
 - 叫警察帮忙|Get the police to help

@@ -1,0 +1,35 @@
+## goals
+Read washing instructions and avoid ruining your clothes
+## scene
+You've bought a red wool sweater from a small brand with a sense of humor. The label inside talks to you in the first person.
+## words
+毛衣|máoyī|n|sweater|今天很冷，穿一件毛衣吧。|It's cold today. Put on a sweater.|红毛衣, 一件毛衣
+洗衣机|xǐyījī|n|washing machine|洗衣机坏了，今天我用手洗。|The washing machine's broken, so I'm washing by hand today.|用洗衣机洗, 开洗衣机
+太阳|tàiyáng|n|sun|今天有太阳，外面不冷。|It's sunny today, so it isn't cold out.|晒太阳, 大太阳
+用|yòng|v|to use|你会用筷子吗？|Can you use chopsticks?|用手机, 用手
+变|biàn|v|to change; to become|天快黑了，颜色也变了。|It's almost dark, and the colors have changed.|变红, 变小
+## reading
+title: 你好，我是你的新毛衣|Hello, I'm your new sweater|clothing label
+你好！我是红色的，大号。请认真看看我怎么洗。|Hello! I'm red, size large. Please read carefully how to wash me.
+我爱冷水，怕热水。用热水洗一次，我就变小了。你不能穿，你五岁的弟弟能穿。|I love cold water and I'm afraid of hot. One hot wash and I'll be small. You won't be able to wear me. Your five-year-old brother will.
+别用洗衣机。请用手洗，慢慢洗，五分钟就行。|No washing machine. Wash me by hand, slowly. Five minutes will do.
+第一次洗的时候，别让我和白色的衣服在一起。它们也会变红。|The first time, keep me away from white clothes. They'll turn red too.
+洗完了别让我见太阳，我想在房间里休息两天。|After my wash, keep me out of the sun. I'd like to rest indoors for two days.
+我不喜欢天天洗。一个月一次，我就很高兴了。|I don't like being washed every day. Once a month and I'm happy.
+太难了？门口那家洗衣店知道怎么做。|Too difficult? The laundry on the corner knows what to do.
+## readcheck
+? 如果用热水洗，毛衣会怎么样？|What happens if you wash the sweater in hot water?
++ 会变得很小|It'll shrink a lot
+- 会坏一个洞|It'll get a hole
+- 会很舒服|It'll be very comfortable
+= 用热水洗一次，我就变小了: small enough for a five-year-old.
+? 第一次可以和什么衣服一起洗？|What could you wash it with the first time?
+- 白色的裤子|White pants
++ 红色的衣服|Red clothes
+- 白色的毛衣|A white sweater
+= Only 白色的衣服 are ruled out, because the red color will come out onto them.
+? 洗完以后放在哪儿？|Where should it go after washing?
+- 外面，有太阳的地方|Outside, in the sun
+- 洗衣机里|In the washing machine
++ 房间里|Indoors
+= 别让我见太阳，我想在房间里休息两天.

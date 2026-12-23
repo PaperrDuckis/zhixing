@@ -1,0 +1,36 @@
+## goals
+Overhear a conversation and catch how each speaker feels
+## scene
+Two girls at the next table in a café keep looking at someone by the door. They think they're being quiet.
+## words
+男生|nánshēng|n|guy; male student|那个男生是新来的吗？|Is that guy new?|一个男生, 女生
+那边|nàbiān|pron|over there|你的朋友在那边呢。|Your friend's over there.|在那边, 坐那边
+唱歌|chànggē|v|to sing|他睡觉的时候也唱歌！|He even sings in his sleep!|爱唱歌, 会唱歌
+女朋友|nǚpéngyou|n|girlfriend|他和女朋友去看电影了。|He's gone to the movies with his girlfriend.|有女朋友, 男朋友
+## reading
+title: 坐在那边的男生|The guy over there|overheard chat
+小美: 你看，坐在那边看书的男生，好看吧？|Look at that guy over there with the book. Cute, right?
+小天: 哪个？啊，他。|Which one? Oh, him.
+小美: 你去问一下他叫什么名字吧！|Go ask him his name!
+小天: 不去。他叫大明。|No way. It's Daming.
+小美: 你认识他？他是你男朋友？|You know him? Is he your boyfriend?
+小天: 不是！他是我弟弟。|No! He's my brother.
+小美: 太好了！他有女朋友吗？|Great! Does he have a girlfriend?
+小天: 没有。他天天早上六点唱歌，你还想认识他吗？|No. He sings at six every morning. Do you still want to meet him?
+小美: 想！唱什么歌？|Yes! What does he sing?
+## readcheck
+? 大明是谁？|Who is Daming?
+- 小天的男朋友|Xiaotian's boyfriend
++ 小天的弟弟|Xiaotian's brother
+- 小美的同学|Xiaomei's classmate
+= 不是！他是我弟弟.
+? 小天觉得弟弟早上唱歌怎么样？|How does Xiaotian feel about her brother's morning singing?
+- 很好听|It sounds lovely
+- 没听见|She doesn't hear it
++ 不太喜欢|She isn't a fan
+= She brings it up to put her friend off: 你还想认识他吗？
+? 听了以后，小美怎么样？|How does Xiaomei react to that?
++ 还想认识大明|She still wants to meet Daming
+- 不想认识大明了|She no longer wants to meet Daming
+- 想和小天唱歌|She wants to sing with Xiaotian
+= 想！唱什么歌？

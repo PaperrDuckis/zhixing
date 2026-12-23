@@ -1,0 +1,42 @@
+## goals
+Take down a change of plan from voice messages
+Catch the instruction that matters most
+## scene
+Nine at night. Alex's phone buzzes: voice messages from 周经理. She doesn't usually send voice messages.
+## words
+样品|yàngpǐn|n|sample|客户想先看看样品。|The client would like to see samples first.|带样品
+名片|míngpiàn|n|business card|这是我的名片，请多关照。|Here's my card. I look forward to working with you.|一张名片
+签|qiān|v|to sign|看清楚了再签字。|Read it carefully before you sign.|签合同, 签名
+合同|hétong|n|contract|合同下个星期签。|The contract will be signed next week.|签合同
+## reading
+title: 明天的安排有变化|Tomorrow's plan has changed|voice messages
+周经理: 林安，明天的安排有变化，你找支笔，记一下。|Alex, tomorrow's plan has changed. Get a pen and write this down.
+周经理: 客户要提前回去，所以我们的会议从下午三点改到上午十点半。地方不变，还是他们酒店二楼的会议室。|The clients have to leave early, so the meeting's been moved from three in the afternoon to ten thirty in the morning. Same place, the meeting room on the second floor of their hotel.
+周经理: 你不用先来公司，直接去酒店，十点在一楼大厅等我。|You don't need to come to the office first. Go straight to the hotel and wait for me in the lobby at ten.
+周经理: 样品带两个，蓝的和白的。绿的别带，它的盖子还有问题，他们看见了一定会问。|Bring two samples, the blue one and the white one. Not the green one. There's still a problem with its lid, and if they see it, they're bound to ask.
+周经理: 如果他们问你价格，你就说，这个要问周经理。你知道答案也别说。|If they ask you about the price, just say they'll have to ask me. Even if you know the answer, don't tell them.
+周经理: 还有一件事，最重要。他们的负责人姓单。名片上那个字，平时读“简单”的“单”，可是作为姓，要读“善良”的“善”。记住，是单先生。|One more thing, and it's the most important. The person in charge is named Shan. The character on his card is normally read dān, as in "simple", but as a surname it's Shàn, like the shàn in "kind". Remember, Mr. Shan.
+周经理: 去年有人叫错了，他笑了笑，什么都没说。合同晚签了两个星期。|Last year somebody got it wrong. He smiled and didn't say anything. The contract was signed two weeks late.
+周经理: 补充一下，早上容易堵车，别十点了，九点五十吧。|One correction: traffic's bad in the morning. Not ten. Make it nine fifty.
+周经理: 最后，上次的会议记录，你写得很清楚。早点儿休息，明天见。|Last thing: your notes from the last meeting were very clear. Get some rest. See you tomorrow.
+## readcheck
+? 林安明天应该几点到酒店大厅？|What time should Alex be in the hotel lobby tomorrow?
++ 九点五十|9:50
+- 十点|10:00
+- 十点半|10:30
+= 别十点了，九点五十吧. She corrects herself near the end.
+? 他应该带什么颜色的样品？|What color samples should he bring?
+- 蓝的和绿的|Blue and green
+- 三个颜色都带|All three
++ 蓝的和白的|Blue and white
+= 蓝的和白的。绿的别带.
+? 客户要是问价格，林安应该怎么做？|What should Alex do if the clients ask about the price?
+- 告诉他们最低价|Tell them the lowest price
++ 请他们问周经理|Tell them to ask Manager Zhou
+- 说自己不会算|Say he can't work it out
+= 你就说，这个要问周经理.
+? 周经理为什么说读对姓最重要？|Why does she say getting the surname right matters most?
++ 因为以前有人读错，影响了合同|Because a mistake once held up a contract
+- 因为那个人喜欢批评别人|Because the man likes criticizing people
+- 因为名片上写错了|Because it's printed wrong on the card
+= 去年有人叫错了……合同晚签了两个星期.

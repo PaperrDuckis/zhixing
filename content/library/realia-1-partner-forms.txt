@@ -1,0 +1,37 @@
+## goals
+Compare two forms and choose the person who suits you
+## scene
+The language club has put two sign-up forms on the desk in front of you. Both people want to practice English. You need someone to speak Chinese with.
+## words
+有时间|yǒu shíjiān|phr|to be free; to have time|你下午有时间吗？|Are you free this afternoon?|没有时间, 有时间学习
+白天|báitiān|n|daytime|这只猫白天睡觉，晚上玩。|This cat sleeps by day and plays at night.|今天白天
+打电话|dǎ diànhuà|v|to make a phone call|她正在给家人打电话。|She's on the phone with her family.|给我打电话
+见|jiàn|v|to meet; to see|我们明天在哪儿见？|Where shall we meet tomorrow?|在学校见
+## reading
+title: 找人说汉语|Find someone to speak Chinese with|sign-up forms
+一号|Number 1
+名字：何文文，女，二十岁|Name: He Wenwen, female, 20
+工作：大学生|Job: college student
+有时间：星期一、星期三晚上|Free: Monday and Wednesday evenings
+我爱说话，上课的时候也说，老师不太高兴。|I love talking. I talk in class too, and my teachers aren't too happy about it.
+二号|Number 2
+名字：马大山，男，四十岁|Name: Ma Dashan, male, 40
+工作：开出租车|Job: taxi driver
+有时间：星期六下午|Free: Saturday afternoons
+我白天听人说话，晚上不想打电话。我们在茶店见吧，我请你！|I listen to people all day, so I don't want to talk on the phone at night. Let's meet at a tea shop. It's on me!
+## readcheck
+? 你星期一到星期五都很忙。你找谁？|You're busy Monday to Friday. Who do you choose?
++ 马大山|Ma Dashan
+- 何文文|He Wenwen
+- 他们都可以|Either of them
+= 马大山 is free 星期六下午. 何文文 only has two weekday evenings.
+? 老师为什么对何文文不太高兴？|Why aren't the teachers too happy with He Wenwen?
+- 她晚上不学习|She doesn't study in the evening
++ 她上课的时候说话|She talks during class
+- 她没去上课|She skipped class
+= 我爱说话，上课的时候也说.
+? 马大山不想做什么？|What doesn't Ma Dashan want to do?
+- 在茶店见|Meet at a tea shop
+- 请人喝茶|Treat someone to tea
++ 晚上打电话|Talk on the phone at night
+= 晚上不想打电话.

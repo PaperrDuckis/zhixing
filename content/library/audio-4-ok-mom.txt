@@ -1,0 +1,49 @@
+## goals
+Understand someone who can't speak freely
+Catch an appointment hidden in a strange conversation
+## scene
+Open-plan office, Tuesday morning. 范先生's phone rings. His manager is sitting two meters away, so he has to think fast.
+## words
+简历|jiǎnlì|n|résumé|我昨天发了五份简历。|I sent out five résumés yesterday.|发简历
+面试|miànshì|n|interview|面试的时候，她一点儿都不紧张。|She wasn't nervous at all in the interview.|参加面试
+走不开|zǒu bu kāi|phr|can't get away|店里只有我一个人，走不开。|I'm on my own in the store, so I can't get away.|现在走不开
+作品|zuòpǐn|n|work (of art, design, writing)|这是他上大学时候的作品。|This is something he made in college.|带作品
+## reading
+title: 好的，妈|OK, Mom|phone call
+邓女士: 您好，是范先生吗？我是蓝天公司的，收到了您的简历。您现在说话方便吗？|Hello, is that Mr. Fan? I'm calling from Lantian. We've received your résumé. Is this a good time to talk?
+范先生: 啊，妈，我在上班呢。|Oh, hi, Mom. I'm at work.
+邓女士: 明白了，您旁边有人。那我来说，您回答行或者不行，可以吗？|I see. There's someone near you. I'll do the talking, and you just say yes or no. All right?
+范先生: 行，妈，您说。|Sure, Mom, go ahead.
+邓女士: 我们想请您来面试。明天下午三点，可以吗？|We'd like you to come in for an interview. Would three o'clock tomorrow afternoon work?
+范先生: 明天不行，我们下午开会，走不开。|Tomorrow's no good. We have a meeting in the afternoon and I can't get away.
+邓女士: 那星期四中午十二点半呢？我们离您公司只有两站地铁。|How about Thursday at twelve thirty? We're only two metro stops from your office.
+范先生: 星期四行，中午我回家吃饭。|Thursday's fine. I'll come home for lunch.
+邓女士: 好，地址我发给您，在地铁三号口旁边，十八层。请带身份证，还有您以前的作品。|Good. I'll send you the address. It's next to Exit 3, on the eighteenth floor. Please bring your ID and some samples of your work.
+范先生: 知道了，妈，都带上。您别做太多菜。|Got it, Mom. I'll bring everything. Don't cook too much.
+邓女士: 还想问一下，您希望的工资是多少？|One more question: what salary are you looking for?
+范先生: 妈，鸡蛋多少钱一斤，咱们见了面再说吧。|Mom, let's talk about the price of eggs when I see you.
+邓女士: 好的，那星期四见。再见，儿子。|All right. See you Thursday, then. Bye, son.
+经理: 小范，你妈妈来上海了？你怎么不早说？|Fan, is your mother in Shanghai? Why didn't you say so?
+范先生: 啊，对，昨天刚到，来看看我。|Uh, yes, she got in yesterday. She's come to see me.
+经理: 那星期四下午你别来了，好好陪陪她。|Then take Thursday afternoon off and spend some time with her.
+## readcheck
+? 范先生为什么叫对方“妈”？|Why does Mr. Fan call the caller "Mom"?
+- 对方的声音像他妈妈|She sounds like his mother
++ 他不想让同事知道他在找工作|He doesn't want his coworkers to know he's job hunting
+- 他打错电话了|He's dialed the wrong number
+= She works it out at once: 您旁边有人.
+? 面试定在什么时候？|When's the interview?
+- 明天下午三点|Three tomorrow afternoon
+- 星期四下午三点|Three on Thursday afternoon
++ 星期四中午十二点半|Twelve thirty on Thursday
+= She offers it, and he says 星期四行，中午我回家吃饭.
+? “鸡蛋多少钱一斤”其实说的是什么？|What is "the price of eggs" really about?
++ 他想要的工资|The salary he wants
+- 中午吃什么|What to have for lunch
+- 面试的地址|The address for the interview
+= It's his answer to 您希望的工资是多少？
+? 经理的话为什么好笑？|What's funny about what the manager says?
+- 她要跟范先生的妈妈见面|She's going to meet Mr. Fan's mother
++ 她给了范先生去面试的时间|She's just given Mr. Fan time off for the interview
+- 她知道电话是谁打的|She knows who was really calling
+= 那星期四下午你别来了: exactly when 范先生 needs to be somewhere else.

@@ -1,0 +1,44 @@
+## goals
+Plan a day trip from a boat timetable
+Notice the exceptions that change the plan
+## scene
+A board at the ticket window of a small harbor. You want to spend the day on White Sand Island and be back tonight.
+## words
+岛|dǎo|n|island|岛上只有一家旅馆。|There's only one hotel on the island.|小岛, 海岛
+码头|mǎtou|n|pier; dock|我们八点在码头见面。|Let's meet at the pier at eight.|到码头
+末班|mòbān|n|last (bus, train or boat)|再不走就赶不上末班船了。|If we don't go now, we'll miss the last boat.|末班船, 末班车
+来回|láihuí|n|round trip|来回票比单买便宜。|A round-trip ticket is cheaper than two singles.|来回票
+## reading
+title: 白沙岛坐船时间表|White Sand Island boat timetable|timetable
+从码头去白沙岛：7:30，9:00，10:30，13:30，15:00。|Pier to White Sand Island: 7:30, 9:00, 10:30, 1:30, 3:00.
+从白沙岛回码头：8:15，9:45，11:15，14:15，16:30。|White Sand Island to pier: 8:15, 9:45, 11:15, 2:15, 4:30.
+16:30是末班船。星期六、星期日和节假日，17:45再加一班。|The 4:30 is the last boat. On Saturdays, Sundays and public holidays there's an extra boat at 5:45.
+每个星期三上午检查船，7:30和9:00去岛上的两班取消。|The boat is inspected every Wednesday morning, so the 7:30 and 9:00 departures to the island are canceled.
+路上大约需要二十五分钟。风太大的时候不开船，请在当天早上六点半以后打电话问。|The crossing takes about twenty-five minutes. Boats don't run in strong winds. Please call after 6:30 a.m. on the day to check.
+来回票四十元，当天有效。单程票二十五元。身高一米二以下的儿童免费。|Round trip 40 yuan, valid the same day. One way 25 yuan. Children under 1.2 meters tall travel free.
+岛上手机信号不好，有时候不能用手机支付，请带一点儿现金。|Phone reception on the island is poor and mobile payment sometimes doesn't work, so please bring some cash.
+岛上只有一家旅馆，一共八个房间，夏天常常住满，请提前打电话。|There's only one hotel on the island, with eight rooms. It's often full in summer, so please call ahead.
+错过末班船的游客，请不要着急，更不要游泳。|If you miss the last boat, don't panic, and definitely don't swim.
+请到旅馆旁边找老顾。他有一条小船，晚上八点以前都可以送您回来，一位八十元。|Look for Lao Gu next to the hotel. He has a small boat and can bring you back any time before 8 p.m., 80 yuan per person.
+下面有人用笔加了一行字：老顾今天女儿结婚，已经喝多了，不开船。请大家一定赶上末班船！|Below, someone has added a line in pen: Lao Gu's daughter is getting married today and he's already had too much to drink. No boat. Everyone please make sure you catch the last one!
+## readcheck
+? 今天是星期三，去岛上最早几点有船？|Today's Wednesday. When's the earliest boat to the island?
+- 7:30|7:30
+- 9:00|9:00
++ 10:30|10:30
+= 星期三上午检查船，7:30和9:00去岛上的两班取消.
+? 今天是普通的星期二，你下午五点还在岛上，会怎么样？|It's an ordinary Tuesday and you're still on the island at 5 p.m. What's the situation?
+- 可以坐17:45的船|You can take the 5:45 boat
+- 可以免费坐老顾的船|You can ride Lao Gu's boat for free
++ 末班船已经走了|The last boat has already left
+= The 17:45 boat only runs on weekends and holidays, so the last one was 16:30.
+? 为什么要带现金？|Why should you bring cash?
++ 手机信号不好，不一定能付钱|Reception is poor, so you may not be able to pay by phone
+- 买船票只能用现金|Boat tickets can only be bought with cash
+- 旅馆比较贵|The hotel's rather expensive
+= 岛上手机信号不好，有时候不能用手机支付.
+? 用笔加的那行字，对今天的游客有什么影响？|What does the line in pen mean for today's visitors?
+- 今天岛上的旅馆住满了|The island's hotel is full today
++ 错过末班船，就没有别的船了|If they miss the last boat, there's no other way back
+- 末班船改了时间|The last boat has changed its time
+= Lao Gu was the backup, and today he 不开船.

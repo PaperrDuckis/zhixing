@@ -12,7 +12,7 @@ title: 一本书，晚还了三十八年|One book, thirty-eight years overdue|lo
 上个星期四，市图书馆收到了一个从外地寄来的箱子。|Last Thursday the city library received a box mailed from out of town.
 箱子里有一本旧书、一封信和一百块钱。书的名字叫《在家养鱼》，应该在三十八年以前还。|Inside were an old book, a letter and a hundred yuan. The book was called Keeping Fish at Home, and it had been due back thirty-eight years earlier.
 写信的孙先生今年六十二岁。他说，那时候他刚工作，想在家里养几条鱼，就借了这本书。|The letter was from a Mr. Sun, now sixty-two. He explained that he'd just started working back then, wanted to keep a few fish at home, and so borrowed the book.
-后来他换了工作，去了别的城市。今年夏天搬家的时候，书才从一个旧箱子里出来。|Later he changed jobs and moved to another city. It wasn't until he moved this summer that the book turned up in an old box.
+后来他换了工作，去了别的城市。今年夏天搬家的时候，他才在一个旧箱子里又看见了这本书。|Later he changed jobs and moved to another city. It wasn't until he moved this summer that he came across the book again, in an old box.
 他在信里写：“我算了一下，按规定要付一千多块。我先寄一百，可以吗？”|"I did the math," he wrote. "By the rules I owe more than a thousand yuan. May I send a hundred to start with?"
 图书馆决定一分钱都不要。工作人员把一百块寄了回去，还送给他一张新的借书卡。|The library decided not to take a cent. Staff mailed the hundred yuan back, along with a new library card.
 “我们很高兴，”图书馆的马女士说，“那本书我们早就买不到了。”|"We're delighted," said Ms. Ma of the library. "It's been impossible to buy that book for years."
@@ -23,7 +23,7 @@ title: 一本书，晚还了三十八年|One book, thirty-eight years overdue|lo
 - 他想再看一遍|He wanted to read it again
 + 他搬家的时候才发现它|He only found it when he moved
 - 他怕付很多钱|He was afraid of having to pay a lot
-= 今年夏天搬家的时候，书才从一个旧箱子里出来.
+= 今年夏天搬家的时候，他才在一个旧箱子里又看见了这本书.
 ? 那一百块钱最后在哪儿？|Where did the hundred yuan end up?
 + 回到了孙先生那里|Back with Mr. Sun
 - 图书馆用来买新书了|The library bought new books with it

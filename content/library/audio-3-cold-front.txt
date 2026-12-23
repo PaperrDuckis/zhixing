@@ -1,0 +1,46 @@
+## goals
+Use a weather forecast to plan a weekend
+## scene
+Friday evening. A couple are driving home with the radio on. It has been warm for weeks.
+## words
+降温|jiàngwēn|v|(of weather) to turn colder|明天降温，把大衣找出来吧。|It's turning cold tomorrow. Dig out your coat.|突然降温, 降温十度
+冷空气|lěngkōngqì|n|cold air; cold front|冷空气一来，树上的叶子都掉了。|As soon as the cold front came, the leaves all fell.|北方的冷空气
+度|dù|mw|degree (temperature)|今天三十五度，我哪儿也不去。|It's thirty-five degrees today. I'm not going anywhere.|二十度, 多少度
+短袖|duǎnxiù|n|short sleeves; T-shirt|你穿短袖不冷吗？|Aren't you cold in short sleeves?|穿短袖
+毛衣|máoyī|n|sweater|洗衣机把我的毛衣洗小了。|The washing machine shrank my sweater.|找毛衣, 厚毛衣
+## reading
+title: 最后一个穿短袖的上午|The last morning for short sleeves|weather forecast and chat
+广播：晚上好，我们来看周末的天气。|Good evening. Here's the weather for the weekend.
+广播：星期六上午是晴天，最高二十六度，这可能是今年最后一个能穿短袖的上午。|Saturday morning will be sunny with a high of twenty-six, possibly the last short-sleeve morning of the year.
+广播：下午三点左右，北方的冷空气就到了，风会很大，晚上开始下雨。|Around 3 p.m. a cold front arrives from the north. It'll be very windy, with rain starting in the evening.
+广播：星期日雨停了，也有太阳，但是最高只有十二度。|On Sunday the rain stops and the sun comes out, but the high will be only twelve.
+广播：星期日出门以前，别看窗户外面有太阳就穿短袖，这个太阳好看，但是不暖和。|Before you go out on Sunday, don't look at the sun outside your window and put on short sleeves. That sun's nice to look at, but it won't keep you warm.
+广播：想洗衣服、想爬山的朋友，请星期六早点儿开始。|If you're planning to do laundry or go hiking, make an early start on Saturday.
+妈妈：听见没有？要降温了。你的毛衣呢？|Did you hear that? It's turning cold. Where are your sweaters?
+爸爸：在那个大箱子里。|In the big suitcase.
+妈妈：箱子在哪儿？|And where's the suitcase?
+爸爸：在你妈家。搬家的时候放过去的。|At your mom's. We left it there when we moved.
+妈妈：那明天上午先去我妈家拿箱子，中午吃了饭就回来。|Then tomorrow morning we'll go to my mom's for the suitcase, have lunch there and come straight back.
+爸爸：不是说好了，明天下午带孩子去公园吗？|Didn't we say we'd take the kids to the park tomorrow afternoon?
+妈妈：下午风那么大，你去？公园就在我妈家旁边，上午去。|In that wind? You go. The park's right by my mom's. We'll go in the morning.
+## readcheck
+? 哪个时间最适合爬山？|When's the best time to go hiking?
++ 星期六上午|Saturday morning
+- 星期六晚上|Saturday evening
+- 星期日中午|Sunday at noon
+= Sunny and 二十六度 before the cold front arrives 下午三点左右.
+? 星期日的天气怎么样？|What will Sunday be like?
+- 有雨，很冷|Rainy and cold
++ 有太阳，但是很冷|Sunny but cold
+- 有太阳，很暖和|Sunny and warm
+= 雨停了，也有太阳，但是最高只有十二度.
+? 他们最后决定什么时候带孩子去公园？|When do they finally decide to take the kids to the park?
+- 星期六下午|Saturday afternoon
+- 星期日上午|Sunday morning
++ 星期六上午|Saturday morning
+= The plan was the afternoon, but with the wind: 公园就在我妈家旁边，上午去.
+? 他们为什么要去妈妈的妈妈家？|Why do they need to go to her mother's place?
+- 去帮她洗衣服|To help her with the laundry
++ 去拿放毛衣的箱子|To get the suitcase with the sweaters
+- 去帮她搬家|To help her move
+= His sweaters are 在那个大箱子里, and the suitcase is 在你妈家.

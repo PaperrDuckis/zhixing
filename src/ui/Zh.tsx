@@ -6,14 +6,14 @@ import type { Line, Tok, Word } from '../lib/types'
 import { C, getDict } from '../lib/content'
 import { helping, pledged, t, useLive, useSettings } from '../lib/store'
 import { play } from '../lib/audio'
-import { cardId, isKnown, review, SKILL_NAME, SKILLS, strength } from '../lib/srs'
+import { cardId, isFamiliar, review, SKILL_NAME, SKILLS, strength } from '../lib/srs'
 import { HAN } from '../lib/util'
 import { Icon, IconBtn, Sheet } from './ui'
 let conv: ((s: string) => string) | null = null
 const trad = (s: string) => (conv ??= (OpenCC as any).Converter({ from: 'cn', to: 'tw' }))(s)
 let known = new Set<string>()
-/** words with lasting recognition evidence; drives "pinyin for unfamiliar words only" */
-export async function refreshKnown() { known = new Set((await db.cards.where('id').above('').toArray()).filter(c => c.skill === 'rec' && isKnown(c)).map(c => C.byId.get(c.word)?.w ?? '')) }
+/** words you probably remember; drives "pinyin for unfamiliar words only" */
+export async function refreshKnown() { known = new Set((await db.cards.where('id').above('').toArray()).filter(c => c.skill === 'rec' && isFamiliar(c)).map(c => C.byId.get(c.word)?.w ?? '')) }
 export const isKnownWord = (w: string) => known.has(w)
 const openers = new Set<(w: string) => void>()
 export const lookUp = (w: string) => openers.forEach(f => f(w))
@@ -24,11 +24,14 @@ export function Zh({ x, tk, cls = '', aid, locked, hl, gap, children }: { x?: st
   const s = useSettings(), a = pledged() && !helping() ? 'chars' : aid ?? s.aid, toks = tk ?? [[x ?? '']] as Tok[], f = (w: string) => s.trad ? trad(w) : w
   const showPy = (w: string) => a === 'pinyin' || a === 'both' || a === 'smart' && !known.has(w)
   const any = toks.some(k => k[1] && showPy(k[0]))
-  return <span lang={s.trad ? 'zh-Hant' : 'zh-Hans'} className={`zh ${cls} ${s.serif ? 'serif' : ''} ${any ? 'py' : ''}`}>{glue(toks.map(([w, p], i) => {
+  const first = toks.findIndex(k => k[1])
+  // one Tab stop per line; arrow keys move between its words, Enter looks one up
+  const keys = (e: any) => { const at = e.target as HTMLElement; if (!at.classList?.contains('tok')) return; if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); e.stopPropagation(); at.click() } else if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { const all = [...e.currentTarget.querySelectorAll('.tok')] as HTMLElement[], to = all[all.indexOf(at) + (e.key === 'ArrowRight' ? 1 : -1)]; if (to) { e.preventDefault(); to.focus() } } }
+  return <span onKeyDown={locked ? undefined : keys} lang={s.trad ? 'zh-Hant' : 'zh-Hans'} className={`zh ${cls} ${s.serif ? 'serif' : ''} ${any ? 'py' : ''}`}>{glue(toks.map(([w, p], i) => {
     if (gap !== undefined && w === hl) return <span key={i} className="gap">{gap}</span>
     if (!p) return <span key={i}>{f(w)}</span>
     const inner = showPy(w) ? <ruby>{f(w)}<rt>{p}</rt></ruby> : f(w), c = (w === hl ? ' hl' : '') + (!known.has(w) && a !== 'chars' && !locked ? ' new' : '')
-    return locked ? <span key={i} className={c}>{inner}</span> : <span key={i} role="button" tabIndex={-1} className={'tok' + c} onClick={e => { e.stopPropagation(); lookUp(w) }}>{inner}</span>
+    return locked ? <span key={i} className={c}>{inner}</span> : <span key={i} role="button" tabIndex={i === first ? 0 : -1} className={'tok' + c} onClick={e => { e.stopPropagation(); lookUp(w) }}>{inner}</span>
   }), toks)}{children}</span>
 }
 export const Speak = ({ text, who, small, slow }: { text: string; who?: string; small?: boolean; slow?: boolean }) => { const [none, sn] = useState(false); return <><IconBtn n={slow ? 'slow' : 'play'} s={small ? 18 : 22} label={slow ? t('Play slowly', '慢速播放') : t('Play', '播放')} onClick={async e => { e.stopPropagation(); sn(await play(text, { who, rate: slow ? .7 : undefined }) === 'none') }} />{none && <span className="small muted">{t('No audio on this device yet', '暂无音频')}</span>}</> }

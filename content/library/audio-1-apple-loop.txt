@@ -1,0 +1,35 @@
+## goals
+Catch prices in a loudspeaker loop, plus something that shouldn't be there
+## scene
+A fruit stall outside the metro plays the same recording all day long. You stop to listen to the whole thing.
+## words
+老板|lǎobǎn|n|owner; boss|老板，苹果怎么卖？|Hi, how much are the apples?|女老板, 饭店老板
+知道|zhīdào|v|to know|你知道他住哪儿吗？|Do you know where he lives?|不知道, 都知道
+块|kuài|mw|yuan (spoken)|这本书十五块。|This book's fifteen yuan.|两块钱, 一百块
+不要钱|bù yào qián|phr|free (of charge)|水不要钱，茶两块。|The water's free, and the tea's two yuan.|都不要钱
+## reading
+title: 三块钱一个|Three yuan each|street-stall loop
+老板: 苹果，苹果，好吃的苹果！|Apples, apples, delicious apples!
+老板: 三块钱一个，十块钱四个！|Three yuan each, four for ten!
+老板: 不好吃，不要钱！|If they're no good, they're free!
+老板: 喂，妈？我在忙呢。好，晚上回家吃饺子。|Hello, Mom? I'm busy. OK, I'll be home for dumplings tonight.
+老板: 苹果，苹果，好吃的苹果！|Apples, apples, delicious apples!
+女生: 老板，我买四个。您今天晚上吃饺子，对吧？|Four, please. You're having dumplings tonight, right?
+老板: 对，你怎么知道？|Yes. How did you know?
+女生: 大家都知道！|Everybody knows!
+## readcheck
+? 女生要给多少钱？|How much does the girl have to pay?
+- 四块|4 yuan
+- 十二块|12 yuan
++ 十块|10 yuan
+= 十块钱四个. One at a time they'd be 三块钱一个.
+? 女生怎么知道老板晚上吃什么？|How does the girl know what the owner's having for dinner?
++ 老板的电话大家都能听见|Everyone can hear the owner's phone call
+- 她认识老板的妈妈|She knows the owner's mom
+- 老板今天也卖饺子|The owner sells dumplings today too
+= The call to 妈 got recorded into the loop, so it plays again and again.
+? 苹果不好吃，怎么办？|What if the apples aren't good?
+- 再给四个|You get four more
++ 不要钱|You don't pay
+- 明天再来买|Come back and buy more tomorrow
+= 不好吃，不要钱！

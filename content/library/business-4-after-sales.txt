@@ -1,0 +1,90 @@
+## goals
+Handle a complaint in a customer service chat
+Find out who's at fault before you answer
+## scene
+Alex is helping out in the online store's chat. A cutting board has split after three weeks, and the customer wants her money back. There's a ready-made reply for cases like this. It would take two seconds to send.
+## words
+售后|shòuhòu|n|after-sales service|这个问题请联系售后。|Please contact after-sales about this problem.|售后服务, 找售后
+菜板|càibǎn|n|cutting board|木菜板洗完要马上擦干。|Dry a wooden cutting board as soon as you've washed it.|木菜板, 一块菜板
+洗碗机|xǐwǎnjī|n|dishwasher|这个杯子可以放进洗碗机。|This cup can go in the dishwasher.|放进洗碗机, 买洗碗机
+裂|liè|v|to crack; to split|杯子掉在地上，裂了。|The cup fell on the floor and cracked.|裂开, 裂了一条缝
+人为损坏|rénwéi sǔnhuài|phr|damage caused by the user|人为损坏的，不能免费修。|Damage caused by the user isn't repaired free of charge.|算人为损坏, 不是人为损坏
+保修|bǎoxiū|v|to be under warranty; to repair under warranty|这台空调保修三年。|This air conditioner has a three-year warranty.|保修一年, 过了保修期
+漏|lòu|v|to leave out; to miss|这张表漏了一个电话号码。|A phone number's been left out of this form.|漏写, 漏了一条
+退款|tuìkuǎn|v/n|to refund; refund|退款三天以后到了我的卡上。|The refund reached my card three days later.|申请退款, 全额退款
+换货|huànhuò|v|to exchange goods|颜色不喜欢，七天内可以换货。|If you don't like the color, you can exchange it within seven days.|免费换货, 申请换货
+订单|dìngdān|n|order|请把订单号发给我，我查一下。|Please send me the order number and I'll check.|订单号, 查订单
+## story
+顾客: 你好，你们的菜板才用三个星期就裂了！我要退款！|Hello, your cutting board split after only three weeks! I want a refund!
+林安: 您好！给您添麻烦了，非常抱歉。能不能请您拍两张照片，一张菜板，一张裂开的地方？|Hello! I'm very sorry for the trouble. Could you please take two photos, one of the board and one of the split?
+顾客: 发了。你别又说是我的问题。|Sent. And don't you tell me it's my fault too.
+林安: 不会的，我先弄清楚原因。请问，您平时怎么洗这块菜板？|I won't. Let me find the cause first. May I ask how you usually wash the board?
+顾客: 放洗碗机啊。我家什么都放洗碗机。|In the dishwasher. Everything goes in the dishwasher at my place.
+刘杰: 木头的放洗碗机，能不裂吗？这是人为损坏，不保修。那句话是写好的，你点一下就发出去了。|Wood in the dishwasher? Of course it split! That's user damage, not covered. The reply's already written. Just click and it's sent.
+林安: 等一下，我看看说明书……英文的第七条写着“不能放进洗碗机”。|Wait, let me check the instructions… Number 7 in the English says "Do not put in the dishwasher".
+刘杰: 那不就行了？|Well, there you go.
+林安: 可是中文的只有六条。|But the Chinese only has six.
+刘杰: 什么？……真的漏了一条！|What? …One really is missing!
+林安: 她没有做错，是我们没告诉她。|She didn't do anything wrong. We never told her.
+刘杰: 糟了，这一批已经卖了三百四十个。|Oh no. We've already sold three hundred and forty from this batch.
+林安: 女士，我查过了，是我们的说明书漏写了一条：木菜板不能放进洗碗机。这是我们的责任，不是您的。|Ma'am, I've checked. Our instructions left something out: wooden boards can't go in the dishwasher. That's our responsibility, not yours.
+顾客: ……哦。那你们打算怎么处理？|…Oh. So what are you going to do about it?
+林安: 您可以选：全额退款，或者免费换一块新的，今天就寄。旧的不用寄回来。|It's up to you: a full refund, or a new one free of charge, sent today. You don't need to return the old one.
+顾客: 你们这么说，我倒不好意思了。那换一块吧，我以后用手洗。|Now that you put it like that, I feel a bit bad. I'll take a new one, then, and wash it by hand from now on.
+林安: 谢谢您！要不是您的照片，我们到现在还不知道。|Thank you! If it weren't for your photos, we still wouldn't know.
+刘杰: 解决了一个，还有三百三十九个呢。|One down, three hundred and thirty-nine to go.
+林安: 所以我在写通知。你帮我看看，这次有没有漏什么。|That's why I'm writing a notice. Check it for me, and see if anything's missing this time.
+## check
+? 刘杰一开始觉得应该怎么回答？|How does Liu Jie think they should answer at first?
++ 是顾客自己弄坏的，不保修|The customer damaged it herself, so it isn't covered
+- 马上给顾客退款|They should refund her at once
+- 请顾客把菜板寄回来|She should send the board back
+= 这是人为损坏，不保修.
+? 林安看了说明书，发现了什么？|What does Alex find when he checks the instructions?
+- 英文的说明写错了|The English was wrong
+- 菜板可以放进洗碗机|The board can go in the dishwasher
++ 中文的少了一条重要的内容|Something important was missing from the Chinese
+= 英文的第七条写着“不能放进洗碗机”……中文的只有六条.
+? 顾客为什么说“我倒不好意思了”？|Why does the customer say she feels a bit bad?
+- 她发现菜板没有坏|She finds the board isn't broken
++ 林安没有怪她，还主动负责|Alex didn't blame her and took responsibility
+- 她收到了两块菜板|She got two boards
+= 这是我们的责任，不是您的. She came ready for a fight and didn't get one.
+## reading
+title: 关于木菜板使用方法的补充通知|Additional notice on the care of your wooden cutting board|customer notice
+尊敬的顾客：|Dear Customer,
+您好！感谢您购买新月家居的木菜板。|Thank you for buying a Xinyue Home wooden cutting board.
+我们发现，4月1日到5月10日寄出的菜板，中文说明书漏印了一条重要的内容：木菜板不能放进洗碗机，也不要长时间放在水里，否则可能会裂开。这是我们的错误，非常抱歉。|We've found that an important point was left out of the Chinese instructions for boards sent out between April 1 and May 10: wooden boards can't go in the dishwasher and shouldn't be left in water for long, or they may split. This was our mistake, and we're very sorry.
+如果您的菜板没有问题：以后请用手洗，水不要太热，洗完马上擦干，放在通风的地方。|If your board is fine: from now on, please wash it by hand in water that isn't too hot, dry it right away and keep it somewhere airy.
+如果菜板已经裂了：请不要再用，因为裂开的地方不容易洗干净。您可以选择全额退款，或者免费换一块新的。|If your board has split: please stop using it, because the split is hard to clean. You can choose a full refund or a new board free of charge.
+怎么办理？请在6月30日以前打开订单，点“联系客服”，发一张菜板的照片。旧菜板不用寄回来。|What to do: by June 30, open your order, tap "Contact us" and send a photo of the board. There's no need to return the old one.
+在商场买的顾客，可以带着菜板或者照片，去任何一家新月家居的店，当场就能换。|If you bought yours in a mall, take the board or a photo to any Xinyue Home store and we'll exchange it on the spot.
+我们会在二十四小时以内回复。退款一般三到五个工作日到您的账户。|We'll reply within twenty-four hours. Refunds usually reach your account in three to five working days.
+新的说明书已经改好，从今天开始跟菜板一起寄出。|The instructions have been corrected and will go out with every board from today.
+最后，感谢那位给我们发照片的顾客。没有她，就没有这份通知。|Finally, our thanks to the customer who sent us her photos. Without her, there'd be no notice.
+新月家居售后服务部，5月12日|After-Sales Service, Xinyue Home, May 12
+## readcheck
+? 菜板没有裂的顾客需要做什么？|What does a customer whose board hasn't split need to do?
+- 把菜板寄回去|Send the board back
+- 申请一块新的|Ask for a new one
++ 以后用手洗，洗完擦干|Wash it by hand and dry it from now on
+= 如果您的菜板没有问题：以后请用手洗……洗完马上擦干.
+? 在网上买了菜板，现在裂了，换新的需要什么？|You bought a board online and it's split. What do you need for a replacement?
++ 一张菜板的照片|A photo of the board
+- 旧菜板和小票|The old board and the receipt
+- 三到五天的时间，去店里等|Three to five days, waiting at a store
+= 发一张菜板的照片。旧菜板不用寄回来.
+? 这份通知一开始就写自己的错误，有什么好处？|What's the advantage of opening with the company's own mistake?
+- 顾客就不会要求退款了|Customers won't ask for refunds
++ 顾客知道自己没做错，更愿意联系公司|Customers know they did nothing wrong and are more willing to get in touch
+- 公司就不用负责了|The company no longer has to take responsibility
+= 这是我们的错误，非常抱歉. The notice then offers a refund or a new board, so it plainly still takes responsibility.
+## natural
+请您冷静一下。|我理解，换了我，我也会生气。|I understand. In your place I'd be angry too.|请冷静 rarely calms anyone. 换了我，我也… puts you on the customer's side of the counter before you ask for details.
+这不是我们的责任。|我先帮您查一下是什么原因，十分钟以内回复您。|Let me find out what happened. I'll get back to you within ten minutes.|Don't decide who's to blame in your first reply. A short, exact time gives you room to check the facts.
+## speak
+A customer's cup leaks after two days. Apologize, ask for what you need and say what happens next.|非常抱歉，给您添麻烦了！能不能请您发一张照片，还有订单号？我马上查。如果是我们的质量问题，今天就给您寄一个新的，旧的不用寄回来。
+## write
+Reply to a customer who's furious that nobody answered her for two days.|女士，您好！让您等了两天，真的非常抱歉，这是我们的问题。您的订单我已经查到了，菜板今天下午就重新寄出，明天能到。我叫林安，这件事由我负责，有任何问题请直接找我。
+## culture
+Before you say "your fault"|Chinese online shoppers are used to quick answers, often within a minute, and to sellers who call them 亲. The friendly word doesn't replace a solution. For most things bought online, buyers can return the goods within seven days without giving a reason, with some exceptions such as fresh food and made-to-order items. Shops add their own promises on top. If talks fail, customers can turn to the platform or to 12315, the public consumer hotline, and sellers know it. Details change, so check the current rules. The cheapest moment to fix a problem is still the first message, and the most expensive is the public review.

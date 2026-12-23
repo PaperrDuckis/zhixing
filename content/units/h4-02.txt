@@ -121,7 +121,7 @@ Report a survey result to your manager in three sentences, using a fraction or p
 ## reading
 title: 二百零四个人和他们的杯子|204 people and their cups|survey report
 新月家居保温杯调查结果|Xinyue Home thermos survey: results
-调查时间：五月十六日，星期六|Date: Saturday May 16
+调查时间：五月十五日，星期六|Date: Saturday May 15
 调查地点：市区一家购物中心的一层|Place: first floor of a shopping center in the city
 调查人数：二百零四人，女性一百三十六人，男性六十八人|People surveyed: 204 (136 women, 68 men)
 一、谁在用保温杯？|1. Who uses a thermos?

@@ -1,0 +1,38 @@
+## goals
+Fill in, and read between the lines of, a form about a pet
+## scene
+You help out at a small dog hotel. A new guest is arriving on Thursday, and his owners have filled in the form for him.
+## words
+客人|kèrén|n|guest|今天家里有客人，早点儿回来。|We have guests today, so come home early.|客人来了, 请客人坐
+怕|pà|v|to be afraid of|我怕坐飞机，我们坐火车吧。|I'm scared of flying. Let's take the train.|怕冷, 怕水
+耳朵|ěrduo|n|ear|他的耳朵怎么红了？|Why are his ears red?|大耳朵, 耳朵疼
+晚安|wǎn'ān|phr|good night|太晚了，睡吧，晚安！|It's late. Go to sleep. Good night!|说晚安
+## reading
+title: 小狗酒店：客人表|Dog hotel guest form|form
+姓名：米饭|Name: Rice
+几岁：五岁|Age: 5
+颜色：白色，下雨天是黑色|Color: white; black on rainy days
+住几天：星期四上午来，星期日晚上回家|Stay: arrives Thursday morning, goes home Sunday evening
+吃什么：早上一碗，晚上一碗。他吃完会看着你，好像没吃过。那不是真的。|Food: one bowl in the morning, one in the evening. When he's finished he'll look at you as if he's never been fed. It isn't true.
+不能吃什么：牛奶。喝了会生病。|Must not have: milk. It makes him ill.
+爱好：看鸟、坐出租车|Hobbies: bird-watching, taxi rides
+怕什么：洗澡，还有很小的狗|Afraid of: baths, and very small dogs
+睡觉的时候：请对他说“晚安”。不说，他不睡。|At bedtime: please say good night to him. He won't sleep until you do.
+有事找谁：上午打给爸爸，下午打给妈妈|Who to call: Dad in the morning, Mom in the afternoon
+还想告诉我们什么：我们每天晚上八点会打电话来，不是找你们，是找米饭。请把手机放在他耳朵旁边。|Anything else: We'll call every evening at eight. Not to speak to you, to speak to Rice. Please hold the phone to his ear.
+## readcheck
+? 米饭吃完早饭，还一直看着你。你要做什么？|Rice has finished breakfast and keeps staring at you. What should you do?
+- 再给他一碗|Give him another bowl
+- 给他喝牛奶|Give him some milk
++ 什么都不给|Give him nothing
+= He'll look as if he hasn't eaten, but 那不是真的. He gets one bowl in the morning.
+? 星期五下午三点，米饭病了，给谁打电话？|Rice gets sick at three on Friday afternoon. Who do you call?
+- 爸爸|Dad
++ 妈妈|Mom
+- 米饭的医生|Rice's vet
+= 上午打给爸爸，下午打给妈妈.
+? 他们为什么每天晚上打电话？|Why do they call every evening?
++ 他们想和米饭说话|They want to talk to Rice
+- 他们想知道几点能来|They want to know what time they can come
+- 他们觉得酒店不好|They don't trust the hotel
+= 不是找你们，是找米饭: you just hold the phone.

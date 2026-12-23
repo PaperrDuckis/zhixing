@@ -1,0 +1,36 @@
+## goals
+Decide from a flyer whether a class is right for you
+## scene
+A flyer on the wall of the community gym. Your landlady, who is 52 and afraid of water, asks you to read it to her.
+## words
+大人|dàren|n|grown-up; adult|这个电影是给大人看的。|This movie is for grown-ups.|大人和孩子
+体育馆|tǐyùguǎn|n|gym; sports center|体育馆晚上几点关门？|What time does the gym close at night?|去体育馆
+下水|xià shuǐ|v|to get into the water|他站了半天，还没下水。|He's been standing there forever and still hasn't got in.|不敢下水
+学会|xuéhuì|v|to learn to do; to master|我十岁学会了游泳。|I learned to swim when I was ten.|学会开车, 学会做饭
+## reading
+title: 大人游泳班|Swimming for grown-ups|flyer
+四十岁了，还不会游泳？没关系！我们的王老师三十八岁的时候也不会。|Forty and still can't swim? That's OK! Our own Coach Wang couldn't at thirty-eight.
+我们班没有小孩儿，没有人笑你。一个班就六个人。|There are no kids in our class, and nobody will laugh at you. Only six people per class.
+第一次课：不下水。我们坐着喝茶，看别人游。|Class 1: Nobody gets in. We sit, drink tea and watch other people swim.
+第三次课：站在水里，和旁边的人说话。|Class 3: Stand in the water and chat with the person next to you.
+第八次课：自己游！|Class 8: Swim on your own!
+时间：每周二、周四，晚上七点半到八点半。|Time: Tuesdays and Thursdays, 7:30 to 8:30 p.m.
+八次课，六百四十块。第一次不要钱，不喜欢就别再来。|Eight classes, ¥640. The first is free. If you don't like it, just don't come back.
+上个月，一位七十一岁的奶奶学会了。现在她每天都问王老师：“比不比？”|Last month a 71-year-old grandma learned to swim. Now she asks Coach Wang every single day, "Want to race?"
+想来的，去体育馆一楼找小丁。|Interested? Ask for Xiao Ding on the first floor of the gym.
+## readcheck
+? 第一次课做什么？|What happens in the first class?
+- 站在水里说话|You stand in the water and talk
++ 坐着看别人游泳|You sit and watch others swim
+- 自己游|You swim on your own
+= 第一次课：不下水. Standing in the water is Class 3.
+? 如果去了一次，觉得不喜欢，要给多少钱？|If you go once and don't like it, how much do you pay?
++ 不要钱|Nothing
+- 八十块|¥80
+- 六百四十块|¥640
+= 第一次不要钱，不喜欢就别再来.
+? 为什么写那位奶奶的事？|Why does the flyer mention the grandma?
+- 告诉大家她是新老师|To announce that she's the new coach
+- 说奶奶们不能来|To say that grandmas can't come
++ 让大家觉得自己也能学会|To make readers feel they can learn too
+= She learned at 71 and now wants to race the coach. If she can, so can you.

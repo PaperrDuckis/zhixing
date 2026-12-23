@@ -1,0 +1,94 @@
+## goals
+Introduce yourself at an interview and back up a claim with an example
+Answer a hard question honestly and ask a good one back
+## scene
+Alex leaves in two months, and 周经理 needs somebody to take over his work. Today he's on the other side of the table for once. The third candidate has done her homework, and part of it is about him.
+## words
+自我介绍|zìwǒ jièshào|n|self-introduction|自我介绍不要超过两分钟。|Keep your self-introduction under two minutes.|做自我介绍, 一分钟的自我介绍
+应届毕业生|yīngjiè bìyèshēng|n|new graduate (of this year)|这个岗位也欢迎应届毕业生。|New graduates are welcome to apply for this position too.|招应届毕业生
+国际贸易|guójì màoyì|n|international trade|她大学学的是国际贸易。|She majored in international trade.|国际贸易专业, 做国际贸易
+岗位|gǎngwèi|n|position; job|这个岗位每天要跟国外客户联系。|In this position you deal with overseas clients every day.|市场岗位, 岗位要求
+优势|yōushì|n|strength; advantage|你跟别人比，最大的优势是什么？|What's your greatest strength compared with other people?|有优势, 语言优势
+单独|dāndú|adv|alone; in private|这件事我想单独跟您谈。|I'd like to talk to you about this in private.|单独谈, 单独见面
+面试官|miànshìguān|n|interviewer|面试官一共问了六个问题。|The interviewer asked six questions in all.|两位面试官, 当面试官
+入职|rùzhí|v|to start a new job|他上周一刚入职，还在熟悉工作。|He only started last Monday and is still learning the job.|入职时间, 办入职
+交接|jiāojiē|v|to hand over (work)|离开以前，要把工作交接清楚。|Before you leave, you need to hand your work over properly.|工作交接, 跟新同事交接
+录用|lùyòng|v|to hire|面试以后一个星期，公司通知她被录用了。|A week after the interview, the company told her she'd been hired.|决定录用, 录用通知
+## story
+方晓: 周经理好，林先生好。我叫方晓，今年六月刚毕业，学的是国际贸易。|Hello, Manager Zhou. Hello, Mr. Lin. I'm Fang Xiao. I graduated this June, and my major was international trade.
+周经理: 请坐。简历我们都看了，说一件简历上没写的事吧。|Please have a seat. We've both read your résumé. Tell us something that isn't on it.
+方晓: 大三的时候，我在网上卖过手机壳，三个月亏了四千块。|In my junior year I sold phone cases online. In three months I lost four thousand yuan.
+林安: 亏了？您为什么要告诉我们这个？|You lost money? Why would you tell us that?
+方晓: 因为那四千块教会了我一件事：进货以前，先去问二十个人愿不愿意买。|Because those four thousand yuan taught me something: before you buy stock, go and ask twenty people if they'd want it.
+周经理: 你说自己的优势是细心，能举个例子吗？|You say your strength is attention to detail. Can you give us an example?
+方晓: 昨天晚上，我把贵公司的英文网站看了一遍。保温杯那一页说，热水倒进去，能保温十二天。|Last night I went through your English website. The page about the thermos says it keeps water hot for twelve days.
+林安: ……十二天？|…Twelve days?
+方晓: 中文页面写的是十二个小时，可能是翻译的时候写错了。|The Chinese page says twelve hours. It may have been a slip in the translation.
+周经理: 林安，那一页是谁写的？|Alex, who wrote that page?
+林安: 是我。谢谢您，方女士，面试一结束我就改。|I did. Thank you, Ms. Fang. I'll fix it as soon as the interview's over.
+周经理: 再问一个问题。如果你觉得经理的决定是错的，你会怎么做？|One more question. If you thought your manager had made the wrong decision, what would you do?
+方晓: 我会先确认是不是自己没弄明白。如果不是，就带着数据单独找经理谈，不在大家面前说。|First I'd check whether I was the one who'd misunderstood. If not, I'd take the data to my manager and talk in private, not in front of everyone.
+周经理: 你有什么想问我们的吗？|Is there anything you'd like to ask us?
+方晓: 有。以前在这个岗位上的人，做得最好的是什么？觉得最难的又是什么？|Yes. What did the last person in this position do best? And what did they find hardest?
+林安: 最好的是不怕问。最难的是听力：他曾经把“两点意见”听成“下午两点”。|Best: he wasn't afraid to ask. Hardest: listening. He once heard "two points" as "two in the afternoon".
+周经理: 那个人现在就坐在你对面。|That person is sitting across from you right now.
+方晓: 那太好了。入职以后，我能不能先跟着他学一个星期？|That's great. After I start, could I follow him around for a week first?
+周经理: 林安，你先出去改网站吧。我跟方晓谈谈入职时间。|Alex, go and fix the website. Fang Xiao and I are going to talk about a start date.
+## check
+? 方晓为什么要说自己亏了钱？|Why does Fang Xiao mention losing money?
+- 她想说明工资不能太低|She wants to show that the pay can't be too low
++ 她想说明自己从这件事里学到了什么|She wants to show what she learned from it
+- 她想解释自己为什么毕业晚了|She wants to explain why she graduated late
+= 那四千块教会了我一件事. A failure with a lesson says more than a perfect record.
+? 英文网站上的错误是什么？|What was the mistake on the English website?
++ 十二个小时写成了十二天|Twelve hours had become twelve days
+- 保温杯的价格写错了|The price of the thermos was wrong
+- 少了保温杯那一页|The thermos page was missing
+= 中文页面写的是十二个小时.
+? 周经理最后让林安出去，说明什么？|What does it suggest that Manager Zhou sends Alex out at the end?
+- 她对林安很生气|She's angry with Alex
+- 面试已经失败了|The interview has failed
++ 她很可能想录用方晓|She probably wants to hire Fang Xiao
+= 我跟方晓谈谈入职时间. You don't discuss a start date with someone you're turning down.
+## reading
+title: 新月家居面试通知|Interview invitation from Xinyue Home|email
+方晓同学：|Dear Fang Xiao,
+您好！感谢您应聘我公司市场部的岗位。看过您的简历以后，我们很希望跟您见面聊一聊。|Thank you for applying for the position in our marketing department. Having read your résumé, we'd very much like to meet you.
+时间：7月13日（星期二）下午两点，大约四十分钟。|Time: Tuesday, July 13, 2:00 p.m., about forty minutes.
+地点：静安区新月路18号十二层。到了以后，请在前台登记。|Place: 12th floor, 18 Xinyue Road, Jing'an District. Please sign in at the front desk when you arrive.
+面试官：市场部周经理、林安。|Interviewers: Manager Zhou and Alex Lin, Marketing.
+请您准备：|Please prepare:
+一、一份纸质简历，还有身份证和毕业证书的复印件。|1. A paper copy of your résumé, and photocopies of your ID card and diploma.
+二、一个三分钟的介绍。请从我们的网店里选一个您觉得卖得不够好的产品，说说原因，再提一个建议。|2. A three-minute talk. Choose a product from our online store that you think could sell better. Tell us why it doesn't, and make one suggestion.
+这个介绍不需要做得很漂亮，我们更想听到您自己的想法。|The talk doesn't need to look polished. We're more interested in your own ideas.
+面试分为两部分：前三十分钟我们提问，后十分钟留给您。请准备几个问题，工资和加班也可以问。|The interview has two parts. We'll ask questions for the first thirty minutes, and the last ten are yours. Please prepare a few questions. You're welcome to ask about pay and overtime.
+如果您不在上海，可以改成视频面试，这不会影响结果。|If you aren't in Shanghai, we can do it by video instead. This won't affect the result.
+请在7月9日（星期五）中午以前回复，告诉我们您能不能来。时间不合适的话，请写出另外两个您方便的时间。|Please reply by noon on Friday, July 9, to say whether you can come. If the time doesn't suit you, please give us two others that do.
+无论结果怎么样，我们都会在一周以内通知您。|Whatever the result, we'll let you know within a week.
+祝您准备顺利！|Good luck with your preparation!
+新月家居人事部 许静|Xu Jing, Human Resources, Xinyue Home
+## readcheck
+? 那个三分钟的介绍，公司最看重什么？|What does the company care about most in the three-minute talk?
+- 图片做得漂亮|Attractive pictures
++ 自己的想法|The candidate's own ideas
+- 普通话标准|Standard pronunciation
+= 不需要做得很漂亮，我们更想听到您自己的想法.
+? 7月13日来不了的人应该怎么做？|What should someone who isn't free on July 13 do?
+- 那天直接打电话去前台|Call the front desk that day
+- 等公司再通知|Wait for the company to write again
++ 回信写出两个别的时间|Reply with two other times
+= 时间不合适的话，请写出另外两个您方便的时间.
+? 关于工资，通知里怎么说？|What does the invitation say about pay?
++ 可以在最后十分钟问|You can ask about it in the last ten minutes
+- 面试的时候不能谈|It can't be discussed in the interview
+- 录用以后才能问|You can only ask once you've been hired
+= 后十分钟留给您……工资和加班也可以问.
+## natural
+我的缺点是我太追求完美。|我有时候在小地方花的时间太多，现在会先问清楚哪天要。|I sometimes spend too long on small things, so now I ask for the deadline first.|Interviewers everywhere have heard the first answer. A real, small weakness plus what you do about it is easier to believe.
+请问我被录用了吗？|请问大概什么时候能知道结果？|When can I expect to hear?|Asking for the decision on the spot puts the interviewer in a corner. Asking for a date doesn't.
+## speak
+"Tell us about a mistake you made and what you learned." Answer in three or four sentences.|去年我第一次做会议记录，把“两点意见”听成了“下午两点”，结果大家都白跑了一趟。从那以后，我记完任务都会再念一遍，请大家确认。现在同事都说我的记录很清楚。
+## write
+Write a short thank-you message to the interviewer the same evening. Mention one thing you talked about.|周经理，您好！谢谢您今天抽时间跟我见面。您说做市场要先听顾客说话，这句话我一直在想。如果还需要什么材料，请随时告诉我。祝您晚上愉快！方晓
+## culture
+The first two minutes|Many interviews in China open with 请先做一下自我介绍. It isn't small talk. Interviewers often read the résumé while they listen, so choose two facts that aren't on the page. Being asked your age, hometown or plans for marriage has long been common. Government notices now say that employers may not ask women about marriage or children when hiring, but it still happens. A calm answer that turns back to the job works well: 这个不会影响我的工作. At the end you'll usually hear 你有什么想问的吗？ "No" sounds as though you don't care, so keep one real question ready.

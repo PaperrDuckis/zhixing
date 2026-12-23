@@ -1,0 +1,48 @@
+## goals
+Read a notice that explains a problem before it asks for something
+Notice the evidence
+## scene
+A handwritten notice on the door of a small flower shop. The cat in question is sitting right next to it, looking hungry.
+## words
+馒头|mántou|n|steamed bun (here, a cat's name)|早上我吃了两个馒头。|I had two steamed buns this morning.|吃馒头
+喂|wèi|v|to feed|请不要喂动物。|Please don't feed the animals.|喂猫, 喂孩子
+香肠|xiāngcháng|n|sausage|冰箱里还有两根香肠。|There are still two sausages in the fridge.|一根香肠
+葱|cōng|n|scallion|面里别放葱，谢谢。|No scallions in my noodles, please.|放葱
+隔壁|gébì|n|next door|隔壁新开了一家早餐店。|A new breakfast place has opened next door.|隔壁的店
+## reading
+title: 请不要再喂馒头了|Please stop feeding Mantou|notice
+各位邻居、各位顾客：|Dear neighbors and customers,
+我们花店的猫叫馒头，今年五岁，体重九公斤。医生说，它最好别超过五公斤半。|Our flower shop cat is called Mantou. He's five years old and weighs nine kilos. The vet says he really shouldn't be over five and a half.
+我们一直觉得奇怪，每天只喂它两次，怎么越来越胖？上个星期，我们看了门口的视频。|We could never understand it. We feed him only twice a day, so why does he keep getting fatter? Last week we watched the video from the front door.
+早上七点，隔壁早餐店的师傅给了它半个肉包子。|At 7 a.m., the cook from the breakfast place next door gave him half a pork bun.
+八点半，送孩子上学的奶奶给了它一块鱼。|At 8:30, a grandmother taking a child to school gave him a piece of fish.
+十二点，对面公司的三个女孩儿，一人给了它一根香肠。|At noon, three young women from the office across the street gave him a sausage each.
+下午五点，它坐在门口叫，样子好像三天没吃饭了。一位先生马上跑去买了一盒牛奶。|At 5 p.m., he sat at the door meowing as if he hadn't eaten for three days. A gentleman ran straight off to buy him a carton of milk.
+晚上七点，它回来吃我们准备的晚饭，而且吃完了。|At 7 p.m., he came back for the dinner we'd made him, and finished it.
+馒头不饿，它只是演得好。|Mantou isn't hungry. He's just a good actor.
+所以请大家不要再给它吃的，特别是肉包子。里面有葱，猫吃了会生病。|So please don't give him any more food, especially pork buns. There's scallion in them, and that makes cats ill.
+它叫的时候，请不要看它的眼睛。如果实在想帮忙，可以陪它跑一跑，玩具在门口的蓝色盒子里。|When he meows, don't look him in the eye. If you really want to help, get him to run around a little. His toys are in the blue box by the door.
+每个月一号，我们把它的体重写在下面。|On the first of each month we'll write his weight below.
+6月1日，9.0公斤。7月1日，8.6公斤。8月1日，9.1公斤。|June 1: 9.0 kg. July 1: 8.6 kg. August 1: 9.1 kg.
+是谁？！|Who was it?!
+## readcheck
+? 花店的人怎么知道馒头变胖的原因？|How did the shop find out why Mantou was getting fat?
+- 医生告诉他们的|The vet told them
+- 邻居给他们打了电话|A neighbor called them
++ 他们看了门口的视频|They watched the video from the door
+= 上个星期，我们看了门口的视频, and then the day is listed hour by hour.
+? 为什么特别提到肉包子？|Why are pork buns singled out?
+- 肉包子太贵了|Pork buns are too expensive
++ 里面有对猫不好的东西|They contain something that's bad for cats
+- 馒头不喜欢吃包子|Mantou doesn't like buns
+= 里面有葱，猫吃了会生病.
+? 想帮馒头，可以做什么？|What can you do to help Mantou?
++ 用玩具跟它玩儿|Play with him using the toys
+- 给它买一盒牛奶|Buy him a carton of milk
+- 晚上带它回家|Take him home at night
+= 可以陪它跑一跑，玩具在门口的蓝色盒子里.
+? 8月1日的数字说明了什么？|What does the August 1 figure show?
++ 七月里还有人在喂它|Somebody was still feeding him in July
+- 馒头已经健康了|Mantou's healthy now
+- 花店不想让它减肥了|The shop has given up on his diet
+= He dropped to 8.6 and then went up to 9.1, so the notice ends 是谁？！

@@ -4,14 +4,16 @@ import { HAN, sample, shuffle, syllables } from './util'
 type R = () => number
 const near = (w: Word, n: number, r: R, ok: (x: Word) => boolean = () => true) => { // distractors: same part of speech and level first
   const pool = C.words.filter(x => x.w !== w.w && x.en !== w.en && !overlap(x.en, w.en) && ok(x)), a = pool.filter(x => x.pos === w.pos && Math.abs(x.l - w.l) <= 1)
-  const out: Word[] = []; for (const x of shuffle(a.length >= n * 3 ? a : pool, r)) { if (out.length === n) break; if (!out.some(y => y.w === x.w || y.en === x.en)) out.push(x) }
+  const out: Word[] = [], add = (ws: Word[]) => { for (const x of shuffle(ws, r)) { if (out.length === n) break; if (!out.some(y => y.w === x.w || y.en === x.en)) out.push(x) } }
+  add(a); if (out.length < n) add(pool); if (out.length < n) add(C.words.filter(x => x.w !== w.w && !overlap(x.en, w.en)))
   return out
 }
 const overlap = (a: string, b: string) => { const s = (x: string) => new Set(x.toLowerCase().replace(/\(.*?\)|^to /g, '').split(/[;,]\s*/).map(y => y.replace(/^(to|a|an|the) /, '').trim())); const B = s(b); return [...s(a)].some(x => B.has(x)) }
 const pick = (opts: { text: string; sub?: string; t?: any }[], right: { text: string; sub?: string; t?: any }, r: R) => { const o = shuffle([right, ...opts], r); return { options: o, answer: o.indexOf(right) } }
 /** meaning options for a word, for the placement test */
 export const pick2 = (w: Word, r: R) => pick(near(w, 3, r).map(x => ({ text: x.en })), { text: w.en }, r)
-const inSentence = (w: Word) => w.zh.split(w.w).length === 2
+/** the word stands alone, once, as its own piece of the example, so it can be blanked out */
+export const inSentence = (w: Word) => w.zh.split(w.w).length === 2 && w.tk.some(t => t[0] === w.w)
 /** One exercise that trains `skill` for `w`. `hard` prefers free recall over recognition. */
 export function wordEx(w: Word, skill: Skill, r: R = Math.random, hard = true): Ex {
   const base = { word: w.id, skill, why: `${w.w} ${w.py}: ${w.en}. ${w.zh}` }
@@ -28,7 +30,7 @@ export function wordEx(w: Word, skill: Skill, r: R = Math.random, hard = true): 
     return { ...base, key: `${w.id}/dict`, type: 'type', label: ['Write what you hear', '听写'], say: w.zh, accept: [w.zh], cat: 'listening', why: w.ex }
   }
   if (skill === 'rcl') {
-    if (v < .5 || !inSentence(w)) return { ...base, key: `${w.id}/en-zh`, type: 'type', label: ['Say it in Chinese', '用中文说'], en: w.en, hint: w.py, accept: C.words.filter(x => x.en === w.en).map(x => x.w), cat: 'vocabulary', say: w.w }
+    if (v < .5 || !inSentence(w)) return { ...base, key: `${w.id}/en-zh`, type: 'type', label: ['Say it in Chinese', '用中文说'], en: w.en, hint: w.py, accept: [w.w, ...C.words.filter(x => x.w !== w.w && overlap(x.en, w.en)).map(x => x.w)], cat: 'vocabulary', say: w.w }
     if (v < .8) return { ...base, key: `${w.id}/gap`, type: 'type', label: ['Fill the gap from memory', '填空'], en: w.ex, zh: w.zh, t: w.tk, blank: w.w, hint: w.py, accept: [w.w], cat: 'vocabulary', say: w.zh }
     return sentenceOrder(w, r)
   }

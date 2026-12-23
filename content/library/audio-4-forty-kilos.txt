@@ -1,0 +1,47 @@
+## goals
+Solve a delivery problem by phone
+Keep track of who can do what, and when
+## scene
+王浩 is about to go into class when a courier calls. He and Alex live on the fifth floor of a building with no elevator.
+## words
+快递小哥|kuàidì xiǎogē|n|delivery guy|快递小哥打了三个电话，没人接。|The delivery guy called three times and nobody answered.
+快递柜|kuàidìguì|n|parcel locker|小的放快递柜，大的送上楼。|Small ones go in the locker and big ones get brought up.|放快递柜
+力气|lìqi|n|strength|我累得一点儿力气都没有了。|I'm so tired that I've got no strength left.|有力气, 没力气
+## reading
+title: 四十公斤的快递|A forty-kilo delivery|phone call
+快递小哥: 喂，您好，是王浩吗？您的快递到了，我在楼下。|Hello, is that Wang Hao? I've got a delivery for you. I'm downstairs.
+王浩: 您好！麻烦您送上来，放在门口就行。|Hi! Could you bring it up? You can just leave it at the door.
+快递小哥: 我也想啊。可是您住五楼，没有电梯，这个箱子四十公斤。|I wish I could. But you're on the fifth floor, there's no elevator, and this box weighs forty kilos.
+王浩: 啊，也是。那放快递柜行吗？|Oh, good point. Can it go in the parcel locker, then?
+快递小哥: 太大了，放不进去。您买的什么啊，这么重？|It's too big. It won't fit. What did you buy, anyway? It weighs a ton.
+王浩: 健身用的，我想在家锻炼锻炼。|Weights. I want to work out at home.
+快递小哥: 那正好，您下来搬，今天的锻炼就有了。|Perfect. Come down and carry it up, and there's your workout for today.
+王浩: 我现在在学校，六点才下课。能先放在楼下的水果店吗？|I'm on campus now, and I don't get out of class until six. Could you leave it at the fruit store downstairs?
+快递小哥: 我问问。老板，放您这儿行吗？他说行，不过他今天七点半关门。|Let me ask. Excuse me, can I leave this with you? He says fine, but he's closing at seven thirty today.
+王浩: 来得及，我下了课就回去，七点以前肯定到。谢谢小哥！|That's plenty of time. I'll head home straight after class, and I'll definitely be there before seven. Thanks!
+快递小哥: 您最好找个人一起搬，一个人上楼太危险了。|You'd better get someone to help you. It's too dangerous to take it up the stairs alone.
+王浩: 没问题，我室友林安在家，他力气挺大的。|No problem, my roommate Alex is home. He's pretty strong.
+快递小哥: 您室友？刚才有个小伙子下楼，看了看箱子上的名字，又看了看楼梯。|Your roommate? A young guy came down just now. He looked at the name on the box, and then he looked at the stairs.
+王浩: 对，那就是他！他说什么了？|Yes, that's him! What did he say?
+快递小哥: 他说，他不认识王浩。|He said he doesn't know any Wang Hao.
+## readcheck
+? 快递小哥为什么不送上楼？|Why won't the courier bring it upstairs?
++ 箱子太重，又没有电梯|The box is heavy and there's no elevator
+- 他找不到王浩住的楼|He can't find Wang Hao's building
+- 王浩还没有付钱|Wang Hao hasn't paid yet
+= 您住五楼，没有电梯，这个箱子四十公斤.
+? 箱子最后放在哪儿？|Where does the box end up?
+- 快递柜里|In the parcel locker
+- 王浩家门口|Outside Wang Hao's door
++ 楼下的水果店|At the fruit store downstairs
+= The owner says 行. It was too big for the locker.
+? 王浩最晚什么时候要去拿？|What's the latest he can pick it up?
+- 六点|6:00
+- 七点|7:00
++ 七点半|7:30
+= 他今天七点半关门. Six is when class ends, and seven is only his own estimate.
+? 室友为什么说不认识王浩？|Why did the roommate say he didn't know Wang Hao?
+- 他忘了王浩的名字|He'd forgotten Wang Hao's name
++ 他不想搬那么重的箱子|He didn't want to carry such a heavy box
+- 他以为快递送错了|He thought it was the wrong address
+= He looked at the name and then at the stairs: 又看了看楼梯.

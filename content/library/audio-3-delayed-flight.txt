@@ -1,0 +1,43 @@
+## goals
+Follow a flight delay through several announcements
+Understand one side of a phone call
+## scene
+An airport departure hall in the evening. A father is flying home to Chengdu. Each time there's an announcement, he calls home.
+## words
+航班|hángbān|n|flight|今天最后一个航班是十点的。|The last flight today is at ten.|坐航班, 航班晚点
+登机口|dēngjīkǒu|n|boarding gate (planes)|登机口换了，快看手机。|The gate's changed. Check your phone.|十五号登机口
+登机|dēngjī|v|to board a plane|开始登机了，别睡了。|They're boarding. Wake up.|开始登机
+抱歉|bàoqiàn|adj|sorry (formal)|很抱歉，今天的票已经卖完了。|We're very sorry, today's tickets are sold out.|非常抱歉
+## reading
+title: 今天几点能到家？|What time will I get home tonight?|airport announcements and calls
+广播：各位旅客，飞往成都的三八零五次航班，因为飞机晚到，起飞时间换到晚上八点。|Attention, passengers. Flight 3805 to Chengdu will now depart at 8 p.m. due to the late arrival of the aircraft.
+爸爸：喂，飞机晚了一个小时。你们先吃饭，给我留一点儿。|Hi, the plane's an hour late. You two go ahead and eat. Save me some.
+广播：三八零五次航班的旅客请注意。因为成都正在下大雨，飞机现在还不能起飞，非常抱歉。|Attention, passengers on Flight 3805. Because of heavy rain in Chengdu, the plane is still unable to take off. We're very sorry.
+广播：请到十五号登机口拿水和面包。新的时间，我们会马上告诉大家。|Water and bread are available at Gate 15. We'll announce the new departure time as soon as we have it.
+爸爸：还没飞呢。让女儿先睡吧，别等我了。我？我吃过了，面包，还行。|We still haven't taken off. Tell her to go to bed and not to wait up. Me? I've eaten. Bread. It was OK.
+广播：各位旅客，三八零五次航班现在开始登机。登机口换到了十九号，请准备好护照或者身份证。|Attention, passengers. Flight 3805 is now boarding. The gate has changed to Gate 19. Please have your passport or ID card ready.
+爸爸：喂，要起飞了！到家可能一点了，别来机场接我，我自己打车。|Hi, we're about to go! I probably won't be home till one. Don't come to the airport. I'll take a cab.
+爸爸：什么？她还没睡？你让她听电话。|What? She's still up? Put her on.
+女儿：爸爸，你的蛋糕我们还没吃呢，我要等你回来一起吃。|Daddy, we haven't touched your cake. I'm waiting till you're home so we can have it together.
+爸爸：蛋糕？……今天几号？哎呀，我自己都忘了！|Cake? ...What's the date today? Oh my gosh, I forgot it myself!
+## readcheck
+? 现在应该去几号登机口？|Which gate should passengers go to now?
+- 十五号|Gate 15
++ 十九号|Gate 19
+- 八号|Gate 8
+= 登机口换到了十九号. Gate 15 was for the water and bread.
+? 飞机第二次晚点是因为什么？|What caused the second delay?
+- 飞机还没到|The plane hadn't arrived
+- 旅客没到齐|Not all the passengers were there
++ 成都的天气不好|Bad weather in Chengdu
+= 因为成都正在下大雨. The plane's late arrival was the first reason.
+? 爸爸怎么从机场回家？|How will the father get home from the airport?
++ 坐出租车|By taxi
+- 他爱人来接他|His wife's picking him up
+- 坐最后一班地铁|On the last metro
+= 别来机场接我，我自己打车.
+? 女儿为什么不睡觉？|Why won't the daughter go to bed?
+- 她害怕下大雨|She's scared of the heavy rain
++ 今天是爸爸的生日|It's her father's birthday
+- 她没吃晚饭，饿了|She missed dinner and she's hungry
+= 你的蛋糕我们还没吃呢, and he realizes that he forgot 今天几号.
