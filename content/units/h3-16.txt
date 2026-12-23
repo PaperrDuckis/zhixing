@@ -103,7 +103,7 @@ Write to 陈雨欣 about your first day at work.|今天是我第一天上班！�
 title: 刘杰写给新同事的几句话|A few words from Liu Jie to new colleagues|colleague's tips
 林安，今天你问了我二十三个问题。我怕你明天还要问，就都写下来了。|Alex, you asked me twenty-three questions today. I was afraid you'd ask more tomorrow, so I've written it all down.
 一、关于时间。上班九点，可是周经理八点四十就到。你八点五十到最好。|1. About time. Work starts at nine, but Manager Zhou gets here at 8:40. Ten to nine is best for you.
-二、关于开会。地点常常会换，开会以前再看一遍邮件。经理不喜欢人说“我觉得”，她喜欢听“根据什么”。|2. About meetings. The venue often changes, so check your email again beforehand. The manager doesn't like people saying "I feel". She likes to hear what it's based on.
+二、关于开会。地点常常会换，开会以前再看一遍邮件。经理不喜欢人说“我觉得”，他喜欢听“根据什么”。|2. About meetings. The venue often changes, so check your email again beforehand. The manager doesn't like people saying "I feel". He likes to hear what it's based on.
 比如，别说“我觉得客人喜欢蓝色”，要说“十个客人中，有七个选了蓝色”。|For example, don't say, "I feel customers like blue." Say, "Seven customers out of ten chose blue."
 三、关于吃饭。中午十二点大家一起下楼。第一家面馆便宜，可是吃不饱；第二家菜单上有四川菜，我常去，你就别点了，太辣。|3. About food. At twelve we all go downstairs together. The first noodle place is cheap, but you won't get full. The second has Sichuan dishes on the menu. I go there a lot, but don't order them. They're too spicy.
 四、关于聊天儿。同事之间可以聊天气、电影、吃的。别问别人一个月拿多少钱。|4. About chatting. With colleagues you can talk about the weather, films and food. Don't ask anyone how much they earn.
@@ -115,7 +115,7 @@ title: 刘杰写给新同事的几句话|A few words from Liu Jie to new colleag
 - 我觉得这个灯很好看|I feel this lamp looks nice
 - 客人可能喜欢大碗|Customers might like big bowls
 + 二十个客人中，十五个选了小碗|Fifteen customers out of twenty chose the small bowl
-= She wants 根据什么: numbers, not feelings.
+= He wants 根据什么: numbers, not feelings.
 ? 林安下午三点有问题，应该怎么做？|Alex has a question at 3 p.m. What should he do?
 + 带咖啡去找刘杰|Take Liu Jie a coffee
 - 马上给周经理打电话|Phone Manager Zhou at once

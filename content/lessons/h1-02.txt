@@ -1,0 +1,42 @@
+## a
+scene: In 608, 苏菲 is looking at an old class photo on 王浩's wall.
+苏菲: 王浩，他们是谁？|Wang Hao, who are these people?
+王浩: 他们是我同学。这是我！|They're my classmates. This one's me!
+苏菲: 这是你？不是你！|That's you? No way!
+王浩: 是我！那是什么？那是我的名字！|It is! What's that there? That's my name!
+林安: 她们是谁？你的朋友吗？|Who are those girls? Friends of yours?
+王浩: 不是，她们是我朋友的朋友。|No, they're friends of a friend.
+苏菲: 你认识她们吗？|Do you know them?
+王浩: 认识，认识！她叫……她叫什么？|Sure, sure! Her name's… What IS her name?
+林安: 王浩，你不认识她们！|Wang Hao, you don't know them at all!
+? 他们是谁？|Who are the people in the photo?
+- 王浩的老师|Wang Hao's teachers
++ 王浩的同学|Wang Hao's classmates
+- 林安的朋友|Alex's friends
+= 王浩 says 他们是我同学. With people close to you, 的 can drop out.
+? 王浩不知道什么？|What doesn't Wang Hao know?
+- 他同学的名字|His own classmate's name
+- 苏菲的名字|Sophie's name
++ 她的名字|The girl's name
+= He starts 她叫…… and then has to ask 她叫什么？
+## c
+scene: At the dorm's front desk, 李女士 is checking who lives where. 苏菲 has come down with Alex.
+李女士: 你好！你叫什么？是哪国人？|Hello! What's your name? What country are you from?
+林安: 您好！我叫林安，是美国人。|Hello! I'm Lin An. I'm American.
+李女士: 好，林先生。你和谁住？|All right, Mr. Lin. Who do you live with?
+林安: 我和王浩住，那是我们的房间。|I live with Wang Hao. That's our room.
+李女士: 她是谁？你女朋友吗？|Who's this? Your girlfriend?
+林安: 不是，不是！她是我朋友，苏菲。|No, no! She's my friend, Sophie.
+李女士: 苏菲，他是你男朋友吗？|Sophie, is he your boyfriend?
+苏菲: 不是！李女士，我们是好朋友。|No! Ms. Li, we're good friends.
+李女士: 好，好，好……“好朋友”。|Sure, sure, sure… "Good friends."
+? 林安和谁住？|Who does Alex live with?
++ 王浩|Wang Hao
+- 苏菲|Sophie
+- 李女士|Ms. Li
+= He answers 我和王浩住.
+? 苏菲是谁？|Who is Sophie?
+- 林安的女朋友|Alex's girlfriend
+- 李女士的朋友|Ms. Li's friend
++ 林安的朋友|Alex's friend
+= Both of them say so: 她是我朋友 and 我们是好朋友.

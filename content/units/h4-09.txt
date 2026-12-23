@@ -13,12 +13,12 @@ It's nine at night, a week before the goods arrive. 刘杰 hasn't gone home on t
 厉害|lìhai|adj|severe; formidable, impressive|他感冒了，咳得很厉害。|He's got a cold and is coughing badly.|疼得厉害, 真厉害, 厉害的人
 放松|fàngsōng|v|to relax|泡个热水澡，全身都放松下来了。|After a hot bath my whole body relaxed.|放松一下, 放松心情, 别太放松
 轻松|qīngsōng|adj|relaxed; easy|考完试以后，大家都觉得轻松多了。|After the exams everyone felt much more relaxed.|轻松的工作, 很轻松, 轻松一点儿
-奖金|jiǎngjīn|n|bonus; prize money|年底的奖金他全给妈妈买了礼物。|He spent his whole year-end bonus on presents for his mum.|发奖金, 拿奖金, 一笔奖金
+奖金|jiǎngjīn|n|bonus; prize money|年底的奖金他全给妈妈买了礼物。|He spent his whole year-end bonus on presents for his mom.|发奖金, 拿奖金, 一笔奖金
 收入|shōurù|n|income|他除了工资，还有别的收入。|He has other income besides his salary.|收入高, 每月收入, 增加收入
 够|gòu|v|to be enough|三个菜够了，别点了。|Three dishes are enough. Don't order any more.|够吃, 钱够了, 够高
 不够|bùgòu|adv|not enough; insufficiently|这张床不够长，他的脚都在外面。|This bed isn't long enough; his feet stick out.|时间不够, 不够好, 睡得不够
 出差|chūchāi|v|to go on a business trip|爸爸出差回来，总会给我带好吃的。|When Dad comes back from a business trip, he always brings me something nice to eat.|去北京出差, 经常出差, 出差三天
-节假日|jiéjiàrì|n|public holidays|节假日火车票很难买，要早点儿准备。|Train tickets are hard to get on public holidays. Plan ahead.|节假日加班, 节假日休息
+节假日|jiéjiàrì|n|holidays|节假日火车票很难买，要早点儿准备。|Train tickets are hard to get on holidays. Plan ahead.|节假日加班, 节假日休息
 假日|jiàrì|n|holiday; day off|假日的早上，我可以睡到十点。|On a day off I can sleep till ten.|假日活动, 假日酒店, 过假日
 晚餐|wǎncān|n|dinner|今天的晚餐是我做的，你猜猜哪个菜最咸？|I made dinner tonight. Guess which dish is the saltiest?|吃晚餐, 晚餐时间, 准备晚餐
 早餐|zǎocān|n|breakfast|这家酒店的早餐七点到九点半。|Breakfast at this hotel is from seven to nine thirty.|吃早餐, 免费早餐, 早餐店
@@ -26,7 +26,7 @@ It's nine at night, a week before the goods arrive. 刘杰 hasn't gone home on t
 快餐|kuàicān|n|fast food|天天吃快餐，你不腻吗？|Fast food every day? Don't you get sick of it?|快餐店, 吃快餐, 中式快餐
 头痛|tóutòng|adj|having a headache; troublesome|昨晚只睡了三个小时，今天头痛了一天。|I only slept three hours last night and I've had a headache all day.|有点儿头痛, 头痛药, 让人头痛
 痛|tòng|adj|painful; sore|我打了一下午电脑，手腕很痛。|I typed all afternoon and my wrist really hurts.|肚子痛, 很痛, 不痛了
-躺|tǎng|v|to lie (down)|周末我什么都不想做，就想躺在沙发上。|At weekends I don't want to do anything but lie on the sofa.|躺下, 躺在床上, 躺一会儿
+躺|tǎng|v|to lie (down)|周末我什么都不想做，就想躺在沙发上。|On weekends I don't want to do anything but lie on the sofa.|躺下, 躺在床上, 躺一会儿
 醒|xǐng|v|to wake up; to be awake|昨天夜里下大雨，我醒了好几次。|It poured last night and I woke up several times.|睡醒, 醒来, 叫醒
 梦|mèng|n|dream|我做了一个很奇怪的梦，梦里猫会说上海话。|I had a very strange dream in which my cat spoke Shanghainese.|一个梦, 好梦, 梦见
 做梦|zuòmèng|v|to dream|要考试了，我做梦都在写汉字。|With exams coming, I'm writing characters even in my dreams.|做梦梦见, 经常做梦, 别做梦了
@@ -35,14 +35,14 @@ It's nine at night, a week before the goods arrive. 刘杰 hasn't gone home on t
 减轻|jiǎnqīng|v|to lighten; to ease|听听音乐可以减轻压力。|Listening to music can ease stress.|减轻压力, 减轻重量, 减轻工作
 感受|gǎnshòu|n|feeling; experience|搬到上海三年了，说说你的感受吧。|You've lived in Shanghai for three years. Tell us how you've found it.|真实的感受, 说说感受, 别人的感受
 心情|xīnqíng|n|mood|天气一好，我的心情也跟着好了。|When the weather's good, my mood improves with it.|心情很好, 影响心情, 没心情
-继续|jìxù|v|to continue|先吃饭吧，吃完再继续写。|Eat first, then carry on writing afterwards.|继续工作, 继续努力, 继续下去
+继续|jìxù|v|to continue|先吃饭吧，吃完再继续写。|Eat first, then carry on writing afterward.|继续工作, 继续努力, 继续下去
 暂时|zànshí|adv|for the time being|我暂时住在朋友家，找到房子就搬。|I'm staying at a friend's for the moment. I'll move when I find a place.|暂时不能, 暂时没有, 暂时休息
-暂停|zàntíng|v|to pause; to suspend|电影先暂停一下，我去拿点儿喝的。|Pause the film a second, I'm going to get something to drink.|暂停服务, 按暂停, 比赛暂停
+暂停|zàntíng|v|to pause; to suspend|电影先暂停一下，我去拿点儿喝的。|Pause the movie a second, I'm going to get something to drink.|暂停服务, 按暂停, 比赛暂停
 脾气|píqi|n|temper|他脾气很好，谁也没见过他生气。|He's so good-tempered that nobody has ever seen him angry.|发脾气, 脾气大, 脾气不好
 老|lǎo|adv|always; constantly|你别老坐着，起来走走。|Don't just sit there all the time. Get up and walk about.|老迟到, 老忘记, 老说这个
 老是|lǎoshì|adv|always (doing something annoying)|这台电脑老是自己关机，该换了。|This computer keeps shutting itself down. It's time to replace it.|老是忘, 老是下雨, 老是这样
 不断|bùduàn|adv|constantly; without stopping|他不断地看手机，好像在等谁的电话。|He kept looking at his phone as if he was waiting for someone's call.|不断提高, 不断努力, 不断变化
-苦|kǔ|adj|bitter; hard|这药太苦了，吃完给我一块糖。|This medicine is so bitter. Give me a sweet afterwards.|很苦, 苦瓜, 生活很苦
+苦|kǔ|adj|bitter; hard|这药太苦了，吃完给我一块糖。|This medicine is so bitter. Give me a piece of candy afterward.|很苦, 苦瓜, 生活很苦
 烦恼|fánnǎo|n|worry; vexation|每个年龄都有每个年龄的烦恼。|Every age has its own worries.|有烦恼, 忘掉烦恼, 工作上的烦恼
 亮|liàng|adj|bright; lit|都半夜了，他房间的灯还亮着。|It's the middle of the night and his light is still on.|很亮, 灯亮了, 天亮
 活|huó|v|to live; to be alive|那棵树三年没浇水，竟然还活着。|That tree hasn't been watered in three years, and it's actually still alive.|活到九十岁, 活着, 活鱼
@@ -59,8 +59,8 @@ It's nine at night, a week before the goods arrive. 刘杰 hasn't gone home on t
 旁白: 办公室里忽然安静了。刘杰从来没有对林安发过脾气。|The office goes quiet. Liu Jie has never lost his temper with Alex before.
 刘杰: ……对不起。我不是气你。我是困死了，心情不好。|… Sorry. I'm not angry with you. I'm just dead tired and in a bad mood.
 林安: 没关系。你最近是不是压力太大了？|It's all right. Have you been under too much pressure lately?
-刘杰: 上个星期，我爸给我打电话，说我妈住院了，手术很顺利，让我别担心。|Last week my dad rang to say Mum was in hospital. The operation went well and I shouldn't worry.
-刘杰: 我说我马上回成都。他说：“你忙你的，这边有我。”结果我就真的没回去。|I said I'd come straight back to Chengdu. He said, "You get on with your work, I'm here." And I actually didn't go.
+刘杰: 上个星期，我爸给我打电话，说我妈住院了，手术很顺利，让我别担心。|Last week my dad called to say Mom was in the hospital. The operation went well and I shouldn't worry.
+刘杰: 我说我马上回成都。他说：“你忙你的，这边有我。”结果我就真的没回去。|I said I'd come straight back to Chengdu. He said, "You focus on your work, I'm here." And I actually didn't go.
 林安: 你为什么不告诉周经理？|Why didn't you tell Manager Zhou?
 刘杰: 货下周就到，我走了，谁干活儿？再说，现在收入也不高，我还想拿年底的奖金呢。|The goods arrive next week. If I go, who does the work? Besides, my income isn't great, and I want that year-end bonus.
 旁白: 林安没说话。他把刘杰的电脑轻轻地关上了。|Alex says nothing. He gently closes Liu Jie's laptop.
@@ -82,7 +82,7 @@ It's nine at night, a week before the goods arrive. 刘杰 hasn't gone home on t
 = V + 你的 means "just get on with it". He adds 别等我.
 ? 刘杰的妈妈怎么了？|What has happened to Liu Jie's mother?
 - 她来上海看他了|She has come to Shanghai to see him
-+ 她住院做了手术|She was in hospital for an operation
++ 她住院做了手术|She was in the hospital for an operation
 - 她工作压力太大|She is stressed at work
 = 我妈住院了，手术很顺利.
 ? 刘杰为什么没告诉经理？|Why hasn't Liu Jie told the manager?
@@ -90,7 +90,7 @@ It's nine at night, a week before the goods arrive. 刘杰 hasn't gone home on t
 - 他爸爸不让他说|His father told him not to
 + 他怕没人干活儿，也怕拿不到奖金|He worries about the work and the bonus
 = 我走了，谁干活儿？……我还想拿年底的奖金呢.
-? 周经理知道以后做了什么？|What did Manager Zhou do when he found out?
+? 周经理知道以后做了什么？|What did Manager Zhou do when she found out?
 + 让人给刘杰订票回家|Had a ticket home booked for him
 - 让刘杰下周再走|Asked him to wait till next week
 - 减少了他的奖金|Cut his bonus
@@ -111,7 +111,7 @@ You go ahead and watch TV, don't mind me.|你看你的电视，别管我。/ 你
 If it's expensive, it's expensive. I'll buy it anyway.|贵就贵吧，我还是要买。/ 贵就贵吧，我买了。/ 贵就贵吧，我还是买。
 He keeps forgetting to turn off the lights.|他老是忘记关灯。/ 他老忘关灯。/ 他老是忘了关灯。/ 他总是忘记关灯。
 ## culture
-996 and what came after|"996", working nine to nine, six days a week, became shorthand for tech-industry overtime around 2019. In 2021 China's Supreme People's Court stated plainly that it's illegal, and labour law sets limits and pay for extra hours. Practice still varies a great deal by industry, city and boss. 辛苦了 is what you say to a colleague who has stayed late or finished a hard job. It means "that was tough, thank you", and it's never the wrong thing to say.
+996 and what came after|"996", working nine to nine, six days a week, became shorthand for tech-industry overtime around 2019. In 2021 China's Supreme People's Court stated plainly that it's illegal, and labor law sets limits and pay for extra hours. Practice still varies a great deal by industry, city and boss. 辛苦了 is what you say to a colleague who has stayed late or finished a hard job. It means "that was tough, thank you", and it's never the wrong thing to say.
 ## speak
 A colleague looks worn out and keeps saying she's fine. Say what you've noticed, offer to take over one thing, and send her home.|你这几天都是最后一个走，脸色也不太好。别说没事儿了，我看你困得厉害。这张表我来做，你回家好好睡一觉，明天再继续。工作是做不完的。
 ## write
@@ -119,17 +119,17 @@ Text your manager to ask for tomorrow off. You've had a headache for three days.
 ## reading
 title: 刘杰的手机笔记|Notes on Liu Jie's phone|private notes
 星期一|Monday
-加班到十点半。早餐：咖啡。午餐：面包。晚餐：咖啡和面包。累得连话都不想说。地铁上困死了，坐过了三站。回来的末班车没有了，只好打车，八十块。今天等于白干。|Worked till half past ten. Breakfast: coffee. Lunch: bread. Dinner: coffee and bread. Too tired even to talk. So sleepy on the metro that I went three stops too far. By then the last train back had gone, so I had to take a taxi: eighty yuan. I may as well have worked for nothing.
+加班到十点半。早餐：咖啡。午餐：面包。晚餐：咖啡和面包。累得连话都不想说。地铁上困死了，坐过了三站。回来的末班车没有了，只好打车，八十块。今天等于白干。|Worked till ten thirty. Breakfast: coffee. Lunch: bread. Dinner: coffee and bread. Too tired even to talk. So sleepy on the subway that I went three stops too far. By then the last train back had gone, so I had to take a taxi: eighty yuan. I may as well have worked for nothing.
 星期二|Tuesday
 还是加班。十点，同学在群里发了去海边的照片。我告诉自己：他们玩儿他们的，我干我的。可是一个晚上，我看了那张照片六次。|Worked late again. At ten a classmate posted seaside photos in the group chat. I told myself: they're having their fun, I'm doing my work. But I looked at that photo six times in one evening.
 星期三|Wednesday
-夜里两点还睡不着。明明很累，一躺下，脑子却不断地转：货、表格、电话、货……好不容易睡着了，做梦还在数杯子，数到三千八百个，闹钟响了。早上照镜子，差点儿没认出自己来。|Still awake at two in the morning. I'm so tired, but the moment I lie down my mind keeps spinning: goods, tables, phone calls, goods… When I finally fell asleep I was counting cups in my dream. I'd got to 3,800 when the alarm went off. In the mirror this morning I almost didn't recognise myself.
+夜里两点还睡不着。明明很累，一躺下，脑子却不断地转：货、表格、电话、货……好不容易睡着了，做梦还在数杯子，数到三千八百个，闹钟响了。早上照镜子，差点儿没认出自己来。|Still awake at two in the morning. I'm so tired, but the moment I lie down my mind keeps spinning: goods, tables, phone calls, goods… When I finally fell asleep I was counting cups in my dream. I'd gotten to 3,800 when the alarm went off. In the mirror this morning I almost didn't recognize myself.
 星期四|Thursday
 对林安发了脾气。他没有错，错的是我。我以前最讨厌的就是压力一大就骂人的人，没想到今天自己也成了这样。他却把我的电脑关了，说剩下的他来做。这个朋友，我交对了。|Lost my temper with Alex. He'd done nothing wrong. I had. People who shout at others when they're stressed are the ones I've always hated most, and today I turned into one. And he just closed my laptop and said he'd do the rest. I chose the right friend there.
 星期五，在回成都的高铁上|Friday, on the high-speed train to Chengdu
-窗外的山越来越多。手机一直没响，我反而不习惯了。我想，公司没有我一个星期，也不会关门；可是妈妈醒来的时候，床边只有爸爸一个人。这几年，我老是说“等忙完这一段就回去”，然而忙完一段，还有下一段。那“以后”到底是什么时候？|More and more mountains outside the window. My phone hasn't rung once, and I'm not used to it. The company won't close if I'm away for a week. But when Mum woke up, there was only Dad by her bed. For years I've kept saying "I'll go back once this busy patch is over". Yet after every busy patch there's another. So when exactly is "later"?
+窗外的山越来越多。手机一直没响，我反而不习惯了。我想，公司没有我一个星期，也不会关门；可是妈妈醒来的时候，床边只有爸爸一个人。这几年，我老是说“等忙完这一段就回去”，然而忙完一段，还有下一段。那“以后”到底是什么时候？|More and more mountains outside the window. My phone hasn't rung once, and I'm not used to it. The company won't close if I'm away for a week. But when Mom woke up, there was only Dad by her bed. For years I've kept saying "I'll go back once this busy patch is over". Yet after every busy patch there's another. So when exactly is "later"?
 星期六|Saturday
-睡了十一个小时。妈妈让我帮她把苹果洗了，然后把最大的那个给了我。她说：“瘦了就瘦了吧，回来多吃点儿。”|Slept eleven hours. Mum asked me to wash some apples, then gave me the biggest one. "So you've got thin," she said. "Never mind. Eat more while you're home."
+睡了十一个小时。妈妈让我帮她把苹果洗了，然后把最大的那个给了我。她说：“瘦了就瘦了吧，回来多吃点儿。”|Slept eleven hours. Mom asked me to wash some apples, then gave me the biggest one. "So you've gotten thin," she said. "Never mind. Eat more while you're home."
 新的规定，写给自己：一，每周最多加两次班；二，每天坐下来吃一顿热的；三，每个月回一次家，车票先买好，否则又会“没时间”。|New rules, to myself: one, overtime at most twice a week; two, sit down to one hot meal a day; three, home once a month. Buy the ticket first, or I'll "have no time" again.
 ## readcheck
 ? 星期三晚上，刘杰怎么了？|What happened to Liu Jie on Wednesday night?
@@ -142,7 +142,7 @@ title: 刘杰的手机笔记|Notes on Liu Jie's phone|private notes
 - 他把表格做错了|He got the tables wrong
 - 他坐地铁坐过了站|He missed his stop
 = 最讨厌的就是压力一大就骂人的人，没想到今天自己也成了这样.
-? 在高铁上，刘杰想明白了什么？|What does Liu Jie realise on the train?
+? 在高铁上，刘杰想明白了什么？|What does Liu Jie realize on the train?
 - 公司没有他不行|The company can't do without him
 - 他应该换一个轻松的工作|He should find an easier job
 + 忙的时候没有结束，回家不能一直等|There's never an end to being busy, so home can't wait

@@ -5,13 +5,13 @@ Tell a firm "no" from a polite one
 ## scene
 周经理 wants to sell the thermos only in black and white. Alex thinks that's a mistake. Saying so is another matter.
 ## words
-意见|yìjiàn|n|opinion; complaint|大家对食堂有很多意见，尤其是价格。|Everyone has a lot of complaints about the canteen, especially the prices.|提意见, 有意见, 听听你的意见
+意见|yìjiàn|n|opinion; complaint|大家对食堂有很多意见，尤其是价格。|Everyone has a lot of complaints about the cafeteria, especially the prices.|提意见, 有意见, 听听你的意见
 尽管|jǐnguǎn|conj|although; even though|尽管外面很冷，他还是每天出去跑步。|Although it's cold out, he still goes running every day.|尽管……还是……, 尽管很累
 然而|ránér|conj|however (written)|他准备了一年，然而考试那天却生病了。|He prepared for a year. However, on the day of the exam he fell ill.|然而事实上, 然而没有人知道
 却|què|adv|but; yet (after the subject)|我叫他早点儿来，他却十点才到。|I told him to come early, yet he didn't show up till ten.|却没有, 却不知道, 却忘了
 不过|bùguò|conj|but; though (softer than 但是)|这家店有点儿远，不过味道是真好。|This place is a bit far, but the food really is good.|不过没关系, 不过还可以
 看法|kànfǎ|n|view; way of seeing something|你对大学生打工有什么看法？|What do you think about students having part-time jobs?|不同的看法, 说说看法, 看法一样
-反对|fǎnduì|v|to oppose; to be against|我想养狗，全家只有妈妈反对。|I want to get a dog. Mum's the only one in the family who's against it.|反对意见, 坚决反对, 没人反对
+反对|fǎnduì|v|to oppose; to be against|我想养狗，全家只有妈妈反对。|I want to get a dog. Mom's the only one in the family who's against it.|反对意见, 坚决反对, 没人反对
 支持|zhīchí|v|to support|不管你选哪个学校，我们都支持你。|Whichever school you choose, we'll support you.|支持你, 得到支持, 互相支持
 建议|jiànyì|v|to suggest; suggestion|医生建议他每天走一万步。|The doctor suggested he walk ten thousand steps a day.|提建议, 好建议, 我建议
 考虑|kǎolǜ|v|to consider; to think over|这件事我得考虑两天再回答你。|I need to think about this for a couple of days before I answer you.|认真考虑, 考虑清楚, 考虑一下
@@ -24,19 +24,19 @@ Tell a firm "no" from a polite one
 相同|xiāngtóng|adj|identical; the same|这两个词的意思相同，用法却不一样。|These two words mean the same but are used differently.|相同的看法, 完全相同, 颜色相同
 改|gǎi|v|to change; to correct|你帮我改一下这封信，看看有没有错字。|Could you correct this letter for me and see if there are any wrong characters?|改时间, 改主意, 改错字
 改变|gǎibiàn|v|to change; to alter|那次旅行改变了他对生活的看法。|That trip changed his outlook on life.|改变计划, 改变习惯, 有很大的改变
-敢|gǎn|aux|to dare|晚上一个人看这部电影，你敢吗？|Would you dare watch this film alone at night?|不敢说, 敢不敢, 我可不敢
+敢|gǎn|aux|to dare|晚上一个人看这部电影，你敢吗？|Would you dare watch this movie alone at night?|不敢说, 敢不敢, 我可不敢
 勇敢|yǒnggǎn|adj|brave|小女孩儿打针的时候没哭，真勇敢。|The little girl didn't cry when she had her injection. How brave!|勇敢的孩子, 勇敢地说
-批评|pīpíng|v|to criticise|他迟到了三次，被老师批评了。|He was late three times and got told off by the teacher.|批评学生, 受到批评, 批评他几句
+批评|pīpíng|v|to criticize|他迟到了三次，被老师批评了。|He was late three times and got scolded by the teacher.|批评学生, 受到批评, 批评他几句
 冷静|lěngjìng|adj|calm; level-headed|你先冷静一下，想想钱包最后放在哪儿了。|Calm down first and think where you last put your wallet.|很冷静, 保持冷静, 冷静地想
-讨厌|tǎoyàn|v|to dislike; to hate|我最讨厌在电影院里打电话的人。|What I hate most is people who make phone calls in the cinema.|讨厌下雨, 让人讨厌, 很讨厌
+讨厌|tǎoyàn|v|to dislike; to hate|我最讨厌在电影院里打电话的人。|What I hate most is people who make phone calls in the movie theater.|讨厌下雨, 让人讨厌, 很讨厌
 怀疑|huáiyí|v|to doubt; to suspect|我怀疑这封邮件是假的，你别点开。|I suspect this email is fake. Don't open it.|怀疑他, 让人怀疑, 我怀疑
 判断|pànduàn|v|to judge; to decide|听声音，你能判断他是哪儿的人吗？|Can you tell from his voice where he's from?|判断对错, 做判断, 很难判断
 交流|jiāoliú|v|to exchange (ideas); to communicate|我们每周见一次面，交流学习经验。|We meet once a week to swap study tips.|文化交流, 跟人交流, 互相交流
 说法|shuōfǎ|n|way of saying something; version|这个菜的名字有好几种说法。|There are several stories about how this dish got its name.|不同的说法, 这种说法, 换个说法
 同样|tóngyàng|adj|same; equally|同样的话，她说出来就很好听。|The same words sound lovely when she says them.|同样的问题, 同样重要, 用同样的办法
 放弃|fàngqì|v|to give up|学游泳学了三次都没学会，我快放弃了。|I've tried three times to learn to swim and still can't. I'm about to give up.|放弃机会, 不要放弃, 放弃比赛
-耐心|nàixīn|adj|patient; patience|她教孩子写字很有耐心，从来不生气。|She's very patient when she teaches the children to write, and never gets cross.|有耐心, 耐心等一等, 耐心听完
-对|duì|prep|to; towards; about|经常喝酒对身体不好。|Drinking often is bad for your health.|对我很好, 对……感兴趣, 对工作认真
+耐心|nàixīn|adj|patient; patience|她教孩子写字很有耐心，从来不生气。|She's very patient when she teaches the children to write, and never gets mad.|有耐心, 耐心等一等, 耐心听完
+对|duì|prep|to; toward; about|经常喝酒对身体不好。|Drinking often is bad for your health.|对我很好, 对……感兴趣, 对工作认真
 不必|bùbì|adv|need not|只是一个小感冒，不必去医院。|It's only a slight cold. There's no need to go to hospital.|不必担心, 不必客气, 不必着急
 不满|bùmǎn|adj|dissatisfied|顾客等了一个小时，非常不满。|The customers had waited an hour and were very unhappy.|对……不满, 表示不满, 不满的样子
 真正|zhēnzhèng|adj|real; genuine|能在你困难的时候帮你的，才是真正的朋友。|Someone who helps you in hard times is a real friend.|真正的原因, 真正的朋友, 真正理解
@@ -49,42 +49,42 @@ Tell a firm "no" from a polite one
 是否|shìfǒu|adv|whether or not (formal)|请告诉我们您是否参加明天的晚会。|Please let us know whether you'll be attending tomorrow's party.|是否同意, 是否需要, 是否正确
 指出|zhǐchū|v|to point out|老师指出了我作文里的三个问题。|The teacher pointed out three problems in my essay.|指出错误, 指出问题, 有人指出
 ## story
-周经理: 新杯子的颜色我决定了，黑色和白色。大家有什么意见吗？|I've decided on the colours for the new thermos: black and white. Any comments?
+周经理: 新杯子的颜色我决定了，黑色和白色。大家有什么意见吗？|I've decided on the colors for the new thermos: black and white. Any comments?
 旁白: 没有人说话。林安看了看刘杰，刘杰看着自己的本子。|Nobody speaks. Alex looks at Liu Jie. Liu Jie looks at his notebook.
-林安: 经理，我反对！这两个颜色太无聊了！|Sir, I object! Those two colours are so boring!
+林安: 经理，我反对！这两个颜色太无聊了！|Manager Zhou, I object! Those two colors are so boring!
 旁白: 会议室里忽然非常安静。|The meeting room suddenly goes very quiet.
 周经理: ……我知道了。今天先到这儿。|… Noted. That's all for today.
 刘杰: 林安，你真勇敢。上次敢这么说的人，现在在别的公司上班。|Alex, that was brave. The last person who dared talk like that works at another company now.
-林安: 可是他问我们有没有意见啊！在美国，大家都是直接说的。|But he asked if we had comments! In the US people just say it.
-刘杰: 问题不是你有意见，是你的态度。你说“太无聊了”，他听到的是“你没有想法”。|The problem isn't that you had an opinion, it's how you put it. You said "so boring". What he heard was "you have no ideas".
-林安: 那我怎么办？尽管他是经理，我却真的觉得他错了。|Then what do I do? He may be the manager, but I really do think he's wrong.
-刘杰: 那就别在大家面前说，去他办公室说。先说他对的地方，再说你担心的事，最后给一个建议。|Then don't say it in front of everybody. Go to his office. Start with what he got right, then say what worries you, and finish with a suggestion.
+林安: 可是她问我们有没有意见啊！在美国，大家都是直接说的。|But she asked if we had comments! In the US people just say it.
+刘杰: 问题不是你有意见，是你的态度。你说“太无聊了”，她听到的是“你没有想法”。|The problem isn't that you had an opinion, it's how you put it. You said "so boring". What she heard was "you have no ideas".
+林安: 那我怎么办？尽管她是经理，我却真的觉得她错了。|Then what do I do? She may be the manager, but I really do think she's wrong.
+刘杰: 那就别在大家面前说，去她办公室说。先说她对的地方，再说你担心的事，最后给一个建议。|Then don't say it in front of everybody. Go to her office. Start with what she got right, then say what worries you, and finish with a suggestion.
 旁白: 下午四点，林安敲了敲周经理的门。|At four in the afternoon Alex knocks on Manager Zhou's door.
-林安: 经理，您现在方便吗？关于颜色，我想再跟您交流一下。|Sir, is this a good moment? I'd like to talk to you a bit more about the colours.
+林安: 经理，您现在方便吗？关于颜色，我想再跟您交流一下。|Manager Zhou, is this a good moment? I'd like to talk to you a bit more about the colors.
 周经理: 坐。冷静了？|Sit down. Calmer now?
 林安: 是。上午我说话不太礼貌，对不起。您选黑色和白色，我理解，这两个颜色卖得最稳，费用也最低。|Yes. I wasn't very polite this morning. I'm sorry. I understand why you chose black and white. They sell the most steadily and cost the least.
 周经理: 说下去。|Go on.
 林安: 不过，我有一点儿担心。调查的时候，二十五岁以下的人有一半说，家里的杯子不是黑的就是白的，看不出是谁的。|I do have one worry, though. In the survey, half the under-25s said that all the cups at home are either black or white and you can't tell whose is whose.
 周经理: 这个我没注意到。你的建议呢？|I hadn't noticed that. What do you suggest?
-林安: 还是以黑白为主，再加一种绿色，先只做五百个，看看是否有人买。|Keep black and white as the main colours, and add one green. Only five hundred to start with, to see if anyone buys it.
+林安: 还是以黑白为主，再加一种绿色，先只做五百个，看看是否有人买。|Keep black and white as the main colors, and add one green. Only five hundred to start with, to see if anyone buys it.
 周经理: ……五百个，可以试试。林安，我不怕反对意见，我怕的是没有理由的反对意见。|… Five hundred. That's worth trying. Alex, I'm not afraid of objections. What I'm afraid of is objections without reasons.
-旁白: 林安笑着走出办公室，刘杰却还在怀疑：“他真的没批评你？”|Alex comes out smiling. Liu Jie, though, still has his doubts: "He really didn't tell you off?"
+旁白: 林安笑着走出办公室，刘杰却还在怀疑：“她真的没批评你？”|Alex comes out smiling. Liu Jie, though, still has his doubts: "She really didn't yell at you?"
 ## check
 ? 开会的时候，大家为什么都不说话？|Why did nobody speak in the meeting?
 - 他们都没听懂|They hadn't understood
 + 他们可能有看法，但是不敢说|They may have had views but didn't dare say so
 - 他们都特别喜欢黑色|They all loved black
-= 刘杰 stares at his notebook, then says afterwards 上次敢这么说的人，现在在别的公司上班.
+= 刘杰 stares at his notebook, then says afterward 上次敢这么说的人，现在在别的公司上班.
 ? 刘杰觉得林安的问题是什么？|What does Liu Jie think Alex did wrong?
 + 说话的态度不对|The way he said it
 - 不应该有意见|He shouldn't have an opinion
 - 没有看调查结果|He hadn't read the survey results
 = 问题不是你有意见，是你的态度.
-? 林安在办公室里先说了什么？|What did Alex say first about the colours in the office?
+? 林安在办公室里先说了什么？|What did Alex say first about the colors in the office?
 - 绿色杯子的好处|The advantages of green
 - 年轻人的意见|What young people think
 + 他理解经理为什么选黑白|That he understands the choice of black and white
-= After apologising he says 您选黑色和白色，我理解, then moves on with 不过.
+= After apologizing he says 您选黑色和白色，我理解, then moves on with 不过.
 ? 林安最后的建议是什么？|What does Alex finally suggest?
 - 只做绿色的|Make only green ones
 + 加一种绿色，先少做一点儿|Add green, in small numbers first
@@ -92,7 +92,7 @@ Tell a firm "no" from a polite one
 = 还是以黑白为主，再加一种绿色，先只做五百个.
 ? 周经理真正不喜欢的是什么？|What does Manager Zhou really dislike?
 - 年轻人提建议|Young people making suggestions
-- 有人去他的办公室|People coming to his office
+- 有人去她的办公室|People coming to her office
 + 没有理由的反对|Objections without reasons
 = 我不怕反对意见，我怕的是没有理由的反对意见.
 ## natural
@@ -111,7 +111,7 @@ What's your view on this matter?|你对这件事有什么看法？/ 对这件事
 I suggest we consider it for two more days.|我建议我们再考虑两天。/ 我建议再考虑两天。
 Running is good for your health, but don't overdo it.|跑步对身体有好处，不过别跑太多。/ 跑步对身体好，不过不要跑太多。/ 跑步对身体有好处，不过不要太累。
 ## culture
-Losing face, and saving it|面子 isn't an exotic code. Nobody anywhere enjoys being contradicted in front of twenty people. What differs is how often it's treated as avoidable. In many Chinese workplaces it's normal to agree in the meeting, then raise doubts privately before or afterwards. Younger teams and tech firms can be much blunter. A question often works better than a statement: 如果做绿色的，会不会有困难？ lets your manager reach the idea without having to retreat.
+Losing face, and saving it|面子 isn't an exotic code. Nobody anywhere enjoys being contradicted in front of twenty people. What differs is how often it's treated as avoidable. In many Chinese workplaces it's normal to agree in the meeting, then raise doubts privately before or afterward. Younger teams and tech firms can be much blunter. A question often works better than a statement: 如果做绿色的，会不会有困难？ lets your manager reach the idea without having to retreat.
 ## speak
 Your teacher wants to move the class trip to exam week. In private, disagree politely: show you understand, state your worry, suggest an alternative.|老师，您想让大家一起去旅行，我们都很高兴。不过，我有一点儿担心，那个星期有三门考试，很多同学可能去不了。能不能改到考试之后的那个周末？我可以帮忙问问大家的时间。
 ## write
@@ -121,19 +121,19 @@ title: 该不该当面反对老板？|Should you disagree with your boss face to
 提问|The question
 工作半年了，上周开会的时候，老板的想法明显有问题，可是没有一个人说话。我想说，却不敢。回家以后越想越难受。尽管我是新人，但是我也想把事情做好。如果是你，你会当面说吗？|I've been working for six months. In a meeting last week my boss's idea clearly had a problem, but not one person spoke up. I wanted to, but didn't dare. The more I thought about it at home, the worse I felt. I may be new, but I want things to go well too. If it were you, would you say it to his face?
 回答一（三百二十人同意）|Answer 1 (320 agree)
-我当了十年经理，说说我的看法。我不怕别人反对我，我讨厌的是会上大家都点头，会后却到处说我错了。不过，方法很重要。请别说“这样不行”，说“这样做，会不会出现某某问题？”意思相同，听的人感觉却完全不一样。|I've been a manager for ten years, so here's my view. I'm not afraid of being disagreed with. What I hate is when everyone nods in the meeting and then goes round afterwards saying I'm wrong. But how you do it matters. Please don't say "this won't work". Say "if we do it this way, might such-and-such happen?" It means the same, but feels completely different to the person listening.
+我当了十年经理，说说我的看法。我不怕别人反对我，我讨厌的是会上大家都点头，会后却到处说我错了。不过，方法很重要。请别说“这样不行”，说“这样做，会不会出现某某问题？”意思相同，听的人感觉却完全不一样。|I've been a manager for ten years, so here's my view. I'm not afraid of being disagreed with. What I hate is when everyone nods in the meeting and then goes around afterward saying I'm wrong. But how you do it matters. Please don't say "this won't work". Say "if we do it this way, might such-and-such happen?" It means the same, but feels completely different to the person listening.
 回答二（二百零五人同意）|Answer 2 (205 agree)
 我的意见正好相反。要是公司真的尊重员工，就应该谁都能直接说。我以前的公司很“客气”，有问题没人敢提，结果去年关门了。现在的公司每次开会都有一个人专门负责提反对意见，这个月是我，下个月是他。这样，反对就不是对人，而是工作的一部分。|I think just the opposite. If a company really respects its staff, anyone should be able to speak up directly. My last company was very "polite": nobody dared mention problems, and it closed down last year. In my present company, someone at every meeting is given the job of raising objections: me this month, someone else next month. That way an objection isn't aimed at a person, it's part of the work.
 回答三（九十八人同意）|Answer 3 (98 agree)
 关键是先判断老板是什么样的人。有的人可以当面说，有的人要在办公室里慢慢说，还有的人，写邮件最好。刚工作半年，不必着急，多看看别人怎么说，再决定自己怎么做。|The key is to work out what sort of person your boss is. Some you can tell to their face, some you need to talk to quietly in their office, and with some an email is best. After only six months there's no need to rush. Watch how others do it, then decide.
 回答四（七十六人同意）|Answer 4 (76 agree)
-我来说说坏处吧。去年我在会上直接指出了经理的错误，尽管我说的都对，经理的态度却变了，很长时间都不太跟我说话。后来我才明白，我改变不了别人，只能改变自己的说法。现在我会先问：“您看我这样理解对不对？”|Let me tell you about the downside. Last year I pointed out my manager's mistake right there in a meeting. Everything I said was correct, but his attitude changed and he hardly spoke to me for a long time. Later I realised that I can't change other people, only the way I put things. Now I start by asking: "Have I understood this correctly?"
+我来说说坏处吧。去年我在会上直接指出了经理的错误，尽管我说的都对，经理的态度却变了，很长时间都不太跟我说话。后来我才明白，我改变不了别人，只能改变自己的说法。现在我会先问：“您看我这样理解对不对？”|Let me tell you about the downside. Last year I pointed out my manager's mistake right there in a meeting. Everything I said was correct, but his attitude changed and he hardly spoke to me for a long time. Later I realized that I can't change other people, only the way I put things. Now I start by asking: "Have I understood this correctly?"
 提问人的回复|The questioner's reply
 谢谢大家！我今天去办公室跟老板说了。他听完笑了，说：“你怎么不早说？”|Thanks, everyone! I went to the boss's office and told him today. He listened, laughed and said: "Why didn't you say so sooner?"
 ## readcheck
 ? 第一个回答的人最讨厌什么？|What does the first person hate most?
 - 有人在会上反对他|People opposing him in meetings
-+ 会上不说，会后说他错了|Silence in the meeting, complaints afterwards
++ 会上不说，会后说他错了|Silence in the meeting, complaints afterward
 - 新人提意见|New staff making comments
 = 会上大家都点头，会后却到处说我错了.
 ? 第二个人现在的公司有什么特别的做法？|What is unusual about the second person's present company?

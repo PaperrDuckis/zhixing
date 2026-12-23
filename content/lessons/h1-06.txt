@@ -1,0 +1,43 @@
+## a
+scene: In 608, Alex can't find his new cup. 王浩's half of the room is no help.
+林安: 王浩，我的杯子在哪儿？|Wang Hao, where's my cup?
+王浩: 在桌子上。|On the table.
+林安: 桌子上有面包，有苹果。杯子在哪里？|There's bread on the table, and there are apples. Where's the cup?
+王浩: 在那边，椅子下边。|Over there, under the chair.
+林安: 椅子下边是你的包子！|What's under the chair is your steamed buns!
+王浩: 包子在那儿？太好了！|So THAT'S where they are? Great!
+林安: 王浩，我的杯子！|Wang Hao, my cup!
+王浩: 你的杯子……在这儿，在我这边。|Your cup… it's here, on my side.
+林安: 杯子里有什么？|What's in it?
+王浩: 我的牛奶。你喝吗？|My milk. Want some?
+? 椅子下边有什么？|What is under the chair?
+- 杯子|The cup
+- 面包|Bread
++ 包子|Steamed buns
+= Alex looks and finds 椅子下边是你的包子.
+? 林安的杯子在哪儿？|Where is Alex's cup?
+- 在桌子上|On the table
++ 在王浩那儿|Wang Hao has it
+- 在椅子下边|Under the chair
+= 王浩 finally admits 在这儿，在我这边, and it's full of his milk.
+## c
+scene: A few days later, a new student stops Alex on campus to ask for directions. Alex is delighted: he knows this one.
+女同学: 对不起，请问，书店在哪儿？|Sorry, excuse me, where's the bookstore?
+林安: 你找什么书？学校里有两个书店。|What book are you looking for? There are two bookstores on campus.
+女同学: 我找一本汉语书。|I'm looking for a Chinese textbook.
+林安: 在后边的书店！我和你去！|That's in the bookstore out back! I'll go with you!
+女同学: 太好了，谢谢你！|Great, thank you!
+旁白: 现在，他们在学校外边。|Now they're standing outside the campus gates.
+女同学: 同学，这是学校外边，书店在里边……|Um, this is outside campus. The bookstore's inside…
+林安: 对不起，对不起！|I'm so sorry!
+女同学: 没关系。前边那个饭店好吗？我们去吃饭！|That's OK. Is that restaurant up ahead any good? Let's go eat!
+? 她在找什么？|What is she looking for?
++ 书店|The bookstore
+- 饭店|A restaurant
+- 学校|The university
+= She asks 书店在哪儿？ because she needs 一本汉语书.
+? 现在他们在哪儿？|Where do they end up?
+- 在书店里|In the bookstore
+- 在书店后边|Behind the bookstore
++ 在学校外边|Outside the campus
+= The narrator says 他们在学校外边, although the bookstore is 在里边.

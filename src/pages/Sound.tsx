@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from 'react'
 import { C, getUnit } from '../lib/content'
 import { t } from '../lib/store'
-import { canRecognise, clipUrl, decode } from '../lib/audio'
+import { canRecognize, clipUrl, decode } from '../lib/audio'
 import { contour } from '../lib/pitch'
 import { clean } from '../lib/grade'
 import { db, newId } from '../lib/db'
@@ -17,7 +17,7 @@ const pairs = () => { const m = new Map<string, Word[]>(); for (const w of two()
 export default function Sound() {
   const m = useMemo(pairs, [])
   return <Page en="Pronunciation" zh="发音" up="#/practice"><p className="mb-5">{t('Listen, copy, record, compare. The app measures the pitch of your voice and draws it against the model. It doesn’t grade you: no number here pretends to be a pronunciation score.', '听、跟读、录音、对比。应用只测量音高曲线，不打分。')}</p>
-    <h2 className="mb-2 text-xl">{t('Tone pairs', '双音节声调')}</h2><p className="small muted mb-3">{t('Mandarin is mostly two-syllable words, so practise tones in pairs. Row: first tone. Column: second tone.', '行为第一个字的声调，列为第二个字。')}</p>
+    <h2 className="mb-2 text-xl">{t('Tone pairs', '双音节声调')}</h2><p className="small muted mb-3">{t('Mandarin is mostly two-syllable words, so practice tones in pairs. Row: first tone. Column: second tone.', '行为第一个字的声调，列为第二个字。')}</p>
     <div className="overflow-x-auto"><table className="w-full min-w-[21rem] table-fixed border-separate border-spacing-1.5 text-center"><thead><tr><th className="w-9" />{[1, 2, 3, 4, 5].map(b => <th key={b} className="font-normal text-ink2"><span className="inline-block" aria-label={t(...TN(b))}><ToneMark n={b} /></span></th>)}</tr></thead><tbody>{[1, 2, 3, 4].map(a => <tr key={a}><th className="font-normal text-ink2"><span className="inline-block" aria-label={t(...TN(a))}><ToneMark n={a} /></span></th>{[1, 2, 3, 4, 5].map(b => { const w = m.get(`${a}${b}`)?.[0]; return <td key={b} className="p-0"><a href={`#/pair/${a}${b}`} className="card block px-1 py-2 hover:border-jade" aria-label={`${t(...TN(a))} + ${t(...TN(b))}`}><span lang="zh" className="block text-lg leading-tight">{w?.w ?? '—'}</span><span className="block truncate text-xs text-ink2">{w?.py}</span></a></td> })}</tr>)}</tbody></table></div>
     <H en="Listening drills" zh="听辨" /><div className="card rows"><Row href="#/ear/tones" title={t('Which tones?', '听声调')} sub={t('Hear a word, mark both tones', '听词标调')} /><Row href="#/ear/minimal" title={t('Minimal pairs', '最小对立')} sub="zh/z · ch/c · sh/s · j/zh · q/ch · x/sh · r/l · n/l · an/ang · en/eng · in/ing · u/ü" /><Row href="#/ear/pinyin" title={t('Write what you hear', '听写拼音')} sub={t('Type the pinyin with tones', '写出拼音和声调')} /></div>
     <H en="Rules of connected speech" zh="变调" /><div className="card rows"><Row href="#/unit/f04" title={t('Tone changes: 3+3, 不, 一', '三声变调、不、一')} /><Row href="#/unit/f01" title={t('The four tones from the start', '四声入门')} /></div>
@@ -38,9 +38,9 @@ export function Say({ w }: { w: string }) {
   return <Page en="Say it" zh="练发音" up>{opts.length > 1 && <Seg label={t('What to say', '内容')} v={x} set={sx} opts={opts} />}<div className="my-5 flex items-start gap-2"><div className="flex-1">{x === w ? <><p className="hero-zh" lang="zh">{w}</p><p className="text-lg text-jade">{word?.py}</p></> : <Zh tk={word!.tk} cls="big" aid="pinyin" />}<p className="muted">{x === w ? word?.en : word?.ex}</p></div><Speak text={x} /><Speak text={x} slow /></div>
     {x === w && word && <p className="mb-4 flex flex-wrap gap-4">{syllables(word.py).map((y, i) => <span key={i} className="text-center"><span className="inline-block text-jade"><ToneMark n={y.tone} /></span><span className="small block">{y.mark}</span></span>)}</p>}
     <Recorder onBlob={blob} onText={sh} />{err && <p className="small mt-2 text-red">{err}</p>}
-    {heard !== null && <p className="mt-3 rounded-xl bg-sage px-4 py-3">{t('Speech recognition heard ', '语音识别听到：')}<Zh x={heard} cls="sm" />{clean(heard) === clean(x) ? t('. That matches.', '，一致。') : t('. Different from the target; that can be you or the recogniser.', '，与目标不同（也可能是识别错误）。')}</p>}
+    {heard !== null && <p className="mt-3 rounded-xl bg-sage px-4 py-3">{t('Speech recognition heard ', '语音识别听到：')}<Zh x={heard} cls="sm" />{clean(heard) === clean(x) ? t('. That matches.', '，一致。') : t('. Different from the target; that can be you or the recognizer.', '，与目标不同（也可能是识别错误）。')}</p>}
     {(ref || mine) && <Contours a={ref} b={mine} />}
-    {!canRecognise() && <p className="small muted mt-3">{t('Speech recognition isn’t available in this browser, so only recording and pitch are shown.', '此浏览器不支持语音识别。')}</p>}<p className="small muted mt-3">{t('Recordings stay in memory on this page and are never uploaded by this app. If your browser does the recognition, its maker may process the audio.', '录音只在本页面内存中，应用不会上传。浏览器自带的语音识别可能由其厂商处理。')}</p></Page>
+    {!canRecognize() && <p className="small muted mt-3">{t('Speech recognition isn’t available in this browser, so only recording and pitch are shown.', '此浏览器不支持语音识别。')}</p>}<p className="small muted mt-3">{t('Recordings stay in memory on this page and are never uploaded by this app. If your browser does the recognition, its maker may process the audio.', '录音只在本页面内存中，应用不会上传。浏览器自带的语音识别可能由其厂商处理。')}</p></Page>
 }
 function Contours({ a, b }: { a: (number | null)[] | null; b: (number | null)[] | null }) {
   const W = 640, HT = 220, all = [...(a ?? []), ...(b ?? [])].filter((x): x is number => x !== null), hi = Math.max(6, ...all), lo = Math.min(-6, ...all), y = (v: number) => 14 + (hi - v) / (hi - lo) * (HT - 28)

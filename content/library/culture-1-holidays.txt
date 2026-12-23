@@ -1,0 +1,32 @@
+## goals
+Know the main public holidays and what to say on them
+## scene
+苏菲 is planning a cheap, quiet trip in the first week of October. 陈雨欣 has some bad news.
+## words
+春节|Chūnjié|n|Spring Festival; Chinese New Year|春节我们都回家。|We all go home for Spring Festival.|过春节
+中秋节|Zhōngqiūjié|n|Mid-Autumn Festival|中秋节晚上，大家一起看月亮。|On the evening of Mid-Autumn Festival everyone looks at the moon together.|中秋节快乐
+国庆节|Guóqìngjié|n|National Day (1 October)|国庆节人太多了。|It's far too crowded at National Day.|国庆节放假
+放假|fàngjià|v|to have a holiday|明天放假，不上课。|It's a holiday tomorrow. No classes.|放假七天
+## story
+苏菲: 雨欣，十月一号没有课！我想去北京，人少，很好玩儿吧？|Yuxin, there's no class on 1 October! I'm going to Beijing. It'll be quiet and fun, won't it?
+陈雨欣: 人少？苏菲，那是国庆节！全中国的人都放假！|Quiet? Sophie, that's National Day! The whole of China's on holiday!
+苏菲: 啊？那火车票呢？|What? What about train tickets, then?
+陈雨欣: 你看，没有了，没有了，也没有了。|Look: sold out, sold out, sold out too.
+苏菲: 那你去哪儿？|So where are you going?
+陈雨欣: 我在家睡觉，看电影，和爸爸妈妈吃饭。|I'm staying at home to sleep, watch films and eat with my mum and dad.
+苏菲: 听起来很好！我能去你家吗？|That sounds great! Can I come to yours?
+陈雨欣: 来吧！我爸爸最喜欢做菜给人吃。|Do! There's nothing my dad likes more than cooking for people.
+## check
+? 十月一号是什么节？|Which holiday is on 1 October?
+- 春节|Spring Festival
+- 中秋节|Mid-Autumn Festival
++ 国庆节|National Day
+= 那是国庆节！全中国的人都放假！
+? 苏菲最后去哪儿？|Where does Sophie go in the end?
++ 陈雨欣家|Chen Yuxin's home
+- 北京|Beijing
+- 电影院|The cinema
+= The trains are full. 我能去你家吗？ — 来吧！
+## culture
+The year in holidays|Spring Festival (春节) is the big one. It falls between late January and mid-February, and people travel home for the New Year's Eve dinner. Some restaurants and small shops close for a week or more. On New Year's Day and the days after, say 新年快乐 or 过年好. Qingming, in early April, is for visiting family graves, so don't wish anyone a "happy" one. Around 1 May there's the Labour Day holiday. The Dragon Boat Festival (端午节), in late May or June, means 粽子, rice wrapped in leaves. Mid-Autumn Festival (中秋节), in September or early October, means mooncakes, the full moon and family. National Day starts on 1 October and brings about a week off. Dates for the traditional festivals follow the lunar calendar and move each year. The government publishes the exact holiday schedule for the following year, usually in the autumn, so check it before you book anything. Ethnic minority communities also have important festivals of their own.
+Two surprises|The first surprise is 调休. To make a long holiday, some weekend days before or after it may become working days, and you may find yourself in class on a Sunday. Most people grumble about it, and your phone calendar will usually show it. The second is the crowds. In the National Day week and at Spring Festival, train tickets can sell out within minutes, hotel prices go up and famous places fill to the limit. Many Shanghai people stay at home and enjoy a quieter city, or travel a week later. If you're invited to someone's home for a festival, it's a real honour. Bring fruit or something for the children, and expect questions about your studies, your salary plans and your love life. How people celebrate varies: some families cook for three days, others book a restaurant, and more and more spend the holiday travelling. Ask 你们家怎么过？ and you'll get stories.

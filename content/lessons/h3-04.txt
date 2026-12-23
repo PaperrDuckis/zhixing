@@ -1,0 +1,55 @@
+## a
+scene: The night before the interview. Wang Hao plays the manager so that Alex can practice.
+王浩: 我是王经理。你先出去，然后再进我的办公室。|I'm Manager Wang. First go out, then come into my office.
+林安: 这不是咱们家的沙发吗？|Isn't this our sofa?
+王浩: 认真一点儿！第一个问题：你为什么迟到？|Take this seriously! First question: why are you late?
+林安: 我没迟到，我就住在这儿！|I'm not late. I live here!
+王浩: 第二个问题：你了解我们公司吗？|Second question: how well do you know our company?
+林安: 很了解。你们公司昨天的碗还没洗。|Very well. Your company still hasn't washed yesterday's dishes.
+王浩: 嗯……你对别人要求很高啊。|Hmm… You ask a lot of other people.
+林安: 王浩，你能不能问一个简单的？|Wang Hao, can you ask me an easy one?
+王浩: 行。为什么要把这个机会给你？|Sure. Why should we give you this opportunity?
+林安: 因为我很努力，也很……很……|Because I'm hard-working, and I'm also very… very…
+王浩: 你看，这个最简单，你不会回答！|See? That's the easiest one, and you can't answer it!
+林安: 再来一次！你让我先想一想。|One more time! Let me think first.
+王浩: 你慢慢想。想好以前，先给经理倒杯水。|Take your time. And while you're thinking, get the manager a glass of water.
+? 王浩的“办公室”在哪儿？|Where is Wang Hao's "office"?
+- 在学校里|At school
+- 在卫生间里|In the bathroom
++ 在家里的沙发上|On the sofa at home
+= Alex asks 这不是咱们家的沙发吗？
+? 林安没回答好哪个问题？|Which question does Alex fail to answer well?
++ 为什么要给他机会|Why he should get the opportunity
+- 他为什么迟到|Why he's late
+- 他了不了解公司|Whether he knows the company
+= He gets as far as 因为我很努力，也很……很…… and then runs out of words.
+## c
+scene: The following Tuesday, the receptionist at Xinyue Home calls Alex. He's on a crowded bus.
+小吴: 您好，我是新月家居的小吴。请问是林安吗？|Hello, this is Xiao Wu from Xinyue Home. Is this Alex?
+林安: 是我！不好意思，我在公交车上，听不太清楚。|Speaking! Sorry, I'm on the bus. I can't hear you very clearly.
+小吴: 没关系。经理想了解一下您的成绩。|That's all right. The manager would like to know about your grades.
+林安: 我的城市？我来自芝加哥，那儿风很大。|My city? I come from Chicago. It's very windy there.
+小吴: 不是城市，是成绩，考试的成绩！|Not your city. Your grades, your exam grades!
+林安: 啊，成绩！大概都在八十五分以上。|Oh, my grades! They're all around eighty-five or above.
+小吴: 好的，请发到我们的邮箱。您会几门外语？|Great. Please send them to our email address. How many foreign languages do you speak?
+林安: 这是个难题……汉语也是外语吗？|That's a tough one… Does Chinese count as a foreign language?
+小吴: 对您来说，是啊。|For you? Yes.
+林安: 那就一门。我对法语也感兴趣，可是只会说“你好”。|Then just one. I'm interested in French, too, but all I can say is "hello."
+小吴: 好，我都写下来了。三个工作日以后告诉您。|OK, I've got it all down. We'll let you know in three business days.
+林安: 三个工作日……那是星期五？|Three business days… So, Friday?
+小吴: 对。还有，刚才广播说“同济大学到了”，您不下车吗？|Right. Also, the announcement just said "Tongji University." Aren't you getting off?
+? 小吴说“成绩”，林安听成了什么？|Xiao Wu says 成绩. What does Alex hear instead?
++ 城市|City
+- 生日|Birthday
+- 名字|Name
+= He starts talking about Chicago: 我的城市？ The two words, chéngjì and chéngshì, sound alike on a noisy bus.
+? 林安要把什么发给公司？|What does Alex have to send the company?
+- 护照的照片|A photo of his passport
++ 考试成绩|His exam grades
+- 他会的外语|A list of his languages
+= 考试的成绩……请发到我们的邮箱.
+? 小吴最后为什么问林安下不下车？|Why does Xiao Wu ask at the end whether Alex is getting off?
+- 她在车站等他|She's waiting for him at the stop
+- 她听不清楚他说话|She can't hear what he's saying
++ 她听见他的站到了|She heard his stop announced
+= 刚才广播说“同济大学到了”: over the phone she was listening more carefully than he was.

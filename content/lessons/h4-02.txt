@@ -1,0 +1,59 @@
+## a
+scene: The evening before the mall survey, Alex tries out his questions on Auntie Zhang while she folds wontons.
+林安: 张阿姨，我明天去商场做市场调查，先问问您，行吗？|Auntie Zhang, I'm doing a market survey at the mall tomorrow. Can I try it on you first?
+张阿姨: 你问吧，我一边包一边说。|Ask away. I can talk while I fold.
+林安: 您家里大约有几个保温杯？|About how many thermoses do you have at home?
+张阿姨: 我数数啊……七个左右吧，都是超市送的。|Let me count… around seven. The supermarket gave them all away free.
+林安: 七个！那您每天用几个？|Seven! And how many do you use every day?
+张阿姨: 一个也不用。我开面馆的，碗还少吗？|None. I run a noodle shop. Do I look short of bowls?
+林安: ……那这张表格我怎么填写啊？|… Then how do I fill in this form?
+张阿姨: 别填了，该我问你了。你们那个杯子，价格是多少？|Leave it. My turn to ask. What's the price of this cup of yours?
+林安: 还没定，反正不会超过一百块。|It isn't set yet. It won't be over a hundred, anyway.
+张阿姨: 一百块！够吃五碗面了！|A hundred! That's five bowls of noodles!
+林安: 可是阿姨，一个好杯子至少能用十年呢。|But Auntie, a good cup will last you at least ten years.
+张阿姨: 那你们的顾客十年才来一次？我的顾客天天来！|So your customers come back once every ten years? Mine come back every day!
+林安: 您等一下，这句话我得记下来。|Hang on, I have to write that down.
+? 张阿姨家的保温杯是从哪儿来的？|Where did Auntie Zhang's thermoses come from?
+- 她在网上买的|She bought them online
+- 顾客忘在店里的|Customers left them in the shop
++ 超市送的|They were free from the supermarket
+= 七个左右吧，都是超市送的.
+? 张阿姨一碗面大约多少钱？|About how much is a bowl of noodles at Auntie Zhang's?
++ 二十块|20 yuan
+- 五十块|50 yuan
+- 一百块|100 yuan
+= 一百块 is 够吃五碗面, so a bowl is about twenty.
+? 最后张阿姨想说什么？|What is Auntie Zhang's point at the end?
+- 保温杯质量不好|Thermoses are badly made
++ 她的生意更好，顾客常常来|Her business is better: customers keep coming back
+- 林安应该多来吃面|Alex should come and eat more often
+= A cup that lasts ten years sells once in ten years; 我的顾客天天来.
+## c
+scene: Two in the afternoon at the mall. Shoppers rush by, but Alex notices a bench full of people who aren't going anywhere.
+林安: 刘杰，走过去的人，基本上都拒绝我。可是你看，那边坐着一排人，一个都没动过。|Liu Jie, basically everyone who walks by turns me down. But look, there's a whole row of people sitting there who haven't moved.
+刘杰: 那些男士啊？他们的太太在逛街，他们负责拿包。|Those gentlemen? Their wives are shopping. They're in charge of holding the bags.
+林安: 那他们有的是时间！先生您好，我们做个调查，三分钟以内就能做完。|Then they've got all the time in the world! Hello, sir, we're doing a survey. It'll take less than three minutes.
+中年男士: 三十分钟都行。小伙子，坐，坐。|Thirty's fine too. Sit down, young man, sit down.
+林安: 谢谢！您平时常常购物吗？|Thank you! Do you shop often?
+中年男士: 我不购物，我付钱。|I don't shop. I pay.
+林安: 那……您觉得一个保温杯多少钱合适？|Then… what do you think is the right price for a thermos?
+中年男士: 低价的我不敢买，高价的我太太不让买。|I don't dare buy a cheap one, and my wife won't let me buy an expensive one.
+林安: 我写“一百块左右”吧。您的年龄……不方便的话，可以不说。|I'll put "around a hundred." And your age… you don't have to say if you'd rather not.
+中年男士: 有什么不能说的？四十八。不过一会儿我太太来了，你可千万别问她。|Why wouldn't I? Forty-eight. But when my wife gets here, whatever you do, don't ask her.
+刘杰: 林安，太好了，旁边又坐下来三位！我估计今天男性的人数差不多了。|Alex, great news, three more just sat down! I figure we'll have enough men today.
+中年男士: 哎，小伙子，别走啊！还有别的问题吗？|Hey, young man, don't go! Got any more questions?
+? 那些男士为什么坐在那儿？|Why are those men sitting there?
+- 他们在等林安调查|They're waiting to be surveyed
++ 他们在等逛街的太太|They're waiting for their wives, who are shopping
+- 他们走累了，要回家|They're tired and heading home
+= 他们的太太在逛街，他们负责拿包.
+? 那位先生愿意做调查吗？|How does the man feel about doing the survey?
++ 很愿意，他正没事儿做|Glad to: he has nothing else to do
+- 不愿意，他没有时间|Unwilling: he has no time
+- 不愿意，他怕花钱|Unwilling: he's afraid it'll cost him
+= 三十分钟都行, and at the end he doesn't want them to leave.
+? 他说千万别问太太什么？|What must they not ask his wife?
+- 她花了多少钱|How much she spent
+- 她喜欢什么颜色|What color she likes
++ 她的年龄|Her age
+= They're talking about 年龄 when he says 你可千万别问她.

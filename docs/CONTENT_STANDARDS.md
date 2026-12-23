@@ -8,7 +8,7 @@ Nothing here has been reviewed by a professional Mandarin editor; `reviewed: no`
 - Standard mainland Mandarin, simplified characters, full-width Chinese punctuation (，。？！“”：).
 - Sentences a Chinese person would really say. Prefer short, concrete, specific lines over textbook filler.
   Bad: 我有一本书。 Better: 你的书怎么在我包里？
-- English is natural British/American-neutral English, not word-for-word glosses.
+- English is natural American English (apartment, elevator, Mom, soccer, color, practice), not word-for-word glosses.
 - Never put pinyin in Chinese lines: the compiler adds it.
 - Avoid stereotypes. Culture notes say who, where and when ("many people in Shanghai…"), and mention variation by age/region/relationship.
 - Known vocabulary: a unit may use words from its own level and below. Names and at most ~8% of other words may be new.
@@ -83,6 +83,23 @@ title: 中文标题|English title|type
 | HSK 4 | 16-24 lines | 450-700 | 5 | 4 | 3 | 4 | 5 |
 In `check`/`readcheck` the `+` line is correct; vary its position; wrong options must be plausible and clearly wrong per the text.
 Readings are varied documents: diary, chat log, notice, menu, email, listing, review, news-style item, letter, itinerary.
+
+## Lesson dialogues `content/lessons/<unit id>.txt`
+Every HSK unit has four lessons. Lesson 2 has the unit story, lesson 4 the reading; lessons 1 and 3 each get a short dialogue here.
+```
+## a
+scene: One English sentence.
+王浩: 你有水吗？|Got any water?
+? 王浩想要什么？|What does Wang Hao want?
++ 水|Water
+- 茶|Tea
+- 钱|Money
+= He asks 你有水吗.
+## c
+(same)
+```
+`a` recycles words from the FIRST half of the unit's `## words` list, `c` from the SECOND half (as many as sound natural, 6 or more) and the unit's grammar.
+8-10 lines at HSK 1-2, 10-14 at HSK 3-4. 2-3 questions each, `+` in varying positions. It is a new moment around the unit's story, not a retelling of it.
 
 ## Grammar file `content/grammar/level-N.txt`
 ```

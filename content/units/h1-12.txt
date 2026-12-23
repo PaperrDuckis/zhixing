@@ -41,12 +41,12 @@ Friday afternoon. 陈雨欣 has planned the perfect Saturday at the Bund (外滩
 张阿姨: 哎呀，雨真大！来，喝点儿热茶。|Goodness, what rain! Here, have some hot tea.
 林安: 王浩，我的伞呢？|Wang Hao, where's my umbrella?
 王浩: 你的伞……我知道在哪儿！我下个星期给你！|Your umbrella… I know where it is! I'll give it to you next week!
-陈雨欣: 没事，下个星期六我们再去外滩。大家周末见！|Never mind, we'll go to the Bund next Saturday instead. See you all at the weekend!
+陈雨欣: 没事，下个星期六我们再去外滩。大家下个周末见！|Never mind, we'll go to the Bund next Saturday instead. See you all next weekend!
 ## check
 ? 他们为什么不去外滩了？|Why aren't they going to the Bund any more?
 + 下雨了|It's raining
 - 王浩没起床|Wang Hao isn't up
-- 陈雨欣生病了|Chen Yuxin is ill
+- 陈雨欣生病了|Chen Yuxin is sick
 = Alex calls: 雨很大，我们还去外滩吗？ and 陈雨欣 says 不去外滩了.
 ? 王浩为什么起床了？|Why does Wang Hao get up?
 - 他想去外滩|He wants to go to the Bund
@@ -64,7 +64,7 @@ Friday afternoon. 陈雨欣 has planned the perfect Saturday at the Bund (外滩
 - 明年|Next year
 = 下个星期六我们再去外滩.
 ## natural
-我们不去外滩了。|外滩去不成了。|The Bund's off.|去不成了 says a plan has fallen through because of circumstances. You'll hear it often; at this level just recognise it.
+我们不去外滩了。|外滩去不成了。|The Bund's off.|去不成了 says a plan has fallen through because of circumstances. You'll hear it often; at this level just recognize it.
 请你不要迟到。|别迟到啊！|Don't be late!|不要 is clear and standard. Between friends, 别 is shorter and, with 啊, warmer.
 ## fix
 昨天我想去外滩，现在我不去。|昨天我想去外滩，现在我不去了。|A plan has changed, so put 了 at the end: 不去了 means "not going any more".
@@ -73,32 +73,32 @@ Friday afternoon. 陈雨欣 has planned the perfect Saturday at the Bund (外滩
 ## translate
 It's raining now! (It wasn't before.)|下雨了！/ 下雨了。/ 外边下雨了。/ 外边下雨了！/ 现在下雨了。
 Let's go to the shop to buy some fruit.|我们去商店买水果吧。/ 我们去商店买一些水果吧。/ 我们去商店买一点儿水果吧。/ 我们去商店买点儿水果吧。
-Don't talk in the cinema.|不要在电影院说话。/ 不要在电影院里说话。/ 在电影院不要说话。/ 在电影院里不要说话。/ 请不要在电影院里说话。
+Don't talk in the movie theater.|不要在电影院说话。/ 不要在电影院里说话。/ 在电影院不要说话。/ 在电影院里不要说话。/ 请不要在电影院里说话。/ 别在电影院说话。/ 别在电影院里说话。/ 请不要在电影院说话。
 I'm not going any more. I'm too tired.|我不去了，我太累了。/ 我不去了，太累了。
 ## culture
 Making and changing plans|Among students, weekend plans are usually made late and loosely, often the evening before, in a group chat. Changing them isn't rude if you say so early. A soft maybe such as 到时候再说吧 ("let's see when the time comes") often means "probably not". Shanghai's rainy season, 梅雨, runs from about mid-June to early July, and typhoons can arrive in late summer. Shops, restaurants and metro stations often have shared umbrellas, so nobody needs to stay wet, or to take a roommate's umbrella and keep it.
 ## speak
 You planned to go out with friends today but the weather has changed. Tell them, and suggest something else.|大家早！外边下雨了，雨很大。我们今天不去外滩了，好吗？我们去看电影吧！下午两点在电影院见，不要来晚了！
 ## write
-Write to a friend at home about your life in Shanghai: new friends, weather, and what you do each week.|我在上海三个月了。我认识了很多新朋友，他们人都很好。现在天气有点儿冷，常下雨。我星期一到星期四上课，星期六和朋友去玩。你什么时候来上海？
+Write to a friend at home about your life in Shanghai: new friends, weather, and what you do each week.|我来上海两个月了。我认识了很多新朋友，他们人都很好。现在天气有点儿冷，常下雨。我星期一到星期四上课，星期六和朋友去玩。你什么时候来上海？
 ## reading
 title: 给妹妹的信|A letter to my sister|letter
 林美，你好！|Dear Mei,
-我来上海三个月了，现在是十二月，天气冷了。|I've been in Shanghai for three months. It's December now, and it's turned cold.
+我来上海两个月了，现在是十一月，天气冷了。|I've been in Shanghai for two months. It's November now, and it's turned cold.
 第一个月，我不认识路，听不懂老师说什么。|In the first month I didn't know my way around and couldn't understand what my teacher said.
 现在我能去饭店点菜，能坐出租车，还能和张阿姨说很多话。|Now I can order in a restaurant, take a taxi, and chat away with Auntie Zhang.
 王浩是我最好的朋友。他爱吃、爱睡觉，还爱用我的东西！|Wang Hao is my best friend. He loves eating, loves sleeping, and loves using my things!
-昨天下雨了，我没有伞，因为我的伞在他那儿。|It rained yesterday and I had no umbrella, because he's got mine.
+昨天下雨了，我没有伞，因为我的伞在他那儿。|It rained yesterday and I had no umbrella, because he has mine.
 你明年来中国玩吧！不要忘了学汉语！|Come and visit China next year! And don't forget to study your Chinese!
 哥哥 林安|Your brother, Alex
 ## readcheck
 ? 林安来上海多长时间了？|How long has Alex been in Shanghai?
 - 一个月|One month
-+ 三个月|Three months
++ 两个月|Two months
 - 一年|One year
-= 我来上海三个月了.
+= 我来上海两个月了.
 ? 林安现在能做什么？|What can Alex do now?
-- 用汉语写电影|Write films in Chinese
+- 用汉语写电影|Write movies in Chinese
 - 开出租车|Drive a taxi
 + 在饭店点菜|Order in a restaurant
 = 现在我能去饭店点菜，能坐出租车. He takes taxis; he doesn't drive them.

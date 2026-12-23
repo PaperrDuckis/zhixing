@@ -3,16 +3,16 @@ Change the first of two third tones automatically
 Choose yī, yí or yì, and bù or bú, by ear
 Know which changes are written in pinyin and which are not
 ## scene
-Baggage reclaim. The suitcases are late. 马女士's six-year-old grandson, who slept through the whole flight, is now wide awake. He has been listening to Alex say 你好, and he has some corrections.
+Baggage claim. The suitcases are late. 马女士's six-year-old grandson, who slept through the whole flight, is now wide awake. He has been listening to Alex say 你好, and he has some corrections.
 ## teach
 Two third tones in a row|When two third tones meet, the first becomes a second tone: 你好 is written nǐ hǎo but said ní hǎo. It isn't optional or fast speech; everyone does it. Pinyin keeps the original mark, so you have to make the change yourself.
 Before any other tone, stay low|A third tone before a first, second, fourth or neutral tone is just low, with no rise: 老师, 美国, 米饭, 奶奶. So a third tone is really a full dip only at the end of a phrase. Most third tones you say in a day are either low or changed to second.
 Longer chains go by meaning|With three or more third tones, group the words first. In 我很好, 很好 belongs together, so you get wǒ hén hǎo, or wó hén hǎo when speaking fast. In 展览馆, the group is 展览 plus 馆, so both of the first two rise: zhánlánguǎn. When in doubt, speak in groups of two.
-一 changes with its neighbour|Alone, in numbers and in dates, 一 is first tone: 一二三, 十一, 一月, 第一. Before a fourth tone it is second: 一个 yí gè, 一块 yí kuài. Before a first, second or third tone it is fourth: 一天 yì tiān, 一年 yì nián, 一本 yì běn.
+一 changes with its neighbor|Alone, in numbers and in dates, 一 is first tone: 一二三, 十一, 一月, 第一. Before a fourth tone it is second: 一个 yí gè, 一块 yí kuài. Before a first, second or third tone it is fourth: 一天 yì tiān, 一年 yì nián, 一本 yì běn.
 一个 is a fourth-tone case|个 often sounds neutral in fast speech, but it is underlyingly fourth tone, gè. That's why 一个 is yí gè. The same goes for 一下 yíxià and 一样 yíyàng.
 不 has only two forms|不 is fourth tone, bù, except before another fourth tone, where it becomes second: 不是 bú shì, 不要 búyào, 不对 bú duì. Before the other tones nothing changes: 不吃, 不来, 不好.
 In the middle, both go light|Between two copies of a verb or adjective, 一 and 不 lose their tone: 看一看 kàn yi kàn, 好不好 hǎo bu hǎo. Say them quickly and lightly.
-What this app shows|The pinyin in this course gives dictionary tones: nǐ hǎo, yī gè, bù shì. That's how dictionaries, textbooks and typing work. In this unit only, sets labelled "spoken" show what you actually say.
+What this app shows|The pinyin in this course gives dictionary tones: nǐ hǎo, yī gè, bù shì. That's how dictionaries, most textbooks and typing work. In this unit only, sets labelled "spoken" show what you actually say.
 ## drills
 spoken: third + third|你好|ní hǎo|hello
 spoken: third + third|很好|hén hǎo|very good
@@ -57,7 +57,7 @@ spoken: light in the middle|是不是|shì bu shì|is it or not?
 林安: 一天，一个。我一天吃一个苹果。|One day, one. I eat one apple a day.
 小朋友: 很好！你不是中国人吗？|Very good! Aren't you Chinese?
 林安: 不是，我是美国人。你是老师吗？|No, I'm American. Are you a teacher?
-小朋友: 我不是老师，我是小学生！|I'm not a teacher, I'm in primary school!
+小朋友: 我不是老师，我是小学生！|I'm not a teacher, I'm in elementary school!
 ## check
 ? 说“你好”的时候，“你”是第几声？|When you say 你好, which tone is 你?
 - 第一声|First

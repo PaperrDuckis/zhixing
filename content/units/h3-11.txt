@@ -29,9 +29,9 @@ The end of term is in sight, and Alex can't decide whether to go home or stay on
 长|zhǎng|v|to grow; to grow up to look|才一年不见，孩子就长这么高了！|It's only been a year, and the child's grown this tall!|长大, 长高, 长得很漂亮
 容易|róngyì|adj|easy|这件事说起来容易，做起来难。|This is easy to talk about and hard to do.|很容易, 容易生病, 不容易
 ## story
-旁白: 星期三下午，林安在李老师的办公室门口站了五分钟才进去。|Wednesday afternoon. Alex stands outside Mr Li's office for five minutes before going in.
+旁白: 星期三下午，林安在李老师的办公室门口站了五分钟才进去。|Wednesday afternoon. Alex stands outside Professor Li's office for five minutes before going in.
 李老师: 坐吧。椅子上的书，你放在地上就行。|Have a seat. Just put the books on that chair on the floor.
-林安: 李老师，这个学期快结束了。我不知道应该回美国，还是在上海再学一年。|Mr Li, term's nearly over. I don't know whether I should go back to the US or study in Shanghai for another year.
+林安: 李老师，这个学期快结束了。我不知道应该回美国，还是在上海再学一年。|Professor Li, term's nearly over. I don't know whether I should go back to the US or study in Shanghai for another year.
 李老师: 你自己怎么想？|What do you think yourself?
 林安: 我爸爸认为我应该回去，早点儿读完大学。我妈妈觉得都可以，我高兴就好。|My dad believes I should go back and finish university sooner. My mum feels either is fine, as long as I'm happy.
 李老师: 我问的是你。|I was asking about you.
@@ -39,7 +39,7 @@ The end of term is in sight, and Alex can't decide whether to go home or stay on
 李老师: 你以后打算做什么？|What do you plan to do in future?
 林安: 上初中的时候，我想当画家。高中的时候，我想当数学老师。现在我想做国际生意。|In middle school I wanted to be a painter. In high school I wanted to teach maths. Now I want to go into international business.
 李老师: 画家？来，画一碗牛肉面给我看看。|A painter? Here, draw me a bowl of beef noodles.
-旁白: 林安画了两分钟。李老师看了半天。|Alex draws for two minutes. Mr Li studies it for a long time.
+旁白: 林安画了两分钟。李老师看了半天。|Alex draws for two minutes. Professor Li studies it for a long time.
 李老师: 嗯，你选择不当画家是对的。|Mm. You were right to choose not to be a painter.
 林安: 老师，您年轻的时候就想当汉语老师吗？|When you were young, did you always want to teach Chinese?
 李老师: 不是。我前几年教初中历史，还以为自己会教一辈子。有一年，学校来了几个留学生，没有人教，就让我去了。|No. For the first few years I taught history in a middle school, and I thought I'd do it all my life. Then one year some international students came, there was nobody to teach them, and they sent me.
@@ -50,7 +50,7 @@ The end of term is in sight, and Alex can't decide whether to go home or stay on
 林安: 谢谢老师，我明白了。那我现在应该做什么？|Thank you. I see. So what should I do now?
 李老师: 现在？明天要考第十课。这个很容易选择。|Now? There's a test on Lesson Ten tomorrow. That's an easy choice.
 ## check
-? 林安为什么来找李老师？|Why has Alex come to see Mr Li?
+? 林安为什么来找李老师？|Why has Alex come to see Professor Li?
 - 他想请假|He wants to ask for leave
 + 他不知道要不要回美国|He doesn't know whether to go back to the US
 - 他想换一门课|He wants to change course
@@ -60,17 +60,17 @@ The end of term is in sight, and Alex can't decide whether to go home or stay on
 - 林安应该在上海工作|Alex should work in Shanghai
 - 林安高兴就好|Whatever makes Alex happy
 = 我爸爸认为我应该回去，早点儿读完大学. 高兴就好 is his mother's feeling.
-? 李老师觉得林安画得怎么样？|What does Mr Li think of Alex's drawing?
+? 李老师觉得林安画得怎么样？|What does Professor Li think of Alex's drawing?
 - 非常好|It's excellent
 - 太慢了|It took too long
 + 不好|It isn't good
 = 你选择不当画家是对的: a dry way of saying he can't draw.
-? 李老师以前教什么？|What did Mr Li use to teach?
+? 李老师以前教什么？|What did Professor Li use to teach?
 - 数学|Maths
 + 历史|History
 - 英语|English
 = 我前几年教初中历史，还以为自己会教一辈子.
-? 李老师让林安先做什么，再选择？|What does Mr Li tell him to do before deciding?
+? 李老师让林安先做什么，再选择？|What does Professor Li tell him to do before deciding?
 - 先问问爸爸妈妈|Ask his parents
 - 先回美国看看|Go back to the US for a look
 + 先去公司工作|Work at the company first

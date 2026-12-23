@@ -3,19 +3,19 @@ Follow a meeting and note who does what by when
 Put points in order with 首先…其次…最后…
 Ask someone to deal with a thing using 把…V一下 / V一遍
 ## scene
-Monday morning at 新月家居. Alex takes the minutes at his first real meeting, and is very proud of how fast he writes.
+A Monday in May. The internship that was supposed to end at New Year has been extended, and today Alex takes the minutes at a big planning meeting for the first time. He's very proud of how fast he writes.
 ## words
 首先|shǒuxiān|adv|first of all|首先，我想谢谢大家这么早就来开会。|First of all, I'd like to thank everyone for coming in so early.|首先说明, 首先要做的
 其次|qícì|adv|second; next|找工作首先看兴趣，其次才看工资。|When you look for a job, interest comes first and pay second.|首先……其次……, 其次是价格
 办公|bàngōng|v|to work (in an office)|公司搬到新楼以后，我们在十二层办公。|Since the company moved to the new building, we've been working on the twelfth floor.|在家办公, 办公时间, 办公楼
 部门|bùmén|n|department|这个问题你得去问别的部门。|You'll have to ask another department about that.|各部门, 部门经理, 哪个部门
-单位|dānwèi|n|workplace; organisation|我妈妈的单位离家很近，走路五分钟就到。|My mum's workplace is close to home, five minutes on foot.|工作单位, 在单位吃饭
+单位|dānwèi|n|workplace; organization|我妈妈的单位离家很近，走路五分钟就到。|My mom's workplace is close to home, five minutes on foot.|工作单位, 在单位吃饭
 负责|fùzé|v|to be in charge of|买水果的事你就别管了，我来负责。|Don't worry about buying the fruit. I'll take care of it.|负责打扫, 由他负责, 对……负责
 负责人|fùzérén|n|person in charge|请问，这个项目的负责人是哪一位？|Excuse me, who is in charge of this project?|部门负责人, 找负责人
 任务|rènwu|n|task; assignment|今天的任务不多，五点就能下班。|There isn't much to do today; we can leave at five.|完成任务, 工作任务, 接到任务
 人员|rényuán|n|staff; personnel|只有工作人员才能从这个门进去。|Only staff can go in through this door.|工作人员, 办公人员
 总结|zǒngjié|v|to sum up|开完会，经理用三句话总结了一下。|After the meeting the manager summed up in three sentences.|总结经验, 做总结, 工作总结
-讨论|tǎolùn|v|to discuss|我们讨论了半天，还是没决定去哪儿吃饭。|We discussed it for ages and still hadn't decided where to eat.|讨论问题, 一起讨论
+讨论|tǎolùn|v|to discuss|我们讨论了半天，还是没决定去哪儿吃饭。|We talked about it for ages and still hadn't decided where to eat.|讨论问题, 一起讨论
 安排|ānpái|v|to arrange; to plan|周末我已经安排好了，下次再约吧。|I've already got plans for the weekend. Let's do it another time.|安排时间, 安排工作, 有安排
 准时|zhǔnshí|adj|punctual; on the dot|高铁很准时，八点零五分真的就开了。|The high-speed train is very punctual: it really did leave at 8:05.|准时到, 准时上班, 很准时
 按时|ànshí|adv|on time; as scheduled|这种药要按时吃，不能想起来才吃。|You have to take this medicine at the set times, not just when you remember.|按时完成, 按时吃药, 按时交作业
@@ -74,7 +74,7 @@ Monday morning at 新月家居. Alex takes the minutes at his first real meeting
 - 下午两点开会|A meeting at 2 p.m.
 + 关于价格的两个意见|Two points about the price
 - 两个新的保温杯|Two new thermoses
-= 点 is also the measure for points in an argument. He said 关于价格，我还有两点, then later spelled out 第一 and 第二.
+= 点 is also the measure for points in an argument. She said 关于价格，我还有两点, then later spelled out 第一 and 第二.
 ? 谁负责联系工厂？|Who is responsible for contacting the factory?
 + 刘杰|Liu Jie
 - 林安|Alex
@@ -111,11 +111,11 @@ Who is in charge of this task?|这个任务谁负责？/ 谁负责这个任务�
 It was a misunderstanding. I heard it wrong.|这是个误会，我听错了。/ 这是一个误会，我听错了。/ 是个误会，我听错了。
 Let me sum up today's meeting.|我把今天的会议总结一下。/ 我来总结一下今天的会议。/ 我总结一下今天的会议。
 ## culture
-Who sums up?|In many Chinese offices, as in plenty of others, the most senior person speaks last and pulls the threads together. Junior staff may hold back in the room and raise doubts afterwards, in person or on 微信. That isn't true of every firm: start-ups and international companies in Shanghai can be very direct. If you're new, watch one meeting first. Then follow up in writing with what you think was agreed; nobody minds a clear 我确认一下.
+Who sums up?|In many Chinese offices, as in plenty of others, the most senior person speaks last and pulls the threads together. Junior staff may hold back in the room and raise doubts afterward, in person or on 微信. That isn't true of every firm: start-ups and international companies in Shanghai can be very direct. If you're new, watch one meeting first. Then follow up in writing with what you think was agreed; nobody minds a clear 我确认一下.
 ## speak
 You're running a short team meeting. Say what you'll cover, in order, and give one person a task with a deadline.|大家早上好。今天我们首先讨论周末的活动，其次安排一下任务。王浩，请你负责买水和水果，星期五以前把东西准备好。大家还有什么问题吗？
 ## write
-Message your colleagues: apologise for a mistake in the notice you sent, give the right time, and ask them to pass it on.|各位同事，不好意思，刚才的通知有一个错误。会议不是下午两点，是明天上午十点，地点不变。请大家把时间改一下，也麻烦通知一下没看到的同事。谢谢！
+Message your colleagues: apologize for a mistake in the notice you sent, give the right time, and ask them to pass it on.|各位同事，不好意思，刚才的通知有一个错误。会议不是下午两点，是明天上午十点，地点不变。请大家把时间改一下，也麻烦通知一下没看到的同事。谢谢！
 ## reading
 title: 会议记录|Minutes of the meeting|meeting minutes
 会议名称：新保温杯第一次会议|Meeting: New thermos, first meeting
@@ -124,9 +124,9 @@ title: 会议记录|Minutes of the meeting|meeting minutes
 参加人员：周经理、刘杰、林安，还有市场部和办公室的六位同事|Present: Manager Zhou, Liu Jie, Alex Lin and six colleagues from marketing and the office
 记录：林安|Minutes: Alex Lin
 会议主要讨论了三个内容。|The meeting discussed three main items.
-首先，各部门介绍了自己的计划。市场部提出，现在很多年轻人觉得保温杯是老人用的，所以颜色和样子都要变。周经理表示同意。|First, each department presented its plan. Marketing pointed out that many young people now think of a thermos as something for old people, so the colours and the look need to change. Manager Zhou agreed.
+首先，各部门介绍了自己的计划。市场部提出，现在很多年轻人觉得保温杯是老人用的，所以颜色和样子都要变。周经理表示同意。|First, each department presented its plan. Marketing pointed out that many young people now think of a thermos as something for old people, so the colors and the look need to change. Manager Zhou agreed.
 其次，周经理安排了任务。刘杰负责联系工厂，星期三以前把三家工厂的情况发给大家。市场部负责问顾客的看法，至少要问两百个人。林安负责把每次会议的内容整理出来，会后一天之内发给大家。|Next, Manager Zhou assigned the tasks. Liu Jie will contact factories and send everyone details of three of them by Wednesday. Marketing will ask customers what they think: at least two hundred people. Alex will write up each meeting and send it round within a day.
-最后，周经理提到了价格。他说了两点：第一，价格不能超过一百块；第二，要问顾客的问题，星期五下班以前必须发给他看。|Finally, Manager Zhou brought up the price. He made two points: one, the price can't go over a hundred yuan; two, the questions for customers must reach him before the end of Friday.
+最后，周经理提到了价格。她说了两点：第一，价格不能超过一百块；第二，要问顾客的问题，星期五下班以前必须发给她看。|Finally, Manager Zhou brought up the price. She made two points: one, the price can't go over a hundred yuan; two, the questions for customers must reach her before the end of Friday.
 办公室的同事提出，部门之间常常等对方的文件，一等就是两三天。大家讨论以后决定：以后每份文件都写上负责人的名字和完成日期，谁有问题，就直接找负责人。|A colleague from the office pointed out that departments are always waiting for each other's documents, often for two or three days. After some discussion it was decided that every document will carry the name of the person in charge and a due date, and anyone with a question will go straight to that person.
 有同事问，新杯子什么时候开始卖。周经理说，目标是九月，不过要先看工厂能不能按时做完。|One colleague asked when the new thermos would go on sale. Manager Zhou said the target is September, but first we need to see whether the factory can finish on schedule.
 下次会议：下星期一上午九点，地点不变。请大家准时参加，不要迟到。|Next meeting: next Monday at 9 a.m., same place. Please be punctual.
@@ -136,7 +136,7 @@ title: 会议记录|Minutes of the meeting|meeting minutes
 ? 市场部为什么觉得杯子的样子要变？|Why does marketing think the look has to change?
 - 现在的杯子太贵了|The current ones are too expensive
 + 很多年轻人觉得保温杯是老人用的|Many young people think thermoses are for the old
-- 工厂做不出别的颜色|The factory can't make other colours
+- 工厂做不出别的颜色|The factory can't make other colors
 = 市场部提出，现在很多年轻人觉得保温杯是老人用的，所以颜色和样子都要变.
 ? 刘杰要在什么时候以前完成任务？|By when must Liu Jie finish his task?
 + 星期三|Wednesday
@@ -148,7 +148,7 @@ title: 会议记录|Minutes of the meeting|meeting minutes
 - 九月再开会讨论|They'll meet to discuss it then
 + 那是目标，要看工厂能不能按时做完|It's the target, depending on the factory
 = 目标是九月，不过要先看工厂能不能按时做完.
-? 林安为什么在记录里说“不好意思”？|Why does Alex apologise in the minutes?
+? 林安为什么在记录里说“不好意思”？|Why does Alex apologize in the minutes?
 - 他开会迟到了|He was late for the meeting
 + 他理解错了，让大家白跑一趟|He got it wrong and everyone came for nothing
 - 他忘了把记录发给大家|He forgot to send out the minutes

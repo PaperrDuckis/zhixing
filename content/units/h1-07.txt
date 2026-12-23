@@ -9,22 +9,22 @@ A quiet table in the library café. 陈雨欣 and Alex are supposed to be doing 
 口|kǒu|mw|measure word for people in a family|你家有几口人？|How many people are there in your family?|三口人, 几口人
 家人|jiārén|n|family members|我很想我的家人。|I really miss my family.|我的家人, 和家人
 爸爸|bàba|n|dad|我爸爸早上喝茶，不喝牛奶。|My dad drinks tea in the morning, not milk.|我爸爸, 爸爸妈妈
-妈妈|māma|n|mum|妈妈今年五十岁了。|Mum turns fifty this year.|我妈妈, 好妈妈
+妈妈|māma|n|mom|妈妈今年五十岁了。|Mom turns fifty this year.|我妈妈, 好妈妈
 哥哥|gēge|n|older brother|我哥哥有两个孩子。|My older brother has two children.|大哥哥, 他哥哥
 姐姐|jiějie|n|older sister|她姐姐在医院工作，是医生。|Her older sister works in a hospital. She's a doctor.|我姐姐, 小姐姐
 弟弟|dìdi|n|younger brother|我弟弟今天没去上学。|My younger brother didn't go to school today.|小弟弟, 我弟弟
 妹妹|mèimei|n|younger sister|妹妹每天给我打电话。|My younger sister calls me every day.|小妹妹, 我妹妹
 儿子|érzi|n|son|他儿子今年三岁，很爱说话。|His son is three this year and loves to talk.|大儿子, 小儿子
-女儿|nǚ'ér|n|daughter|她女儿在上小学，很喜欢看书。|Her daughter is at primary school and loves reading.|小女儿, 我女儿
+女儿|nǚ'ér|n|daughter|她女儿在上小学，很喜欢看书。|Her daughter is in elementary school and loves reading.|小女儿, 我女儿
 孩子|háizi|n|child|外边那两个孩子是谁家的？|Whose are those two children outside?|小孩子, 有孩子
-爱|ài|v|to love; to be fond of (doing)|他爱吃水果，不爱吃菜。|He loves fruit and hates vegetables.|我爱你, 爱吃, 爱看书
+爱|ài|v|to love; to be fond of (doing)|他爱吃水果，不爱吃菜。|He loves fruit and doesn't like vegetables.|我爱你, 爱吃, 爱看书
 都|dōu|adv|all; both|我们三个人都是学生。|All three of us are students.|都是, 都有, 都不
 也|yě|adv|also; too|你也喜欢猫吗？太好了！|You like cats too? Great!|也是, 也有, 也不
 还|hái|adv|also; still|我会说英语，还会说一点儿法语。|I speak English, and a little French as well.|还有, 还想, 还是
 今年|jīnnián|n|this year|我今年二十岁，你呢？|I'm twenty this year. What about you?|今年九月, 今年多大
 岁|suì|mw|year (of age)|我奶奶九十岁了，还自己做饭。|My grandma is ninety and still cooks for herself.|几岁, 十八岁
 年|nián|n|year|我爸爸妈妈在上海住了三年。|My parents lived in Shanghai for three years.|一年, 三年, 哪年
-工作|gōngzuò|n|work; job; to work|你妈妈做什么工作？|What does your mum do?|找工作, 在公司工作
+工作|gōngzuò|n|work; job; to work|你妈妈做什么工作？|What does your mom do?|找工作, 在公司工作
 公司|gōngsī|n|company|她的公司很大，有两千人。|Her company is big: two thousand people.|去公司, 大公司
 狗|gǒu|n|dog|你家的狗叫什么名字？|What's your family's dog called?|一只狗, 小狗
 猫|māo|n|cat|猫在我的衣服上睡觉呢。|The cat is asleep on my clothes.|一只猫, 小猫
@@ -33,16 +33,16 @@ A quiet table in the library café. 陈雨欣 and Alex are supposed to be doing 
 它们|tāmen|pron|they; them (animals and things)|外边有三只小猫，它们很冷。|There are three kittens outside, and they're cold.|它们的, 它们都
 ## story
 陈雨欣: 这些人是你的家人吗？|Are these people your family?
-林安: 对。这是我爸爸，这是我妈妈，这是我妹妹。|Yes. This is my dad, this is my mum, and this is my sister.
+林安: 对。这是我爸爸，这是我妈妈，这是我妹妹。|Yes. This is my dad, this is my mom, and this is my sister.
 陈雨欣: 你妹妹真漂亮！她今年多大？|Your sister's so pretty! How old is she?
 林安: 她叫林美，今年十六岁，还在上中学。|Her name's Lin Mei. She's sixteen, still in high school.
 陈雨欣: 你爸爸妈妈做什么工作？|What do your parents do?
-林安: 我爸爸是医生，妈妈在公司工作。他们都很忙。|My dad's a doctor and my mum works for a company. They're both very busy.
+林安: 我爸爸是医生，妈妈在公司工作。他们都很忙。|My dad's a doctor and my mom works for a company. They're both very busy.
 陈雨欣: 这只狗也是你家的吗？|Is this dog yours too?
 林安: 对，它叫可乐。它也是我的家人！|Yes, she's called Kele, "Cola". She's family too!
 陈雨欣: 好，你家有四口人，还有一只狗。|OK, so four people in your family, plus one dog.
 林安: 你呢？你家有几口人？|What about you? How many people are in your family?
-陈雨欣: 三口人，爸爸、妈妈和我。我没有哥哥，也没有弟弟。|Three: my dad, my mum and me. I don't have any brothers.
+陈雨欣: 三口人，爸爸、妈妈和我。我没有哥哥，也没有弟弟。|Three: my dad, my mom and me. I don't have any brothers.
 林安: 你家也有狗吗？|Do you have a dog too?
 陈雨欣: 没有，我家有一只猫。它爱吃饭，爱睡觉，不爱工作。|No, we have a cat. It loves eating, loves sleeping and hates work.
 林安: 我知道一个人，他也爱吃饭，也爱睡觉。他叫王浩！|I know somebody who loves eating and sleeping too. His name's Wang Hao!
@@ -51,8 +51,8 @@ A quiet table in the library café. 陈雨欣 and Alex are supposed to be doing 
 - 三口|Three
 + 四口|Four
 - 五口|Five
-= Dad, mum, sister and Alex. 陈雨欣 sums up: 你家有四口人，还有一只狗.
-? 林安的妈妈在哪儿工作？|Where does Alex's mum work?
+= Dad, mom, sister and Alex. 陈雨欣 sums up: 你家有四口人，还有一只狗.
+? 林安的妈妈在哪儿工作？|Where does Alex's mom work?
 - 在医院|At a hospital
 - 在学校|At a school
 + 在公司|At a company
@@ -75,7 +75,7 @@ A quiet table in the library café. 陈雨欣 and Alex are supposed to be doing 
 我是二十岁。|我二十岁。/ 我今年二十岁。|Age follows the person directly, without 是.
 都我们是学生。|我们都是学生。|都 goes after the people it counts and before the verb.
 ## translate
-There are five people in my family.|我家有五口人。/ 我们家有五口人。/ 我家有五个人。
+There are five people in my family.|我家有五口人。/ 我们家有五口人。/ 我家有五个人。/ 我们家有五个人。
 My older sister is a doctor too.|我姐姐也是医生。/ 我的姐姐也是医生。
 They're all at home.|他们都在家。/ 她们都在家。
 I have a dog, and I also have two cats.|我有一只狗，还有两只猫。/ 我有一只狗，也有两只猫。/ 我家有一只狗，还有两只猫。
@@ -84,24 +84,24 @@ One word for "brother"? No|Chinese has no neutral everyday word for "brother" or
 ## speak
 Describe your family to a new friend: how many people, who they are, and what one of them does.|我家有四口人：爸爸、妈妈、妹妹和我。我爸爸是医生，妈妈在公司工作。我妹妹今年十六岁，她很爱唱歌。
 ## write
-Write three or four sentences about a pet, yours or a friend's.|这是陈雨欣家的猫。它今年五岁，很大，也很漂亮。它爱吃东西，也爱睡觉。它不喜欢狗。
+Write three or four sentences about a pet, yours or a friend's.|这是陈雨欣家的猫。它今年六岁，很大，也很漂亮。它爱吃东西，也爱睡觉。它不喜欢狗。
 ## reading
 title: 我的家|My family|diary
 我家在上海，家里有三口人，还有一只猫。|My home is in Shanghai. There are three of us, and a cat.
 爸爸有一家小店，他早上七点去店里，晚上八点回家。|Dad has a small shop. He goes there at seven and gets home at eight in the evening.
-妈妈是中学老师，她很忙，在家也看学生的本子。|Mum is a high-school teacher. She's busy, and looks through her students' notebooks even at home.
-我二十一岁，还在上大学。|I'm twenty-one, and still at university.
+妈妈是中学老师，她很忙，在家也看学生的本子。|Mom is a high-school teacher. She's busy, and looks through her students' notebooks even at home.
+我二十一岁，还在上大学。|I'm twenty-one, and still in college.
 我们的猫今年六岁。|Our cat is six.
-它爱爸爸，不爱妈妈，也不爱我。|It loves Dad. It doesn't love Mum, and it doesn't love me.
+它爱爸爸，不爱妈妈，也不爱我。|It loves Dad. It doesn't love Mom, and it doesn't love me.
 没关系，我们都爱它！|Never mind. We all love it!
 ## readcheck
 ? 谁是老师？|Who's a teacher?
 - 爸爸|Dad
-+ 妈妈|Mum
++ 妈妈|Mom
 - “我”|"I", the writer
 = 妈妈是中学老师. Dad has a shop.
-? 猫爱谁？|Whom does the cat love?
-- 妈妈|Mum
+? 猫爱谁？|Who does the cat love?
+- 妈妈|Mom
 - “我”|"I", the writer
 + 爸爸|Dad
 = 它爱爸爸，不爱妈妈，也不爱我.

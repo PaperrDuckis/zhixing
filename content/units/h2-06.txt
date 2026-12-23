@@ -3,35 +3,35 @@ Ask a teacher for leave and give a reason (因为…所以…)
 Make an appointment for a day and a time
 Tell 的, 地 and 得 apart
 ## scene
-After class, Alex waits for 李老师 at the classroom door. He has prepared a reason for missing Friday's class. It is not a very good one.
+After class, Alex waits for 李老师 at the classroom door. He has prepared a reason for missing Wednesday's class. It is not a very good one.
 ## words
 因为|yīnwèi|conj|because|因为下雨，我们今天不去玩儿了。|We're not going out today because of the rain.|因为下雨, 因为忙
 所以|suǒyǐ|conj|so, therefore|昨天睡得太晚，所以今天起晚了。|I went to bed too late last night, so I got up late today.|因为……所以……
 为什么|wèishénme|pron|why|你为什么不喜欢喝咖啡？|Why don't you like coffee?|为什么不来, 问为什么
-事情|shìqing|n|matter; thing (to do)|今天事情太多，我没时间吃饭。|I have too much to do today. I've no time to eat.|一件事情, 很多事情
+事情|shìqing|n|matter; thing (to do)|今天事情太多，我没时间吃饭。|I have too much to do today. I don't have time to eat.|一件事情, 很多事情
 告诉|gàosu|v|to tell|你别告诉她，她知道了会不高兴的。|Don't tell her. She'll be upset if she finds out.|告诉你, 告诉老师
 周|zhōu|n|week|下周三我有时间，你呢？|I'm free next Wednesday. How about you?|上周, 下周, 周一, 周末
 教|jiāo|v|to teach|你教我做中国菜，我教你英语。|You teach me Chinese cooking and I'll teach you English.|教汉语, 教我, 教学生
-可能|kěnéng|aux|may, might; maybe|他今天没来上课，可能生病了。|He didn't come to class today. Maybe he's ill.|可能会, 不可能
+可能|kěnéng|aux|may, might; maybe|他今天没来上课，可能生病了。|He didn't come to class today. Maybe he's sick.|可能会, 不可能
 帮|bāng|v|to help|你能帮我开一下门吗？|Could you open the door for me?|帮我, 帮妈妈做饭
 帮忙|bāngmáng|v|to help out, to lend a hand|谢谢你昨天来我家帮忙。|Thank you for coming over to help yesterday.|请人帮忙, 帮个忙
 时|shí|n|time; when (after a phrase, more written)|上课时请不要玩手机。|Please don't use your phone during class.|上课时, 那时, 小时
-名|míng|mw|(measure word for people with a job or role)|我姐姐是一名小学老师。|My older sister is a primary school teacher.|一名学生, 三名医生
+名|míng|mw|(measure word for people with a job or role)|我姐姐是一名小学老师。|My older sister is an elementary school teacher.|一名学生, 三名医生
 正|zhèng|adv|just (in the middle of), right then|你来了？我们正说你呢！|Oh, it's you! We were just talking about you!|正说着, 正想找你, 正忙
 ## story
 旁白: 下课了，林安站在教室门口等李老师。|Class is over. Alex is standing at the classroom door, waiting for Professor Li.
 林安: 李老师，您现在忙吗？我有一件事情想告诉您。|Professor Li, are you busy? There's something I'd like to tell you.
 李老师: 不忙，你说吧。|Not at all. Go ahead.
-林安: 老师，这周五我想请个假。因为我妈妈的朋友要来上海，所以我要去机场。|I'd like to ask for Friday off. My mum's friend is coming to Shanghai, so I have to go to the airport.
+林安: 老师，这周三我想请个假。因为我妈妈的朋友要来上海，所以我要去机场。|I'd like to ask for Wednesday off. My mom's friend is coming to Shanghai, so I have to go to the airport.
 李老师: 哦。她几点到？|I see. What time does she land?
 林安: 下午……下午五点。|In the afternoon… At five.
 李老师: 我们是上午十点的课。|Our class is at ten in the morning.
 林安: 她……她可能会早到一会儿。|She… she might be a little early.
 李老师: 早到七个小时？这个飞机飞得真快。|Seven hours early? That's a very fast plane.
-林安: 对不起，老师。因为周五每个人都要说五分钟汉语，我说得不好，所以……|I'm sorry. It's because on Friday everyone has to speak Chinese for five minutes, and I'm not good at it, so…
+林安: 对不起，老师。因为周三每个人都要说五分钟汉语，我说得不好，所以……|I'm sorry. It's because on Wednesday everyone has to speak Chinese for five minutes, and I'm not good at it, so…
 李老师: 你为什么觉得你说得不好？|Why do you think you're not good at it?
 林安: 我经常说错，我怕大家笑我。|I'm always making mistakes. I'm afraid people will laugh.
-李老师: 说错没关系。先说，再说对。这样吧，周四下午你来找我，我帮你。|Mistakes are fine. Speak first, then speak correctly. Tell you what: come and see me on Thursday afternoon and I'll help you.
+李老师: 说错没关系。先说，再说对。这样吧，周二下午你来找我，我帮你。|Mistakes are fine. Speak first, then speak correctly. Tell you what: come and see me on Tuesday afternoon and I'll help you.
 林安: 真的吗？那我三点来，可以吗？|Really? Could I come at three?
 李老师: 可以，我正好没课。你先慢慢地说，然后我们再说得快一点儿。|Yes, I'm free then. First say it slowly, and then we'll speed it up a little.
 林安: 太好了！谢谢老师！|That's great! Thank you!
@@ -54,26 +54,26 @@ After class, Alex waits for 李老师 at the classroom door. He has prepared a r
 - 李老师不让他说话|Professor Li not letting him speak
 = 我经常说错，我怕大家笑我.
 ? 他们什么时候见面？|When are they going to meet?
-- 周五上午十点|Friday at 10 a.m.
-- 周五下午五点|Friday at 5 p.m.
-+ 周四下午三点|Thursday at 3 p.m.
-= 李老师 suggests 周四下午 and Alex offers 三点.
+- 周三上午十点|Wednesday at 10 a.m.
+- 周三下午五点|Wednesday at 5 p.m.
++ 周二下午三点|Tuesday at 3 p.m.
+= 李老师 suggests 周二下午 and Alex offers 三点.
 ## natural
 我想要请求一个假期。|老师，我想请个假。|I'd like to ask for some time off.|请假 is the fixed phrase for asking to be excused. 个 makes it sound small and polite.
 你什么时间是空的？|你什么时候方便？|When would suit you?|方便 is considerate: it lets the other person choose.
-因为我生病了，所以我不能来。|我生病了，来不了。|I'm ill, I can't make it.|In speech one half of 因为…所以… is often dropped, and sometimes both.
+因为我生病了，所以我不能来。|我生病了，来不了。|I'm sick, I can't make it.|In speech one half of 因为…所以… is often dropped, and sometimes both.
 ## fix
 他高兴得走了。|他高兴地走了。|How someone does the action goes before the verb with 地. 得 comes after the verb.
 你写地很快。|你写得很快。|After the verb it's 得: 写得很快. All three are pronounced de, but written differently.
 因为我头疼，我所以没去上课。|因为我头疼，所以我没去上课。|所以 opens its half of the sentence, before the subject.
 ## translate
-I can't come because I'm ill. (Use 因为…所以…)|因为我生病了，所以不能来。/ 因为我生病了，所以我不能来。/ 我因为生病了，所以不能来。/ 因为生病了，所以我不能来。/ 因为我病了，所以我不能来。
-When are you free next week?|你下周什么时候有时间？/ 下周你什么时候有时间？/ 您下周什么时候有时间？/ 你下个星期什么时候有时间？
+I can't come because I'm sick. (Use 因为…所以…)|因为我生病了，所以不能来。/ 因为我生病了，所以我不能来。/ 我因为生病了，所以不能来。/ 因为生病了，所以我不能来。/ 因为我病了，所以我不能来。
+When are you free next week?|你下周什么时候有时间？/ 下周你什么时候有时间？/ 您下周什么时候有时间？/ 你下个星期什么时候有时间？/ 你下周什么时候有空？/ 下周你什么时候有空？
 Why didn't you tell me?|你为什么没告诉我？/ 你为什么不告诉我？/ 你怎么没告诉我？/ 你怎么不告诉我？
-Could you help me?|你能帮我吗？/ 你能帮我一下吗？/ 你可以帮我吗？/ 你能帮帮我吗？/ 能帮我一下吗？/ 你能帮我个忙吗？
+Could you help me?|你能帮我吗？/ 你能帮我一下吗？/ 你可以帮我吗？/ 你能帮帮我吗？/ 能帮我一下吗？/ 你能帮我个忙吗？/ 你可以帮我一下吗？/ 你能帮个忙吗？
 He slowly walked into the classroom.|他慢慢地走进了教室。/ 他慢慢地走进教室。/ 他慢慢走进了教室。/ 他慢慢地走进教室了。
 ## culture
-Calling your teacher 老师|Chinese students address teachers by surname plus 老师, as in 李老师, or simply as 老师, from primary school to university. First names are not used, however friendly the class. 老师 has also spread well beyond schools: in media, publishing and the arts people use it for any respected colleague. To ask for leave, students usually message or email a reason beforehand, and many universities need a form for longer absences. Teachers' styles vary a good deal, but a message that says when, why and how you'll catch up goes down well with almost all of them.
+Calling your teacher 老师|Chinese students address teachers by surname plus 老师, as in 李老师, or simply as 老师, from elementary school to university. First names are not used, however friendly the class. 老师 has also spread well beyond schools: in media, publishing and the arts people use it for any respected colleague. To ask for leave, students usually message or email a reason beforehand, and many universities need a form for longer absences. Teachers' styles vary a good deal, but a message that says when, why and how you'll catch up is appreciated by almost all of them.
 ## speak
 Ask your teacher for next Monday off. Say why, and ask for a time when you could come and talk.|李老师，您好！下周一我想请一天假，因为我要去医院看病，所以不能来上课。周二下午您有时间吗？我想来问您几个问题。
 ## write
@@ -90,11 +90,11 @@ title: 请假|A request for leave|emails
 你好！可以请假。但是我有三件事情要告诉你。|You may take the time off. But I have three things to tell you.
 第一，学校里就有银行，下课以后去也可以。|First, there's a bank on campus, and you can go after class.
 第二，林安那天也请假了，他说他的手机也坏了。你们两个人的手机真是好朋友。|Second, Alex has asked for that day off as well. He says his phone is broken too. Your phones must be very good friends.
-第三，周二我们不上新课，大家一起看电影、吃饺子。你真的不来吗？|Third, we're not doing a new lesson on Tuesday. We're watching a film and eating dumplings. Are you sure you won't come?
+第三，周二我们不上新课，大家一起看电影、吃饺子。你真的不来吗？|Third, we're not doing a new lesson on Tuesday. We're watching a movie and eating dumplings. Are you sure you won't come?
 李老师|Professor Li
 ## readcheck
 ? 苏菲说她为什么要请假？|What reason does Sophie give?
-- 她生病了|She's ill
+- 她生病了|She's sick
 + 她要去商店和银行|She has to go to a shop and the bank
 - 她要帮林安学习|She has to help Alex study
 = 因为我的手机坏了，也没有钱了，所以我要去商店和银行.
@@ -106,5 +106,5 @@ title: 请假|A request for leave|emails
 ? 周二上课做什么？|What is happening in Tuesday's class?
 - 学新课|A new lesson
 - 考试|A test
-+ 看电影、吃饺子|A film and dumplings
++ 看电影、吃饺子|A movie and dumplings
 = 周二我们不上新课，大家一起看电影、吃饺子.

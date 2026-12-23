@@ -30,28 +30,30 @@ export function UnitPage({ id }: { id: string }) {
     {u.culture.map(c => <section key={c.title} className="mt-8"><h2 className="mb-1 text-xl">{c.title}</h2><p>{c.text}</p></section>)}</Page>
 }
 export const WordRows = ({ ws }: { ws: Word[] }) => <div className="card rows">{ws.map(w => <div className="row !py-1.5" key={w.id}><Speak text={w.w} small /><span className="w-24 flex-none"><Zh tk={[[w.w, w.py]]} cls="sm" aid="chars" /></span><span className="min-w-0 flex-1 small"><span className="text-jade">{w.py}</span> {w.en}</span></div>)}</div>
-/* ------------ lesson flow: teach → practise → result ------------ */
+/* ------------ lesson flow: teach → practice → result ------------ */
 export function StepPage({ id, step }: { id: string; step: string }) {
   const { v: u, err } = useLoad(async () => { const u = await getUnit(id); setKv('last', { href: `#/unit/${id}/${step}`, title: u.en }); return u }, [id, step])
   if (err) return <Fail err={err} />; if (!u) return <Loading />
   return <Flow key={id + step} u={u} step={step} />
 }
-type Stage = { k: 'words' | 'grammar' | 'story' | 'natural' | 'reading' | 'rq' | 'produce' | 'teach' | 'drills' | 'run' }
+type Stage = { k: 'mini' | 'words' | 'grammar' | 'story' | 'natural' | 'reading' | 'rq' | 'produce' | 'teach' | 'drills' | 'run' }
 function Flow({ u, step }: { u: Unit; step: string }) {
   const ws = useMemo(() => stepWords(C.byUnit.get(u.id) ?? [], step), []), g = C.gById.get(u.grammar[step === 'a' ? 0 : Math.min(1, u.grammar.length - 1)])
+  const mini = u.mini?.[step], M: Stage[] = mini ? [{ k: 'mini' }] : []
   const stages: Stage[] = u.level === 0 ? step === 'a' ? [{ k: 'teach' }, { k: 'drills' }, { k: 'run' }] : step === 'b' ? [{ k: 'drills' }, { k: 'run' }] : [{ k: 'story' }, { k: 'produce' }, { k: 'run' }]
-    : step === 'a' ? [{ k: 'words' }, ...(g ? [{ k: 'grammar' as const }] : []), { k: 'run' }] : step === 'b' ? [{ k: 'story' }, { k: 'run' }] : step === 'c' ? [{ k: 'words' }, ...(g ? [{ k: 'grammar' as const }] : []), { k: 'natural' }, { k: 'run' }] : [{ k: 'reading' }, { k: 'rq' }, { k: 'produce' }, { k: 'run' }]
+    : step === 'a' ? [{ k: 'words' }, ...(g ? [{ k: 'grammar' as const }] : []), ...M, { k: 'run' }] : step === 'b' ? [{ k: 'story' }, { k: 'run' }] : step === 'c' ? [{ k: 'words' }, ...(g ? [{ k: 'grammar' as const }] : []), ...M, { k: 'natural' }, { k: 'run' }] : [{ k: 'reading' }, { k: 'rq' }, { k: 'produce' }, { k: 'run' }]
   const [i, si] = useState(0), [res, sr] = useState<Result[] | null>(null), [round, srd] = useState(0), st = stages[i]
   const items = useMemo<Ex[]>(() => u.level === 0 ? foundationEx(u, step) : stepDrill(u, step), [round]), rq = useMemo(() => readCheck(u), []), next = () => { scrollTo(0, 0); si(i + 1) }
   const finish = async (r: Result[]) => { sr(r); const s = r.filter(x => x.ok).length / (r.length || 1); await markProgress(`${u.id}:${step}`, s); await finishBlock('lesson'); if (step === 'b') await finishBlock('listen'); if (step === 'd') await finishBlock('read') }
   if (res) return <Summary res={res} pass={PASS} again={() => { sr(null); srd(round + 1) }}><NextBtn u={u} step={step} /></Summary>
   if (st.k === 'run') return <Runner key={'run' + round} items={items} onDone={finish} opts={{ unit: u.id, requeue: step !== 'd' }} />
   if (st.k === 'rq') return <Runner key="rq" items={rq} onDone={next} opts={{ unit: u.id, requeue: false }} />
-  const st0 = stepsOf(u).find(s => s[0] === step)!, go = <button className="btn go mt-7 w-full" onClick={next}>{stages[i + 1].k === 'run' ? step === 'd' ? t('Take the unit test', '单元测试') : t('Practise', '开始练习') : t('Continue', '继续')}</button>
+  const st0 = stepsOf(u).find(s => s[0] === step)!, go = <button className="btn go mt-7 w-full" onClick={next}>{stages[i + 1].k === 'run' ? step === 'd' ? t('Take the unit test', '单元测试') : t('Practice', '开始练习') : t('Continue', '继续')}</button>
   return <Page en={st0[1]} zh={st0[2]} up={`#/unit/${u.id}`}>
     {st.k === 'words' && <Intro ws={ws} done={next} />}
     {st.k === 'grammar' && g && <><h2 className="mb-3 text-2xl">{g.title}</h2><GrammarBody g={g} brief />{go}</>}
     {st.k === 'story' && <><p className="mb-4">{u.scene}</p><Player lines={u.story} first />{go}</>}
+    {st.k === 'mini' && mini && <><h2 className="mb-1 text-xl">{t('Hear it in use', '听一听')}</h2><p className="mb-4">{mini.scene}</p><Player lines={mini.lines} first />{go}</>}
     {st.k === 'natural' && <><h2 className="text-xl">{t('What the textbook says, what people say', '课本说法与地道说法')}</h2><Naturals n={u.natural} />{go}</>}
     {st.k === 'reading' && u.reading && <><h2 className="text-2xl" lang="zh">{u.reading.zh}</h2><p className="muted mb-3">{u.reading.en} · {u.reading.type}</p><Player lines={u.reading.lines} prose />{go}</>}
     {st.k === 'produce' && <><Produce title={['Say it', '说一说']} ls={u.speak} speak />{!!u.write.length && <Produce title={['Write it', '写一写']} ls={u.write} />}{go}</>}

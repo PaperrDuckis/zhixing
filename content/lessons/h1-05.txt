@@ -1,0 +1,43 @@
+## a
+scene: Early morning at 老张面馆. 王浩 is picking up breakfast for himself and Alex.
+王浩: 阿姨，包子多少钱一个？|Auntie, how much are the buns?
+张阿姨: 两块钱一个，不贵。你买几个？|Two yuan each. Not expensive. How many do you want?
+王浩: 我买十二个。|I'll take twelve.
+张阿姨: 十二个？几个人吃？|Twelve? For how many people?
+王浩: 两个人，我和林安。|Two. Me and Alex.
+张阿姨: 好，二十四块钱。林安吃几个？|OK, that's twenty-four yuan. How many does Alex eat?
+王浩: 他吃两个。|He eats two.
+张阿姨: 你吃十个？！|And you eat TEN?!
+王浩: 阿姨，包子很便宜！|They're so cheap, Auntie!
+? 包子多少钱一个？|How much is one bun?
+- 十二块|Twelve yuan
++ 两块|Two yuan
+- 二十四块|Twenty-four yuan
+= 两块钱一个. Before a measure word like 块, two is 两, not 二.
+? 王浩吃几个包子？|How many buns does Wang Hao eat?
+- 两个|Two
+- 十二个|Twelve
++ 十个|Ten
+= He buys twelve, Alex eats two, and 张阿姨 does the math: 你吃十个？！
+## c
+scene: Alex needs a chair for his desk. Going to the big supermarket with 苏菲 may have been a mistake.
+林安: 这个超市很大！苏菲，我想买椅子。|This supermarket is huge! Sophie, I want to buy a chair.
+苏菲: 好，买椅子。哪个好？这个？|OK, a chair. Which one's good? This one?
+林安: 这个太大。那个小，多少钱？|This one's too big. That one's small. How much is it?
+苏菲: 两百块。|Two hundred.
+林安: 太贵了！|That's way too much!
+苏菲: 林安，这个杯子便宜，十块钱！|Alex, this cup's cheap. Ten yuan!
+林安: 我不买杯子。|I'm not buying a cup.
+苏菲: 这个苹果很大！你想吃吗？|Look how big this apple is! Want one?
+林安: 苏菲，我们买什么东西？|Sophie, what are we shopping for?
+苏菲: 水果！……对，对，椅子，椅子。|Fruit! … Right, right, a chair. A chair.
+? 林安想买什么？|What does Alex want to buy?
++ 椅子|A chair
+- 杯子|A cup
+- 苹果|An apple
+= He says 我想买椅子. The cup and the apple are 苏菲's ideas.
+? 林安说，那个小椅子怎么样？|What does Alex think of the small chair?
+- 太大|It's too big
++ 太贵|It's too expensive
+- 很便宜|It's cheap
+= The first chair is 太大. The small one is 两百块, and he says 太贵了.

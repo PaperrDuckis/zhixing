@@ -1,0 +1,60 @@
+## a
+scene: Alex comes home to find Wang Hao standing in front of his door with a guilty look.
+王浩: 林安，我得向你道个歉。|Alex, I owe you an apology.
+林安: 你又把什么弄破了？|What did you break this time?
+王浩: 没破！是你的快递，我以为是我的，就打开了。|Nothing! It's your package. I thought it was mine, so I opened it.
+林安: 没事儿，里面不就是一把椅子吗？|That's OK. It's just a chair, isn't it?
+王浩: 现在还不是椅子。另外，盒子和袋子，我全都扔了。|It isn't a chair yet. Also, I threw out the box and the bags. All of them.
+林安: 说明书呢？难道也扔了？|What about the instructions? Don't tell me you threw those out too?
+王浩: 说明书……在盒子里。|The instructions… were in the box.
+林安: 王浩！|Wang Hao!
+王浩: 不就是四条腿吗？实际上，不用看说明书。|It's just four legs, right? You don't actually need the instructions.
+林安: 既然不用看，那就麻烦你了。你来，我坐着看。|Well, since you don't need them, go right ahead. You do it. I'll sit and watch.
+旁白: 一个小时以后。|An hour later.
+王浩: 好了！你看，整个椅子都没问题！|Done! See? The whole chair's perfect!
+林安: 那你手里的那条腿是谁的？|Then whose leg is that in your hand?
+王浩: ……实在抱歉。|… I'm really sorry.
+? 王浩为什么打开了林安的快递？|Why did Wang Hao open Alex's package?
+- 林安请他帮忙|Alex asked him to
+- 他想看看椅子好不好|He wanted to check the chair
++ 他以为是自己的|He thought it was his own
+= 我以为是我的，就打开了.
+? 说明书现在在哪儿？|Where are the instructions now?
++ 跟盒子一起扔了|Thrown out with the box
+- 在王浩的房间里|In Wang Hao's room
+- 在椅子下面|Under the chair
+= 盒子和袋子，我全都扔了, and 说明书在盒子里.
+? 最后这把椅子怎么样？|How does the chair turn out?
+- 完全没有问题|It's perfect
++ 少了一条腿|It's missing a leg
+- 被王浩坐坏了|Wang Hao broke it by sitting on it
+= 那你手里的那条腿是谁的？ One leg never made it onto the chair.
+## c
+scene: The next morning, Alex brings the other twenty cups to Ms. Ma's café. It's opening day.
+马女士: 小林，你来得正好！快帮我推一下门，我抱着面包呢！|Alex, perfect timing! Push the door for me, quick, my arms are full of bread!
+林安: 来了！剩下的二十个杯子都在这儿。今天情况怎么样？|Got it! Here are the other twenty cups. How's it going today?
+马女士: 客人比椅子多！那张桌子还得抬到外面去。|More customers than chairs! And that table still has to go outside.
+林安: 我抬这边，您抬那边。小心，别压到手。|I'll take this end, you take that end. Careful, don't crush your hand.
+马女士: 谢谢你啊。对了，我给你们客服发的三条短信，到现在还没人回复呢。|Thank you. Oh, by the way, I sent your customer service three texts, and still nobody has answered.
+林安: 三条都没回？这个问题太严重了，我回去就跟经理说。|None of the three? That's serious. I'll tell my manager as soon as I get back.
+马女士: 我知道他们不是故意的，可是真的让人很失望。|I know they don't do it on purpose, but it's really disappointing.
+林安: 我理解。换了我，我也会很烦。|I understand. I'd be annoyed too.
+马女士: 不过昨天看见你抱着箱子跑进来，我的气就没了。|But when I saw you run in yesterday with those boxes in your arms, I stopped being angry.
+林安: 那……投诉信您还写吗？|Then… are you still going to write that letter of complaint?
+马女士: 写，当然写！不过，既然你帮我抬了桌子，我就写得客气一点儿。|I am, of course I am! But since you helped me with the table, I'll make it a little more polite.
+林安: ……谢谢您。|… Thank you.
+? 林安今天来做什么？|What has Alex come to do today?
+- 取昨天的坏杯子|Pick up yesterday's broken cups
++ 送剩下的二十个杯子|Deliver the other twenty cups
+- 来喝咖啡|Have a coffee
+= 剩下的二十个杯子都在这儿.
+? 马女士对什么失望？|What is Ms. Ma disappointed about?
+- 林安来得太晚了|Alex came too late
+- 客人太少了|There are too few customers
++ 没有人回复她的短信|Nobody answered her texts
+= 三条短信，到现在还没人回复……真的让人很失望.
+? 她还打算写投诉信吗？|Is she still going to write the complaint?
++ 写，但是会客气一些|Yes, but more politely
+- 不写了，她已经不生气了|No, she's no longer angry
+- 她还没想好|She hasn't decided
+= 既然你帮我抬了桌子，我就写得客气一点儿.

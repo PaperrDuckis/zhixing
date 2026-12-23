@@ -1,9 +1,9 @@
 ## goals
 Place your tongue correctly for j q x, zh ch sh r and z c s
 Tell apart easily confused syllables such as 是 and 四, 少 and 小
-Say the name 陈雨欣 so that its owner recognises it
+Say the name 陈雨欣 so that its owner recognizes it
 ## scene
-In the long queue for passport control, Alex reads an email from the university: his language partner is called 陈雨欣. He'd like to get her name right before he meets her.
+In the long line for passport control, Alex reads an email from the university: his language partner is called 陈雨欣. He'd like to get her name right before he meets her.
 ## teach
 Three families, three tongue positions|Mandarin has three sets of sounds where English has one or two. For z c s the tongue tip touches or points at the back of the upper teeth. For zh ch sh r the tip lifts and pulls back to just behind the gum ridge. For j q x the tip goes down behind the lower teeth and the middle of the tongue does the work.
 j q x: tip down, lips spread|Rest the tip of your tongue against your lower front teeth, smile slightly, and push air over the middle of the tongue. x is a thin, bright hiss between "she" and "see". j is like a tight, unpuffed "jee", and q is j with a strong puff. These three only ever come before i or ü sounds, so j q x never compete directly with zh ch sh.
@@ -56,8 +56,8 @@ Names|周经理|Zhōu jīnglǐ|Manager Zhou
 Names|张阿姨|Zhāng āyí|Auntie Zhang
 Names|上海|Shànghǎi|Shanghai
 ## story
-旁白: 学校给了林安一个名字：陈雨欣。|The university has given Alex a name: Chen Yuxin.
-林安: 女士，请问，这个名字怎么读？“陈雨身”？|Ms Ma, how do you read this name? "Chen Yushen"?
+旁白: 林安在看手机。手机上有一个名字：陈雨欣。|Alex is looking at his phone. There's a name on it: Chen Yuxin.
+林安: 马女士，请问这个名字怎么读？“陈雨身”？|Ms. Ma, how do you read this name? "Chen Yushen"?
 女士: 不是“身”，是“欣”。“欣”和“心”一样。|Not shēn but xīn. 欣 sounds the same as 心.
 林安: 欣……欣……陈雨欣。对吗？|Xīn… xīn… Chén Yǔxīn. Is that right?
 女士: 对！她是谁？是你女朋友吗？|Yes! Who is she? Your girlfriend?

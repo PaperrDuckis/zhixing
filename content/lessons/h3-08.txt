@@ -1,0 +1,60 @@
+## a
+scene: Night on the ward. The older man in the next bed can't sleep either.
+大爷: 小伙子，你怎么住院了？|What are you in the hospital for, young man?
+林安: 吃了坏了的包子，发烧了。您呢？|I ate some buns that had gone bad, and I got a fever. How about you?
+大爷: 我的腿，踢足球踢的。|My leg. I hurt it playing soccer.
+林安: 您还踢足球？您多大了？|You still play soccer? How old are you?
+大爷: 七十二。医生说我很健康，就是不听话。|Seventy-two. The doctor says I'm healthy. I just don't listen.
+林安: 有人照顾您吗？|Is someone looking after you?
+大爷: 我女儿。她今天请假来的，我让她回家睡觉了。|My daughter. She took the day off to come. I sent her home to sleep.
+林安: 我朋友也是。他昨天一夜没睡，脸都白了。|Same with my friend. He was up all last night. His face was white as a sheet.
+护士: 两位病人，几点了？怎么又在聊天儿？|Gentlemen, do you know what time it is? Why are you chatting again?
+大爷: 护士，我明天能出院吗？|Nurse, can I go home tomorrow?
+护士: 您昨天问过了，今天又问。不能。|You asked yesterday, and now you're asking again. No.
+大爷: 那我明天再问。|Then I'll ask again tomorrow.
+护士: 睡觉！把脚放进去，别又感冒了。|Go to sleep! And put your feet under the covers. Don't go catching a cold on top of it.
+? 大爷为什么住院？|Why is the older man in the hospital?
+- 他发烧了|He has a fever
+- 他感冒了|He has a cold
++ 他的腿受伤了|He hurt his leg
+= 我的腿，踢足球踢的. The fever is Alex's.
+? 谁昨天一夜没睡？|Who was up all last night?
++ 林安的朋友|Alex's friend
+- 大爷的女儿|The man's daughter
+- 护士|The nurse
+= 我朋友也是。他昨天一夜没睡. The daughter took the day off and has gone home to sleep.
+? 大爷明天会做什么？|What will the older man do tomorrow?
+- 出院回家|Leave the hospital
++ 再问一次能不能出院|Ask again whether he can leave
+- 再去踢足球|Play soccer again
+= 那我明天再问: 又 for the asking he's already done, 再 for the asking still to come.
+## c
+scene: Alex is home from the hospital. Auntie Zhang has climbed five flights of stairs with a pot of soup.
+张阿姨: 发生什么事了？你三天没来吃面，我担心死了！|What happened? You haven't been in for noodles in three days. I was worried sick!
+林安: 您放心，只是肚子疼，现在好多了。|Don't worry, it was only a stomachache. I'm much better now.
+张阿姨: “只是”？王浩都告诉我了，你住院了！来，张开嘴。|"Only"? Wang Hao told me everything. You were in the hospital! Come on, open your mouth.
+林安: 张阿姨，您又不是医生。|Auntie Zhang, you're not a doctor.
+张阿姨: 我天天看客人的嘴，比医生看得多。|I look at customers' mouths all day long. I see more of them than any doctor.
+林安: 啊——|Ahh—
+张阿姨: 嗯，没事了。喝汤！|Mm, you're fine. Drink your soup!
+林安: 谢谢您这么关心我。今天面馆不开门？|Thank you for caring so much. Is the restaurant closed today?
+张阿姨: 我休假半天。你们家怎么这么多香蕉？|I'm taking half a day off. Why are there so many bananas in here?
+林安: 雨欣送的。她每天来，每天都带。|They're from Yuxin. She comes every day, and she brings some every day.
+张阿姨: 每天都来啊……那我放心了。|Every day, huh… Then I don't have to worry.
+林安: 您笑什么？|What are you smiling about?
+张阿姨: 没什么。汤喝完，锅我下次再来拿。别再吃旧包子了！|Nothing. Finish the soup, and I'll come back for the pot another time. And no more old buns!
+? 张阿姨为什么来看林安？|Why does Auntie Zhang come to see Alex?
+- 王浩请她来做饭|Wang Hao asked her to cook
++ 他三天没去面馆，她担心|He hadn't been to the restaurant in three days and she was worried
+- 她来拿自己的锅|She came for her pot
+= 你三天没来吃面，我担心死了！
+? 今天面馆怎么样？|What about the restaurant today?
++ 关半天门|It's closed for half a day
+- 王浩在帮忙|Wang Hao is helping out
+- 跟平时一样开门|It's open as usual
+= 我休假半天: she gave herself half a day off.
+? 张阿姨听说什么以后笑了？|What makes Auntie Zhang smile?
+- 林安已经出院了|Alex is out of the hospital
+- 香蕉买多了|They bought too many bananas
++ 雨欣每天都来|Yuxin comes every day
+= She repeats it, 每天都来啊……, and then says 那我放心了.

@@ -1,0 +1,62 @@
+## a
+scene: The night before the viewing, Alex and Wang Hao scroll through rental listings in their dorm room.
+王浩: 你看这套房子，一个月才三千！|Check out this place. Only three thousand a month!
+林安: 三千？这么便宜，一定有问题。|Three thousand? If it's that cheap, there has to be a catch.
+王浩: 没问题啊，沙发、冰箱、空调都有。|There's no catch. It's got a sofa, a fridge, and air conditioning.
+林安: 洗衣机呢？|What about a washing machine?
+王浩: 洗衣机在……小区门口，大家一起用。|The washing machine is… at the entrance to the complex. Everybody shares it.
+林安: 那卫生间呢？也是大家一起用？|And the bathroom? Does everybody share that, too?
+王浩: 那不是。哎，你看这张照片，空调上面站着一只……这是什么？|No, no. Hey, look at this photo. Standing on top of the air conditioner there's a… what is that?
+林安: 是鸡！屋子里怎么跑进来一只鸡？|It's a chicken! How did a chicken get into the room?
+王浩: 说明附近环境好啊！|Just shows how nice the area is!
+林安: 在几层？有电梯吗？|What floor is it on? Is there an elevator?
+王浩: 一层。你不用走楼梯，鸡也不用。|First floor. No stairs for you, and none for the chicken.
+林安: 不看这个了。学校附近的那套呢？|Forget that one. What about the place near campus?
+王浩: 五层，六千。照片上没有鸡。|Fifth floor, six thousand. No chicken in the photos.
+林安: 好，明天就去看那套！|Great. That's the one we're seeing tomorrow!
+? 三千块的那套房子，洗衣机在哪儿？|Where's the washing machine for the 3,000-yuan apartment?
+- 在卫生间里|In the bathroom
++ 在小区门口|At the entrance to the complex
+- 在楼梯旁边|Next to the stairs
+= 王浩 has to admit it: 在……小区门口，大家一起用.
+? 照片里的空调上面有什么？|What's on top of the air conditioner in the photo?
+- 一只猫|A cat
+- 一件衣服|A piece of clothing
++ 一只鸡|A chicken
+= 是鸡！屋子里怎么跑进来一只鸡？ 跑进来一只鸡 is place + verb + whoever turned up.
+? 他们明天去看哪套房子？|Which apartment are they going to see tomorrow?
++ 学校附近的那套|The one near campus
+- 最便宜的那套|The cheapest one
+- 一层的那套|The one on the first floor
+= Alex asks about 学校附近的那套 and then says 明天就去看那套.
+## c
+scene: The evening they get the keys, Alex shows Chen Yuxin around the almost empty apartment.
+林安: 五零二室，就是这儿。来，我带你看看。|Apartment 502, this is it. Come on, I'll show you around.
+陈雨欣: 等等，灯怎么不亮？|Hang on. Why isn't the light working?
+林安: 要按两次……好，亮了。|You have to press it twice… There, it's on.
+陈雨欣: 房子有些旧，不过很安静。|The place is kind of old, but it's quiet.
+林安: 现在安静，是因为楼上的孩子还没回家。|It's quiet now because the kids upstairs aren't home yet.
+陈雨欣: 哪间是你的？|Which room is yours?
+林安: 小的这间。间间都朝南，我窗户外面还多了一棵大树。|This small one. All the rooms face south, and I get a big tree outside my window as a bonus.
+陈雨欣: 大小正好。可是你的床呢？|It's just the right size. But where's your bed?
+林安: 昨天送来了一张，太大了，进不了门。|They delivered one yesterday. It was too big to fit through the door.
+陈雨欣: 那晚上安全吗？|And is it safe at night?
+林安: 安全，小区门口一直有人。买东西也方便。|It is. There's always someone at the gate. It's convenient for shopping, too.
+陈雨欣: 行，我很满意。|All right. I'm satisfied.
+林安: 是我住，又不是你住！|I'm the one living here, not you!
+陈雨欣: 我会常来的。你那棵树不错。|I'll be here a lot. That's a nice tree you've got.
+? 现在楼上为什么很安静？|Why is it quiet upstairs right now?
++ 孩子们还没回家|The kids aren't home yet
+- 楼上没有人住|Nobody lives up there
+- 孩子们已经睡了|The kids are already asleep
+= 现在安静，是因为楼上的孩子还没回家. He knows it won't last.
+? 昨天送来的床有什么问题？|What was wrong with the bed that came yesterday?
+- 太旧了|It was too old
+- 少了一条腿|It was missing a leg
++ 太大了|It was too big
+= 太大了，进不了门: it wouldn't go through the door.
+? 陈雨欣最喜欢林安房间的什么？|What does Chen Yuxin like best about Alex's room?
+- 桌子的大小|The size of the desk
++ 窗户外面的树|The tree outside the window
+- 新换的灯|The new light
+= She'll come often, she says, because 你那棵树不错.

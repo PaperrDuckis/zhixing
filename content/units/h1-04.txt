@@ -7,7 +7,7 @@ It's Alex's first evening on campus. 王浩 takes him to 老张面馆, the noodl
 ## words
 吃|chī|v|to eat|你想吃什么？我请你。|What do you want to eat? It's on me.|吃饭, 吃面条儿, 好好吃
 喝|hē|v|to drink|我不喝咖啡，我喝水。|I don't drink coffee, I drink water.|喝水, 喝茶
-饭|fàn|n|meal; cooked rice|妈妈做的饭很好吃。|The food my mum makes is delicious.|吃饭, 做饭
+饭|fàn|n|meal; cooked rice|妈妈做的饭很好吃。|The food my mom makes is delicious.|吃饭, 做饭
 菜|cài|n|dish; vegetables|这个菜叫什么名字？|What's this dish called?|中国菜, 点菜, 做菜
 米饭|mǐfàn|n|cooked rice|我要一碗米饭和一个菜。|I'd like a bowl of rice and one dish.|一碗米饭, 吃米饭
 面条儿|miàntiáor|n|noodles|这家店的面条儿很有名。|This shop's noodles are well known.|一碗面条儿, 做面条儿
@@ -26,7 +26,7 @@ It's Alex's first evening on campus. 王浩 takes him to 老张面馆, the noodl
 午饭|wǔfàn|n|lunch|你们学校几点吃午饭？|What time is lunch at your school?|吃午饭, 今天的午饭
 晚饭|wǎnfàn|n|dinner|今天的晚饭我来做吧。|Let me make dinner today.|吃晚饭, 做晚饭
 做饭|zuòfàn|v|to cook|我爸爸很会做饭，我不会。|My dad is a good cook. I'm not.|会做饭, 在家做饭
-中午|zhōngwǔ|n|midday; noon|中午人多，我们十一点半去吧。|It's crowded at midday. Let's go at half past eleven.|今天中午, 中午十二点
+中午|zhōngwǔ|n|midday; noon|中午人多，我们十一点半去吧。|It's crowded at midday. Let's go at eleven thirty.|今天中午, 中午十二点
 早上|zǎoshang|n|early morning|早上太忙了，我没喝茶。|I was too busy this morning to have tea.|今天早上, 早上七点
 晚上|wǎnshang|n|evening; night|你今天晚上想吃什么菜？|What dishes do you want tonight?|明天晚上, 晚上九点
 多|duō|adj|many; much|今天的菜太多了，你也吃一点儿。|There's too much food today. You have some too.|很多, 太多了, 多吃
@@ -46,7 +46,7 @@ It's Alex's first evening on campus. 王浩 takes him to 老张面馆, the noodl
 林安: 我喝茶，他喝水。|I'll have tea and he'll have water.
 张阿姨: 你是哪国人？你的汉语很好！|What country are you from? Your Chinese is very good!
 林安: 我是美国人。我的汉语不太好。|I'm American. My Chinese isn't great.
-张阿姨: 没关系，多来吃饭，多说话！|Never mind. Come and eat more, and talk more!
+张阿姨: 没关系，多来吃饭，多说话！|Never mind. Come and eat here often, and talk more!
 ## check
 ? 林安想吃什么？|What does Alex want to eat?
 - 牛肉面|Beef noodles
@@ -70,22 +70,22 @@ It's Alex's first evening on campus. 王浩 takes him to 老张面馆, the noodl
 = He answers the compliment with 我的汉语不太好, a normal modest reply.
 ## natural
 你想吃什么？|吃点儿什么？|What would you like to eat?|What a restaurant owner actually says. 点儿 makes it light and friendly.
-我要买单。|阿姨，买单！|The bill, please!|At a small restaurant you simply call it out. At a formal one, catch a waiter's eye and say 你好，买单.
+我要买单。|阿姨，买单！|The check, please!|At a small restaurant you simply call it out. At a formal one, catch a waiter's eye and say 你好，买单.
 ## fix
 我想要一杯米饭。|我想要一碗米饭。|Rice comes in a bowl (碗), drinks in a cup (杯).
-我很想喝二杯茶。|我很想喝两杯茶。|Before a measure word, "two" is 两.
+我想喝二杯茶。|我想喝两杯茶。|Before a measure word, "two" is 两.
 你要不要茶吗？|你要不要茶？/ 你要茶吗？|要不要 already makes it a question, so drop 吗.
 ## translate
 I'd like a bowl of noodles.|我想要一碗面条儿。/ 我要一碗面条儿。/ 我想要一碗面。/ 我要一碗面。
-What would you like to drink?|你想喝什么？/ 你要喝什么？/ 您想喝什么？
+What would you like to drink?|你想喝什么？/ 你要喝什么？/ 您想喝什么？/ 你想喝点儿什么？/ 你喝什么？/ 您喝什么？
 Do you have milk?|有牛奶吗？/ 你们有牛奶吗？/ 有没有牛奶？
-This dish is delicious.|这个菜很好吃。/ 这个菜真好吃。/ 这个菜太好吃了。
+This dish is delicious.|这个菜很好吃。/ 这个菜真好吃。/ 这个菜太好吃了。/ 这道菜很好吃。/ 这道菜真好吃。
 ## culture
 Calling someone 阿姨|Students often call the woman who runs a small restaurant 阿姨, "auntie". It is warm, not familiar. The same goes for 叔叔 with a man of your parents' age. Judge by age and setting: a woman in her thirties may not thank you for 阿姨, and in shops or on apps many people now just say 你好 or 老板. In a formal restaurant, call staff with 你好 or 服务员.
 ## speak
 You're at 老张面馆. Greet the owner, order something to eat and something to drink, and say thank you.|阿姨，您好！我想要一碗牛肉面，不要太多。我还要一杯茶。谢谢您！
 ## write
-Text 王浩: say you're hungry-ish and ask if he wants to go out for dumplings tonight.|王浩，今天晚上你想吃什么？我想去外面吃饺子。你去吗？
+Text 王浩: ask what he feels like eating tonight, say what you'd like, and ask if he's coming.|王浩，今天晚上你想吃什么？我想去外面吃饺子。你去吗？
 ## reading
 title: 老张面馆的菜单|The menu at Lao Zhang's|menu
 老张面馆|Lao Zhang's Noodle House

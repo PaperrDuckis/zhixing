@@ -17,16 +17,19 @@ export async function refreshKnown() { known = new Set((await db.cards.where('id
 export const isKnownWord = (w: string) => known.has(w)
 const openers = new Set<(w: string) => void>()
 export const lookUp = (w: string) => openers.forEach(f => f(w))
+/** keep closing punctuation on the same line as the word before it */
+const CLOSE = /^[，。？！、；：”’）》…]/
+function glue(els: ReactNode[], toks: Tok[]) { const out: ReactNode[] = []; for (let i = 0; i < els.length; i++) { let j = i + 1; while (j < els.length && CLOSE.test(toks[j][0])) j++; if (j > i + 1 && toks[i][1]) { out.push(<span key={i} className="whitespace-nowrap">{els.slice(i, j)}</span>); i = j - 1 } else out.push(els[i]) } return out }
 export function Zh({ x, tk, cls = '', aid, locked, hl, gap, children }: { x?: string; tk?: Tok[]; cls?: string; aid?: Aid; locked?: boolean; hl?: string; gap?: ReactNode; children?: ReactNode }) {
   const s = useSettings(), a = pledged() && !helping() ? 'chars' : aid ?? s.aid, toks = tk ?? [[x ?? '']] as Tok[], f = (w: string) => s.trad ? trad(w) : w
   const showPy = (w: string) => a === 'pinyin' || a === 'both' || a === 'smart' && !known.has(w)
   const any = toks.some(k => k[1] && showPy(k[0]))
-  return <span lang={s.trad ? 'zh-Hant' : 'zh-Hans'} className={`zh ${cls} ${s.serif ? 'serif' : ''} ${any ? 'py' : ''}`}>{toks.map(([w, p], i) => {
+  return <span lang={s.trad ? 'zh-Hant' : 'zh-Hans'} className={`zh ${cls} ${s.serif ? 'serif' : ''} ${any ? 'py' : ''}`}>{glue(toks.map(([w, p], i) => {
     if (gap !== undefined && w === hl) return <span key={i} className="gap">{gap}</span>
     if (!p) return <span key={i}>{f(w)}</span>
     const inner = showPy(w) ? <ruby>{f(w)}<rt>{p}</rt></ruby> : f(w), c = (w === hl ? ' hl' : '') + (!known.has(w) && a !== 'chars' && !locked ? ' new' : '')
     return locked ? <span key={i} className={c}>{inner}</span> : <span key={i} role="button" tabIndex={-1} className={'tok' + c} onClick={e => { e.stopPropagation(); lookUp(w) }}>{inner}</span>
-  })}{children}</span>
+  }), toks)}{children}</span>
 }
 export const Speak = ({ text, who, small, slow }: { text: string; who?: string; small?: boolean; slow?: boolean }) => { const [none, sn] = useState(false); return <><IconBtn n={slow ? 'slow' : 'play'} s={small ? 18 : 22} label={slow ? t('Play slowly', '慢速播放') : t('Play', '播放')} onClick={async e => { e.stopPropagation(); sn(await play(text, { who, rate: slow ? .7 : undefined }) === 'none') }} />{none && <span className="small muted">{t('No audio on this device yet', '暂无音频')}</span>}</> }
 /** a Chinese line with audio and optional English */
@@ -46,7 +49,7 @@ export function WordCard({ w }: { w: Word }) {
     {w.dict.length > 1 && <details className="small muted mt-2"><summary className="cursor-pointer py-1">{t('More dictionary senses', '更多释义')}</summary><ul className="list-disc pl-5">{w.dict.map(d => <li key={d}>{d}</li>)}</ul></details>}
     <div className="mt-4 grid grid-cols-4 gap-2 text-center">{SKILLS.map(k => { const c = cards.find(c => c.skill === k); return <div key={k}><p className="text-lg font-semibold">{c?.last ? Math.round(strength(c) * 100) + '%' : '–'}</p><p className="small muted">{t(...SKILL_NAME[k])}</p></div> })}</div>
     <p className="small muted mt-1 text-center">{t('Chance you’d get it right now, estimated from your reviews', '根据复习记录估计的当前正确率')}</p>
-    <div className="mt-4 flex flex-wrap gap-2"><button className="btn sm" onClick={async () => { for (const k of ['rec', 'lis'] as const) if (!cards.find(c => c.id === cardId(w.id, k))) await review(w.id, k, 4); await refreshKnown() }}>{t('I know this', '我认识')}</button><a className="btn sm" href={`#/write/${encodeURIComponent(w.w)}`}>{t('Write it', '手写')}</a><a className="btn sm" href={`#/say/${encodeURIComponent(w.w)}`}>{t('Practise saying it', '练发音')}</a></div>
+    <div className="mt-4 flex flex-wrap gap-2"><button className="btn sm" onClick={async () => { for (const k of ['rec', 'lis'] as const) if (!cards.find(c => c.id === cardId(w.id, k))) await review(w.id, k, 4); await refreshKnown() }}>{t('I know this', '我认识')}</button><a className="btn sm" href={`#/write/${encodeURIComponent(w.w)}`}>{t('Write it', '手写')}</a><a className="btn sm" href={`#/say/${encodeURIComponent(w.w)}`}>{t('Practice saying it', '练发音')}</a></div>
     <label className="small muted mt-4 block">{t('My note', '我的笔记')}<textarea className="field mt-1 text-ink" rows={2} value={n ?? note?.text ?? ''} onChange={e => sn(e.target.value)} onBlur={() => n !== null && db.notes.put({ id: w.id, text: n, updated: Date.now() })} /></label>
   </article>
 }

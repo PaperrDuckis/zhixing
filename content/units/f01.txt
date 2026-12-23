@@ -12,14 +12,14 @@ Third tone: think "low", not "dip"|Textbooks draw the third tone as a deep V, bu
 Fourth tone: a fast fall|Drop quickly from the top to the bottom, like a firm "No!": 是 shì, 饭 fàn. It isn't angry, just short and complete. Learners often start it too low, which makes it sound like a weak third tone.
 Neutral tone: short and light|Some syllables lose their own tone and become quick and quiet: 妈妈 māma, 谢谢 xièxie, 朋友 péngyou. Pinyin leaves them unmarked. The pitch depends on the tone before: after a third tone the neutral syllable is relatively high (奶奶 nǎinai), and after the others it is lower.
 English melody is the enemy|English raises the voice for questions and doubt. In Mandarin, a rising voice on 你是学生吗 can turn a neutral 吗 into another word and distort the tones before it. Keep each word's tone, and let 吗 and the overall pitch do the asking.
-Practise in pairs|Single syllables are easy; two in a row is where tones break. There are twenty basic combinations (four tones, each followed by four tones or a neutral tone). Learn one familiar word for each, such as 中国 for 1-2 and 汉语 for 4-3, and use it as a model when you meet a new word with the same pattern.
+Practice in pairs|Single syllables are easy; two in a row is where tones break. There are twenty basic combinations (four tones, each followed by four tones or a neutral tone). Learn one familiar word for each, such as 中国 for 1-2 and 汉语 for 4-3, and use it as a model when you meet a new word with the same pattern.
 ## drills
-Four tones: ma|妈|mā|mum
+Four tones: ma|妈|mā|mom
 Four tones: ma|麻|má|hemp; numb
 Four tones: ma|马|mǎ|horse
 Four tones: ma|骂|mà|to scold
 Four tones: tang|汤|tāng|soup
-Four tones: tang|糖|táng|sugar; sweets
+Four tones: tang|糖|táng|sugar; candy
 Four tones: tang|躺|tǎng|to lie down
 Four tones: tang|烫|tàng|scalding hot
 Second or third?|白|bái|white
@@ -49,7 +49,7 @@ Pairs starting with 4|汽车|qìchē|car
 Pairs starting with 4|去年|qùnián|last year
 Pairs starting with 4|汉语|Hànyǔ|Chinese
 Pairs starting with 4|再见|zàijiàn|goodbye
-Ending in a neutral tone|妈妈|māma|mum
+Ending in a neutral tone|妈妈|māma|mom
 Ending in a neutral tone|朋友|péngyou|friend
 Ending in a neutral tone|奶奶|nǎinai|grandma
 Ending in a neutral tone|谢谢|xièxie|thanks
@@ -57,10 +57,10 @@ Ending in a neutral tone|谢谢|xièxie|thanks
 旁白: 林安在飞机上。|Alex is on the plane.
 女士: 你好！你会说汉语吗？|Hello! Can you speak Chinese?
 林安: 会一点儿。我叫林安。|A little. My name's Lin An.
-女士: 林安，这个名字很好听！我是马女士。|Lin An, what a nice name! I'm Ms Ma.
-林安: 妈女士，您好！|Hello, Ms "Mum"!
-女士: 妈？我不是你妈妈！|Mum? I'm not your mother!
-林安: 对不起，对不起！马女士，您好！|Sorry, sorry! Hello, Ms Ma!
+女士: 林安，这个名字很好听！我是马女士。|Lin An, what a nice name! I'm Ms. Ma.
+林安: 妈女士，您好！|Hello, Ms. "Mom"!
+女士: 妈？我不是你妈妈！|Mom? I'm not your mother!
+林安: 对不起，对不起！马女士，您好！|Sorry, sorry! Hello, Ms. Ma!
 女士: 对，马，第三声。你说得很好！|That's it: mǎ, third tone. You said it very well!
 ## check
 ? “马”是第几声？|Which tone is 马?
@@ -72,7 +72,7 @@ Ending in a neutral tone|谢谢|xièxie|thanks
 + 林安说的是第一声|Alex used the first tone
 - 林安说的是第二声|Alex used the second tone
 - 林安不会说汉语|Alex can't speak Chinese
-= He said mā (first tone, "mum") instead of mǎ, her family name.
+= He said mā (first tone, "mom") instead of mǎ, her family name.
 ? 说“老师”的时候，“老”怎么说？|How do you pronounce 老 in 老师?
 - 很高|High
 - 从下到上|Rising from low to high

@@ -15,8 +15,8 @@ title: 小雨饭店|Xiaoyu's Restaurant|menu board
 牛肉面，二十块钱|Beef noodles, 20 yuan
 苹果茶，热的，六块钱一杯|Apple tea, hot, 6 yuan a cup
 今日特价！|Today's specials!
-一、鱼，二十八块钱一个，今天二十块！|1. Fish: usually 28 yuan each, today 20!
-二、三十个饺子，今天二十二块，送一杯热茶。|2. Thirty dumplings: 22 yuan today, with a free cup of hot tea.
+一、鱼，二十八块钱一条，今天二十块！|1. Fish: usually 28 yuan each, today 20!
+二、饺子，三十个，今天二十二块，送一杯热茶。|2. Dumplings, thirty of them: 22 yuan today, with a free cup of hot tea.
 三、妈妈做的菜：今天是什么？来问我！|3. Mum's dish: what is it today? Come and ask me!
 包子卖完了，明天早上再来。|Steamed buns are sold out. Come back tomorrow morning.
 学生有学生证，少两块钱。|Students with a student card: 2 yuan off.
@@ -25,7 +25,7 @@ title: 小雨饭店|Xiaoyu's Restaurant|menu board
 - 二十八块|28 yuan
 + 二十块|20 yuan
 - 二十二块|22 yuan
-= 二十八块钱一个 is the usual price. 今天二十块 is the special.
+= 二十八块钱一条 is the usual price. 今天二十块 is the special.
 ? 吃饺子的人喝什么不要钱？|What can people who order the dumplings drink for free?
 + 热茶|Hot tea
 - 苹果茶|Apple tea

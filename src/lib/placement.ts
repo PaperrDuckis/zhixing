@@ -3,7 +3,7 @@ import { C, getUnit } from './content'
 import { grammarEx, pick2, quizEx, wordEx } from './exercises'
 import { HAN, sample, shuffle, syllables } from './util'
 export const AREAS: { id: string; en: string; zh: string; optional?: boolean }[] = [
-  { id: 'rec', en: 'Recognising words', zh: '认读词语' }, { id: 'rcl', en: 'Recalling words', zh: '主动回忆' }, { id: 'pin', en: 'Pinyin and tones', zh: '拼音声调' }, { id: 'lis', en: 'Listening', zh: '听力' },
+  { id: 'rec', en: 'Recognizing words', zh: '认读词语' }, { id: 'rcl', en: 'Recalling words', zh: '主动回忆' }, { id: 'pin', en: 'Pinyin and tones', zh: '拼音声调' }, { id: 'lis', en: 'Listening', zh: '听力' },
   { id: 'gra', en: 'Grammar', zh: '语法' }, { id: 'ord', en: 'Building sentences', zh: '造句' }, { id: 'rea', en: 'Reading', zh: '阅读' }, { id: 'wri', en: 'Handwriting', zh: '手写', optional: true }, { id: 'spk', en: 'Speaking', zh: '口语', optional: true }]
 export const START: [string, string, string, number][] = [['new', 'Complete beginner', '零基础', 0], ['return', 'Returning learner', '重新开始', 2], ['h1', 'I once finished HSK 1', '学过 HSK 1', 1], ['h2', 'I once finished HSK 2', '学过 HSK 2', 2], ['h3', 'I once finished HSK 3', '学过 HSK 3', 3], ['h4', 'I once finished HSK 4', '学过 HSK 4', 4], ['unsure', 'Not sure', '不确定', 2]]
 export const BLOCK = 4

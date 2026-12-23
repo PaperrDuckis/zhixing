@@ -1,0 +1,58 @@
+## a
+scene: Alex and Wang Hao take the trash downstairs, and the volunteer by the bins wants to see what's in the bag.
+志愿者: 小伙子，等一下，你这袋是什么垃圾？|Hold on, young man. What kind of trash is in that bag?
+王浩: 就是……普通的垃圾。|Just… ordinary trash.
+志愿者: 按照规定，垃圾要分四种。打开我看看。|According to the rules, trash gets sorted into four kinds. Open it and let me see.
+林安: 一个奶茶杯，里面还剩一点儿。|A milk tea cup with a little left in it.
+志愿者: 剩的先倒掉，杯子和盖子要分开扔。|Pour out what's left first. The cup and the lid go in separate bins.
+王浩: 一杯奶茶要扔三次？|You have to throw out one milk tea three times?
+志愿者: 对于你来说是三次，对于地球来说，少了一次污染。|For you that's three times. For the Earth, it's a little less pollution.
+林安: 那这个呢？一棵……以前是绿色的植物。|And this? It's a plant… that used to be green.
+志愿者: 叶子和花盆也得分开。它是怎么死的？|The leaves and the pot have to be separated too. How did it die?
+王浩: 我忘了给它喝水。|I forgot to give it water.
+志愿者: 一棵植物都保护不好，还说保护大自然呢！|You can't even protect one plant, and you talk about protecting nature!
+林安: 阿姨，作为他的室友，我可以证明，他每天都对它说“加油”。|Ma'am, as his roommate, I can testify that he told it "you can do it!" every day.
+? 志愿者让他们怎么扔奶茶杯？|How does the volunteer want the milk tea thrown out?
+- 直接放进一个桶里|Straight into one bin
++ 倒掉剩的，杯子盖子分开扔|Pour out the rest and separate the cup and lid
+- 带回家洗干净再用|Take it home, wash it and use it again
+= 剩的先倒掉，杯子和盖子要分开扔.
+? 那棵植物为什么死了？|Why did the plant die?
+- 天气太冷|It was too cold
+- 空气污染|Air pollution
++ 王浩没给它浇水|Wang Hao didn't water it
+= 我忘了给它喝水.
+? 林安最后的话是什么意思？|What is Alex doing with his last line?
++ 开玩笑，说王浩只会说“加油”|Joking: all Wang Hao gave it was encouragement
+- 批评志愿者不客气|Criticizing the volunteer for being rude
+- 说明植物是他养的|Explaining that the plant was his
+= A plant needs water, not 加油.
+## c
+scene: It's 97 degrees outside, and nobody in the office can agree about the air conditioning.
+刘杰: 谁把空调开到二十八度了？今天高温，外面三十六度！|Who set the air conditioning to 28? It's a heat wave. It's 36 out there!
+市场部同事: 我。一方面，要节约用电；另一方面，我坐在空调下面，冷。|I did. On the one hand, we should save electricity. On the other hand, I sit right under it, and I'm cold.
+刘杰: 你冷，可是我热得连字都写不了！|You're cold, but I'm so hot I can't even write!
+林安: 要不分两个小组？怕冷的坐那边，怕热的坐这边。|How about two groups? If you get cold, sit over there. If you get hot, sit over here.
+周经理: 你们不工作，在讨论什么？|You're not working. What are you discussing?
+林安: 经理，我们在讨论全球气候。|The global climate.
+周经理: 哦？讨论出什么了？|Oh? And what have you concluded?
+刘杰: 二十八度太热，二十度又太浪费。|Twenty-eight is too hot, and twenty is a waste.
+周经理: 那就二十六度，各让一步。怕冷的加件衣服，怕热的多喝水。|Then it's twenty-six, and each side gives a little. If you're cold, put on another layer. If you're hot, drink more water.
+市场部同事: 那您办公室的气温是多少度？|And what's the temperature in your office?
+周经理: 我不开空调。随着年龄增长，我养成了喝热茶的习惯。|I don't turn it on. As I've gotten older, I've gotten into the habit of drinking hot tea.
+刘杰: ……三十六度喝热茶！难怪谁都不敢跟她说热。|… Hot tea at thirty-six degrees! No wonder nobody dares tell her it's hot.
+? 市场部同事为什么把空调开到二十八度？|Why did the marketing colleague set it to 28?
++ 他想省电，也怕冷|To save power, and because he gets cold
+- 空调坏了|The air conditioner is broken
+- 周经理让他这么做|Manager Zhou told him to
+= 一方面，要节约用电；另一方面……冷.
+? 最后空调开多少度？|What temperature do they settle on?
+- 二十度|20
++ 二十六度|26
+- 二十八度|28
+= 那就二十六度，各让一步.
+? 周经理天热的时候怎么办？|What does Manager Zhou do in hot weather?
+- 把空调开到最低|Turns the AC down as low as it goes
+- 去别的办公室工作|Works in another office
++ 不开空调，喝热茶|Keeps it off and drinks hot tea
+= 我养成了喝热茶的习惯.

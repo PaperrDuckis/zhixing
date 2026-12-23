@@ -1,0 +1,43 @@
+## a
+scene: A quiet afternoon at 老张面馆. 张阿姨 has no other customers, so she has time for questions.
+张阿姨: 林安，你家有几口人？|Alex, how many people are in your family?
+林安: 四口人：爸爸、妈妈、妹妹和我。|Four: my dad, my mom, my sister, and me.
+张阿姨: 你有哥哥、姐姐吗？|Do you have an older brother or sister?
+林安: 我是哥哥！我妹妹叫林美。|I'm the older brother! My sister's name is Lin Mei.
+张阿姨: 林美，好名字！她爱吃饺子吗？|Lin Mei, what a nice name! Does she like dumplings?
+林安: 很爱吃！我家人爱吃中国菜。|She loves them! My family loves Chinese food.
+张阿姨: 你妈妈想你吗？|Does your mom miss you?
+林安: 想！她说：“我儿子在中国吃什么？”|She does! She says, "What does my son eat in China?"
+张阿姨: 你和她说，她的孩子在张阿姨这儿，很好！|You tell her that her kid's at Auntie Zhang's, and he's doing fine!
+? 林安有什么人？|Who does Alex have in his family?
+- 一个哥哥|An older brother
++ 一个妹妹|A younger sister
+- 一个姐姐|An older sister
+= His four are 爸爸、妈妈、妹妹和我. He is the 哥哥.
+? 林安的妈妈想知道什么？|What does Alex's mom want to know?
++ 儿子在中国吃什么|What her son eats in China
+- 儿子几点上课|What time her son has class
+- 张阿姨家有几口人|How many people are in Auntie Zhang's family
+= Alex quotes her: 我儿子在中国吃什么？
+## c
+scene: 苏菲 keeps hearing Alex talk about somebody called 可乐, and she is getting the wrong idea. (他 and 它 sound exactly the same.)
+苏菲: 林安，可乐是谁？|Alex, who's Kele?
+林安: 它是我的家人，也在芝加哥。|He's family. He's in Chicago too.
+苏菲: 他也是学生吗？|Is he a student too?
+林安: 不是，它很小，今年两岁。|No, he's little. He's two.
+苏菲: 两岁！你还有一个弟弟！|Two! So you have a little brother too!
+林安: 不是弟弟！|He's not my brother!
+苏菲: 他爸爸在哪儿工作？|Where does his dad work?
+林安: 苏菲，它是狗，它爸爸也是狗！|Sophie, he's a dog. His dad's a dog too!
+苏菲: 狗？！它们……都不工作？|A dog?! So they… don't have jobs?
+林安: 都不工作，都爱吃！|No jobs, but they sure love to eat!
+? 可乐是谁？|Who is Kele?
+- 林安的弟弟|Alex's little brother
+- 林安的同学|Alex's classmate
++ 林安家的狗|The dog in Alex's family
+= Alex has to spell it out: 它是狗. Written down, 它 would have given it away, but it sounds just like 他.
+? 可乐今年几岁？|How old is Kele?
++ 两岁|Two
+- 四岁|Four
+- 十六岁|Sixteen
+= 它很小，今年两岁.

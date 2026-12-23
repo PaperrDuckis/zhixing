@@ -51,7 +51,7 @@ The last week of June. Every class has to put on an act for the end-of-term gala
 张阿姨: 不对不对！我不是这样说的。毛巾给我，我来！|No, no! That's not how I say it. Give me that towel, I'll do it!
 旁白: 这个节目受到了大家的欢迎。结束以后，校长也去老张面馆吃了一碗面。|The act was a hit. When it was over, even the president went to Lao Zhang's for a bowl of noodles.
 ## check
-? 李老师说可以表演什么？|What does Mr Li say they can perform?
+? 李老师说可以表演什么？|What does Professor Li say they can perform?
 - 只能唱歌|Only songs
 + 唱歌或者讲故事|A song or a story
 - 跳舞或者做饭|A dance or some cooking
@@ -64,7 +64,7 @@ The last week of June. Every class has to put on an act for the end-of-term gala
 ? 谁请张阿姨来看晚会？|Who invited Auntie Zhang to the gala?
 - 苏菲|Sophie
 - 校长|The president
-+ 李老师|Mr Li
++ 李老师|Professor Li
 = 谁请她来的？ 我。她对你们那么好，应该来看看.
 ? 张阿姨为什么站起来？|Why does Auntie Zhang get up?
 - 她生气了，要回家|She's angry and is going home

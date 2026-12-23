@@ -58,7 +58,9 @@ export class Lang {
     for (const [k, v] of Object.entries(NAMES)) this.py.set(k, v)
     for (const [k, v] of Object.entries({ 点儿: 'diǎnr', 好好儿: 'hǎohāor', 天天: 'tiāntiān', 哪个: 'nǎge', 这个: 'zhège', 那个: 'nàge', 女人: 'nǚrén' })) this.py.set(k, v)
     this.words.set('点儿', 1); this.words.set('好好儿', 1); this.words.set('天天', 1)
-    for (const [k, v] of Object.entries(extra)) if ([...k].length > 1) this.py.set(k, v)
+    for (const [k, v] of Object.entries(extra)) if ([...k].length > 1) { this.py.set(k, v); if (!this.words.has(k)) this.words.set(k, 1) }
+    for (const k of ['老外', '室友', '学姐', '学长', '爆米花', '泡面', '外卖员', '拜拜']) if (!this.words.has(k)) this.words.set(k, 1)
+    for (const w of ['过头', '就是说']) this.words.delete(w)
     // words the greedy lexicon glues together wrongly in running text
     for (const w of ['多种', '个人', '上来', '天下', '中的', '还给', '有时', '开花', '上学', '好听']) if (!['上来', '有时', '开花', '上学', '好听'].includes(w)) this.words.delete(w)
   }

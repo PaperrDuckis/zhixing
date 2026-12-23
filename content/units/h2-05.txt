@@ -15,7 +15,7 @@ Alex has had a headache for three days. 王浩 marches him to the hospital, part
 别1|bié|adv|don't (telling someone not to)|太晚了，别给他打电话了。|It's too late. Don't phone him now.|别说话, 别去, 别忘了
 一会儿|yīhuìr|n|a little while|你累了吧？坐下休息一会儿。|You must be tired. Sit down and rest for a bit.|等一会儿, 睡一会儿
 次|cì|mw|time (occurrence)|这家药店我去过两次，都没开门。|I've been to this pharmacy twice, and both times it was closed.|一次, 两次, 上次, 下次
-洗手间|xǐshǒujiān|n|toilet, bathroom|洗手间在二楼，电影院的旁边。|The toilets are on the second floor, next to the cinema.|去洗手间, 男洗手间
+洗手间|xǐshǒujiān|n|restroom, bathroom|洗手间在二楼，电影院的旁边。|The restrooms are on the second floor, next to the movie theater.|去洗手间, 男洗手间
 动|dòng|v|to move|别动，你头上有一只小鸟！|Don't move, there's a little bird on your head!|别动, 动一动, 走不动
 ## story
 旁白: 星期三上午，林安头疼，王浩跟他一起去医院。|Wednesday morning. Alex has a headache, and Wang Hao goes to the hospital with him.
@@ -31,7 +31,7 @@ Alex has had a headache for three days. 王浩 marches him to the hospital, part
 林安: 对不起，医生。那我要吃药吗？|I'm sorry, Doctor. So do I need medicine?
 医生: 这个药一天吃两次，饭后吃。晚上别看手机了，多休息。|Take this twice a day, after meals. No phone in the evenings, and get more rest.
 林安: 好的，谢谢您。药在哪儿买？|I will. Thank you. Where do I buy it?
-医生: 医院一楼有药店，在洗手间的旁边。|There's a pharmacy on the first floor, next to the toilets.
+医生: 医院一楼有药店，在洗手间的旁边。|There's a pharmacy on the first floor, next to the restrooms.
 王浩: 医生，我手疼，您也帮我看看吧！|Doctor, my hand hurts. Take a look at me too!
 医生: 你的手怎么了？|What happened to your hand?
 王浩: 昨天打篮球，打了五个小时。|I played basketball yesterday. For five hours.
@@ -72,20 +72,20 @@ How many times a day do I take this medicine?|这个药一天吃几次？/ 这�
 Rest for a while.|休息一会儿吧。/ 休息一会儿。/ 你休息一会儿吧。/ 你休息一会儿。
 I slept for ten hours yesterday.|我昨天睡了十个小时。/ 昨天我睡了十个小时。/ 我昨天睡了十个小时的觉。
 ## culture
-Going to hospital for a headache|In most Chinese cities people go straight to a hospital even for small problems, because family doctors aren't yet common everywhere. You register first (挂号), choosing the department, then wait for your number on the screen. You usually pay for tests and medicine before you get them, by phone or card. The visit itself may last only a few minutes, so have your key sentence ready: what hurts and for how many days. Universities often have their own small clinic, which is cheaper and quicker for coughs and headaches. Bring your passport or student card the first time.
+Going to the hospital for a headache|In most Chinese cities people go straight to a hospital even for small problems, because family doctors aren't yet common everywhere. You register first (挂号), choosing the department, then wait for your number on the screen. You usually pay for tests and medicine before you get them, by phone or card. The visit itself may last only a few minutes, so have your key sentence ready: what hurts and for how many days. Universities often have their own small clinic, which is cheaper and quicker for coughs and headaches. Bring your passport or student card the first time.
 ## speak
 You're at the doctor's. Say what hurts, how long it has hurt and how you've been sleeping, then ask how to take the medicine.|医生，您好！我头疼，疼了两天了，眼睛也不舒服。昨天晚上我就睡了五个小时。请问，这个药一天吃几次？饭前吃还是饭后吃？
 ## write
-王浩 is ill in bed. Write him a short message: tell him not to do two things, and offer to bring him something.|王浩，别玩手机了，多睡一会儿，多喝水。今天别去打球了，身体最重要！我下课以后给你买点儿吃的，你想吃什么？
+王浩 is sick in bed. Write him a short message: tell him not to do two things, and offer to bring him something.|王浩，别玩手机了，多睡一会儿，多喝水。今天别去打球了，身体最重要！我下课以后给你买点儿吃的，你想吃什么？
 ## reading
 title: 药怎么吃？|How to take your medicine|medicine instructions
-姓名：林安　　男　　二十岁|Name: Alex Lin, male, aged 20
+姓名：林安　　男　　二十岁|Name: Alex Lin, male, age 20
 哪里不舒服：头疼、眼睛疼，三天了。|Symptoms: headache and sore eyes, for three days.
 白色的药：一天两次，早饭后和晚饭后吃，一次吃两个。吃五天。|White tablets: twice a day, after breakfast and after dinner, two at a time. Take for five days.
 红色的药：头很疼的时候吃，一次一个。不疼就别吃。|Red tablets: only when your head hurts badly, one at a time. If it doesn't hurt, don't take them.
 吃了药可能想睡觉，这没关系，但是别开车。|The medicine may make you sleepy. That's all right, but don't drive.
 吃药的时候多喝水，别喝酒，也别喝咖啡。|Drink plenty of water with it. No alcohol and no coffee.
-眼睛要休息：看书看了一个小时，就站起来走一走，看看远的地方。|Rest your eyes: after an hour of reading, get up, walk about and look at something far away.
+眼睛要休息：看书看了一个小时，就站起来走一走，看看远的地方。|Rest your eyes: after an hour of reading, get up, walk around and look at something far away.
 晚上十一点以前睡觉，每天睡七八个小时。|Be asleep before eleven, and sleep seven or eight hours a night.
 五天以后头还疼，就请再来医院看看。|If your head still hurts after five days, please come back and see us.
 谁的药谁吃，别给朋友吃！|This medicine is only for you. Don't give it to your friends!
@@ -100,7 +100,7 @@ title: 药怎么吃？|How to take your medicine|medicine instructions
 - 每天早饭后|After breakfast every day
 - 睡觉以前|Before bed
 = 头很疼的时候吃……不疼就别吃.
-? 吃了药以后，不能做什么？|What mustn't he do after taking the medicine?
+? 吃了药以后，不能做什么？|What shouldn't he do after taking the medicine?
 - 睡觉|Sleep
 - 喝水|Drink water
 + 开车|Drive

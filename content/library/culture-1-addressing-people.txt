@@ -1,0 +1,32 @@
+## goals
+Choose a suitable way to address people you meet
+## scene
+Alex practises on everyone he meets on the way to lunch. He gets one of them slightly wrong.
+## words
+师傅|shīfu|n|driver, repair worker, cook (polite address)|师傅，请在前面停一下。|Driver, please stop just up ahead.|出租车师傅
+老板|lǎobǎn|n|shop owner; boss|老板，这个多少钱？|How much is this, please?|水果店老板
+阿姨|āyí|n|auntie (a woman around your parents' age)|阿姨好！我来找王浩。|Hello, Auntie! I'm looking for Wang Hao.|叫阿姨
+姐|jiě|n|older sister; friendly address for a slightly older woman|姐，请问书店在哪儿？|Excuse me, where's the bookshop?|王姐, 小姐姐
+## story
+林安: 师傅，您好！我去学校，多少钱？|Hello, driver! I'm going to the university. How much is it?
+司机: 十五块。你是学生吧？汉语说得很好！|Fifteen yuan. You're a student, aren't you? You speak very good Chinese!
+林安: 谢谢师傅！……阿姨，您好！有水吗？|Thank you, driver! …Hello, Auntie! Do you have any water?
+店员: 阿姨？我二十八岁！|Auntie? I'm twenty-eight!
+林安: 啊，对不起，对不起！姐，有水吗？|Oh, I'm so sorry! Do you have any water, miss?
+店员: 有，两块钱。没关系，“姐”好听多了！|Yes, two yuan. No problem, 姐 sounds much nicer!
+林安: 谢谢姐！老师，您也在这儿？|Thank you! Oh, sir, you're here too?
+李老师: 我也来买水。今天你学会了一个字：姐。|I'm buying water too. You've learned one word today: 姐.
+## check
+? 林安叫司机什么？|What does Alex call the driver?
+- 老师|老师
++ 师傅|师傅
+- 先生|先生
+= 师傅，您好！ It's polite for drivers, repair workers and cooks.
+? 店员为什么不高兴？|Why isn't the shop assistant pleased?
+- 林安没有钱|Alex has no money
+- 林安不买水|Alex doesn't buy water
++ 她二十八岁，林安叫她“阿姨”|She's twenty-eight and Alex calls her "Auntie"
+= 阿姨？我二十八岁！ 姐 is safer with a woman who looks close to your own age.
+## culture
+What do I call you?|Chinese has no all-purpose "sir" or "madam". You pick a word that fits the person, and picking well feels friendly. Start with 你好 or 您好, which never goes wrong. For a job, use the job: 老师 for teachers, 医生 for doctors, 师傅 for drivers and repair workers. In a small shop, 老板 pleases almost everyone, even the person who only works there. For people around your parents' age, 叔叔 and 阿姨 are warm, particularly if they're a friend's family. Be careful with 阿姨 for strangers in their thirties. Many would rather hear 姐, or just 你好. 小姐 is fine after a surname (王小姐) and in formal settings, but used on its own it can sound rude in some parts of the mainland, so many people avoid it. You'll also hear 美女 and 帅哥 ("beautiful", "handsome") in markets and restaurants. They're light and common, though some people find them silly. In parts of the north, 老师 is used politely for people who don't teach at all.
+Names at school and work|Surnames come first: 陈雨欣 is 陈 (family) plus 雨欣 (given). Classmates usually call each other by full name, and it doesn't sound cold as it might in English. A given name alone, 雨欣, is for closer friends and family. At work, people add something to the surname. A manager may be 周经理 or 周总, an older colleague 张姐 or 王哥, and a younger one 小李. 老 plus surname, as in 老王, suggests familiarity and is for people who already know each other. Some companies, especially in tech, ask everyone to use English names or first names, even for the boss. If you don't know what to say, ask: 我怎么称呼您？ It's polite, and people will tell you what they really like to be called. Teachers are always surname plus 老师, never just the surname. And your own name? Tell people clearly what to call you, because a long foreign name makes them just as nervous as theirs make you.

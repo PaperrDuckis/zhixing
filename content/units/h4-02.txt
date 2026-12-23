@@ -18,14 +18,14 @@ Saturday at a shopping mall in 徐家汇. Alex and 刘杰 have to get two hundre
 数字|shùzì|n|number; figure|你把这个数字看错了，是六，不是零。|You misread this number: it's a six, not a zero.|电话数字, 数字很大, 记数字
 数|shǔ|v|to count|你数一下，一共有几把椅子？|Count them, would you? How many chairs are there altogether?|数一数, 数钱, 从一数到十
 超过|chāoguò|v|to exceed; to overtake|行李不能超过二十三公斤，要不得加钱。|Your luggage can't be over 23 kilos, or you'll have to pay extra.|超过一半, 不超过, 超过时间
-高于|gāoyú|v|to be higher than|市中心的房价高于别的地方。|House prices in the city centre are higher than elsewhere.|高于去年, 高于一般水平
+高于|gāoyú|v|to be higher than|市中心的房价高于别的地方。|House prices in the city center are higher than elsewhere.|高于去年, 高于一般水平
 低于|dīyú|v|to be lower than|房间温度低于十八度，老人会觉得冷。|If the room is below eighteen degrees, older people feel cold.|低于零度, 低于一百块
 达到|dádào|v|to reach (a level)|他的汉语水平已经达到四级了。|His Chinese has already reached Level 4.|达到目标, 达到要求, 达到一半
 多数|duōshù|n|the majority; most|多数学生住在学校，少数在外面租房子。|Most students live on campus; a few rent places outside.|多数人, 大多数, 多数时候
 少数|shǎoshù|n|the minority; a few|只有少数人知道他会唱京剧。|Only a few people know that he can sing Peking opera.|少数人, 少数时候, 占少数
-大量|dàliàng|adj|a large amount of|过年以前，超市会进大量的糖和水果。|Before New Year, supermarkets stock huge amounts of sweets and fruit.|大量时间, 大量练习, 大量的水
+大量|dàliàng|adj|a large amount of|过年以前，超市会进大量的糖和水果。|Before New Year, supermarkets stock huge amounts of candy and fruit.|大量时间, 大量练习, 大量的水
 少量|shǎoliàng|adj|a small amount of|菜里放少量的糖，味道会更好。|A little sugar in the dish will make it taste better.|少量的水, 少量喝酒
-填写|tiánxiě|v|to fill in (a form)|请在这里填写您的姓名和手机号码。|Please fill in your name and mobile number here.|填写表格, 填写地址, 认真填写
+填写|tiánxiě|v|to fill in (a form)|请在这里填写您的姓名和手机号码。|Please fill in your name and phone number here.|填写表格, 填写地址, 认真填写
 表格|biǎogé|n|form; table|这张表格太长了，我填了半个小时。|This form is so long that it took me half an hour.|填表格, 一张表格, 做表格
 性别|xìngbié|n|sex; gender|“性别”后面写“男”或者“女”就行。|After "sex", just write "male" or "female".|性别不同, 填写性别
 年龄|niánlíng|n|age|这个游戏适合各种年龄的人。|This game suits people of all ages.|年龄大, 平均年龄, 年龄不到
@@ -33,10 +33,10 @@ Saturday at a shopping mall in 徐家汇. Alex and 刘杰 have to get two hundre
 女性|nǚxìng|n|woman; female|我们公司百分之六十的经理是女性。|Sixty percent of the managers at our company are women.|职业女性, 女性顾客, 中年女性
 男性|nánxìng|n|man; male|来上瑜伽课的男性越来越多。|More and more men are coming to the yoga class.|男性顾客, 男性朋友
 青年|qīngnián|n|young person; youth|这条老街上有很多青年开的小店。|There are lots of little shops on this old street run by young people.|青年人, 大学青年, 青年时代
-中年|zhōngnián|n|middle age|人到中年，才知道睡个好觉多重要。|Only in middle age do you realise how much a good night's sleep matters.|中年人, 中年男人, 到了中年
-购买|gòumǎi|v|to purchase (formal)|门票可以在网上购买，不用排队。|Tickets can be purchased online, so there's no need to queue.|购买商品, 购买门票, 网上购买
+中年|zhōngnián|n|middle age|人到中年，才知道睡个好觉多重要。|Only in middle age do you realize how much a good night's sleep matters.|中年人, 中年男人, 到了中年
+购买|gòumǎi|v|to purchase (formal)|门票可以在网上购买，不用排队。|Tickets can be purchased online, so there's no need to wait in line.|购买商品, 购买门票, 网上购买
 购物|gòuwù|v|to shop|她心情不好的时候就去购物。|She goes shopping when she's in a bad mood.|网上购物, 购物中心, 喜欢购物
-逛|guàng|v|to stroll round; to browse|我们逛了一下午，什么都没买。|We wandered round all afternoon and didn't buy a thing.|逛街, 逛商场, 逛公园
+逛|guàng|v|to stroll around; to browse|我们逛了一下午，什么都没买。|We wandered around all afternoon and didn't buy a thing.|逛街, 逛商场, 逛公园
 市区|shìqū|n|city proper; downtown|机场离市区很远，打车要一个小时。|The airport is a long way from the city; it's an hour by taxi.|住在市区, 去市区, 市区地图
 估计|gūjì|v|to reckon; to estimate|天这么黑，我估计一会儿要下雨。|It's so dark that I reckon it's going to rain soon.|估计不会来, 我估计, 估计一下
 基本上|jīběnshang|adv|basically; on the whole|作业我基本上做完了，就剩最后一题。|I've basically finished my homework. There's just the last question.|基本上同意, 基本上每天
@@ -45,9 +45,9 @@ Saturday at a shopping mall in 徐家汇. Alex and 刘杰 have to get two hundre
 低|dī|adj|low|这张桌子太低了，写字不舒服。|This table is too low; it's uncomfortable to write at.|低一点儿, 水平低, 低头
 高价|gāojià|n|high price|他花高价买了一张演唱会的票。|He paid a high price for a concert ticket.|高价购买, 高价商品
 低价|dījià|n|low price|低价不一定是坏事，这家店就又便宜又好。|A low price isn't always a bad sign. This shop is both cheap and good.|低价卖出, 低价机票
-以内|yǐnèi|n|within; no more than|三公里以内免费送货。|Delivery is free within three kilometres.|一百块以内, 三天以内, 十分钟以内
+以内|yǐnèi|n|within; no more than|三公里以内免费送货。|Delivery is free within three kilometers.|一百块以内, 三天以内, 十分钟以内
 姑娘|gūniang|n|girl; young woman|那个穿红裙子的姑娘是谁的女朋友？|Whose girlfriend is the girl in the red dress?|小姑娘, 年轻姑娘, 好姑娘
-小伙子|xiǎohuǒzi|n|young man; lad|小伙子，帮我把这个箱子搬上去，行吗？|Young man, could you help me carry this box up?|年轻小伙子, 东北小伙子
+小伙子|xiǎohuǒzi|n|young man; guy|小伙子，帮我把这个箱子搬上去，行吗？|Young man, could you help me carry this box up?|年轻小伙子, 东北小伙子
 拒绝|jùjué|v|to refuse; to turn down|我请他吃饭，他又拒绝了。|I invited him to dinner and he turned me down again.|拒绝回答, 被拒绝, 拒绝别人
 ## story
 旁白: 星期六上午十点，林安和刘杰站在商场门口。他们今天至少要调查两百个人。|Ten on Saturday morning. Alex and Liu Jie are standing at the entrance to the mall. They have to survey at least two hundred people today.
@@ -56,18 +56,18 @@ Saturday at a shopping mall in 徐家汇. Alex and 刘杰 have to get two hundre
 林安: 刘杰，已经是第十个了，都拒绝我。|Liu Jie, that's the tenth one. They've all turned me down.
 刘杰: 你一上来就问年龄，谁不跑啊？先说你是谁、要多长时间，再说有礼物。|You open by asking their age. Who wouldn't run? First say who you are and how long it takes. Then mention the gift.
 林安: 您好！我们是新月家居的，想了解一下大家怎么买杯子。大约三分钟，做完送您一双筷子。|Hello! We're from Xinyue Home and we'd like to find out how people buy cups. It takes about three minutes, and you'll get a pair of chopsticks.
-小伙子: 三分钟？行。……保温杯啊，我平时不用，我妈有四五个。|Three minutes? Sure. … A thermos? I don't use one myself. My mum has four or five.
+小伙子: 三分钟？行。……保温杯啊，我平时不用，我妈有四五个。|Three minutes? Sure. … A thermos? I don't use one myself. My mom has four or five.
 林安: 那您觉得一个好的保温杯多少钱合适？|And how much do you think is right for a good one?
 小伙子: 八十块左右吧。超过一百，我就不买了。|Around eighty, I suppose. Over a hundred and I wouldn't buy it.
-林安: 颜色呢？您喜欢什么颜色？|And the colour? What colours do you like?
-小伙子: 颜色都行。主要是好洗！我妈的杯子，我的手都放不进去。|Any colour. The main thing is that it's easy to wash. I can't even get my hand into my mum's.
+林安: 颜色呢？您喜欢什么颜色？|And the color? What colors do you like?
+小伙子: 颜色都行。主要是好洗！我妈的杯子，我的手都放不进去。|Any color. The main thing is that it's easy to wash. I can't even get my hand into my mom's.
 旁白: 到了下午五点左右，箱子里只剩下十来双筷子了。|By around five in the afternoon there are only ten or so pairs of chopsticks left in the box.
 刘杰: 数一下，今天一共多少张表格？|Count them up. How many forms have we got today?
 林安: 二百零四张！女性一百三十六个，正好是三分之二。|Two hundred and four! A hundred and thirty-six women: exactly two thirds.
 刘杰: 女顾客是男顾客的两倍，跟我估计的差不多。价格呢？|Twice as many women as men, about what I reckoned. And the price?
 林安: 百分之六十的人说一百块以内。不过最重要的是这个问题：“您买杯子的时候，最关心什么？”|Sixty percent said under a hundred. But this is the most important question: "What matters most to you when you buy a cup?"
-刘杰: 肯定是颜色好看。市场部开会的时候一直这么说。|Must be a nice colour. That's what marketing kept saying in the meeting.
-林安: 不对，一半以上的人选了“好洗”，选颜色的还不到五分之一。|Wrong. More than half chose "easy to wash". Fewer than a fifth chose the colour.
+刘杰: 肯定是颜色好看。市场部开会的时候一直这么说。|Must be a nice color. That's what marketing kept saying in the meeting.
+林安: 不对，一半以上的人选了“好洗”，选颜色的还不到五分之一。|Wrong. More than half chose "easy to wash". Fewer than a fifth chose the color.
 刘杰: 真的？……这个数字，周经理一定喜欢。|Really? … Manager Zhou is going to love that number.
 林安: 刘杰，我还有一个数字：今天拒绝我的有七十来个人。|Liu Jie, I've got one more number: seventy-odd people turned me down today.
 刘杰: 那也说明，愿意回答你的，差不多是拒绝你的三倍。走，我请你吃饭！|Which also means that nearly three times as many said yes. Come on, dinner's on me!
@@ -88,7 +88,7 @@ Saturday at a shopping mall in 徐家汇. Alex and 刘杰 have to get two hundre
 - 三分之二|Two thirds
 = 女性正好是三分之二, and 女顾客是男顾客的两倍, so men make up one third.
 ? 顾客买杯子的时候，最关心什么？|What do customers care about most when buying a cup?
-- 颜色好不好看|Whether the colour is nice
+- 颜色好不好看|Whether the color is nice
 + 容易不容易洗|Whether it's easy to wash
 - 能不能保温很长时间|How long it keeps things warm
 = 一半以上的人选了“好洗”，选颜色的还不到五分之一.
@@ -113,7 +113,7 @@ You need to survey at least one hundred people.|你至少要调查一百个人�
 Over 60% of people said it was too expensive.|超过百分之六十的人说太贵了。/ 百分之六十以上的人说太贵了。/ 百分之六十以上的人觉得太贵了。
 Please fill in this form. It takes about three minutes.|请填写这张表格，大约三分钟。/ 请填写一下这张表格，大约需要三分钟。/ 请填一下这张表格，三分钟左右。
 ## culture
-Asking someone's age|Asking age isn't automatically rude in China. Older neighbours may ask yours within a minute, partly to work out whether to call you 弟弟 or 小伙子. It depends on who is asking and why. A stranger with a clipboard is different, and many people, women in particular, will simply walk away. On a survey, give age ranges to tick (18–25岁, 26–35岁) and put the question at the end, once people have warmed up.
+Asking someone's age|Asking age isn't automatically rude in China. Older neighbors may ask yours within a minute, partly to work out whether to call you 弟弟 or 小伙子. It depends on who is asking and why. A stranger with a clipboard is different, and many people, women in particular, will simply walk away. On a survey, give age ranges to tick (18–25岁, 26–35岁) and put the question at the end, once people have warmed up.
 ## speak
 You're at a mall with a survey. Introduce yourself, say how long it takes and what people get, and ask your first question.|您好，打扰一下！我是大学生，正在做一个关于早饭的调查，大约两分钟就够了，做完送您一瓶水。请问，您平时在家吃早饭，还是在外面吃？
 ## write
@@ -121,21 +121,21 @@ Report a survey result to your manager in three sentences, using a fraction or p
 ## reading
 title: 二百零四个人和他们的杯子|204 people and their cups|survey report
 新月家居保温杯调查结果|Xinyue Home thermos survey: results
-调查时间：五月十六日，星期六|Date: Saturday 16 May
-调查地点：市区一家购物中心的一层|Place: ground floor of a shopping centre in the city
+调查时间：五月十六日，星期六|Date: Saturday May 16
+调查地点：市区一家购物中心的一层|Place: first floor of a shopping center in the city
 调查人数：二百零四人，女性一百三十六人，男性六十八人|People surveyed: 204 (136 women, 68 men)
 一、谁在用保温杯？|1. Who uses a thermos?
 大约四分之三的人家里有保温杯，可是每天都用的不到一半。中年顾客用得最多，百分之八十的人说自己“基本上每天都用”。二十五岁以下的青年用得最少，不过，他们当中有三分之一的人表示“如果样子好看，我会买”。|About three quarters have a thermos at home, but fewer than half use one every day. Middle-aged customers use them most: 80% say they do so "basically every day". Under-25s use them least, yet a third of them say "I'd buy one if it looked good".
 二、多少钱合适？|2. What's the right price?
 百分之六十的人希望价格在一百块以内，百分之二十五的人能接受一百到一百五。愿意花高价的人很少，二百块以上的，二百零四个人里只有九个。有意思的是，价格也不能太低。一位女士说：“低于三十块的，我不敢买，怕不安全。”|60% want to pay no more than a hundred yuan, and 25% would accept 100 to 150. Very few are willing to pay a high price: only nine out of 204 would go above 200. Interestingly, the price can't be too low either. One woman said: "I wouldn't dare buy one for under thirty. I'd worry it wasn't safe."
 三、最关心什么？|3. What matters most?
-选“好洗”的人最多，达到百分之五十四；第二是“保温时间长”，百分之二十三；选“颜色”的只有百分之十八。选“好洗”的人数是选“颜色”的三倍。|"Easy to wash" came top, at 54%. "Stays warm for a long time" came second, at 23%. Only 18% chose "colour". Three times as many people chose "easy to wash" as "colour".
+选“好洗”的人最多，达到百分之五十四；第二是“保温时间长”，百分之二十三；选“颜色”的只有百分之十八。选“好洗”的人数是选“颜色”的三倍。|"Easy to wash" came top, at 54%. "Stays warm for a long time" came second, at 23%. Only 18% chose "color". Three times as many people chose "easy to wash" as "color".
 四、顾客说的话|4. In their words
 “我洗杯子要用三种东西，还是洗不干净。”（男，二十来岁）|"I need three different things to wash mine and it still isn't clean." (Man, twenties)
 “我买过五个，丢了四个。能不能写上我的名字？”（女，四十岁左右）|"I've bought five and lost four. Could you put my name on it?" (Woman, about forty)
 “别送筷子了，家里太多了，送点儿茶叶吧。”（女，六十多岁）|"No more chopsticks, please, I've got too many. Give us some tea." (Woman, over sixty)
 五、我们的看法|5. What we think
-新杯子最重要的不是颜色，是好洗。价格最好在八十到一百块之间。上面这些数字只来自一个商场、一个周末，所以我们希望下个月再去两个地方调查一次。|What matters most for the new thermos isn't colour, it's being easy to wash. The best price is between eighty and a hundred yuan. These figures come from one mall on one weekend, so we'd like to run the survey again in two more places next month.
+新杯子最重要的不是颜色，是好洗。价格最好在八十到一百块之间。上面这些数字只来自一个商场、一个周末，所以我们希望下个月再去两个地方调查一次。|What matters most for the new thermos isn't color, it's being easy to wash. The best price is between eighty and a hundred yuan. These figures come from one mall on one weekend, so we'd like to run the survey again in two more places next month.
 调查人：刘杰、林安|Survey by Liu Jie and Alex Lin
 ## readcheck
 ? 关于二十五岁以下的人，哪句话是对的？|Which statement about under-25s is right?
@@ -144,11 +144,11 @@ title: 二百零四个人和他们的杯子|204 people and their cups|survey rep
 - 他们家里都没有保温杯|None of them has one at home
 = 用得最少，不过……三分之一的人表示“如果样子好看，我会买”.
 ? 那位女士为什么不买三十块以下的杯子？|Why won't that woman buy a cup under thirty yuan?
-- 颜色不好看|The colours are ugly
+- 颜色不好看|The colors are ugly
 - 很难洗干净|They're hard to clean
 + 她担心不安全|She worries they aren't safe
 = 低于三十块的，我不敢买，怕不安全.
-? 选“好洗”的大约是选“颜色”的多少倍？|"Easy to wash" was chosen about how many times as often as "colour"?
+? 选“好洗”的大约是选“颜色”的多少倍？|"Easy to wash" was chosen about how many times as often as "color"?
 - 两倍|Twice
 + 三倍|Three times
 - 五倍|Five times

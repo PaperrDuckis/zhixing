@@ -1,0 +1,42 @@
+## a
+scene: Pudong Airport, before Alex's plane lands. 王浩 is holding up a sign that says 林安, and a woman walks straight up to him.
+女士: 你好！我叫林安。|Hi! I'm Lin An.
+王浩: 您叫林安？您是美国人吗？|You're Lin An? Are you American?
+女士: 不是，我是中国人，上海人。|No, I'm Chinese. I'm from Shanghai.
+王浩: 不，不，您不是林安。他是林安！|No, no, you're not Lin An. HE'S Lin An!
+女士: 他？他是中国人吗？|Him? Is he Chinese?
+王浩: 他不是中国人，他是美国人。|He's not Chinese. He's American.
+女士: 美国人叫林安？|An American named Lin An?
+王浩: 是！您……名字是，人不是！|Yes! With you… the name's right, but the person isn't!
+? 女士叫什么？|What is the woman's name?
+- 王浩|Wang Hao
++ 林安|Lin An
+- 苏菲|Sophie
+= She introduces herself: 我叫林安. She just isn't the 林安 on the sign.
+? 她是哪国人？|What nationality is she?
++ 中国人|Chinese
+- 美国人|American
+- 法国人|French
+= She says 我是中国人，上海人. The American is Alex.
+## c
+scene: In the arrivals hall, 马女士, who sat next to Alex on the plane, spots him with his new roommate.
+马女士: 林安！他是王浩吗？|Lin An! Is that Wang Hao?
+林安: 对，他是王浩。王浩，她是马女士。|Right, that's him. Wang Hao, this is Ms. Ma.
+王浩: 您好！认识您很高兴！|Hello! Very nice to meet you!
+马女士: 你好，你好！你是学生吗？|Hello, hello! Are you a student?
+王浩: 对，我是大学生。您认识林安？|Yep, I'm in college. You know Lin An?
+马女士: 认识！他不说英语，他说汉语！|I sure do! He won't speak English. He only speaks Chinese!
+王浩: 林安，你不说英语？|Lin An, you don't speak English?
+林安: 不说！我说中文！|Nope! I speak Chinese!
+马女士: 他不是美国人，他是中国人！|He's not American at all. He's Chinese!
+林安: 谢谢您，马女士！|Thank you, Ms. Ma!
+? 王浩是什么人？|Who is Wang Hao?
+- 老师|A teacher
+- 医生|A doctor
++ 大学生|A college student
+= He tells 马女士 我是大学生.
+? 林安不说什么？|What won't Alex speak?
++ 英语|English
+- 汉语|Chinese
+- 中文|Chinese
+= 马女士 says 他不说英语，他说汉语. 汉语 and 中文 both mean Chinese.

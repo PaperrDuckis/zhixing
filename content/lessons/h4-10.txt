@@ -1,0 +1,61 @@
+## a
+scene: The night before the team dinner. Wang Hao has cooked, and Alex has something on his mind.
+王浩: 来，尝尝我做的酸辣汤！|Here, try my hot and sour soup!
+林安: ……你放了几次盐？|… How many times did you put salt in?
+王浩: 两次吧。放完第一次，我忘了。|Twice, I guess. After the first time, I forgot.
+林安: 太咸了！快给我果汁！|It's so salty! Juice, quick!
+王浩: 你明天不是要跟同事聚餐吗？正好，先练练。来，干杯！|Aren't you having dinner with your coworkers tomorrow? Perfect, let's practice. Cheers!
+林安: 我就担心这个。我从来不喝白酒，要是他们一定要我喝，怎么办？|That's exactly what I'm worried about. I never drink baijiu. What if they insist?
+王浩: 你就说你要开车。|Just say you're driving.
+林安: 我在中国没有驾照啊。|I don't have a license in China.
+王浩: 那就学我爸。他也从来不喝酒，每次聚会都倒一杯葡萄汁，别人还以为是葡萄酒呢。|Then do what my dad does. He never drinks either. At every get-together he pours himself grape juice, and everyone thinks it's wine.
+林安: 没有人发现吗？|Doesn't anyone notice?
+王浩: 偶尔有。后来他们也学他，现在他们那一桌，喝的全是汽水。|Once in a while. Then they started copying him. Now everybody at his table drinks soda.
+林安: 好，我明天也试试。|OK, I'll try it tomorrow.
+王浩: 汤呢？还要不要？|How about the soup? Want some more?
+林安: 谢谢，这个汤，我再也不喝了。|Thanks, but I'm never touching that soup again.
+? 汤为什么那么咸？|Why is the soup so salty?
++ 王浩放了两次盐|Wang Hao put salt in twice
+- 王浩喜欢吃咸的|Wang Hao likes salty food
+- 他把糖和盐弄错了|He mixed up the sugar and the salt
+= 放完第一次，我忘了, so he did it again.
+? 王浩的爸爸聚会的时候喝什么？|What does Wang Hao's dad drink at get-togethers?
+- 白酒|Baijiu
+- 葡萄酒|Wine
++ 葡萄汁|Grape juice
+= 倒一杯葡萄汁，别人还以为是葡萄酒呢.
+? 林安为什么不能说自己要开车？|Why can't Alex say he's driving?
+- 他不会开车|He can't drive
++ 他没有中国的驾照|He has no Chinese license
+- 他的车坏了|His car broke down
+= He can drive, but 我在中国没有驾照.
+## c
+scene: A week later. Alex has invited his friends to the barbecue place opposite campus, and he plans to pay before anyone can stop him.
+林安: 羊肉啊、鸡翅啊、西红柿啊，我都点了。今天我请客，随便吃！|Lamb, chicken wings, tomatoes, I've ordered it all. It's on me today, so eat whatever you like!
+苏菲: 好香啊！这儿真热闹。羊肉烤熟了没有？|It smells so good! This place is really lively. Is the lamb done yet?
+王浩: 还有点儿生，再等等。……哎？盘子怎么光了？|Still a little raw. Give it a minute. … Huh? Why is the plate empty?
+苏菲: 我闻着已经熟了。味道不错。|It smelled done to me. Tasted good, too.
+林安: 你们慢慢吃，我去一下洗手间。|Take your time. I'm just going to the restroom.
+王浩: 洗手间在后面，你怎么往前走？|The restroom's in the back. Why are you heading for the front?
+林安: 我……我随便走走。|I'm… just stretching my legs.
+旁白: 林安偷偷走到门口的收银台。|Alex sneaks over to the register by the door.
+林安: 你好，对面那桌，结账。|Hi, I'd like to pay for that table over there.
+服务员: 那桌啊？已经结过了，那位法国姑娘一进门就付了。|That one? It's been paid. The French girl took care of it the minute she walked in.
+林安: 苏菲！不是说好我请吗？|Sophie! I thought we agreed it was my treat!
+苏菲: 跟你学的呀。上次你说去洗手间，也是这么走的。|I learned it from you. Last time you "went to the restroom," you walked the same way.
+王浩: 你们别客气了。我只好再点五十串，祝大家吃好！|Enough with the manners, you two. I have no choice but to order fifty more skewers. Enjoy your meal, everyone!
+? 林安为什么说去洗手间？|Why does Alex say he's going to the restroom?
+- 他不舒服|He isn't feeling well
++ 他想偷偷去结账|He wants to pay without being noticed
+- 他想出去走走|He wants some fresh air
+= He heads for the 收银台: 对面那桌，结账.
+? 今天是谁付的钱？|Who paid today?
+- 林安|Alex
+- 王浩|Wang Hao
++ 苏菲|Sophie
+= 那位法国姑娘一进门就付了.
+? 盘子里的羊肉去哪儿了？|What happened to the lamb on the plate?
++ 苏菲吃了|Sophie ate it
+- 服务员拿走了|The waiter took it away
+- 还在烤|It's still on the grill
+= 我闻着已经熟了。味道不错: she couldn't wait.

@@ -1,43 +1,43 @@
 ## goals
-Shop for clothes and ask about colours and sizes
+Shop for clothes and ask about colors and sizes
 Suggest trying things casually by doubling the verb (看看, 试试, 想想)
 Describe how things look with doubled adjectives (高高的, 长长的)
 ## scene
-Winter is coming and Alex owns exactly one pair of trousers, now with a hole in them. 苏菲 has offered to "help" him at the shopping centre.
+Winter is coming and Alex owns exactly one pair of pants, now with a hole in them. 苏菲 has offered to "help" him at the mall.
 ## words
-裤子|kùzi|n|trousers|这条裤子有点儿大，有小一点儿的吗？|These trousers are a bit big. Do you have a smaller pair?|一条裤子, 穿裤子
-条|tiáo|mw|(for long thin things: trousers, roads, fish)|晚上她吃了一条鱼和一碗米饭。|She had a fish and a bowl of rice this evening.|一条裤子, 两条鱼
-颜色|yánsè|n|colour|这件衣服有几个颜色？|How many colours does this top come in?|什么颜色, 颜色好看
+裤子|kùzi|n|pants|这条裤子有点儿大，有小一点儿的吗？|These pants are a bit big. Do you have a smaller pair?|一条裤子, 穿裤子
+条|tiáo|mw|(for long thin things: pants, roads, fish)|晚上她吃了一条鱼和一碗米饭。|She had a fish and a bowl of rice this evening.|一条裤子, 两条鱼
+颜色|yánsè|n|color|这件衣服有几个颜色？|How many colors does this top come in?|什么颜色, 颜色好看
 黑色|hēisè|n|black|他的车是黑色的，在门口。|His car is the black one, by the entrance.|黑色的手机, 穿黑色
 红色|hóngsè|n|red|那个穿红色衣服的女孩儿是我妹妹。|The girl in red is my younger sister.|红色的杯子, 大红色
 绿色|lǜsè|n|green|林安的本子是绿色的。|Alex's notebook is green.|绿色的衣服, 绿色的苹果
 白色|báisè|n|white|我家的猫是白色的，有点儿像雪。|Our cat is white, a bit like snow.|白色的花, 白色的车
-商场|shāngchǎng|n|shopping centre; department store|商场里人太多，我不想去。|The shopping centre is too crowded. I don't want to go.|去商场, 大商场
+商场|shāngchǎng|n|shopping mall; department store|商场里人太多，我不想去。|The mall is too crowded. I don't want to go.|去商场, 大商场
 洗|xǐ|v|to wash|吃饭前要洗手，知道吗？|You have to wash your hands before eating, OK?|洗衣服, 洗手, 洗水果
 花2|huā|v|to spend (money, time)|这个星期我花了八百块钱。|I've spent eight hundred yuan this week.|花钱, 花时间
 长|cháng|adj|long|从北京到上海，坐火车要多长时间？|How long does it take from Beijing to Shanghai by train?|很长, 长长的, 多长时间
 舒服|shūfu|adj|comfortable; well|这个椅子坐着很舒服。|This chair is comfortable to sit in.|不舒服, 穿着舒服
 不好意思|bù hǎoyìsi|phr|sorry; excuse me; embarrassed|不好意思，我来晚了。|Sorry I'm late.|真不好意思, 有点儿不好意思
 ## story
-旁白: 天气冷了，林安的裤子坏了。星期天，他跟苏菲去商场。|It has turned cold, and Alex's trousers are ruined. On Sunday he goes to the shopping centre with Sophie.
+旁白: 天气冷了，林安的裤子坏了。星期天，他跟苏菲去商场。|It has turned cold, and Alex's pants are ruined. On Sunday he goes to the mall with Sophie.
 苏菲: 你看看，这条红色的多漂亮！|Look at these red ones. Aren't they lovely!
-林安: 红色？我不想穿红色的裤子。有黑色的吗？|Red? I don't want to wear red trousers. Do they have black?
+林安: 红色？我不想穿红色的裤子。有黑色的吗？|Red? I don't want to wear red pants. Do they have black?
 苏菲: 又是黑色！你的衣服都是黑色的！|Black again! All your clothes are black!
 店员: 你们好！喜欢可以试试。|Hello! Feel free to try anything on.
 林安: 这条黑色的太长了，我穿不好看。|These black ones are too long. They don't look good on me.
-店员: 那你试试这条白色的吧，今年大家都喜欢这个颜色。|Then try these white ones. Everyone likes this colour this year.
+店员: 那你试试这条白色的吧，今年大家都喜欢这个颜色。|Then try these white ones. Everyone likes this color this year.
 苏菲: 出来让我看看！不错啊！你高高的，穿白色很好看。|Come out and show me! Not bad! You're nice and tall, white looks good on you.
-林安: 穿着很舒服，但是白色的不好洗吧？多少钱？|They're comfortable, but white's a pain to wash, isn't it? How much are they?
+林安: 穿着很舒服，但是白色的不好洗吧？多少钱？|They're comfortable, but white's hard to keep clean, isn't it? How much are they?
 店员: 三百九十九。|Three hundred and ninety-nine.
 林安: 三百九十九！我……我想想。不好意思，有没有便宜一点儿的？|Three ninety-nine! I… let me think about it. Sorry, do you have anything a bit cheaper?
 店员: 有，那边的都是一百块。你过去看看吧。|Yes, everything over there is a hundred. Go and have a look.
 苏菲: 你慢慢看，我在这儿等你。|Take your time. I'll wait for you here.
-旁白: 二十分钟以后，林安买了一条黑色的裤子，花了一百块。|Twenty minutes later Alex has bought a pair of black trousers for a hundred yuan.
+旁白: 二十分钟以后，林安买了一条黑色的裤子，花了一百块。|Twenty minutes later Alex has bought a pair of black pants for a hundred yuan.
 林安: 我买好了！苏菲，你手里拿的是什么？|I'm done! Sophie, what's that you're holding?
-苏菲: 没什么！两条裤子，三件衣服……我就看了看，真的！|Nothing! Two pairs of trousers, three tops… I was only looking, honestly!
+苏菲: 没什么！两条裤子，三件衣服……我就看了看，真的！|Nothing! Two pairs of pants, three tops… I was only looking, honestly!
 ## check
-? 林安为什么去商场？|Why does Alex go to the shopping centre?
-+ 他的裤子坏了，天也冷了|His trousers are ruined and it's getting cold
+? 林安为什么去商场？|Why does Alex go to the mall?
++ 他的裤子坏了，天也冷了|His pants are ruined and it's getting cold
 - 苏菲请他吃饭|Sophie is treating him to a meal
 - 他想给苏菲买衣服|He wants to buy clothes for Sophie
 = The first line gives both reasons: 天气冷了，林安的裤子坏了.
@@ -46,7 +46,7 @@ Winter is coming and Alex owns exactly one pair of trousers, now with a hole in 
 - 不好洗|Hard to wash
 + 太长了|Too long
 = 这条黑色的太长了. The washing problem is about the white pair.
-? 林安没买白色的裤子，为什么？|Why doesn't Alex buy the white trousers?
+? 林安没买白色的裤子，为什么？|Why doesn't Alex buy the white pants?
 - 穿着不舒服|They're uncomfortable
 + 不好洗，也太贵|They're hard to keep clean and too expensive
 - 苏菲说不好看|Sophie says they look bad
@@ -54,51 +54,51 @@ Winter is coming and Alex owns exactly one pair of trousers, now with a hole in 
 ? 苏菲说她“就看了看”，她真的没买吗？|Sophie says she was "only looking". Did she really buy nothing?
 + 不是，她买了五件东西|No, she bought five things
 - 是，她什么都没买|Right, she bought nothing
-- 不是，她买了一条裤子|No, she bought one pair of trousers
+- 不是，她买了一条裤子|No, she bought one pair of pants
 = 两条裤子，三件衣服 makes five.
 ## natural
-我只看，不买。|我就随便看看。|I'm just looking.|The standard reply when a shop assistant comes over. Doubling 看 keeps it light and polite.
+我只看，不买。|我就随便看看。|I'm just looking.|The standard reply when a salesperson comes over. Doubling 看 keeps it light and polite.
 我需要思考。|我再想想吧。|I'll think about it.|The polite way out of a purchase. Everyone understands that it usually means no.
-这件衣服多少钱？可以便宜吗？|能不能便宜点儿？|Could you make it a bit cheaper?|Fine at markets and small stalls. In a shopping centre prices are fixed, so ask 有活动吗？ (any offers?) instead.
+这件衣服多少钱？可以便宜吗？|能不能便宜点儿？|Could you make it a bit cheaper?|Fine at markets and small stalls. In a mall prices are fixed, so ask 有活动吗？ (any offers?) instead.
 ## fix
 你可以看看一下。|你可以看看。/ 你可以看一下。|看看 and 看一下 both mean "take a look". Pick one.
 这条裤子很长长的。|这条裤子长长的。/ 这条裤子很长。|A doubled adjective is already strong, so it can't take 很.
-我想买一个黑色的裤子。|我想买一条黑色的裤子。|Trousers are counted with 条, even though English says "a pair".
+我想买一个黑色的裤子。|我想买一条黑色的裤子。|Pants are counted with 条, even though English says "a pair".
 ## translate
-Can I try these trousers on?|我可以试试这条裤子吗？/ 这条裤子可以试试吗？/ 我能试试这条裤子吗？/ 可以试试这条裤子吗？/ 我可以试一试这条裤子吗？
+Can I try these pants on?|我可以试试这条裤子吗？/ 这条裤子可以试试吗？/ 我能试试这条裤子吗？/ 可以试试这条裤子吗？/ 我可以试一试这条裤子吗？/ 我可以试一下这条裤子吗？/ 这条裤子可以试一下吗？/ 我能试一下这条裤子吗？
 Do you have this in red?|有红色的吗？/ 这个有红色的吗？/ 这件有红色的吗？/ 有没有红色的？/ 这条有红色的吗？
 How much did you spend?|你花了多少钱？/ 你花多少钱了？/ 你们花了多少钱？
-Let me think about it.|让我想想。/ 我想想。/ 让我想一想。/ 我想一想。/ 我再想想。
-These trousers are very comfortable.|这条裤子很舒服。/ 这条裤子穿着很舒服。/ 这条裤子非常舒服。/ 这条裤子穿着非常舒服。
+Let me think about it.|让我想想。/ 我想想。/ 让我想一想。/ 我想一想。/ 我再想想。/ 让我想一下。/ 我想一下。
+These pants are very comfortable.|这条裤子很舒服。/ 这条裤子穿着很舒服。/ 这条裤子非常舒服。/ 这条裤子穿着非常舒服。
 ## culture
-Red, white and what people really wear|You may read that red is lucky in China and white is for funerals. Both have roots in tradition: red still belongs to weddings and Spring Festival, and older relatives may dislike a gift wrapped in plain white. Everyday clothes are another matter. In Shanghai plenty of people wear white shirts, white trainers and white wedding dresses without a second thought. If you're choosing a present for someone's grandmother, red is a safe choice. If you're choosing trousers for yourself, nobody is keeping score.
+Red, white and what people really wear|You may read that red is lucky in China and white is for funerals. Both have roots in tradition: red still belongs to weddings and Spring Festival, and older relatives may dislike a gift wrapped in plain white. Everyday clothes are another matter. In Shanghai plenty of people wear white shirts, white sneakers and white wedding dresses without a second thought. If you're choosing a present for someone's grandmother, red is a safe choice. If you're choosing pants for yourself, nobody is keeping score.
 ## speak
-You're in a clothes shop. Say what you want to buy, the colour you like, and ask if you can try it on. Then say it's too expensive.|你好，我想买一条裤子。有绿色的吗？这条不错，我可以试试吗？穿着很舒服，但是有点儿贵，我再想想吧。
+You're in a clothing store. Say what you want to buy, the color you like, and ask if you can try it on. Then say it's too expensive.|你好，我想买一条裤子。有绿色的吗？这条不错，我可以试试吗？穿着很舒服，但是有点儿贵，我再想想吧。
 ## write
-Send a friend a message about something you bought: what it is, the colour, how much you spent, and whether it's comfortable.|今天我去商场了，买了一件黑色的衣服，花了两百块。穿着很舒服，颜色也好看。你明天看看怎么样！
+Send a friend a message about something you bought: what it is, the color, how much you spent, and whether it's comfortable.|今天我去商场了，买了一件黑色的衣服，花了两百块。穿着很舒服，颜色也好看。你明天看看怎么样！
 ## reading
-title: 新年快到了，来商场看看吧！|New Year is coming: pop in and see us!|shop notice
-大家好！从十二月二十号到一月三号，我们商场的衣服都便宜了！|Hello everyone! From 20 December to 3 January, all the clothes in our store are cheaper!
-一楼：女士衣服。红色的、绿色的、白色的，什么颜色都有。买两件，第二件半价！|First floor: womenswear. Red, green, white, every colour you can think of. Buy two and the second is half price!
-二楼：男士裤子。昨天三百块一条，今天一百五！长的、短的都有，您可以慢慢试。|Second floor: men's trousers. Yesterday ¥300 a pair, today ¥150! Long or short, we have them all. Take your time trying them on.
-三楼：小朋友的衣服。颜色漂亮，穿着舒服，容易洗，妈妈们最喜欢！|Third floor: children's clothes. Pretty, comfortable and easy to wash. Mums love them!
-四楼：吃饭、喝茶、看电影。买东西累了，上来坐坐吧！|Fourth floor: food, tea and a cinema. Tired of shopping? Come up and sit down for a bit!
-花五百块，我们送您一个漂亮的杯子。花一千块，送您两张电影票。|Spend ¥500 and we'll give you a pretty mug. Spend ¥1,000 and get two cinema tickets.
-不好意思，便宜的衣服不能退，请您看好颜色和大小再买。|Sorry, sale items can't be returned, so please check the colour and size before you buy.
+title: 新年快到了，来商场看看吧！|New Year is coming: stop by and see us!|shop notice
+大家好！从十二月二十号到一月三号，我们商场的衣服都便宜了！|Hello everyone! From December 20 to January 3, all the clothes in our store are cheaper!
+一楼：女士衣服。红色的、绿色的、白色的，什么颜色都有。买两件，第二件半价！|First floor: womenswear. Red, green, white, every color you can think of. Buy two and the second is half price!
+二楼：男士裤子。昨天三百块一条，今天一百五！长的、短的都有，您可以慢慢试。|Second floor: men's pants. Yesterday ¥300 a pair, today ¥150! Long or short, we have them all. Take your time trying them on.
+三楼：小朋友的衣服。颜色漂亮，穿着舒服，容易洗，妈妈们最喜欢！|Third floor: children's clothes. Pretty, comfortable and easy to wash. Moms love them!
+四楼：吃饭、喝茶、看电影。买东西累了，上来坐坐吧！|Fourth floor: food, tea and a movie theater. Tired of shopping? Come up and sit down for a bit!
+花五百块，我们送您一个漂亮的杯子。花一千块，送您两张电影票。|Spend ¥500 and we'll give you a pretty mug. Spend ¥1,000 and get two movie tickets.
+不好意思，便宜的衣服不能退，请您看好颜色和大小再买。|Sorry, sale items can't be returned, so please check the color and size before you buy.
 我们早上十点开门，晚上十点关门。等您来！|We open at 10 a.m. and close at 10 p.m. See you soon!
 ## readcheck
-? 今天买两条男士裤子多少钱？|How much are two pairs of men's trousers today?
+? 今天买两条男士裤子多少钱？|How much are two pairs of men's pants today?
 - 一百五十块|150 yuan
 + 三百块|300 yuan
 - 六百块|600 yuan
 = Today each pair is 一百五, so two pairs cost three hundred.
 ? 花了一千块的人会拿到什么？|What do you get if you spend 1,000 yuan?
 - 一个杯子|A mug
-- 一条裤子|A pair of trousers
-+ 两张电影票|Two cinema tickets
+- 一条裤子|A pair of pants
++ 两张电影票|Two movie tickets
 = 花一千块，送您两张电影票. The mug is for 500.
-? 为什么要看好颜色和大小再买？|Why should you check the colour and size before buying?
+? 为什么要看好颜色和大小再买？|Why should you check the color and size before buying?
 + 便宜的衣服买了不能退|Sale clothes can't be returned
 - 衣服不能试|You can't try the clothes on
-- 商场没有很多颜色|The store doesn't have many colours
+- 商场没有很多颜色|The store doesn't have many colors
 = 便宜的衣服不能退. Trying on is fine: 您可以慢慢试.

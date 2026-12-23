@@ -1,0 +1,31 @@
+## goals
+Recognise common online expressions and judge when to use them
+## scene
+李老师 has been learning internet slang from his students. His students wish he'd stop.
+## words
+牛|niú|adj|awesome (slang; literally "cow")|你一天看了三本书？太牛了！|You read three books in a day? Awesome!|真牛, 太牛了
+打工人|dǎgōngrén|n|working stiff (humorous)|早上好，打工人！|Good morning, fellow wage slave!
+躺平|tǎngpíng|v|to "lie flat": to opt out of the rat race|星期天我什么都不做，躺平！|I'm doing nothing on Sunday. I'm lying flat!|想躺平
+摸鱼|mōyú|v|to slack off at work (literally "to feel for fish")|他上班的时候摸鱼，看手机。|He slacks off at work and looks at his phone.|上班摸鱼
+## story
+李老师: 大家好！昨天的作业，林安写得很牛！|Hello, everyone! Alex's homework yesterday was awesome!
+苏菲: 老师，您也说“牛”啊？|You say 牛 too, sir?
+李老师: 我天天上网。我也是打工人，对吧？|I'm online every day. I'm a working stiff too, right?
+林安: 老师，那今天我们能躺平吗？|So can we lie flat today, sir?
+李老师: 不能。今天有二十个新汉字，谁都不能摸鱼。|No. There are twenty new characters today, and nobody's slacking off.
+苏菲: 老师，您说得太好了……好得有点儿怕人。|You're so good at this, sir… it's a little scary.
+李老师: 哈哈！那写作业的时候，不要写这些字。|Ha! Just don't use these words when you write your homework.
+## check
+? 李老师说林安的作业“很牛”，是什么意思？|What does Teacher Li mean when he says Alex's homework is 很牛?
++ 写得非常好|It's very well written
+- 写的是牛|It's about cows
+- 写得太少|It's too short
+= 牛 as slang is strong praise, like "awesome".
+? 学生能在作业里写这些词吗？|Can students use these words in their homework?
+- 能，老师很喜欢|Yes, the teacher loves them
++ 不能|No
+- 能，但是只能写“牛”|Yes, but only 牛
+= 写作业的时候，不要写这些字. Slang is for chatting, not for formal writing.
+## culture
+A small starter set|Chinese internet slang changes fast, and half of any list is out of date by the time you read it. Some words have lasted. 牛 ("cow") is high praise. 666 means "well played", because 六 sounds like 溜, smooth and skilful. 哈哈哈 is laughter. 打工人 is a joking name for anyone with a job, students with internships included. 摸鱼, "feeling for fish", is slacking off at work. 内卷, often just 卷, describes pointless competition in which everybody works harder and nobody gets further. 躺平, "lying flat", is the reply: refusing to join in. The last two began as jokes and became serious topics in newspapers, because they touch on housing, jobs and exams. Some people say them lightly, others with real tiredness. Listen to the tone before you laugh. Abbreviations made from pinyin letters also come and go. yyds (永远的神, "forever a god") was everywhere for a while and already sounds dated to many teenagers.
+Should you use it?|Understand a lot, use a little. A well-placed 太牛了 from a foreign student delights people. A whole message full of slang sounds as if you've learned Chinese from a list. Three questions help. Who is it for? Friends of your own age, yes. Teachers, clients and older relatives, mostly not. Is it still in use? Ask a friend: 现在还有人这么说吗？ Expect an honest answer. Could it hurt someone? Some online words are insults dressed up as jokes, about where people come from, how they look or how much they earn, and learners often miss the edge. If you aren't sure, leave it out. Slang also belongs to generations. Your thirty-year-old colleague and your nineteen-year-old room-mate may use different words for the same thing, and each may find the other's embarrassing. That's a good conversation to have, in fact. Ask both of them which word has annoyed them most this year, and write down the answers.

@@ -1,0 +1,102 @@
+## scene
+A fictional interview. Mr Jiang buys the furniture of companies that are closing and sells it to companies that are opening. He says he can read the economy from a chair.
+## words
+采访|cǎifǎng|v|to interview (as a journalist); interview|记者采访了他三次，他每次说的都不一样。|The reporter interviewed him three times, and he said something different each time.|接受采访, 采访老板
+二手|èrshǒu|adj|second-hand|二手书更便宜，有时候里面还有别人写的字。|Second-hand books are cheaper, and sometimes there's someone's writing in them.|二手家具, 二手车
+行业|hángyè|n|industry, line of business|这个行业的年轻人越来越少。|There are fewer and fewer young people in this industry.|热门行业, 换行业
+倒闭|dǎobì|v|to close down, to go bust|那家饭馆开了三个月就倒闭了。|That restaurant went bust three months after it opened.|公司倒闭, 快要倒闭
+会议桌|huìyìzhuō|n|conference table|会议桌太长，坐在两头的人互相听不见。|The conference table's so long that the people at either end can't hear each other.|一张会议桌, 大会议桌
+仓库|cāngkù|n|warehouse|他把仓库改成了一个小剧院。|He turned the warehouse into a small theatre.|在仓库里, 旧仓库
+投资|tóuzī|v|to invest; investment|别把所有的钱都投资在一家公司。|Don't invest all your money in one company.|拿到投资, 投资失败
+按摩椅|ànmóyǐ|n|massage chair|机场的按摩椅要先扫码，再坐下。|With the massage chairs at the airport, you scan the code first and then sit down.|一把按摩椅, 坐按摩椅
+白板|báibǎn|n|whiteboard|白板上的字别擦，下午还要用。|Don't wipe the whiteboard; we need it this afternoon.|写在白板上, 擦白板
+讨价还价|tǎojià-huánjià|phr|to haggle|我不会讨价还价，买什么都比别人贵。|I can't haggle; I pay more than everyone else for everything.|跟老板讨价还价, 不用讨价还价
+赔钱|péiqián|v|to lose money (in business)|这个生意不赚钱也不赔钱。|This business doesn't make money and doesn't lose it either.|做生意赔钱, 赔了不少钱
+## reading
+title: 椅子先生|The Chair Man|interview (fictional)
+老蒋，五十三岁，做二手办公家具十九年。公司开门的时候找他，公司关门的时候也找他。我们在他的仓库里见面，他让我自己选一把椅子坐。|Lao Jiang is fifty-three and has been dealing in second-hand office furniture for nineteen years. Companies call him when they open, and they call him when they close. We met in his warehouse, where he told me to pick a chair and sit down.
+问：为什么让我先选椅子？|Q: Why did you have me choose a chair first?
+答：看看你是什么人。你选了最便宜的那把，所以你不是老板，可是你先试了试稳不稳，所以你做事比较小心。|A: To see what sort of person you are. You took the cheapest one, so you're not a boss. But first you checked whether it wobbled, so you're fairly careful.
+问：大家都叫您“椅子先生”。您怎么开始做这一行的？|Q: People call you the Chair Man. How did you get into this business?
+答：我以前也开公司，卖手机壳。两千零七年关的，剩下二十二把椅子，没人要。我站在那儿想，手机壳两块钱一个，椅子两百块一把，我以前怎么卖手机壳呢？|A: I used to have a company of my own, selling phone cases. It closed in 2007, and I was left with twenty-two chairs nobody wanted. I stood there thinking: a phone case is two yuan and a chair is two hundred. What was I doing selling phone cases?
+问：听说您看家具，就能知道哪个行业好，哪个行业不好。|Q: I've heard you can tell which industries are doing well just by looking at furniture.
+答：不用看新闻，看我的仓库就行。前几年，来的全是小桌子小椅子，彩色的，那是教育公司。有一阵，每天都有人问我要不要按摩椅，那是做游戏的。|A: You needn't read the news. Just look at my warehouse. A few years back it was all little desks and little chairs in bright colours: education companies. Then for a while people were calling every day to ask if I wanted massage chairs. Those were the games companies.
+答：最近来的是直播公司的灯。一个小房间，二十个灯。人走了，灯还是热的。|A: Lately it's been lights, from livestreaming companies. One small room, twenty lights. The people have gone and the lights are still warm.
+答：我不懂经济。我只知道，我这儿什么椅子多，外面什么人就在找工作。去年有一位教授来坐了一下午，一边问一边写。后来他的文章里没有我的名字，把我叫作“市场”。|A: I don't understand economics. All I know is that whatever kind of chair I've got a lot of, that's the kind of person who's out there looking for work. Last year a professor came and sat here a whole afternoon, asking questions and writing it all down. There was no name in his article afterwards. He called me "the market".
+问：那什么家具说明一家公司要出问题了？|Q: So what kind of furniture tells you a company's heading for trouble?
+答：大桌子。|A: Big tables.
+问：大桌子？|Q: Big tables?
+答：公司刚开始的时候，大家在一张小桌子旁边吃饭、开会、吵架，什么都快。等老板有钱了，买了一张六米长的会议桌，坐在最远的那一头，他就听不见别人说什么了。一般来说，两年以后我就会接到电话。|A: When a company's just started, everyone eats, meets and argues round one small table, and everything gets done fast. Then the boss gets some money and buys a six-metre conference table and sits at the far end of it, and he can't hear what anyone's saying. As a rule, I get the call about two years later.
+答：你后面那张，看见没有？深色的。那张桌子我卖了四次，买回来四次。|A: See that one behind you? The dark one. I've sold that table four times, and bought it back four times.
+问：四次？|Q: Four times?
+答：第一家是卖茶的，第二家是做旅行的，第三家是做游戏的，第四家做什么我到现在也没听懂，他们自己好像也没听懂。这张桌子有四个老板，都很聪明，都在上面签过大合同。|A: The first company sold tea. The second did travel. The third made games. What the fourth did I still don't understand, and I'm not sure they did either. That table has had four bosses. All of them clever, and all of them signed big contracts on it.
+问：您会告诉新老板这张桌子的故事吗？|Q: Do you tell a new boss the table's history?
+答：他们不问，我不说。他们问，我就说：“这张桌子见过很多世面。”这是真话。|A: If they don't ask, I don't say. If they do ask, I tell them, "This table has seen a lot of the world." Which is true.
+问：您去一家公司收家具的时候，是什么感觉？您会不会觉得自己像……|Q: What's it like when you go into a company to collect the furniture? Do you ever feel like a...
+答：像医生？不像。医生来的时候人还活着。|A: Like a doctor? No. When the doctor comes, the patient's still alive.
+答：我进门先看椅子，再看人。不是我冷，是我不好意思看人。他们有的在哭，有的在笑，有的还在打电话，好像明天还上班一样。|A: I go in and look at the chairs first and the people second. It's not that I'm cold. I don't like to look them in the face. Some are crying, some are laughing, and some are still on the phone as if they'd be coming in to work tomorrow.
+答：所以我有三个规矩。第一，不当着员工的面讨价还价。第二，白板最后搬。|A: So I have three rules. One: no haggling in front of the staff. Two: the whiteboard goes last.
+问：为什么是白板？|Q: Why the whiteboard?
+答：上面都是字啊。目标，日期，“加油”，还有人画的小猫。你先把白板搬走，大家就都不说话了。我见过一个老板，椅子搬走了没事，桌子搬走了也没事，我一碰白板，他哭了。|A: It's got writing all over it. Targets, dates, "We can do this!", a little cat somebody drew. If you take the whiteboard first, everybody goes quiet. I knew one boss who was fine when the chairs went and fine when the tables went. The moment I touched the whiteboard, he burst into tears.
+问：第三个规矩呢？|Q: And the third rule?
+答：每个人可以留一样东西，不算钱。键盘、杯子、椅子都行。你知道他们最喜欢留什么吗？|A: Everyone can keep one thing, free of charge. A keyboard, a mug, a chair, whatever they like. Do you know what they like to keep most?
+问：椅子？|Q: Their chair?
+答：自己桌子上的那个小牌子，写着名字的。不值钱，我也卖不出去。可是差不多每个人都拿那个。|A: The little sign from their desk with their name on it. It's not worth anything, and I couldn't sell it anyway. But nearly everyone takes that.
+问：您自己留过什么吗？|Q: Have you ever kept anything yourself?
+问：有没有哪家公司，您到现在还记得？|Q: Is there a company you still remember?
+答：有一家做地图的。我带着车和六个工人去了，老板说：“师傅，您等我十分钟，我打最后一个电话。”|A: There was one that made maps. I turned up with a truck and six men, and the boss said, "Give me ten minutes, will you? I've got one last call to make."
+答：我等了三个小时。工人都在椅子上睡着了。他从房间里出来，脸都是红的，说：“对不起，我们不关了。”那个客户答应了。|A: I waited three hours. My men fell asleep in the chairs. When he came out of his office he was red in the face. "I'm sorry," he said. "We're not closing after all." The client had said yes.
+问：那您不是白跑了一趟？|Q: So you'd gone all that way for nothing?
+答：赔了八百块车钱。可是你知道吗，那天回来的路上，车是空的，我高兴得唱了一路。这个你别写。|A: Eight hundred yuan for the truck, down the drain. But do you know, all the way back, with the truck empty, I was so happy I sang the whole way. Don't put that in.
+答：（笑）你坐的这把就是。|A: (laughs) What you're sitting on.
+问：这把？这是最便宜的一把。|Q: This one? It's the cheapest one here.
+答：是我那二十二把里面的最后一把。十九年了，有人出过五百，我没卖。我坐在这把椅子上，给最后一个员工发了工资，然后把灯关了。|A: It's the last of my twenty-two. In nineteen years I've been offered as much as five hundred for it and I haven't sold. I sat in that chair and paid my last employee his wages, and then I turned off the light.
+问：（站起来）那我换一把吧。|Q: (standing up) I'd better take another one, then.
+答：坐，坐。椅子就是给人坐的。|A: Sit, sit. That's what a chair is for.
+问：您见过这么多公司关门，会不会劝年轻人别创业？|Q: You've seen so many companies close. Do you tell young people not to start one?
+答：我劝他们别买新椅子。|A: I tell them not to buy new chairs.
+答：真的。上个月来了四个年轻人，要开公司，钱不多，看了半天，买了四把旧椅子。有一个女孩坐下来，说：“这把坐着特别舒服，以前的人一定坐了很久。”|A: I mean it. Last month four youngsters came in. They were starting a company and didn't have much money. They looked round for ages and bought four old chairs. One of the girls sat down and said, "This one's really comfortable. Somebody must have sat in it for a long time."
+答：我想告诉她，那把椅子的主人只坐了七个月。可是我没说。|A: I wanted to tell her that its owner had only sat in it for seven months. But I didn't.
+问：您说什么了？|Q: What did you say?
+答：我说：“对，运气很好的一把椅子。”然后给他们少算了一百块。|A: I said, "That's right. A very lucky chair." And I knocked a hundred yuan off.
+问：您觉得他们会成功吗？|Q: Do you think they'll make it?
+答：不知道。他们没买大桌子。|A: I don't know. They didn't buy a big table.
+（采访结束的时候，他的电话响了。他听了一会儿，说：“好，明天上午。白板先别动。”）|(As the interview ended, his phone rang. He listened for a while. "All right, tomorrow morning," he said. "Leave the whiteboard where it is.")
+## readcheck
+? 老蒋让记者自己选椅子，是为了什么？|Why does Lao Jiang let the interviewer choose a chair?
+- 仓库里没有别的地方坐|There's nowhere else to sit
++ 看看她是什么样的人|To see what kind of person she is
+- 想卖给她一把椅子|He wants to sell her one
+= 看看你是什么人. He reads her from her choice, as he reads companies.
+? 他为什么不再卖手机壳，开始卖椅子？|Why did he go from phone cases to chairs?
++ 他发现旧椅子比手机壳值钱得多|He saw that old chairs were worth far more than phone cases
+- 他从小就喜欢家具|He'd loved furniture since childhood
+- 朋友请他帮忙|A friend asked him to help
+= 手机壳两块钱一个，椅子两百块一把. He was left with twenty-two chairs when his own firm closed.
+? 他觉得“大桌子”有什么问题？|What's wrong with "big tables", in his view?
+- 大桌子太贵，很难搬|They cost too much and are hard to move
+- 大桌子的质量不好|They're badly made
++ 老板离员工太远，听不到真实的意见|The boss sits too far from the staff to hear what they think
+= 坐在最远的那一头，他就听不见别人说什么了. The table is a sign, not the cause.
+? “这张桌子见过很多世面”，他为什么说这是真话？|"This table has seen a lot of the world." In what sense is that true?
+- 桌子是从国外来的|It came from abroad
++ 它已经有过四个老板，四家公司都关了|It has had four bosses, and all four companies closed
+- 它在很多城市用过|It's been used in many cities
+= He's honest in a sly way: the statement is true, but it leaves out what the buyer would want to know.
+? 他为什么最后才搬白板？|Why does he move the whiteboard last?
++ 上面有大家一起工作的记忆，搬走会让人难过|It holds traces of people's work together, and taking it hurts
+- 白板最大，最难搬|It's the biggest and hardest to move
+- 白板最值钱|It's worth the most
+= 目标，日期，“加油”，还有人画的小猫. One boss only cried when the whiteboard was touched.
+? 那把最便宜的椅子为什么不卖？|Why won't he sell the cheapest chair?
+- 它坏了，没有人要|It's broken and no one wants it
+- 他在等更高的价格|He's waiting for a better price
++ 它让他记得自己关门的那一天|It reminds him of the day his own company closed
+= 我坐在这把椅子上，给最后一个员工发了工资，然后把灯关了. He was once one of the people he now visits.
+? 他没有告诉女孩那把椅子的事，还少收了一百块。这说明什么？|He doesn't tell the girl about the chair, and takes a hundred yuan off. What does this suggest?
+- 他想骗她|He wants to cheat her
++ 他希望他们好，不想让他们开始就担心|He wishes them well and doesn't want to worry them at the start
+- 他不记得椅子的主人是谁|He can't remember who owned it
+= He knows exactly: 只坐了七个月. For a man who claims to be all business, the discount gives him away.
+## speak
+Lao Jiang says he can read a company from its furniture. What could a stranger learn about you from your desk or your room?|一个不认识我的人看见我的桌子，会知道我爱喝咖啡，因为有三个杯子，两个没洗。他也会知道我很忙，或者很懒。墙上有一张上海地图，上面画了很多圈，所以他能猜到我打算去那儿。我的椅子是二手的，有一条腿不稳。老蒋可能会说：这个人不是老板。

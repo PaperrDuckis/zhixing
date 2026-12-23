@@ -1,0 +1,44 @@
+## a
+scene: Alex can't find his phone, so he borrows 苏菲's and calls his own number.
+王浩: 喂？|Hello?
+林安: 喂，你好！你是谁？这是我的电话！|Hello! Who is this? This is my number!
+王浩: 你打电话找谁？|Who are you calling for?
+林安: 王浩？！你在做什么呢？|Wang Hao?! What are you doing?
+王浩: 我正在睡觉呢。你是谁？|I'm sleeping. Who's this?
+林安: 我是林安！我在找我的手机。|It's Alex! I'm looking for my phone.
+王浩: 哦，林安……你的手机在桌子上吧？|Oh, Alex… It's probably on the desk, right?
+林安: 不在桌子上，在你那儿！这个手机是我的！|It's not on the desk, YOU have it! That phone's mine!
+王浩: 对……这是你的手机！|Oh, yeah… This is your phone!
+林安: 你睡吧，你睡吧……|Go back to sleep…
+? 王浩在做什么？|What was Wang Hao doing?
+- 看电视|Watching TV
++ 睡觉|Sleeping
+- 找手机|Looking for his phone
+= He says 我正在睡觉呢. Alex is the one looking for a phone.
+? 林安的手机在哪儿？|Where is Alex's phone?
+- 在桌子上|On the desk
+- 在苏菲那儿|Sophie has it
++ 在王浩那儿|Wang Hao has it
+= 王浩 answered it! Alex says 不在桌子上，在你那儿！
+## c
+scene: Sunday morning. Alex has a homework question and decides to call 李老师.
+李老师: 喂，你好。|Hello.
+林安: 李老师，您好！我是林安。您忙吗？|Hello, Professor Li! It's Lin An. Are you busy?
+李老师: 不忙。今天星期天，我休息。|No. It's Sunday. It's my day off.
+林安: 您有时间吗？我有一个问题。|Do you have a moment? I have a question.
+李老师: 有。你问吧。|I do. Go ahead.
+林安: 老师，您在哪儿？我听见很多人在说话。|Professor, where are you? I can hear a lot of people talking.
+李老师: 在家，我在看电视呢。|At home, watching TV.
+林安: 哦！好看吗？您在看什么呢？|Oh! Is it good? What are you watching?
+李老师: 林安，这是你的问题吗？|Lin An, is that your question?
+林安: 不是，不是！我的问题是……是什么呢？|No, no! My question is… What was it again?
+? 李老师今天做什么？|What is Professor Li doing today?
++ 在家休息|Resting at home
+- 去学校上班|Going to work at the university
+- 和朋友去玩|Going out with friends
+= 今天星期天，我休息, and he is 在家, in front of the TV.
+? 林安听见谁在说话？|Who does Alex hear talking?
+- 很多学生|A lot of students
++ 电视里的人|People on TV
+- 李老师的家人|Professor Li's family
+= He hears 很多人在说话, and 李老师 explains 我在看电视呢.

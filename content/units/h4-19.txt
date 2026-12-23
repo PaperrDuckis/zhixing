@@ -1,0 +1,152 @@
+## goals
+Say whether there's still time with 来得及 / 来不及
+Keep a story moving with 于是
+Follow travel and weather announcements
+## scene
+August. Alex, 陈雨欣, 王浩 and 苏菲 have three days in Xiamen before everyone gets busy again. On the last afternoon, a typhoon changes its mind and its direction.
+## words
+来得及|láidejí|v|there's still time|别跑，电影七点一刻才开始，来得及。|No need to run. The movie doesn't start until 7:15. We have time.|还来得及, 来得及吃饭
+来不及|láibují|v|there isn't enough time; it's too late to|早上起晚了，来不及吃早饭就出门了。|I got up late and left the house with no time for breakfast.|来不及了, 来不及解释
+于是|yúshì|conj|so; whereupon (what happened next)|公交车半天不来，于是我们决定走回去。|The bus didn't come for ages, so we decided to walk back.|于是就走了, 于是大家都笑了
+航班|hángbān|n|flight|我们的航班晚了四个小时，孩子都睡着了。|Our flight was four hours late, and the kids had all fallen asleep.|航班号, 国际航班, 航班取消
+旅客|lǚkè|n|traveler; passenger|春节前，火车站里坐满了等车的旅客。|Before Spring Festival the station is packed with passengers waiting for their trains.|各位旅客, 旅客大厅
+旅馆|lǚguǎn|n|inn; small hotel|这家小旅馆只有六个房间，早饭是老板自己做的。|This little inn has just six rooms, and the owner cooks breakfast himself.|住旅馆, 小旅馆, 家庭旅馆
+旅行|lǚxíng|v|to travel; trip|跟朋友一起旅行，最能看出合不合得来。|Traveling together is the best way to find out if you and a friend get along.|去旅行, 旅行计划, 旅行社
+游玩|yóuwán|v|to go sightseeing; to have a day out|周末的公园里，到处都是来游玩的一家人。|On weekends the park is full of families out for the day.|外出游玩, 来上海游玩
+景点|jǐngdiǎn|n|tourist sight; attraction|有名的景点人太多，我更喜欢没有名字的小路。|The famous sights are too crowded. I prefer little streets with no name.|旅游景点, 著名景点
+景区|jǐngqū|n|scenic area|景区里不能骑自行车，得走路。|You can't ride bikes inside the scenic area. You have to walk.|进入景区, 景区门票
+景色|jǐngsè|n|scenery; view|雾太大，爬到山顶什么景色也没看见。|It was so foggy that we got to the top and saw no view at all.|景色很美, 看景色
+美景|měijǐng|n|beautiful scenery|大家忙着拍照，没人抬头看眼前的美景。|Everyone was so busy taking photos that nobody looked up at the beautiful view.|欣赏美景, 眼前的美景
+风景|fēngjǐng|n|landscape; scenery|坐慢火车的好处是能好好看窗外的风景。|The good thing about slow trains is that you can really enjoy the scenery outside.|风景区, 看风景, 风景画
+导游|dǎoyóu|n|tour guide|导游讲得太有意思了，没有一个人看手机。|The guide was so interesting that not one person looked at their phone.|当导游, 导游小姐, 请一位导游
+度假|dùjià|v|to be on vacation|他说去海边度假，结果每天都在房间里回邮件。|He said he was going on a beach vacation, but he spent every day in his room answering email.|去海边度假, 度假村
+取消|qǔxiāo|v|to cancel|老师病了，明天的考试取消了，全班都高兴坏了。|The teacher's sick and tomorrow's exam is canceled. The whole class is overjoyed.|取消航班, 取消会议, 临时取消
+动车|dòngchē|n|bullet train (D-class)|从上海坐动车去苏州，还没坐热就到了。|On the bullet train from Shanghai to Suzhou, you're there before your seat's warm.|坐动车, 动车票, 动车站
+大巴|dàbā|n|coach; long-distance bus|机场大巴每半个小时一班，比打车便宜多了。|The airport bus runs every half hour and is much cheaper than a taxi.|坐大巴, 机场大巴, 旅游大巴
+换乘|huànchéng|v|to change (trains, lines)|去虹桥机场不用换乘，二号线直接到。|You don't have to transfer to get to Hongqiao Airport. Line 2 goes straight there.|换乘站, 换乘地铁
+售票员|shòupiàoyuán|n|ticket seller; conductor|以前公交车上有售票员，现在大家都扫码。|Buses used to have conductors. Now everyone just scans a code.|问售票员, 公交售票员
+出行|chūxíng|v|to travel; to get around|下雪天路滑，出行要小心。|The roads are slippery when it snows, so be careful getting around.|安全出行, 出行方式
+目的地|mùdìdì|n|destination|我们没有目的地，开到哪儿算哪儿。|We had no destination. We just drove and let the road decide.|到达目的地, 旅行目的地
+降温|jiàngwēn|v|to get colder (of the weather)|明天要降温，出门多穿一件。|It's going to get colder tomorrow. Wear an extra layer when you go out.|突然降温, 降温了
+零下|língxià|n|below zero|哈尔滨冬天零下二十多度，洗完头出门，头发会变硬。|Harbin winters get below minus twenty. Go out with wet hair and it freezes stiff.|零下十度, 零下几度
+摄氏度|shèshìdù|mw|degrees Celsius|水在一百摄氏度的时候会开。|Water boils at one hundred degrees Celsius.|三十摄氏度, 零下五摄氏度
+寒冷|hánlěng|adj|cold; frigid (written)|寒冷的夜里，只有这家小店还亮着灯。|On that freezing night, only this little shop still had its lights on.|寒冷的冬天, 天气寒冷
+暖和|nuǎnhuo|adj|warm (pleasantly)|外面冷，快进来，屋里暖和。|It's cold out. Hurry in, it's nice and warm inside.|天气暖和, 暖和的房间, 穿暖和点儿
+凉|liáng|adj|cool; (of food) gone cold|别聊了，菜都凉了，快吃吧。|Enough talking, the food's getting cold. Eat!|凉水, 凉菜, 天凉了
+大厅|dàtīng|n|hall; lobby|我在酒店大厅等你，穿红衣服的就是我。|I'll wait for you in the hotel lobby. I'm the one in red.|酒店大厅, 候机大厅
+差（一）点儿|chàyīdiǎnr|adv|almost; nearly|路太滑，我差一点儿坐在地上。|The road was so slippery that I nearly landed on my backside.|差点儿忘了, 差一点儿迟到
+落|luò|v|to fall; to set (of the sun)|太阳快落山了，海面变成了红色。|The sun was about to set, and the sea turned red.|落下来, 太阳落山, 落叶
+排队|páiduì|v|to line up|这家包子铺天天有人排队，我们也去试试。|There's a line at this bun shop every day. Let's try it too.|排队买票, 排了半天队
+排|pái|v|to line up; to arrange; (mw) row|我们的座位在第三排中间，看得很清楚。|Our seats are in the middle of the third row, and we can see perfectly.|第一排, 排好了, 一排树
+入口|rùkǒu|n|entrance|地铁站的入口在商场里面，我找了十分钟。|The entrance to the subway is inside the mall. It took me ten minutes to find.|停车场入口, 在入口等
+出口|chūkǒu|n|exit; export|你从三号出口出来，往左一看就是我。|Come out of Exit 3, look left, and there I'll be.|地铁出口, 二号出口, 出口产品
+路过|lùguò|v|to pass by|我每天上班都路过那家花店，却从没进去过。|I pass that flower shop on my way to work every day, but I've never been inside.|路过学校, 只是路过
+顺便|shùnbiàn|adv|on the way; while you're at it|你下楼的话，顺便帮我买瓶水吧。|If you're going downstairs, could you get me a bottle of water while you're at it?|顺便问一下, 顺便买点儿水果
+趟|tàng|mw|for trips; for scheduled trains|为了这件小事，他跑了三趟银行。|He made three trips to the bank for this one little thing.|去一趟, 白跑一趟, 最后一趟车
+道路|dàolù|n|road; way (formal)|下雪以后，工人们连夜打扫道路。|After the snow, workers spent all night clearing the roads.|道路安全, 道路两旁
+前方|qiánfāng|n|ahead; in front (formal)|导航说前方有事故，让我们换一条路。|The GPS says there's an accident ahead and we should take another road.|前方到站, 前方五百米
+十字路口|shízì lùkǒu|n|intersection; crossroads|到了十字路口往右拐，就看见邮局了。|Turn right at the intersection and you'll see the post office.|第二个十字路口, 过十字路口
+小吃|xiǎochī|n|snack; street food|晚饭别吃太饱，后面还有一条小吃街呢。|Don't fill up at dinner. There's a whole snack street after this.|小吃街, 当地小吃
+外出|wàichū|v|to go out (formal)|医生让他这两天别外出，在家休息。|The doctor told him not to go out for a couple of days and to rest at home.|外出工作, 减少外出
+## story
+旁白: 八月，厦门。旅行的最后一天下午，四个人坐在海边的小吃店里，吃着沙茶面。|August, Xiamen. On the last afternoon of the trip, the four of them are sitting in a seaside snack shop eating satay noodles.
+苏菲: 这儿的景色我怎么看也看不够。我们再去一趟海边吧！|I can't get enough of this view. Let's go down to the beach one more time!
+陈雨欣: 来不及了，航班是六点的。现在去机场，正好。|There's no time. The flight's at six. If we leave for the airport now, we'll be right on time.
+王浩: 来得及，来得及！让我把这碗吃完。|There's time, there's time! Let me finish this bowl.
+旁白: 忽然，四个人的手机同时响了。|Suddenly all four phones go off at once.
+林安: “受台风影响，您的航班已取消。”……台风？哪儿来的台风？|"Due to the typhoon, your flight has been canceled."… Typhoon? What typhoon?
+老板: 本来说往北走，中午改主意了，今天夜里就到。你们不知道？|It was supposed to go north, but it changed its mind at noon. It'll be here tonight. You hadn't heard?
+陈雨欣: 改坐动车！我看看……最后一趟四点二十，还有四张！|Let's switch to the train! Let me look… The last one's at 4:20, and there are four seats left!
+旁白: 于是四个人跑到路口，打了一辆车。可是路上堵得很，到火车站的时候，已经四点十八分了。|So the four of them run to the corner and grab a taxi. But traffic is terrible, and by the time they get to the station it's 4:18.
+林安: 入口在哪儿？还来得及！|Where's the entrance? We can still make it!
+工作人员: 别跑了，小伙子。四点以后的动车也全都停了。|You can stop running, young man. All the trains after four have been canceled too.
+旁白: 大厅里坐满了旅客。外面的天越来越黑，树叶一片一片地往下落。|The hall is full of stranded passengers. Outside, the sky grows darker and darker, and leaves are coming down one after another.
+王浩: 旅馆呢？再不找，咱们就得睡这儿了。|What about a place to stay? If we don't find one soon, we'll be sleeping here.
+陈雨欣: 我打了八家了，都满了。|I've called eight places. They're all full.
+旁白: 林安想起了小吃店的老板，于是把电话打了过去。|Alex thinks of the snack-shop owner, so he calls the shop.
+老板: 来吧来吧！我家楼上有两间空房。我这儿离海远，安全。顺便帮我把外面的桌子搬进来！|Come on over! I've got two empty rooms upstairs. We're well back from the water, so it's safe. And while you're at it, help me bring the tables in!
+旁白: 那天夜里，风大得像火车从头上开过去。停电了，老板点上蜡烛，给每个人煮了一碗面。|That night the wind roars like a train passing overhead. The power goes out. The owner lights candles and cooks everyone a bowl of noodles.
+苏菲: 说不定这才是这次旅行最好的一顿饭。|This might just be the best meal of the whole trip.
+王浩: 我差一点儿没吃完下午那碗，现在又来一碗。台风，谢谢你！|I almost didn't get to finish my bowl this afternoon, and now here's another. Thank you, typhoon!
+老板: 你们急什么？时间有的是。台风走了，海更好看。|What's the hurry? You've got all the time in the world. Once the typhoon's gone, the sea is even prettier.
+旁白: 第三天早上，天蓝得像洗过一样。他们坐上动车的时候，每个人的包里都多了一袋老板送的花生糖。|On the third morning the sky is so blue it looks freshly washed. When they board the train, each of them has an extra bag of peanut candy from the owner.
+## check
+? 他们为什么没坐上飞机？|Why didn't they get on the plane?
+- 去机场的路上堵车了|There was traffic on the way to the airport
++ 台风来了，航班取消了|A typhoon was coming and the flight was canceled
+- 王浩吃面吃得太慢|Wang Hao ate his noodles too slowly
+= 受台风影响，您的航班已取消. The traffic jam comes later, on the way to the train station.
+? 台风为什么让大家没有准备？|Why did the typhoon catch people off guard?
++ 它中午忽然换了方向|It suddenly changed direction at noon
+- 手机都没电了|Their phones were dead
+- 老板忘了告诉他们|The owner forgot to tell them
+= 本来说往北走，中午改主意了. 本来 = "originally, but…".
+? 他们到火车站的时候怎么样？|What happened when they got to the train station?
+- 票已经卖完了|The tickets were sold out
+- 他们跑进去上了车|They ran in and got on
++ 动车也停了|The trains had stopped too
+= They had two minutes to spare, but 四点以后的动车也全都停了.
+? 林安怎么解决了住的问题？|How did Alex solve the problem of where to sleep?
+- 打了八家旅馆的电话|He called eight hotels
++ 给小吃店老板打了电话|He called the snack-shop owner
+- 让大家睡在大厅里|He had everyone sleep in the hall
+= It was 陈雨欣 who called eight places. The owner had two empty rooms upstairs.
+? “我差一点儿没吃完下午那碗”是什么意思？|What does 我差一点儿没吃完下午那碗 mean?
++ 他吃完了，但是很危险|He did finish it, but only just
+- 他没吃完|He didn't finish it
+- 他不想吃完|He didn't want to finish it
+= 差一点儿没 + something you wanted: it nearly failed to happen, but it did.
+## natural
+我们没有足够的时间了。|来不及了。|We won't make it.|One word does the job, and it sounds properly urgent.
+可能明天会天晴。|说不定明天就晴了。|It might even clear up tomorrow.|说不定 is "who knows, maybe", often with a hopeful 就.
+我们有很多时间。|时间有的是。|We've got all the time in the world.|有的是 comes after the noun: 钱有的是, 机会有的是.
+## fix
+因为下雨，于是我们没去。|下雨了，于是我们没去。/ 因为下雨，所以我们没去。|于是 links two events in a story. It doesn't pair with 因为.
+我来不及了吃早饭。|我来不及吃早饭了。|The verb follows 来不及 directly; 了 goes to the end.
+我差一点儿迟到了，所以老师很生气。|我差一点儿迟到，还好老师还没来。|差一点儿迟到 means you were on time, just barely, so the teacher has nothing to be angry about.
+他有的是时间多。|他有的是时间。/ 他时间有的是。|有的是 already means "plenty of". Don't add 多.
+## translate
+There's still time. Don't worry.|还来得及，别着急。/ 来得及，别担心。/ 还来得及，别担心。/ 来得及，别着急。
+It's too late to buy tickets.|来不及买票了。/ 买票来不及了。/ 已经来不及买票了。
+The train was canceled, so we stayed one more night.|火车取消了，于是我们又住了一晚。/ 火车取消了，于是我们多住了一晚。/ 火车取消了，所以我们多住了一晚。/ 动车取消了，于是我们又住了一晚。
+I almost forgot my passport.|我差点儿忘了带护照。/ 我差一点儿忘了带护照。/ 我差点儿忘了拿护照。/ 我差点儿把护照忘了。
+If you pass the supermarket, could you pick up some milk?|你要是路过超市，顺便买点儿牛奶吧。/ 如果你路过超市，顺便帮我买点儿牛奶。/ 你路过超市的话，顺便买点儿牛奶，好吗？
+## culture
+When a typhoon is coming|Typhoon season on China's southeast coast runs roughly from July to October. Warnings come in four colors: blue, yellow, orange, red. At the higher levels, trains, flights, ferries and schools may all stop, and refunds are normally free when the carrier cancels. Check the railway app 12306 or your airline's app, not just the board in the hall. Stay away from the water, charge your phone, and buy food and drinking water early. Locals are usually calm, because they've done this before.
+## speak
+Your flight has been canceled because of the weather. At the airline desk, explain where you're going, ask about the next flight, and ask whether the airline provides a hotel.|您好，我去上海，航班刚刚取消了。请问下一班是什么时候？今天晚上还有没有别的航班？要是只能明天走，航空公司安排旅馆吗？我的行李还在飞机上，什么时候能拿到？
+## write
+Message a friend who is supposed to pick you up tonight. The typhoon has canceled your train. Say where you are, that you're safe, and when you'll arrive.|不好意思，今天晚上你不用来接我了！这边有台风，动车全取消了，于是我们又回到旅馆住一晚。我们离海很远，很安全，吃的也有的是。要是明天下午通车，我大概晚上九点到。上车以后我再告诉你。
+## reading
+title: 一场台风，五条通知|One typhoon, five notices|phone notifications
+【天气】八月十四日中午十二点|[Weather] August 14, 12:00 noon
+台风“海花”中午忽然改变方向，将于今天夜里到达厦门。海边风力很大，气温下降到二十四摄氏度左右。请大家减少外出，不要去海边游玩。住在一楼的居民，请提前把东西搬到高处。|Typhoon Haihua suddenly changed direction at noon and will reach Xiamen tonight. Winds will be very strong along the coast, and temperatures will drop to about 24 degrees Celsius. Please limit trips outdoors and stay away from the shore. Residents on ground floors should move belongings to higher places in advance.
+【景区】下午两点|[Scenic area] 2:00 p.m.
+由于天气原因，本景区今天下午三点关门，明天全天不开放。已经买票的游客不用来入口排队，门票钱三天内会自动退回您的手机。正在景区里的游客，请跟着导游从二号出口离开。|Due to the weather, this scenic area will close at 3:00 p.m. today and remain closed all day tomorrow. Visitors who have already bought tickets do not need to line up at the entrance. The money will be returned to your phone automatically within three days. Visitors currently inside should follow their guides and leave through Exit 2.
+【机场】下午三点零五分|[Airport] 3:05 p.m.
+今天下午四点以后的航班全部取消。请旅客不要来机场，在手机上就可以免费改到别的日期。已经在大厅的旅客，请到二层服务台，我们准备了水、面包和大巴，送您去附近的旅馆。|All flights after 4:00 p.m. today are canceled. Passengers are asked not to come to the airport. You can change to another date for free on your phone. Passengers already in the hall should go to the service desk on the second level. We have water, bread, and buses to take you to nearby hotels.
+【雨欣的爸爸】晚上九点四十分|[Yuxin's dad] 9:40 p.m.
+欣欣，电视上说台风到了。你们住的地方结实吗？窗户关好了吗？别站在窗边拍照！我不困，等你回了再睡。|Xinxin, the TV says the typhoon has arrived. Is the place you're staying in solid? Are the windows closed? Don't stand by the window taking pictures! I'm not sleepy. I'll go to bed when you've answered.
+【小吃店老板】八月十七日上午十点|[Snack-shop owner] August 17, 10:00 a.m.
+小林，你们到家了吗？今天的海特别漂亮，拍给你们看。对了，你朋友把一把黑色的雨伞忘在楼上了，伞上写着“林安”。我给你寄过去，还是你下次自己来拿？|Alex, did you all get home? The sea's especially beautiful today, so I took a picture for you. By the way, your friend left a black umbrella upstairs. It has "Lin An" written on it. Should I mail it to you, or will you come and get it yourself next time?
+## readcheck
+? 台风原来要来厦门吗？|Was the typhoon originally heading for Xiamen?
+- 是，三天前就知道了|Yes, people had known for three days
++ 不是，它中午才改变方向|No, it only changed direction at noon
+- 是，但是它来早了|Yes, but it came early
+= 中午忽然改变方向.
+? 已经买了景区门票的人应该怎么做？|What should people who already bought scenic-area tickets do?
++ 什么都不用做，等钱退回来|Nothing; wait for the refund
+- 去入口排队退票|Line up at the entrance for a refund
+- 换成明天的票|Change to tomorrow's ticket
+= 门票钱三天内会自动退回您的手机, and tomorrow the park is closed too.
+? 陈叔叔为什么还没睡？|Why isn't Uncle Chen asleep yet?
+- 他在看电视|He's watching TV
+- 外面的风太大了|The wind outside is too loud
++ 他在等女儿回信息|He's waiting for his daughter to reply
+= 我不困，等你回了再睡. He's in Shanghai; the wind is in Xiamen.
+? 从老板的信息里，我们知道了什么？|What do we learn from the owner's message?
+- 老板想把伞留下来|The owner wants to keep the umbrella
++ 王浩借走的伞又被忘了|The umbrella Wang Hao borrowed has been left behind again
+- 林安自己买了一把新伞|Alex bought himself a new umbrella
+= 你朋友把……雨伞忘在楼上了，伞上写着“林安”. We can guess which friend.

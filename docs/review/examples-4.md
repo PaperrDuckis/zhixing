@@ -1,0 +1,344 @@
+# Review: extra examples, HSK 4 (`content/examples/L4-a.txt`, `L4-b.txt`)
+
+Lines read: all 2038 (L4-a 1020, L4-b 1018). Changed: 61 Chinese sentences, 237 more in English only. Added 23 pinyin corrections.
+Reviewed by an AI editor, not a human one. Line references are file letter + line number (a7 = L4-a.txt line 7).
+
+Overall: the Chinese was mostly natural. The main weaknesses were British English throughout L4-b, a few examples that missed the sense the unit teaches, and repeated scenarios between the two files.
+
+## Chinese corrections (before → after, reason)
+- **a7 叫** 楼下有人叫你，快去看看是谁。 → 你点的外卖叫别人拿走了，快给店里打个电话。 (sense: unit teaches 叫 as passive "by")
+- **a9 日** 苏州离上海很近，很适合一日游。 → 苏州离上海不远，很适合一日游。 (很近，很适合 repeats 很)
+- **a15 从** 火车从桥上开过去的时候，孩子们都在看。 → 她从没坐过船，刚上船就有点儿紧张。 (sense: unit teaches 从 = ever (从不／从没))
+- **a19 点2** 这是找您的钱，您点一下。 → 你点一下这个网址，就能看到昨天的照片。 (sense: unit teaches 点 = click, tap)
+- **a22 间** 两个城市间的高铁，每十分钟就有一趟。 → 两国间的航班越来越多，机票也便宜了。 (near-duplicate of the 之间 example (高铁 every ten/twenty minutes); now matches 两国间 in the unit)
+- **a28 让** 两个孩子都想要那个红苹果，最后哥哥让给了弟弟。 → 我的帽子让风吹到河里去了。 (sense: unit teaches 让 as passive "by")
+- **a40 啊** 啊？你说什么？这儿太吵了，我没听清楚。 → 他房间里书啊、衣服啊、袜子啊，放得到处都是。 (sense: unit teaches 啊 as the listing particle)
+- **a56 白酒** 我第一次喝白酒，才一口脸就红了。 → 我第一次喝白酒，才喝了一口，脸就红了。 (才一口脸就红了 lacks a verb)
+- **a57 棒** 你的中文真棒，我还以为你在这儿长大的。 → 你的中文真棒，我还以为你是在这儿长大的。 (omitted 是 in 是…的 frame)
+- **a120 播放** 这个视频上网才两天，已经播放了一百万次。 → 视频发到网上才两天，就播放了一百万次。 (视频上网才两天 is odd: a video is posted (发到网上))
+- **a183 差（一）点儿** 早上差点儿坐错车，幸亏看了一眼站名。 → 早上差点儿坐错车，幸亏看了一眼车号。 (you check the bus number, not the stop name, to avoid the wrong bus)
+- **a200 乘坐** 乘坐高铁去北京，最快只要四个多小时。 → 从上海乘坐高铁去北京，最快只要四个多小时。 (starting point was missing, so "four hours" was meaningless)
+- **a222 吹** 我的帽子被大风吹到河里去了。 → 外面风太大了，把树都吹倒了。 (same hat-in-river image as b16; that image now appears only in a28)
+- **a247 粗** 公园里有棵老树特别粗，三个人都抱不住。 → 公园里有棵老树特别粗，三个人都抱不过来。 (can't reach around = 抱不过来, not 抱不住)
+- **a250 存** 这些照片我都存在电脑里了，一张也没丢。 → 这些照片我都存到电脑里了，一张也没丢。 (存在 was segmented as "exist"; 存到 is also clearer)
+- **a264 答案** 他问我愿不愿意留下来，我还没想好答案。 → 他问我愿不愿意留下来，我还没有答案。 (想好答案 for a personal decision is not idiomatic)
+- **a289 单位** 他们单位每年给大家检查一次身体。 → 他们单位每年安排大家检查一次身体。 (给大家检查 made the employer the examiner)
+- **a357 地球** 地球上大约百分之七十是水。 → 地球表面大约百分之七十是水。 (water covers the surface, not 70% of the planet)
+- **a370 动车** 从上海坐动车去宁波，路上可以看到大海。 → 从上海坐动车去宁波，大约两个小时就到了。 (false: the line runs via Hangzhou, no sea view)
+- **a404 而** 这家店的菜便宜而好吃，每天都要排队。 → 他的回答简单而清楚，经理听了很满意。 (便宜而好吃: everyday register needs 又…又; 而 now joins two apt adjectives)
+- **a405 儿童** 一米二以下的儿童坐地铁不用买票。 → 在上海，一米三以下的儿童坐地铁不用买票。 (fact: Shanghai metro limit is 1.3 m, not 1.2 m)
+- **a407 法** 这种水果的吃法很特别，要先放在水里煮。 → 这种水果的吃法很特别，要加点儿盐。 (boiling a fruit to eat it was implausible)
+- **a456 符合** 你的条件都符合，明天来公司面试吧。 → 你的条件完全符合我们的要求，明天来面试吧。 (条件都符合 lacks an object)
+- **a527 更加** 经过这次误会，他们俩的关系更加好了。 → 经过这次误会，他们俩反而更加了解对方了。 (关系更加好 is awkward)
+- **a570 光** 你别光吃肉，也吃点儿菜。 → 才到月中，他的工资就花光了。 (sense: unit teaches 光 = used up)
+- **a577 观看** 本场演出不能带小孩儿观看。 → 观看演出时，请不要拍照。 (本场演出不能带小孩儿观看 mixes registers)
+- **a608 汗** 他紧张极了，手心里都是汗。 → 他紧张极了，手心全是汗。 (手心里 was segmented 手｜心里)
+- **a653 活** 这些花是活的还是假的？ → 我爷爷的妈妈活到了九十八岁，每天都喝茶。 (real vs. fake flowers is 真／假, not 活／假; now "live to (an age)")
+- **a657 火** 小心火，汤开了就叫我一声。 → 汤开了就关火，别忘了。 (小心火 reads as "beware of fire")
+- **a664 获奖** 获奖的同学请到台上来。 → 请获奖的同学上台领奖。 (台上来 was segmented 台｜上来; tightened)
+- **a719 健身** 他每天下班以后去健身，一个小时才回家。 → 他每天下班以后去健身，练一个小时才回家。 (去健身，一个小时才回家 lacked the verb the hour measures)
+- **a746 教育** 她想去农村学校工作，因为那里的教育更需要人。 → 她想去农村当老师，让那里的孩子受到更好的教育。 (那里的教育更需要人 is translationese)
+- **a748 叫作** 我们家有个习惯，叫作“吃饭不看手机”。 → 我们家有条规定，叫作“吃饭不看手机”。 ("no phones at the table" is a rule (规定), not a habit (习惯))
+- **a791 接着** 他喝了口水，接着讲刚才的故事。 → 他喝了一口水，接着讲刚才的故事。 (口水 was segmented as "saliva")
+- **a846 技术** 新技术让工厂的速度提高了一倍。 → 有了新技术，工厂的生产速度提高了一倍。 (工厂的速度 collocation → 生产速度)
+- **a872 举行** 两国的公司今天在北京举行了会谈。 → 两家公司今天在北京举行了会谈。 (两国的公司 was vague)
+- **a942 懒** 他不是笨，就是有点儿懒。 → 他不笨，就是有点儿懒。 (不是笨，就是懒 can be misread as "either stupid or lazy")
+- **a948 老虎** 我弟弟属老虎，今年十六岁。 → 孩子画了一只老虎，看上去更像一只大猫。 (standard zodiac phrase is 属虎, so 老虎 was taught in a non-standard form)
+- **a951 老年** 他老年的时候才开始学画画。 → 他到了老年才开始学画画。 (他老年的时候 → 到了老年)
+- **a991 另外** 这件太小了，有没有另外的颜色和大小？ → 你们先走吧，我另外叫一辆车。 (另外的颜色和大小 is unnatural (别的); now the common adverb use)
+- **a996 例如** 有些习惯不太好，例如边走路边看手机。 → 有些习惯不太好，例如边吃饭边看手机。 (边走路边看 was segmented 走｜路边)
+- **a1000 流** 用刀的时候不小心，手上流了点儿血。 → 切菜的时候不小心，手流了点儿血。 (手上流 was segmented as 上流 "upstream")
+- **a1010 例子** 他就是最好的例子，四十岁才开始学开店。 → 他就是最好的例子，四十岁才开始学做生意。 (学开店 → 学做生意)
+- **b16 帽子** 一阵大风把他的帽子吹到河里去了。 → 你帽子戴反了，字应该在前面。 (duplicate of the hat-in-river sentence)
+- **b34 免费** 买两杯奶茶，可以免费送一杯。 → 买两杯奶茶，免费送一杯。 (redundant 可以)
+- **b91 弄** 谁把我的自行车弄坏了？ → 会议的时间你弄清楚了吗？ (near-copy of the unit sentence (谁把我的电脑弄坏了))
+- **b141 普通** 这不是普通的杯子，水热了颜色会变。 → 这不是普通的杯子，倒了热水颜色会变。 (水热了 → 倒了热水, the actual trigger)
+- **b177 琴** 隔壁的孩子每天晚上练琴，我都会唱那首歌了。 → 家里的琴很久没人弹，音都不准了。 (near-duplicate of the 钢琴 example)
+- **b227 缺少** 这个菜好像缺少点儿味道，再放点儿盐吧。 → 年轻人都去城里了，村里缺少老师和医生。 (缺少点儿味道 is weak collocation (缺点儿／少点儿); 缺少 now has a natural object)
+- **b232 取消** 我临时有事，能帮我取消今晚的订座吗？ → 我临时有事，能帮我取消今晚订的座位吗？ (订座 as a noun is stiff)
+- **b308 生1** 我家的猫在衣柜里生了四只小猫。 → 我家的猫在沙发底下生了四只小猫。 (衣柜 split by the segmenter; simpler place word)
+- **b368 实在** 我实在走不动了，咱们坐下歇会儿吧。 → 我实在走不动了，咱们坐下歇一会儿吧。 (歇会儿 got broken pinyin (huì r))
+- **b385 收拾** 你的房间多久没收拾了？连路都没有了。 → 你的房间多久没收拾了？连站的地方都没有了。 (连路都没有了 is odd for a messy room)
+- **b461 汤** 小心，汤还很烫，等会儿再喝。 → 小心，汤还很烫，等一会儿再喝。 (等会儿 got broken pinyin (huì r))
+- **b506 桶** 他提着一桶水，把教室的地擦得干干净净。 → 他提着一桶水，把教室的地擦得很干净。 (擦得干干净净 segmented 干｜干净｜净)
+- **b509 通过** 他考了三次，终于通过了驾照考试。 → 只有通过了笔试，才能参加面试。 (near-duplicate of the 合格 driving-test example)
+- **b525 推** 这个门是推的，不是拉的。 → 车坏在半路上了，大家下来帮忙推吧。 (mirror copy of the 拉 example)
+- **b746 叶子** 这种植物的叶子可以做茶喝。 → 这种植物的叶子可以泡茶喝。 (leaves are 泡茶, not 做茶)
+- **b790 尤其** 开夜车要小心，尤其是下雨的时候。 → 晚上开车要小心，尤其是下雨的时候。 (开夜车 also means "pull an all-nighter" and was glossed that way)
+- **b888 正确** 十道题里，我只有六道回答正确。 → 十道题里，我只有六道的答案是正确的。 (六道回答正确 is clumsy)
+- **b993 最终** 比了半天，她最终还是买了最便宜的那台。 → 比了半天，她最终还是买了最便宜的那台电脑。 (那台 had no referent)
+
+## Pinyin corrections (`content/readings/rev-ex4.txt`)
+- 别把简单的问题想得太复杂 → 得 de
+- 上海等大城市 → 大 dà
+- 中国的大城市大多 → 大 dà
+- 只停三站 → 只 zhǐ
+- 只吃两顿饭 → 只 zhǐ
+- 只听懂了一半 → 只 zhǐ
+- 王大夫每天 → 王 Wáng
+- 王阿姨有两个 → 王 Wáng
+- 两百多人参加 → 参加 cānjiā
+- 学校对宿舍 → 学校 xuéxiào
+- 切菜小心点儿 → 切 qiē
+- 你想过以后做什么 → 过 guo
+- 坐起来看吧 → 看 kàn
+- 容易发脾气 → 发脾气 fā píqi
+- 跟着叔叔做生意 → 做生意 zuò shēngyi
+- 才开始学做生意 → 做生意 zuò shēngyi
+- 去东北玩儿 → 东北 Dōngběi
+- 怎么叫都不出来 → 出来 chūlái
+- 分数出来了吗 → 出来 chūlái
+- 卖早点的人就出来了 → 出来 chūlái
+- 期末成绩下星期一出来 → 出来 chūlái
+- 出来玩儿吧 → 出来 chūlái
+- 约大家出来吃个饭 → 出来 chūlái
+
+## English-only corrections
+American spelling and vocabulary in L4-b, plus lines that were stiff or inaccurate. Small Chinese money amounts no longer say "cents", which reads as US cents.
+- a17 等1: Let's have a proper talk once I've finished work. → Let's have a real chat once I've finished work.
+- a35 怕: I didn't tell my mom I was sick, in case she worried. → I didn't tell my mom I was sick because I didn't want her to worry.
+- a66 抱: As soon as she came out of the airport she hugged her mom, who'd come to meet her. → As soon as she came out of the airport, she hugged her mom, who had come to pick her up.
+- a74 抱歉: The ticket clerk told us apologetically that tickets were sold out. → The ticket clerk apologetically told us that the tickets were sold out.
+- a89 本来: I meant to go to bed early, but ended up on my phone until midnight. → I meant to go to bed early, but I ended up on my phone until the middle of the night.
+- a146 不仅: To learn a language you need not only to listen a lot but also to dare to speak. → Learning a language takes more than a lot of listening; you also have to be brave enough to speak.
+- a149 不满: The guest was unhappy with how clean the room was and asked to change. → The guest was very unhappy with how dirty the room was and asked to change rooms.
+- a265 大巴: The coach from the airport into the city costs only twenty-five yuan. → The bus from the airport into the city costs only twenty-five yuan.
+- a281 袋子: Do you need a bag? They're fifty cents each. → Do you need a bag? They're half a yuan each.
+- a314 打印: The shop by the school gate charges only twenty cents a page for printing. → The shop by the school gate charges only 0.2 yuan a page for printing.
+- a420 方面: When looking for an apartment, you need to think about price, transport, surroundings, and so on. → When looking for an apartment, you need to think about price, transportation, surroundings, and so on.
+- a464 复印: You can make photocopies on the first floor of the library for ten cents a page. → You can make photocopies on the first floor of the library for 0.1 yuan a page.
+- a489 钢琴: My neighbor's kid practices piano every evening, and now I can sing the tune. → My neighbor's kid practices piano every evening, and by now even I can sing the tune.
+- a521 胳膊: I played tennis all afternoon yesterday, and today I can't lift my arm. → I played tennis all afternoon yesterday, and today I can't even lift my arm.
+- a544 公共: He never drives and always gets around by public transport. → He never drives and always gets around by public transportation.
+- a550 公路: Since the village got a proper road, its fruit has been much easier to sell. → Since the village got a paved road, its fruit has been much easier to sell.
+- a560 购买: You can't buy this medicine online. You have to go to a hospital. → You can't buy this medicine online. You have to get it at a hospital.
+- a582 观众: The director said the best teachers are the audience. → The director said that audiences are the best teachers.
+- a596 国籍: My coworkers are of eight different nationalities. → There are eight different nationalities among my coworkers.
+- a620 好好: We need to have a proper talk about next month's plan. → We need to sit down and really talk about next month's plan.
+- a768 家长: There's a parents' meeting tomorrow afternoon. Who's going, Mom or Dad? → There's a parent-teacher meeting tomorrow afternoon. Who's going, Mom or Dad?
+- a785 接受: I can't accept such an expensive gift. → This gift is so expensive. I can't accept it.
+- a811 经历: This trip is the most unforgettable experience I've had. → This trip was the most unforgettable experience of my life.
+- a949 老家: Are you going back to your hometown for Spring Festival? Have you got your ticket? → Are you going back to your hometown for Spring Festival? Did you get your ticket yet?
+- b4 旅行: After graduating he didn't look for a job right away; he travelled around the west for two months first. → After graduating he didn't look for a job right away; he traveled around the west for two months first.
+- b9 馒头: Freshly made steamed buns are soft and fragrant, and good even with nothing on the side. → Freshly made steamed buns are soft and smell wonderful. They're good even with nothing on the side.
+- b10 馒头: The steamed buns in the canteen are fifty cents each, and I buy two every morning. → The steamed buns in the cafeteria are half a yuan each, and I buy two every morning.
+- b12 毛巾: There were no spare towels in the hotel room, so I rang the front desk. → There were no spare towels in the hotel room, so I called the front desk.
+- b29 梦想: As a child she dreamed of being an astronaut; now she's a maths teacher. → As a child she dreamed of being an astronaut; now she's a math teacher.
+- b42 民族: At the party, several students danced in the traditional dress of their own ethnic groups. → At the evening show, several students danced in the traditional dress of their own ethnic groups.
+- b43 末: This building went up at the end of the last century, and the lift is a bit old. → This building went up at the end of the last century, and the elevator is a bit old.
+- b47 目的: My purpose in coming to Shanghai is simple: to get my Chinese up to scratch. → My purpose in coming to Shanghai is simple: to learn Chinese well.
+- b52 母女: A mother and daughter run this little shop: Mum cooks and the daughter takes the money. → A mother and daughter run this little shop: Mom cooks and the daughter takes the money.
+- b54 目前: So far, over two hundred people have signed up. → So far, more than two hundred people have signed up.
+- b55 母亲: On Mother's Day I made my mum breakfast. → On Mother's Day I made my mom breakfast.
+- b62 南部: The typhoon arrives tomorrow, and several cities in the south have already cancelled classes. → The typhoon arrives tomorrow, and several cities in the south have already canceled classes.
+- b74 内: You can't eat in the metro carriages, so put that bun away for now. → You can't eat on the metro, so put that bun away for now.
+- b88 年底: The company plans to open three more shops before the end of the year. → The company plans to open three more stores before the end of the year.
+- b94 农村: These days many villages get parcel deliveries too, so shopping online is easy. → These days many villages get package deliveries too, so shopping online is easy.
+- b99 偶尔: I usually cook for myself, but I order a takeaway now and then. → I usually cook for myself, but I order takeout now and then.
+- b103 牌: The sign on the door said "Closed today". We'd come for nothing. → The sign on the door said "Closed today." We'd come for nothing.
+- b105 拍: Someone tapped me lightly from behind. I turned round, and it was Wang Hao. → Someone tapped me lightly from behind. I turned around, and it was Wang Hao.
+- b107 排队: Don't bother queueing. It's faster to order on your phone. → Don't bother standing in line. It's faster to order on your phone.
+- b108 排队: She went to queue at six in the morning to buy this bakery's bread. → She went to line up at six in the morning to buy this bakery's bread.
+- b110 排球: In the summer holidays we often played beach volleyball, and swam when we got tired. → During summer vacation we often played beach volleyball, and when we got tired we went swimming.
+- b114 判断: As it turned out, your judgement at the time was right. → As it turned out, your judgment at the time was right.
+- b125 乒乓球: The old man downstairs is brilliant at table tennis. I've never won a single game. → The old man downstairs is really good at ping-pong. I've never won a single game against him.
+- b129 脾气: My dad is very even-tempered. He's never once shouted at us. → My dad is very even-tempered. He's never once yelled at us.
+- b132 皮鞋: Leather shoes are more suitable than trainers for an interview. → For an interview, leather shoes are more appropriate than sneakers.
+- b134 破: The kid broke the neighbour's window playing football. → The kid was playing soccer and broke the neighbor's window.
+- b142 普通: His parents are both ordinary workers, yet they put three children through university. → His parents are both ordinary workers, yet they put three children through college.
+- b146 气: The bike tyre is flat. There's a place by the school gate where you can pump it up. → The bike tire is flat. There's a place by the school gate where you can pump it up.
+- b149 前方: There's a petrol station five hundred metres ahead. Let's fill up. → There's a gas station five hundred meters ahead. Let's fill up.
+- b150 前方: Road works ahead. Drivers, please slow down. → Road work ahead. Drivers, please slow down.
+- b161 桥: Turn left after the bridge and you'll see the bookshop. → Turn left after the bridge and you'll see the bookstore.
+- b167 巧克力: When I'm in a bad mood, a piece of chocolate sorts me out. → When I'm in a bad mood, a piece of chocolate always cheers me up.
+- b169 其次: When choosing a flat, transport matters most, and then whether the area is quiet. → When choosing an apartment, transportation matters most, and then whether the area is quiet.
+- b172 起到: However many adverts you run, they won't do any good if nobody looks at them. → However many ads you run, they won't do any good if nobody looks at them.
+- b175 期末: It's the end of term, and there isn't a single free seat in the library. → It's the end of the semester, and there isn't a single free seat in the library.
+- b181 情况: If anything changes, please call me straight away. → If anything changes, please call me right away.
+- b191 汽水: It's boiling. Let's have an ice-cold fizzy drink. → It's so hot. Let's get an ice-cold soda.
+- b193 球队: He's been on the school team since primary school. → He's been on the school team since elementary school.
+- b195 球迷: Wang Hao is a real football fan. He'll get up at three in the morning to watch a match. → Wang Hao is a real soccer fan. He'll get up at three in the morning to watch a game.
+- b197 气温: The temperature will drop to minus five tomorrow, so remember to wrap up. → The temperature will drop to minus five tomorrow, so remember to dress warmly.
+- b201 期中: I did badly in the mid-terms, so I'll have to work hard for the finals. → I did badly on my midterms, so I'll have to work hard for the finals.
+- b202 期中: After mid-term, the course material gets harder and harder. → After midterms, the course material gets harder and harder.
+- b203 取: I'm just popping downstairs to pick up a parcel. I'll be right back. → I'm just going downstairs to pick up a package. I'll be right back.
+- b204 取: Not many people go to the bank to withdraw cash any more. → Not many people go to the bank to withdraw cash anymore.
+- b211 全都: All the vegetables in the fridge had gone off, so I had to throw them away. → All the vegetables in the fridge had gone bad, so I had to throw them away.
+- b212 全都: As soon as the bell rang, all the students ran out to the playground. → As soon as the bell rang, all the students ran out to the sports field.
+- b218 区别: Apart from the colour, there's no real difference between these two phones. → Apart from the color, there's no real difference between these two phones.
+- b219 取得: She did very well in the maths competition, coming second. → She did very well in the math competition, coming in second.
+- b222 却: This restaurant isn't big, yet it does a roaring trade. → This restaurant isn't big, yet business is booming.
+- b226 缺点: The flat is big and bright. Its only drawback is that there's no lift. → The apartment is big and bright. Its only drawback is that there's no elevator.
+- b230 确实: I really was in the wrong about this, and I apologise. → I really was in the wrong about this, and I apologize.
+- b231 取消: All this morning's flights have been cancelled because of heavy fog. → All this morning's flights have been canceled because of heavy fog.
+- b236 热闹: A dozen or so relatives came round, and it was as lively as New Year. → A dozen or so relatives came over, and it was as lively as New Year.
+- b241 仍然: We hadn't met for ten years, yet she still remembered my favourite food. → We hadn't met for ten years, yet she still remembered my favorite food.
+- b244 任何: Nobody at all told me today's meeting had been cancelled. → Nobody at all told me today's meeting had been canceled.
+- b249 任务: The job Mum gave me is to clean all the windows. → The job Mom gave me is to clean all the windows.
+- b277 上门: The washing machine's broken. The repairman says he'll come round this afternoon. → The washing machine's broken. The repairman says he'll come by this afternoon.
+- b293 稍微: These trousers are slightly too long. Can they be shortened? → These pants are slightly too long. Can they be shortened?
+- b298 身: She turned round and pretended she hadn't seen me. → She turned around and pretended she hadn't seen me.
+- b303 剩: We've ordered too much. Let's take the leftovers home. → We ordered too much. Let's take the leftovers home.
+- b314 生意: He left university before finishing and went into business with his uncle. → He dropped out of college and went into business with his uncle.
+- b317 甚至: He's so busy that he doesn't even have time to take his mum's calls. → He's so busy that he doesn't even have time to take his mom's calls.
+- b322 使: This internship made me realise that it isn't easy to do even a small thing well. → This internship made me realize that it isn't easy to do even a small thing well.
+- b323 失败: My first go at baking a cake was a failure. It was as hard as a rock. → My first try at baking a cake was a failure. It was as hard as a rock.
+- b328 十分: Transport is extremely convenient here. The metro is right on your doorstep. → Transportation is extremely convenient here. The metro is right on your doorstep.
+- b330 是否: Before you fill in the form, please check whether you meet the requirements. → Before you fill out the form, please check whether you meet the requirements.
+- b331 师傅: Just pull up at the next junction, please, driver. → Just pull over at the next intersection, please, driver.
+- b334 使馆: People were queueing outside the embassy from seven in the morning. → People were lined up outside the embassy from seven in the morning.
+- b342 时间表: Could you send me the timetable for next week's interviews? → Could you send me the schedule for next week's interviews?
+- b349 市区: The airport is a long way from the city centre, over an hour by metro. → The airport is a long way from downtown, over an hour by metro.
+- b355 食堂: There's braised pork in the canteen today. If we're late, it'll be gone. → There's braised pork in the cafeteria today. If we're late, it'll be gone.
+- b356 食堂: The company canteen is busiest at noon, so I usually wait until one. → The company cafeteria is busiest at noon, so I usually wait until one.
+- b359 失望: I queued for an hour only to find it had sold out. What a letdown. → I stood in line for an hour only to find it had sold out. What a letdown.
+- b369 十字路口: Turn right at the crossroads and the post office is on your left. → Turn right at the intersection and the post office is on your left.
+- b370 十字路口: This crossroads is so busy that there's a traffic officer there every day. → This intersection is so busy that there's a traffic officer there every day.
+- b372 首: My daughter could recite a dozen classical poems when she was only three. → My daughter could recite a dozen or so classical poems when she was only three.
+- b377 收费: What does this car park charge? How much is it per hour? → What does this parking lot charge? How much is it per hour?
+- b381 收入: He delivers takeaways at weekends and earns more than he does at his job. → He delivers food on weekends and earns more than he does at his job.
+- b382 收入: As household incomes rise, more people are travelling abroad. → As household incomes rise, more people are traveling abroad.
+- b383 受伤: He hurt his foot playing football and can't do any sport this month. → He hurt his foot playing soccer and can't do any sports this month.
+- b388 收听: Listeners, welcome to today's programme. → Listeners, welcome to today's program.
+- b394 输: Their team lost one-three to Shanghai. → Their team lost to Shanghai, three to one.
+- b397 帅: You're looking very smart today. Off on a date, are you? → You're looking very handsome today. Going on a date, are you?
+- b399 暑假: Are you going home for the summer, or staying in Shanghai to work? → Are you going home for the summer or staying in Shanghai to work?
+- b400 暑假: Once the children's summer holidays start, there's no peace at home. → Once the kids' summer vacation starts, there's no peace at home.
+- b404 树林: Behind the village there's a small wood where the children often play. → Behind the village is a small patch of woods where the children often play.
+- b405 顺便: When you go down, could you take the rubbish with you? → When you go down, could you take the trash with you?
+- b415 说明书: I didn't read the instructions, and after ages I still hadn't got this table together. → I didn't read the instructions, and after ages I still hadn't managed to put this table together.
+- b416 说明书: Before taking medicine, check the dose given in the leaflet. → Before taking medicine, check the dosage given in the instructions.
+- b429 酸奶: For breakfast I usually have a yoghurt and an egg. → For breakfast I usually have a yogurt and an egg.
+- b430 酸奶: This yoghurt went out of date yesterday. Don't have it. → This yogurt expired yesterday. Don't eat it.
+- b432 速度: The high-speed train travels at over three hundred kilometres an hour. → The high-speed train travels at over three hundred kilometers an hour.
+- b435 随着: As the weather turns colder, more people are selling roast sweet potatoes on the street. → As the weather turns colder, more people are selling roasted sweet potatoes on the street.
+- b439 孙女: As soon as she's home from school, the girl tells her grandma all the latest news. → The minute she's home from school, the girl tells her grandma all the latest news from class.
+- b441 孙子: At four every afternoon, the old man picks up his grandson from nursery school. → At four every afternoon, the old man picks up his grandson from kindergarten.
+- b450 态度: If you're going to apologise, do it properly. What sort of attitude is this? → If you're going to apologize, do it properly. What sort of attitude is this?
+- b457 趟: I need to pop home. I forgot my phone charger. → I need to run home. I forgot my phone charger.
+- b462 汤: Whenever I have a cold, Mum makes me a bowl of chicken soup. → Whenever I have a cold, Mom makes me a bowl of chicken soup.
+- b465 讨厌: What I hate most is people talking on the phone in the cinema. → What I hate most is people talking on the phone in the movie theater.
+- b471 填写: Please fill in this form with a black pen. → Please fill out this form with a black pen.
+- b472 填写: The address was filled in wrongly, and the parcel went to someone else's home. → The address was entered wrong, and the package went to someone else's home.
+- b474 条件: I can help you, but on one condition: you have to treat me to hotpot. → I can help you, but on one condition: you have to treat me to hot pot.
+- b481 体检: I've got a medical tomorrow morning, so I can't eat anything after ten tonight. → I have a physical tomorrow morning, so I can't eat anything after ten tonight.
+- b482 体检: The company arranges a health check for its staff once a year. → The company arranges a physical for its staff once a year.
+- b484 停: The lift has been stuck on the fifth floor for ages. Is it broken? → The elevator has been stuck on the fifth floor for ages. Is it broken?
+- b485 停车: Parking in the city centre is so difficult. Let's take the metro instead. → Parking downtown is so difficult. Let's take the metro instead.
+- b487 停车场: The car park was so big that it took me ten minutes to find my car. → The parking lot was so big that it took me ten minutes to find my car.
+- b488 停车场: The shopping centre's underground car park is always full at weekends. → The mall's underground parking garage is always full on weekends.
+- b490 听力: To practise my listening, I play Chinese radio every day on the metro. → To practice my listening, I play Chinese radio every day on the metro.
+- b492 停止: Last orders in this restaurant are at nine thirty. → This restaurant stops taking orders at nine thirty.
+- b503 痛: I had a tooth out yesterday, and it still hurts a bit. → I had a tooth pulled yesterday, and it still hurts a bit.
+- b510 通过: I only found this flat through a friend's introduction. → I only found this apartment through a friend's introduction.
+- b511 童年: These sweets taste of my childhood. → This candy tastes like my childhood.
+- b514 同时: She has a job at a company and is also studying French at evening school. → She has a job at a company and is also studying French at night school.
+- b516 同样: He's a university student just like us, but he already runs his own company. → He's a college student just like us, but he already runs his own company.
+- b523 土: You're covered in dirt from playing outside. Off you go and have a bath. → You're covered in dirt from playing outside. Go take a bath.
+- b526 推: Grandma pushes her little trolley to the market to buy vegetables. → Grandma takes her little cart to the market to buy vegetables.
+- b529 推出: This coffee shop brings out a new flavour every month. → This coffee shop brings out a new flavor every month.
+- b535 外出: When you're travelling, it's safer to keep your money and passport in separate places. → When you're traveling, it's safer to keep your money and passport in separate places.
+- b543 网购: My mum loves online shopping even more than I do now. The house is full of delivery boxes. → My mom loves online shopping even more than I do now. The house is full of delivery boxes.
+- b549 网友: This place was recommended by people online, but the food really isn't up to much. → This place was recommended by people online, but the food really isn't that great.
+- b551 网址: Send me the web address and I'll go and have a look myself. → Send me the web address and I'll take a look myself.
+- b555 袜子: Why are you wearing odd socks? → Why are you wearing mismatched socks?
+- b561 味道: This dish tastes exactly like my mum's. → This dish tastes exactly like my mom's.
+- b564 卫生: It's our room's turn to clean the corridor today. → It's our room's turn to clean the hallway today.
+- b569 温度: Turn the temperature on the air con up a bit, would you? I'm rather cold. → Turn up the temperature on the AC a bit, would you? I'm a little cold.
+- b579 午餐: Lunch today was a sandwich, and I'd finished it before I got off the train. → Lunch today was a sandwich, and I finished it before I even got off the train.
+- b585 无聊: It's so boring being alone in the dorm at the weekend. Come out! → It's so boring being alone in the dorm on the weekend. Come out!
+- b586 无聊: The flight was so boring that I watched four films in a row. → The flight was so boring that I watched four movies in a row.
+- b587 无论: However late it is, Mum always waits up for me. → However late it is, Mom always waits up for me.
+- b598 咸: I like my soy milk sweet, but Chen Yuxin likes hers savoury. → I like my soy milk sweet, but Chen Yuxin likes hers savory.
+- b615 相同: My mum and I have the same birthday, so we celebrate together every year. → My mom and I have the same birthday, so we celebrate together every year.
+- b616 相同: The two shops sell the same things, but at quite different prices. → The two stores sell the same things, but at quite different prices.
+- b621 现金: I haven't got a penny in cash on me. → I don't have a cent in cash on me.
+- b624 羡慕: Don't envy him his salary. He works till midnight every day. → Don't envy his salary. He works late into the night every day.
+- b626 线上: This brand is only sold online. You can't get it in the shops. → This brand is only sold online. You can't get it in stores.
+- b628 线下: The company has closed two of its physical shops this year. → The company has closed two of its physical stores this year.
+- b634 效果: You won't learn very effectively just by memorising words. → You won't learn very effectively just by memorizing words.
+- b638 小伙子: The new young man is very capable. He finished all the work on his own. → The new guy is really capable. He finished all the work on his own.
+- b657 性别: Gender doesn't matter. Whoever's capable should be captain. → Gender doesn't matter. Whoever is capable should be captain.
+- b658 性别: You need to fill in your name, gender and age on the form. → You need to put your name, gender, and age on the form.
+- b667 信号: There's no signal in the lift. I'll call you back when I'm out. → There's no signal in the elevator. I'll call you back when I'm out.
+- b668 信号: The light's gone green. That's the signal to go. → The light turned green. That's the signal to go.
+- b670 辛苦: Delivering parcels is hard work: hot in summer and cold in winter. → Delivering packages is hard work: hot in summer and cold in winter.
+- b680 兄弟: The two brothers opened a garage together. One fixes the cars and the other does the books. → The two brothers opened an auto repair shop together. One fixes the cars and the other does the books.
+- b681 修: My phone screen's smashed, and it'll cost five hundred yuan to fix. → My phone screen is cracked, and it'll cost five hundred yuan to fix.
+- b684 修理: The repairman says he can't come and look at the air con until tomorrow morning. → The repairman says he can't come look at the AC until tomorrow morning.
+- b690 许多: Many of the shops on the street have shut, and their owners have gone home for New Year. → Many of the shops on the street have closed, and their owners have gone home for New Year.
+- b692 学费: Tuition has to be paid two weeks before term starts. → Tuition has to be paid two weeks before the semester starts.
+- b693 学院: Our faculty has the oldest building, but it's the closest to the canteen. → Our school has the oldest building on campus, but it's the closest to the cafeteria.
+- b702 盐: The doctor told Grandpa to cut down on salt, but he keeps saying the food has no flavour. → The doctor told Grandpa to cut down on salt, but he keeps saying the food has no flavor.
+- b709 演出: The show starts at half past seven, so we have to leave at six. → The show starts at seven thirty, so we have to leave at six.
+- b717 样子: From the look of you, you didn't sleep last night either, did you? → From the look of you, you were up all night again, weren't you?
+- b736 钥匙: The landlord only gave us one key, so we need to get another cut. → The landlord only gave us one key, so we need to have another one made.
+- b747 已: Your parcel has been left at the door. Please collect it soon. → Your package has been left at the door. Please pick it up soon.
+- b751 因此: There was a power cut last night, so I didn't finish my homework. → There was a power outage last night, so I didn't finish my homework.
+- b753 以内: If it's within two kilometres, I usually walk. → If it's within two kilometers, I usually walk.
+- b760 应聘: Hello, I've come about the waiter's job. → Hello, I'm here about the waiter job.
+- b770 艺术: This old factory has now become an arts centre. → This old factory has now become an arts center.
+- b771 勇敢: You didn't cry at all when you had your injection. How brave! → You didn't cry at all when you got your shot. How brave!
+- b776 用于: This new material is often used to make trainers. → This new material is often used to make sneakers.
+- b782 油: We're nearly out of petrol. Is there a petrol station at the next junction? → We're nearly out of gas. Is there a gas station at the next intersection?
+- b788 幽默: People take criticism better when it's delivered with humour. → People take criticism better when it's delivered with humor.
+- b789 尤其: I love spicy food, especially Chengdu hotpot. → I love spicy food, especially Chengdu hot pot.
+- b797 有效: This voucher is only valid this month, so use it soon. → This coupon is only valid this month, so use it soon.
+- b818 院长: On the first day of term, the dean of the business school met the new students. → On the first day of the semester, the dean of the business school met the new students.
+- b822 约: We haven't got together in ages. Let's get everyone out for a meal this weekend. → We haven't gotten together in ages. Let's get everyone out for a meal this weekend.
+- b824 月饼: At Mid-Autumn Festival, our landlady brought round some mooncakes she'd made herself. → At Mid-Autumn Festival, our landlady brought over some mooncakes she'd made herself.
+- b830 约会: Their first date was in a little bookshop. → Their first date was in a little bookstore.
+- b834 愉快: The work is tiring, but the colleagues all get on very well. → The work is tiring, but my coworkers and I get along great.
+- b836 云: The plane came down through the thick cloud, and there was the sea below. → The plane came down through the thick clouds, and there was the sea below.
+- b837 允许: My mum doesn't allow us to watch TV while we're eating. → My mom doesn't allow us to watch TV while we're eating.
+- b848 暂时: The lift is being serviced and is temporarily out of use. → The elevator is being serviced and is temporarily out of use.
+- b860 增长: The company's online sales have grown thirty per cent this year. → The company's online sales have grown thirty percent this year.
+- b863 着: The baby has only just got to sleep, so tread softly. → The baby has only just fallen asleep, so walk softly.
+- b866 着火: If there's a fire in the building, never take the lift. → If there's a fire in the building, never take the elevator.
+- b871 证: You can't get a half-price ticket without your student card. → You can't get a half-price ticket without your student ID.
+- b872 证: Once she passes this certificate, she'll be able to work as a tour guide. → Once she gets this certificate, she'll be able to work as a tour guide.
+- b881 证件: Check before you go: have you got all your ID and papers? → Check before you go: do you have all your ID and papers?
+- b885 证明: You say you didn't eat it? Prove it. There's still chocolate round your mouth. → You say you didn't eat it? Prove it. There's still chocolate around your mouth.
+- b886 证明: Please ask your university for a certificate of enrolment. → Please ask your university for a certificate of enrollment.
+- b890 正式: After a three-month internship, she became a permanent member of staff. → After a three-month internship, she became a permanent employee.
+- b891 真正: A real friend won't only turn up when they want something. → A real friend doesn't only turn up when they want something.
+- b896 指: "Driving the night bus" means staying up all night to work or study. → To "drive the night car" means to stay up late working or studying.
+- b898 之1: Eighty per cent of the students in this class have had a part-time job. → Eighty percent of the students in this class have had a part-time job.
+- b899 支持: Whatever subject you choose, we're behind you. → Whatever major you choose, we're behind you.
+- b906 支付: The order must be paid for within fifteen minutes, or it will be cancelled automatically. → The order must be paid for within fifteen minutes, or it will be canceled automatically.
+- b908 只好: The manager had to go away on business at short notice, so the meeting was pushed to next week. → The manager had to go on a business trip at short notice, so we had no choice but to push the meeting to next week.
+- b909 之后: Don't drink tea straight after taking your medicine. → Don't drink tea right after taking your medicine.
+- b915 纸巾: Have you got a tissue? I've spilled my coffee. → Do you have a tissue? I spilled my coffee.
+- b923 知识: You won't find this in books. My grandma taught me it. → You won't find this in books. My grandma taught me.
+- b928 职业: When I filled in the form, I put "student" under "occupation". → When I filled out the form, I put "student" under "occupation."
+- b935 中餐: After so long abroad, I'm dying for a proper Chinese meal. → After so long abroad, I'm dying for a real Chinese meal.
+- b938 重点: The focus of this month's work is preparing the adverts for the new product. → The focus of this month's work is preparing the ads for the new product.
+- b947 赚: He sells second-hand books online and makes two thousand yuan a month. → He sells used books online and makes two thousand yuan a month.
+- b949 转: Turn left at the next junction and you're at my place. → Turn left at the next intersection and you're at my place.
+- b952 转发: My mum forwards health articles to the family group chat every day. → My mom forwards health articles to the family group chat every day.
+- b954 装: The new air conditioner's been fitted. We'll sleep well tonight. → The new air conditioner's been installed. We'll sleep well tonight.
+- b961 祝贺: Congratulations on getting your licence! When are you taking me for a drive? → Congratulations on getting your license! When are you taking me for a drive?
+- b966 准: Phone calls aren't allowed during take-off. → Phone calls aren't allowed during takeoff.
+- b974 自: Since last month, the library has been open at weekends too. → Since last month, the library has been open on weekends too.
+- b975 资料: I've left the revision notes on the table. Help yourself. → I left the review materials on the table. Help yourself.
+- b980 自习: The teacher is ill, so this afternoon's lesson will be a study period. → The teacher is sick, so this afternoon's class will be a study period.
+- b981 仔细: Read the questions carefully in the exam. Don't lose marks you shouldn't. → Read the questions carefully on the exam. Don't lose points you shouldn't.
+- b982 仔细: The doctor did a thorough check-up and even asked my dad what he usually eats. → The doctor did a thorough checkup and even asked my dad what he usually eats.
+- b991 租: Sharing a flat is certainly cheap, but it isn't very quiet. → Sharing an apartment is cheap, all right, but it isn't very quiet.
+- b992 租: We hired two bikes by West Lake and rode around all afternoon. → We rented two bikes by West Lake and rode around all afternoon.
+- b999 做法: Every family has its own way of making tomatoes and eggs. → Every family has its own way of making scrambled eggs with tomatoes.
+- b1004 做梦: You think you'll get full marks without revising? Dream on! → You think you'll get a perfect score without studying? Dream on!
+- b1012 作文: In primary school, every composition I wrote was about our cat. → In elementary school, every composition I wrote was about our cat.
+- b1014 作用: Coffee doesn't work on me any more. I'm just as sleepy after a cup. → Coffee doesn't work on me anymore. I'm just as sleepy after a cup.
+- b1015 左右: He's about thirty and wears black glasses. → He's about thirty and wears glasses with black frames.
+- b1017 作者: The book's author is here today too, and everyone is queueing for his autograph. → The book's author is here today too, and everyone is lining up for an autograph.
+
+## Points for a human
+- a405: the 1.3 m free-travel limit on the Shanghai metro is from memory (one child per paying adult). Confirm against the current rules.
+- a370, a200, b973: train times (Shanghai–Ningbo about 2 h, Shanghai–Beijing 4 h+) depend on the timetable. Also from memory.
+- a190, a265, a988: ferry, airport bus and city bus fares may change.
+- a629, b14, b426: "no heating in Shanghai homes" is a generalization; the English of a629 is hedged, the Chinese is not.
+- 说法 is shuōfa in the generated pinyin but shuōfǎ in the unit file. Similar neutral-tone differences: 好处, 老是, 太阳, 别人, 照顾, 起来. Choose one policy for the whole project.
+- b647 流血 is generated as liúxuè (dictionary form); many speakers say liúxiě.
+- The segmenter glues 真的, 看完了 (完了 wánle) and 都会 into single tokens. The pinyin is right, but tap-to-gloss may show the wrong word.
+- The unit files I compared against still contain British English (Mum, torch, air con).

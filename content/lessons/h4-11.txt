@@ -1,0 +1,58 @@
+## a
+scene: That evening, father and daughter sit down with the shop's account book.
+陈雨欣: 爸，这个月到底赚了多少？|Dad, how much did we actually make this month?
+陈叔叔: 做生意嘛，有时候多，有时候少。|Well, that's business. Some months more, some months less.
+陈雨欣: 让我看看。“星期三，老李，茶叶二两，没收钱。”为什么没收钱？|Let me see. "Wednesday, Lao Li, two liang of tea, no charge." Why no charge?
+陈叔叔: 那天是他生日。|It was his birthday.
+陈雨欣: “星期四，小张，半价。”|"Thursday, Xiao Zhang, half price."
+陈叔叔: 她找到工作了，我高兴。|She found a job. I was happy for her.
+陈雨欣: “星期五，不认识的人，送一两。”不认识也送？！|"Friday, stranger, gave one liang." You give it to strangers too?!
+陈叔叔: 不管认识不认识，下雨天进来的，都是客人。|Whether I know them or not, anyone who comes in out of the rain is a guest.
+陈雨欣: 房租要涨了，现金就剩这么一点儿，你这样怎么赚钱啊？|The rent's going up and this is all the cash we've got left. How are you going to make money like this?
+陈叔叔: 你母亲也是这么来的。那天下大雨，她没带伞，我送了她一两红茶。|That's how your mother came in. It was pouring and she had no umbrella. I gave her one liang of black tea.
+陈雨欣: ……后来呢？|… And then?
+陈叔叔: 后来，她成为老板娘，我成为你父亲了。你说，这笔生意赚了没有？|Then she became the boss's wife, and I became your father. You tell me, did I make a profit on that one?
+? 星期四小张为什么只付了一半的钱？|Why did Xiao Zhang pay only half on Thursday?
+- 那天是她的生日|It was her birthday
++ 她找到工作了，陈叔叔高兴|She found a job and Uncle Chen was happy
+- 她没带够现金|She didn't have enough cash
+= 她找到工作了，我高兴. The birthday was 老李's.
+? 陈雨欣担心什么？|What is Chen Yuxin worried about?
++ 店里赚不到钱|The shop isn't making money
+- 茶叶不够卖|They'll run out of tea
+- 爸爸认识的人太少|Her dad doesn't know enough people
+= 房租要涨了……你这样怎么赚钱啊？
+? 陈叔叔和妻子是怎么认识的？|How did Uncle Chen meet his wife?
+- 她是他的老邻居|She was an old neighbor
+- 别人介绍的|Someone introduced them
++ 她下雨天进店，他送了她茶|She came in out of the rain and he gave her tea
+= 那天下大雨，她没带伞，我送了她一两红茶.
+## c
+scene: Alex goes along on Uncle Chen's very first home delivery, to one of his oldest customers.
+林安: 叔叔，这些小路，您不用看地图吗？|Uncle, don't you need a map for all these little lanes?
+陈叔叔: 这条街道我太熟悉了，哪家院子里有猫我都知道。|I know this street so well I could tell you which yards have cats.
+老顾客: 小陈？你怎么上门来了？快进来，院子里坐！|Xiao Chen? What are you doing here in person? Come in, come sit in the yard!
+陈叔叔: 您腿不好，今后不用跑了，打个电话，我给您送。|Your legs are bad. From now on you don't need to make the trip. Just call and I'll bring it.
+老顾客: 那怎么收费？|And how much do you charge for that?
+陈叔叔: 不收费。不管下雨还是下雪，都不收。|Nothing. Rain or snow, no charge.
+老顾客: 那怎么行！小伙子，来，吃饼干。小陈，茶钱你拿着，零钱别找了。|That won't do! Here, young man, have some cookies. Xiao Chen, take the money for the tea, and keep the change.
+陈叔叔: 您给多了，我得找给您。|You gave me too much. I have to give you change.
+老顾客: 你要是找，我将来就不买你的茶了！|If you do, I'll never buy your tea again!
+旁白: 半个小时以后，两个人走出了院子。|Half an hour later the two of them come out of the yard.
+林安: 我们本来是来送茶的，怎么手里多了一盒饼干，还有许多黄瓜？|We came here to deliver tea. So how did we end up with a box of cookies and all these cucumbers?
+陈叔叔: 原来上门送货是这样的，回去的时候比来的时候还重。|So that's what home delivery is like. You go home carrying more than you came with.
+? 陈叔叔为什么给这位顾客送上门？|Why does Uncle Chen deliver to this customer?
+- 他给的钱多|He pays more
++ 他腿不好，走路不方便|His legs are bad and walking is hard
+- 店里没有地方坐了|There's nowhere left to sit in the shop
+= 您腿不好，今后不用跑了.
+? 送货怎么收费？|What does delivery cost?
++ 不要钱|Nothing
+- 下雨天才收钱|There's a charge only when it rains
+- 收一点儿零钱|A little small change
+= 不收费。不管下雨还是下雪，都不收.
+? 陈叔叔为什么说“回去的时候比来的时候还重”？|Why do they go home carrying more than they came with?
+- 茶叶没有送出去|They couldn't deliver the tea
+- 他走累了|He's tired from walking
++ 老顾客送了他们东西|The customer gave them things
+= 一盒饼干，还有许多黄瓜.

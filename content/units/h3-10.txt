@@ -26,7 +26,7 @@ A wet Sunday in May. The washing won't dry, 王浩 is in shorts, Alex is in a co
 裙子|qúnzi|n|skirt, dress|这条裙子太长了，有没有别的？|This skirt's too long. Do you have any others?|一条裙子, 穿裙子, 红裙子
 北方|běifāng|n|the north|北方的冬天外面很冷，可是屋子里很热。|In the north, winters are cold outside, but it's warm indoors.|北方人, 在北方, 中国北方
 南方|nánfāng|n|the south|南方人过年不一定吃饺子。|People in the south don't necessarily eat dumplings at New Year.|南方人, 南方菜
-冰|bīng|n|ice|我的奶茶不要冰，谢谢。|No ice in my milk tea, thanks.|冰水, 加冰, 冰太多
+冰|bīng|n|ice|天这么冷，你的水里还要加冰？|It's this cold, and you still want ice in your water?|冰水, 加冰, 冰太多
 东北|dōngběi|n|the northeast (of China)|王浩是东北人，零下十度也不怕。|Wang Hao's from the northeast. Even minus ten doesn't bother him.|东北人, 东北菜, 去东北
 西瓜|xīguā|n|watermelon|夏天最舒服的事，就是开着空调吃西瓜。|The best thing about summer is eating watermelon with the air con on.|吃西瓜, 一块西瓜
 常见|chángjiàn|adj|common|这种鸟在南方很常见，北方几乎没有。|This bird is common in the south. There are hardly any in the north.|很常见, 常见的问题
@@ -80,7 +80,7 @@ A wet Sunday in May. The washing won't dry, 王浩 is in shorts, Alex is in a co
 我非常想念我的家人。|我有点儿想家了。|I'm feeling a bit homesick.|想家 is the everyday word. 想念 belongs in letters and songs.
 外面正在刮很大的风。|外面风好大啊！|It's so windy out!|People comment on the wind itself: 风大, 雨大, 太阳大.
 ## fix
-上海跟北京不一样热。|上海没有北京热。/ 上海跟北京不一样。|To say one place is less hot, use 没有. 跟…不一样 only says they differ.
+他比我三岁大。|他比我大三岁。|How big the difference is comes after the adjective.
 今天比昨天很冷。|今天比昨天冷。/ 今天比昨天更冷。/ 今天比昨天冷多了。|很 can't be used with 比. Use nothing, 更, or 多了 after the adjective.
 这个西瓜又大又不好吃。|这个西瓜很大，可是不好吃。|又…又… joins two good points or two bad ones, not a good and a bad.
 我跟哥哥一样的高。|我跟哥哥一样高。|Put the adjective straight after 一样, with no 的.

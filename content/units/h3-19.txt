@@ -11,7 +11,7 @@ Mid-August. 陈雨欣 hasn't answered a message for two days, which has never ha
 只要|zhǐyào|conj|as long as|只要你想学，什么时候开始都不晚。|As long as you want to learn, it's never too late to start.|只要…就…
 看来|kànlái|v|it looks as if, apparently|灯还关着，看来他们还没起床。|The lights are still off. It looks as if they aren't up yet.|看来是真的, 在我看来
 聊|liáo|v|to chat|昨天晚上我们聊到了十二点多。|Last night we talked till after midnight.|聊聊, 聊工作, 聊得很开心
-总|zǒng|adv|always, all the time|你怎么总忘带手机？|Why do you always forget to bring your phone?|总想家, 总说忙
+总|zǒng|adv|always, all the time|你怎么出门总忘带手机？|Why do you always go out without your phone?|总想家, 总说忙
 难看|nánkàn|adj|ugly; awful-looking|这张照片把我照得太难看了，不许发！|I look awful in this photo. Don't you dare post it!|很难看, 脸色难看
 不久|bùjiǔ|adj|not long (after)|我到上海不久，就认识了雨欣。|I met Yuxin not long after I got to Shanghai.|不久以前, 不久以后
 不见|bùjiàn|v|to disappear; not to see|我的耳机不见了，你看见了吗？|My headphones have disappeared. Have you seen them?|好久不见, 手机不见了
@@ -22,7 +22,7 @@ Mid-August. 陈雨欣 hasn't answered a message for two days, which has never ha
 花园|huāyuán|n|garden|奶奶的小花园里有十几种花。|There are more than ten kinds of flowers in Grandma's little garden.|小花园, 去花园走走
 开花|kāihuā|v|to bloom, to flower|这棵树三年没开花了，今年突然开了。|This tree hadn't flowered for three years, and this year it suddenly did.|春天开花, 开满了花
 园|yuán|n|garden, park (in compounds)|妹妹三岁开始上幼儿园。|My sister started nursery school at three.|公园, 校园, 茶园
-可|kě|conj|but (short for 可是); (adds emphasis)|我很想去，可没有时间。|I'd love to go, but I haven't got time.|可不是, 可好吃了
+可|kě|conj|but (short for 可是); (adds emphasis)|我很想跟你们去，可今天没有时间。|I'd love to go with you, but I haven't got time today.|可不是, 可好吃了
 起|qǐ|v|to rise, to get up; (从…起) starting from|从明天起，我每天早上六点跑步。|Starting tomorrow, I'm running at six every morning.|从今天起, 早睡早起, 起风了
 图书馆|túshūguǎn|n|library|考试那几天，图书馆里找不到地方坐。|During exams you can't find a seat in the library.|去图书馆, 图书馆的书
 练|liàn|v|to practise, to train|这个字我练了一百遍，还是写不好看。|I've practised this character a hundred times, and I still can't make it look nice.|练字, 练球, 多练
@@ -38,7 +38,7 @@ Mid-August. 陈雨欣 hasn't answered a message for two days, which has never ha
 陈雨欣: 没事儿。风太大。|It's nothing. It's the wind.
 林安: 今天没有风啊。|There isn't any wind today.
 陈雨欣: ……我给报社写的那篇文章，他们不要。这是第四次了。|…The article I wrote for the newspaper. They don't want it. That's the fourth time.
-林安: 这个有办法！第一，你可以写短一点儿。第二，换一家报社。第三，去图书馆看看别的人怎么写……|I know what to do! One, you could make it shorter. Two, try another paper. Three, go to the library and see how other people write…
+林安: 这个有办法！第一，你可以写短一点儿。第二，换一家报社。第三，去图书馆看看别人怎么写……|I know what to do! One, you could make it shorter. Two, try another paper. Three, go to the library and see how other people write…
 陈雨欣: 林安，你觉得这些我没想过吗？|Alex, do you think I haven't thought of all that?
 旁白: 林安的嘴张开了，又关上了。他想起来张阿姨说过的一句话：“有时候，人要的不是办法，是耳朵。”|Alex opens his mouth and shuts it again. He remembers something Auntie Zhang once said: "Sometimes people don't need a solution. They need an ear."
 林安: 对不起。你说，我听。|I'm sorry. You talk. I'll listen.
@@ -81,7 +81,7 @@ Mid-August. 陈雨欣 hasn't answered a message for two days, which has never ha
 你应该努力，你会成功的。|你已经很不容易了。|It really hasn't been easy for you.|不容易 recognises the effort someone has made. Very common, very kind.
 ## fix
 只要你多练习，才能说好。|只要你多练习，就能说好。/ 只有你多练习，才能说好。|只要 (as long as) goes with 就; 只有 (only if) goes with 才.
-他看来很难过。|他看起来很难过。/ 看来他很难过。|To describe how someone looks, 看起来. 看来 states your conclusion and usually opens the sentence.
+在他看起来，这个工作没有意思。|在他看来，这个工作没有意思。|The phrase for someone's viewpoint is 在…看来. 看起来 describes how a person or thing looks.
 在我看来我觉得他是对的。|在我看来，他是对的。/ 我觉得他是对的。|在我看来 already means "in my view". Don't add 我觉得.
 从今天，我要早睡早起。|从今天起，我要早睡早起。/ 从今天开始，我要早睡早起。|"From today on" needs 起 or 开始 at the end.
 ## translate

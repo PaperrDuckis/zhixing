@@ -7,17 +7,17 @@ The factory has met its first deadline. 周经理 takes the team out to a restau
 ## words
 聚餐|jùcān|v|to have a group meal|我们寝室每个月聚餐一次，轮着请客。|Our dorm eats out together once a month and we take turns to pay.|公司聚餐, 同学聚餐, 周末聚餐
 聚|jù|v|to get together|大家都忙，一年也聚不了几次。|Everyone's so busy that we only manage to get together a few times a year.|聚一聚, 聚在一起, 好久没聚
-聚会|jùhuì|n|get-together; party|同学聚会上，我差点儿没认出他来。|At the class reunion I almost didn't recognise him.|家庭聚会, 参加聚会, 生日聚会
+聚会|jùhuì|n|get-together; party|同学聚会上，我差点儿没认出他来。|At the class reunion I almost didn't recognize him.|家庭聚会, 参加聚会, 生日聚会
 干杯|gānbēi|v|to drain one's glass; cheers|来，为我们的新家干杯！|Come on, let's drink to our new home!|一起干杯, 为友谊干杯
 白酒|báijiǔ|n|baijiu, Chinese grain spirit|这种白酒五十多度，喝一口脸就红了。|This baijiu is over fifty percent. One sip and your face goes red.|喝白酒, 一瓶白酒, 不喝白酒
 葡萄酒|pútaojiǔ|n|wine|这瓶葡萄酒是朋友从法国带回来的。|A friend brought this bottle of wine back from France.|红葡萄酒, 一杯葡萄酒
 葡萄|pútao|n|grape|绿葡萄看着酸，吃着其实很甜。|Green grapes look sour, but they're actually very sweet.|葡萄汁, 一斤葡萄, 吃葡萄
 果汁|guǒzhī|n|fruit juice|给孩子来杯果汁，别太凉。|A glass of juice for the child, please, not too cold.|苹果汁, 喝果汁, 一杯果汁
-汽水|qìshuǐ|n|fizzy drink|小时候，夏天最高兴的事就是喝一瓶汽水。|When I was little, the best thing about summer was a bottle of pop.|冰汽水, 一瓶汽水
+汽水|qìshuǐ|n|soda|小时候，夏天最高兴的事就是喝一瓶汽水。|When I was little, the best thing about summer was a bottle of soda.|冰汽水, 一瓶汽水
 从来|cónglái|adv|always; (with 不/没) never|我从来没吃过这么辣的火锅。|I've never eaten a hotpot this spicy.|从来不, 从来没有
 从|cóng|adv|ever (in 从不, 从没)|她从不迟到，今天肯定是出事了。|She's never late. Something must have happened today.|从不喝酒, 从没见过, 从未
 偶尔|ǒuěr|adv|occasionally|他平时吃得很健康，偶尔也会来个汉堡。|He usually eats healthily, but now and then he'll have a burger.|偶尔喝一点儿, 偶尔去一次
-餐厅|cāntīng|n|restaurant; dining room|酒店的餐厅在二楼，早上六点半开门。|The hotel restaurant is on the second floor and opens at half past six.|中餐厅, 学生餐厅, 一家餐厅
+餐厅|cāntīng|n|restaurant; dining room|酒店的餐厅在二楼，早上六点半开门。|The hotel restaurant is on the second floor and opens at six thirty.|中餐厅, 学生餐厅, 一家餐厅
 中餐|zhōngcān|n|Chinese food|在芝加哥，我爸爸每个周末都要吃中餐。|In Chicago, my dad has to have Chinese food every weekend.|吃中餐, 做中餐, 中餐馆
 汤|tāng|n|soup|感冒的时候，喝碗热汤最舒服。|When you've got a cold, nothing feels better than a bowl of hot soup.|喝汤, 鸡汤, 一碗汤
 辣|là|adj|spicy, hot|这个菜闻着不辣，吃了眼泪都出来了。|This dish doesn't smell spicy, but it brought tears to my eyes.|不辣, 怕辣, 又辣又香
@@ -26,10 +26,10 @@ The factory has met its first deadline. 周经理 takes the team out to a restau
 鲜|xiān|adj|fresh and savoury; delicious|这条鱼早上才买的，做出来的汤真鲜。|I only bought the fish this morning. The soup it makes is wonderful.|很鲜, 鲜汤, 鲜奶
 盐|yán|n|salt|鸡蛋里忘了放盐，一点儿味道都没有。|I forgot to put salt in the eggs. They don't taste of anything.|放盐, 少放盐, 一点儿盐
 油|yóu|n|oil; fat|先放油，油热了再放鸡蛋。|Put the oil in first. When it's hot, add the eggs.|放油, 少油, 一瓶油
-味|wèi|n|taste; smell; flavour|冰箱里有股怪味，是什么坏了？|There's a funny smell in the fridge. What's gone off?|香味, 没味, 苹果味
-味道|wèidao|n|taste; flavour|外婆做的面，那个味道我到现在还记得。|I can still remember the taste of my grandmother's noodles.|味道不错, 什么味道, 家乡的味道
+味|wèi|n|taste; smell; flavor|冰箱里有股怪味，是什么坏了？|There's a funny smell in the fridge. What's gone bad?|香味, 没味, 苹果味
+味道|wèidao|n|taste; flavor|外婆做的面，那个味道我到现在还记得。|I can still remember the taste of my grandmother's noodles.|味道不错, 什么味道, 家乡的味道
 烤|kǎo|v|to roast; to bake|外面零下三度，咱们去吃烤羊肉吧。|It's minus three outside. Let's go and have roast lamb.|烤鸭, 烤面包, 烤鱼
-西红柿|xīhóngshì|n|tomato|妈妈在院子里种了西红柿，又大又红。|Mum has planted tomatoes in the yard, and they're big and red.|两个西红柿, 西红柿鸡蛋面
+西红柿|xīhóngshì|n|tomato|妈妈在院子里种了西红柿，又大又红。|Mom has planted tomatoes in the yard, and they're big and red.|两个西红柿, 西红柿鸡蛋面
 香|xiāng|adj|fragrant; (of food) appetising; (of sleep) sound|谁家在做饭？好香啊！|Who's cooking? It smells so good!|很香, 睡得香, 吃得香
 食物|shíwù|n|food|冰箱里的食物最好三天以内吃完。|Food in the fridge is best eaten within three days.|健康食物, 准备食物, 热的食物
 美食|měishí|n|good food; delicacy|她每到一个城市，先找美食，再看风景。|In every new city she looks for good food first and sights second.|当地美食, 美食节, 中国美食
@@ -38,8 +38,8 @@ The factory has met its first deadline. 周经理 takes the team out to a restau
 只好|zhǐhǎo|adv|to have no choice but to|没有公交车了，我们只好走回去。|There were no more buses, so we had to walk back.|只好放弃, 只好等, 只好同意
 座|zuò|n|seat; (mw) for buildings, hills, bridges|老人上车了，他马上站起来让座。|An old man got on, and he stood up at once to give him his seat.|让座, 请上座, 一座山
 倒|dào|v|to pour; to tip out|先给客人倒茶，再给自己倒。|Pour tea for your guests first, then for yourself.|倒水, 倒酒, 倒垃圾
-满|mǎn|adj|full|周末的电影院坐满了人。|The cinema is packed at weekends.|倒满, 坐满, 放满书
-随便|suíbiàn|adj|casual; as one pleases|今天随便吃点儿吧，我懒得做饭。|Let's just have something simple today. I can't be bothered to cook.|随便看看, 随便坐, 说话随便
+满|mǎn|adj|full|周末的电影院坐满了人。|The movie theater is packed on weekends.|倒满, 坐满, 放满书
+随便|suíbiàn|adj|casual; as one pleases|今天随便吃点儿吧，我懒得做饭。|Let's just have something simple today. I don't feel like cooking.|随便看看, 随便坐, 说话随便
 祝|zhù|v|to wish (someone well)|祝你一路顺风，到了给我发微信。|Have a good trip, and message me when you arrive.|祝你生日快乐, 祝您健康
 开玩笑|kāiwánxiào|v|to joke|我跟你开玩笑呢，别当真。|I'm only joking. Don't take it seriously.|别开玩笑, 爱开玩笑, 跟他开玩笑
 热闹|rènao|adj|lively; bustling|过年的时候，老街特别热闹。|The old street is especially lively at New Year.|很热闹, 喜欢热闹, 看热闹
@@ -50,7 +50,7 @@ The factory has met its first deadline. 周经理 takes the team out to a restau
 闻|wén|v|to smell; to sniff|你闻闻，这花是不是有股茶味儿？|Have a sniff. Doesn't this flower smell a bit like tea?|闻到香味, 闻一闻, 好闻
 光|guāng|adj|used up; with nothing left; (n) light|一盒巧克力，十分钟就让孩子们吃光了。|The children polished off a box of chocolates in ten minutes.|吃光, 卖光, 花光
 ## story
-旁白: 星期五晚上，新月家居的同事们在公司对面的餐厅聚餐。圆桌上坐了十个人，很热闹。|Friday evening. The Xinyue Home team is having dinner at the restaurant opposite the office. Ten people sit round the table, and it's lively.
+旁白: 星期五晚上，新月家居的同事们在公司对面的餐厅聚餐。圆桌上坐了十个人，很热闹。|Friday evening. The Xinyue Home team is having dinner at the restaurant opposite the office. Ten people sit around the table, and it's lively.
 林安: 刘杰，我坐这儿行吗？|Liu Jie, is it all right if I sit here?
 刘杰: 别别别，对着门的那个座是给周经理留的。你坐我旁边。|No, no, no! The seat facing the door is for Manager Zhou. Sit next to me.
 旁白: 菜一道一道地上来了：烤鸭啊、鱼汤啊、西红柿炒鸡蛋啊，闻着就香。|The dishes arrive one after another: roast duck, fish soup, tomatoes with egg. They smell wonderful.
@@ -66,16 +66,16 @@ The factory has met its first deadline. 周经理 takes the team out to a restau
 周经理: 在我这儿，喝不喝酒从来都是自己决定。我自己也不喝，你看，我这杯是茶。|With me, whether you drink has always been up to you. I don't either. Look, mine's tea.
 林安: 真的？您也从来不喝？|Really? You never drink either?
 周经理: 以前偶尔喝。有一次喝多了，把“合同”签在了菜单上，从那以后再也不喝了。|I used to now and then. Once I had too much and signed a contract on a menu. Never again after that.
-刘杰: 林安，这个辣子鸡，辣得很，你行吗？|Alex, this chilli chicken is really hot. Can you handle it?
-林安: 有什么不行的？我现在在张阿姨那儿都吃多辣了。|What's not to handle? I have extra chilli at Auntie Zhang's these days.
-旁白: 五分钟以后，林安喝光了桌上所有的果汁，连刘杰的汽水也喝了。|Five minutes later Alex has drunk all the juice on the table, and Liu Jie's pop as well.
+刘杰: 林安，这个辣子鸡，辣得很，你行吗？|Alex, this chili chicken is really hot. Can you handle it?
+林安: 有什么不行的？我现在在张阿姨那儿都吃多辣了。|What's not to handle? I have extra chili at Auntie Zhang's these days.
+旁白: 五分钟以后，林安喝光了桌上所有的果汁，连刘杰的汽水也喝了。|Five minutes later Alex has drunk all the juice on the table, and Liu Jie's soda as well.
 刘杰: 哎，那是我的！服务员，再来两瓶！|Hey, that was mine! Waiter, two more bottles, please!
 ## check
 ? 林安为什么不能坐第一个座位？|Why can't Alex take the first seat he chose?
 + 那是给周经理留的|It's reserved for Manager Zhou
 - 那个座位离菜太远|It's too far from the food
 - 刘杰想坐那儿|Liu Jie wants it
-= 对着门的那个座是给周经理留的. The seat facing the door is usually the host's or the guest of honour's.
+= 对着门的那个座是给周经理留的. The seat facing the door is usually the host's or the guest of honor's.
 ? 林安不喝白酒的原因是什么？|Why doesn't Alex drink baijiu?
 - 他明天要考试|He has an exam tomorrow
 - 他觉得白酒太贵|He thinks it's too expensive
@@ -87,11 +87,11 @@ The factory has met its first deadline. 周经理 takes the team out to a restau
 - 林安喝醉了|Alex was drunk
 = 祝您的头发越来越多 is said to a man whose head is 有点儿光.
 ? 周经理为什么再也不喝酒了？|Why does Manager Zhou no longer drink?
-+ 有一次喝多了，闹了笑话|He once got drunk and embarrassed himself
-- 医生不让他喝|His doctor told him not to
-- 他从来就不喜欢酒|He never liked alcohol
-= He used to drink 偶尔, until he signed a contract on a menu.
-? 林安吃辣子鸡以后怎么样？|How does Alex get on with the chilli chicken?
++ 有一次喝多了，闹了笑话|She once got drunk and embarrassed herself
+- 医生不让她喝|Her doctor told her not to
+- 她从来就不喜欢酒|She never liked alcohol
+= She used to drink 偶尔, until she signed a contract on a menu.
+? 林安吃辣子鸡以后怎么样？|How does Alex handle the chili chicken?
 - 他觉得一点儿也不辣|He doesn't find it hot at all
 - 他让服务员换了一个菜|He asks for a different dish
 + 他辣得喝了很多饮料|It's so hot that he drinks and drinks
@@ -125,7 +125,7 @@ title: 圆桌上的五个问题|Five questions at the round table|advice article
 二、怎么吃？|2. How do I eat?
 菜放在中间，大家一起吃。先吃离自己近的，别站起来去够对面的鱼。汤要用公勺。如果有你不吃的东西，不用解释很长时间，笑着说一句“这个我吃不了”就行。你说“味道真好”，做东的人会很高兴。|The dishes go in the middle and everyone shares. Start with what's nearest to you; don't stand up and reach for the fish on the far side. Use the serving spoon for soup. If there's something you don't eat, there's no need for a long explanation. Smile and say "I can't eat this one". Say "this is delicious" and your host will be delighted.
 三、不喝酒行不行？|3. Can I refuse alcohol?
-行。我从来不喝白酒，八年了，也没有人因此生我的气。关键是早说，而且别只说“不”。杯子里倒上茶或者汽水，别人干杯的时候，你也站起来说一句祝福的话。大家要的其实不是你喝酒，而是你跟他们在一起。|Yes. I never drink baijiu, and in eight years nobody has been cross with me for it. The key is to say so early, and not to say just "no". Fill your glass with tea or pop, and when others drink a toast, stand up too and say something nice. What people really want isn't for you to drink. It's for you to be there with them.
+行。我从来不喝白酒，八年了，也没有人因此生我的气。关键是早说，而且别只说“不”。杯子里倒上茶或者汽水，别人干杯的时候，你也站起来说一句祝福的话。大家要的其实不是你喝酒，而是你跟他们在一起。|Yes. I never drink baijiu, and in eight years nobody has been mad at me for it. The key is to say so early, and not to say just "no". Fill your glass with tea or soda, and when others drink a toast, stand up too and say something nice. What people really want isn't for you to drink. It's for you to be there with them.
 四、谁结账？|4. Who pays?
 公司聚餐，公司付钱。朋友聚会就不同了：年轻人常常一人一份，年纪大一点儿的人往往要抢着付。如果别人请了你，说声谢谢，然后记住：下次说什么也得你请。|At a company dinner, the company pays. With friends it's different. Young people often split the bill, while older people tend to fight over it. If someone treats you, say thank you, and then remember: next time it's on you, no matter what.
 五、说什么？|5. What do I talk about?

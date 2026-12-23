@@ -1,0 +1,49 @@
+## a
+scene: Sunday, lunchtime. 陈雨欣 saw something last night and wants the whole story.
+陈雨欣: 林安，昨天晚上我看见你了！|Alex, I saw you last night!
+林安: 看见我了？在哪儿？|You saw me? Where?
+陈雨欣: 在电影院外边。你和苏菲坐出租车了。|Outside the movie theater. You and Sophie got into a taxi.
+林安: 对，我们去看电影了。|Yeah, we went to see a movie.
+陈雨欣: 你们怎么没给我打电话？|Why didn't you call me?
+林安: 我给你打了两个电话！|I called you twice!
+陈雨欣: 没有吧？我看一下……哦，对不起，我没看见！|You did? Let me look… Oh, sorry, I missed them!
+林安: 你昨天做什么了？|So what did you do yesterday?
+陈雨欣: 我也去看电影了，一个人。|I went to see a movie too. By myself.
+林安: 我们三个人今天再去看吧！|Then let's all three of us go again today!
+? 陈雨欣在哪儿看见林安了？|Where did Yuxin see Alex?
+- 在她家外边|Outside her home
++ 在电影院外边|Outside the movie theater
+- 在饭店里|In a restaurant
+= She says 在电影院外边. He was getting into a taxi with 苏菲.
+? 林安给陈雨欣打了几个电话？|How many times did Alex call Yuxin?
++ 两个|Twice
+- 三个|Three times
+- 没打电话|He didn't call
+= 我给你打了两个电话！ She just didn't see them.
+? 陈雨欣昨天和谁去看电影了？|Who did Yuxin see a movie with yesterday?
+- 和妈妈|With her mom
+- 和苏菲|With Sophie
++ 她一个人去了|She went by herself
+= She says 我也去看电影了，一个人.
+## c
+scene: 王浩 is showing Alex photos on his phone from his very first trip to Shanghai.
+林安: 王浩，这些人是谁？|Wang Hao, who are these people?
+王浩: 去年我坐火车到上海的时候，认识了他们。|I met them last year, when I took the train to Shanghai.
+林安: 坐火车？坐了几个小时？|The train? How many hours was it?
+王浩: 十二个小时。非常好玩儿！|Twelve. It was so much fun!
+林安: 十二个小时，好玩儿？|Twelve hours was fun?
+王浩: 有的人唱歌，有的人说话，还有的人请我吃东西！|Some people sang, some people chatted, and some people gave me food!
+林安: 你吃了哪些东西？|What did you eat?
+王浩: 包子、鸡蛋、水果……他们的东西，我吃了一半。|Buns, eggs, fruit… I ate half of everything they had.
+林安: 一半？他们高兴吗？|Half? Were they happy about that?
+王浩: 非常高兴！我给他们唱歌了！|Thrilled! I sang for them!
+? 王浩去年怎么到上海的？|How did Wang Hao get to Shanghai last year?
+- 坐飞机|By plane
++ 坐火车|By train
+- 坐出租车|By taxi
+= 去年我坐火车到上海, and it took 十二个小时.
+? 王浩吃了谁的东西？|Whose food did Wang Hao eat?
+- 林安的|Alex's
+- 他妈妈的|His mom's
++ 火车上的人的|The other passengers'
+= 他们的东西，我吃了一半: 他们 are the people he met on the train.

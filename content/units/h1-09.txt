@@ -5,10 +5,10 @@ Make suggestions with 吧 and bounce a question back with 呢
 ## scene
 Saturday, three in the afternoon. Alex has finished his homework and is bored, so he starts working through his contacts.
 ## words
-喂1|wèi|intj|hello (on the phone; often said wéi)|喂，请问李老师在吗？|Hello, is Professor Li there, please?|喂你好
+喂1|wéi|intj|hello (on the phone; some dictionaries give wèi)|喂，请问李老师在吗？|Hello, is Professor Li there, please?|喂你好
 电话|diànhuà|n|phone; phone call; number|这是我的电话，你写一下。|Here's my number, jot it down.|打电话, 我的电话, 一个电话
 打电话|dǎ diànhuà|v|to make a phone call|她正在给家人打电话。|She's on the phone to her family.|给他打电话, 在打电话
-手机|shǒujī|n|mobile phone|对不起，我的手机没电了。|Sorry, my phone's dead.|新手机, 看手机, 买手机
+手机|shǒujī|n|cell phone|对不起，我的手机没电了。|Sorry, my phone's dead.|新手机, 看手机, 买手机
 呢|ne|part|and what about…?; marks an ongoing action|王浩呢？他不来吃饭吗？|What about Wang Hao? Isn't he coming to eat?|你呢, 在做什么呢
 吧|ba|part|let's…; how about…; …, right?|太晚了，我们回学校吧。|It's late. Let's go back to campus.|好吧, 走吧, 吃吧
 正在|zhèngzài|adv|right in the middle of (doing)|李老师正在上课，你下午来吧。|Professor Li is teaching right now. Come this afternoon.|正在吃饭, 正在看书
@@ -21,7 +21,7 @@ Saturday, three in the afternoon. Alex has finished his homework and is bored, s
 听见|tīngjiàn|v|to hear|你听见了吗？有人在唱歌。|Can you hear that? Someone's singing.|听见了, 没听见
 看|kàn|v|to look at; to watch; to read|他在看书，我在看手机。|He's reading and I'm looking at my phone.|看书, 看电视, 看电影
 忙|máng|adj|busy|你这个星期忙不忙？|Are you busy this week?|很忙, 不忙, 太忙了
-上班|shàngbān|v|to go to work; to be at work|我妈妈早上八点上班。|My mum starts work at eight in the morning.|去上班, 在上班
+上班|shàngbān|v|to go to work; to be at work|我妈妈早上八点上班。|My mom starts work at eight in the morning.|去上班, 在上班
 下班|xiàbān|v|to finish work|你爸爸今天几点下班？|What time does your dad finish work today?|下班了, 六点下班
 休息|xiūxi|v|to rest; to have a day off|你太忙了，休息一下吧。|You're overdoing it. Take a break.|休息一下, 在家休息
 玩|wán|v|to play; to have fun|孩子们在外边玩呢。|The children are playing outside.|去玩, 玩手机, 出去玩
@@ -35,7 +35,7 @@ Saturday, three in the afternoon. Alex has finished his homework and is bored, s
 王浩: 三点？太早了，我再睡一个小时。再见！|Three? Too early. I'll sleep another hour. Bye!
 林安: 喂，陈雨欣，你有时间吗？|Hello, Yuxin, do you have time?
 陈雨欣: 没有，我正在写东西，写了三千字了。你呢？|No, I'm in the middle of writing something. Three thousand characters so far. And you?
-林安: 我没事做。你忙吧！|I've got nothing to do. I'll let you get on!
+林安: 我没事做。你忙吧！|I've got nothing to do. I'll let you get back to it!
 林安: 喂，苏菲，你也很忙吗？|Hello, Sophie, are you busy too?
 苏菲: 对！我正在看电视呢，是中国的。你听！|Yes! I'm watching TV, a Chinese show. Listen!
 林安: 他们在说什么？|What are they saying?
@@ -72,21 +72,21 @@ Saturday, three in the afternoon. Alex has finished his homework and is bored, s
 他睡觉在。|他在睡觉。|在 goes before the verb, not after it.
 我打电话他。|我给他打电话。|打电话 already has its object (电话), so the person you call needs 给 before the verb.
 ## translate
-What are you doing?|你在做什么？/ 你在做什么呢？/ 你正在做什么？/ 你做什么呢？/ 你在干什么？
+What are you doing?|你在做什么？/ 你在做什么呢？/ 你正在做什么？/ 你做什么呢？/ 你在干什么？/ 你在干嘛？/ 你在干嘛呢？/ 你在干什么呢？/ 你正在做什么呢？
 He's watching TV.|他在看电视。/ 他正在看电视。/ 他在看电视呢。/ 他正在看电视呢。/ 他看电视呢。
 Let's take a break.|我们休息一下吧。/ 我们休息吧。/ 休息一下吧。
 I'm busy this afternoon. What about tomorrow?|我今天下午很忙，明天呢？/ 今天下午我很忙，明天呢？/ 今天下午我很忙。明天呢？/ 我今天下午很忙。明天呢？
 ## culture
-Phoning and messaging|People answer the phone with 喂, usually with a rising tone: wéi? Among friends, though, an unplanned voice call has become unusual. Most people send a 微信 message first, something like 现在方便打电话吗？ ("Is now a good time to call?"). Voice messages are common with family, less welcome at work, because the listener can't skim them. When a call ends, expect several rounds of closing words such as 好好好, 那就这样, 拜拜, before anyone hangs up.
+Calling and messaging|People answer the phone with 喂, usually with a rising tone: wéi? Among friends, though, an unplanned voice call has become unusual. Most people send a 微信 message first, something like 现在方便打电话吗？ ("Is now a good time to call?"). Voice messages are common with family, less welcome at work, because the listener can't skim them. When a call ends, expect several rounds of closing words such as 好好好, 那就这样, 拜拜, before anyone hangs up.
 ## speak
 Call a friend. Say hello, ask what they're doing, and suggest doing something together.|喂，苏菲，你在做什么呢？你忙吗？今天天气很好，我们去外边玩吧！我三点去找你，好吗？
 ## write
 Send a message to your group chat saying what you're doing right now and asking what everyone else is up to.|我正在房间听歌呢。你们都在做什么？晚上有时间吗？我们去吃面条儿吧！
 ## reading
-title: 晚上吃什么？|What shall we eat tonight?|group chat
+title: 晚上吃什么？|What should we eat tonight?|group chat
 林安：你们在做什么呢？今天晚上我们去饭店吧！|Alex: What are you all doing? Let's go out for dinner tonight!
-苏菲：我正在和妈妈打电话，我们说了一个小时了。|Sophie: I'm on the phone with my mum. We've been talking for an hour.
-陈雨欣：我在书店呢，六点能到。|Yuxin: I'm at the bookshop. I can be there at six.
+苏菲：我正在和妈妈打电话，我们说了一个小时了。|Sophie: I'm on the phone with my mom. We've been talking for an hour.
+陈雨欣：我在书店呢，六点能到。|Yuxin: I'm at the bookstore. I can be there at six.
 林安：好。王浩呢？他还在睡觉吗？|Alex: Good. What about Wang Hao? Is he still asleep?
 王浩：我没睡，我在饭店呢！|Wang Hao: I'm not asleep. I'm at the restaurant!
 林安：现在四点，你在饭店做什么？|Alex: It's four o'clock. What are you doing at the restaurant?
@@ -94,7 +94,7 @@ title: 晚上吃什么？|What shall we eat tonight?|group chat
 ## readcheck
 ? 陈雨欣在哪儿？|Where is Chen Yuxin?
 - 在家|At home
-+ 在书店|At the bookshop
++ 在书店|At the bookstore
 - 在饭店|At the restaurant
 = 我在书店呢，六点能到.
 ? 王浩六点还去吃饭吗？|Will Wang Hao still go to dinner at six?

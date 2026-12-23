@@ -11,7 +11,7 @@ The apostrophe separates syllables|If a syllable beginning with a, o or e follow
 Words, spaces and capitals|Syllables of one word are written together: 学生 xuésheng, not xué sheng. Names take capitals, with the family name separate: 王浩 Wáng Hào, 上海 Shànghǎi. Street signs often leave out the tone marks altogether.
 Type whole words, not characters|Type xuesheng and the keyboard offers 学生 first. Type xue and you'll have to search a long list. Longer chunks are even better: wojiaolinan or just the initials of a common phrase, such as nh for 你好.
 Type v for ü|A phone keyboard has no ü key, so type v: nv for 女, lv for 绿. After j, q, x and y just type u: qu for 去, yu for 雨. On Chinese passports the same letter is often written YU, as in LYU for the surname 吕.
-Typing hides your tones|Keyboards don't ask for tones, so shuijiao could be 睡觉 (to sleep) or 水饺 (boiled dumplings). Always look at the characters before you send. It's also a reason to practise saying new words aloud: typing alone will never teach you their tones.
+Typing hides your tones|Keyboards don't ask for tones, so shuijiao could be 睡觉 (to sleep) or 水饺 (boiled dumplings). Always look at the characters before you send. It's also a reason to practice saying new words aloud: typing alone will never teach you their tones.
 ## drills
 Same letters, different tones|睡觉|shuìjiào|to sleep
 Same letters, different tones|水饺|shuǐjiǎo|boiled dumplings
@@ -53,12 +53,12 @@ Names|南京|Nánjīng|Nanjing
 Names|上海|Shànghǎi|Shanghai
 ## story
 林安: 王浩，你好！我是林安。我到上海了！|Hi Wang Hao! It's Alex. I'm in Shanghai!
-王浩: 你好！我在外边，我有你的名字。你忙吗？|Hi! I'm outside, holding a sign with your name. Are you busy?
-林安: 不忙。我想水饺。|No. I want dumplings.
+王浩: 你好！我在外边等你呢。你累吗？|Hi! I'm outside waiting for you. Are you tired?
+林安: 有点儿累。我想水饺。|A little. I want dumplings.
 王浩: 水饺？太好了！我也想吃水饺！|Dumplings? Great! I want dumplings too!
 林安: 对不起！是“睡觉”，不是“水饺”！|Sorry! I meant "sleep", not "dumplings"!
 王浩: 没关系！我们去吃水饺，你再睡觉！|No problem! We'll eat dumplings, and then you can sleep!
-林安: 好！我也有点儿饿了。|OK! I'm a bit hungry as well.
+林安: 好吧！先吃水饺，再睡觉！|All right! Dumplings first, then sleep!
 ## check
 ? 林安想写什么？|What did Alex mean to write?
 - 我想吃水饺|I want to eat dumplings

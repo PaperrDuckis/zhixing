@@ -5,7 +5,7 @@ Keep apart looking and seeing, listening and hearing (看 / 看见, 听 / 听见
 ## scene
 A long weekend in August. Alex and Sophie fly to Beijing with one small rucksack and one black suitcase. At the hotel, the suitcase turns out to contain fourteen bottles of vinegar.
 ## words
-只有|zhǐyǒu|conj|only (if); there is only|只有多说，才能说得好。|You can only speak well by speaking a lot.|只有…才…, 只有一个
+只有|zhǐyǒu|conj|only (if); there is only|只有每天多说，汉语才能说得好。|You can only speak Chinese well if you speak it a lot every day.|只有…才…, 只有一个
 宾馆|bīnguǎn|n|hotel|宾馆就在火车站旁边，走路两分钟。|The hotel's right by the station, two minutes on foot.|住宾馆, 一家宾馆
 行李|xíngli|n|luggage|下车的时候，别把行李忘在车上。|Don't leave your luggage behind when you get off.|拿行李, 一件行李, 行李箱
 地图|dìtú|n|map|手机地图让我往左走，可是左边是一条河！|The map on my phone says to go left, but on the left there's a river!|看地图, 一张地图, 上海地图
@@ -14,20 +14,20 @@ A long weekend in August. Alex and Sophie fly to Beijing with one small rucksack
 北|běi|n|north|出了地铁站往北走，过一条马路就是。|Come out of the metro and go north. It's just across one road.|往北走, 北边, 北门
 东|dōng|n|east|往东走是河，往西走是学校。|East takes you to the river, west to the university.|东边, 往东, 东门
 西|xī|n|west|太阳快下山了，西边的天都红了。|The sun's going down, and the western sky's all red.|西边, 往西, 西门
-山|shān|n|mountain, hill|山上比山下凉快多了。|It's much cooler up the mountain than down below.|爬山, 一座山, 山路
+山|shān|n|mountain, hill|夏天的时候，山上比山下凉快多了。|In summer it's much cooler up the mountain than down below.|爬山, 一座山, 山路
 爬|pá|v|to climb|爬到最高的地方，就能看见大海。|When you've climbed to the highest point you can see the sea.|爬山, 爬楼梯, 爬上去
 地方|dìfang|n|place|放暑假的时候，你最想去什么地方？|Where do you most want to go in the summer holidays?|好地方, 别的地方, 有些地方
 放假|fàngjià|v|to have a holiday, to be off|我们学校七月五号开始放假。|Our university breaks up on 5 July.|放三天假, 什么时候放假
 假期|jiàqī|n|holiday, vacation|这个假期我哪儿也不去，就在家休息。|I'm not going anywhere this holiday. I'm resting at home.|假期快乐, 一个长假期
 过节|guòjié|v|to celebrate a festival|一到过节，火车票就特别难买。|Whenever there's a festival, train tickets are really hard to get.|回家过节, 过节的时候
-啤酒|píjiǔ|n|beer|他一喝啤酒脸就红。|His face goes red as soon as he drinks beer.|冰啤酒, 一瓶啤酒, 喝啤酒
+啤酒|píjiǔ|n|beer|他一喝啤酒脸就红，所以常喝茶。|His face goes red as soon as he drinks beer, so he usually has tea.|冰啤酒, 一瓶啤酒, 喝啤酒
 矿泉水|kuàngquánshuǐ|n|mineral water|爬山以前，先买两瓶矿泉水吧。|Let's buy two bottles of water before we go up the hill.|一瓶矿泉水
 东南|dōngnán|n|southeast|学校东南边有一个小公园。|There's a little park to the southeast of the university.|东南风, 往东南走
 西北|xīběi|n|northwest|西北风刮了三天，外面冷极了。|There's been a northwest wind for three days, and it's freezing out.|西北风, 去西北旅游
 西南|xīnán|n|southwest|成都在中国的西南，菜特别有味道。|Chengdu is in the southwest of China, and its food is full of flavour.|西南边, 西南地方
 海|hǎi|n|sea|我从小住在海边，听见海的声音才睡得着。|I grew up by the sea. I can only get to sleep if I can hear it.|大海, 海边, 看海
 以外|yǐwài|n|outside, beyond; apart from|除了王浩以外，我们都没去过东北。|Apart from Wang Hao, none of us has been to the northeast.|除了…以外, 八小时以外
-请客|qǐngkè|v|to treat (someone to a meal)|今天是我生日，我请客！|It's my birthday. It's on me!|谁请客, 我来请客
+请客|qǐngkè|v|to treat (someone to a meal)|今天是我生日，谁都别说了，我请客！|It's my birthday. No arguments, it's on me!|谁请客, 我来请客
 回|huí|mw|time (occasion)|故宫我去过两回，还想再去一回。|I've been to the Forbidden City twice, and I'd like to go again.|去过一回, 第一回, 怎么回事
 有名|yǒumíng|adj|famous|这家店的包子特别有名，每天都得等很久。|This shop's buns are famous. Every day there's a long wait.|很有名, 有名的地方, 有名的画家
 ## story

@@ -1,0 +1,58 @@
+## a
+scene: In the office kitchen, a few days before the ad meeting, Liu Jie tries to wash his cup and gets into trouble.
+刘杰: 林安，快来帮帮我！不许笑！|Alex, come help me, quick! And no laughing!
+林安: 你的手怎么在杯子里？|Why is your hand in a cup?
+刘杰: 我想洗杯子，手进去了，出不来了。|I was trying to wash it. My hand went in and it won't come out.
+林安: 放点儿水试试？|Try running some water in?
+刘杰: 试过了，没效果。别光看着，你给我出个主意啊！|Tried it. No effect. Don't just stand there, think of something!
+林安: 等一下，你别动，我先拍一张图片。|Wait, don't move. Let me take a picture first.
+刘杰: 我都这样了，你还拍？|Look at the state I'm in, and you're taking pictures?
+林安: 这就是我们的广告！不仅幽默，而且特别吸引人。市场部想请演员，我们不用，你就是演员！|This is our ad! It's not only funny, it really grabs you. Marketing wants to hire an actor. We don't need one. You're the actor!
+刘杰: 这不是演员的手，而是我吃饭的手！|This isn't an actor's hand, it's the hand I eat with!
+林安: 你想，大家看了不光会笑，还会想起自己家那个洗不干净的杯子。印象多深啊！|Think about it. People won't just laugh, they'll think of that cup at home they can never get clean. What an impression!
+刘杰: 主意是很棒。可是，你能不能先把我的手拿出来？|It's a great idea. But could you get my hand out first?
+林安: 好好好。……你说，广告上写哪几个字好呢？|OK, OK. … So what do you think the words on the ad should be?
+? 刘杰的手怎么了？|What happened to Liu Jie's hand?
+- 被热水烫了|It got burned by hot water
++ 在杯子里出不来了|It's stuck in a cup
+- 被破杯子弄伤了|He cut it on a broken cup
+= 我想洗杯子，手进去了，出不来了.
+? 林安为什么先拍图片？|Why does Alex take a picture first?
+- 他想发给朋友看|He wants to send it to friends
+- 他想给工厂看问题|He wants to show the factory the problem
++ 他觉得这可以做广告|He thinks it would make a good ad
+= 这就是我们的广告！不仅幽默，而且特别吸引人.
+? 刘杰现在最关心什么？|What does Liu Jie care about most right now?
++ 把手拿出来|Getting his hand out
+- 广告上写什么字|What the ad should say
+- 当不当演员|Whether to be an actor
+= 你能不能先把我的手拿出来？ Alex is already on to the slogan.
+## c
+scene: The day the ad comes out, Alex drags Chen Yuxin to a metro station to look at it.
+林安: 到了到了，就在那儿！今天早上刚推出的！|Here we are, right there! It just came out this morning!
+陈雨欣: 这就是刘杰的手啊？样子是挺好笑的。|So that's Liu Jie's hand? It does look pretty funny.
+林安: 你别光看手。牌子看清楚了没有？文字够不够大？|Don't just look at the hand. Can you read the brand? Are the words big enough?
+陈雨欣: 看清楚了，“新月”。优点是有趣，我一出地铁就看见了。|I can read it: "Xinyue." Its strong point is that it's fun. I saw it the second I got off the train.
+林安: 那缺点呢？你是学新闻的，眼睛比我强。|And the weak point? You study journalism. You've got a better eye than I do.
+陈雨欣: 缺点是前面老站着一个人，别人都看不见。|The weak point is that there's always some guy standing in front of it, so nobody else can see.
+林安: 谁啊？……哦，我啊。对不起！|Who? … Oh, me. Sorry!
+陈雨欣: 你看，那个阿姨停下来了，还拿出手机了！|Look, that lady stopped. She's even getting her phone out!
+林安: 真的？她在拍我们的广告？|Really? Is she taking a picture of our ad?
+陈雨欣: 不是，她拍的不是广告，而是旁边的地铁图。|No. It's not the ad she's photographing, it's the metro map next to it.
+林安: 没关系，广告有效没效，要看两个星期。……哎，那个小朋友怎么把手放进水杯里了？|That's OK. It takes two weeks to tell if an ad works. … Hey, why is that kid sticking his hand in his cup?
+陈雨欣: 恭喜你，他肯定记住了，尤其是他妈妈。|Congratulations. He'll definitely remember it. Especially his mom.
+? 陈雨欣说的“缺点”是什么？|What "weak point" does Chen Yuxin mention?
+- 文字太小了|The words are too small
++ 林安站在广告前面|Alex is standing in front of the ad
+- 图片一点儿也不好笑|The picture isn't funny at all
+= 前面老站着一个人，别人都看不见: she means him.
+? 那位阿姨在拍什么？|What is the lady taking a picture of?
++ 地铁图|The metro map
+- 新月的广告|The Xinyue ad
+- 她的孩子|Her child
+= 她拍的不是广告，而是旁边的地铁图.
+? 那个小朋友看了广告以后做了什么？|What did the little boy do after seeing the ad?
+- 请妈妈买一个杯子|Asked his mom to buy a cup
+- 给广告拍了照|Took a picture of the ad
++ 把手放进了杯子里|Stuck his hand in a cup
+= The ad is memorable, just not in the way his mother would like.

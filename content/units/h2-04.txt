@@ -5,15 +5,15 @@ Describe a person or place through one of its parts (这家饭馆菜很好)
 ## scene
 Four friends, one new restaurant. Ordering is easy. The hard part comes at the end, when everybody wants to pay.
 ## words
-饭馆|fànguǎn|n|restaurant (usually small, informal)|我家楼下新开了一家饭馆。|A new restaurant has opened downstairs from my flat.|小饭馆, 去饭馆吃饭
-不错|bùcuò|adj|not bad; pretty good|这个电影不错，你可以看看。|This film is pretty good. You should see it.|很不错, 唱得不错
+饭馆|fànguǎn|n|restaurant (usually small, informal)|我家楼下新开了一家饭馆。|A new restaurant has opened downstairs from my apartment.|小饭馆, 去饭馆吃饭
+不错|bùcuò|adj|not bad; pretty good|这个电影不错，你可以看看。|This movie is pretty good. You should see it.|很不错, 唱得不错
 肉|ròu|n|meat|我妹妹不吃肉，也不吃鱼。|My younger sister doesn't eat meat or fish.|牛肉, 吃肉
-鱼|yú|n|fish|这条鱼是妈妈昨天在超市买的。|Mum bought this fish at the supermarket yesterday.|一条鱼, 做鱼
+鱼|yú|n|fish|这条鱼是妈妈昨天在超市买的。|Mom bought this fish at the supermarket yesterday.|一条鱼, 做鱼
 红茶|hóngchá|n|black tea|天冷的时候我爱喝热红茶。|When it's cold I love a hot black tea.|一杯红茶, 喝红茶
 绿茶|lǜchá|n|green tea|晚上别喝绿茶，喝了睡不好觉。|Don't drink green tea at night or you won't sleep well.|杭州的绿茶, 喝绿茶
 得|de|part|(links a verb to how it is done)|你汉字写得真漂亮！|Your handwriting is really beautiful!|说得很好, 跑得快, 起得早
 位|wèi|mw|(polite measure word for people)|请问，这位老师姓什么？|Excuse me, what is this teacher's surname?|一位老师, 几位, 两位医生
-面1|miàn|n|noodles; wheat flour; (in 前面, 外面) side|他每天中午都去吃一碗面。|He goes for a bowl of noodles every lunchtime.|牛肉面, 一碗面, 做面
+面1|miàn|n|noodles; wheat flour; (in 前面, 外面) side|他每天中午都去吃一碗面。|He goes for a bowl of noodles every day at noon.|牛肉面, 一碗面, 做面
 慢|màn|adj|slow|请您说慢一点儿，好吗？|Could you speak a little more slowly, please?|很慢, 慢慢吃, 走得慢
 完|wán|v|to finish; to be used up|书我看完了，明天还给你。|I've finished the book. I'll give it back to you tomorrow.|吃完, 看完, 写完
 跟|gēn|prep|with|昨天晚上我跟家人吃饭了。|I had dinner with my family last night.|跟朋友去, 跟他说
@@ -30,12 +30,12 @@ Four friends, one new restaurant. Ordering is easy. The hard part comes at the e
 陈雨欣: 绿茶吧，谢谢。|Green tea, please.
 旁白: 二十分钟以后，菜都吃完了。|Twenty minutes later all the food is gone.
 林安: 王浩，你吃得太快了！我还没吃鱼呢！|Wang Hao, you eat too fast! I haven't had any fish yet!
-王浩: 是你们说得太多，吃得太慢。|It's you lot. You talk too much and eat too slowly.
-陈雨欣: 好了好了。服务员，买单！今天我请客。|All right, all right. The bill, please! It's on me today.
+王浩: 是你们说得太多，吃得太慢。|It's you guys. You talk too much and eat too slowly.
+陈雨欣: 好了好了。服务员，买单！今天我请客。|All right, all right. The check, please! It's on me today.
 林安: 不不不，上次是你请的，这次我来！|No, no, no, you paid last time. My turn!
 王浩: 都别说了，我来！……我的手机呢？|Stop it, both of you, I'll get it! … Where's my phone?
 服务员: 不好意思，那位女士已经买单了。|Excuse me, that lady has already paid.
-苏菲: 你们说得真快，我就听懂了一半！下次你们请我，走吧！|You talk so fast, I only caught half of it! You can all treat me next time. Shall we go?
+苏菲: 你们说得真快，我就听懂了一半！下次你们请我，走吧！|You talk so fast, I only caught half of it! You can all treat me next time. Let's go!
 ## check
 ? 陈雨欣觉得这家饭馆怎么样？|What does Chen Yuxin think of the restaurant?
 - 菜好，但是很贵|Good food, but expensive
@@ -69,10 +69,10 @@ Four friends, one new restaurant. Ordering is easy. The hard part comes at the e
 You speak Chinese very well.|你汉语说得很好。/ 你说汉语说得很好。/ 你的汉语说得很好。/ 你中文说得很好。/ 你的中文说得很好。
 He eats too fast.|他吃得太快了。/ 他吃饭吃得太快了。/ 他吃得太快。
 This restaurant's fish is good. (Start with 这家饭馆)|这家饭馆鱼很好吃。/ 这家饭馆的鱼很好吃。/ 这家饭馆的鱼不错。/ 这家饭馆鱼做得很好。/ 这家饭馆的鱼做得很好。
-Last time you paid. This time it's on me.|上次你请的，这次我请。/ 上次是你请的，这次我请。/ 上次你请，这次我请。/ 上次是你请的，这次我来。
+Last time you paid. This time it's on me.|上次你请的，这次我请。/ 上次是你请的，这次我请。/ 上次你请，这次我请。/ 上次是你请的，这次我来。/ 上次是你请，这次我请。
 Did you sleep well last night?|你昨天晚上睡得好吗？/ 昨天晚上你睡得好吗？/ 昨晚你睡得好吗？/ 昨天晚上睡得好不好？/ 昨晚睡得好吗？
 ## culture
-Fighting over the bill|Among older family friends and business contacts, one person usually pays, and a short, loud argument over who gets the honour is part of the evening. The unspoken deal is that turns even out over time. Among students and young colleagues it's very common to split instead: people say AA, and one person pays and collects the rest by phone. Neither is rude. If someone says 我请客, thank them, offer once or twice, then let them pay and remember that next time is yours.
+Fighting over the check|Among older family friends and business contacts, one person usually pays, and a short, loud argument over who gets the honour is part of the evening. The unspoken deal is that turns even out over time. Among students and young colleagues it's very common to split instead: people say AA, and one person pays and collects the rest by phone. Neither is rude. If someone says 我请客, thank them, offer once or twice, then let them pay and remember that next time is yours.
 ## speak
 Recommend a restaurant you like: what it's called, what they cook well, whether it's expensive, and whether the food comes quickly.|我喜欢学校门口的老张面馆。那儿牛肉面做得很好，也不贵，一碗十八块。张阿姨做得很快，人也非常好。我们下次一起去吧！
 ## write
@@ -80,7 +80,7 @@ Write a short review of a meal: who you went with, what you ate, and what was go
 ## reading
 title: 我去过的饭馆：大鱼饭馆|Places I've eaten at: Big Fish|restaurant review
 昨天是星期五，我跟三个朋友去了大鱼饭馆。|Yesterday was Friday, and I went to Big Fish with three friends.
-饭馆在一个小商场的二楼，不大，但是坐着很舒服。|It's on the second floor of a small shopping centre. It isn't big, but it's comfortable.
+饭馆在一个小商场的二楼，不大，但是坐着很舒服。|It's on the second floor of a small mall. It isn't big, but it's comfortable.
 我们六点到的时候，门口有很多人在等，我们等了二十分钟。|When we got there at six a lot of people were waiting at the door. We waited twenty minutes.
 这家饭馆鱼最有名。鱼做得真不错，肉很多，也不太辣。|The place is best known for its fish, and it really is good: plenty of meat on it and not too spicy.
 牛肉一般，有点儿老。|The beef was so-so, a bit tough.
@@ -88,7 +88,7 @@ title: 我去过的饭馆：大鱼饭馆|Places I've eaten at: Big Fish|restaura
 茶不要钱，有红茶，也有绿茶。|Tea is free, black or green.
 服务员说话很客气，但是人太少，上菜上得有点儿慢。|The staff are polite, but there aren't enough of them, so the food is slow to arrive.
 我们四个人花了两百六十块，我觉得不贵。|The four of us spent 260 yuan, which I don't think is expensive.
-周末去的人，早点儿去，六点以后人很多！|If you go at the weekend, go early. It gets busy after six!
+周末去的人，早点儿去，六点以后人很多！|If you go on the weekend, go early. It gets busy after six!
 ## readcheck
 ? 写的人觉得什么菜一般？|Which dish does the writer find only so-so?
 - 鱼|The fish

@@ -23,7 +23,7 @@ title: 请客户喝西北风|Inviting the Client to Drink the Wind|story
 会议室里没开空调，因为高总说要节约。许真昨天晚上只睡了四个小时，手里的咖啡早就凉了。|The heating wasn't on in the meeting room, because Mr Gao said they had to economise. Xu Zhen had slept four hours the night before, and the coffee in her hand had long gone cold.
 突然，高总把笔往桌子上一扔，大声说：“九块二？九块二的话，我们全厂都要喝西北风了！”|Suddenly Mr Gao threw his pen on the table and said loudly, "Nine point two? At nine point two the whole factory will be drinking the north-west wind!"
 每个中国人都知道，“喝西北风”就是没有饭吃的意思。|Every Chinese person knows that "to drink the north-west wind" means to have nothing to eat.
-许真当然也知道。可是她太累了。她听见自己用英语说：“如果是九块二，高总和全厂的人就一起喝西北风。”|Xu Zhen knew it too, of course. But she was exhausted. She heard herself say in English, "If it's nine point two, Mr Gao and the whole factory will drink the north-west wind together."
+许真当然也知道。可是她太累了。她听见自己用英语说：“如果是九块二，高总跟全厂的人就一起喝西北风。”|Xu Zhen knew it too, of course. But she was exhausted. She heard herself say in English, "If it's nine point two, Mr Gao and the whole factory will drink the north-west wind together."
 说完她就后悔了。她正要改，马可的脸突然亮了。|She regretted it as soon as it was out. She was about to correct herself when Marco's face suddenly lit up.
 “喝西北风？”他问，“这是你们这儿的习惯吗？是一种酒？”|"Drink the north-west wind?" he asked. "Is that a custom here? Is it some kind of liquor?"
 高总问许真：“他说什么？”|"What's he saying?" Mr Gao asked Xu Zhen.
@@ -78,7 +78,7 @@ title: 请客户喝西北风|Inviting the Client to Drink the Wind|story
 - 他想让马可看看新机器|He wants to show Marco the new machines
 - 他想让马可生病|He wants Marco to fall ill
 = 不管是哪一种，都比说“九块二”强.
-? 在屋顶上，高总和马可主要说了什么？|What do the two men mainly talk about on the roof?
+? 在屋顶上，高总跟马可主要说了什么？|What do the two men mainly talk about on the roof?
 - 灯的质量和颜色|The quality and colour of the lamps
 - 中国和意大利的天气|The weather in China and Italy
 + 自己的工人和家里的工厂|His workers, and a family factory

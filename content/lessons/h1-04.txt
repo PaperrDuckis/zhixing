@@ -1,0 +1,44 @@
+## a
+scene: Tuesday, seven thirty in the morning. Alex stops by 老张面馆 for breakfast before his very first class.
+张阿姨: 林安，你好！吃什么？|Hi, Lin An! What'll you have?
+林安: 张阿姨好！我要包子，要鸡蛋。|Hi, Auntie Zhang! I'll have steamed buns and an egg.
+张阿姨: 好。你喝茶吗？|OK. Do you want tea?
+林安: 不喝茶，我喝牛奶。|No tea. I'll have milk.
+张阿姨: 包子好吃吗？|Are the buns good?
+林安: 很好吃！阿姨，那是什么？饺子吗？|Delicious! Auntie, what's that over there? Dumplings?
+张阿姨: 对，饺子。你要吗？|That's right, dumplings. Want some?
+林安: 要！|Yes!
+张阿姨: 现在七点五十。你几点上课？|It's seven fifty. What time's your class?
+林安: 七点五十？李老师说，七点五十到！|Seven fifty? Professor Li said to BE there at seven fifty!
+? 林安喝什么？|What does Alex drink?
+- 茶|Tea
++ 牛奶|Milk
+- 水|Water
+= He says 不喝茶，我喝牛奶.
+? 李老师说，林安几点到？|What time did Professor Li tell Alex to be there?
++ 七点五十|Seven fifty
+- 七点半|Seven thirty
+- 八点|Eight
+= Alex remembers too late: 李老师说，七点五十到！
+## c
+scene: Out for a walk near campus, 苏菲 is hoping for something that smells like home.
+苏菲: 王浩，那是面包店吗？|Wang Hao, is that a bakery?
+王浩: 不是，那是饭店。你想吃什么？|No, it's a restaurant. What do you feel like eating?
+苏菲: 面包！我早上想吃，晚上想吃！|Bread! I want it in the morning, and I want it at night!
+王浩: 早饭、午饭、晚饭，你吃面包？|You eat bread for breakfast, lunch, and dinner?
+苏菲: 对，我是法国人！你中午想吃什么？|Yes, I'm French! What do you want for lunch?
+王浩: 包子。包子是中国的面包！|Steamed buns. They're Chinese bread!
+苏菲: 包子不是面包！你做饭吗？|Steamed buns are not bread! Do you cook?
+王浩: 我不做饭，我吃饭。|I don't cook. I eat.
+苏菲: 好，我做面包，你吃。|OK then, I'll bake the bread and you eat it.
+王浩: 好！我要很多很多！|Deal! I want lots and lots!
+? 那是什么店？|What is the place they pass?
+- 面包店|A bakery
+- 茶店|A tea shop
++ 饭店|A restaurant
+= 苏菲 hopes it's a 面包店, but 王浩 says 那是饭店.
+? 谁做面包？|Who is going to make bread?
++ 苏菲|Sophie
+- 王浩|Wang Hao
+- 张阿姨|Auntie Zhang
+= She offers: 我做面包，你吃. 王浩 only does the eating.

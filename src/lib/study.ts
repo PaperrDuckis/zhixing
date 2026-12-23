@@ -57,7 +57,7 @@ export async function reviewQueue(limit: number, filter?: (c: CardRow) => boolea
 }
 export const stepDrill = (u: Unit, step: string, r = Math.random): Ex[] => {
   const ws = stepWords(C.byUnit.get(u.id) ?? [], step), gs = u.grammar.map(g => C.gById.get(g)).filter(Boolean) as any[]
-  if (step === 'a' || step === 'c') { const g = gs[step === 'a' ? 0 : 1 % Math.max(1, gs.length)]; return [...wordDrill(ws, r), ...(g ? sample(grammarEx(g, r), 6, r) : []), ...(step === 'c' ? [...fixEx(u), ...transEx(u)] : [])] }
+  if (step === 'a' || step === 'c') { const g = gs[step === 'a' ? 0 : 1 % Math.max(1, gs.length)]; return [...(u.mini?.[step]?.check ?? []).map((q, i) => quizEx(q, `${u.id}/${step}${i}`, r, { say: undefined })), ...wordDrill(ws, r), ...(g ? sample(grammarEx(g, r), 6, r) : []), ...(step === 'c' ? [...fixEx(u), ...transEx(u)] : [])] }
   if (step === 'b') return [...u.check.map((q, i) => quizEx(q, `${u.id}/q${i}`, r, { say: undefined })), ...storyEx(u, r)]
   return assessment(u, r)
 }

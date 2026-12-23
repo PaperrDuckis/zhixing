@@ -10,28 +10,28 @@ Exams are over. 苏菲 is flying home to Paris for three weeks, and Alex has gon
 飞|fēi|v|to fly|从上海飞到巴黎要十二个多小时。|It takes over twelve hours to fly from Shanghai to Paris.|飞往北京, 飞得很高
 出国|chūguó|v|to go abroad|这是我第一次出国，有点儿紧张。|It's my first time abroad, so I'm a bit nervous.|出国旅游, 出国学习
 出门|chūmén|v|to leave the house, to go out|外面在下雨，出门别忘了拿雨伞。|It's raining. Don't forget your umbrella when you go out.|早点儿出门, 刚出门
-出|chū|v|to go out; to come out|他刚出电影院，手机就响了。|He'd just come out of the cinema when his phone rang.|出学校, 走出教室, 出太阳
+出|chū|v|to go out; to come out|他刚出电影院，手机就响了。|He had just come out of the movie theater when his phone rang.|出学校, 走出教室, 出太阳
 回去|huíqù|v|to go back|太晚了，我们快回去吧。|It's very late. Let's hurry back.|走回去, 回上海去
 进去|jìnqù|v|to go in|门开着，但是没有人敢进去。|The door's open, but no one dares to go in.|走进去, 进教室去
 手表|shǒubiǎo|n|(wrist)watch|我的手表慢了十分钟。|My watch is ten minutes slow.|看手表, 一块手表
 阴|yīn|adj|overcast, cloudy|天阴了，快要下雨了。|It's clouded over. It's about to rain.|阴天, 天阴了
 晴|qíng|adj|clear, sunny|明天晴，我们去外面走走吧。|It'll be sunny tomorrow. Let's go out for a walk.|晴天, 天晴了
 ## story
-旁白: 星期天上午，天阴着。林安送苏菲去浦东机场。|Sunday morning, under a grey sky. Alex is seeing Sophie off at Pudong Airport.
+旁白: 星期天上午，天阴着。林安送苏菲去浦东机场。|Sunday morning, under a gray sky. Alex is seeing Sophie off at Pudong Airport.
 林安: 苏菲，飞机快要起飞了吧？我们快进去！|Sophie, isn't your plane about to leave? Let's get inside!
 苏菲: 别急，我看看手表……十点。飞机十二点飞，还有两个小时呢！|Relax, let me look at my watch… Ten. The plane's at twelve. There are two hours left!
 林安: 那好。你回去以后想做什么？|All right, then. What do you want to do when you're back?
-苏菲: 睡觉！吃面包！跟我妈妈说一天的话！|Sleep! Eat bread! Talk to my mum all day!
+苏菲: 睡觉！吃面包！跟我妈妈说一天的话！|Sleep! Eat bread! Talk to my mom all day!
 林安: 你给家人买东西了吗？|Did you get something for your family?
-苏菲: 买了。给妈妈买了绿茶，给爸爸买了一块手表，跟我这块一样的。|Yes. Green tea for my mum, and a watch for my dad, the same as mine.
+苏菲: 买了。给妈妈买了绿茶，给爸爸买了一块手表，跟我这块一样的。|Yes. Green tea for my mom, and a watch for my dad, the same as mine.
 林安: 你这块手表……苏菲，我的手机上是十一点！|This watch of yours… Sophie, my phone says it's eleven!
 苏菲: 什么？不可能！|What? That's not possible!
-广播: 从上海飞往巴黎的飞机快要起飞了，请还没上飞机的人快一点儿。|The flight from Shanghai to Paris is about to depart. Would any remaining passengers please hurry.
+广播: 从上海飞往巴黎的飞机快要起飞了，请还没上飞机的旅客快一点儿。|The flight from Shanghai to Paris is about to depart. Would any remaining passengers please hurry.
 苏菲: 糟了！我的手表慢了一个小时！|Oh no! My watch is an hour slow!
 林安: 快跑！往左，往左！到了给我发微信！|Run! Left, go left! Text me when you land!
 苏菲: 再见，林安！别太想我！二月我就回来了！|Bye, Alex! Don't miss me too much! I'll be back in February!
 旁白: 苏菲跑进去了。林安看了一下自己的手……苏菲的包还在他手里！|Sophie runs in. Alex looks down at his own hands… He's still holding her bag!
-林安: 苏菲！等等！你的包！机票在包里！|Sophie! Wait! Your bag! Your ticket's in the bag!
+林安: 苏菲！等等！你的包！护照和机票都在包里！|Sophie! Wait! Your bag! Your passport and ticket are in it!
 旁白: 下午天晴了。林安的手机上有一条微信：“上飞机了。谢谢你！还有，别告诉陈雨欣。”|In the afternoon the sky clears. There's a message on Alex's phone: "On the plane. Thank you! And don't tell Yuxin."
 ## check
 ? 苏菲为什么觉得还有很多时间？|Why does Sophie think there's plenty of time?
@@ -64,12 +64,12 @@ Exams are over. 苏菲 is flying home to Paris for three weeks, and Alex has gon
 我打电话给到我妈妈了。|我给我妈妈打电话了。/ 我给妈妈打电话了。|给 + person goes before 打电话.
 ## translate
 The plane is about to take off.|飞机快要起飞了。/ 飞机要起飞了。/ 飞机快起飞了。/ 飞机就要起飞了。/ 飞机快要飞了。
-Call me when you arrive.|到了给我打电话。/ 你到了给我打电话。/ 到了就给我打电话。/ 你到了就给我打电话。
+Call me when you arrive.|到了给我打电话。/ 你到了给我打电话。/ 到了就给我打电话。/ 你到了就给我打电话。/ 到了给我打个电话。/ 你到了给我打个电话。
 I flew to Shanghai from Chicago.|我从芝加哥飞到上海。/ 我是从芝加哥飞到上海的。/ 我从芝加哥坐飞机来上海。/ 我从芝加哥飞到了上海。/ 我是从芝加哥坐飞机来上海的。
 I want to go to the airport with you.|我想跟你一起去机场。/ 我想跟你去机场。/ 我要跟你一起去机场。/ 我要跟你去机场。/ 我想和你一起去机场。
 My watch is five minutes slow.|我的手表慢了五分钟。/ 我手表慢了五分钟。/ 我的手表慢五分钟。
 ## culture
-Seeing people off|Taking someone to the station or the airport, 送人, is a real sign of affection in China, and so is meeting them on arrival. Friends may insist on coming all the way even when you say there's no need: 不用送了！ is what the traveller says, and it's often ignored. The last words tend to be practical: 路上小心, 到了说一声, have you got your passport? Older relatives may pack food for the journey in quantities no one could eat. Among students a hug has become quite normal. With older people, a wave and a smile are safer.
+Seeing people off|Taking someone to the station or the airport, 送人, is a real sign of affection in China, and so is meeting them on arrival. Friends may insist on coming all the way even when you say there's no need: 不用送了！ is what the traveler says, and it's often ignored. The last words tend to be practical: 路上小心, 到了说一声, do you have your passport? Older relatives may pack food for the journey in quantities no one could eat. Among students a hug has become quite normal. With older people, a wave and a smile are safer.
 ## speak
 You're at the airport saying goodbye to a friend who's going abroad. Ask what time the plane leaves, remind them of two things, and say goodbye.|你的飞机几点飞？快要上飞机了吧？机票拿好，别忘了你的包。到了给我打电话，也给你妈妈打一个。路上小心，三月见！
 ## write
@@ -89,7 +89,7 @@ title: 巴黎来的邮件|An email from Paris|email
 苏菲|Sophie
 ## readcheck
 ? 坐在苏菲旁边的人为什么去巴黎？|Why was the person next to Sophie going to Paris?
-- 去旅游|For a holiday
+- 去旅游|For a vacation
 + 去看儿子|To see her son
 - 去学法语|To learn French
 = 她是第一次出国，去看她的儿子.

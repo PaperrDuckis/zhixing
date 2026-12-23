@@ -9,7 +9,7 @@
 有些|第一次一个人坐飞机，她有些害怕。|It was her first time flying alone, and she was a little scared.
 有些|这个句子有些长，我们分开读吧。|This sentence is rather long. Let's read it in parts.
 头|爷爷家养了十头牛，还有一些羊。|My grandfather keeps ten cows and some sheep.
-头|刚到上海的头几天，我每天都走错路。|My first few days in Shanghai, I took a wrong turn every single day.
+头|他家有三头牛，每天要吃很多草。|They have three cows, which eat a lot of grass every day.
 一会儿|今天的天气真奇怪，一会儿晴，一会儿下雨。|The weather's so strange today: sunny one minute, raining the next.
 一会儿|照片我一会儿发到你的邮箱里。|I'll email you the photos in a little while.
 矮|这张桌子有点儿矮，写字不舒服。|This desk is a bit low. It's uncomfortable to write at.
@@ -58,7 +58,7 @@
 变成|这条老街现在变成了一个大商场。|This old street has been turned into a big shopping mall.
 变化|五年没回来，这个城市的变化真大。|I haven't been back in five years. This city has really changed.
 变化|这个季节早晚天气变化大，多穿点儿。|The weather changes a lot from morning to night this time of year. Dress warmly.
-表演|晚会上，她表演了一个中国舞。|She performed a Chinese dance at the gala.
+表演|晚会上，她表演了一段中国舞。|She performed a Chinese dance at the gala.
 表演|表演七点开始，咱们六点半在门口见。|The show starts at seven. Let's meet at the entrance at six thirty.
 别的|这个颜色不合适，有别的吗？|This color isn't right for me. Do you have any others?
 别的|今天先学这些，别的下次再说。|That's all we'll study today. We'll leave the rest for next time.
@@ -90,7 +90,7 @@
 不同|她们姐妹爱好不同，可是关系特别好。|The sisters have different hobbies, but they're very close.
 不但|他不但会做饭，做得还特别好吃。|Not only can he cook, his food is really good.
 不但|坐地铁不但快，而且比打车便宜多了。|The subway isn't just fast, it's also a lot cheaper than a taxi.
-不见|我刚放在桌子上的笔怎么不见了？|I just put my pen on the table. How has it disappeared?
+不见|我刚放在桌子上的笔怎么不见了？|I just put my pen on the table. How did it disappear?
 不见|好久不见，你看起来瘦了一点儿。|Long time no see! You look like you've lost a little weight.
 不久|我来上海不久，很多地方都没去过。|I haven't been in Shanghai long, and there are lots of places I haven't been to.
 不久|他们认识不久就决定结婚了。|They decided to get married not long after they met.
@@ -189,7 +189,7 @@
 地|地上有水，走路小心点儿。|There's water on the floor. Watch your step.
 地|别把书包放在地上，太脏了。|Don't put your backpack on the ground. It's filthy.
 电|我手机快没电了，能借你的用一下吗？|My phone's about to die. Can I use yours for a second?
-电|昨天晚上没电，我们早早就睡了。|The power was out last night, so we went to bed really early.
+电|昨天晚上停电了，我们早早就睡了。|The power went out last night, so we went to bed really early.
 电梯|电梯坏了，我们只能走楼梯。|The elevator's broken, so we'll have to take the stairs.
 电梯|我在电梯里遇见了经理，不知道说什么好。|I ran into the manager in the elevator and didn't know what to say.
 电子书|坐地铁的时候，我喜欢看电子书。|I like to read e-books on the subway.
@@ -202,7 +202,7 @@
 地图|教室里有一张很大的世界地图。|There's a big map of the world in the classroom.
 丢|我的学生卡又丢了，这是第二次了。|I've lost my student ID again. That's the second time.
 丢|人多的地方要小心，别把手机丢了。|Be careful in crowded places, and don't lose your phone.
-东|太阳从东边出来，从西边下去。|The sun comes up in the east and goes down in the west.
+东|我家在东边，公司在西边，每天要坐一个小时地铁。|I live on the east side and work on the west side, so I spend an hour on the subway every day.
 东|往东走两个路口，就是我们学校。|Go two blocks east and you'll be at our school.
 东北|东北的冬天特别冷，可是屋子里热得很。|Winters in the Northeast are bitterly cold, but it's really hot indoors.
 东北|我室友是东北人，说话很有意思。|My roommate's from the Northeast. He's really fun to listen to.
@@ -210,11 +210,11 @@
 懂得|年轻人也要懂得照顾自己的身体。|Young people need to know how to look after their health too.
 东方|东方和西方的文化有很多不同。|There are many differences between Eastern and Western cultures.
 东方|他对东方文化感兴趣，所以来中国留学。|He's interested in Eastern culture, so he came to study in China.
-东南|厦门在中国的东南，冬天也不冷。|Xiamen is in southeastern China, and it's not cold even in winter.
-东南|学校东南边有个小公园，常有人跑步。|There's a small park southeast of the school where people often go running.
+东南|厦门在中国的东南，冬天也不太冷。|Xiamen is in southeastern China, and it doesn't get very cold even in winter.
+东南|学校东南边有个小公园，常有人在那儿跑步。|There's a small park southeast of the school where people often go running.
 冬天|上海的冬天，屋子里有时比外面还冷。|In winter in Shanghai, it's sometimes even colder inside than out.
 冬天|一到冬天，我早上就起不来。|Once winter comes, I just can't get up in the morning.
-动物|妹妹特别喜欢小动物，想给它们看病。|My little sister loves small animals and wants to be a vet.
+动物|妹妹特别喜欢小动物，以后想给它们看病。|My little sister loves small animals and wants to be a vet someday.
 动物|这本书讲的是住在海里的动物。|This book is about animals that live in the sea.
 动物园|孩子们下周要去动物园看大熊猫。|The kids are going to the zoo next week to see the giant pandas.
 动物园|动物园周一不开门，我们白来了。|The zoo's closed on Mondays. We came for nothing.
@@ -256,7 +256,7 @@
 放学|今天下午四点放学，你来接我吗？|School gets out at four today. Are you coming to pick me up?
 房子|这个房子有三个房间，还有个小花园。|This house has three rooms and a little garden.
 房子|在大城市买房子，对年轻人来说太难了。|Buying a home in a big city is too hard for young people.
-发烧|她从昨天晚上开始发烧，快四十度了。|She's had a fever since last night. It's almost 40 degrees.
+发烧|她从昨天晚上开始发烧，快四十度了。|She's had a fever since last night. It's almost 40°C (104°F).
 发烧|你还在发烧呢，今天别去上学了。|You still have a fever. Don't go to school today.
 发生|前面那么多人，发生什么事了？|There's a crowd up ahead. What happened?
 发生|这个故事发生在一百年前的北京。|This story takes place in Beijing a hundred years ago.
@@ -303,7 +303,7 @@
 根据|这个电影是根据一本书拍的。|This movie is based on a book.
 根据|请根据课文回答下面三个问题。|Please answer the following three questions based on the text.
 公斤|这个西瓜有五公斤，我拿不动。|This watermelon weighs five kilos. I can't carry it.
-公斤|坐这个飞机只能带二十公斤行李。|You can only bring twenty kilos of luggage on this flight.
+公斤|坐这趟飞机只能带二十公斤行李。|You can only bring twenty kilos of luggage on this flight.
 公园|吃完晚饭，我们去公园走走吧。|Let's go for a walk in the park after dinner.
 公园|我家旁边的公园早上六点开门。|The park next to my place opens at six in the morning.
 工作日|我工作日没时间，周六见面行吗？|I don't have time on weekdays. Can we meet on Saturday?
@@ -312,7 +312,7 @@
 刮|外面刮着风，还下着雨，别出去了。|It's windy and raining out there. Don't go out.
 关|你走的时候，请把门关上。|Please close the door when you leave.
 关|楼下那家书店上个月关了，真可惜。|The bookstore downstairs closed last month. What a shame.
-关机|我给他打了三次电话，他都关机。|I called him three times, but his phone was off.
+关机|我给他打了三次电话，他的手机一直关机。|I called him three times, but his phone was off the whole time.
 关机|飞机马上就要起飞了，请大家关机。|The plane is about to take off. Please turn off your phones.
 关系|我跟邻居的关系一直很好。|I've always gotten along well with my neighbors.
 关系|他们是什么关系？夫妻还是同事？|How are they connected? Are they married, or coworkers?
@@ -446,7 +446,7 @@
 经过|经过一年的努力，他的中文好多了。|After a year of hard work, his Chinese is much better.
 经理|经理让你下午去他办公室。|The manager wants you to go to his office this afternoon.
 经理|我们经理很年轻，才二十八岁。|Our manager's really young, only twenty-eight.
-旧|这些旧衣服还能穿，别丢了。|These old clothes are still wearable. Don't throw them out.
+旧|这些旧衣服还能穿，别扔了。|These old clothes are still wearable. Don't throw them out.
 旧|我买了一辆旧自行车，才两百块。|I bought a used bike for just two hundred yuan.
 久|等了这么久，菜怎么还没来？|We've been waiting so long. Why isn't our food here yet?
 久|你说得真好，学中文学了多久了？|You speak so well! How long have you been studying Chinese?
@@ -459,7 +459,7 @@
 句子|请用这个词写一个句子。|Please write a sentence using this word.
 句子|这个句子很长，可是意思很简单。|This is a long sentence, but the meaning is simple.
 卡|我忘了带卡，可以用手机付钱吗？|I forgot my card. Can I pay with my phone?
-卡|没有学生卡，进不了图书馆。|You can't get into the library without a student card.
+卡|没有学生卡，进不了图书馆。|You can't get into the library without a student ID.
 开花|这种树三月开花，特别漂亮。|This kind of tree blossoms in March. It's beautiful.
 开花|我养了两年，它今天终于开花了！|I've had this plant for two years, and today it finally bloomed!
 开会|经理在开会，您十一点再打来吧。|The manager is in a meeting. Please call back at eleven.
@@ -489,7 +489,7 @@
 空调|空调开得太冷了，我都感冒了。|The air conditioning was on so cold that I caught a cold.
 空调|宾馆房间里的空调声音特别大。|The air conditioner in the hotel room was really loud.
 哭|孩子哭了，快去看看怎么了。|The baby's crying. Go see what's wrong.
-哭|那个电影的最后，我妹妹哭了很久。|My little sister cried for a long time at the end of that movie.
+哭|看到电影的最后，我妹妹哭了很久。|My little sister cried for a long time at the end of the movie.
 筷子|他用筷子用得比我还好。|He uses chopsticks even better than I do.
 筷子|小孩儿还不会用筷子，给他拿个勺子吧。|He's too little to use chopsticks. Get him a spoon.
 矿泉水|爬山要多带几瓶矿泉水。|Bring a few extra bottles of water when you go hiking.
@@ -499,7 +499,7 @@
 蓝|今天的天特别蓝，咱们出去玩儿吧。|The sky's so blue today. Let's go out and do something.
 蓝|穿蓝衣服的那个人是我的新同事。|The person in blue is my new coworker.
 老|这家店很老了，我爷爷小时候就有。|This shop is really old. It was already here when my grandfather was a boy.
-老|老张每天第一个到公司。|Old Zhang is the first one at the office every day.
+老|老张每天第一个到公司。|Lao Zhang is the first one at the office every day.
 老人|在公交车上，他总是让老人先坐。|On the bus, he always lets elderly people sit first.
 老人|那位老人每天都坐在门口看报纸。|That old man sits by the door reading the paper every day.
 练|我的汉字写得不好，得多练。|My handwriting in Chinese isn't good. I need to practice more.
@@ -516,7 +516,7 @@
 聊|我们聊工作，聊生活，什么都聊。|We talk about work, about life, about everything.
 了解|我跟他认识很久，可是不太了解他。|I've known him a long time, but I don't really understand him.
 了解|想了解中国，就得多跟普通人聊天儿。|To understand China, you have to talk with ordinary people.
-聊天儿|奶奶喜欢跟邻居聊天儿，一聊就半天。|My grandmother loves to chat with the neighbors, and once she starts, she goes on for ages.
+聊天儿|奶奶喜欢跟邻居聊天儿，一聊就是半天。|My grandmother loves to chat with the neighbors, and once she starts, she goes on for ages.
 聊天儿|上课别聊天儿，有事下课说。|No chatting in class. Talk about it after class.
 离开|我下周就要离开上海了，真不想走。|I'm leaving Shanghai next week, and I really don't want to go.
 离开|离开家以后，我才学会自己做饭。|I only learned to cook for myself after I left home.
@@ -542,7 +542,7 @@
 马路|银行就在马路对面，很近。|The bank's right across the street, very close.
 满意|您对我们的服务满意吗？|Are you satisfied with our service?
 满意|经理看了我写的东西，不太满意。|The manager read what I wrote and wasn't very happy with it.
-毛|这种苹果三块五毛一斤。|These apples are three yuan fifty a jin.
+毛|这种苹果三块五毛一斤。|These apples are 3.50 yuan a jin.
 毛|我家的猫夏天掉很多毛。|My cat sheds a lot of fur in the summer.
 马上|你等我一下，我马上下楼。|Wait for me a second. I'm coming right down.
 马上|会议马上就要开始了，请大家进来。|The meeting's about to start. Please come in, everyone.
@@ -582,9 +582,9 @@
 牛|山下有几头牛，正在喝水。|A few cows are drinking water at the foot of the hill.
 努力|他学习很努力，每天第一个到教室。|He studies hard and is the first one in the classroom every day.
 努力|努力了一年，她终于考上了大学。|After a year of hard work, she finally got into college.
-女人|那个穿黑衣服的女人是我们校长。|The woman in black is our principal.
+女人|你认识那个穿黑衣服的女人吗？|Do you know that woman in black?
 女人|这本书写的是三个女人的故事。|This book tells the story of three women.
-女生|我们公司女生比男生多。|There are more women than men at our company.
+女生|我们班女生比男生多。|There are more girls than guys in our class.
 女生|坐在我前面的女生借给我一把伞。|The girl sitting in front of me lent me an umbrella.
 爬|猫爬到树上去了，下不来了。|The cat climbed up the tree and can't get down.
 爬|周末我们去爬山，爬了三个小时。|We went hiking on the weekend and climbed for three hours.
@@ -601,11 +601,11 @@
 平时|我平时七点起床，周末睡到十点。|I usually get up at seven, but on weekends I sleep until ten.
 平时|平时多练习，考试就不用着急。|If you practice regularly, you won't have to stress about exams.
 瓶子|瓶子里还有水吗？我渴了。|Is there any water left in the bottle? I'm thirsty.
-瓶子|这种瓶子别丢，洗干净还能用。|Don't throw these bottles out. You can wash them and use them again.
+瓶子|这种瓶子别扔，洗干净还能用。|Don't throw these bottles out. You can wash them and use them again.
 骑|我每天骑车上班，又快又方便。|I bike to work every day. It's quick and easy.
 骑|下雨天骑车要慢一点儿。|Ride a little slower when it's raining.
 起|今天起晚了，没吃早饭就出门了。|I got up late today and left without breakfast.
-起|他想起明天有考试，马上回去复习。|He remembered he had an exam the next day and went straight back to study.
+起|从明天起，我要每天早上跑步。|Starting tomorrow, I'm going to run every morning.
 铅笔|考试的时候，请用铅笔写。|Please write in pencil during the exam.
 铅笔|这支铅笔太短了，换一支吧。|This pencil's too short. Get another one.
 前年|我前年来过一次上海，那时候是冬天。|I came to Shanghai once the year before last. It was winter then.
@@ -615,7 +615,7 @@
 汽车|这里买汽车容易，找地方停车难。|Buying a car here is easy. Finding a place to park it is hard.
 汽车|汽车站在火车站的旁边，走过去就行。|The bus station's next to the train station. You can just walk over.
 起飞|飞机八点起飞，我们六点要到机场。|The plane takes off at eight, so we need to be at the airport by six.
-起飞|因为天气不好，飞机晚了两个小时起飞。|The plane took off two hours late because of bad weather.
+起飞|因为天气不好，飞机晚了两个小时才起飞。|The plane took off two hours late because of bad weather.
 奇怪|真奇怪，我的耳机怎么在冰箱里？|That's weird. Why are my headphones in the fridge?
 奇怪|他今天很奇怪，一句话都不说。|He's acting strange today. He hasn't said a word.
 清楚|电话里听不清楚，你再说一遍吧。|I can't hear you clearly on the phone. Say it again.
@@ -627,7 +627,7 @@
 其实|其实我不喜欢咖啡，我是来聊天儿的。|Actually, I don't like coffee. I just came to chat.
 其实|他看起来很年轻，其实快五十了。|He looks young, but he's actually almost fifty.
 其他|其他人都到了，就等你一个了。|Everyone else is here. We're just waiting for you.
-其他|除了数学，他其他成绩都很好。|Except for math, all his grades are good.
+其他|除了数学，他其他课的成绩都很好。|He gets good grades in everything except math.
 球场|下课以后，球场上都是人。|After class, the court is full of people.
 球场|学校的球场晚上有灯，可以打到十点。|The school courts are lit at night, so you can play until ten.
 秋天|秋天是北京最漂亮的季节。|Fall is Beijing's most beautiful season.
@@ -692,7 +692,7 @@
 收到|收到公司的邮件，她高兴得一晚上没睡。|When she got the email from the company, she was so happy that she didn't sleep all night.
 树|你听，树上有只小鸟在唱歌。|Listen, there's a little bird singing in the tree.
 树|河边那些树是爷爷年轻时种的。|My grandfather planted those trees by the river when he was young.
-刷|进图书馆要先刷学生卡。|You have to swipe your student card to get into the library.
+刷|进图书馆要先刷学生卡。|You have to swipe your student ID to get into the library.
 刷|睡觉以前，我总想刷一会儿手机。|Before bed, I always want to scroll on my phone for a bit.
 双|我想买双运动鞋，四十二号的。|I'd like to buy a pair of sneakers, size forty-two.
 双|再拿一双筷子，还有一个人要来。|Get another pair of chopsticks. One more person's coming.
@@ -819,7 +819,7 @@
 心里|她嘴上说没事，心里很难过。|She says she's fine, but inside she's really sad.
 心里|有什么话就说，别放在心里。|If you have something to say, say it. Don't keep it bottled up.
 新年|新年快乐！希望你今年一切都好。|Happy New Year! I hope everything goes well for you this year.
-新年|新年第一天，我们去山上看太阳。|On New Year's Day, we went up the mountain to watch the sun rise.
+新年|新年第一天，我们去山上看日出。|On New Year's Day, we went up the mountain to watch the sun rise.
 新闻|你看今天的新闻了吗？地铁票要变贵了。|Did you see the news today? Subway fares are going up.
 新闻|她在大学学的是新闻，想做记者。|She's majoring in journalism and wants to be a reporter.
 新鲜|早上的菜最新鲜，也便宜。|Vegetables are freshest in the morning, and cheaper too.
@@ -975,7 +975,7 @@
 中|这几个颜色中，我最喜欢绿色。|Of these colors, I like green the best.
 中|考试中请不要说话，也不要看手机。|During the exam, please don't talk or look at your phone.
 中间|我坐中间，你们坐两边吧。|I'll sit in the middle, and you two sit on either side.
-中间|吃饭吃到中间，他出去接了个电话。|In the middle of the meal, he stepped out to take a call.
+中间|银行在学校和超市中间，很好找。|The bank is between the school and the supermarket. It's easy to find.
 重要|这件事很重要，千万别忘了。|This is important. Whatever you do, don't forget.
 重要|明天有个重要的会，我得早点儿睡。|I have an important meeting tomorrow, so I need to get to bed early.
 终于|等了一个月，护照终于办好了。|After a month of waiting, my passport's finally ready.

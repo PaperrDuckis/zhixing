@@ -2,7 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import type { Ex, Skill } from '../lib/types'
 import { db, type MistakeRow } from '../lib/db'
 import { grade, givenText, type Verdict } from '../lib/grade'
-import { play, stop, canRecognise, recognise, canRecord, record } from '../lib/audio'
+import { play, stop, canRecognize, recognize, canRecord, record } from '../lib/audio'
 import { cardId, review, SKILLS } from '../lib/srs'
 import { hash, shuffle, today, uid } from '../lib/util'
 import { t } from '../lib/store'
@@ -101,7 +101,7 @@ function Write({ ex, onEnd }: { ex: Extract<Ex, { type: 'write' }>; onEnd: (ok: 
 export function Recorder({ onText, onBlob }: { onText?: (s: string) => void; onBlob?: (b: Blob) => void }) {
   const [on, so] = useState(false), [url, su] = useState(''), [err, se] = useState(''), rec = useRef<any>(null), sr = useRef<any>(null)
   useEffect(() => () => { rec.current?.cancel(); try { sr.current?.stop() } catch { } }, [])
-  const start = async () => { stop(); se(''); try { rec.current = await record(); so(true); if (onText && canRecognise()) { try { sr.current = recognise(); sr.current.result.then((s: string) => s && onText(s), () => { }) } catch { } } } catch { se(t('No microphone access. You can still say it aloud and compare. To allow it, check Safari’s site settings.', '无法使用麦克风。可以直接大声说，再对比。')) } }
+  const start = async () => { stop(); se(''); try { rec.current = await record(); so(true); if (onText && canRecognize()) { try { sr.current = recognize(); sr.current.result.then((s: string) => s && onText(s), () => { }) } catch { } } } catch { se(t('No microphone access. You can still say it aloud and compare. To allow it, check Safari’s site settings.', '无法使用麦克风。可以直接大声说，再对比。')) } }
   const end = async () => { so(false); try { sr.current?.stop() } catch { } const b = await rec.current?.stop(); rec.current = null; if (b) { su(URL.createObjectURL(b)); onBlob?.(b) } }
   if (!canRecord()) return <p className="small muted">{t('This browser can’t record. Say it aloud, then compare with the audio.', '此浏览器无法录音，请大声说出来再对比。')}</p>
   return <div><div className="flex flex-wrap items-center gap-3"><button className={'btn ' + (on ? '' : 'go')} onClick={on ? end : start}><Icon n={on ? 'stop' : 'mic'} />{on ? t('Stop', '停止') : url ? t('Record again', '重录') : t('Record', '录音')}</button>{url && !on && <audio controls src={url} className="h-10 max-w-60" />}{on && <span className="small text-red" role="status">{t('Recording…', '录音中…')}</span>}</div>{err && <p className="small mt-2 text-red">{err}</p>}</div>

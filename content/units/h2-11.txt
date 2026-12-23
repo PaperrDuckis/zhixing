@@ -3,16 +3,16 @@ Be a good guest: arrive, greet the family, give a small present
 Describe a scene that is just "there" with 着 (门开着, 坐着)
 Offer a better idea politely (还是…吧)
 ## scene
-陈雨欣 has invited Alex to her family's home in Hongkou. Her father owns a tea shop on the ground floor. Alex has thought hard about the right present.
+陈雨欣 has invited Alex to her family's home in Hongkou. Her father owns a tea shop on the first floor. Alex has thought hard about the right present.
 ## words
 进|jìn|v|to enter|他一进门就问：“饭做好了吗？”|The moment he came through the door he asked, "Is dinner ready?"|请进, 进门, 走进教室
 进来|jìnlái|v|to come in|外边下雨呢，快进来坐！|It's raining out there. Come in and sit down!|走进来, 请进来
 着|zhe|part|(shows a state that continues)|他戴着耳机，听不见你说话。|He's got headphones on. He can't hear you.|开着, 坐着, 穿着, 笑着说
 介绍|jièshào|v|to introduce|我来介绍一下，这是我室友。|Let me introduce you. This is my roommate.|介绍朋友, 介绍一下
-妻子|qīzi|n|wife|他和妻子是在大学认识的。|He and his wife met at university.|我妻子, 他的妻子
+妻子|qīzi|n|wife|他和妻子是在大学认识的。|He and his wife met in college.|我妻子, 他的妻子
 丈夫|zhàngfu|n|husband|她丈夫做菜做得比她好。|Her husband cooks better than she does.|我丈夫, 丈夫和妻子
 打开|dǎkāi|v|to open; to turn on|房间里太热了，打开门吧。|It's too hot in here. Open the door.|打开书, 打开电脑
-给|gěi|prep|for; to|妈妈每个周末都给我打电话。|My mum calls me every weekend.|给他买, 给我打电话, 给大家做饭
+给|gěi|prep|for; to|妈妈每个周末都给我打电话。|My mom calls me every weekend.|给他买, 给我打电话, 给大家做饭
 姓|xìng|v|to have the surname …|我姓林，叫林安。您贵姓？|My surname is Lin, and my name is Lin An. May I ask yours?|姓王, 您贵姓
 上面|shàngmiàn|n|on top; above|本子上面写着你的名字。|Your name's written on the notebook.|桌子上面, 在上面
 下面|xiàmiàn|n|under; below|小猫在床下面睡觉呢。|The kitten's asleep under the bed.|椅子下面, 在下面
@@ -20,18 +20,18 @@ Offer a better idea politely (还是…吧)
 ## story
 旁白: 虹口的一条小路上，有一家茶店，门开着，里面坐着几个喝茶的人。|On a small street in Hongkou there's a tea shop. The door is open, and a few people are sitting inside drinking tea.
 陈雨欣: 到了，这就是我家的店，我们家在店上面。进来吧！|Here we are. This is our shop, and we live upstairs. Come in!
-陈雨欣: 爸，妈，我来介绍一下，这是林安。|Dad, Mum, let me introduce you. This is Alex.
+陈雨欣: 爸，妈，我来介绍一下，这是林安。|Dad, Mom, let me introduce you. This is Alex.
 林安: 叔叔好！阿姨好！我姓林，叫林安。|Hello, Uncle! Hello, Auntie! My surname's Lin, Lin An.
 陈叔叔: 欢迎欢迎！快坐！坐这儿，坐我旁边。|Welcome, welcome! Have a seat! Here, next to me.
 林安: 叔叔，这是我给您买的，一点儿小意思。|This is for you. Just a little something.
 陈叔叔: 来玩儿就好，买什么东西啊！……哦，是茶。|You didn't have to bring anything! … Oh, tea.
-林安: 对！陈雨欣说您最喜欢喝绿茶，所以我找了一家最好的店。|Yes! Yuxin said green tea is your favourite, so I found the best shop I could.
-旁白: 陈叔叔看着茶，笑了。茶的上面写着四个字：陈家茶店。|Uncle Chen looks at the tea and smiles. Four characters are written on it: Chen Family Tea.
+林安: 对！陈雨欣说您最喜欢喝绿茶，所以我找了一家最好的店。|Yes! Yuxin said green tea is your favorite, so I found the best shop I could.
+旁白: 陈叔叔看着茶，笑了。盒子上面写着四个字：陈家茶店。|Uncle Chen looks at the tea and smiles. Four characters are written on the box: Chen Family Tea.
 陈叔叔: 林安，你是在哪儿买的？|Alex, where did you buy this?
 林安: 就在这条路上，昨天下午买的。一位阿姨卖给我的，她人很好……|On this very street, yesterday afternoon. A lady sold it to me, she was really nice…
 陈雨欣妈妈: 那位阿姨就是我啊！|That lady was me!
 旁白: 大家都笑了，林安的脸红了。|Everyone laughs, and Alex goes bright red.
-陈叔叔: 没关系，你买得很对，这是我们店里最好的茶！|Never mind. You chose well. It's the best tea in our shop!
+陈叔叔: 没关系，你真会买，这是我们店里最好的茶！|Never mind. You know how to pick. It's the best tea in our shop!
 林安: 叔叔，那……我还是去买点儿水果吧。|Then… maybe I'd better go and buy some fruit.
 陈叔叔: 不不不，坐着！今天我们就喝你买的茶。你还是教教我女儿吧，她每年都忘了买东西给我！|No, no, sit! Today we'll drink the tea you bought. Better still, teach my daughter: she forgets to buy me anything every year!
 ## check
@@ -49,7 +49,7 @@ Offer a better idea politely (还是…吧)
 + 林安买的茶就是陈家店里的|The tea came from the family's own shop
 - 林安说错了一个词|Alex got a word wrong
 - 林安不会喝茶|Alex doesn't know how to drink tea
-= The packet says 陈家茶店, and the lady who sold it was 陈雨欣's mother.
+= The box says 陈家茶店, and the lady who sold it was 陈雨欣's mother.
 ? 陈叔叔最后说什么？|What does Uncle Chen say in the end?
 - 他想吃水果|He'd like some fruit
 + 大家一起喝林安买的茶|They'll drink the tea Alex bought
@@ -68,7 +68,7 @@ Let me introduce you: this is my friend.|我来介绍一下，这是我朋友。
 The door is open. Come in!|门开着呢，进来吧！/ 门开着，进来吧！/ 门开着，请进！/ 门开着呢，请进！/ 门开着，请进来！
 It's too cold. Let's take a taxi instead. (Use 还是…吧)|太冷了，我们还是打车吧。/ 太冷了，还是打车吧。/ 太冷了，我们还是坐出租车吧。/ 太冷了，还是坐出租车吧。
 I bought some fruit for you.|我给你买了一点儿水果。/ 我给您买了一点儿水果。/ 我给你买了一些水果。/ 我给您买了一些水果。/ 我给你买了点儿水果。/ 我给您买了点儿水果。/ 我给你们买了一些水果。/ 我给你们买了点儿水果。
-He is wearing a red top.|他穿着一件红色的衣服。/ 他穿着红色的衣服。/ 他穿着一件红衣服。/ 他穿着红衣服。
+He is wearing a red top.|他穿着一件红色的衣服。/ 他穿着红色的衣服。/ 他穿着一件红衣服。/ 他穿着红衣服。/ 他穿着一件红色的上衣。/ 他穿着一件红上衣。/ 他穿着红色的上衣。
 ## culture
 Visiting someone's home|Take a small present: fruit, tea, pastries or something from your home town all work. The host may say you shouldn't have, and may put it aside unopened. That's politeness, not disappointment. In most homes you change into slippers at the door, so wait to see what the others do. You'll be offered tea or hot water at once, and hosts keep refilling your bowl at meals. Leaving a little food shows you've had enough. Friends' parents are 叔叔 and 阿姨. The parents of a close friend may soon treat you like one of the family, questions about your marriage plans included.
 ## speak
@@ -79,12 +79,12 @@ Describe a photo of your family: who is standing or sitting where, and what they
 title: 陈家茶店|The Chen family tea shop|magazine-style feature
 在虹口的一条小路上，有一家小小的茶店。|On a small street in Hongkou there's a tiny tea shop.
 店门每天早上八点就开着。门的旁边写着：“进来喝杯茶，不买也没关系。”|The door is open from eight every morning. Beside it is written: "Come in for a cup of tea. You don't have to buy anything."
-店主姓陈，五十多岁。他和妻子开这家店开了二十多年了。|The owner, Mr Chen, is in his fifties. He and his wife have run the shop for over twenty years.
+店主姓陈，五十多岁。他开这家店开了二十多年了，妻子是老师，周末来店里帮忙。|The owner, Mr. Chen, is in his fifties. He has run the shop for over twenty years. His wife is a teacher and helps out on weekends.
 店里不大，桌子上放着几个白色的茶杯，椅子下面常常睡着一只猫。|It isn't large inside. A few white teacups stand on the table, and there's often a cat asleep under a chair.
-“这只猫不是我们的，”他妻子笑着说，“它自己进来的，来了就不走了。”|"The cat isn't ours," his wife says with a smile. "It came in by itself and never left."
+“这只猫以前不是我们的，”他妻子笑着说，“它自己进来的，来了就不走了。”|"The cat wasn't ours at first," his wife says with a smile. "It came in by itself and never left."
 来喝茶的都是住在旁边的老人。他们坐着喝茶，说说家里的事。|The customers are mostly older people from nearby. They sit over their tea and talk about family matters.
-“现在年轻人都喝奶茶、咖啡，”陈先生说，“没关系，我给他们介绍，他们可能会喜欢。”|"Young people all drink bubble tea and coffee these days," says Mr Chen. "That's fine. I tell them about tea, and maybe they'll get to like it."
-昨天来了一个美国学生，他买了店里最好的绿茶，今天送给了陈先生。|Yesterday an American student came in and bought the best green tea in the shop. Today he gave it to Mr Chen.
+“现在年轻人都喝奶茶、咖啡，”陈先生说，“没关系，我给他们介绍，他们可能会喜欢。”|"Young people all drink bubble tea and coffee these days," says Mr. Chen. "That's fine. I tell them about tea, and maybe they'll get to like it."
+昨天来了一个美国学生，他买了店里最好的绿茶，今天送给了陈先生。|Yesterday an American student came in and bought the best green tea in the shop. Today he gave it to Mr. Chen.
 ## readcheck
 ? 不买茶的人可以进来吗？|Can you go in if you're not buying tea?
 + 可以，还能喝一杯茶|Yes, and you can have a cup of tea
@@ -92,7 +92,7 @@ title: 陈家茶店|The Chen family tea shop|magazine-style feature
 - 不可以|No
 = “进来喝杯茶，不买也没关系。”
 ? 店里的猫是从哪儿来的？|Where did the shop cat come from?
-- 陈先生买的|Mr Chen bought it
+- 陈先生买的|Mr. Chen bought it
 - 老人送的|One of the old people gave it to them
 + 它自己来的|It turned up by itself
 = “它自己进来的，来了就不走了。”

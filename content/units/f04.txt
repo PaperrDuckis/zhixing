@@ -1,5 +1,5 @@
 ## goals
-Produce ü and recognise it when the dots disappear
+Produce ü and recognize it when the dots disappear
 Hear the difference between -n and -ng
 Read shortened spellings such as iu, ui and un correctly
 ## scene
@@ -61,7 +61,7 @@ Short spellings|春|chūn|spring
 林安: 努士，您好！|Hello, "nǔshì"!
 女士: 努士？谁是努士？|Nǔshì? Who's Nǔshì?
 林安: 对不起！女……女……女士，您好！|Sorry! Nǚ… nǚ… nǚshì, hello!
-女士: 哦，女士！对，我是女士。你来上海做什么？|Oh, nǚshì! Yes, that's me. What are you coming to Shanghai to do?
+女士: 哦，女士！对，我是女士。你来上海做什么？|Oh, nǚshì! Yes, that's me. What brings you to Shanghai?
 林安: 我来学习汉语。|I'm here to study Chinese.
 女士: 很好！学习“女”，学习“绿”，学习“去”！|Very good! Study 女, study 绿 and study 去!
 林安: 谢谢女士！再见！|Thank you, madam! Goodbye!
@@ -76,7 +76,7 @@ Short spellings|春|chūn|spring
 - i|as in 一
 + ü|as in 鱼
 = After j, q, x and y the letter u always stands for ü. The dots are simply not written.
-? 林安来上海做什么？|What has Alex come to Shanghai to do?
+? 林安来上海做什么？|Why has Alex come to Shanghai?
 - 工作|Work
 + 学汉语|Study Chinese
 - 找朋友|Look for a friend

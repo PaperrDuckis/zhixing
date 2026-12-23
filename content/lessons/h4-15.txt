@@ -1,0 +1,60 @@
+## a
+scene: Sunday, two in the afternoon. The phones are still in the tin, and Wang Hao thinks he has found a loophole.
+王浩: 林安，你电脑的密码是多少？|Alex, what's the password to your computer?
+林安: 你要干什么？|What do you want it for?
+王浩: 看一集电视剧，就一集。规则说的是手机，没说电脑啊。|To watch one episode of a show. Just one. The rules say phones. They don't say anything about computers.
+林安: 不行。你不是看手机，就是看电脑，那还比什么？看小说吧。|No way. If it isn't your phone, it's a computer. Then what's the point of the bet? Read a novel.
+王浩: 我看了两页，眼前全是字。|I read two pages. All I could see was words.
+林安: 那你写日记。|Then write in a diary.
+王浩: 写了，你听：“上午很无聊，下午也很无聊。”|I did. Listen: "This morning was boring. This afternoon is boring too."
+林安: 好是好，就是短了一点儿。要不你去散散步？|It's good, it's just a little short. How about going for a walk?
+王浩: 我都散了三次步了，周围的狗全认识我了！|I've been on three walks! Every dog around here knows me now!
+旁白: 这时候，有人敲门。|Just then someone knocks at the door.
+王浩: 我去开！不管是谁，快请进！|I'll get it! Whoever you are, come on in!
+旁白: 十分钟以后，王浩高兴地回来了。|Ten minutes later Wang Hao comes back beaming.
+王浩: 是送外卖的，送错门了。他也爱打乒乓球，我们约了星期三晚上！|It was a delivery guy. Wrong apartment. He loves table tennis too, and we're playing Wednesday night!
+林安: 你跟人家聊了十分钟？人家在上班呢！|You kept him talking for ten minutes? The man's at work!
+? 王浩为什么想要电脑密码？|Why does Wang Hao want the password?
+- 他要写日记|To write in his diary
++ 他想看电视剧|To watch a TV show
+- 他要查看信息|To check his messages
+= 看一集电视剧，就一集.
+? 王浩的日记有什么“缺点”？|What's the drawback of Wang Hao's diary?
+- 字太难认|The handwriting is hard to read
+- 内容不是真的|It isn't true
++ 太短了|It's too short
+= 好是好，就是短了一点儿.
+? 是谁在敲门？|Who was at the door?
++ 送错门的外卖员|A delivery man at the wrong apartment
+- 打乒乓球的老大爷|The old man from the table tennis tables
+- 来找小狗的邻居|A neighbor looking for a dog
+= 是送外卖的，送错门了.
+## c
+scene: Day twelve of Wang Hao's month of doing the dishes. Alex is on the sofa.
+王浩: 林安，你有空吗？来帮我一下！|Alex, are you free? Come give me a hand!
+林安: 没空，我在客厅里待着，很忙。|I'm not. I'm staying in the living room, and I'm very busy.
+王浩: 忙什么？你不是躺着，就是在吃零食！|Busy with what? If you're not lying down, you're eating snacks!
+林安: 我在收听广播，节目叫“王浩洗碗”。|I'm listening to the radio. The show's called "Wang Hao Does the Dishes."
+王浩: 你怎么懒得像我一样？|How did you get as lazy as me?
+林安: 像你？那我得先把袜子扔在沙发下面，放半个月。|Like you? Then I'd have to throw my socks under the sofa and leave them there for half a month.
+王浩: 袜子是袜子，碗是碗，规则里可没有袜子！|Socks are socks and dishes are dishes. There's nothing about socks in the rules!
+林安: 规则是规则，味道是味道。坐在这儿的人是我啊！|Rules are rules, and a smell is a smell. I'm the one sitting here!
+王浩: 好，等到月底，咱们再比一次！|Fine. When the month's up, let's have another bet!
+林安: 比什么？|On what?
+王浩: 比谁能一个月不吃零食。输的人洗袜子，两个人的！|Who can go a month without snacks. The loser washes the socks. Both of ours!
+林安: ……我忽然有空了。碗在哪儿？|… I'm suddenly free. Where are those dishes?
+? 林安说的“广播”是什么？|What is the "radio show" Alex is listening to?
+- 一个作家的节目|A program with a writer
++ 王浩洗碗的声音|The sound of Wang Hao washing up
+- 外面的音乐|Music from outside
+= 节目叫“王浩洗碗”. He's teasing.
+? 沙发下面有什么？|What is under the sofa?
++ 王浩的袜子|Wang Hao's socks
+- 林安的零食|Alex's snacks
+- 没洗的碗|Dirty dishes
+= Alex says that to be like Wang Hao, he'd have to throw his socks under there.
+? 林安最后为什么说有空了？|Why is Alex suddenly free at the end?
+- 他的节目听完了|His show is over
+- 他想早点儿睡觉|He wants to go to bed early
++ 他不想跟王浩比不吃零食|He doesn't want to take the no-snacks bet
+= Helping with the dishes is safer than a month without snacks and Wang Hao's socks.

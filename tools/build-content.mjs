@@ -6,7 +6,8 @@ import path from 'node:path'
 import { pinyin } from 'pinyin-pro'
 import * as OpenCC from 'opencc-js'
 import { ROOT, Lang, HAN, hanCount, loadSyllabus, variants, surface, plain, tonesOf, norm, NAMES } from './lang.mjs'
-import { parsePlan, parseGrammarIndex, parseUnit, parseGrammar, parseScenarios } from './parse.mjs'
+import { split } from './say.mjs'
+import { parsePlan, parseGrammarIndex, parseUnit, parseGrammar, parseLessons, parseScenarios } from './parse.mjs'
 
 const only = process.argv.includes('--check') ? process.argv[process.argv.indexOf('--check') + 1] : null
 const errors = [], warns = []
@@ -19,6 +20,7 @@ const syl = loadSyllabus(), sylKey = new Map(syl.map(w => [w.level + ':' + w.raw
 const plan = parsePlan(rd('content/plan.txt')), planById = new Map(plan.map(u => [u.id, u]))
 const gIndex = parseGrammarIndex(rd('content/grammar-index.txt')), gIds = new Set(gIndex.map(g => g.id))
 const units = list('content/units').map(f => parseUnit(f.slice(0, -4), rd('content/units/' + f), err))
+const lessons = new Map(list('content/lessons').map(f => [f.slice(0, -4), parseLessons(f.slice(0, -4), rd('content/lessons/' + f), err)]))
 const grammar = list('content/grammar').flatMap(f => parseGrammar(rd('content/grammar/' + f), err))
 const scenarios = list('content/scenarios').flatMap(f => parseScenarios(rd('content/scenarios/' + f), err))
 const library = list('content/library').map(f => parseUnit(f.slice(0, -4), rd('content/library/' + f), err))
@@ -32,7 +34,9 @@ for (const f of list('content/examples')) for (const l of rd('content/examples/'
   examples.set(lv + ':' + raw, [...(examples.get(lv + ':' + raw) ?? []), { zh, en, at }])
 }
 const extra = {}
-for (const u of [...units, ...library]) for (const w of u.words) for (const v of variants(w.raw)) if (!(v in extra)) extra[v] = w.py
+/** "yǒushíhou" → [yǒu, shí, hou] keeping the marks */
+const splitMarked = py => { const s = [1, 2, 3, 4, 5].map(n => split(py, n)).find(Boolean) ?? []; let r = py.replace(/['’\s]/g, ''); return s.map(x => { const L = x === 'r' ? 1 : x.length - 1, a = r.slice(0, L); r = r.slice(L); return a }) }
+for (const u of [...units, ...library]) for (const w of u.words) for (const v of variants(w.raw)) if (!(v in extra)) { const n = [...v].length, ok = split(w.py, n) ?? (v.endsWith('儿') ? split(w.py, n - 1) : null); if (ok) extra[v] = w.py; else { const p = splitMarked(w.py), full = [...w.raw.replace(/[0-9]+$/, '').replace(/[（(）)]/g, '')], keep = []; let k = 0; for (const c of v) { while (full[k] !== c && k < full.length) k++; keep.push(p[k++] ?? '') } if (p.length === full.length) extra[v] = keep.join('') } }
 const lang = new Lang(extra)
 const s2t = OpenCC.Converter({ from: 'cn', to: 't' }), t2s = OpenCC.Converter({ from: 't', to: 'cn' })
 const cum = [new Set(Object.keys(NAMES)), null, null, null, null]
@@ -46,7 +50,7 @@ function zhLine(where, zh, { level = 4, unique = false, force } = {}) {
   if (/[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]/.test(zh)) err(`${where}: pinyin inside Chinese: ${zh}`)
   if (/[,?!;]/.test(zh.replace(/\d,\d/g, ''))) err(`${where}: half-width punctuation: ${zh}`)
   if (t2s(zh) !== zh && !/[著乾]/.test(zh)) err(`${where}: traditional or variant character: ${zh} → ${t2s(zh)}`)
-  if (unique) { if (sentSeen.has(zh)) err(`${where}: duplicate of ${sentSeen.get(zh)}: ${zh}`); else sentSeen.set(zh, where) }
+  if (unique) { if (sentSeen.has(zh)) (sentSeen.get(zh).startsWith('examples') ? warn : err)(`${where}: duplicate of ${sentSeen.get(zh)}: ${zh}`); else sentSeen.set(zh, where) }
   return lang.tokens(zh, force)
 }
 const unknownIn = (toks, l) => toks.filter(t => t[1] && !isKnown(t[0], l)).map(t => t[0])
@@ -88,7 +92,11 @@ for (const u of units) {
   const q = (where, qs) => qs.map(q => ({ ...q, t: zhLine(`${u.id} ${where}`, q.zh), options: q.options.map(o => ({ ...o, t: zhLine(`${u.id} ${where}`, o.zh) })) }))
   const story = u.story.map(l => tk('story', l)), reading = u.reading && { ...u.reading, lines: u.reading.lines.map(l => tk('reading', l)), check: q('readcheck', u.reading.check) }
   for (const [n, ls] of [['story', story], ['reading', reading?.lines ?? []]]) { const all = ls.flatMap(l => l.t).filter(t => t[1]), unk = unknownIn(all, L); if (all.length && unk.length / all.length > .1) warn(`${u.id} ${n}: ${(100 * unk.length / all.length).toFixed(0)}% above level: ${[...new Set(unk)].join(' ')}`) }
-  outUnits.push({ ...p, ...u, words: u.words.map(w => `w${lv}-${w.raw}`), story, check: q('check', u.check), reading,
+  const mini = {}
+  for (const [k, x] of Object.entries(lessons.get(u.id) ?? {})) { const at = `lessons ${k}`; mini[k] = { scene: x.scene, lines: x.lines.map(l => tk(at, l)), check: q(at, x.check) }
+    const all = mini[k].lines.flatMap(l => l.t).filter(t => t[1]), unk = unknownIn(all, L), half = Math.ceil(u.words.length / 2), ws = (k === 'a' ? u.words.slice(0, half) : u.words.slice(half)).map(w => variants(w.raw)), txt = x.lines.map(l => l.zh).join(''), used = ws.filter(v => v.some(y => txt.includes(y))).length
+    if (unk.length / (all.length || 1) > .1) warn(`lessons ${u.id} ${k}: ${(100 * unk.length / all.length).toFixed(0)}% above level: ${[...new Set(unk)].join(' ')}`); if (used < Math.min(6, ws.length)) warn(`lessons ${u.id} ${k}: uses only ${used} of its ${ws.length} new words`) }
+  outUnits.push({ ...p, ...u, mini, words: u.words.map(w => `w${lv}-${w.raw}`), story, check: q('check', u.check), reading,
     natural: u.natural.map(n => { zhLine(u.id + ' natural', n.book); zhLine(u.id + ' natural', n.natural); return { ...n, bt: lang.tokens(n.book), nt: lang.tokens(n.natural) } }),
     fix: u.fix.map(f => { f.good.forEach(g => zhLine(u.id + ' fix', g)); if (f.good.includes(f.bad)) err(`${u.id} fix: identical: ${f.bad}`); return { ...f, t: lang.tokens(f.good[0]) } }),
     translate: u.translate.map(x => { x.zh.forEach(z => zhLine(u.id + ' translate', z)); return { ...x, t: lang.tokens(x.zh[0]) } }),

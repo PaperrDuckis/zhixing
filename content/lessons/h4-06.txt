@@ -1,0 +1,59 @@
+## a
+scene: Six in the morning. Manager Zhou is picking Alex up at half past to drive to Ningbo, and Wang Hao is in the shower.
+林安: 王浩，你能不能再快一点儿？我要迟到了！|Wang Hao, can you go any faster? I'm going to be late!
+王浩: 这么早？你不是九点才上班吗？|This early? Don't you start at nine?
+林安: 今天去宁波！经理把时间提前了，六点半在楼下等我！|We're going to Ningbo today! The manager moved the time up. She'll be downstairs at six thirty!
+王浩: 再给我十分钟，我保证！|Ten more minutes, I promise!
+林安: 五分钟！|Five!
+王浩: 实在快不了，我刚洗头。咱们商量一下，八分钟。|I really can't, I just started on my hair. Let's talk about this. Eight minutes.
+林安: 六分钟！否则我就把热水关了！|Six! Or else I turn off the hot water!
+王浩: 好好好，我答应你！不过有一个条件：晚上你得带点儿宁波好吃的回来。|OK, OK, deal! But on one condition: you bring back something good to eat from Ningbo tonight.
+林安: 行行行，你赶快！|Fine, fine, just hurry!
+王浩: 林安，要是工厂那边不答应，你怎么办？|Alex, what'll you do if the factory doesn't agree?
+林安: 我现在没空想工厂！还有三分钟！|I have no time to think about the factory right now! Three minutes!
+王浩: 你今天肯定没问题。你看，我的速度都让你加快了一倍。|You'll definitely be fine today. Look, you've already doubled my speed.
+? 林安今天为什么这么着急？|Why is Alex in such a hurry today?
+- 他九点要上班|He starts work at nine
++ 经理六点半来接他|The manager is picking him up at 6:30
+- 他要赶高铁|He has a train to catch
+= 经理把时间提前了，六点半在楼下等我.
+? 他们最后说好了几分钟？|How many minutes do they settle on?
+- 十分钟|Ten
+- 八分钟|Eight
++ 六分钟|Six
+= 十, 五, 八, then 六分钟, and Wang Hao says 我答应你.
+? 王浩的条件是什么？|What is Wang Hao's condition?
++ 林安给他带好吃的|Alex brings him something good to eat
+- 明天他先洗澡|He gets the shower first tomorrow
+- 林安把热水关了|Alex turns off the hot water
+= 晚上你得带点儿宁波好吃的回来.
+## c
+scene: Saturday, at a secondhand bike stand near campus. Alex has decided to try out what he learned from Manager Zhou.
+林安: 老板，这辆自行车怎么卖？|Hi, how much is this bike?
+老板: 三百。骑两年，一公里都不会坏。|Three hundred. Ride it for two years, it won't let you down for a single kilometer.
+林安: 能打折吗？|Can you give me a discount?
+老板: 二百八，直接骑走。有了它，再堵车你也不怕。|Two eighty and you can ride it straight home. With this you'll never worry about traffic jams again.
+旁白: 林安想起周经理的办法，不说话了。五秒，十秒……|Alex remembers Manager Zhou's method and stops talking. Five seconds, ten…
+老板: ……小伙子，你没事儿吧？|… You all right, young man?
+旁白: 二十秒。林安还是不说话。|Twenty seconds. Alex still says nothing.
+老板: 你是不是有什么困难？有困难你就说。|Are you having some kind of trouble? If you are, just say so.
+林安: 没有没有，我在等你降价。|No, no. I'm waiting for you to lower the price.
+老板: 哈哈，谁教你的？|Haha, who taught you that?
+林安: 我们经理。上次她二十秒不说话，对方一个杯子就降了两块。|My manager. Last time she said nothing for twenty seconds, and the other side came down two yuan a cup.
+老板: 行，那我也降两块，二百七十八！要是还不接受，你就再站二十秒。|All right, then I'll come down two yuan too. Two seventy-eight! If you won't accept that, stand there for another twenty seconds.
+林安: ……我接受。|… I accept.
+? 林安为什么忽然不说话了？|Why does Alex suddenly stop talking?
+- 他身体不舒服|He isn't feeling well
+- 他觉得车不好，想走|He thinks the bike's no good and wants to leave
++ 他在等老板降价|He's waiting for the price to come down
+= He's copying Manager Zhou: 我在等你降价.
+? 老板一开始觉得林安怎么了？|What does the seller think at first?
++ 可能有困难|He may be in some kind of trouble
+- 很会买东西|He's a skilled bargainer
+- 不喜欢这辆车|He doesn't like the bike
+= 你没事儿吧？ and 你是不是有什么困难？
+? 沉默的二十秒让价格低了多少？|How much did the twenty seconds of silence save him?
+- 二十块|20 yuan
++ 两块|2 yuan
+- 二十二块|22 yuan
+= The first twenty yuan came from asking for a discount. Silence took it from 二百八 to 二百七十八.

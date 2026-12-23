@@ -16,7 +16,7 @@ Three in the morning. The buns at the back of the fridge had been there since Mo
 又|yòu|adv|again (already happened)|他昨天迟到了，今天又迟到了。|He was late yesterday, and he was late again today.|又来了, 又忘了, 又下雨了
 脸|liǎn|n|face|你的脸怎么这么红？是不是发烧了？|Why's your face so red? Have you got a fever?|洗脸, 脸红了, 圆脸
 腿|tuǐ|n|leg|踢完足球，我的腿疼了两天。|My legs ached for two days after playing football.|左腿, 腿疼, 长腿
-脚|jiǎo|n|foot|这双鞋太小，穿着脚疼。|These shoes are too small. They hurt my feet.|左脚, 洗脚, 脚下
+脚|jiǎo|n|foot|这双鞋太小了，走几步脚就疼。|These shoes are too small. My feet hurt after a few steps.|左脚, 洗脚, 脚下
 耳朵|ěrduo|n|ear|外面风太大，我的耳朵都红了。|It's so windy outside that my ears have gone red.|左耳朵, 耳朵疼, 大耳朵
 嘴|zuǐ|n|mouth|嘴里有东西的时候别说话。|Don't talk with your mouth full.|张开嘴, 嘴里
 担心|dānxīn|v|to worry|这么晚了他还没回来，我有点儿担心。|It's so late and he still isn't back. I'm a bit worried.|别担心, 为孩子担心
@@ -27,7 +27,7 @@ Three in the morning. The buns at the back of the fridge had been there since Mo
 香蕉|xiāngjiāo|n|banana|香蕉买多了，你拿几个走吧。|I bought too many bananas. Take a few with you.|一个香蕉, 吃香蕉
 发生|fāshēng|v|to happen|前面发生什么事了？怎么那么多人？|What's happened up ahead? Why are there so many people?|发生问题, 发生了变化
 半天|bàntiān|num|half a day; ages|他想了半天，还是没想起来我叫什么。|He thought for ages and still couldn't remember my name.|等了半天, 说了半天
-受|shòu|v|to receive, to be subject to|李老师的课很受学生欢迎，去晚了没有座位。|Mr Li's class is popular with students. Get there late and there are no seats.|受欢迎, 受影响
+受|shòu|v|to receive, to be subject to|李老师的课很受学生欢迎，去晚了没有座位。|Professor Li's class is popular with students. Get there late and there are no seats.|受欢迎, 受影响
 感到|gǎndào|v|to feel (an emotion or sensation)|朋友们都来看我，我感到特别高兴。|My friends all came to see me, and I felt really happy.|感到奇怪, 感到很累
 害怕|hàipà|v|to be afraid|小时候，我最害怕一个人睡觉。|When I was little, what scared me most was sleeping alone.|害怕考试, 别害怕
 ## story
@@ -46,7 +46,7 @@ Three in the morning. The buns at the back of the fridge had been there since Mo
 陈雨欣: 你终于醒了！你睡了八个小时，我们担心了半天。|You're awake at last! You've been asleep for eight hours. We've been worrying for ages.
 林安: 你们怎么都来了？我自己能照顾自己。|Why are you all here? I can look after myself.
 陈雨欣: 能照顾自己的人不会吃三天前的包子。来，吃个香蕉。|People who can look after themselves don't eat three-day-old buns. Here, have a banana.
-林安: 糟了，我还没跟李老师请假！|Oh no, I haven't asked Mr Li for leave!
+林安: 糟了，我还没跟李老师请假！|Oh no, I haven't asked Professor Li for leave!
 王浩: 放心吧，我帮你请了。他让你好好休息，还说……|Don't worry, I did it for you. He says to have a proper rest, and he also says…
 林安: 说什么？|What?
 王浩: 他说：“告诉林安，考试下个星期再考，包子别再吃了。”|He says, "Tell Alex he can take the exam next week, and no more buns."
@@ -67,7 +67,7 @@ Three in the morning. The buns at the back of the fridge had been there since Mo
 - 六个小时|Six hours
 + 八个小时|Eight hours
 = 你睡了八个小时. 半天 in the next sentence just means "ages".
-? 谁跟李老师请的假？|Who asked Mr Li for leave?
+? 谁跟李老师请的假？|Who asked Professor Li for leave?
 - 林安自己|Alex himself
 + 王浩|Wang Hao
 - 陈雨欣|Chen Yuxin
@@ -80,7 +80,7 @@ Three in the morning. The buns at the back of the fridge had been there since Mo
 ## natural
 你的身体怎么样？|你好点儿了吗？|Feeling any better?|What friends say to someone who's ill. 你的身体怎么样 sounds like a doctor or a letter.
 我将要请假一天。|老师，我想请一天假。|I'd like to ask for a day off.|Put the length inside: 请一天假. Give a brief reason afterwards.
-不要担心我。|没事儿，放心吧。|I'm fine, don't worry.|放心吧reassures the other person rather than telling them off for worrying.
+不要担心我。|没事儿，放心吧。|I'm fine, don't worry.|放心吧 reassures the other person rather than telling them off for worrying.
 ## fix
 他昨天没来，今天再没来。|他昨天没来，今天又没来。|It has already happened a second time, so 又. 再 looks ahead.
 今天太晚了，我们明天又去吧。|今天太晚了，我们明天再去吧。|A repeat or a delay in the future takes 再.
@@ -100,7 +100,7 @@ Phone your teacher. You've been ill since last night, you can't come to class, a
 A friend is in hospital. Send a caring message.|听说你住院了，我很担心。现在好点儿了吗？要听医生的话，好好休息，别想学习的事。我明天下午去看你，你想吃什么水果？香蕉行吗？
 ## reading
 title: 请假的邮件|An email asking for leave|emails
-李老师：|Dear Mr Li,
+李老师：|Dear Professor Li,
 您好！我是二班的林安。昨天王浩已经帮我跟您请了一天假，可是医生说我还得再休息两天，所以我想自己给您写一封邮件。|I'm Alex Lin from Class Two. Wang Hao asked you for a day's leave for me yesterday, but the doctor says I need two more days' rest, so I wanted to write to you myself.
 我星期三晚上吃了坏包子，发烧发到三十九度，在医院住了一天。现在已经出院了，不发烧了，只是腿没有力气，走几步就累。雨欣每天给我带香蕉，我现在一看见香蕉就有点儿害怕。|On Wednesday night I ate some bad buns, my temperature went up to 39, and I spent a day in hospital. I'm out now and the fever's gone. It's just that my legs are weak, and I'm tired after a few steps. Yuxin brings me bananas every day, and by now the sight of one frightens me a little.
 我想再请两天假，下星期一回去上课。没上的课，我会请雨欣帮我；没考的试，您说什么时候考，我就什么时候考。|I'd like to ask for two more days and come back to class next Monday. Yuxin will help me with the classes I've missed. As for the exam, I'll take it whenever you say.
@@ -111,7 +111,7 @@ title: 请假的邮件|An email asking for leave|emails
 你的邮件写得很清楚，只有一个地方我想再问问：你说你“吃了坏包子”，是包子坏，还是你坏？|Your email is very clear. There's just one thing I'd like to ask again: you say you "ate bad buns". Was it the buns that were bad, or you?
 食物放久了，我们说“坏了”，“坏了的包子”。“坏包子”听起来像包子做了什么坏事。|When food has been kept too long, we say it has "gone bad", so 坏了的包子. A 坏包子 sounds as if the bun had done something wicked.
 考试下星期三下午两点，在我办公室。身体最重要，汉语第二。|The exam is next Wednesday at 2 p.m. in my office. Health comes first. Chinese comes second.
-李老师|Mr Li
+李老师|Professor Li
 ## readcheck
 ? 林安为什么又写了一封邮件？|Why is Alex writing, when leave had already been arranged?
 - 王浩忘了请假|Wang Hao forgot to ask
@@ -123,7 +123,7 @@ title: 请假的邮件|An email asking for leave|emails
 - 还在医院里|He's still in hospital
 - 已经跟平时一样了|He's completely back to normal
 = 不发烧了，只是腿没有力气，走几步就累.
-? 李老师觉得邮件里什么有意思？|What amuses Mr Li about the email?
+? 李老师觉得邮件里什么有意思？|What amuses Professor Li about the email?
 - 林安写了很多错字|Alex wrote lots of wrong characters
 - 林安想星期一考试|Alex wants the exam on Monday
 + “坏包子”这个说法|The phrase 坏包子

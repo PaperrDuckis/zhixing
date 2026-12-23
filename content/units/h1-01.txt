@@ -22,7 +22,7 @@ Monday morning at Pudong Airport. Alex has just landed after a very long flight.
 中文|Zhōngwén|n|Chinese (language, written or spoken)|你看，这本书是中文的。|Look, this book is in Chinese.|中文书, 中文名字
 说|shuō|v|to speak; to say|您说什么？我没听见。|What did you say? I didn't hear.|说汉语, 你说
 学生|xuésheng|n|student|这儿的学生都住在学校里。|The students here all live on campus.|大学生, 男学生
-大学生|dàxuéshēng|n|university student|他不是中学生，他是大学生。|He isn't a high-school student, he's at university.|一个大学生, 大学生活
+大学生|dàxuéshēng|n|university student|他不是中学生，他是大学生。|He isn't a high-school student, he's in college.|一个大学生, 大学生活
 飞机|fēijī|n|plane|飞机上的饭不太好吃。|The food on the plane isn't great.|坐飞机, 飞机票
 很|hěn|adv|very (often just links subject and adjective)|上海很大，人也很多。|Shanghai is big, and there are a lot of people.|很好, 很多, 很大
 高兴|gāoxìng|adj|happy; pleased|你能来，我真高兴！|I'm so glad you could come!|很高兴, 不高兴
@@ -45,7 +45,7 @@ Monday morning at Pudong Airport. Alex has just landed after a very long flight.
 林安: 不，不，我还在学。|No, no, I'm still learning.
 王浩: 没关系，在这儿大家都说汉语。你吃早饭了吗？|Never mind, everyone speaks Chinese here. Have you had breakfast?
 林安: 吃了，我在飞机上吃了。|I have, I ate on the plane.
-王浩: 你吃了，我没吃！我们去吃饭吧！|You've eaten. I haven't! Let's go and eat!
+王浩: 你吃了，我没吃！我们去吃饭吧！|You've eaten. I haven't! Let's go eat!
 ## check
 ? 林安是哪国人？|What nationality is Alex?
 - 中国人|Chinese
@@ -71,9 +71,9 @@ Monday morning at Pudong Airport. Alex has just landed after a very long flight.
 我的名字是林安。|我叫林安。|I'm Lin An.|Both are correct. 我叫… is what people say when they introduce themselves; 我的名字是… sounds like a form being read aloud.
 不客气。|没事儿。|No problem.|不客气 is polite and always safe. Between friends, 没事儿 is lighter and very common.
 ## fix
-我是很高兴。|我很高兴。|Adjectives don't take 是. Use 很 to link the person and the feeling.
+我是很高兴。|我很高兴。|In a plain statement adjectives don't take 是. Use 很 to link the person and the feeling.
 你叫什么名字吗？|你叫什么名字？|什么 already makes it a question, so there is no 吗.
-他美国人。|他是美国人。|Two nouns need 是 between them.
+他老师。|他是老师。|Two nouns need 是 between them.
 ## translate
 Are you Chinese?|你是中国人吗？/ 您是中国人吗？
 He isn't a teacher, he's a student.|他不是老师，他是学生。/ 他不是老师，是学生。

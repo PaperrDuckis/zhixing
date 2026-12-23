@@ -1,0 +1,43 @@
+## a
+scene: Monday, late afternoon, in 608. 王浩 wakes up from a nap and isn't sure what day it is.
+王浩: 林安，现在几点？|Alex, what time is it?
+林安: 五点半。|Five thirty.
+王浩: 五点半！我五点上课！|Five thirty! I have class at five!
+林安: 今天你不上课。|You don't have class today.
+王浩: 今天不是星期二吗？|Isn't it Tuesday?
+林安: 不是，今天九月一号，星期一。|No, it's Monday, September first.
+王浩: 好，好……二号你几点上课？|Phew, OK… What time's your class on the second?
+林安: 八点上课，十点下课。|It starts at eight and gets out at ten.
+王浩: 八点？八点不好！你和老师说一下！|Eight? Eight's no good! Have a word with your professor!
+? 今天星期几？|What day is it?
+- 星期天|Sunday
+- 星期二|Tuesday
++ 星期一|Monday
+= 王浩 thinks it's 星期二, but Alex says 今天九月一号，星期一.
+? 林安二号几点下课？|What time does Alex's class end on the second?
++ 十点|Ten
+- 八点|Eight
+- 五点半|Five thirty
+= 八点上课，十点下课: it starts at eight and ends at ten.
+## c
+scene: 陈雨欣 and Alex are setting up their first language exchange. She gets up early. He does not.
+陈雨欣: 林安，我们星期几说汉语？|Alex, what day should we practice Chinese?
+林安: 星期四下午我三点半下课。星期五，好吗？|Thursday afternoon I have class till three thirty. How's Friday?
+陈雨欣: 好，星期五上午七点！|Great, Friday morning at seven!
+林安: 七点？七点不好。十点，好吗？|Seven? Seven's no good. How about ten?
+陈雨欣: 十点不好。八点！|Ten's no good. Eight!
+林安: 九点！|Nine!
+陈雨欣: 八点半！|Eight thirty!
+林安: 八点五十！|Eight fifty!
+陈雨欣: 好，八点五十。你是学生，我是老师！|Fine, eight fifty. But you're the student and I'm the teacher!
+林安: 对，对，陈老师！|Yes, yes, Professor Chen!
+? 他们星期五几点说汉语？|What time will they practice Chinese on Friday?
+- 八点半|Eight thirty
++ 八点五十|Eight fifty
+- 九点|Nine
+= Alex's last offer is 八点五十, and 陈雨欣 says 好，八点五十.
+? 林安星期四几点下课？|What time does Alex get out of class on Thursday?
+- 一点半|One thirty
+- 十点|Ten
++ 三点半|Three thirty
+= He says 星期四下午我三点半下课.

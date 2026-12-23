@@ -9,9 +9,9 @@ Early January. The exam is tomorrow morning, and three students are sharing one 
 考|kǎo|v|to test; to take (an exam)|这次你考得怎么样？|How did you do in the exam this time?|考汉语, 考得好, 考我
 准备|zhǔnbèi|v|to prepare, to get ready|你准备好了吗？我们要出门了。|Are you ready? We're about to leave.|准备考试, 准备晚饭
 题|tí|n|question (in a test), problem|这个题我不会做，你教教我。|I can't do this question. Show me how.|考试题, 做题, 第一题
-笔|bǐ|n|pen, pencil|你有笔吗？我想写个电话号码。|Have you got a pen? I want to write down a phone number.|一支笔, 红笔
+笔|bǐ|n|pen, pencil|你有笔吗？我想写个电话号码。|Do you have a pen? I want to write down a phone number.|一支笔, 红笔
 书包|shūbāo|n|school bag, backpack|孩子的书包比他自己还大。|The child's school bag is bigger than he is.|一个书包, 在书包里
-每|měi|pron|every, each|他每个月都给爷爷打电话。|He phones his grandpa every month.|每天, 每个人, 每次
+每|měi|pron|every, each|他每个月都给爷爷打电话。|He calls his grandpa every month.|每天, 每个人, 每次
 班|bān|n|class (group of students); shift|我们班有八个国家的学生。|There are students from eight countries in our class.|一班, 我们班, 上班
 教室|jiàoshì|n|classroom|教室里怎么一个人都没有？|Why is there nobody in the classroom?|去教室, 一间教室
 里面|lǐmiàn|n|inside|你猜猜，这个包里面有什么？|Guess what's inside this bag.|在里面, 房间里面
@@ -25,12 +25,12 @@ Early January. The exam is tomorrow morning, and three students are sharing one 
 陈雨欣: 好，我来考考你们。第一题：“我去过北京”和“我去了北京”，意思一样吗？|Right, let me test you. Question one: do 我去过北京 and 我去了北京 mean the same thing?
 林安: 不一样！“去过”是说以前有这样的事，“去了”是说他去了，可能还没回来。|No! 去过 means it has happened before. 去了 means he went, and maybe he isn't back yet.
 陈雨欣: 不错！王浩，你别笑，你来做第二题。|Not bad! Wang Hao, stop laughing. You do question two.
-王浩: 我？我又不考汉语。我明天考运动。|Me? I'm not taking the Chinese exam. Mine's sports science.
+王浩: 我？我又不考汉语。我明天考体育。|Me? I'm not taking the Chinese exam. Mine's PE.
 苏菲: 那你的考试没有我们的难吧？|So your exam isn't as hard as ours?
-王浩: 谁说的？我要跑步，还要写一个小时的题！|Says who? I have to run, and then write answers for an hour!
+王浩: 谁说的？我要跑步，还要做一个小时的题！|Says who? I have to run, and then write answers for an hour!
 林安: 那你准备了多长时间？|So how long have you been preparing?
 王浩: 我今天准备了一个下午。你看，我的书包都满了！|I spent all afternoon preparing. Look, my bag's completely full!
-陈雨欣: 这么认真？书包里面是什么书？|That hard-working? What books have you got in there?
+陈雨欣: 这么认真？书包里面是什么书？|That serious? What books do you have in there?
 旁白: 王浩打开书包。里面没有书，也没有笔，有六个包子、四个苹果，还有四杯奶茶。|Wang Hao opens the bag. There are no books and no pens inside. There are six buns, four apples and four bubble teas.
 王浩: 每个人一杯！不吃饭怎么考试啊？|One each! How can you take an exam on an empty stomach?
 林安: 王浩，你准备得比我们都好。|Wang Hao, you're better prepared than any of us.
@@ -47,9 +47,9 @@ Early January. The exam is tomorrow morning, and three students are sharing one 
 = 我还是没有苏菲写得好: "I'm still not as good as Sophie at writing."
 ? 王浩明天考什么？|What exam does Wang Hao have tomorrow?
 - 汉语|Chinese
-+ 运动|Sports science
++ 体育|PE
 - 他明天不考试|He has no exam
-= 我又不考汉语。我明天考运动.
+= 我又不考汉语。我明天考体育.
 ? 王浩的书包里没有什么？|What isn't in Wang Hao's bag?
 - 吃的|Food
 - 喝的|Drinks
@@ -62,10 +62,10 @@ Early January. The exam is tomorrow morning, and three students are sharing one 
 ## fix
 我不比他那么高。|我没有他那么高。/ 我没有他高。|"Not as … as" is 没有, with an optional 那么. 不比 doesn't go with 那么.
 昨天我学习汉语了三个小时。|昨天我学了三个小时汉语。/ 昨天我学汉语学了三个小时。|The time goes right after the verb, not after the object. Or say the verb twice: 学汉语学了三个小时.
-每学生都要考试。|每个学生都要考试。|每 needs a measure word: 每个学生, 每个班. Only 天, 年, 周 and 分钟 go straight after it.
+每学生都要考试。|每个学生都要考试。|每 needs a measure word: 每个学生, 每个班. Words that already work as measures, such as 天, 年, 周 and 分钟, go straight after it.
 ## translate
 This exam wasn't as hard as the last one.|这次考试没有上次难。/ 这次考试没有上次那么难。/ 这次考试没有上次的难。/ 这次考试没有上次的那么难。/ 这个考试没有上个难。
-I've been studying Chinese for seven years.|我学汉语学了七年了。/ 我学了七年汉语了。/ 我学了七年的汉语了。/ 我汉语学了七年了。/ 我学中文学了七年了。/ 我学了七年中文了。
+I've been studying Chinese for seven years.|我学汉语学了七年了。/ 我学了七年汉语了。/ 我学了七年的汉语了。/ 我汉语学了七年了。/ 我学中文学了七年了。/ 我学了七年中文了。/ 我学汉语七年了。/ 我学中文七年了。/ 我学习汉语七年了。
 Are you ready?|你准备好了吗？/ 你们准备好了吗？/ 准备好了吗？/ 您准备好了吗？
 How do you do this question?|这个题怎么做？/ 这道题怎么做？/ 这题怎么做？
 He isn't as tall as his younger sister.|他没有他妹妹高。/ 他没有妹妹高。/ 他没有他妹妹那么高。/ 他没有妹妹那么高。
@@ -78,7 +78,7 @@ Invite classmates to a study group: where, when, how long, and what to bring.|�
 ## reading
 title: 汉语考试，大家看这里！|Chinese exam: please read!|exam notice
 一班、二班的同学们：|To all students in Classes 1 and 2:
-明天上午九点考试，考一个半小时，十点半完。|The exam is tomorrow at 9 a.m. It lasts an hour and a half and finishes at 10.30.
+明天上午九点考试，考一个半小时，十点半结束。|The exam is tomorrow at 9 a.m. It lasts an hour and a half and finishes at 10:30.
 一班在二零三教室，二班在二零五教室。二班的教室没有一班的大，请大家早点儿来。|Class 1 is in Room 203 and Class 2 in Room 205. Class 2's room isn't as big as Class 1's, so please come early.
 每个人准备两支黑色的笔，别用红色的。|Each person needs two black pens. Don't use red.
 手机和书都放在书包里面，书包放在教室前面。|Put phones and books in your bag, and leave your bag at the front of the room.

@@ -1,0 +1,60 @@
+## a
+scene: Eleven that night. Liu Jie has gone home and Alex is alone with the spreadsheets when Wang Hao walks in carrying a bag.
+王浩: 晚餐来了！你们公司的灯还亮着呢。|Dinner's here! Your office still has its lights on.
+林安: 你怎么来了？太好了，我都快饿死了！|What are you doing here? Thank goodness, I'm starving to death!
+王浩: 你说要加班到十二点，我就知道你没吃。这可不是快餐，是张阿姨做的。|You said you were working till twelve, so I knew you hadn't eaten. And this isn't fast food. Auntie Zhang made it.
+林安: 她那儿十点就关门了吧？|Doesn't she close at ten?
+王浩: 关了。一听说你加班，她又把火打开了。她说：“晚点儿就晚点儿吧，年轻人不能光吃面包。”|She was closed. When she heard you were working late, she turned the stove back on. She said, "So I'll be late. Young people can't live on bread."
+林安: 我头痛得厉害，一闻这个味道，轻松多了。|I've had a terrible headache, but one sniff of this and I feel better already.
+王浩: 还剩多少啊？|How much have you got left?
+林安: 四张表。你困了吧？你睡你的，我做完叫你。|Four tables. You're sleepy, right? You go ahead and sleep. I'll wake you when I'm done.
+王浩: 行，那我躺这儿。这个沙发够大，真舒服。|OK, I'll lie down here. This sofa's big enough. So comfy.
+林安: 那是经理的沙发！|That's the manager's sofa!
+王浩: 经理的就经理的吧，这么晚了她还能来？|So it's the manager's. She's not coming in this late, is she?
+林安: 上个星期三，她十一点半回来取过文件。|Last Wednesday she came back at eleven thirty for a file.
+王浩: ……那我还是坐着睡吧。|… Then I'll sleep sitting up.
+? 晚餐是谁做的？|Who made the dinner?
+- 王浩|Wang Hao
++ 张阿姨|Auntie Zhang
+- 一家快餐店|A fast food place
+= 这可不是快餐，是张阿姨做的. Wang Hao only brought it.
+? 林安还要做什么？|What does Alex still have to do?
+- 给刘杰打电话|Call Liu Jie
+- 帮经理取文件|Get a file for the manager
++ 做完四张表|Finish four tables
+= 还剩多少？——四张表.
+? 王浩为什么不躺着睡了？|Why does Wang Hao decide not to lie down?
++ 他怕周经理忽然回来|He's afraid Manager Zhou might walk in
+- 沙发不够大|The sofa isn't big enough
+- 他忽然不困了|He suddenly isn't sleepy
+= She came back at 11:30 at night only last week.
+## c
+scene: Saturday. Liu Jie calls from Chengdu, where he's supposed to be resting and looking after his mother.
+刘杰: 林安，货到了吗？|Alex, are the goods in?
+林安: 周经理说了，你一问货，我就挂电话。|Manager Zhou said that if you ask about the goods, I hang up.
+刘杰: 好好好，不问了。我昨天夜里睡了十一个小时！|OK, OK, I won't ask. I slept eleven hours last night!
+林安: 没做梦吧？|No dreams, I hope?
+刘杰: 做了，还是杯子。不过这次我没数，我在梦里用它喝茶。|I had one. Cups again. But this time I wasn't counting them. I was drinking tea out of one.
+林安: 这个梦好！你妈妈怎么样？|Now that's a good dream! How's your mom?
+刘杰: 醒着的时候，老是说我瘦了，不断地给我拿吃的。我们俩到底谁是病人啊？|Whenever she's awake, she keeps telling me I've gotten thin and keeps handing me food. Which one of us is the patient?
+林安: 那你就吃你的吧，活儿我们来干。|Then you just eat. We'll do the work.
+刘杰: 林安，那天我对你发脾气，心里一直不好受。|Alex, I lost my temper with you that day, and I've felt bad about it ever since.
+林安: 发了就发了吧。你那天是困的，心情能好吗？|So you lost it. You were exhausted. Who'd be in a good mood?
+刘杰: 谢谢你。……那，货到底到了没有？|Thanks. … So, did the goods come or not?
+林安: 再见，刘杰。|Goodbye, Liu Jie.
+刘杰: 哎哎哎，别挂！我就暂时问这一次！|Hey, hey, don't hang up! I'll only ask this once, for now!
+? 周经理让林安怎么做？|What did Manager Zhou tell Alex to do?
+- 每天给刘杰打电话|Call Liu Jie every day
+- 把货的情况告诉刘杰|Keep Liu Jie posted on the goods
++ 刘杰一问工作就挂电话|Hang up if Liu Jie asks about work
+= 你一问货，我就挂电话.
+? 刘杰昨天夜里梦见了什么？|What did Liu Jie dream about last night?
++ 用杯子喝茶|Drinking tea from a cup
+- 数不完的杯子|Endless cups to count
+- 妈妈给他拿吃的|His mother bringing him food
+= 这次我没数，我在梦里用它喝茶. The counting was his old nightmare.
+? 刘杰为什么心里不好受？|What has Liu Jie been feeling bad about?
+- 他妈妈说他瘦了|His mother says he's thin
++ 他对林安发过脾气|He lost his temper with Alex
+- 货还没有到|The goods haven't come
+= 那天我对你发脾气，心里一直不好受.

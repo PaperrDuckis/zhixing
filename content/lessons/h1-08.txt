@@ -1,0 +1,42 @@
+## a
+scene: 王浩 has left Alex a note on the desk. Alex can read Chinese, but he can't read this.
+林安: 王浩，这是你写的字吗？|Wang Hao, did you write this?
+王浩: 对，我写的。|Yep, that's mine.
+林安: 你能读一下吗？这个字我不会读。|Can you read it out? I can't read this character.
+王浩: 可以！“包子……包子……”|Sure! "The buns… the buns…"
+林安: 你写的汉字，你也不会读？|You wrote it, and you can't read it either?
+王浩: 陈雨欣，你会不会读？|Chen Yuxin, can you read it?
+陈雨欣: 会。“包子在桌子上，你可以吃。”|Yes. "The buns are on the table. You can eat them."
+林安: 桌子上？桌子上有书，有杯子……|On the table? There are books on the table, there's a cup…
+王浩: 对不起！我会写，也会吃！|Sorry! I can write, and I can eat too!
+? 谁会读这些字？|Who can read the note?
+- 林安|Alex
+- 王浩|Wang Hao
++ 陈雨欣|Chen Yuxin
+= Alex says 我不会读 and 王浩 gets stuck. 陈雨欣 says 会 and reads it out.
+? 王浩写了什么？|What did Wang Hao write?
++ 你可以吃包子|You can eat the buns
+- 你可以买包子|You can buy buns
+- 你不可以吃包子|You can't eat the buns
+= The note says 包子在桌子上，你可以吃. The trouble is that he has already eaten them.
+## c
+scene: At 老张面馆, a small boy at the next table is doing his writing homework. Alex needs help with the menu.
+林安: 小朋友，我想问一下，这个字怎么读？|Hey, buddy, can I ask you something? How do you read this character?
+小朋友: 哥哥，你不会读？你不是大学生吗？|You can't read it? Aren't you a college student?
+林安: 我会一点儿汉语，还在学习。|I know a little Chinese. I'm still learning.
+小朋友: 这个字读“饺”，“饺子”的“饺”。|It's "jiǎo", like in "jiǎozi", dumplings.
+林安: 谢谢！你的字很好看。你是中学生吗？|Thanks! Your handwriting's really nice. Are you in middle school?
+小朋友: 不，我是小学生，今年七岁！|No, I'm in elementary school. I'm seven!
+林安: 七岁！你还学什么？|Seven! What else are you learning?
+小朋友: 还学英语。哥哥，这个字怎么读？|English. Hey, how do you read this one?
+林安: 英语？你问，你问！这个我会！|English? Ask away! This one I know!
+? 林安问什么？|What does Alex ask about?
+- 饺子怎么做|How to make dumplings
++ 一个字怎么读|How to read a character
+- 小学在哪儿|Where the elementary school is
+= His question is 这个字怎么读？
+? 小朋友是什么人？|Who is the boy?
+- 大学生|A college student
+- 中学生|A middle school student
++ 小学生|An elementary school student
+= Alex guesses 中学生, but he says 我是小学生，今年七岁.

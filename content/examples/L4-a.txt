@@ -4,40 +4,40 @@
 对|电影里那对老夫妻，让我想起了爷爷奶奶。|The old couple in the film reminded me of my grandparents.
 好|你把地址发给我，我好早点儿出门。|Send me the address so I can set off in good time.
 好|我给他打了好几次电话，都没人接。|I called him several times, but nobody picked up.
-叫|楼下有人叫你，快去看看是谁。|Someone's calling you from downstairs. Go and see who it is.
+叫|你点的外卖叫别人拿走了，快给店里打个电话。|Someone else walked off with your takeout. Call the restaurant, quick.
 叫|雨太大了，咱们还是叫个车吧。|It's raining too hard. Let's just call a car.
-日|苏州离上海很近，很适合一日游。|Suzhou is close to Shanghai, so it's perfect for a day trip.
+日|苏州离上海不远，很适合一日游。|Suzhou is close to Shanghai, so it's perfect for a day trip.
 日|这家店每日只做一百个面包，去晚了就没了。|This shop only bakes a hundred loaves a day. Get there late and they're gone.
 一下|灯一关，屋子里一下就黑了。|The moment the light went off, the room was suddenly dark.
 一下|听到这个消息，他一下站了起来。|When he heard the news, he shot to his feet.
 真|这张画是真的还是假的，我看不出来。|I can't tell whether this painting is real or fake.
 真|你说的是真话吗？我怎么不太相信？|Are you telling the truth? Why do I not quite believe it?
-从|火车从桥上开过去的时候，孩子们都在看。|The children were all watching as the train went over the bridge.
+从|她从没坐过船，刚上船就有点儿紧张。|She'd never been on a boat before, and she got a little nervous the moment she stepped aboard.
 从|从我的经验来看，提前一个小时出发就够了。|In my experience, leaving an hour early is enough.
-等1|等我下了班，咱们再慢慢聊。|Let's have a proper talk once I've finished work.
+等1|等我下了班，咱们再慢慢聊。|Let's have a real chat once I've finished work.
 等1|等大家都到了，经理才开始说奖金的事。|Only when everyone had arrived did the manager bring up the bonuses.
-点2|这是找您的钱，您点一下。|Here's your change. Please count it.
+点2|你点一下这个网址，就能看到昨天的照片。|Click this link and you'll see yesterday's photos.
 点2|生日蛋糕来了，谁去把蜡烛点上？|The birthday cake's here. Who's going to light the candles?
 间|同事间有不同的看法，这很正常。|It's perfectly normal for colleagues to see things differently.
-间|两个城市间的高铁，每十分钟就有一趟。|There's a high-speed train between the two cities every ten minutes.
+间|两国间的航班越来越多，机票也便宜了。|There are more and more flights between the two countries, and tickets have gotten cheaper too.
 绿色|现在越来越多的人选择绿色出行，骑车上班。|More and more people are choosing greener ways to travel and biking to work.
 绿色|这家超市专门卖绿色食品，价格稍微高一点儿。|This supermarket specializes in eco-friendly food, so it costs a little more.
 每|每到周末，这条街上就特别热闹。|Every weekend, this street gets really lively.
 每|每过一站，他都要看一次手机。|He checked his phone every time we passed a station.
 让|麻烦您让一下，我要下车。|Excuse me, could you let me through? This is my stop.
-让|两个孩子都想要那个红苹果，最后哥哥让给了弟弟。|Both kids wanted the red apple, but in the end the older brother let the younger one have it.
+让|我的帽子让风吹到河里去了。|My hat got blown into the river by the wind.
 关系|这次面试关系到我能不能留在上海。|Whether I can stay in Shanghai depends on this interview.
 关系|食品安全关系到每一个家庭。|Food safety affects every single family.
 节|这列火车有十六节车厢，我们在最后一节。|This train has sixteen cars, and we're in the last one.
 节|这个节你打算在哪儿过，回老家吗？|Where are you spending the holiday? Are you going back to your hometown?
 老|你怎么老忘带钥匙？这个星期都第三次了。|Why do you keep forgetting your keys? That's the third time this week.
 老|最近老下雨，衣服三天都干不了。|It's been raining constantly, and clothes don't dry even after three days.
-怕|我没告诉妈妈生病的事，怕她担心。|I didn't tell my mom I was sick, in case she worried.
+怕|我没告诉妈妈生病的事，怕她担心。|I didn't tell my mom I was sick because I didn't want her to worry.
 怕|他怕路上堵车，提前一个小时就出门了。|Worried about traffic, he left an hour early.
 像|像饺子、包子这样的东西，北方人常常吃。|People in the north often eat things like dumplings and steamed buns.
 像|像他这么认真的学生，哪个老师不喜欢？|What teacher wouldn't like a student as conscientious as him?
 啊|啊，我把护照忘在酒店了！|Oh no, I left my passport at the hotel!
-啊|啊？你说什么？这儿太吵了，我没听清楚。|Huh? What did you say? It's so noisy here that I didn't catch it.
+啊|他房间里书啊、衣服啊、袜子啊，放得到处都是。|Books, clothes, socks: his stuff is all over his room.
 爱情|这部电影讲的是两个大学生的爱情故事。|The film tells the love story of two college students.
 爱情|奶奶说，爱情不是一句话，是几十年的日子。|Grandma says love isn't a sentence; it's decades of everyday life.
 爱心|他很有爱心，常常去照顾小区里的猫。|He's very caring and often looks after the cats in the neighborhood.
@@ -53,8 +53,8 @@
 按照|按照地图上说的，那家书店应该就在前面。|According to the map, that bookstore should be right up ahead.
 按照|按照计划，我们下周就要搬到新办公室。|According to the plan, we move into the new office next week.
 白酒|爷爷吃饭的时候喜欢喝一小杯白酒。|Grandpa likes a small glass of baijiu with his meals.
-白酒|我第一次喝白酒，才一口脸就红了。|The first time I drank baijiu, my face went red after just one sip.
-棒|你的中文真棒，我还以为你在这儿长大的。|Your Chinese is awesome. I thought you'd grown up here.
+白酒|我第一次喝白酒，才喝了一口，脸就红了。|The first time I drank baijiu, my face went red after just one sip.
+棒|你的中文真棒，我还以为你是在这儿长大的。|Your Chinese is awesome. I thought you'd grown up here.
 棒|昨天的演出棒极了，观众都不想离开。|Yesterday's show was fantastic; nobody in the audience wanted to leave.
 办公|他不喜欢去公司，常常在咖啡馆办公。|He doesn't like going to the office and often works in a café.
 办公|这栋楼一到五层是商场，上面都是办公的地方。|Floors one to five of this building are a mall; everything above is office space.
@@ -63,7 +63,7 @@
 办事|他这个人办事很认真，你放心吧。|He's very careful in everything he does, so don't worry.
 办事|我下午要去银行办事，可能晚一点儿回公司。|I have some business at the bank this afternoon, so I may be back at the office late.
 抱|孩子睡着了，爸爸抱着他上了楼。|The child had fallen asleep, so his dad carried him upstairs.
-抱|她一出机场就抱住了来接她的妈妈。|As soon as she came out of the airport she hugged her mom, who'd come to meet her.
+抱|她一出机场就抱住了来接她的妈妈。|As soon as she came out of the airport, she hugged her mom, who had come to pick her up.
 保护|为了保护眼睛，他每看一个小时书就休息一会儿。|To protect his eyes, he takes a break after every hour of reading.
 保护|这些老房子有一百多年历史，政府一直在保护。|These old houses are over a hundred years old, and the government has been protecting them.
 报考|我妹妹打算报考上海的大学。|My younger sister plans to apply to a university in Shanghai.
@@ -71,7 +71,7 @@
 报名|游泳班明天开始报名，你去不去？|Sign-up for the swimming class opens tomorrow. Are you going?
 报名|想当志愿者的同学，请在星期五以前报名。|Students who want to volunteer, please sign up by Friday.
 抱歉|真抱歉，让您等了这么久。|I'm so sorry to have kept you waiting so long.
-抱歉|售票员抱歉地告诉我们，票已经卖完了。|The ticket clerk told us apologetically that tickets were sold out.
+抱歉|售票员抱歉地告诉我们，票已经卖完了。|The ticket clerk apologetically told us that the tickets were sold out.
 保证|我保证，下次再也不迟到了。|I promise I'll never be late again.
 保证|这家店保证水果新鲜，不甜可以退钱。|This shop guarantees its fruit is fresh: if it isn't sweet, you get your money back.
 倍|上海的房租差不多是我老家的三倍。|Rent in Shanghai is about three times what it is in my hometown.
@@ -86,7 +86,7 @@
 笨|这个办法虽然有点儿笨，但是很有用。|It's not the cleverest method, but it works.
 本科|他本科读的是历史，后来才开始学法律。|He studied history as an undergraduate and only took up law later.
 本科|这家公司只要本科以上的毕业生。|This company only takes graduates with a bachelor's degree or higher.
-本来|我本来想早点儿睡，结果看手机看到了半夜。|I meant to go to bed early, but ended up on my phone until midnight.
+本来|我本来想早点儿睡，结果看手机看到了半夜。|I meant to go to bed early, but I ended up on my phone until the middle of the night.
 本来|这件事本来就不是你的错，别难过了。|This was never your fault in the first place. Don't be upset.
 便于|这种小伞又轻又短，便于放在包里。|These small umbrellas are light and short, so they fit easily in a bag.
 便于|请在文件上写好日期，便于以后查找。|Please date the documents so they're easy to find later.
@@ -117,7 +117,7 @@
 鼻子|外面太冷了，你看，我的鼻子都红了。|It's freezing out there. Look, my nose has gone red.
 鼻子|这只狗的鼻子特别好，行李里有吃的它都知道。|This dog has an amazing nose. It knows if there's food in your luggage.
 播放|电梯里一直在播放同一个广告。|They play the same ad over and over in the elevator.
-播放|这个视频上网才两天，已经播放了一百万次。|The video has only been online for two days and already has a million plays.
+播放|视频发到网上才两天，就播放了一百万次。|The video has only been online for two days, and it already has a million views.
 博士|她读完博士就留在学校当老师了。|After finishing her PhD, she stayed on at the university to teach.
 博士|我们组有三位博士，可是没人会修打印机。|We have three PhDs in our group, but nobody can fix the printer.
 步|从宿舍到教室只有几百步，走着去就行。|It's only a few hundred steps from the dorm to the classroom. You can just walk.
@@ -143,10 +143,10 @@
 不过|这家饭馆有点儿远，不过菜特别好吃。|This restaurant is a bit far, but the food is really good.
 不过|别紧张，这不过是一次小考试。|Relax, it's only a small quiz.
 不仅|这条路不仅近，而且两边都是树。|This way is not only shorter but also lined with trees.
-不仅|学外语不仅要多听，还要敢说。|To learn a language you need not only to listen a lot but also to dare to speak.
+不仅|学外语不仅要多听，还要敢说。|Learning a language takes more than a lot of listening; you also have to be brave enough to speak.
 不论|不论刮风还是下雨，她都骑车上班。|Wind or rain, she bikes to work.
 不论|不论年龄大小，谁都可以报名参加。|Anyone can sign up, whatever their age.
-不满|客人对房间的卫生很不满，要求换一间。|The guest was unhappy with how clean the room was and asked to change.
+不满|客人对房间的卫生很不满，要求换一间。|The guest was very unhappy with how dirty the room was and asked to change rooms.
 不满|你心里有什么不满，可以直接告诉我。|If you're unhappy about something, you can tell me directly.
 部门|我们部门只有五个人，中午常常一起吃饭。|There are only five of us in our department, and we often have lunch together.
 部门|他先在技术部门工作，后来才当上经理。|He started out in the tech department and only later became a manager.
@@ -180,7 +180,7 @@
 超过|我弟弟才十五岁，个子已经超过我了。|My little brother is only fifteen and he's already taller than me.
 茶叶|朋友从杭州给我带了一盒新茶叶。|A friend brought me a box of fresh tea from Hangzhou.
 茶叶|这种茶叶不能用太热的水，八十度就行。|Don't use water that's too hot for this tea; eighty degrees Celsius is fine.
-差（一）点儿|早上差点儿坐错车，幸亏看了一眼站名。|I almost got on the wrong bus this morning. Luckily, I glanced at the stop name.
+差（一）点儿|早上差点儿坐错车，幸亏看了一眼车号。|I almost got on the wrong bus this morning. Luckily, I glanced at the bus number.
 差（一）点儿|他差一点儿就拿到了第一名，真可惜。|He came so close to winning first place. What a shame.
 查找|在这个网站上可以查找各个大学的信息。|You can look up information on every university on this website.
 查找|他在图书馆查找了一下午，才找到那篇文章。|He searched the library all afternoon before he found that article.
@@ -197,7 +197,7 @@
 成为|我从小就希望成为一名记者。|I've wanted to be a journalist since I was little.
 成为|几年以后，这个小村成为了有名的旅游景点。|A few years later, the little village became a famous tourist spot.
 乘坐|乘坐电梯时，请照顾好老人和孩子。|When riding the elevator, please look after children and the elderly.
-乘坐|乘坐高铁去北京，最快只要四个多小时。|By high-speed train, it takes just over four hours to get to Beijing at the fastest.
+乘坐|从上海乘坐高铁去北京，最快只要四个多小时。|By high-speed train, it takes just over four hours to get from Shanghai to Beijing at the fastest.
 车速|前面有学校，请把车速降下来。|There's a school ahead. Please slow down.
 车速|雪天路不好走，车速不能太快。|The roads are bad in the snow, so you can't drive too fast.
 车位|周末商场的车位特别难找。|It's really hard to find a parking space at the mall on weekends.
@@ -219,7 +219,7 @@
 厨房|厨房里真香，今天晚上吃什么？|It smells great in the kitchen. What's for dinner tonight?
 厨房|这套房子哪儿都好，就是厨房小了点儿。|This apartment is great in every way, except the kitchen's a bit small.
 吹|这个汤太热了，吹一吹再喝。|The soup's too hot. Blow on it before you drink it.
-吹|我的帽子被大风吹到河里去了。|The wind blew my hat into the river.
+吹|外面风太大了，把树都吹倒了。|The wind was so strong that it blew a tree down.
 出口|我在地铁站三号出口等你。|I'll wait for you at Exit 3 of the metro station.
 出口|电影院的出口在左边，请大家慢慢走。|The exit is on the left side of the movie theater. Please walk slowly, everyone.
 厨师|他白天是医生，晚上在家是厨师。|By day he's a doctor; at home in the evening he's the chef.
@@ -244,10 +244,10 @@
 从来|他上班从来不迟到，今天怎么还没来？|He's never late for work. Why isn't he here yet today?
 从中|每次失败，他都能从中得到一些经验。|He manages to learn something from every failure.
 从中|她试了十几件衬衫，从中选了最便宜的一件。|She tried on a dozen or so shirts and picked the cheapest of them.
-粗|公园里有棵老树特别粗，三个人都抱不住。|There's an old tree in the park so thick that even three people can't reach around it.
+粗|公园里有棵老树特别粗，三个人都抱不过来。|There's an old tree in the park so thick that even three people can't reach around it.
 粗|我喜欢吃粗一点儿的面条儿，细的不好吃。|I like my noodles a bit thicker. The thin ones aren't as good.
 存|他每个月都往银行里存两千块钱。|He puts two thousand yuan in the bank every month.
-存|这些照片我都存在电脑里了，一张也没丢。|I saved all these photos on my computer. Not a single one is lost.
+存|这些照片我都存到电脑里了，一张也没丢。|I saved all these photos on my computer. Not a single one is lost.
 村|村里的年轻人大多去城里工作了。|Most of the young people in the village have gone to work in the city.
 村|爷爷住的村很小，只有三十多家人。|The village my grandpa lives in is tiny, with just thirty-odd families.
 错过|快走吧，错过这班车就得再等半个小时。|Hurry up. If we miss this bus, we'll have to wait another half hour.
@@ -261,8 +261,8 @@
 打招呼|早上在电梯里，邻居们都会互相打招呼。|The neighbors all say hello to each other in the elevator in the morning.
 打招呼|他走得真急，连个招呼都没打就出去了。|He was in such a rush that he left without even saying goodbye.
 答案|先自己想，别急着看答案。|Think it through yourself first; don't rush to look at the answers.
-答案|他问我愿不愿意留下来，我还没想好答案。|He asked if I'd be willing to stay, and I haven't decided on an answer yet.
-大巴|从机场坐大巴到市区只要二十五块钱。|The coach from the airport into the city costs only twenty-five yuan.
+答案|他问我愿不愿意留下来，我还没有答案。|He asked if I'd be willing to stay, and I don't have an answer yet.
+大巴|从机场坐大巴到市区只要二十五块钱。|The bus from the airport into the city costs only twenty-five yuan.
 大巴|旅游大巴八点准时出发，别迟到。|The tour bus leaves at eight sharp. Don't be late.
 打败|没想到，最年轻的队员打败了去年的第一名。|No one expected the youngest player to beat last year's champion.
 打败|困难没有打败她，她现在开了三家店。|Hardship didn't defeat her; she now runs three shops.
@@ -278,7 +278,7 @@
 待|他在上海待了两年，会说几句上海话。|He lived in Shanghai for two years and can say a few things in Shanghainese.
 大夫|大夫，我这几天一直咳嗽，睡不好觉。|Doctor, I've been coughing for days and can't sleep.
 大夫|王大夫每天要看五六十个病人。|Dr. Wang sees fifty or sixty patients a day.
-袋子|袋子要不要？一个五毛钱。|Do you need a bag? They're fifty cents each.
+袋子|袋子要不要？一个五毛钱。|Do you need a bag? They're half a yuan each.
 袋子|我把给你带的茶叶放在那个蓝袋子里了。|I put the tea I brought you in that blue bag.
 大量|运动以后要喝大量的水吗？|Do you need to drink a lot of water after exercise?
 大量|网上每天都有大量的新闻，真的假的都有。|There's a huge amount of news online every day, some of it true and some of it not.
@@ -286,7 +286,7 @@
 当|当我到车站的时候，车刚刚开走。|When I got to the station, the train had just left.
 当时|当时我太紧张了，连自己的名字都说错了。|I was so nervous at the time that I even got my own name wrong.
 当时|他说得很快，我当时没听懂，回家才明白。|He spoke so fast that I didn't get it then; it only made sense once I was home.
-单位|他们单位每年给大家检查一次身体。|His employer gives everyone a medical checkup once a year.
+单位|他们单位每年安排大家检查一次身体。|His employer arranges a medical checkup for everyone once a year.
 单位|表格上的工作单位，写公司的名字就行。|For "place of work" on the form, just put the name of your company.
 倒|你先坐，我去给你倒杯茶。|Have a seat. I'll pour you a cup of tea.
 倒|昨晚的风太大了，门口的自行车都倒了。|The wind was so strong last night that the bikes by the door all fell over.
@@ -311,7 +311,7 @@
 大厅|我们在酒店大厅见面吧，那儿有沙发。|Let's meet in the hotel lobby. There are sofas there.
 大厅|银行大厅里人太多，我取了号就先去吃饭了。|The bank was so crowded that I took a number and went to eat first.
 打印|简历打印几份？面试的时候可能要用。|How many copies of your résumé are you printing? You may need them at the interview.
-打印|学校门口那家店，打印一页只要两毛钱。|The shop by the school gate charges only twenty cents a page for printing.
+打印|学校门口那家店，打印一页只要两毛钱。|The shop by the school gate charges only 0.2 yuan a page for printing.
 答应|我答应过孩子，周末带他去动物园。|I promised my son I'd take him to the zoo this weekend.
 答应|我问了经理三次，他才答应让我休假。|I had to ask the manager three times before he agreed to let me take time off.
 打印机|这台打印机能打彩色的吗？|Can this printer print in color?
@@ -354,7 +354,7 @@
 订|妈妈的生日快到了，我给她订了一个蛋糕。|Mom's birthday is coming up, so I ordered her a cake.
 定|见面的时间定了吗？我好请假。|Have you set a time to meet? I need to know so I can ask for time off.
 定|地方就定在学校旁边那家火锅店吧。|Let's settle on that hot pot place next to the school.
-地球|地球上大约百分之七十是水。|About seventy percent of the earth's surface is water.
+地球|地球表面大约百分之七十是水。|About seventy percent of the earth's surface is water.
 地球|从飞机上往下看，地球真美啊！|Looking down from the plane, how beautiful the earth is!
 低温|这几天低温，别忘了给孩子多穿点儿。|It's cold these days, so make sure the kids are dressed warmly.
 低温|牛奶要在低温下保存，喝完马上放回冰箱。|Milk has to be kept cold, so put it back in the fridge right after you've had some.
@@ -367,7 +367,7 @@
 东部|中国的大城市大多在东部。|Most of China's big cities are in the east.
 东部|我在美国东部上学，跟家里有三个小时的时差。|I go to school on the East Coast, three hours ahead of my family.
 动车|这趟动车只停三站，很快就到了。|This bullet train only makes three stops, so we'll be there soon.
-动车|从上海坐动车去宁波，路上可以看到大海。|If you take the bullet train from Shanghai to Ningbo, you can see the sea on the way.
+动车|从上海坐动车去宁波，大约两个小时就到了。|The bullet train from Shanghai to Ningbo takes about two hours.
 动作|他打太极拳的动作很慢，但是很好看。|His tai chi movements are slow but beautiful to watch.
 动作|动作快一点儿，再晚就赶不上火车了！|Get a move on! Any later and we'll miss the train!
 短信|我没收到银行发来的短信，你帮我看看？|I didn't get the text from the bank. Could you take a look for me?
@@ -401,10 +401,10 @@
 肚子|中午吃多了，现在肚子有点儿不舒服。|I ate too much at lunch, and now my stomach feels a bit off.
 肚子|讲笑话的人不笑，我们笑得肚子都疼了。|The guy telling the joke kept a straight face while we laughed till our stomachs hurt.
 而|哥哥爱热闹，而我更喜欢一个人看书。|My brother likes a crowd, whereas I'd rather read on my own.
-而|这家店的菜便宜而好吃，每天都要排队。|The food here is cheap and tasty, so there's a line every day.
-儿童|一米二以下的儿童坐地铁不用买票。|Children under 1.2 meters ride the metro free.
+而|他的回答简单而清楚，经理听了很满意。|His answer was short and clear, and the manager was pleased with it.
+儿童|在上海，一米三以下的儿童坐地铁不用买票。|In Shanghai, children under 1.3 meters tall ride the metro free.
 儿童|图书馆二层是儿童阅读区，周末特别热闹。|The second floor of the library is the children's reading area, and it's very lively on weekends.
-法|这种水果的吃法很特别，要先放在水里煮。|This fruit is eaten in an unusual way: you have to boil it first.
+法|这种水果的吃法很特别，要加点儿盐。|This fruit is eaten in an unusual way: with a little salt.
 法|这两个词的用法不同，千万别弄错。|These two words are used differently, so make sure you don't mix them up.
 发出|洗衣机一直发出奇怪的声音，是不是坏了？|The washing machine keeps making a weird noise. Is it broken?
 发出|会议通知昨天就发出去了，你没收到吗？|The meeting notice went out yesterday. Didn't you get it?
@@ -417,7 +417,7 @@
 房东|空调坏了，我已经给房东打过电话了。|The air conditioner's broken. I've already called the landlord.
 房东|房东说可以养猫，但是不能养狗。|The landlord says cats are fine but dogs aren't.
 方面|他在工作方面很认真，生活上却很随便。|He's serious about his work but very casual in the rest of his life.
-方面|找房子要考虑价格、交通、环境等方面。|When looking for an apartment, you need to think about price, transport, surroundings, and so on.
+方面|找房子要考虑价格、交通、环境等方面。|When looking for an apartment, you need to think about price, transportation, surroundings, and so on.
 放弃|都学了三年了，现在放弃多可惜啊。|You've been studying for three years. It'd be such a shame to give up now.
 放弃|为了照顾孩子，她放弃了去国外工作的机会。|She gave up a chance to work abroad so that she could look after her children.
 方式|每个人放松的方式不一样，我喜欢做饭。|Everyone relaxes in their own way. I like to cook.
@@ -453,7 +453,7 @@
 付|您是付现金还是用手机支付？|Will you be paying cash or by phone?
 付|上次是你付的钱，这次该我了。|You paid last time. It's my turn now.
 符合|这份工作的时间很符合我的要求。|The hours of this job suit me perfectly.
-符合|你的条件都符合，明天来公司面试吧。|You meet all the requirements. Come in for an interview tomorrow.
+符合|你的条件完全符合我们的要求，明天来面试吧。|You meet all our requirements. Come in for an interview tomorrow.
 父母|父母每个星期天都跟我视频聊天。|My parents video chat with me every Sunday.
 父母|很多父母希望孩子留在自己身边工作。|Many parents hope their children will find work close to home.
 父女|父女俩长得真像，连走路的样子都一样。|Father and daughter look so alike; they even walk the same way.
@@ -461,7 +461,7 @@
 父亲|我父亲年轻的时候当过火车司机。|My father was a train driver when he was young.
 父亲|父亲话不多，但是我难过时他总在身边。|My father doesn't say much, but he's always there when I'm down.
 复印|请把身份证的两面都复印一下。|Please make a copy of both sides of your ID card.
-复印|图书馆一楼可以复印，一张一毛钱。|You can make photocopies on the first floor of the library for ten cents a page.
+复印|图书馆一楼可以复印，一张一毛钱。|You can make photocopies on the first floor of the library for 0.1 yuan a page.
 复杂|这个字笔画太多，写起来真复杂。|This character has too many strokes. It's really complicated to write.
 复杂|别把简单的问题想得太复杂。|Don't make a simple problem complicated.
 负责|我负责做饭，你负责洗碗，怎么样？|I'll do the cooking and you do the dishes. How about that?
@@ -486,7 +486,7 @@
 干杯|大家举起酒杯，一起说“干杯”。|Everyone raised their glasses and said "cheers" together.
 感动|同学们都来医院看我，我特别感动。|I was really touched that my classmates all came to see me in the hospital.
 感动|这本书感动了很多人，也包括我。|This book has moved a lot of people, me included.
-钢琴|邻居的孩子每天晚上练钢琴，我都会唱了。|My neighbor's kid practices piano every evening, and now I can sing the tune.
+钢琴|邻居的孩子每天晚上练钢琴，我都会唱了。|My neighbor's kid practices piano every evening, and by now even I can sing the tune.
 钢琴|她五岁开始学钢琴，十岁就上台演出了。|She started piano at five and was performing on stage by ten.
 干活儿|先干活儿，干完活儿再吃饭。|Work first. We'll eat when it's done.
 干活儿|他干活儿很快，别人要一天，他半天就行。|He's a fast worker. What takes others a day takes him half that.
@@ -518,13 +518,13 @@
 高于|体温高于三十八度五，就应该去看医生。|If your temperature is above 38.5 degrees, you should see a doctor.
 各|各班选一个代表，下午来办公室开会。|Each class should pick a representative to come to a meeting in the office this afternoon.
 各|咱们各付各的吧，这样比较方便。|Let's each pay for our own. It's easier that way.
-胳膊|昨天打了一下午网球，今天胳膊都抬不起来。|I played tennis all afternoon yesterday, and today I can't lift my arm.
+胳膊|昨天打了一下午网球，今天胳膊都抬不起来。|I played tennis all afternoon yesterday, and today I can't even lift my arm.
 胳膊|护士说，打针的时候胳膊要放松。|The nurse said to relax your arm when you get a shot.
 各地|这个菜场能买到全国各地的水果。|You can buy fruit from all over the country at this market.
 各地|放假的时候，他喜欢去各地看老房子。|On vacations he likes to travel around looking at old houses.
 各个|他把各个房间都找遍了，还是没找到钥匙。|He searched every single room and still couldn't find the keys.
 各个|各个部门都要在周五以前交计划。|Every department has to hand in its plan by Friday.
-更加|经过这次误会，他们俩的关系更加好了。|After that misunderstanding, the two of them are even closer.
+更加|经过这次误会，他们俩反而更加了解对方了。|After that misunderstanding, the two of them understand each other even better.
 更加|到了晚上，外滩的景色更加美丽。|The view on the Bund is even more beautiful at night.
 歌声|楼下传来孩子们的歌声，真好听。|I can hear the children singing downstairs. It's lovely.
 歌声|她的歌声让我想起了小时候的夏天。|Her singing took me back to the summers of my childhood.
@@ -541,13 +541,13 @@
 功夫|他从小练功夫，身体特别好。|He's practiced kung fu since he was a kid and is in great shape.
 功夫|想学好一门外语，得下真功夫。|If you want to learn a language well, you have to put in real work.
 公共|这里是公共场所，请不要抽烟。|This is a public place. Please don't smoke.
-公共|他从来不开车，出门都坐公共交通。|He never drives and always gets around by public transport.
+公共|他从来不开车，出门都坐公共交通。|He never drives and always gets around by public transportation.
 功课|先把功课做完，再出去玩儿。|Finish your homework before you go out to play.
 功课|去旅行以前，她做了很多功课，连菜单都查了。|Before the trip she did a ton of research; she even looked up the menus.
 公里|从我家到学校只有三公里，骑车正好。|It's only three kilometers from my place to school, just right for biking.
 公里|高铁一小时能跑三百多公里。|High-speed trains can do over three hundred kilometers an hour.
 公路|这条公路一边是山，一边是海。|This road has mountains on one side and the sea on the other.
-公路|村里修了公路以后，水果好卖多了。|Since the village got a proper road, its fruit has been much easier to sell.
+公路|村里修了公路以后，水果好卖多了。|Since the village got a paved road, its fruit has been much easier to sell.
 工人|工人们正在修路，请小心一点儿。|Workers are repairing the road, so please be careful.
 工人|这个工厂以前有两千个工人，现在大多是机器人。|This factory used to have two thousand workers; now it's mostly robots.
 共同|我们俩有一个共同的爱好，就是吃。|The two of us have one interest in common: eating.
@@ -557,7 +557,7 @@
 够|菜够了，再点就吃不完了。|That's enough food. If we order any more, we won't finish it.
 够|我的钱不够，你能先借我五十吗？|I don't have enough money. Could you lend me fifty for now?
 购买|购买学生票需要带学生证。|You need your student ID to buy a student ticket.
-购买|这种药在网上购买不到，得去医院。|You can't buy this medicine online. You have to go to a hospital.
+购买|这种药在网上购买不到，得去医院。|You can't buy this medicine online. You have to get it at a hospital.
 购物|南京路是上海最有名的购物街。|Nanjing Road is Shanghai's most famous shopping street.
 购物|他不喜欢购物，进了商场就想睡觉。|He hates shopping. The moment he enters a mall he wants to go to sleep.
 挂|你把大衣挂在门后面吧。|Hang your coat behind the door.
@@ -567,19 +567,19 @@
 逛|吃完饭，咱们去夜市逛逛吧。|Let's go wander around the night market after dinner.
 逛|她逛了一天街，什么也没买。|She spent the whole day window-shopping and didn't buy a thing.
 光|房间里一点儿光都没有，什么也看不见。|There's no light in the room at all. I can't see a thing.
-光|你别光吃肉，也吃点儿菜。|Don't just eat meat. Have some vegetables too.
+光|才到月中，他的工资就花光了。|It's only the middle of the month, and he's already spent his whole paycheck.
 广播|广播里说，飞机要晚点一个小时。|The announcement said the plane would be an hour late.
 广播|爷爷每天早上一边吃早饭一边听广播。|Grandpa listens to the radio over breakfast every morning.
 广告|这个广告太长了，我还是先去倒杯水吧。|This ad is too long. I'll go pour myself some water.
 广告|广告上写的是免费，其实还得付运费。|The ad said free, but you actually have to pay for shipping.
 关键|学好声调的关键是多听多模仿。|The key to getting tones right is listening and imitating a lot.
 关键|比赛到了关键的时候，他却受伤了。|At the crucial point in the match, he got hurt.
-观看|本场演出不能带小孩儿观看。|No young children are admitted to this performance.
+观看|观看演出时，请不要拍照。|Please don't take photos during the performance.
 观看|几万人在网上观看了这场足球赛。|Tens of thousands of people watched this soccer match online.
 管理|她一个人管理着三家咖啡店。|She manages three coffee shops all by herself.
 管理|学校对宿舍的管理越来越严格。|The school is getting stricter in how it runs the dorms.
 观众|演出还没开始，观众已经坐满了。|The show hadn't started yet, but the house was already full.
-观众|导演说，最好的老师就是观众。|The director said the best teachers are the audience.
+观众|导演说，最好的老师就是观众。|The director said that audiences are the best teachers.
 规定|公司规定，上班时间不能玩儿游戏。|Company rules say no gaming during working hours.
 规定|这是图书馆的新规定，每次最多借五本。|It's a new library rule: you can borrow up to five books at a time.
 估计|都八点了，他估计不会来了。|It's already eight. He's probably not coming.
@@ -593,7 +593,7 @@
 过程|学语言是一个很长的过程，别着急。|Learning a language is a long process. Be patient.
 过程|请把事情的过程从头到尾说一遍。|Please tell me exactly what happened from start to finish.
 国籍|填表的时候，“国籍”写“美国”就行。|When you fill out the form, just write "USA" for nationality.
-国籍|我们公司的同事有八个不同的国籍。|My coworkers are of eight different nationalities.
+国籍|我们公司的同事有八个不同的国籍。|There are eight different nationalities among my coworkers.
 国际|国际航班要提前三个小时到机场。|For international flights, you need to be at the airport three hours early.
 国际|上海每年都会举办国际电影节。|Shanghai hosts an international film festival every year.
 果汁|这杯果汁是刚做的，没有加糖。|This juice is freshly made with no added sugar.
@@ -605,7 +605,7 @@
 海洋|塑料袋对海洋动物来说非常危险。|Plastic bags are very dangerous for marine animals.
 海洋|她在大学研究海洋，一年有半年在船上。|She studies the ocean at a university and spends half of every year on a ship.
 汗|才走了五分钟，我就出了一身汗。|I'd only walked for five minutes and I was already covered in sweat.
-汗|他紧张极了，手心里都是汗。|He was so nervous that his palms were sweating.
+汗|他紧张极了，手心全是汗。|He was so nervous that his palms were sweating.
 喊|你们别喊了，孩子刚睡着。|Stop shouting. The baby's just fallen asleep.
 喊|我在马路对面喊了他三声，他都没听见。|I shouted his name three times from across the street, but he didn't hear me.
 航班|我的航班取消了，今天回不去了。|My flight's been canceled, so I can't get back today.
@@ -617,7 +617,7 @@
 好处|早睡早起对身体有好处。|Going to bed early and getting up early is good for you.
 好处|住在学校里的好处，是可以多睡半个小时。|The good thing about living on campus is getting an extra half hour of sleep.
 好好|你病还没好，今天在家好好休息吧。|You're not over your illness yet. Stay home and get a good rest today.
-好好|咱们得好好谈谈下个月的计划。|We need to have a proper talk about next month's plan.
+好好|咱们得好好谈谈下个月的计划。|We need to sit down and really talk about next month's plan.
 好笑|这有什么好笑的？我是认真的。|What's so funny? I'm serious.
 好笑|最好笑的是，他自己也不知道帽子戴反了。|The funniest part is that he had no idea he was wearing his hat backwards.
 合格|他考了三次，驾照考试终于合格了。|He finally passed his driving test on the third try.
@@ -650,18 +650,18 @@
 会员|成为会员以后，可以免费借这里的书。|Once you become a member, you can borrow the books here for free.
 互联网|很多老人也开始用互联网看新闻了。|Many older people have started reading the news on the internet too.
 互联网|她在一家互联网公司上班，经常加班。|She works at an internet company and often works late.
-活|这些花是活的还是假的？|Are these flowers real or artificial?
+活|我爷爷的妈妈活到了九十八岁，每天都喝茶。|My great-grandmother lived to be ninety-eight, and she drank tea every day.
 活|这棵树活了三百年，见过很多事。|This tree has lived for three hundred years and has seen a lot.
 货|货已经到了，明天就能送到您家。|Your order has arrived and can be delivered to your home tomorrow.
 货|不好意思，这个颜色没有货了。|Sorry, we're out of stock in this color.
-火|小心火，汤开了就叫我一声。|Watch the stove, and give me a shout when the soup boils.
+火|汤开了就关火，别忘了。|Turn off the heat once the soup boils. Don't forget.
 火|这首歌最近特别火，到处都能听到。|This song is huge right now. You hear it everywhere.
 获得|她获得了去北京学习一年的机会。|She was given the chance to study in Beijing for a year.
 获得|经过不断的练习，他终于获得了比赛的第一名。|After constant practice, he finally won first place in the competition.
 活动|这个周末学校有什么活动？|What's going on at school this weekend?
 活动|坐了半天，站起来活动活动吧。|You've been sitting for ages. Get up and move around a bit.
 获奖|听说你的照片获奖了，祝贺你！|I heard your photo won a prize. Congratulations!
-获奖|获奖的同学请到台上来。|Would the prizewinners please come up on stage?
+获奖|请获奖的同学上台领奖。|Would the prizewinners please come up on stage to receive their prizes?
 活泼|妹妹性格活泼，走到哪儿都有朋友。|My sister is so outgoing that she makes friends everywhere she goes.
 活泼|这节课上得很活泼，时间一下就过去了。|The class was so lively that the time flew by.
 获取|不要随便点开网上“免费获取”的链接。|Don't just click on any "get it free" link you see online.
@@ -716,7 +716,7 @@
 减轻|吃了药以后，头痛减轻了一些。|My headache eased a bit after I took the medicine.
 减少|为了身体健康，他减少了喝咖啡的次数。|He's cut back on coffee for his health.
 减少|今年来我们店的客人减少了三分之一。|We've had a third fewer customers at our store this year.
-健身|他每天下班以后去健身，一个小时才回家。|He works out for an hour every day after work before going home.
+健身|他每天下班以后去健身，练一个小时才回家。|He works out for an hour every day after work before going home.
 健身|健身半年以后，我爬楼梯不累了。|After six months of working out, climbing stairs doesn't tire me anymore.
 健身房|小区里就有健身房，会员一年一千块。|There's a gym right here in the complex, and membership is a thousand yuan a year.
 健身房|我办了健身房的卡，可是只去过两次。|I got a gym membership, but I've only been twice.
@@ -743,9 +743,9 @@
 教学|他用唱歌的方法教学，孩子们学得很快。|He teaches through singing, and the kids learn fast.
 教学|外语系在新的教学楼，走路要十分钟。|The foreign languages department is in the new teaching building, ten minutes' walk away.
 教育|父母的行动是对孩子最好的教育。|What parents do is the best education a child can get.
-教育|她想去农村学校工作，因为那里的教育更需要人。|She wants to work at a village school, where education needs people more.
+教育|她想去农村当老师，让那里的孩子受到更好的教育。|She wants to teach in the countryside so the kids there can get a better education.
 叫作|这种点心叫作“月饼”，是中秋节吃的。|This pastry is called a mooncake, and people eat it at the Mid-Autumn Festival.
-叫作|我们家有个习惯，叫作“吃饭不看手机”。|We have a habit in our family called "no phones at the table."
+叫作|我们家有条规定，叫作“吃饭不看手机”。|We have a rule in our family called "no phones at the table."
 价钱|这个价钱不贵，我们买两个吧。|That's not a bad price. Let's get two.
 价钱|老板，价钱能不能再便宜一点儿？|Could you come down a little more on the price?
 加强|你的听力不错，口语还要加强。|Your listening is good, but your speaking needs work.
@@ -765,7 +765,7 @@
 加油站|前面两公里有个加油站，顺便上个厕所吧。|There's a gas station two kilometers ahead. We can use the restroom while we're there.
 加油站|加油站里不能抽烟，也别打电话。|You can't smoke at a gas station, and don't make phone calls either.
 家长|放学的时候，学校门口都是接孩子的家长。|When school lets out, the gate is full of parents picking up their kids.
-家长|明天下午开家长会，爸爸妈妈谁去？|There's a parents' meeting tomorrow afternoon. Who's going, Mom or Dad?
+家长|明天下午开家长会，爸爸妈妈谁去？|There's a parent-teacher meeting tomorrow afternoon. Who's going, Mom or Dad?
 基本|会做几个基本的家常菜，一个人住就没问题。|If you can cook a few basic home dishes, you'll be fine living alone.
 基本|这些是最基本的汉字，一定要会写。|These are the most basic Chinese characters. You must be able to write them.
 基本上|作业我基本上做完了，还差一道题。|I've pretty much finished the homework. There's just one question left.
@@ -782,13 +782,13 @@
 节假日|这个电话节假日也有人接。|Someone answers this number even on weekends and holidays.
 解释|你听我解释，事情不是你想的那样！|Let me explain. It's not what you think!
 解释|这个词用英文很难解释，看例子就明白了。|This word is hard to explain in English, but you'll get it from the examples.
-接受|这么贵的礼物，我不能接受。|I can't accept such an expensive gift.
+接受|这么贵的礼物，我不能接受。|This gift is so expensive. I can't accept it.
 接受|他花了很长时间才接受公司的决定。|It took him a long time to accept the company's decision.
 节约|出门别忘了关灯，节约用电。|Remember to turn off the lights when you go out. Save electricity.
 节约|带饭上班既健康，又能节约时间。|Bringing lunch to work is healthy and saves time.
 结账|服务员，结账！可以扫码吗？|Excuse me, could we have the check? Can I scan to pay?
 结账|超市结账的人太多，我们用自助机器吧。|There are too many people at the checkout. Let's use the self-service machine.
-接着|他喝了口水，接着讲刚才的故事。|He took a sip of water and went on with his story.
+接着|他喝了一口水，接着讲刚才的故事。|He took a sip of water and went on with his story.
 接着|先是手机丢了，接着又下大雨，真倒霉！|First I lost my phone, then it poured with rain. What rotten luck!
 计划|计划得再好，也会有想不到的事。|However well you plan, there's always something you don't expect.
 计划|我计划先学两年中文，再找工作。|I plan to study Chinese for two years before looking for a job.
@@ -808,7 +808,7 @@
 经济|这几年，这个城市的经济发展得很快。|This city's economy has grown quickly in recent years.
 京剧|爷爷是京剧迷，每天早上都要唱几句。|Grandpa's a Peking opera fan and sings a few lines every morning.
 京剧|我虽然听不懂京剧，但是很喜欢那些衣服。|I can't follow Peking opera, but I love the costumes.
-经历|这次旅行是我最难忘的经历。|This trip is the most unforgettable experience I've had.
+经历|这次旅行是我最难忘的经历。|This trip was the most unforgettable experience of my life.
 经历|他经历过两次失业，现在什么都不怕。|He's been through unemployment twice, and now nothing scares him.
 景区|景区里的东西太贵，咱们自己带水吧。|Everything's too expensive inside the scenic area. Let's bring our own water.
 景区|节假日去西湖景区，最好坐地铁。|If you're going to the West Lake area on a holiday, it's best to take the metro.
@@ -843,7 +843,7 @@
 即使|即使明天下雪，比赛也不会取消。|Even if it snows tomorrow, the match won't be canceled.
 即使|即使工作再忙，他也会给家里打电话。|However busy work gets, he still calls home.
 技术|这位师傅技术真好，十分钟就把车修好了。|This mechanic is really skilled; he fixed the car in ten minutes.
-技术|新技术让工厂的速度提高了一倍。|New technology has doubled the factory's speed.
+技术|有了新技术，工厂的生产速度提高了一倍。|With the new technology, the factory's production speed has doubled.
 究竟|你究竟想说什么？直接说吧。|What exactly are you trying to say? Just come out with it.
 究竟|没人知道那天晚上究竟发生了什么。|Nobody knows what really happened that night.
 就是|这房子什么都好，就是离公司太远。|The apartment's perfect except that it's too far from work.
@@ -869,7 +869,7 @@
 举例|你能举例说明一下吗？我还是不明白。|Could you explain with an example? I still don't get it.
 举例|老师每讲一个语法，都会举例。|The teacher gives examples for every grammar point she explains.
 举行|他们的婚礼在一个老花园里举行。|Their wedding was held in an old garden.
-举行|两国的公司今天在北京举行了会谈。|Companies from the two countries held talks in Beijing today.
+举行|两家公司今天在北京举行了会谈。|The two companies held talks in Beijing today.
 剧院|剧院七点开门，咱们先在旁边吃点儿东西吧。|The theater opens at seven. Let's grab something to eat next door first.
 剧院|这家老剧院每个月都有京剧演出。|This old theater has Peking opera performances every month.
 开玩笑|别生气，我是跟你开玩笑的。|Don't be mad. I was only joking.
@@ -939,16 +939,16 @@
 垃圾|下楼的时候，顺便把垃圾带下去。|Take the trash with you when you go downstairs.
 垃圾|在上海扔垃圾要先分好类。|In Shanghai you have to sort your trash before throwing it out.
 懒|我今天太懒了，在床上躺了一天。|I was so lazy today that I lay in bed all day.
-懒|他不是笨，就是有点儿懒。|He isn't stupid, just a bit lazy.
+懒|他不笨，就是有点儿懒。|He isn't stupid, just a bit lazy.
 浪费|点这么多菜，吃不完多浪费啊。|If we order this much and can't finish it, what a waste!
 浪费|别在这种小事上浪费时间。|Don't waste time on little things like this.
 浪漫|他在江边给她唱了一首歌，真浪漫！|He sang her a song by the river. So romantic!
 浪漫|很多人觉得巴黎是最浪漫的城市。|Many people think Paris is the most romantic city.
 老虎|动物园里的老虎正在睡觉，动都不动。|The tiger at the zoo was asleep and didn't move at all.
-老虎|我弟弟属老虎，今年十六岁。|My little brother was born in the Year of the Tiger, and he's sixteen this year.
-老家|春节你回老家吗？票买好了没有？|Are you going back to your hometown for Spring Festival? Have you got your ticket?
+老虎|孩子画了一只老虎，看上去更像一只大猫。|The kid drew a tiger, but it looks more like a big cat.
+老家|春节你回老家吗？票买好了没有？|Are you going back to your hometown for Spring Festival? Did you get your ticket yet?
 老家|我在上海长大，但老家在宁波。|I grew up in Shanghai, but my family is originally from Ningbo.
-老年|他老年的时候才开始学画画。|He only started learning to paint in his old age.
+老年|他到了老年才开始学画画。|He only started learning to paint in his old age.
 老年|奶奶报名上了老年大学，学用手机拍视频。|Grandma signed up at a seniors' college to learn how to shoot videos on her phone.
 老是|这台电脑老是自己关机，得修一修。|This computer keeps shutting itself down. It needs fixing.
 老是|你别老是坐着，出去走走。|Don't just sit around all the time. Go out for a walk.
@@ -988,16 +988,16 @@
 零钱|上公交车以前，先准备好两块钱零钱。|Have two yuan in change ready before you get on the bus.
 零食|看电影怎么能没有零食呢？|How can you watch a movie without snacks?
 零食|他办公桌里都是零食，下午谁饿了都去找他。|His desk is full of snacks, and anyone who's hungry in the afternoon goes to him.
-另外|这件太小了，有没有另外的颜色和大小？|This one's too small. Do you have other colors and sizes?
+另外|你们先走吧，我另外叫一辆车。|You guys go ahead. I'll call a separate car.
 另外|房租三千，另外还要交一个月的押金。|The rent is three thousand, and you also have to pay a month's deposit.
 力气|走了一天，我连说话的力气都没有了。|After walking all day, I don't even have the energy to talk.
 力气|他个子不高，力气倒不小。|He's not tall, but he's pretty strong.
 例如|他会做不少菜，例如鱼香肉丝和西红柿炒鸡蛋。|He can cook quite a few dishes, such as shredded pork in garlic sauce and tomato and egg.
-例如|有些习惯不太好，例如边走路边看手机。|Some habits aren't great, like looking at your phone while you walk.
+例如|有些习惯不太好，例如边吃饭边看手机。|Some habits aren't great, like looking at your phone while you eat.
 留|给弟弟留点儿菜，他还没下课呢。|Save some food for your brother. He's still in class.
 留|她把头发留长了，我差点儿没认出来。|She's grown her hair out, and I almost didn't recognize her.
 流|这条江一直往东流，流进大海。|This river flows east all the way to the sea.
-流|用刀的时候不小心，手上流了点儿血。|I was careless with the knife, and my hand bled a little.
+流|切菜的时候不小心，手流了点儿血。|I was careless while chopping vegetables, and my hand bled a little.
 流利|她的英语很流利，因为小时候在英国住过。|Her English is fluent because she lived in the UK as a child.
 流利|多读课文，慢慢就能说得流利了。|Read the texts aloud a lot, and little by little you'll become fluent.
 留下|他留下一张纸条就走了。|He left a note and went.
@@ -1007,7 +1007,7 @@
 理想|我小时候的理想是当一名飞行员。|When I was little, my dream was to be a pilot.
 理想|这次的成绩不太理想，下次要多准备。|My result wasn't great this time. I need to prepare more for the next one.
 例子|这个词我不太懂，能给我一个例子吗？|I don't quite get this word. Could you give me an example?
-例子|他就是最好的例子，四十岁才开始学开店。|He's the best example: he only started learning to run a shop at forty.
+例子|他就是最好的例子，四十岁才开始学做生意。|He's the best example: he only started learning to run a business at forty.
 乱|房间太乱了，我都不好意思让人进来。|My room's such a mess that I'm embarrassed to let anyone in.
 乱|别乱动，桌子上的东西都是有顺序的。|Don't touch anything. Everything on the desk is in order.
 旅馆|山上只有一家小旅馆，最好提前订。|There's only one small inn on the mountain, so it's best to book ahead.

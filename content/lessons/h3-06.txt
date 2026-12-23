@@ -1,0 +1,60 @@
+## a
+scene: Twenty to ten on Saturday. Alex is in a taxi and has asked the driver for "the train station."
+林安: 师傅，我坐十点零五分的高铁，能快一点儿吗？|Sir, I'm on the 10:05 high-speed train. Could you go a little faster?
+司机: 别着急，前面是红绿灯，我飞不过去。|Take it easy. There's a traffic light ahead, and I can't fly over it.
+林安: 我朋友九点半就到了，我现在还在路上。|My friend got there at nine thirty, and I'm still on the road.
+司机: 你几点离开家的？|What time did you leave home?
+林安: 九点一刻才出门。我找不到护照，几乎把家里都找遍了。|Not until a quarter past nine. I couldn't find my passport. I searched practically the whole apartment.
+司机: 最后在哪儿找到的？|Where was it in the end?
+林安: 在我手里的包里。|In the bag in my hand.
+司机: 哈哈，我儿子也这样。几点检票？|Ha, my son's the same way. When do they check tickets?
+林安: 十点就不检票了。火车会不会晚点啊？|They stop at ten. Do you think the train might be late?
+司机: 高铁几乎不晚点。你别怕，过了这条马路就是。|High-speed trains almost never run late. Don't worry, it's right across this road.
+林安: 太好了，那来得及！|Awesome, then I'll make it!
+司机: 你看，那个楼上写着什么？看得见吗？|Look, what does it say on that building? Can you see it?
+林安: 看得见，“上海站”！谢谢师傅，这次我一定赶得上！|I can: "Shanghai Railway Station"! Thanks, sir. I'm definitely going to make it this time!
+? 林安为什么出门晚了？|Why did Alex leave home late?
+- 他九点才起床|He didn't get up till nine
++ 他找护照找了很久|He spent a long time looking for his passport
+- 出租车来晚了|The taxi came late
+= 我找不到护照，几乎把家里都找遍了. It was in the bag he was holding.
+? 司机把林安送到了哪个站？|Which station does the driver take Alex to?
++ 上海站|Shanghai Railway Station
+- 虹桥站|Hongqiao Station
+- 苏州站|Suzhou Station
+= The sign says 上海站. The trouble is that his train leaves from Hongqiao.
+? 林安的朋友是几点到的？|What time did Alex's friend get there?
+- 九点一刻|9:15
+- 十点|10:00
++ 九点半|9:30
+= 我朋友九点半就到了. 就 says that's early.
+## c
+scene: Suzhou, a quarter to two. Alex is leading the way to the boat, map in hand.
+陈雨欣: 现在一点三刻，船两点开。咱们走得到吗？|It's a quarter to two, and the boat leaves at two. Can we make it on foot?
+林安: 走得到，不急。过了前面那个路口就是河。|We can. No rush. The canal's just past that intersection.
+陈雨欣: 你刚才也说“马上就到”。我们走了差不多二十分钟了。|You said "almost there" before, too. We've been walking for about twenty minutes.
+林安: 这次不一样，只有三百米了。|This time's different. It's only three hundred meters.
+陈雨欣: 这条街我们是不是走过？|Haven't we been down this street already?
+林安: 没有吧……|I don't think so…
+老奶奶: 姑娘，你们第三次经过我这儿了。买点儿糖吧！|Miss, this is the third time you've gone past me. Buy some candy!
+陈雨欣: ……林安！|…Alex!
+林安: 奶奶，我买一包。请问，坐船的地方怎么走？|I'll take a bag, ma'am. Excuse me, how do we get to the boats?
+老奶奶: 你后面不就是河吗？|Isn't that the canal right behind you?
+旁白: 他们跑到河边，两点的船刚走。|They run down to the water. The two o'clock boat has just left.
+陈雨欣: 只能等下一班了，两点三刻。|We'll just have to wait for the next one, at a quarter to three.
+林安: 你别急啊。来，吃块糖。|Don't be upset. Here, have some candy.
+? 他们经过老奶奶那儿几次了？|How many times have they passed the old lady?
+- 一次|Once
+- 两次|Twice
++ 三次|Three times
+= 你们第三次经过我这儿了: they've been going in circles.
+? 河在哪儿？|Where is the canal?
++ 就在他们后面|Right behind them
+- 过了路口就是|Just past the intersection
+- 离那儿三百米|Three hundred meters away
+= 你后面不就是河吗？ The other two answers are what Alex's map told him.
+? 他们坐几点的船？|Which boat will they take?
+- 一点三刻的|The 1:45
++ 两点三刻的|The 2:45
+- 两点的|The 2:00
+= 只能等下一班了，两点三刻.

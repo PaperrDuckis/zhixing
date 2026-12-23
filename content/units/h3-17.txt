@@ -6,9 +6,9 @@ Tell what happened next with 后来, and talk about the future with 以后
 Half past ten on a July night. Something is bouncing on the floor above. Alex has work in the morning, so up he goes, in his slippers, with a sentence he's been rehearsing on the stairs.
 ## words
 邻居|línjū|n|neighbour|邻居家的猫又跑到我们家来了。|The neighbour's cat has got into our flat again.|新邻居, 楼上的邻居
-刚|gāng|adv|just, only just|我刚到家，还没换鞋呢。|I've only just got home. I haven't even changed my shoes.|刚来, 刚起床, 刚搬来
+刚|gāng|adv|just, only just|等一下，我刚到家，还没换鞋呢。|Hang on, I've only just got home. I haven't even changed my shoes.|刚来, 刚起床, 刚搬来
 刚才|gāngcái|n|just now, a moment ago|刚才有人找你，你去哪儿了？|Someone was looking for you just now. Where were you?|刚才的电话, 刚才在哪儿
-刚刚|gānggāng|adv|just, a moment ago|电影刚刚开始，快坐下！|The film's only just started. Sit down, quick!|刚刚好, 刚刚出去
+刚刚|gānggāng|adv|just, a moment ago|你没来晚，电影刚刚开始，快坐下！|You're not late, the film's only just started. Sit down, quick!|刚刚好, 刚刚出去
 以后|yǐhòu|n|after; later, in future|下班以后，咱们一块儿去打球吧。|Let's go and play ball together after work.|吃饭以后, 以后再说
 以前|yǐqián|n|before; in the past|这儿以前是个小公园，现在都是高楼。|This used to be a little park. Now it's all tower blocks.|睡觉以前, 很久以前
 后来|hòulái|n|later, afterwards (in the past)|我们小时候天天一起玩儿，后来他搬走了。|We played together every day as kids. Then he moved away.|后来呢, 后来怎么样了
@@ -16,7 +16,7 @@ Half past ten on a July night. Something is bouncing on the floor above. Alex ha
 还|huán|v|to give back, to return|图书馆的书明天必须还。|The library books have to go back tomorrow.|还书, 还钱, 还给你
 阿姨|āyí|n|auntie (a woman of your mother's age)|楼上的阿姨一见我就问：“吃饭了吗？”|Whenever the lady upstairs sees me she asks, "Have you eaten?"|王阿姨, 那位阿姨
 老人|lǎorén|n|old person|早上的公园里，锻炼的老人比年轻人多。|In the park in the morning, there are more old people exercising than young ones.|照顾老人, 一位老人
-糖|táng|n|sugar; sweets|医生说，爷爷得少吃糖。|The doctor says Grandpa has to eat less sugar.|吃糖, 加糖, 一块糖
+糖|táng|n|sugar; sweets|医生说，爷爷得少吃糖，多走路。|The doctor says Grandpa has to eat less sugar and walk more.|吃糖, 加糖, 一块糖
 甜|tián|adj|sweet|这个西瓜真甜，你再吃一块。|This watermelon's so sweet. Have another slice.|很甜, 太甜了, 又甜又新鲜
 尝|cháng|v|to taste, to try (food)|这是我第一次做的菜，你尝一口。|This is the first dish I've ever made. Have a taste.|尝一尝, 尝过, 尝尝这个
 做客|zuòkè|v|to be a guest, to visit|奶奶听说有人来做客，从早上就开始做饭了。|When Grandma heard guests were coming, she started cooking in the morning.|去朋友家做客, 来我家做客
@@ -87,7 +87,7 @@ Half past ten on a July night. Something is bouncing on the floor above. Alex ha
 ## fix
 我刚才到上海，还不认得路。|我刚到上海，还不认得路。|刚 = "only just (arrived)". 刚才 is a time word meaning "a few minutes ago".
 我后来想当老师。|我以后想当老师。|For the future use 以后. 后来 only tells what happened next in the past.
-我借他一本书，他明天还我。|我借给他一本书，他明天还我。|借 alone can mean borrow or lend. Add 给 to make "lend to" clear.
+我从图书馆借给了一本书。|我从图书馆借了一本书。|借给 is "lend to". When you are the borrower, use 借 alone, with 从 or 跟 for the source.
 我结婚他三年了。|我跟他结婚三年了。/ 我和他结婚三年了。|结婚 can't take a person as its object. Use 跟.
 ## translate
 Where were you just now?|你刚才在哪儿？/ 你刚才去哪儿了？/ 刚才你在哪儿？

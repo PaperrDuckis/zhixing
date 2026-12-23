@@ -2,7 +2,7 @@
 Act on a weather warning
 Know the four colours of Chinese weather alerts
 ## scene
-Friday afternoon, late August. Every phone in the library buzzes at once. A typhoon is on its way.
+A Monday afternoon in mid-September. Every phone in the library buzzes at once. A typhoon is on its way.
 ## words
 台风|táifēng|n|typhoon|台风来的时候，别站在大树下面。|Don't stand under big trees when a typhoon comes.|刮台风, 台风天
 预警|yùjǐng|n|advance warning; alert|手机收到了橙色预警。|My phone got an orange alert.|台风预警, 发布预警
@@ -12,7 +12,7 @@ Friday afternoon, late August. Every phone in the library buzzes at once. A typh
 取消|qǔxiāo|v|to cancel|下午的火车都取消了。|This afternoon's trains have all been cancelled.|取消航班, 取消活动
 ## reading
 title: 台风橙色预警|Orange typhoon alert|weather alert
-上海气象台8月23日下午四点发出台风橙色预警。|The Shanghai weather office issued an orange typhoon alert at 4 p.m. on 23 August.
+上海气象台9月14日下午四点发出台风橙色预警。|The Shanghai weather office issued an orange typhoon alert at 4 p.m. on 14 September.
 今年第十一号台风今天夜里到明天上午会经过上海东边的海面。|Typhoon No. 11 of this year will pass over the sea east of Shanghai between tonight and tomorrow morning.
 今天晚上八点开始，风会越来越大，市区阵风八到九级，海边十到十一级。|From eight this evening the wind will get stronger and stronger, with gusts of force 8 to 9 in the city and 10 to 11 on the coast.
 明天全天有大雨，有的地方会有积水。|There'll be heavy rain all day tomorrow, and some places may flood.

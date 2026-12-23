@@ -10,28 +10,28 @@ It's pouring with rain and nobody wants to go out. 王浩 and Alex have ordered 
 门|mén|n|door; gate|门上写了什么？我看不清楚。|What does it say on the door? I can't make it out.|开门, 学校大门
 门口|ménkǒu|n|doorway; entrance|明天早上八点，学校门口见！|See you at the school gate at eight tomorrow morning!|在门口等, 学校门口
 出来|chūlái|v|to come out|你出来吧，我在你们学校外边。|Come on out. I'm outside your school.|快出来, 走出来
-下来|xiàlái|v|to come down|妈妈在楼下叫：“快下来吃饭！”|Mum's calling from downstairs: "Come down and eat!"|走下来, 下楼来
-下去|xiàqù|v|to go down|我下去买点儿水果，你要什么？|I'm popping down to buy some fruit. What do you want?|跑下去, 走下去
+下来|xiàlái|v|to come down|妈妈在楼下叫：“快下来吃饭！”|Mom's calling from downstairs: "Come down and eat!"|走下来, 下楼来
+下去|xiàqù|v|to go down|我下去买点儿水果，你要什么？|I'm going down to buy some fruit. What do you want?|跑下去, 走下去
 上来|shànglái|v|to come up|你们都上来坐坐吧，我家在四楼。|Come on up, all of you. My place is on the fourth floor.|拿上来, 走上来
 上去|shàngqù|v|to go up|你们上去吧，我在楼下等朋友。|You go on up. I'll wait for my friend down here.|跑上去, 走上去
 拿|ná|v|to take; to hold; to fetch|这么多东西，你一个人能拿吗？|That's a lot of stuff. Can you carry it all by yourself?|拿东西, 拿出来
 送|sòng|v|to deliver; to see off; to give|下雨天送外卖的人很忙。|Delivery riders are busy on rainy days.|送外卖, 送朋友, 送给他
 等1|děng|v|to wait|不好意思，请再等我五分钟。|Sorry, please give me five more minutes.|等一下, 等人, 等车
 点2|diǎn|v|to order (food); to tap, to click|你来点菜吧，我什么都吃。|You order. I'll eat anything.|点菜, 点外卖, 点一下
-啊|a|part|(softens or colours what you say)|今天的天气真好啊！|What lovely weather today!|好啊, 对啊, 是啊
+啊|a|part|(softens or colors what you say)|今天的天气真好啊！|What lovely weather today!|好啊, 对啊, 是啊
 快|kuài|adj|fast; quick, hurry up|快来看，外面下雪了！|Come quick, it's snowing outside!|很快, 快点儿, 跑得快
 ## story
 旁白: 晚上七点，外面下大雨。王浩和林安点了外卖。|Seven in the evening, and it's raining hard. Wang Hao and Alex have ordered a delivery.
 外卖员: 喂，你好！外卖到了，我在楼下呢，你下来拿吧。|Hello! Your food's here. I'm downstairs. Come down and get it.
 王浩: 好，你等一下，我下去。|OK, hang on, I'm coming down.
-旁白: 王浩跑下去，看了看门口，没有人。|Wang Hao runs down and looks round the doorway. Nobody.
+旁白: 王浩跑下去，看了看门口，没有人。|Wang Hao runs down and looks around the doorway. Nobody.
 王浩: 喂？我下来了，你在哪儿呢？|Hello? I've come down. Where are you?
 外卖员: 我在三号楼门口啊！|I'm at the door of Building 3!
 王浩: 我也在三号楼门口啊！外面没有人啊！|So am I! There's no one out here!
 林安: 王浩，学校里是不是有两个三号楼？|Wang Hao, aren't there two Building 3s on campus?
 王浩: 啊，对！师傅，你看看，门上写的是什么？|Oh, right! Excuse me, what does it say on the door?
 外卖员: 写的是……“老师三号楼”。|It says… "Staff Building 3".
-王浩: 错了错了，我们是学生三号楼，在后边。你从那个大门出来，往前走就是。|That's the wrong one. We're Student Building 3, round the back. Come out of the main gate and go straight on.
+王浩: 错了错了，我们是学生三号楼，在后边。你从那个大门出来，往前走就是。|That's the wrong one. We're Student Building 3, around back. Come out of the main door and go straight ahead.
 外卖员: 好，我过去，你别上去啊！|OK, I'll come over. Don't go back up!
 旁白: 五分钟以后，王浩拿了三个大包上来了。|Five minutes later Wang Hao comes back up carrying three big bags.
 林安: 这么多啊！你点了什么？|So much! What did you order?
@@ -62,7 +62,7 @@ It's pouring with rain and nobody wants to go out. 王浩 and Alex have ordered 
 ## natural
 我现在下楼来拿。|我马上下来。|I'll be right down.|From the listener's point of view you are coming, so on the phone people say 下来 to someone waiting below.
 请你放在门口。|放门口就行，谢谢！|Just leave it at the door, thanks!|The most useful delivery phrase there is. …就行 means "that'll do".
-我不知道你在什么地方。|你在哪儿呢？|Where are you?|呢 makes it a relaxed "where have you got to?" instead of an interrogation.
+我不知道你在什么地方。|你在哪儿呢？|Where are you?|呢 makes it a relaxed "so where are you?" instead of an interrogation.
 ## fix
 我在楼上，你快上去吧！|我在楼上，你快上来吧！|You're upstairs and the person is moving toward you, so use 来.
 王浩下去楼了。|王浩下楼去了。|A place goes between the verb and 来/去: 下楼去, 回家去, 进教室来.
@@ -72,27 +72,27 @@ Come down quickly, I'm at the entrance.|快下来，我在门口。/ 你快下�
 Please wait for me for five minutes.|请等我五分钟。/ 请你等我五分钟。/ 等我五分钟吧。
 What did you order?|你点了什么？/ 你点什么了？/ 你们点了什么？
 He ran out.|他跑出去了。/ 他跑出来了。
-It's raining outside, so let's order a delivery.|外面下雨了，我们点外卖吧。/ 外面在下雨，我们点外卖吧。/ 外面下雨呢，我们点外卖吧。/ 外面下雨，我们点外卖吧。
+It's raining outside, so let's order a delivery.|外面下雨了，我们点外卖吧。/ 外面在下雨，我们点外卖吧。/ 外面下雨呢，我们点外卖吧。/ 外面下雨，我们点外卖吧。/ 外面下雨了，我们叫外卖吧。/ 外面在下雨，我们叫外卖吧。
 ## culture
 Life by delivery|In Chinese cities, food delivery is part of an ordinary day: a bowl of noodles can reach a dorm in about half an hour, often with a very small delivery fee. Riders are timed by the app, so they rarely chat, but most people say 谢谢 or 辛苦了 ("thanks for your hard work"). Many campuses don't let riders inside, and students collect bags from shelves by the gate. People usually address a rider as 师傅, a polite word for someone with a trade that also suits taxi drivers and repair workers.
 ## speak
 The delivery rider calls. Tell him you're in Building 5, ask him to wait for a moment, and say you're coming down.|喂，你好！我住五号楼，在学校门口的右边。你等一下，我现在下来拿。谢谢你啊！
 ## write
-Leave a note on your delivery order: which building, which floor, and ask the rider to phone when he arrives.|你好，我住学生三号楼，不是老师楼。我在二楼。到了请给我打电话，我下来拿。谢谢！
+Leave a note on your delivery order: which building, which floor, and ask the rider to call when he arrives.|你好，我住学生三号楼，不是老师楼。我在六楼。到了请给我打电话，我下来拿。谢谢！
 ## reading
 title: 我的外卖|My order|delivery app page
 老张面馆（学校店）|Lao Zhang's Noodle House (campus branch)
 您点的菜：牛肉面一碗，二十二块；鸡蛋面一碗，十六块；茶一杯，三块。|Your order: beef noodles x1, ¥22; egg noodles x1, ¥16; tea x1, ¥3.
-送外卖：两块。|Delivery: ¥2.
-您写给我们的话：请不要太辣。我住三号楼，是学生楼，不是老师楼！到了请打电话，谢谢！|Your note to us: Not too spicy, please. I'm in Building 3, the STUDENT building, not the staff building! Please phone when you arrive, thanks!
+外卖费：两块。|Delivery: ¥2.
+您写给我们的话：请不要太辣。我住三号楼，是学生楼，不是老师楼！到了请打电话，谢谢！|Your note to us: Not too spicy, please. I'm in Building 3, the STUDENT building, not the staff building! Please call when you arrive, thanks!
 六点十分：饭店收到了，正在做您的菜。|6:10 The restaurant has received your order and is preparing it.
 六点二十五分：外卖员到饭店了。|6:25 The rider has reached the restaurant.
 六点二十八分：外卖员拿了您的菜，在路上了。|6:28 The rider has picked up your food and is on the way.
 六点四十分：外卖员说：“我到门口了，雨太大，请快点儿下来！”|6:40 Message from the rider: "I'm at the entrance. It's pouring, please come down quickly!"
 六点五十五分：外卖送到了。您觉得今天的菜怎么样？|6:55 Delivered. How was your food today?
-老张面馆写给您：小林，是我，张阿姨！你的面我少放了一点儿辣。天冷，吃完再喝点儿热水。|From Lao Zhang's: Young Lin, it's me, Auntie Zhang! I went easy on the chilli in your noodles. It's cold out, so have some hot water when you've finished.
+老张面馆写给您：小林，是我，张阿姨！你的面我少放了一点儿辣。天冷，吃完再喝点儿热水。|From Lao Zhang's: Young Lin, it's me, Auntie Zhang! I went easy on the chili in your noodles. It's cold out, so have some hot water when you've finished.
 ## readcheck
-? 两碗面和茶，加上送外卖，多少钱？|How much are the two noodle dishes, the tea and delivery altogether?
+? 两碗面、一杯茶，再加上外卖费，一共多少钱？|How much are the two noodle dishes, the tea and delivery altogether?
 + 四十三块|43 yuan
 - 四十一块|41 yuan
 - 三十八块|38 yuan
@@ -103,7 +103,7 @@ title: 我的外卖|My order|delivery app page
 + 六点二十八分|6:28
 = At 6:28 he 拿了您的菜，在路上了.
 ? 张阿姨为什么知道他不吃太辣的？|How does Auntie Zhang know he doesn't want it too spicy?
-- 他给张阿姨打了电话|He phoned Auntie Zhang
+- 他给张阿姨打了电话|He called Auntie Zhang
 + 他点外卖的时候写了|He wrote it on the order
 - 外卖员告诉她的|The rider told her
 = His note says 请不要太辣.

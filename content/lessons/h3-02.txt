@@ -1,0 +1,61 @@
+## a
+scene: The night before the move, dorm room 608. Alex finished packing hours ago. Wang Hao hasn't.
+林安: 明天就搬家了，你的箱子怎么还是空的？|We're moving tomorrow. Why are your boxes still empty?
+王浩: 别急，把东西放进去就行，十分钟。|Relax. I just have to put stuff in them. Ten minutes.
+林安: 你把碗放在哪儿了？|Where did you put the bowls?
+王浩: 那个箱子里，跟我的鞋在一块儿。|In that box, with my shoes.
+林安: 碗跟鞋放在一起？！快把碗拿出来！|You put the bowls in with your shoes?! Get them out of there!
+王浩: 鞋是干净的，我上个月刚洗过。|The shoes are clean. I just washed them last month.
+林安: 那盘子呢？|What about the plates?
+王浩: 盘子我用衬衫包好了，坏不了。|I wrapped the plates up in a shirt. They won't break.
+林安: 这不是我的衬衫吗？！|Isn't this my shirt?!
+王浩: 我的太旧了，我不放心。|Mine are too old. I didn't trust them.
+林安: 换！马上换！哎，这双筷子是谁的？|Swap it! Right now! Hey, whose chopsticks are these?
+王浩: 张阿姨的。上次借的，明天还，明天还。|Auntie Zhang's. I borrowed them a while back. I'll return them tomorrow, tomorrow.
+林安: 还有勺子和瓶子，都别忘了。|And the spoons and the bottles. Don't forget those.
+王浩: 你看，勺子都在这个箱子里，我放在门口，这次一定忘不了！|Look, the spoons are all in this box. I'll leave it by the door. No way I'll forget it this time!
+? 碗现在跟什么放在一起？|What are the bowls packed with?
+- 盘子|The plates
++ 王浩的鞋|Wang Hao's shoes
+- 林安的衬衫|Alex's shirt
+= 那个箱子里，跟我的鞋在一块儿. It's the plates that are wrapped in a shirt.
+? 王浩为什么不用自己的衬衫包盘子？|Why didn't Wang Hao wrap the plates in his own shirt?
++ 他觉得自己的太旧|He thinks his own are too old
+- 他的都洗了|His are all in the wash
+- 他的太小了|His are too small
+= 我的太旧了，我不放心.
+? 那双筷子是谁的？|Whose chopsticks are they?
+- 王浩的|Wang Hao's
+- 陈雨欣的|Chen Yuxin's
++ 张阿姨的|Auntie Zhang's
+= 张阿姨的。上次借的: he borrowed them and still hasn't returned them.
+## c
+scene: The first weekend in the new apartment. Coming home, Wang Hao spots something by the side of the road.
+王浩: 林安，你看，路边放着一张小桌子！|Alex, look! There's a little table by the side of the road!
+林安: 那是别人不要的吧？|Isn't that something people are throwing out?
+王浩: 上面写着“三十块，自己搬”。挺合适的，咱们一块儿把它搬上去！|The sign says "30 yuan, carry it yourself." It's perfect. Let's haul it up together!
+林安: 咱们住五层！上个周末你有十一个箱子，还没搬够吗？|We live on the fifth floor! You had eleven boxes last weekend. Haven't you done enough hauling?
+王浩: 你走前面，我走后面，一会儿就到了。|You take the front, I'll take the back. We'll be there in no time.
+林安: 小心！后面来了一辆车！|Look out! There's a car coming up behind you!
+旁白: 二十分钟以后，桌子搬到了五层。|Twenty minutes later, the table is up on the fifth floor.
+林安: 累死我了……把它放在中间吧。|I'm dead… Let's put it in the middle.
+王浩: 哎，它怎么站不住？|Hey, why won't it stand up straight?
+林安: 你没看见吗？有一条腿短一点儿。|Didn't you see? One of the legs is a little short.
+王浩: 没事，把我的鞋放在下面……你看，正合适！|No problem. I'll stick my shoe under it… See? Perfect fit!
+林安: 三百块的鞋，放在三十块的桌子下面？|A three-hundred-yuan shoe under a thirty-yuan table?
+王浩: 一共三百三，好多人还买不到呢！|Three thirty altogether. A lot of people couldn't get one like it!
+? 这张桌子是从哪儿来的？|Where did the table come from?
++ 在路边买的|They bought it by the roadside
+- 房东送的|The landlord gave it to them
+- 从宿舍搬来的|They brought it from the dorm
+= 路边放着一张小桌子, with a sign saying 三十块，自己搬.
+? 桌子为什么站不住？|Why won't the table stand straight?
+- 地上有东西|There's something on the floor
+- 他们把它放反了|They put it upside down
++ 有一条腿比较短|One of its legs is shorter
+= 有一条腿短一点儿.
+? 王浩用什么解决了问题？|What does Wang Hao fix it with?
+- 一本书|A book
++ 一只鞋|A shoe
+- 一个箱子|A box
+= 把我的鞋放在下面……你看，正合适！

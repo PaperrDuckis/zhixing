@@ -7,8 +7,8 @@ Friday evening. Alex invited eight classmates to dinner. He counted eight yeses 
 ## words
 文化|wénhuà|n|culture|喝茶也是一种文化，陈叔叔能说一个下午。|Drinking tea is a culture too. Uncle Chen can talk about it all afternoon.|中国文化, 不同的文化, 文化课
 其实|qíshí|adv|actually, in fact|他看起来不高兴，其实他只是累了。|He looks unhappy, but actually he's just tired.|其实不难, 其实我知道
-当然|dāngrán|adv|of course|你请客？那我当然去！|It's on you? Then of course I'm going!|当然可以, 当然不行
-好像|hǎoxiàng|adv|it seems, as if|外面好像有人在叫你。|It sounds like someone's calling you outside.|好像要下雨, 好像不对
+当然|dāngrán|adv|of course|今天你请客？那我当然要去！|It's on you today? Then of course I'm going!|当然可以, 当然不行
+好像|hǎoxiàng|adv|it seems, as if|你听，外面好像有人在叫你。|Listen, it sounds like someone's calling you outside.|好像要下雨, 好像不对
 明白|míngbai|v, adj|to understand; clear|我明白你的意思，可是今天真的没时间。|I see what you mean, but I really don't have time today.|听明白了, 不明白
 以为|yǐwéi|v|to think (wrongly)|我以为今天是星期五，到了学校才发现是星期六。|I thought it was Friday. It wasn't till I got to school that I realised it was Saturday.|我还以为, 别以为
 同意|tóngyì|v|to agree|我不同意，这样做太花时间了。|I don't agree. It takes too much time that way.|同意你说的, 不同意, 都同意
@@ -19,7 +19,7 @@ Friday evening. Alex invited eight classmates to dinner. He counted eight yeses 
 字典|zìdiǎn|n|dictionary (of characters)|这个字在字典里查不到，你是不是写错了？|This character isn't in the dictionary. Did you write it wrong?|查字典, 小字典
 难听|nántīng|adj|unpleasant to hear|王浩唱歌真难听，可是他自己很高兴。|Wang Hao's singing is awful, but it makes him happy.|唱得很难听, 说话难听
 句|jù|mw|(for sentences and lines of speech)|第一句话我听懂了，后面那句没听懂。|I understood the first sentence but not the one after it.|一句话, 说几句, 哪一句
-句子|jùzi|n|sentence|请用“其实”写一个句子。|Please write a sentence using "actually".|一个句子, 长句子, 写句子
+句子|jùzi|n|sentence|请用“其实”这个词写一个句子。|Please write a sentence using the word 其实.|一个句子, 长句子, 写句子
 相信|xiāngxìn|v|to believe|我不相信他一个人包了一百个饺子。|I don't believe he made a hundred dumplings by himself.|相信我, 不相信, 相信自己
 西方|xīfāng|n|the West; west|她在西方国家住了八年，去年才回国。|She lived in the West for eight years and only came home last year.|西方人, 西方文化
 东方|dōngfāng|n|the East; east|早上五点，东方的天已经有点儿白了。|At five in the morning the sky in the east was already growing pale.|东方人, 东方文化
@@ -85,7 +85,7 @@ Friday evening. Alex invited eight classmates to dinner. He counted eight yeses 
 我什么不想吃。|我什么都不想吃。|"Not anything" needs both the question word and 都 (or 也).
 谁都他认识。|他谁都认识。/ 谁他都认识。|For "he knows everyone", 谁 is the object, moved before the verb: 他谁都认识. 都 stays right before the verb.
 我以为他会来，他真的来了。|我觉得他会来，他真的来了。|以为 is only for beliefs that turned out wrong.
-其实他是老师，但是当然他很年轻。|他是老师，其实他很年轻。/ 他很年轻，其实他是老师。|其实 introduces the fact that corrects what people assume. 当然 means "of course", which doesn't fit.
+我跑得很快，可是终于迟到了。|我跑得很快，可是还是迟到了。/ 我跑得很快，可是最后还是迟到了。|终于 is for something you've been waiting for or working towards. For a bad result, use 还是.
 ## translate
 Nobody told me.|谁都没告诉我。/ 谁也没告诉我。/ 没有人告诉我。
 I can eat anything.|我什么都能吃。/ 我什么都吃。/ 什么我都能吃。

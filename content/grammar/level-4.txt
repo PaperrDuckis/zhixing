@@ -1,0 +1,1095 @@
+// HSK 4 grammar. reviewed: no
+
+# ba-2
+pattern: 把 + object + verb + 了  ·  把 + object + verb + 一下 / V 一 V  ·  把 + object + verb + times / duration  ·  把 + object + how + verb
+explain: At HSK 3, 把 needed a destination or a result. Here are four lighter endings. A plain 了 is enough if the verb itself makes the thing disappear or finish: 把药吃了, 把旧衣服扔了, 把这件事忘了. It doesn't work with verbs that leave the thing as it was: 把书看了 sounds incomplete.
+explain: 一下 or a doubled verb makes a polite, small request about a known thing: 把桌子擦一下, 把地址写一写 (done already: 把桌子擦了擦). A count or a length can also close it: 把合同看了三遍, 把会议推迟了两天. Or the manner stands before the verb: 别把东西到处乱放.
+explain: The counters matter. 遍 is once through; 趟 is one trip there and back (跑一趟); 顿 is for meals, and for tellings-off and beatings (把他批评了一顿); 场 is for a bout of rain, illness or a performance (下了一场雨).
+seg: 他=subject 把=marker 合同=object 看=verb 了=particle 三遍=complement
+ex: 快把药吃了，然后好好睡一觉。|Take your medicine, then have a good sleep.
+ex: 你能把这几个数字再检查一下吗？|Could you check these figures again?
+ex: 周经理把会议推迟了两天。|Manager Zhou has put the meeting off for two days.
+ex: 客人把我们批评了一顿，因为杯子打破了。|The customer gave us a telling-off because the cups had been broken.
+ex: 别把钥匙到处乱放，又要找半天。|Don't leave your keys just anywhere, or you'll be hunting for ages again.
+ex: 她把网上的评价从头到尾看了一遍。|She read the online reviews from beginning to end.
+wrong: 我把这个消息知道了。|我知道这个消息了。|Knowing does nothing to the news. 把 needs an action that deals with the thing.
+wrong: 他把旧手机扔。|他把旧手机扔了。|Even a verb of getting rid needs 了 to close it.
+wrong: 请把桌子一下擦。|请把桌子擦一下。|一下 comes after the verb.
+compare: 把药吃了 = get rid of that dose. 吃了药 just reports taking medicine. When you're telling someone to deal with a particular thing, use 把.
+drill: I read the report twice.|我把报告看了两遍。/ 报告我看了两遍。/ 我把这份报告看了两遍。
+drill: Wipe the table, would you?|把桌子擦一下吧。/ 你把桌子擦一下。/ 请把桌子擦一下。/ 把桌子擦擦吧。/ 把桌子擦一擦吧。
+drill: They've moved the meeting forward by an hour. (use 提前)|他们把会议提前了一个小时。/ 他们把会议提前了一小时。
+drill: I threw away the old socks.|我把旧袜子扔了。/ 我把旧袜子扔掉了。
+cloze: 他刚刚把我们批评了一___。|顿|趟,场|A telling-off is counted with 顿.
+cloze: 你把这份材料再看一___，别有错误。|遍|顿,趟|Once through, from start to finish.
+cloze: 他终于把那件事___。|忘了|忘,在忘|The verb of losing needs 了.
+cloze: 别把文件___。|到处乱放|放乱到处,乱到处放|Manner before the verb.
+order: 他 / 把 / 护照的照片 / 检查了 / 两遍|He checked the passport photo twice.
+order: 经理 / 把 / 时间 / 推迟了 / 一个小时|The manager put it off by an hour.
+related: ba, passive-2, measure-3
+syllabus: 4-5 4-55 4-56 4-57 4-58
+
+# passive-2
+pattern: Receiver + 叫 / 让 + doer + verb + result  ·  Task + 由 + person + verb
+explain: In conversation, 叫 and 让 often replace 被: 我的伞让王浩拿走了. The meaning is the same, the tone more casual. One difference: after 叫 or 让, you must name the doer, even if it's only 人. 被 can go straight to the verb: 被偷了, but not 让偷了.
+explain: Since 让 also means "make / let", what follows decides. A result plus 了 means passive (让他吃了 "eaten by him"); a plain verb means "make / let him" (让他吃 "let him eat").
+explain: 由 is "by" in the sense of who is responsible: 这次活动由刘杰负责. It isn't a passive of misfortune and needs no result. It suits announcements and work, where English often uses the passive.
+seg: 我的蛋糕=subject 让=marker 弟弟=object 吃=verb 了=particle
+ex: 我的蛋糕叫弟弟吃了。|My cake got eaten by my little brother.
+ex: 王浩的自行车让人骑走了。|Someone's ridden off on Wang Hao's bike.
+ex: 这个项目由周经理负责。|This project is being handled by Manager Zhou.
+ex: 我的话都让你说完了！|You've taken the words right out of my mouth!
+ex: 会议记录由林安写，明天发给大家。|Alex will write up the minutes and send them to everyone tomorrow.
+ex: 茶叶叫雨水弄湿了，一箱都不能卖了。|The tea got soaked by the rain, and now a whole crate can't be sold.
+wrong: 我的自行车让偷了。|我的自行车让人偷了。/ 我的自行车被偷了。|After 让 or 叫, the doer must be named. Only 被 can do without.
+wrong: 这次活动被刘杰负责。|这次活动由刘杰负责。|Being in charge isn't something that befalls the event. Responsibility takes 由.
+wrong: 我的伞让王浩没拿走。|我的伞没让王浩拿走。|没 goes before the passive word.
+compare: 被 suits both speech and writing, and stays closest to English "by". 叫 and 让 are conversational. 由 assigns a job. In formal writing, 将 (= 把) turns the action towards the object: 将文件交给经理.
+drill: My umbrella got taken by somebody. (use 让)|我的伞让人拿走了。/ 我的雨伞让人拿走了。/ 我的伞让别人拿走了。
+drill: This meeting will be arranged by me. (use 由)|这次会议由我安排。/ 这个会议由我安排。/ 这次会议由我来安排。
+drill: My milk got drunk by my flatmate. (use 叫 or 让)|我的牛奶让室友喝了。/ 我的牛奶叫室友喝了。/ 我的牛奶让我室友喝了。/ 我的牛奶叫我室友喝了。/ 我的牛奶让室友喝完了。
+cloze: 这次考试___李老师负责。|由|被,把|Responsibility.
+cloze: 我的手机___偷走了！|被|让,叫|With no doer named, only 被 works.
+cloze: 我的面包___王浩吃完了。|让|由,使|A casual passive with a doer.
+order: 我的座位 / 叫 / 别人 / 坐了|Someone else has taken my seat.
+order: 这份计划 / 由 / 我们 / 部门 / 来 / 写|This plan will be written by our department.
+related: bei, ba, causative-shi
+syllabus: 4-15 4-59
+
+# degree-2
+pattern: adjective / feeling verb + 死了  ·  verb / adjective + 得厉害  ·  够 + adjective + 的
+explain: 死了 is "to death": 累死了, 吵死了, 高兴死了. Very spoken, always with 了, and mostly with negative states, though positive ones work too. 得厉害 is "badly, severely" and mostly negative: 疼得厉害, 堵得厉害. It's calmer, as if you were describing a symptom to a doctor.
+explain: 够…的 says something is more than it needs to be: 够累的 "pretty exhausting", 够远的. It sounds like an outside observer, often with some sympathy or admiration: 你也够辛苦的.
+explain: Other degrees at this level: 十分 is a more written 非常. 更加 is 更 in writing. 稍微 needs a small amount after the verb: 稍微等一下, 稍微大一点儿. 尤其 picks out the strongest case: 我喜欢运动，尤其是跑步. 多么 belongs to exclamations: 多么美啊.
+seg: 头=subject 疼=verb 得厉害=complement
+ex: 今天热死了，出门走两步就一身汗。|It's boiling today. Take two steps outside and you're soaked in sweat.
+ex: 他咳嗽得厉害，我陪他去医院吧。|His cough is really bad. I'll take him to the hospital.
+ex: 早上路上堵得厉害，我差点儿迟到。|The traffic was dreadful this morning, and I was nearly late.
+ex: 一个人搬家，也够累的。|Moving house on your own is pretty exhausting.
+ex: 请稍微等一下，经理马上就到。|Please wait a moment. The manager will be here right away.
+ex: 我喜欢吃面，尤其是张阿姨做的牛肉面。|I love noodles, especially Auntie Zhang's beef noodles.
+wrong: 我很累死了。|我累死了。|死了 already carries the strength. Don't add 很.
+wrong: 我累死。|我累死了！|The pattern needs 了. Without it, the words mean "tired to death", literally.
+wrong: 请稍微等。|请稍微等一下。/ 请稍等。|稍微 needs a small amount after it.
+compare: 极了 (好极了) leans positive. 坏了 is for people's states. 死了 is the strongest and the most casual. 得厉害 describes seriously. For a report to your boss, choose 十分 or 非常.
+drill: I'm starving! (use 死)|我饿死了！/ 饿死我了！/ 饿死了！
+drill: My head really hurts. (use 厉害)|我头疼得厉害。/ 我的头疼得厉害。
+drill: This road is certainly long enough! (use 够…的)|这条路够长的。/ 这条路真够长的。
+drill: Could you speak a little louder, please? (use 稍微)|请稍微大声一点儿。/ 你能稍微大声一点儿吗？/ 请稍微说大声一点儿。/ 您能稍微大声一点儿吗？
+cloze: 他感冒了，咳嗽得___。|厉害|死了,极了|After 得, describing something serious.
+cloze: 我很喜欢中国菜，___是上海菜。|尤其|稍微,多么|Singling out one.
+cloze: 你___等一下，我马上就来。|稍微|十分,尤其|A small amount follows.
+cloze: 每天加班到十点，你们也___辛苦的。|够|死,厉害|The other half is 的.
+order: 他 / 牙 / 疼得 / 厉害， / 吃不下 / 饭|His tooth hurts so badly that he can't eat.
+order: 楼上的 / 声音 / 吵死 / 我 / 了|The noise from upstairs is driving me mad.
+related: degree-1, hen-adj, adverbs-4
+syllabus: 4-6 4-35 4-51
+
+# potential-liao
+pattern: verb + 得了 / 不了 (liǎo)
+explain: 了 is read liǎo here and means "carry through". 来不了 "can't make it", 去得了 "able to go". When a verb has no natural result word, 了 fills the space, so nearly every action verb gets a potential form.
+explain: It also has an "all of it" meaning: 吃不了 "can't finish it all", 用不了那么多 "won't need that much". And some are fixed: 受不了 "can't stand it", 忘不了 "can't forget", 免不了 "can't avoid".
+explain: As with other potentials, it says circumstances don't allow it, not that it's forbidden. If someone says 我来不了, you can ask why. Don't use it with 把. A 了 after it means "not any more": 走不了了 "can't walk any further".
+seg: 我=subject 明天=time 来=verb 不=marker 了=complement
+ex: 对不起，明天的会我来不了。|I'm sorry, I can't make tomorrow's meeting.
+ex: 这么多菜，我们三个人吃得了吗？|Can the three of us finish all this food?
+ex: 上海夏天热得让人受不了。|Summer in Shanghai is unbearably hot.
+ex: 第一次来上海的那天，我一辈子也忘不了。|I'll never in my life forget the day I first came to Shanghai.
+ex: 打车用不了二十分钟，别急。|It takes less than twenty minutes by taxi. Relax.
+ex: 没有老师的帮助，我现在肯定当不了翻译。|Without my teacher's help, there's no way I'd be a translator now.
+wrong: 我写不了完这些作业。|我写不完这些作业。/ 我写不了这些作业。|了 already fills the result slot. Choose 完 or 了, not both.
+wrong: 老师说，上课的时候用不了手机。|老师说，上课的时候不能用手机。|A rule is 不能 or 不可以. 用不了 would mean the phone won't work.
+wrong: 我把这些菜吃不了。|我吃不了这些菜。/ 这些菜我吃不了。|No 把 with a potential.
+compare: 吃不完 and 吃不了 often swap; 吃不完 looks at the amount, 吃不了 is wider (allergies, taste, amount). 来不及 is about time only: "too late to".
+drill: I can't go to the party tonight. (circumstances)|今晚的聚会我去不了。/ 我今天晚上去不了聚会。/ 今天晚上的聚会我去不了。/ 今晚的聚会我参加不了。
+drill: I can't stand it any more!|我受不了了！/ 真受不了了！/ 我真受不了了！
+drill: Can you eat this much rice?|你吃得了这么多米饭吗？/ 这么多米饭你吃得了吗？/ 这么多饭你吃得了吗？/ 你吃得了这么多饭吗？
+cloze: 我脚受伤了，明天跑___步了。|不了|没,没了|Circumstances stop it.
+cloze: 他说的那句话，我永远忘___。|不了|没,不好|A set potential.
+cloze: 两个人搬___这张桌子吗？|得了|了得,得不|"Can they manage it?"
+order: 我 / 脚疼， / 走 / 不了 / 那么远|My foot hurts. I can't walk that far.
+order: 他 / 一个人 / 照顾 / 不了 / 两个孩子|He can't look after two children by himself.
+related: potential-1, laideji, hui-neng-keyi
+syllabus: 4-52
+
+# nandao
+pattern: 难道 + statement + 吗？  ·  谁 / 哪儿 / 怎么 / 什么 + … ？ (rhetorical)
+explain: 难道…吗 asks a question you already have an answer to, with disbelief: 难道你忘了吗？ "surely you haven't forgotten?" The statement inside is what you find hard to believe, so the speaker really thinks the opposite: 难道你不知道吗？ means "surely you knew?"
+explain: Question words do the same. A positive one means a strong "no": 谁不知道？ "who doesn't know?" (everyone does), 我哪儿知道？ "how should I know?", 这怎么可能？ "how could that be?" 哪儿 here has nothing to do with place.
+explain: 难道 may stand before or after the subject and shouldn't be combined with 到底, which asks a real question. In writing, 吗 is sometimes dropped.
+seg: 难道=adverb 你=subject 忘了=verb 吗=question
+ex: 难道你忘了今天要开会吗？|Surely you haven't forgotten there's a meeting today?
+ex: 我说了三遍，难道你还不明白吗？|I've said it three times. Do you really still not understand?
+ex: “他去哪儿了？”“我哪儿知道！”|"Where's he gone?" "How should I know!"
+ex: 这么重要的事，你怎么能不告诉我？|How could you not tell me something this important?
+ex: 谁不想有个好工作？|Who doesn't want a good job?
+ex: 一个月才三千块，在上海怎么够用？|Three thousand a month? How can you live on that in Shanghai?
+wrong: 难道你去不去吗？|你到底去不去？|难道 needs a plain statement, not A-not-A. To press for an answer, use 到底.
+wrong: 难道你忘了今天要开会呢？|难道你忘了今天要开会吗？|难道 closes with 吗, or with nothing in writing. It doesn't take 呢.
+wrong: 我哪儿不知道！|我哪儿知道！|To say "I've no idea", keep it positive: 哪儿 already supplies the "no".
+compare: 不是…吗？ is milder: "it's …, isn't it?" 难道 is disbelief: "you can't mean …?" 究竟 and 到底 ask for real.
+drill: Do you really not know? (disbelief)|难道你不知道吗？/ 你难道不知道吗？
+drill: How should I know? (use 哪儿)|我哪儿知道？/ 我哪儿知道！/ 我哪里知道？
+drill: Who doesn't want to go on holiday? (use 旅行)|谁不想去旅行？/ 谁不想去旅行呢？/ 谁不想旅行？
+cloze: ___你没看见我给你发的信息吗？|难道|究竟,到底|Disbelief about a statement, closed with 吗.
+cloze: 这么多工作，___能一天做完？|谁|什么,多少|A strong "nobody".
+cloze: 他第一次来，___会知道卫生间在哪儿？|怎么|什么,多少|"How could he know?"
+order: 难道你 / 不 / 相信 / 我 / 吗|Do you really not believe me?
+order: 这么 / 小的 / 房间， / 怎么 / 住得下 / 五个人|How could five people fit in such a small room?
+related: rhetorical-1, question-any, adverbs-4
+syllabus: 4-13 4-53 4-54
+
+# double-negation
+pattern: 不得不 / 不能不 + verb  ·  没有 + 人 / 一个 + 不…  ·  不敢不 + verb
+explain: Two negatives make a strong positive. 不得不 is "have no choice but to": 我不得不走. It's stronger than 要 or 得, because it says you'd rather not. 不能不 is "can't not", often a matter of duty.
+explain: 没有一个人不喜欢他 means everybody likes him. It's stronger than 大家都喜欢他, because it rules out exceptions. English can do the same, but tends to feel stiff; in Chinese it's lively.
+explain: 只好 is a milder 不得不: "might as well, there's nothing else for it". 敢 is "dare": 不敢 "not dare to", 不敢不 "wouldn't dare not to".
+seg: 我=subject 不得不=adverb 走=verb 了=particle
+ex: 地铁停了，我们不得不打车回去。|The metro had stopped, so we had no choice but to take a taxi back.
+ex: 他说得那么有道理，我不能不同意。|He was so convincing, I couldn't disagree.
+ex: 这条街上，没有一个人不认识张阿姨。|There isn't a single person on this street who doesn't know Auntie Zhang.
+ex: 下大雨了，我们只好在车站等着。|It was pouring, so there was nothing for it but to wait at the station.
+ex: 经理让他加班，他不敢不来。|The manager asked him to work overtime, and he wouldn't dare not turn up.
+ex: 我不敢一个人看这个电影。|I don't dare watch this film by myself.
+wrong: 他对谁都很好，没有一个人喜欢他。|他对谁都很好，没有一个人不喜欢他。|One negative says nobody likes him. You need the second 不.
+wrong: 太好了，我们不得不去旅行！|太好了，我们要去旅行了！|不得不 means you'd rather not. It can't go with something you're looking forward to.
+wrong: 我牙疼，不得去医院。|我牙疼，不得不去医院。/ 我牙疼，得去医院。|不得 alone means "must not", as on signs. You need both halves: 不得不.
+compare: 不得不 vs 必须: 必须 is a rule or a duty from outside or inside. 不得不 looks at your unwillingness. 只好 is the calmest: you looked for something better and didn't find it.
+drill: I had no choice but to start again. (use 不得不)|我不得不重新开始。/ 我不得不从头开始。
+drill: Everybody has been to this restaurant. (use 没有…不/没)|没有一个人没去过这家餐厅。/ 没有人没去过这家餐厅。/ 没有一个人没来过这家餐厅。
+drill: It started raining, so I just had to go home. (use 只好)|下雨了，我只好回家。/ 下雨了，我只好回家了。/ 下起雨来了，我只好回家。
+cloze: 飞机晚点了，我们___在机场等。|只好|非常,甚至|Nothing else to do.
+cloze: 我的钱包丢了，___去警察局。|不得不|不得,得不|No choice.
+cloze: 这么有名的作家，___人不知道他。|没有|不有,没不|Nobody doesn't know him, so everyone does.
+order: 我们 / 不得不 / 改变 / 原来的 / 计划|We had no choice but to change the original plan.
+order: 班里 / 没有 / 一个人 / 不 / 喜欢 / 她|There's nobody in the class who doesn't like her.
+related: modal-3, bu-ye, bushi-jiushi
+syllabus: 4-1 4-13 4-65
+
+# buru-xiangbi
+pattern: A + 不如 + B (+ adjective)  ·  跟 / 与 + B + 相比，…
+explain: 不如 means "isn't as good as", so it needs no adjective: 我的汉语不如他. You can add one to say in what way: 不如他流利. It always favours B, so the adjective must be something you want more of. Don't use it with 差 or 坏.
+explain: Two actions compare as well: 坐车不如走路 "walking beats going by bus". 与其…不如… (rather than…) is the same idea.
+explain: 跟…相比 opens a comparison and leaves the rest of the sentence free: 跟去年相比，今年的收入增加了. 比 needs its result in the same clause, straight after B. After 相比, any full sentence can follow.
+seg: 我的口语=subject 不如=verb 他=object 流利=adjective
+ex: 我的口语不如他流利。|My spoken Chinese isn't as fluent as his.
+ex: 现在堵车，坐车不如走路快。|There's a traffic jam now. The bus isn't as fast as walking.
+ex: 跟去年相比，今年买茶叶的年轻人多了不少。|Compared with last year, a lot more young people are buying tea.
+ex: 网上的照片不如真的好看。|The photos online don't look as good as the real thing.
+ex: 你在这儿等着，不如给他打个电话。|Rather than waiting here, you might as well give him a ring.
+ex: 与其他城市相比，上海的房租高得多。|Compared with other cities, rents in Shanghai are much higher.
+wrong: 我的汉语不如他很流利。|我的汉语不如他流利。|No 很 in a comparison.
+wrong: 这个手机不如那个差。|这个手机比那个好。/ 那个手机不如这个好。|不如 favours B, so the quality must be a good one. Don't pair it with 差.
+wrong: 今天不如昨天暖和一点儿。|今天不如昨天暖和。/ 昨天比今天暖和一点儿。|不如 can't take an amount of difference. For that, turn it round and use 比.
+compare: 没有他流利 and 不如他流利 are the same in level, but 不如 also works alone (不如他), and with whole choices (不如去看电影). 不比 only contradicts someone.
+drill: This one isn't as good as that one.|这个不如那个好。/ 这个不如那个。
+drill: Compared with Beijing, Shanghai is warmer in winter.|跟北京相比，上海的冬天更暖和。/ 与北京相比，上海的冬天更暖和。/ 和北京相比，上海的冬天更暖和。/ 跟北京相比，上海冬天更暖和。/ 跟北京相比，上海的冬天暖和一些。
+drill: Rather than take a taxi, let's walk. (use 不如)|打车不如走路。/ 坐出租车不如走路。
+cloze: 跟以前___，现在的生活方便多了。|相比|相同,不如|Opening a comparison.
+cloze: 我做的饺子不如妈妈做的___。|好吃|很好吃,非常好吃|No strength word.
+cloze: 等他不___去找他。|如|比,同|A better choice.
+order: 网上买的 / 衣服 / 不如 / 店里的 / 合适|Clothes bought online don't fit as well as those in shops.
+order: 与 / 上个月 / 相比， / 顾客 / 少了 / 一半|Compared with last month, customers have halved.
+related: meiyou-compare, compare-2, bi
+syllabus: 4-63 4-64
+
+# bushi-ershi
+pattern: 不是 A，而是 B
+explain: You rule out what the listener believes and put the right answer in its place: 不是我不想去，而是没时间 "it's not that I don't want to go, it's that I don't have time". Both halves are facts; the first is denied.
+explain: 而是 comes right before what's correct, so what follows it should match what follows 不是: noun with noun, clause with clause. 但是 and 可是 don't work here. English "but" covers both, which is where the slip comes from.
+explain: 也就是说 or 就是说 ("in other words, that is to say") rewords something without denying it: 航班取消了，也就是说，今晚走不了了.
+seg: 他=subject 不是=connector 老师=object 而是=connector 学生=object
+ex: 他不是不喜欢你，而是不会表达。|It's not that he doesn't like you; he just doesn't know how to say it.
+ex: 最重要的不是价格，而是质量。|The most important thing isn't the price but the quality.
+ex: 这不是我的错，而是大家的责任。|This isn't my fault; it's everyone's responsibility.
+ex: 我来上海不是为了玩儿，而是为了学习。|I didn't come to Shanghai to have fun; I came to study.
+ex: 会议改到了下个月，也就是说，我们还有三个星期准备。|The meeting's been moved to next month, which means we still have three weeks to prepare.
+ex: 声调不是越准越好，而是越自然越好。|With tones, it's not a case of the more exact the better, but the more natural the better.
+wrong: 他不是老师，但是学生。|他不是老师，而是学生。|To replace a wrong idea with the right one, use 而是.
+wrong: 我不是不喜欢，而是太贵。|我不是不喜欢，而是觉得太贵。|Both halves describe 我, so the second needs something that 我 does or feels.
+compare: 不是A而是B corrects: B is certain. 不是A就是B guesses: one of the two, and you don't know which.
+drill: It's not that I don't want to help, it's that I don't know how.|我不是不想帮忙，而是不知道怎么帮。/ 不是我不想帮忙，而是我不知道怎么帮。/ 我不是不想帮你，而是不知道怎么帮。
+drill: This isn't tea, it's coffee.|这不是茶，而是咖啡。
+drill: The problem isn't money but time.|问题不是钱，而是时间。
+cloze: 他不是没听见，___不想回答。|而是|但是,还是|Replacing the wrong idea with the right one.
+cloze: 真正的问题不是钱，___时间。|而是|而且,却|Noun against noun.
+cloze: 飞机晚点四个小时，___，我们到上海已经半夜了。|也就是说|而是,否则|Rewording a fact.
+order: 他学汉语 / 不是 / 为了考试， / 而是 / 因为 / 感兴趣|He's learning Chinese not for an exam but because he's interested.
+order: 我 / 不是 / 不相信你， / 而是 / 不相信 / 这个网站|It's not that I don't trust you; it's this website I don't trust.
+related: bushi-jiushi, juede-renwei, weile-yinwei
+syllabus: 4-32 4-66
+
+# bushi-jiushi
+pattern: 不是 A，就是 B
+explain: "It's either A or B, no third option." You're guessing from what you know, or describing a habit with only two outcomes: 他周末不是看书，就是运动. One of the two is true at any given time, and you don't say which.
+explain: The logic is "if it isn't A, then it's B". That's why the second half has 就是. Both halves should be the same type of phrase, and usually both are complaints or both are neutral.
+explain: Compare with 或者…或者…, where you offer someone options. Here you're not offering anything. English "either… or…" fits, but listen for the ring of "that's all he ever does".
+seg: 他=subject 不是=connector 加班=verb 就是=connector 开会=verb
+ex: 刘杰最近不是加班，就是出差。|Lately Liu Jie's either working overtime or away on business.
+ex: 这个时候，王浩不是在食堂，就是在球场。|At this time Wang Hao's either in the canteen or on the pitch.
+ex: 六月的上海，不是下雨，就是阴天。|In June, Shanghai is either raining or overcast.
+ex: 这个包不是他的，就是他女朋友的。|This bag's either his or his girlfriend's.
+ex: 他不是忘了，就是没看见信息。|Either he's forgotten or he hasn't seen the message.
+ex: 每天不是吃面，就是吃外卖，我想换换口味。|Every day it's either noodles or takeaway. I'd like a change.
+wrong: 他不是去北京，或者去广州。|他不是去北京，就是去广州。|不是 pairs with 就是 here.
+wrong: 你不是喝茶，就是喝咖啡？|你喝茶还是喝咖啡？|To offer a choice, use 还是. This pattern doesn't ask.
+wrong: 他不是在学校，而是在家，我不知道。|他不是在学校，就是在家，我不知道。|If you don't know which, it's a guess: 就是. 而是 claims you do know.
+compare: 不是下雨，就是刮风 = one or the other, always bad. 不是下雨，而是下雪 = you were wrong; it's snow.
+drill: At weekends he's either asleep or playing games. (use 玩儿游戏)|他周末不是睡觉，就是玩儿游戏。/ 周末他不是睡觉，就是玩儿游戏。/ 周末他不是睡觉就是玩游戏。
+drill: This phone is either his or hers.|这个手机不是他的，就是她的。/ 这手机不是他的，就是她的。
+drill: He either works overtime or has meetings every day.|他每天不是加班，就是开会。/ 他每天不是加班就是开会。
+cloze: 我周末不是洗衣服，___打扫房间，一点儿也没休息。|就是|还是,但是|One or the other, always work.
+cloze: 他不在办公室，___在开会，就是在吃饭。|不是|或者,还是|Setting up the two possibilities.
+cloze: 他不是韩国人，___中国人，我问过他。|而是|就是,还是|You know for certain, so it's a correction.
+order: 今年 / 夏天 / 不是 / 下雨， / 就是 / 刮风|This summer it's either rain or wind.
+order: 他 / 下班后 / 不是 / 看手机， / 就是 / 玩儿游戏|After work he's either on his phone or playing games.
+related: bushi-ershi, huozhe-huozhe, ji-you
+syllabus: 4-76
+
+# ji-you
+pattern: 既 + A，又 / 也 + B
+explain: 既…又… is "both… and…". It's the more careful version of 又…又…: 这种茶既好喝又便宜. With 也, the two halves are longer or both negative: 他既不抽烟，也不喝酒.
+explain: One subject for both, before 既. Match the halves in type and length: adjective + adjective, verb + verb. If you want to put one above the other, use 不仅…而且… instead.
+explain: Chinese also builds pairs out of four characters. 有说有笑 "talking and laughing", 有大有小 "some big, some small"; 一问一答 "question and answer", 一心一意 "wholeheartedly"; 无时无刻 or 无边无际 ("boundless") in more formal writing. Learn each as a unit.
+seg: 这种茶=subject 既=connector 好喝=adjective 又=connector 便宜=adjective
+ex: 这种茶既好喝又便宜，年轻人很喜欢。|This tea's both delicious and cheap, and young people love it.
+ex: 他既是我的同事，也是我的邻居。|He's both my colleague and my neighbour.
+ex: 刘杰既不抽烟，也不喝酒。|Liu Jie neither smokes nor drinks.
+ex: 他们一路上有说有笑，三个小时很快就过去了。|They chatted and laughed the whole way, and three hours flew by.
+ex: 这份工作既能练汉语，又能学到东西。|This job lets me practise Chinese and learn something at the same time.
+ex: 他现在一心一意地准备考试。|He's now preparing for the exam with all his heart.
+wrong: 这家店既便宜，又服务员很热情。|这家店东西便宜，服务员也很热情。|One subject serves both halves. A new subject can't follow 又.
+wrong: 既他会说汉语，又会说法语。|他既会说汉语，又会说法语。|The subject goes before 既.
+wrong: 他们有说有很笑。|他们有说有笑。|Four-character phrases are fixed. Nothing can be added.
+compare: 又…又… can describe what you see on the spot (又唱又跳). 既…又… is more considered and suits writing: listing the qualities of a product or a person.
+drill: This phone's both good-looking and easy to use.|这个手机既好看又好用。/ 这个手机既漂亮又好用。/ 这个手机既好看，又好用。
+drill: He neither eats meat nor drinks milk.|他既不吃肉，也不喝牛奶。
+drill: She's both my teacher and my friend.|她既是我的老师，也是我的朋友。/ 她既是我的老师，又是我的朋友。
+cloze: 这份工作既累，___没意思。|又|而,却|Two qualities in one direction.
+cloze: 他既___会做饭，也不会洗衣服，怎么一个人住？|不|没,又|The negatives match.
+cloze: 他们俩一路上有说有___，像老朋友一样。|笑|高兴,笑了|The second half of a set phrase of four characters.
+order: 这家餐厅 / 既安静 / 又干净， / 价格 / 也 / 合适|This restaurant's both quiet and clean, and the prices are reasonable too.
+order: 他 / 既 / 不想 / 工作， / 也 / 不想 / 学习|He neither wants to work nor to study.
+related: you-you, bujin-erqie, yifangmian
+syllabus: 4-25 4-26 4-27 4-67
+
+# yifangmian
+pattern: 一方面…，另一方面…
+explain: "On the one hand… on the other…". It gives two sides of one matter: two reasons, two aims, or two aspects to weigh up. Unlike the English, the two don't have to clash. Often they point the same way: 我想留下来，一方面是因为工作，另一方面是因为朋友.
+explain: 一方面 can go before or after the subject. Both halves can stand on their own as clauses. In speech, the second is often simply 一方面 again.
+explain: Don't mix it up with 一边…一边…. 一边 is about two physical actions at the same moment. 一方面 is about how you look at one question.
+seg: 一方面=connector 我想多挣点儿钱=verb 另一方面=connector 我想学东西=verb
+ex: 我想留在上海，一方面是因为工作，另一方面是因为朋友。|I want to stay in Shanghai, partly because of work and partly because of my friends.
+ex: 他没同意，一方面觉得价格太高，另一方面担心质量。|He didn't agree. On the one hand he felt the price was too high; on the other, he was worried about the quality.
+ex: 网购一方面方便，另一方面也容易买太多东西。|Shopping online is convenient, but it's also easy to buy too much.
+ex: 我们一方面要降低价格，另一方面要保证质量。|We need to bring the price down, and at the same time make sure of the quality.
+ex: 他一方面很想家，另一方面又舍不得离开这里。|On the one hand he really misses home; on the other he's reluctant to leave here.
+ex: 参加比赛，一方面能锻炼身体，另一方面能交新朋友。|Taking part keeps you fit and helps you make new friends.
+wrong: 他一方面吃饭，另一方面看手机。|他一边吃饭，一边看手机。|Two actions at once are 一边…一边….
+wrong: 一方面太贵。|一方面太贵，另一方面质量也不好。|If you open one side, the listener waits for the other.
+compare: 首先…其次… ranks reasons in order. 一方面…另一方面… puts two side by side. If the second overturns the first, add 又 or 却, or use 尽管….
+drill: On the one hand I want to go, on the other I'm afraid of spending money.|我一方面想去，另一方面怕花钱。/ 一方面我想去，另一方面怕花钱。/ 一方面我想去，另一方面我怕花钱。
+drill: I study Chinese partly for work, partly because I like it.|我学汉语，一方面是为了工作，另一方面是因为喜欢。/ 我学习汉语，一方面是为了工作，另一方面是因为喜欢。/ 我学汉语一方面是为了工作，另一方面是因为我喜欢。
+drill: I moved here partly because it's cheap and partly because it's close to the office.|我搬到这儿，一方面是因为便宜，另一方面是因为离公司近。/ 我搬到这里，一方面是因为便宜，另一方面是因为离公司近。/ 我搬到这儿来，一方面是因为便宜，另一方面是因为离公司近。
+cloze: 他学汉语，一方面是为了工作，___是因为喜欢中国文化。|另一方面|后来,一边|The second side of one matter.
+cloze: 他___听音乐，一边写报告。|一边|一方面,另一方面|Two actions at the same moment.
+cloze: ___天气太热，另一方面人也太多，我们决定不去了。|一方面|一边,其次|Opening the first of two sides.
+order: 我 / 一方面 / 想工作， / 另一方面 / 又 / 想继续读书|Part of me wants to work, and another part wants to carry on studying.
+order: 这样做 / 一方面 / 省钱， / 另一方面 / 也 / 省时间|Doing it this way saves money, and time as well.
+related: yibian, shouxian-qici, ji-you
+syllabus: 4-68
+
+# shouxian-qici
+pattern: 首先，…；其次，…；(最后，…)  ·  首先…，然后…，(最后…)
+explain: These organise a talk or a piece of writing. 首先…其次…最后 lists points in order of importance: first of all, secondly, finally. 首先…然后…最后 gives steps in time.
+explain: So 其次 can't be used for time. "First boil the water, secondly add the tea" is a list in English, but in Chinese the steps take 然后. If you ask yourself "and next, what do I do?", it's 然后.
+explain: They stand at the head of the clause, before the subject, followed by a comma. 首先 alone also means "first of all" in formal openings: 首先，感谢大家的到来.
+seg: 首先=connector 质量=subject 要好=verb 其次=connector 价格=subject 不能太高=verb
+ex: 首先，质量要好；其次，价格不能太高。|First, the quality has to be good; second, the price can't be too high.
+ex: 首先把水烧开，然后放茶叶，最后等三分钟。|First boil the water, then put in the tea leaves, and finally wait three minutes.
+ex: 首先，请允许我介绍一下我们公司。|First of all, please allow me to introduce our company.
+ex: 他的问题，首先是太粗心，其次是不听别人的意见。|His problem is, first, that he's careless, and second, that he doesn't listen to others.
+ex: 找工作，首先要了解自己，其次要了解公司。|In looking for a job, you first need to know yourself, and then you need to know the company.
+ex: 我们首先参观了工厂，然后跟经理吃了饭。|First we toured the factory, and then we had a meal with the manager.
+wrong: 首先烧水，其次放茶叶。|首先烧水，然后放茶叶。|Steps in time take 然后. 其次 ranks points.
+wrong: 首先，质量好。后来，价格不高。|首先，质量好；其次，价格不高。|Listing points is not a story in the past. The second is 其次.
+compare: 先…再/然后… is the everyday version for steps. 首先 is for explaining and presenting. 第一…第二… is the simplest and always correct in a talk.
+drill: First, it's safe; second, it's convenient.|首先，很安全；其次，很方便。/ 首先，它很安全；其次，它很方便。/ 首先安全，其次方便。
+drill: First add the sugar, then the milk.|首先加糖，然后加牛奶。/ 首先放糖，然后放牛奶。
+drill: First of all, I'd like to thank everyone.|首先，我想感谢大家。/ 首先，我要感谢大家。/ 首先，感谢大家。
+cloze: 我不同意，首先时间太短，___我们人也不够。|其次|后来,否则|Second reason.
+cloze: 首先打开网站，___输入密码。|然后|其次,后来|The next step.
+cloze: ___，感谢各位来参加今天的会议。|首先|其次,然后|A formal opening.
+order: 首先， / 我 / 想 / 谈谈 / 市场的 / 情况|First, I'd like to talk about the state of the market.
+order: 首先 / 填写表格， / 然后 / 在这里 / 排队|First fill in the form, then queue here.
+related: xian-ranhou, yifangmian, shenzhi
+syllabus: 4-69 4-70
+
+# yushi
+pattern: Event 1，于是 (+ subject) + event 2
+explain: 于是 moves a story forward: because of what just happened, the next thing followed. 天黑了，于是我们回家了. It covers both "so" and "and then" in narrative. Mostly for past events, and mostly written, or in careful storytelling.
+explain: It needs a cause that's an event, and an effect that's an action someone took. It can't give reasons (that's 因为), and it can't explain a state: "he's ill, so he's sad" is 所以, not 于是.
+explain: It stands at the front of the second clause, usually before the subject, and often with 就. Typical story words around it: 忽然 "all of a sudden", 本来 "originally (but things changed)", 这时 "at this moment".
+seg: 天黑了=verb 于是=connector 我们=subject 回家了=verb
+ex: 外面忽然下起了大雨，于是我们进了一家咖啡店。|All of a sudden it started pouring, so we went into a café.
+ex: 我本来想坐地铁，可是人太多，于是就走路了。|I'd meant to take the metro, but it was too crowded, so I walked.
+ex: 他听不懂，于是老师又讲了一遍。|He didn't understand, so the teacher explained it again.
+ex: 陈叔叔的店生意越来越差，于是雨欣想出了一个办法。|Uncle Chen's shop was doing worse and worse, so Yuxin came up with an idea.
+ex: 路上堵车，于是我给经理打了个电话。|There was a traffic jam, so I rang the manager.
+ex: 没有票了，于是他们改坐飞机。|There were no tickets left, so they switched to flying.
+wrong: 我没去，于是下雨了。|下雨了，于是我没去。|Cause first; 于是 introduces what followed.
+wrong: 于是他感冒了，所以没来。|因为他感冒了，所以没来。|To give a reason, use 因为. 于是 comes after a cause, never before.
+wrong: 明天下雨，于是我不去。|明天要是下雨，我就不去。|A plan or condition isn't a story that happened. Use 要是…就….
+compare: 所以 explains and works for any time. 于是 narrates: first this, then this because of it. 因此 is for logical conclusions in more formal writing.
+drill: The café was full, so we went to another one.|咖啡店里人满了，于是我们去了另一家。/ 咖啡店人太多了，于是我们去了另外一家。/ 咖啡店里没有座位了，于是我们去了另一家。
+drill: He didn't answer, so I sent him a message. (use 于是)|他没接电话，于是我给他发了信息。/ 他没回答，于是我给他发了信息。/ 他没接电话，于是我给他发了个信息。/ 他没接电话，于是我给他发了一条信息。
+drill: I'd originally planned to stay at home, but my friend invited me out. (use 本来)|我本来打算在家，可是朋友请我出去玩儿。/ 我本来想待在家里，可是朋友请我出去玩儿。/ 我本来打算待在家里，但是朋友约我出去。/ 我本来想在家，可是朋友约我出去玩儿。
+cloze: 我们等了半个小时，车还没来，___就走路回去了。|于是|因为,然而|Next thing that followed.
+cloze: ___他没带身份证，所以进不去。|因为|于是,因此|Giving the reason, before the result.
+cloze: 我___想买那件大衣，后来看了价钱就算了。|本来|于是,从来|An earlier plan that changed.
+order: 他 / 忽然 / 想起来 / 手机 / 忘在 / 家里了|He suddenly remembered he'd left his phone at home.
+order: 雨 / 越下越大， / 于是 / 我们 / 决定 / 不走了|The rain got heavier and heavier, so we decided not to leave.
+related: youyu-yinci, xian-ranhou, yihou-houlai
+syllabus: 4-8 4-71
+
+# shenzhi
+pattern: …，甚至 (连)…  ·  …，并且…  ·  …。此外 / 另外，…
+explain: These add to what you've said, each in its own way. 甚至 "even, to the point of": what follows is the most surprising case. 并且 "and moreover": one more fact at the same level, often the same subject. 此外 "besides this, in addition": opens a new sentence with a separate point. 另外 is the everyday version. 加 is plain "plus" between things you count: 你加我，一共五个人.
+explain: 并 on its own joins two verbs in formal style: 讨论并通过了这个方案. It can't join nouns or adjectives. 和 can't join two clauses. English "and" is the source of most mistakes here.
+explain: 甚至 can go before a noun, a verb or 连: 甚至连孩子都知道. It must come before the extreme case, not the ordinary one.
+seg: 他=subject 很忙=adjective 甚至=adverb 周末=time 也=adverb 要上班=verb
+ex: 他最近很忙，甚至周末也要上班。|He's been so busy lately that he even has to work at weekends.
+ex: 这个城市变化太快，甚至连本地人都会迷路。|The city changes so fast that even locals get lost.
+ex: 公司检查并修改了合同。|The company checked and amended the contract.
+ex: 这家酒店很干净，并且离地铁站很近。|This hotel is clean, and what's more it's near the metro.
+ex: 感谢您的来信。此外，我们会给您一张优惠券。|Thank you for your letter. In addition, we'll give you a voucher.
+ex: 明天别忘了带护照，另外，记得多穿点儿。|Don't forget your passport tomorrow. Oh, and wrap up warm.
+wrong: 我喜欢苹果并香蕉。|我喜欢苹果和香蕉。|并 only joins verbs. Nouns take 和.
+wrong: 甚至他很忙，也来了。|他很忙，甚至周末也在工作。|甚至 introduces the extreme example, not a contrast. For "even though", use 尽管.
+wrong: 他会说汉语和他会说法语。|他会说汉语，并且会说法语。/ 他会说汉语，还会说法语。|和 can't join two clauses.
+compare: 而且 is neutral and the most common in speech. 并且 is a little more formal. 此外 starts a sentence, usually in writing. 甚至 is the only one that says "imagine that".
+drill: He's so busy that he doesn't even have time to eat. (use 甚至)|他忙得甚至没有时间吃饭。/ 他忙得甚至连吃饭的时间都没有。/ 他很忙，甚至没有时间吃饭。/ 他太忙了，甚至没有时间吃饭。
+drill: This flat's cheap; in addition, it's close to the metro.|这个房子很便宜，另外，离地铁很近。/ 这套房子很便宜。此外，离地铁站很近。/ 这个房子很便宜。此外，离地铁站很近。/ 这个房子很便宜，此外，离地铁很近。
+drill: Even my dad can use it. (use 甚至)|甚至我爸爸都会用。/ 甚至连我爸爸都会用。/ 甚至连爸爸都会用。
+cloze: 他累得___站着都能睡着。|甚至|此外,并|The most surprising case.
+cloze: 会议讨论___通过了新的计划。|并|此外,然而|Joining two verbs in formal writing.
+cloze: 产品质量很好。___，价格也很合理。|此外|甚至,并|A new sentence with a separate point.
+order: 他 / 害怕得 / 甚至 / 不敢 / 开门|He was so scared he didn't even dare open the door.
+order: 我们 / 参观了 / 工厂， / 并且 / 见到了 / 经理|We toured the factory and met the manager.
+related: lian-dou, bujin-erqie, formal-4
+syllabus: 4-19 4-20 4-21 4-72 4-74
+
+# bujin-erqie
+pattern: 不仅 / 不光 / 不但…，还 / 而且 / 也…
+explain: 不仅 is 不但, a little more formal and more common in writing. 不光 is the spoken one. All three say the first point is only the start. 不仅仅 stresses it: "it's not merely…".
+explain: Word order matches 不但: one subject goes in front (他不仅会说，还会写); two subjects each go in their own half (不仅我去，他也去). Don't mix in a contrast: the second half can only add.
+explain: Related words for "only": 光 "just, nothing but" (光说不做 "all talk and no action"), 仅 or 仅仅 "merely" (written: 仅用了三天). 共 and 全 are the opposite: "in all", "the whole".
+seg: 他=subject 不仅=connector 会说=verb 汉语=object 还=adverb 会写=verb
+ex: 她不仅会写文章，还会拍视频。|She can not only write articles but also shoot videos.
+ex: 不光学生喜欢李老师，家长也喜欢。|Not only the students like Teacher Li; the parents do too.
+ex: 这个活动不仅吸引了年轻人，而且吸引了很多老人。|The event attracted not only young people but also a lot of older ones.
+ex: 学语言不仅仅是背单词。|Learning a language isn't merely memorising words.
+ex: 你别光吃肉，也吃点儿菜。|Don't just eat the meat. Have some vegetables too.
+ex: 这个杯子仅用了三天就卖完了。|The cups sold out in just three days.
+wrong: 不仅他会说汉语，还会写汉字。|他不仅会说汉语，还会写汉字。|One subject for both halves goes before 不仅.
+wrong: 他不仅很聪明，但是不努力。|他很聪明，但是不努力。|不仅 can only add. If the second half contrasts, use 但是 on its own.
+wrong: 不仅孩子喜欢，大人喜欢。|不仅孩子喜欢，大人也喜欢。|The second half needs 也, 还 or 而且 to complete the pair.
+compare: 除了…还… lists without a ranking. 不仅…而且… raises the stakes. 连…都… goes to the extreme. From weak to strong: 除了, 不仅, 甚至.
+drill: This phone not only takes good photos, but it's cheap too.|这个手机不仅拍照好，还很便宜。/ 这个手机不仅拍照好看，而且很便宜。/ 这个手机不仅拍照效果好，而且很便宜。
+drill: Not only I came; my parents came too.|不仅我来了，我父母也来了。/ 不光我来了，我父母也来了。/ 不仅我来了，我爸爸妈妈也来了。/ 不但我来了，我父母也来了。
+drill: Don't just sit there, help me! (use 光)|别光坐着，帮帮我！/ 你别光坐着，帮帮我吧！/ 别光坐着，来帮我！/ 你别光坐着，帮帮忙！
+cloze: 他___会做饭，还做得很好吃。|不仅|尽管,即使|Building up.
+cloze: 不仅我不知道，他___不知道。|也|却,就|The second subject shares the fact.
+cloze: 别___说，快去做！|光|共,却|"Nothing but".
+order: 不光 / 孩子， / 大人 / 也 / 喜欢 / 这个电影|Not only children but grown-ups like this film.
+order: 这样做 / 不仅 / 省钱， / 而且 / 更 / 环保|Doing it this way not only saves money but is greener as well.
+related: budan-erqie, shenzhi, ji-you
+syllabus: 4-7 4-21 4-73
+
+# lian-dou
+pattern: 连 + X + 都 / 也 + verb  ·  …，更(别说)…
+explain: 连…都… picks out the most unlikely case, and leaves the rest to be imagined: 连孩子都知道 "even children know (so of course adults do)". X can be the subject, the object or a verb: 他连早饭都没吃, 他连看都没看.
+explain: X comes before 都 / 也, even if it's an object. So "he didn't even eat breakfast" isn't 他没连早饭吃. 都 is common in positives, 也 mostly in negatives; with 不 or 没, both work.
+explain: What follows is often a step further: 连…都…，更别说… "let alone", or 更…了: 连老师都不知道，我更不知道了.
+seg: 他=subject 连=marker 早饭=object 都=adverb 没吃=verb
+ex: 他忙得连早饭都没吃。|He was so busy he didn't even have breakfast.
+ex: 连我奶奶都会用手机买东西了。|Even my grandma can shop on her phone now.
+ex: 这个字连老师都不认识，我更不认识了。|Even the teacher doesn't know this character, let alone me.
+ex: 他连看都没看，就说不行。|He said no without even looking.
+ex: 这儿晚上连一个人也没有。|There isn't even a single person here at night.
+ex: 林安刚来的时候，连点菜都不会，更别说谈生意了。|When Alex first came he couldn't even order food, let alone talk business.
+wrong: 他没连早饭吃。|他连早饭都没吃。|连 + object goes before 都, and 没 stays with the verb.
+wrong: 连孩子知道。|连孩子都知道。|连 always needs 都 or 也.
+wrong: 连我很忙，也来了。|我很忙，也来了。/ 尽管我很忙，还是来了。|连 needs one thing singled out, not a whole "although" clause.
+compare: 甚至 can add an extreme without 都 and can join 连. 一…都没… (一个人都没有) is the same idea with the smallest amount.
+drill: He doesn't even know my name.|他连我的名字都不知道。/ 他连我叫什么都不知道。/ 他连我的名字也不知道。
+drill: Even the manager came.|连经理都来了。/ 连经理也来了。
+drill: I haven't even got time to sleep.|我连睡觉的时间都没有。/ 我连睡觉的时间也没有。/ 我连睡觉都没时间。
+cloze: 他累得___话都不想说。|连|把,只|Even talking.
+cloze: 连小学生___会做这道题。|都|就,才|The other half of 连.
+cloze: 连经理都没办法，我___没办法了。|更|最,才|One step further.
+order: 他 / 连 / 一分钟 / 都 / 不想 / 等|He doesn't want to wait even a minute.
+order: 他们 / 连 / 我 / 住在哪儿 / 都 / 不知道|They don't even know where I live.
+related: question-any, shenzhi, jishi-ye
+syllabus: 4-75
+
+# jinguan-raner
+pattern: 尽管…，但是 / 可是 / 还是…  ·  …，然而…  ·  subject + 却 + …
+explain: 尽管 is "even though", a fact that doesn't stop the main point. It's a more formal and stronger 虽然. Its other half needs 但是, 可是, or 还是.
+explain: 然而 is "however", mostly written. It opens its clause, usually a surprising one. 却 is an adverb and must come after the subject: 他却笑了. It's the most common in stories, since it shows what you'd expect turned upside down. English "but" has to go before the subject, so learners keep writing 却他.
+explain: You can combine them (但是他却笑了), but not 虽然…却但是. 而 in writing sets two facts side by side: 哥哥喜欢安静，而弟弟喜欢热闹. And don't confuse 尽管 with 不管: 尽管 is about a fact, 不管 about any possibility.
+seg: 大家=subject 都笑了=verb 他=subject 却=adverb 不高兴=adjective
+ex: 尽管很累，但是他没有休息。|Even though he was tired, he didn't rest.
+ex: 尽管下着大雨，大家还是都来了。|In spite of the heavy rain, everyone still came.
+ex: 他准备了一个月，然而结果并不理想。|He prepared for a month. The result, however, was far from ideal.
+ex: 大家都在笑，他却一句话也没说。|Everyone was laughing, but he didn't say a word.
+ex: 房租越来越贵，来买茶的人却越来越少。|The rent was going up and up, while fewer and fewer people came to buy tea.
+ex: 尽管他说没关系，我还是觉得不好意思。|Even though he said it was fine, I still felt embarrassed.
+wrong: 大家都笑了，却他没笑。|大家都笑了，他却没笑。|却 goes after the subject.
+wrong: 不管他很忙，还是来了。|尽管他很忙，还是来了。|他很忙 is a fact: 尽管. 不管 needs an open question.
+wrong: 他很努力，他然而没考上。|他很努力，然而没考上。/ 他很努力，却没考上。|然而 opens its clause. 却 is the one that sits inside it.
+compare: 但是 / 可是 suit both speech and writing. 然而 is written. 却 can't start a clause. 尽管 stresses that the obstacle was real.
+drill: Even though it was late, he kept on working. (use 尽管)|尽管很晚了，他还在工作。/ 尽管已经很晚了，但是他还在工作。/ 尽管很晚了，但他还在工作。/ 尽管很晚了，他还是继续工作。
+drill: I'm nervous, but he's calm. (use 却)|我很紧张，他却很冷静。/ 我紧张得很，他却很冷静。
+drill: He studied hard. However, he didn't pass. (use 然而)|他学习很努力，然而没有通过考试。/ 他很努力，然而没通过考试。/ 他学习很努力，然而没有及格。/ 他努力学习了，然而没有通过考试。
+cloze: 我以为他会生气，他___笑了。|却|然而,但是|Only 却 fits after the subject.
+cloze: ___天气不好，但是大家还是来了。|尽管|不管,即使|A fact, followed by 但是.
+cloze: 他等了三个小时，___她没有来。|然而|却,尽管|Opening the clause, before the subject.
+order: 尽管 / 他 / 已经 / 道歉了， / 我 / 还是 / 很生气|Even though he's apologised, I'm still angry.
+order: 已经 / 十二点了， / 办公室的 / 灯 / 却 / 还 / 亮着|It was already midnight, but the office light was still on.
+related: suiran-danshi, buguan-wulun, buguo-3
+syllabus: 4-11 4-20 4-77 4-78
+
+# buguo-3
+pattern: …，不过…  ·  X 是 X，就是 / 不过 / 但是…
+explain: 不过 is a soft "but". It adds a reservation without taking back what came before: 可以，不过得快点儿. It's more casual than 但是 and useful for polite disagreement.
+explain: X是X admits something before the "but": 好吃是好吃，就是有点儿贵 "it's tasty all right, it's just a bit expensive". Repeat the exact word (adjective or verb) on both sides of 是. The objection is what you want to say.
+explain: 就是 here means "it's just that" and introduces a small drawback. Before a serious objection, use 但是 or 不过. In a meeting, X是X is a good way of saying no without a head-on clash.
+seg: 好看=adjective 是=marker 好看=adjective 就是=connector 有点儿贵=adjective
+ex: 这件大衣好看是好看，就是有点儿贵。|This coat is lovely, I grant you. It's just a bit expensive.
+ex: 这个计划可以，不过时间有点儿紧张。|The plan's fine, though time's a bit tight.
+ex: 我去是去，不过不能待太久。|I'll go, but I can't stay long.
+ex: 房间小是小，但是很干净。|The room's small, it's true, but it's clean.
+ex: 他的意见有道理，不过还需要一些数据。|He's got a point, although we still need some data.
+ex: 汉语难是难，不过越学越有意思。|Chinese is hard all right, but the more you learn the more interesting it gets.
+wrong: 贵是很贵，就是质量好。|贵是贵，不过质量很好。|Repeat the exact word, and use 就是 only for a drawback.
+wrong: 漂亮是好看，但是有点儿贵。|漂亮是漂亮，但是有点儿贵。|Both sides of 是 must be the same word.
+wrong: 不过我想去，今天没时间。|我想去，不过今天没时间。|不过 introduces the second half.
+compare: 但是 cancels: the second half is what counts. 不过 just adds a footnote. X是X concedes one point openly. When criticising something, start with X是X so the listener knows you've heard them.
+drill: It's delicious, it's just a bit too spicy. (use X是X)|好吃是好吃，就是有点儿辣。/ 好吃是好吃，就是太辣了。
+drill: I'd like to go, but I'm afraid I'm busy. (use 不过)|我想去，不过恐怕没时间。/ 我想去，不过我很忙。/ 我想去，不过最近很忙。/ 我想去，不过恐怕很忙。
+drill: I know him all right, but I don't know him well. (use 认识是认识)|认识是认识，不过不太熟。/ 我认识是认识，不过不太熟。/ 认识是认识，但是不熟。/ 认识是认识，不过不熟。
+cloze: 房子大是大，___离公司有点儿远。|就是|于是,而是|Introducing a small drawback.
+cloze: 你可以走了，___别忘了关灯。|不过|否则,因此|A mild reservation.
+cloze: 那家饭馆远___远，不过菜很好吃。|是|又,也|Admitting it's true.
+order: 累 / 是 / 累， / 不过 / 我 / 很 / 开心|I'm tired, granted, but I'm happy.
+order: 我 / 同意， / 不过 / 还有 / 一个 / 小问题|I agree, but there's still one small problem.
+related: suiran-danshi, x-shi-x, jinguan-raner
+syllabus: 4-20 4-79 4-80
+
+# fouze
+pattern: Do / condition A，否则 + bad result B
+explain: 否则 is "otherwise, or else": if A doesn't happen, B will. 快走，否则来不及了. It opens the second clause and always looks back at the first, so it means "if not (that)".
+explain: The first half is often advice or an obligation (得, 应该, 最好), or a situation you're glad about: 幸好 / 还好…，否则…. B is usually something to avoid. In speech you'll also hear 要不 or 不然 with the same meaning.
+explain: In reverse, 除非…，否则… is "unless…, (or else)…". Don't stack 如果不 on top of it: 否则 already means "if not".
+seg: 快走=verb 否则=connector 来不及了=verb
+ex: 你得早点儿出发，否则会迟到的。|You'd better set off early, or you'll be late.
+ex: 请把声音关小一点儿，否则邻居会有意见的。|Please turn the sound down, or the neighbours will complain.
+ex: 还好带了伞，否则就淋湿了。|Luckily I'd brought an umbrella, or I'd have got soaked.
+ex: 除非你自己去说，否则他不会同意。|Unless you tell him yourself, he won't agree.
+ex: 最好先预订，否则可能没有座位。|You'd better book first, or there may not be a table.
+ex: 我们必须月底以前完成，否则客人会取消订单。|We must finish before the end of the month, otherwise the client will cancel the order.
+wrong: 如果不早点儿走，否则会迟到。|早点儿走，否则会迟到。/ 如果不早点儿走，就会迟到。|否则 already means "if not". Choose one.
+wrong: 你应该早点儿睡，否则身体好。|你应该早点儿睡，否则身体会受不了。|What follows 否则 is what goes wrong without it.
+wrong: 否则会迟到，快走！|快走，否则会迟到！|The advice comes first.
+compare: 如果不…就… and …，否则… say the same thing. 否则 is shorter and more urgent. 要不 is the spoken version. 否则 can't suggest a choice, while 要不 can also mean "how about…?".
+drill: Hurry up, or we'll be late.|快点儿，否则我们会迟到的。/ 快一点儿，否则我们会迟到的。/ 快点儿，否则会迟到的。/ 快点儿，否则要迟到了。
+drill: Wrap up warm, or you'll catch a cold.|多穿点儿，否则会感冒的。/ 多穿点儿衣服，否则会感冒的。/ 你多穿点儿，否则会感冒。/ 多穿一点儿，否则会感冒的。
+drill: Unless it rains, we'll go. (use 除非…否则)|除非下雨，否则我们都会去。/ 除非下雨，否则我们会去。/ 除非下雨，否则我们一定去。
+cloze: 你快给他打电话，___他会担心的。|否则|因此,于是|If not, then…
+cloze: 可惜今天有会议，___我就跟你们去了。|否则|因此,如果|"Otherwise": things would be different.
+cloze: ___你同意，否则我不会告诉他。|除非|只要,既然|"Unless", paired with 否则.
+order: 你 / 最好 / 现在 / 就去， / 否则 / 商店 / 就 / 关门了|You'd better go now, or the shop will be shut.
+order: 别 / 告诉 / 他， / 否则 / 他 / 会 / 生气的|Don't tell him, or he'll be angry.
+related: yaoshi, ruguo-jiu, laideji
+syllabus: 4-81 4-83
+
+# yaoshi
+pattern: 要是 + condition (的话)，(subject +) 就 + result  ·  …，就…，否则…
+explain: 要是 is 如果 for conversation, most common in speech. It works in the same positions, and 就 follows the subject. 的话 can be added: 要是下雨的话.
+explain: 要是 has an extra life for regrets and wishes: 要是我会飞就好了 "if only I could fly". …就好了 is the pattern for "if only".
+explain: You can give both branches: 要是有时间，就来；否则，给我打个电话 "if you've got time, come; if not, ring me". The third part covers the case when the condition isn't met.
+seg: 要是=connector 下雨=verb 我们=subject 就=adverb 不去=verb
+ex: 要是明天不加班，我们就一起吃饭吧。|If we don't have to work overtime tomorrow, let's eat together.
+ex: 要是早点儿认识你就好了。|If only I'd met you sooner.
+ex: 要是你不忙，就帮我看一下这封邮件。|If you're not busy, take a look at this email for me.
+ex: 要是能来，就来；否则，提前告诉我一声。|If you can come, come. If not, let me know beforehand.
+ex: 要是下雨的话，活动就改到室内。|If it rains, the event will be moved indoors.
+ex: 你要是不喜欢，可以换一个。|If you don't like it, you can swap it for another.
+wrong: 要是我有钱，我才买房子。|要是我有钱，我就买房子。|要是 pairs with 就. 才 goes with 只有.
+wrong: 要是不去，否则告诉我。|要是不去，就告诉我。|否则 looks back to a full statement. After one condition, use 就.
+wrong: 我去，要是有时间就。|要是有时间，我就去。|Condition first, then 就 + verb.
+compare: 要是 / 如果 are interchangeable; 要是 is more spoken, 如果 safer in writing. 既然 is for something that's already a fact; 要是 for something open.
+drill: If I were you, I'd stay. (use 要是)|要是我是你，我就留下来。/ 我要是你，就留下来。/ 我要是你，我就留下来。/ 要是我是你，我就留下。
+drill: If only I had more time!|要是有更多时间就好了！/ 要是我有更多时间就好了！/ 要是时间再多一点儿就好了！/ 要是我有更多的时间就好了！
+drill: If you're free tomorrow, come to my place.|要是你明天有空，就来我家吧。/ 你要是明天有空，就来我家吧。/ 要是明天有空，就来我家吧。/ 要是你明天有时间，就来我家吧。
+cloze: ___你有问题，就问我。|要是|虽然,不管|An open condition.
+cloze: 要是能见到他___！|就好了|才好了,就好的|"If only".
+cloze: 要是同意，就签字；___，请告诉我们原因。|否则|因此,于是|The other branch.
+order: 要是 / 找不到 / 他， / 就 / 问 / 他的同事|If you can't find him, ask his colleague.
+order: 要是 / 我 / 早点儿 / 出门 / 就 / 好了|If only I'd left home earlier.
+related: ruguo-jiu, fouze, jiran
+syllabus: 4-21 4-82 4-83
+
+# buguan-wulun
+pattern: 不管 / 无论 + question word / A 不 A / A 还是 B，…都 / 也…
+explain: "No matter…". 不管 needs an open choice after it: a question word (不管谁来), an A-not-A (不管你信不信), or 还是 (不管下雨还是下雪). The second half has 都 or 也, because it's true in every case.
+explain: The usual mistake is to put a fact after it. 不管很忙 isn't a choice; 不管多忙 "however busy" is. If it's a fact, you want 尽管.
+explain: 无论 means the same and is more formal. 任何 "any" goes before a noun: 任何人都可以参加. 各 is "each, every": 各位, 各个部门, 各种颜色.
+seg: 不管=connector 多忙=adjective 他=subject 都=adverb 会运动=verb
+ex: 不管多忙，他每天都运动。|However busy he is, he exercises every day.
+ex: 无论你说什么，我都相信你。|Whatever you say, I believe you.
+ex: 不管下不下雨，比赛都会举行。|Rain or no rain, the match will go ahead.
+ex: 不管是大人还是孩子，都喜欢这个地方。|Whether grown-ups or kids, everyone loves this place.
+ex: 有任何问题，都可以给我打电话。|If you have any questions, you can call me.
+ex: 我们店有各种茶叶，您慢慢看。|We have all kinds of tea. Take your time looking.
+wrong: 不管很贵，我都买。|不管多贵，我都买。|After 不管 you need a question: 多贵 "however expensive".
+wrong: 不管你去，我都去。|不管你去不去，我都去。|Give both options, or a question word.
+wrong: 无论什么时候来，我就在。|无论你什么时候来，我都在。|The partner is 都 or 也, which covers every case.
+compare: 不管多贵 (open: any price) vs 尽管很贵 (fact: it is expensive). 即使很贵 (suppose it's expensive). Three different relations, and English "even if / though / however" overlap.
+drill: No matter where you go, I'll go with you.|不管你去哪儿，我都跟你去。/ 不管你去哪儿，我都跟你一起去。/ 无论你去哪儿，我都跟你一起去。/ 无论你去哪里，我都跟你去。
+drill: However cold it is, he swims every day.|不管多冷，他每天都游泳。/ 不管天气多冷，他每天都游泳。/ 无论多冷，他每天都游泳。
+drill: Any student can join.|任何学生都可以参加。/ 任何学生都能参加。
+cloze: ___多晚，妈妈都等他回来。|不管|尽管,既然|An open choice: any hour.
+cloze: 不管你信___，这是真的。|不信|吗,了|A-not-A gives both options.
+cloze: 无论发生什么事，我___会帮你。|都|就,才|True in every case.
+cloze: ___他很有钱，但是他从来不乱花。|尽管|无论,不管|A fact, not an open choice.
+order: 不管 / 遇到 / 什么困难， / 他 / 都 / 不放弃|Whatever difficulties he meets, he doesn't give up.
+order: 任何人 / 都 / 不 / 可以 / 进去|Nobody at all may go in.
+related: question-any, jinguan-raner, jishi-ye
+syllabus: 4-2 4-84 4-85
+
+# jiran
+pattern: 既然 + known fact，(subject +) 就 + conclusion
+explain: 既然 is "since, seeing that". It takes something already true and known to you both, and draws a conclusion: 既然来了，就多坐一会儿吧. The conclusion is usually a suggestion, a decision, or a rhetorical question.
+explain: That's how it differs from 因为. 因为 explains a cause the listener may not know. 既然 says "we both know this, so…", which can sound like a mild "well then". For an explanation, use 因为.
+explain: The other half usually has 就, 也 or 那(么): 既然你不去，那我也不去. 既然 never follows a possibility: if it isn't settled yet, use 要是.
+seg: 既然=connector 你来了=verb 就=adverb 多坐一会儿=verb
+ex: 既然来了，就多坐一会儿吧。|Now that you're here, stay a bit longer.
+ex: 既然你已经决定了，我就不劝你了。|Since you've made up your mind, I won't try to talk you out of it.
+ex: 既然他不想说，你就别问了。|Since he doesn't want to talk about it, stop asking.
+ex: 既然答应了客人，我们就必须做到。|We've promised the client, so we must deliver.
+ex: 既然都坐过站了，那就走路回去吧。|We've already missed our stop, so let's walk back.
+ex: 既然你觉得难，为什么不早说？|If you found it hard, why didn't you say so earlier?
+wrong: 我没去，既然我生病了。|我没去，因为我生病了。|To explain a cause, use 因为. 既然 comes before the conclusion.
+wrong: 既然明天可能下雨，我们就不去了。|要是明天下雨，我们就不去了。|A possibility isn't settled. Use 要是.
+wrong: 既然你不去，所以我也不去。|既然你不去，我也不去。/ 既然你不去，那我也不去。|既然 doesn't pair with 所以.
+compare: 因为你不去，所以我不去 gives the reason. 既然你不去，我也不去 accepts it and decides. The second sounds more like a reaction to what someone's just said.
+drill: Since you're tired, let's go home.|既然你累了，我们就回家吧。/ 既然你累了，那我们回家吧。/ 既然你累了，那我们就回家吧。
+drill: Since it's already broken, let's buy a new one.|既然坏了，就买个新的吧。/ 既然已经坏了，就买一个新的吧。/ 既然已经坏了，就买个新的吧。/ 既然坏了，那就买个新的吧。
+drill: Since you know, why are you asking me?|既然你知道，为什么还问我？/ 你既然知道，为什么还问我？/ 既然你知道，你为什么还问我？/ 既然你知道，还问我干什么？
+cloze: ___你不喜欢，就别买了。|既然|尽管,不管|A known fact leads to advice.
+cloze: 既然大家都同意，我们___开始吧。|就|才,却|Drawing the conclusion.
+cloze: 我今天没去上班，___我感冒了。|因为|既然,因此|Explaining a cause.
+order: 既然 / 你 / 都 / 知道了， / 我 / 就 / 不说了|Since you already know, I won't say any more.
+order: 既然 / 是 / 你的生日， / 那 / 你 / 来选 / 餐厅|Since it's your birthday, you choose the restaurant.
+related: yaoshi, youyu-yinci, yinwei-suoyi
+syllabus: 4-20 4-86
+
+# youyu-yinci
+pattern: 由于 + cause，(因此 / 所以)…  ·  …，因此…
+explain: 由于 is "owing to", and 因此 "therefore". Together they're the formal version of 因为…所以…. Use them for notices, reports and news: 由于天气原因，航班取消了.
+explain: 由于 can take a noun or a clause and nearly always comes first. It doesn't answer 为什么 in conversation; that's 因为. After 由于, the result often has 因此, 所以, or nothing.
+explain: 因此 opens the second clause, usually after a full statement of the cause. Unlike 所以, it can't be paired with 因为. It's a logical step from the facts, so it suits conclusions in an essay.
+seg: 由于=marker 天气原因=object 航班=subject 取消了=verb
+ex: 由于天气原因，今天的航班取消了。|Owing to the weather, today's flights have been cancelled.
+ex: 由于工厂临时停电，因此这批货要晚两天。|Because of an unexpected power cut at the factory, this batch will be two days late.
+ex: 他对工作十分认真，因此得到了大家的尊重。|He takes his work very seriously, and has therefore won everyone's respect.
+ex: 由于时间关系，今天就讲到这里。|As we're short of time, I'll stop here today.
+ex: 最近房租涨了不少，因此很多小店都搬走了。|Rents have gone up a lot recently, so many small shops have moved away.
+ex: 由于没有提前预约，我们等了一个小时。|As we hadn't booked in advance, we waited an hour.
+wrong: “你为什么没来？”“由于我生病了。”|“你为什么没来？”“因为我生病了。”|In conversation, answer 为什么 with 因为.
+wrong: 因为下雨，因此比赛取消了。|由于下雨，因此比赛取消了。/ 因为下雨，所以比赛取消了。|因此 doesn't pair with 因为.
+wrong: 比赛取消了，由于下雨。|由于下雨，比赛取消了。|由于 comes before the result.
+compare: 因为…所以… for speech; 由于…因此… for writing. 于是 is for what happened next in a story. 既然 for a shared fact you conclude from.
+drill: Owing to the rain, the match has been cancelled.|由于下雨，比赛取消了。/ 由于下雨，因此比赛取消了。/ 由于下雨，所以比赛取消了。
+drill: He's very experienced; therefore, everyone respects him.|他经验很丰富，因此大家都很尊重他。/ 他很有经验，因此大家都尊重他。/ 他经验丰富，因此大家都尊重他。
+drill: Because of a traffic jam, I was late. (formal)|由于堵车，我迟到了。/ 由于路上堵车，我迟到了。/ 由于堵车，因此我迟到了。
+cloze: ___身体原因，他请了一个月假。|由于|因此,于是|A cause given as a noun phrase.
+cloze: 这种水果很难保存，___价格比较高。|因此|由于,因为|A logical conclusion.
+cloze: “你为什么学中文？”“___我喜欢。”|因为|由于,因此|Answering in conversation.
+order: 由于 / 大雪， / 很多 / 学校 / 都 / 停课了|Because of heavy snow, many schools have closed.
+order: 他 / 经常 / 帮助 / 别人， / 因此 / 朋友很多|He often helps other people, so he has a lot of friends.
+related: yinwei-suoyi, yushi, weile-yinwei
+syllabus: 4-16 4-21 4-87
+
+# jishi-ye
+pattern: 即使 / 就是 + supposition，也…
+explain: "Even if…". 即使 imagines a condition and says it makes no difference: 即使下雨，我也去. The condition isn't a fact yet, or is an extreme one. The partner is always 也 (or 还).
+explain: Compare the three. 虽然下雨 "although it's raining" is a fact. 要是下雨 "if it rains" opens a possibility and lets the result depend on it. 即使下雨 "even if it rains" says the result doesn't depend on it. English "even though" and "even if" keep the same distinction.
+explain: 就是…也… is the spoken version: 你就是不来，也应该打个电话. After 就是 or 即使, a noun works as well: 即使是老师，也会出错.
+seg: 即使=connector 下雨=verb 我们=subject 也=adverb 去=verb
+ex: 即使下雨，我们也要去。|Even if it rains, we're going.
+ex: 就是再忙，也要好好吃饭。|However busy you are, you've still got to eat properly.
+ex: 即使是老师，也会写错字。|Even teachers write characters wrong sometimes.
+ex: 你就是不同意，也可以好好说。|Even if you don't agree, you can say it nicely.
+ex: 即使失败了，我也不会后悔。|Even if I fail, I won't regret it.
+ex: 即使价格再低一点儿，这个杯子也卖不出去。|Even if the price were a bit lower, these cups wouldn't sell.
+wrong: 即使他很忙，但是他来了。|虽然他很忙，但是他来了。/ 尽管他很忙，他还是来了。|This really happened, so 虽然 or 尽管. 即使 is for "even if".
+wrong: 即使下雨，我们就去。|即使下雨，我们也去。|The partner is 也. 就 would make the rain a condition for going.
+compare: 不管 covers every possibility: 不管下不下雨. 即使 only considers the worst one: 即使下雨. 连…都… picks the extreme thing; 即使…也… picks the extreme condition.
+drill: Even if you don't tell me, I'll know.|即使你不告诉我，我也会知道。/ 你就是不告诉我，我也会知道。/ 即使你不告诉我，我也知道。/ 就是你不告诉我，我也知道。
+drill: Even if I'm tired, I'll finish it.|即使很累，我也要做完。/ 即使很累，我也会做完。/ 即使累，我也要做完。/ 就是再累，我也要做完。
+drill: Even a child can understand this. (use 即使是)|即使是孩子，也能看懂。/ 即使是孩子也能明白。/ 即使是小孩子，也能看懂。/ 即使是孩子，也能明白。
+cloze: ___你给我钱，我也不去。|即使|不管,因为|Suppose it; it makes no difference.
+cloze: 即使再难，我___要试试。|也|就,才|The partner of 即使.
+cloze: 他___很年轻，但是经验很丰富。|虽然|即使,不管|A fact, followed by 但是.
+order: 即使 / 没有人 / 帮忙， / 我 / 也 / 能 / 完成|Even if nobody helps, I can finish it.
+order: 你 / 就是 / 不喜欢 / 他， / 也 / 应该 / 有礼貌|Even if you don't like him, you should still be polite.
+related: suiran-danshi, buguan-wulun, lian-dou, bu-ye
+syllabus: 4-89 4-90
+
+# bu-ye
+pattern: 不 + A + 也 + B  ·  two clauses with no connector
+explain: Speech loves to compress. 不…也… packs "even if not…, still…" into one phrase: 不想去也得去 "you've got to go even if you don't want to". It's 即使不…也… without the connector.
+explain: Even the connector can go. 下雨就不去了 → 下雨不去了. 有事给我打电话 "(if) there's something, ring me". 没钱别买 "if you've no money, don't buy it". The order alone tells you: condition first, then result.
+explain: English needs "if" or "when" there, so listeners from English often miss the condition. When you hear two short clauses in a row, try "if … then" first.
+seg: 不想去=verb 也=adverb 得=modal 去=verb
+ex: 明天的会很重要，不想去也得去。|Tomorrow's meeting is important. You've got to go even if you don't want to.
+ex: 不说我也知道，你想家了。|You don't have to tell me. You're homesick.
+ex: 有事给我打电话。|If anything comes up, ring me.
+ex: 不好吃也得吃，这是药。|You've got to take it even if it tastes bad. It's medicine.
+ex: 下雨不去了，我们改天吧。|If it rains, it's off. Let's do it another day.
+ex: 不贵也不买，家里已经有三个了。|Even if it isn't expensive, I'm not buying it. We've already got three at home.
+wrong: 不想去得去。|不想去也得去。|也 is what says "even so". Without it, it reads as a contradiction.
+wrong: 有事，所以给我打电话。|有事给我打电话。/ 有事就给我打电话。|This is a condition, not a cause.
+wrong: 你不说我不知道也。|你不说我也知道。|也 goes before the second verb.
+compare: Full: 即使你不说，我也知道。 Compressed: 你不说我也知道。 Full: 如果有事，就给我打电话。 Compressed: 有事给我打电话。 The short ones are for speech and messages.
+drill: You've got to eat even if you're not hungry.|不饿也得吃。/ 不饿也得吃饭。/ 不饿也要吃饭。/ 不饿也要吃。
+drill: If you're tired, have a rest. (without 如果 or 要是)|累了就休息吧。/ 累了就休息一下吧。/ 累了休息一下吧。/ 累了就休息。
+drill: Even if you don't tell me, I know.|你不说我也知道。/ 你不告诉我我也知道。/ 不说我也知道。
+cloze: 你不想做___得做，这是工作。|也|才,却|"Even so".
+cloze: 他不来___没关系，我们先吃。|也|才,却|It makes no difference.
+cloze: 有问题___问我。|随时|虽然,因为|Two short clauses, no connector.
+order: 这个药 / 不 / 好喝 / 也 / 得 / 喝|You've got to take this medicine even though it tastes bad.
+order: 没 / 时间 / 别 / 勉强|If you haven't got time, don't force yourself.
+related: jishi-ye, ruguo-jiu, double-negation
+syllabus: 4-91 4-92
+
+# hao-purpose
+pattern: Action，(subject +) 好 + verb
+explain: 好 in the second half means "so that … can easily": 告诉我地址，我好去接你 "tell me the address, so I can come and pick you up". The first action clears the way for the second.
+explain: It's an adverb here, so it goes after the subject and straight before the verb. It's spoken, common in instructions and requests, and works for everyday aims. For lofty goals or in writing, use 为了 at the front.
+explain: Don't mistake it for 好 "good" or "easy to": 好吃 "tasty", 好学 "easy to learn". The clue is a full clause before it.
+seg: 告诉我地址=verb 我=subject 好=adverb 去接你=verb
+ex: 把地址发给我，我好去接你。|Send me the address so I can come and get you.
+ex: 早点儿睡吧，明天好早起。|Go to bed early so you can get up early tomorrow.
+ex: 你几点到？告诉我，我好准备晚饭。|What time do you get in? Tell me so I can get dinner ready.
+ex: 我们多拍几张照片，好放在网上。|Let's take a few more photos so we can put them online.
+ex: 把灯关了吧，好让孩子睡觉。|Turn off the light so the child can sleep.
+ex: 你把问题写下来，开会的时候好讨论。|Write your questions down so we can discuss them at the meeting.
+wrong: 告诉我地址，好我去接你。|告诉我地址，我好去接你。|好 is an adverb: after the subject.
+wrong: 好早起，今天早点儿睡。|今天早点儿睡，明天好早起。|What you do comes first; 好 introduces what it makes possible.
+wrong: 他学汉语好为了工作。|他学汉语是为了工作。/ 为了工作，他学汉语。|A life goal needs 为了. 好 is for small practical steps.
+compare: 为了 + goal goes in front and states the aim; 好 comes after and shows what the step makes possible. 以便 is the written version of 好.
+drill: Give me your number, so I can call you.|把电话号码给我，我好给你打电话。/ 告诉我你的电话号码，我好给你打电话。/ 把你的电话给我，我好给你打电话。
+drill: Buy the tickets early so that we can pick good seats.|早点儿买票，我们好选好座位。/ 早点儿买票，好选好座位。/ 早点儿买票，好选个好座位。
+drill: Turn the music off so I can study.|把音乐关了，我好学习。/ 把音乐关了，好让我学习。/ 把音乐关掉，我好学习。
+cloze: 把你的行李给我，你___拿手机。|好|因为,为了|Making something possible, before the verb.
+cloze: 你早点儿告诉我，我___提前准备。|好|却,因为|So that I can.
+cloze: 我把门开着，___让空气流通。|好|否则,却|So that the air can circulate.
+order: 你 / 先 / 休息， / 晚上 / 好 / 工作|Have a rest first so you can work this evening.
+order: 把 / 菜单 / 给我， / 我 / 好 / 点菜|Give me the menu so I can order.
+related: weile, weile-er, causative-1
+syllabus: 4-88
+
+# weile-er
+pattern: 为了 / 为 + goal or reason + 而 + action
+explain: 而 links the goal with the effort made for it, all inside one clause: 他为了家人而努力工作. 为了 brings in the goal, 而 the action. It's a written, serious style, found in speeches, news and essays.
+explain: The goal is often abstract or weighty: 为了理想而努力, 为健康而运动. You can do without 而: 他为了家人努力工作 is also good, and more spoken. 而 adds weight and rhythm.
+explain: The same frame with 为 or 因 gives a reason: 因天气原因而取消. And in warnings: 不要为了一点儿小事而生气. Don't use 而 to mean "but" here.
+seg: 他=subject 为了=marker 家人=object 而=connector 努力工作=verb
+ex: 他为了家人而努力工作。|He works hard for his family.
+ex: 不要为了一点儿小事而生气。|Don't get angry over something small.
+ex: 很多人为了更好的生活而来到大城市。|Many people come to the big city for a better life.
+ex: 我们为保护环境而努力。|We work to protect the environment.
+ex: 他为了照顾父母而放弃了出国的机会。|He gave up the chance to go abroad in order to look after his parents.
+ex: 运动员们为了比赛而每天训练。|The athletes train every day for the competition.
+wrong: 他而努力工作为了家人。|他为了家人而努力工作。|为了 + goal first, then 而 + action.
+wrong: 我为了买牛奶而去超市。|我去超市买牛奶。|Too grand for the supermarket. Two verbs in a row are enough.
+compare: 为了学好汉语，他每天练习 (goal at the front, neutral, everyday). 他为学好汉语而每天练习 (formal, inside the clause). If you're writing an application, the second fits; in chat, never.
+drill: She gave up her job for her children. (use 为了…而)|她为了孩子而放弃了工作。/ 她为了孩子而放弃工作。
+drill: Don't cry over such a small thing. (use 为了…而)|不要为了这么小的事而哭。/ 别为了这么小的事而哭。/ 不要为了一点儿小事而哭。/ 别为了一点儿小事而哭。
+drill: They work for their dream. (use 为了…而 and 梦想)|他们为了梦想而努力。/ 他们为了自己的梦想而努力。/ 他们为了梦想而工作。
+cloze: 科学家们___解决这个问题而努力。|为了|对于,随着|A goal inside the clause.
+cloze: 我们不能为了赚钱___不注意质量。|而|但,却|Linking goal and action.
+cloze: 大家为了同一个目标___努力。|而|但是,却|The link after a goal.
+order: 他 / 为了 / 自己的 / 理想 / 而 / 努力|He's working hard for his own ideals.
+order: 不要 / 为了 / 省钱 / 而 / 不吃 / 早饭|Don't skip breakfast just to save money.
+related: weile, formal-4, hao-purpose
+syllabus: 4-19 4-39
+
+# weile-yinwei
+pattern: 为了 + goal  ·  因为 / 由于 + cause
+explain: 为了 looks ahead: what you want to happen. 因为 looks back: what made it happen. English "for" and "because of" mix the two: "I came for the job" is 为了工作; "I came because I got a job" is 因为找到了工作.
+explain: A test: can you put "in order to" there? Then it's 为了. Can you put "since" or "as"? Then it's 因为. The goal hasn't been reached; the cause is already there.
+explain: After 是, both work in an explanation: 我来是为了学习 (aim), 我来是因为喜欢这里 (cause). 由于 is only for causes, never goals, and it's formal.
+seg: 为了=marker 学好汉语=object 我=subject 来上海=verb
+ex: 为了学好汉语，我来到了上海。|I came to Shanghai to learn Chinese well.
+ex: 因为喜欢上海，我决定留下来。|I decided to stay because I love Shanghai.
+ex: 他这么努力，是为了考上好大学。|He works this hard to get into a good university.
+ex: 他这么累，是因为昨天加班到十二点。|He's this tired because he worked till midnight yesterday.
+ex: 为了安全，请不要在这里停车。|For safety, please don't park here.
+ex: 由于天气太热，下午的活动取消了。|Because it's too hot, this afternoon's event has been cancelled.
+wrong: 为了我生病了，我没去上课。|因为我生病了，我没去上课。|Being ill is a cause that already exists, not a goal.
+wrong: 因为找到好工作，他每天学习到很晚。|为了找到好工作，他每天学习到很晚。|The job is still ahead of him. A goal takes 为了.
+wrong: 由于考上大学，他很努力。|为了考上大学，他很努力。|由于 is formal, but it still only gives causes.
+compare: 为了孩子，他换了工作 (for the child's sake: a goal). 因为孩子，他换了工作 (because of the child: a cause). Both are good Chinese and mean different things. Choose by whether you're looking ahead or back.
+drill: To save money, we eat at home. (goal)|为了省钱，我们在家吃饭。/ 为了省钱，我们都在家吃饭。/ 为了省钱，我们在家做饭。
+drill: He's late because of the traffic.|他因为堵车迟到了。/ 因为堵车，他迟到了。/ 他迟到是因为堵车。/ 因为路上堵车，他迟到了。
+drill: He's learning to cook for his girlfriend. (as his goal; use 是为了)|他学做饭是为了女朋友。/ 他学习做饭是为了女朋友。/ 他学做饭是为了给女朋友做饭。
+cloze: ___保护环境，请少用塑料袋。|为了|因为,由于|A goal ahead.
+cloze: ___突然下雨，球赛改到了明天。|因为|为了,因此|A cause that already happened.
+cloze: 他迟到不是因为睡过头了，而是___帮助一位老人。|为了|于是,因此|He had an aim: to help someone.
+order: 为了 / 健康， / 我 / 决定 / 每天早睡|For my health, I've decided to go to bed early every day.
+order: 他 / 这么高兴 / 是 / 因为 / 考上了 / 大学|He's so happy because he got into university.
+related: weile, youyu-yinci, weile-er
+syllabus: 4-16
+
+# causative-shi
+pattern: Subject + 使 / 让 + someone + feeling or change  ·  选 / 收 + someone + 做 / 当 / 为 + role  ·  表扬 / 批评 + someone + (reason)
+explain: 使 is "cause". Its subject is usually a situation, not a person, and the result is a feeling or a change, not an action someone is told to do: 这个消息使大家很高兴. It's written. 让 does the same in speech: 让大家很高兴.
+explain: If the verb is an action on command, 使 is wrong: "the manager had me write a report" is 经理让我写报告. So: a person giving instructions → 让, 叫, 请; a situation causing a state → 使 or 让.
+explain: Two more patterns with someone in the middle. Choosing or accepting someone into a role: 选他当班长, 收他做学生. And praising or blaming someone for something: 老师表扬他写得好 "the teacher praised him for writing well", 经理批评我来晚了. And in speech, 让你坐你就坐 "when you're told to sit, sit".
+seg: 这个消息=subject 使=verb 大家=object 很高兴=adjective
+ex: 这个消息使大家都很高兴。|The news made everyone very happy.
+ex: 多读书能使人更加聪明。|Reading widely makes people cleverer.
+ex: 同学们选她当班长。|The class chose her as class monitor.
+ex: 李老师表扬林安进步很大。|Teacher Li praised Alex for making great progress.
+ex: 周经理让我把会议记录发给大家。|Manager Zhou had me send the minutes to everyone.
+ex: 让你休息你就休息，工作明天再说。|If you're told to rest, rest. Work can wait till tomorrow.
+wrong: 经理使我写报告。|经理让我写报告。|Ordering someone to do something is 让 or 叫, not 使.
+wrong: 这部电影使了我很感动。|这部电影使我很感动。/ 这部电影让我很感动。|使 never takes 了, 着 or 过.
+wrong: 我们选他是班长。|我们选他当班长。|A new role after 选 takes 当, 做 or 为.
+compare: 使 + state (使人感动). 让 + state or action (让人感动 / 让我去). 令 is as formal as 使 and mostly survives in set phrases (令人感动). When in doubt, choose 让.
+drill: That film moved everyone to tears. (use 感动 and 让)|那部电影让大家都感动得哭了。/ 那个电影让大家感动得哭了。/ 那部电影让所有人都感动得哭了。/ 那个电影让大家都哭了。
+drill: They chose him as team captain.|他们选他当队长。/ 他们选他做队长。
+drill: The teacher criticised me for being late.|老师批评我迟到。/ 老师批评我迟到了。/ 老师批评我来晚了。/ 老师批评我上课迟到。
+cloze: 他的话___我很感动。|使|请,把|A cause and a feeling.
+cloze: 经理___我准备会议材料。|让|使,把|Telling someone to do something.
+cloze: 大家都选王浩___队长。|当|是,在|A role after 选.
+order: 这次旅行 / 使 / 我们 / 更加 / 了解 / 对方|This trip made us understand each other better.
+order: 老师 / 表扬 / 她 / 作业 / 写得 / 认真|The teacher praised her for doing her homework carefully.
+related: causative-1, passive-2, formal-4
+syllabus: 4-47 4-60 4-61 4-62
+
+# formal-4
+pattern: Written words: 将 = 把 / 会 · 与 = 和 · 于 = 在 · 之 = 的 · 者 = …的人 · 此 = 这 · 自 = 从 · 已 = 已经
+explain: Notices, contracts, news and formal emails use a shorter vocabulary descended from classical Chinese. Recognising it matters more than using it at first: nearly every sign in a metro station has one. The table: 将 before a noun is 把 (请将手机关机), before a verb is "will" (会议将于周五举行). 与 joins like 和. 于 marks time or place after a verb. 之 is 的. 者 is a person who does it (消费者, 志愿者). 此 is this (此票, 因此).
+explain: More: 自 "from", in time or place (自今日起 "from today"); 由 "from" a starting point (由上海出发); 已 (商品已售完); 将要 "is about to" (新店将要开业); 等 closing a list (北京、上海等城市 "cities such as Beijing and Shanghai"); 各位 "all of you"; 而 joining two descriptions (安静而美丽); 并 joining verbs.
+explain: Don't drop a single formal word into casual speech. If you say 我与你去 to a friend, it sounds like you're reading out a contract. Choose one style for a whole piece.
+seg: 会议=subject 将=adverb 于周五=time 举行=verb
+ex: 会议将于本周五下午两点举行。|The meeting will be held at two o'clock this Friday afternoon.
+ex: 请将手机关机，谢谢合作。|Please switch off your mobile phones. Thank you for your cooperation.
+ex: 自明日起，本店营业时间改为上午十点至晚上八点。|From tomorrow, our opening hours will be 10 am to 8 pm.
+ex: 尊敬的各位顾客，此商品已售完。|Dear customers, this item is sold out.
+ex: 经验与能力，哪个更重要？|Which matters more, experience or ability?
+ex: 志愿者之间互相帮助，很快就完成了任务。|The volunteers helped each other and soon completed the task.
+wrong: 我与你去吃饭吧！|我跟你去吃饭吧！/ 我们一起去吃饭吧！|与 is for writing. In speech, use 跟 or 和.
+wrong: 会议举行将于周五。|会议将于周五举行。|将 (will) goes before the verb phrase, 于 before the time.
+wrong: 请手机将关机。|请将手机关机。|将 = 把 here, so it stands before the object.
+compare: Spoken: 我们把会改到周五。 Written: 会议将改于周五举行。 Same facts, but the second belongs on a notice board. When you read one, "translate" it back: 此→这, 于→在, 之→的, 已→已经.
+drill: The event will be held on Sunday. (formal, use 于)|活动将于星期日举行。/ 活动将于周日举行。/ 活动将于星期天举行。
+drill: Please switch off your phone. (formal, use 将)|请将手机关机。/ 请将您的手机关机。
+drill: This ticket is no longer valid. (formal: 此 / 已 / 过期)|此票已过期。/ 此票已经过期。
+drill: From next week, the shop will be closed on Mondays. (formal, use 自)|自下周起，本店每周一休息。/ 自下周起，商店星期一休息。/ 自下周起，本店周一休息。/ 自下周起，商店周一休息。
+cloze: 活动将___下个月十号举行。|于|与,者|Written "in / on" for time.
+cloze: 请___垃圾扔进垃圾桶。|将|自,与|Written version of 把.
+cloze: 我们需要两名志愿___。|者|之,此|A person who does it.
+cloze: ___今天起，图书馆晚上十点关门。|自|于,将|A starting point.
+order: 演出 / 将 / 于 / 七点半 / 开始|The performance will begin at half past seven.
+order: 经理 / 已 / 将 / 文件 / 发给 / 客户|The manager has already sent the document to the client.
+related: suizhe-prep, passive-2, weile-er
+syllabus: 4-2 4-8 4-14 4-15 4-17 4-19 4-22
+
+# suizhe-prep
+pattern: 随着 + change，…  ·  按照 + rule，…  ·  对于 + topic，…  ·  作为 + role，…  ·  当…时，…
+explain: Five sentence openers for formal speech and writing. 随着: "as (something changes)", with a change or a development after it: 随着经济的发展. 按照 / 按: "according to (a rule, a plan)". 对于: "as for, towards", for a topic you have an opinion on. 作为: "as (a student)", and the subject must be that person. 当…时: "at the moment when".
+explain: 一 + unit + 比 + 一 + unit describes a trend step by step: 天气一天比一天冷, 一次比一次好. No 更 or 很.
+explain: What follows 随着 must be a gradual change, usually a noun phrase with 的 (随着年龄的增长 "as one gets older") or something short like 随着天气变暖. It can't be any action, as English "as" can. And 等…再/就… is "wait until, once": 等他到了，我们再开始.
+seg: 随着=marker 经济的发展=object 人们的生活=subject 越来越好=adjective
+ex: 随着互联网的发展，越来越多的人在网上买东西。|As the internet develops, more and more people shop online.
+ex: 请按照说明书上的顺序安装。|Please install it in the order given in the instructions.
+ex: 作为一名学生，我觉得时间最重要。|As a student, I think time is the most important thing.
+ex: 对于这个问题，大家的意见不太一样。|On this question, people have different views.
+ex: 当我第一次听到这首歌时，我哭了。|When I first heard this song, I cried.
+ex: 天气一天比一天热了，你多喝点儿水。|It's getting hotter by the day. Drink plenty of water.
+wrong: 随着我吃饭，我看手机。|我一边吃饭，一边看手机。|English "as I ate" is two actions at once: 一边…一边…. 随着 needs a gradual change.
+wrong: 按照我，这样不行。|我觉得这样不行。/ 按照规定，这样不行。|按照 needs a rule or a plan, not a person.
+wrong: 作为一名老师，学生们很喜欢他。|作为一名老师，他很受学生欢迎。|The subject after 作为 must be the person in the role.
+compare: 根据 "on the basis of" (data, facts) and 按照 "in line with" (rules, instructions). 对于 can replace 关于 before an opinion, but not in front of the topic of a book or story.
+drill: With the development of the city, there are more and more metro lines.|随着城市的发展，地铁越来越多。/ 随着城市的发展，地铁线越来越多。/ 随着城市的发展，地铁线路越来越多。
+drill: According to the regulations, you can't smoke here.|按照规定，这里不能抽烟。/ 按规定，这里不能抽烟。/ 按照规定，这里禁止抽烟。/ 按照规定，这里不可以抽烟。
+drill: His Chinese gets better every time. (use 一次比一次)|他的汉语一次比一次好。/ 他汉语说得一次比一次好。/ 他的汉语说得一次比一次好。
+cloze: ___科技的发展，生活越来越方便。|随着|按照,作为|A change going on alongside.
+cloze: 请___老师的要求完成作业。|按照|随着,作为|Following instructions.
+cloze: ___一名记者，她每天要采访很多人。|作为|对于,按照|The subject is the person in the role.
+cloze: 他的身体一天___一天好。|比|跟,和|Step by step.
+order: 随着 / 天气 / 变暖， / 花 / 都 / 开了|As the weather gets warmer, the flowers are all coming out.
+order: 我们 / 必须 / 按照 / 计划 / 进行|We must go according to plan.
+related: prep-3, xiangdui-prep, zai-fangmian, yuelaiyue
+syllabus: 4-14 4-17 4-18 4-33
+
+# zai-fangmian
+pattern: 在 + area + 方面，…  ·  拿 + example + 来说，…
+explain: 在…方面 is "in terms of, when it comes to". It marks off the area where your statement is true: 在质量方面，我们有保证. The area is a noun or a short phrase, not a clause. 方面 is left out in speech when the noun is already abstract (在学习上).
+explain: 拿…来说 is "take … for example": a sample case, in front, for what you're going to prove: 拿我来说，我每天只睡六个小时. 就拿…来说 is a bit stronger ("just take").
+explain: Both open a sentence. English can put "in terms of price" at the end, but 在…方面 goes before the judgement.
+seg: 在=marker 价格=object 方面=marker 我们=subject 还可以商量=verb
+ex: 在价格方面，我们还可以再商量。|On price, there's still room to talk.
+ex: 他在管理方面很有经验。|He's got a lot of experience in management.
+ex: 拿刘杰来说，他一个月加了十次班。|Take Liu Jie, for example: he's worked overtime ten times in a month.
+ex: 在语言方面，她比我厉害。|When it comes to languages, she's better than me.
+ex: 拿这个杯子来说，设计很好，就是有点儿重。|Take this cup: the design's good, it's just a bit heavy.
+ex: 大城市在工作机会方面更有优势。|Big cities have the advantage when it comes to job opportunities.
+wrong: 在他方面，工作很认真。|在工作方面，他很认真。/ 他在工作方面很认真。|The area is a topic such as work or price. The person is the subject.
+wrong: 拿我说，每天很忙。|拿我来说，我每天都很忙。|The pattern is 拿…来说, and it needs a full sentence after it.
+wrong: 他有很多经验在管理方面。|他在管理方面有很多经验。|The area goes before the verb.
+compare: 拿我来说 "take me as an example" (I stand for many). 对我来说 "for me" (my own case only). 在我看来 "in my view". Don't use 拿…来说 for an opinion.
+drill: In terms of quality, this one is better.|在质量方面，这个更好。/ 在质量方面，这个比较好。/ 质量方面，这个更好。
+drill: Take Shanghai, for example: rent is very high.|拿上海来说，房租很高。/ 就拿上海来说，房租很高。/ 拿上海来说，房租非常高。
+drill: He's got a lot of experience in this area.|他在这方面有很多经验。/ 他在这方面很有经验。/ 他在这个方面很有经验。/ 在这方面，他很有经验。
+cloze: 在服务___，这家酒店做得最好。|方面|来说,左右|Naming an area.
+cloze: ___我来说吧，我每天坐地铁要两个小时。|拿|在,按|Offering yourself as an example.
+cloze: ___价格方面，我们比他们有优势。|在|拿,按|Naming an area.
+order: 在 / 学习 / 方面， / 她 / 帮了我 / 很多|She's helped me a lot with my studies.
+order: 就 / 拿 / 昨天的 / 会议 / 来说， / 只来了 / 三个人|Just take yesterday's meeting: only three people came.
+related: prep-3, xiangdui-prep, fixed-3
+syllabus: 4-34 4-36
+
+# adverbs-4
+pattern: 竟然 · 究竟 / 到底 · 确实 · 恐怕 · 也许 · 千万 · 差点儿 · 并不 · 故意 · 互相
+explain: 竟然: "actually!", a surprise: 他竟然忘了. 究竟 and 到底: "exactly, on earth", in a real question, pressing for an answer (with a question word, A-not-A or 还是, never 吗): 你到底来不来？ 确实: "it's true, indeed". 千万: "whatever you do", in warnings, with 要 or 别.
+explain: 恐怕: "I'm afraid", a guess about something unwanted. 也许: "perhaps", neutral. Both go before the verb or at the front. 差点儿 "nearly": 差点儿迟到. With something bad, 差点儿没 means the same (差点儿没摔倒 = nearly fell, but didn't). With something you wanted, 差点儿没 means you only just managed it (差点儿没赶上 = only just caught it). 正好 is "just right, as it happens": 我正好有空.
+explain: 并 + 不/没 corrects what someone assumed: 汉语并不难 "Chinese isn't difficult, in fact". 故意 "on purpose"; 互相 or 相互 "each other", before the verb. In short replies, 才不…呢 pushes back ("no way!"), and 就 or 还 can add stubbornness: 我就不去!
+seg: 你=subject 到底=adverb 去不去=verb
+ex: 你到底想吃什么？快点儿！|What exactly do you want to eat? Come on!
+ex: 没想到他竟然把护照忘在家里了！|I can't believe he actually left his passport at home!
+ex: 汉语确实不容易，不过并没有那么难。|Chinese certainly isn't easy, but it isn't as hard as all that.
+ex: 这么晚了，恐怕没有地铁了。|It's this late, I'm afraid there won't be any metro.
+ex: 开车千万别看手机！|Whatever you do, don't look at your phone while you're driving!
+ex: 我差点儿没赶上飞机，跑得累死了。|I only just caught the plane. I'm worn out from running.
+ex: 室友之间应该互相理解。|Flatmates should be understanding towards each other.
+wrong: 你到底去吗？|你到底去不去？|到底 can't be used with 吗. Offer both options or use a question word.
+wrong: 我竟然会很高兴。|我真的很高兴。|竟然 shows surprise at a fact. It can't colour an ordinary feeling.
+wrong: 朋友应该帮助互相。|朋友应该互相帮助。|互相 is an adverb: it goes before the verb, where English puts "each other" after it.
+compare: 恐怕要下雨 "I'm afraid it'll rain" (unwelcome). 也许会下雨 "maybe it'll rain" (neutral). 可能 fits both. 竟然 for good or bad surprise; 居然 means the same.
+drill: Where on earth did you go? (use 到底)|你到底去哪儿了？/ 你到底去哪里了？
+drill: He actually forgot my birthday! (use 竟然)|他竟然忘了我的生日！/ 他竟然把我的生日忘了！
+drill: I'm afraid I can't go tomorrow.|恐怕我明天去不了。/ 我明天恐怕去不了。/ 恐怕我明天不能去。/ 我明天恐怕不能去。
+drill: Whatever you do, don't tell him! (use 千万)|你千万别告诉他！/ 千万别告诉他！/ 千万不要告诉他！/ 你千万不要告诉他！
+cloze: 你___想说什么？快说吧！|到底|竟然,确实|Pressing for a real answer.
+cloze: 这么简单的问题，他___答错了！|竟然|究竟,千万|A surprise.
+cloze: 天黑成这样，___要下大雨了。|恐怕|千万,到底|A worried guess.
+cloze: 下雪了，路很滑，___要小心。|千万|竟然,恐怕|A warning.
+order: 对不起， / 我 / 不是 / 故意 / 的|Sorry, I didn't do it on purpose.
+order: 我 / 差点儿 / 忘了 / 今天 / 是 / 你的生日|I nearly forgot it's your birthday today.
+related: adverbs-3, nandao, freq-4
+syllabus: 4-10 4-12 4-13
+
+# freq-4
+pattern: 从来 + 不 / 没…过 · 往往 · 偶尔 · 重新 · 再也 + 不 / 没 · 老(是)
+explain: 从来 needs a negative: 从来不 (never do: a habit) and 从来没…过 (never have: experience). 从不 is a short, slightly written 从来不. "I have never eaten it" is 我从来没吃过. In a positive sentence, use 一直 or 总是.
+explain: 往往 is "tends to", for a pattern under certain conditions, not about you in general: 他下雨天往往迟到. 常常 is for simple frequency. 偶尔 is "occasionally". 老 or 老是 is "always, constantly", with a grumble: 你怎么老迟到？
+explain: 重新 "all over again, from the start": 重新做一遍. 再也不 "never again": 我再也不去了. It says you used to, or did it once, and won't any more. 从来不 means it was never true. 再次 is a written "once again".
+seg: 我=subject 从来=adverb 没=adverb 吃=verb 过=particle 这种水果=object
+ex: 刘杰从来不迟到，每天都第一个到公司。|Liu Jie is never late. He's the first into the office every day.
+ex: 我从来没见过这么大的雪。|I've never seen this much snow.
+ex: 越是着急，往往越容易出错。|The more you rush, the more likely you are to slip up.
+ex: 我平时不喝酒，偶尔跟同事喝一杯。|I don't normally drink. I have the odd one with colleagues.
+ex: 文件丢了，我们得重新写一份。|The document's lost. We'll have to write it again.
+ex: 那家店太贵了，我再也不去了。|That place is too expensive. I'm never going there again.
+wrong: 我从来吃辣的。|我一直吃辣的。/ 我从来不吃辣的。|从来 needs a negative.
+wrong: 我从来不去过北京。|我从来没去过北京。|Experience: 没…过. 不 is for habits.
+wrong: 我不再也去了。|我再也不去了。|再也 comes first, then 不.
+compare: 从来不抽烟 = never did. 再也不抽烟了 = did, and has stopped. 不再抽烟了 = no longer, with less emotion.
+drill: I've never been to Beijing. (use 从来)|我从来没去过北京。/ 我从来没有去过北京。
+drill: I'm never going to buy anything on this website again.|我再也不在这个网站买东西了。/ 我再也不在这个网站上买东西了。/ 我再也不会在这个网站买东西了。
+drill: Please do it over again. (use 重新)|请重新做一遍。/ 请你重新做一遍。/ 请重新做一次。/ 请重新做。
+cloze: 他___不喝酒，一滴都没喝过。|从来|再次,重新|Never, as a habit.
+cloze: 电脑坏了，报告要___写。|重新|从来,往往|All over again.
+cloze: 我们吵过架以后，他___也没来过。|再|又,还|Never again since then.
+cloze: 我不常看电视，只是___看看新闻。|偶尔|往往,从来|Occasionally.
+order: 我 / 从来 / 没 / 学过 / 开车|I've never learned to drive.
+order: 我 / 再也 / 不 / 想 / 见到 / 他了|I never want to see him again.
+related: you-zai, adverbs-4, question-any
+syllabus: 4-8 4-9 4-37
+
+# approx-4
+pattern: number + 来 + measure word  ·  大约 / 至少 + number  ·  number + measure word + 左右 / 前后
+explain: 来 follows a round number, 十来个, 二十来岁, and means "about", give or take a few. 多 means "more than". So 二十来个 is around twenty, 二十多个 over twenty.
+explain: 大约 comes before the number, 左右 after number and measure word: 大约三十个人 = 三十个人左右. Don't use both. 前后 is for points in time: 春节前后, 十点前后. 至少 "at least", 最多 "at most", 共 "in all" and 光…就… "just … alone" all shape an amount: 光书就有三箱.
+explain: Everyday measures at this level: 棵 (trees), 台 (machines), 袋 (bags), 盒 (boxes), 幅 (paintings), 打 dá (dozens). Containers can stand for a full amount: 一桌子菜 "a table full of dishes", 一屋子人, 一脸汗, 一手水. A size word goes between number and measure word: 一大碗, 两小盒.
+seg: 来了=verb 二十=number 来=marker 个=measure 人=object
+ex: 会议室里有十来个人。|There are about ten people in the meeting room.
+ex: 从这儿到公司要一个小时左右。|It takes about an hour from here to the office.
+ex: 张阿姨做了一桌子菜。|Auntie Zhang made a tableful of dishes.
+ex: 春节前后，火车票特别难买。|Around Chinese New Year, train tickets are really hard to get.
+ex: 学校门口有几棵大树，至少有一百年了。|There are a few big trees at the school gate, at least a hundred years old.
+ex: 给我来一大碗牛肉面，少放辣。|A large bowl of beef noodles, please. Go easy on the chilli.
+ex: 光这个月，我们就卖了两千来个杯子。|In this month alone we've sold about two thousand cups.
+wrong: 我大约等了三十分钟左右。|我大约等了三十分钟。/ 我等了三十分钟左右。|大约 and 左右 both mean "about". Choose one.
+wrong: 教室里有左右二十个人。|教室里有二十个人左右。|左右 goes after the measure word.
+wrong: 来了二十个来人。|来了二十来个人。|来 goes before the measure word after a round number.
+compare: 左右 for amounts and clock times, 前后 only for a point in time. 上下 is for age and amounts, mostly spoken. 几 and 多 (HSK 2) give a small number or one that's exceeded.
+drill: He's about thirty years old.|他三十岁左右。/ 他大约三十岁。
+drill: There are about twenty people in our company. (use 来)|我们公司有二十来个人。/ 我们公司有二十来人。
+drill: It takes at least two hours.|至少要两个小时。/ 至少需要两个小时。/ 最少要两个小时。
+drill: I'd like a small box of tea. (use 盒)|我想买一小盒茶叶。/ 我要一小盒茶叶。/ 请给我一小盒茶叶。
+cloze: 他看起来四十岁___。|左右|大约,来|After number + measure word.
+cloze: 公司新来了二十___个人。|来|左右,前后|Between a round number and the measure word.
+cloze: 我们___要等半个小时。|大约|左右,前后|Before the number.
+cloze: 中秋节___，月饼卖得最好。|前后|左右,大约|A point in time.
+order: 他 / 三十岁 / 左右 / 的 / 样子|He looks about thirty.
+order: 小区里 / 种了 / 一百 / 来 / 棵 / 树|About a hundred trees were planted in the compound.
+related: approx-1, measure-3, fractions
+syllabus: 4-3 4-4 4-7 4-24 4-93 4-94
+
+# fractions
+pattern: B 分之 A  ·  百分之 N  ·  … 点 …  ·  A 是 B 的 N 倍  ·  增加了 / 增加到
+explain: Fractions are said bottom first: 三分之一 is "of three parts, one", one third. The whole comes before the part, like every other big-to-small order in Chinese. Percentages work the same: 百分之二十 "twenty per cent". Decimals: 三点五, each digit after the point read separately.
+explain: Multiples need care. 是…的三倍 "three times as much as". 增加了两倍 "increased by twice", which makes three times the original. 增加到三倍 "increased to three times". 比…多一倍 "twice as many as". English "three times more" is vague; careful Chinese keeps the two apart.
+explain: 一半 is half, 大部分 most. A fraction goes before the thing with 的: 三分之一的学生. Price cuts use 折 in reverse: 打八折 is 20% off.
+seg: 三分之一=number 的=marker 学生=subject 来自国外=verb
+ex: 我们班三分之一的学生来自国外。|A third of the students in our class are from abroad.
+ex: 百分之八十的顾客对我们的服务很满意。|Eighty per cent of customers are satisfied with our service.
+ex: 今年的收入是去年的两倍。|This year's income is twice last year's.
+ex: 这个箱子重十二点五公斤。|This case weighs 12.5 kilos.
+ex: 价格提高了百分之十，顾客却少了一半。|Prices went up by ten per cent, but we lost half our customers.
+ex: 网上打八折，比店里便宜。|It's 20% off online, cheaper than in the shop.
+wrong: 一分之三的学生请假了。|三分之一的学生请假了。|The bottom number comes first: "of three parts, one".
+wrong: 二十百分之的人同意。|百分之二十的人同意。|百分之 comes before the number.
+wrong: 今年卖了三百个，去年一百个，增加了三倍。|今年卖了三百个，去年一百个，增加了两倍。/ 今年卖了三百个，去年一百个，是去年的三倍。|Increased by 200 = 增加了两倍. "Three times" is 是…的三倍.
+compare: 两倍 "twice" as a total. 增加了一倍 and 是原来的两倍 describe the same change. When you're reporting numbers, use 是…的几倍 to avoid any confusion.
+drill: two thirds of the students|三分之二的学生 / 三分之二的同学
+drill: Ninety per cent of people like it. (use 百分之)|百分之九十的人喜欢。/ 百分之九十的人都喜欢。/ 百分之九十的人喜欢它。
+drill: This room is three times as big as that one.|这个房间是那个的三倍大。/ 这个房间是那个房间的三倍大。/ 这个房间是那个的三倍。/ 这个房间的面积是那个的三倍。
+cloze: 百分___七十的学生住在学校。|之|的,点|Percentages.
+cloze: 我家一共四个人，只有我会开车，也就是四___一。|分之|之分,点|A fraction, bottom first.
+cloze: 我的行李重八___五公斤。|点|分,之|A decimal.
+cloze: 去年卖了一百个，今年卖了两百个，今年是去年的___。|两倍|一倍,三倍|A total compared with a total.
+order: 百分之六十 / 的 / 员工 / 希望 / 在家 / 工作|Sixty per cent of employees would like to work from home.
+order: 他的 / 工资 / 是 / 我的 / 两倍|His salary is twice mine.
+related: approx-4, numbers-money, approx-1
+syllabus: 4-95
+
+# x-shi-x
+pattern: X 是 X，Y 是 Y  ·  verb + 一 + M + 是 + 一 + M  ·  X 是 X，(就是…)
+explain: Three uses of X是X. Two different things: 工作是工作，朋友是朋友 "work is work and friends are friends": keep them apart. The word is repeated to say "each in its own box".
+explain: Take what you get: 卖一个是一个 "every one we sell is one more", 学一点儿是一点儿 "learn what you can", 走一步是一步 "one step at a time". Reach the end or not, something counts.
+explain: And conceding before a "but" (see buguo-3): 好是好，就是贵 "it's good, just expensive". The third use takes adjectives or verbs, and needs a "but" to follow; the first two stand alone.
+seg: 工作=subject 是=verb 工作=object 朋友=subject 是=verb 朋友=object
+ex: 工作是工作，朋友是朋友，别混在一起。|Work is work and friends are friends. Don't mix them up.
+ex: 生意不好做，卖一个是一个吧。|Business is tough. Every one we sell counts.
+ex: 你说是说，做是做，别光说不做。|Talking's one thing and doing's another. Don't just talk.
+ex: 汉字太多了，学一个是一个，别急。|There are so many characters. Learn one at a time, no rush.
+ex: 贵是贵，就是质量真好，我还是买了。|It's expensive, I grant you, but the quality's so good I bought it anyway.
+ex: 他现在情况不好，过一天是一天。|He's in a bad way at the moment, just getting by from day to day.
+wrong: 工作和朋友是不同，别混在一起。|工作是工作，朋友是朋友，别混在一起。|For keeping two things apart, repeat each word: X是X，Y是Y.
+wrong: 学一个和一个，别急。|学一个是一个，别急。|The pattern repeats 一 + measure word on both sides of 是.
+wrong: 好是很好，就是有点儿贵。|好是好，就是有点儿贵。|Repeat the exact word, without 很.
+compare: 好是好 needs a "but" next. 工作是工作 is a rule by itself. If there's a second pair with a different word (Y是Y), it's the first use.
+drill: Family is family, business is business.|家人是家人，生意是生意。/ 家是家，生意是生意。
+drill: Learn what you can. (one sentence at a time; use 学一句是一句)|学一句是一句。/ 学一句是一句吧。
+drill: It's pretty, just too expensive.|漂亮是漂亮，就是太贵了。/ 好看是好看，就是太贵了。/ 漂亮是漂亮，就是有点儿贵。/ 好看是好看，就是有点儿贵。
+cloze: 价格是价格，质量___质量，我们都要看。|是|和,就|Keeping two things apart.
+cloze: 没关系，能赚一点儿___一点儿。|是|和,比|Every bit counts.
+cloze: 房子大是大，___离学校太远了。|就是|而是,于是|Conceding, then the drawback.
+order: 他 / 是 / 他， / 我 / 是 / 我|He's him and I'm me.
+order: 走 / 一步 / 是 / 一步 / 吧|Let's take it one step at a time.
+related: buguo-3, x-jiu-x, bushi-ershi
+syllabus: 4-40 4-42 4-50
+
+# x-jiu-x
+pattern: X 就 X (点儿) 吧  ·  …就是了  ·  你 X 你的 (吧)  ·  让 / 叫你 X 你就 X
+explain: Four spoken ways to let something go. X就X吧 accepts a drawback: 贵就贵点儿吧，质量好就行 "so it's a bit expensive, never mind". …就是了 "that's all there is to it": 你直接告诉他就是了.
+explain: 你X你的(吧) "you just carry on with your …": 你忙你的，我自己来 "you get on with your thing". It's friendly, a bit like "don't mind me". 让你X你就X, "if they tell you to X, just X", tells someone to stop holding back or arguing.
+explain: All of them repeat the same verb or adjective, and all are for people you're comfortable with. With an elder or a boss, they may sound too free.
+seg: 贵=adjective 就=adverb 贵点儿=adjective 吧=particle
+ex: 贵就贵点儿吧，质量好就行。|So it's a bit expensive. As long as the quality's good.
+ex: 你有什么想法，直接说就是了。|If you have any thoughts, just say so.
+ex: 你忙你的，我自己看看就行。|You get on with your work. I'll just have a look round.
+ex: 让你坐你就坐，别客气！|If they tell you to sit, sit. Don't be shy!
+ex: 晚就晚一点儿吧，安全最重要。|Never mind if we're a bit late. Safety comes first.
+ex: 你们玩儿你们的，我先回去了。|You lot carry on having fun. I'm heading back.
+wrong: 贵就很贵吧。|贵就贵点儿吧。/ 贵就贵吧。|Repeat the exact word. You can add 点儿, but not 很.
+wrong: 你忙你吧。|你忙你的吧。|The 的 stands for "your thing" and can't be dropped.
+wrong: 让你坐，你坐。|让你坐你就坐。|就 is what makes it "just do it".
+compare: X就X吧 accepts. X是X，就是… concedes but objects. 就是了 closes the matter ("simple as that"). 而已 is similar, but means "merely".
+drill: So we're a bit late, never mind. (use 晚就晚)|晚就晚点儿吧。/ 晚就晚吧。/ 晚就晚一点儿吧。
+drill: You carry on eating, don't wait for me.|你们吃你们的，别等我。/ 你吃你的，别等我。/ 你们吃你们的，不用等我。/ 你吃你的吧，别等我。
+drill: Just ask him, that's all. (use 就是了)|你问他就是了。/ 问他就是了。/ 你直接问他就是了。
+cloze: 没有热水，冷___冷一点儿吧，能洗就行。|就|才,也|Accepting a drawback.
+cloze: 别管我，你看你___吧。|的|了,得|"Your own thing".
+cloze: 让你吃你___吃，别不好意思。|就|才,却|Just do it.
+order: 你 / 不想去， / 不去 / 就是了|If you don't want to go, then just don't.
+order: 你 / 睡 / 你的， / 我 / 出去 / 打电话|You carry on sleeping. I'll go out and make my call.
+related: x-shi-x, colloquial-4, causative-shi
+syllabus: 4-22 4-44 4-46 4-47 4-49
+
+# colloquial-4
+pattern: 怎么也 / 都 + 不 / 没…  ·  说什么也得…  ·  有什么好 X 的  ·  还 X 呢  ·  X 也得 X，不 X 也得 X
+explain: Set frames of daily speech. 怎么也不 "however hard one tries, not": 这个字我怎么也记不住. 说什么也得 (or 怎么也得) "come what may, must": 今天说什么也得把报告写完. X也得X，不X也得X "like it or not": 你去也得去，不去也得去.
+explain: 有什么好X的 "what is there to …?" means there's nothing worth it: 有什么好怕的 "what's there to be scared of?" 没什么好X的 says it straight: 没什么好看的 "nothing worth looking at". 还X呢 mocks a claim: 还老师呢，连这个字都不认识 "call yourself a teacher!"
+explain: Little sounds carry a lot: 嗯 "mm, yes" (agreeing or thinking), 啊 with a rising tone "eh? pardon?", with a falling one "oh, I see". A lone 嗯 to a teacher is too casual; say 好的.
+seg: 这个字=topic 我=subject 怎么=adverb 也=adverb 记不住=verb
+ex: 他的名字我怎么也想不起来。|I can't for the life of me remember his name.
+ex: 我今天说什么也得把报告写完。|Whatever happens, I've got to finish the report today.
+ex: 就一个小会，有什么好紧张的？|It's only a small meeting. What's there to be nervous about?
+ex: “他不是大学生吗？”“还大学生呢，连这个都不知道！”|"Isn't he a university student?" "Some university student! He doesn't even know this!"
+ex: 你去也得去，不去也得去，票都买好了。|You're going, like it or not. The tickets are already bought.
+ex: “明天八点，别迟到。”“嗯，知道了。”|"Eight tomorrow, don't be late." "Mm, got it."
+wrong: 我什么也记不住这个字。|这个字我怎么也记不住。|"However I try" is 怎么也. 什么也 would mean "nothing at all".
+wrong: 这有什么很怕的？|这有什么好怕的？|The frame needs 好, not 很.
+wrong: 我说什么得去。|我说什么也得去。|也 is part of the frame.
+compare: 说什么也得去 means come what may, I must. 说什么也不去 means nothing will make me go. 不得不去 is more formal and sounds helpless; 说什么也得 sounds determined.
+drill: I can't fall asleep, whatever I do. (use 怎么也)|我怎么也睡不着。/ 我怎么都睡不着。
+drill: What's there to cry about?|有什么好哭的？/ 这有什么好哭的？/ 你有什么好哭的？
+drill: Come what may, I've got to see him today. (use 说什么也得)|我今天说什么也得见到他。/ 今天我说什么也得见到他。/ 我今天说什么也得见他。
+cloze: 手机我___也找不到，你看见了吗？|怎么|多么,那么|However hard I look.
+cloze: 他明天生日，我说___也得去。|什么|怎样,多少|Come what may.
+cloze: 这么点儿小事，有什么___生气的？|好|很,多|Nothing worth it.
+cloze: “___朋友呢，他从来没帮过我！”|还|才,就|Mocking the title.
+order: 这道题， / 我 / 怎么 / 也 / 不 / 明白|I can't make sense of this question however I try.
+order: 这个电影 / 没 / 什么 / 好看 / 的|This film isn't worth watching.
+related: x-jiu-x, rhetorical-1, double-negation
+syllabus: 4-23 4-38 4-41 4-43 4-45 4-48
+
+# laideji
+pattern: 来得及 / 来不及 (+ verb)  ·  说不定 + …  ·  noun + 有的是  ·  不怎么 + verb / adjective
+explain: 来得及 "there's still time" and 来不及 "there isn't time": 现在出发还来得及. They can take a verb: 来不及吃早饭了 "no time for breakfast". Not to be confused with 来不了 (can't come) or 赶不上 (miss a train). When time's short: 赶紧, 赶快 "quickly". When it isn't: 按时 "on time, as scheduled" (按时完成).
+explain: 说不定 "maybe, for all we know": a guess, before the verb or at the front: 说不定他已经走了. Fuller than 可能, and more casual.
+explain: 有的是 "there's no shortage of": 时间有的是, 有的是机会. The noun can stand on either side. 不怎么 + verb/adjective "not much, not very": 我不怎么喝酒, 不怎么好吃. It's mild, less blunt than 不怎么样, which stands alone.
+seg: 现在=time 出发=verb 还=adverb 来得及=complement
+ex: 电影七点半开始，现在去还来得及。|The film starts at half past seven. We'll still make it if we go now.
+ex: 来不及吃早饭了，我路上买个包子吧。|There's no time for breakfast. I'll grab a steamed bun on the way.
+ex: 他没回信息，说不定在开会。|He hasn't replied. He may be in a meeting.
+ex: 别急，时间有的是。|Don't worry, we've got plenty of time.
+ex: 我不怎么喝咖啡，晚上会睡不着。|I don't drink much coffee. It keeps me up at night.
+ex: 快迟到了，赶紧走吧！|We're going to be late. Hurry up!
+wrong: 我来不了吃早饭。|我来不及吃早饭。|"No time to" is 来不及. 来不了 means you can't come.
+wrong: 时间很有的是。|时间有的是。|有的是 already means "plenty". Nothing goes in front.
+wrong: 我不怎么很喜欢咖啡。|我不怎么喜欢咖啡。|不怎么 is already a degree. Leave out 很.
+compare: 可能 covers any guess. 说不定 leaves it more open ("who knows"). 恐怕 adds that you hope not. 不怎么 (+ verb/adjective) limits; 不怎么样 judges ("pretty poor").
+drill: There's no time! (it's too late)|来不及了！/ 来不及了。
+drill: Maybe he's already left. (use 说不定)|说不定他已经走了。/ 他说不定已经走了。
+drill: I'm not very fond of sweet things. (use 不怎么)|我不怎么喜欢吃甜的。/ 我不怎么爱吃甜的。/ 我不怎么喜欢甜的。
+drill: There are plenty of opportunities. (use 有的是)|机会有的是。/ 有的是机会。
+cloze: 还有半个小时，现在走___，别着急。|来得及|来不及,及得来|There is time.
+cloze: 他没接电话，___已经睡了。|说不定|有的是,来不及|A guess.
+cloze: 别担心，我们有的___时间。|是|多,有|"No shortage of".
+cloze: 我___喜欢运动，就爱看书。|不怎么|怎么不,有的是|Not very much.
+order: 你现在 / 去 / 还 / 来得及|If you go now, there's still time.
+order: 他 / 不怎么 / 会 / 用 / 筷子|He isn't very good with chopsticks.
+related: potential-liao, adverbs-4, freq-4
+syllabus: 4-8 4-28 4-29 4-30 4-31

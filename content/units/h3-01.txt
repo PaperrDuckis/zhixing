@@ -10,7 +10,7 @@ It's early March. Alex and 王浩 are tired of dorm life, so an agent is showing
 小区|xiǎoqū|n|residential compound|我们小区门口有一家很好吃的包子店。|There's a great bun shop at the entrance to our compound.|老小区, 小区门口, 小区里
 层|céng|mw|floor; layer|书店在三层，你坐电梯上去吧。|The bookshop is on the third floor. Take the lift up.|第一层, 五层楼, 住几层
 电梯|diàntī|n|lift, elevator|电梯里人太多了，我们等下一个吧。|The lift is too full. Let's wait for the next one.|坐电梯, 等电梯
-楼梯|lóutī|n|stairs|手机在楼梯上不要看，小心点儿！|Don't look at your phone on the stairs. Be careful!|走楼梯, 上楼梯
+楼梯|lóutī|n|stairs|上楼梯的时候别看手机，小心点儿！|Don't look at your phone while you're going up the stairs. Be careful!|走楼梯, 上楼梯
 空调|kōngtiáo|n|air conditioner|外面三十八度，教室里的空调还坏了。|It's 38 degrees outside, and the classroom air conditioner is broken.|开空调, 关空调
 冰箱|bīngxiāng|n|fridge|冰箱里只有一个鸡蛋和半瓶水。|There's only an egg and half a bottle of water in the fridge.|开冰箱, 放在冰箱里
 洗衣机|xǐyījī|n|washing machine|王浩把手机和裤子一起放进了洗衣机。|Wang Hao put his phone in the washing machine along with his trousers.|用洗衣机, 新洗衣机
@@ -27,7 +27,7 @@ It's early March. Alex and 王浩 are tired of dorm life, so an agent is showing
 室|shì|n|room (in room numbers and compounds)|我住在六号楼五零二室。|I live in Building 6, Room 502.|两室一厅, 教室, 办公室
 树|shù|n|tree|学校门口的那棵大树有一百多年了。|That big tree by the school gate is over a hundred years old.|一棵树, 大树, 树下
 带|dài|v|to take along; to lead someone|周末我带你去看看我的学校。|I'll take you to see my school this weekend.|带朋友, 带伞, 带孩子
-灯|dēng|n|lamp, light|这么晚了，李老师办公室的灯还开着。|It's so late, and the light in Mr Li's office is still on.|开灯, 关灯, 一个灯
+灯|dēng|n|lamp, light|这么晚了，李老师办公室的灯还开着。|It's so late, and the light in Professor Li's office is still on.|开灯, 关灯, 一个灯
 有些|yǒuxiē|adv|somewhat, rather|听说房子已经没有了，他有些不高兴。|He was rather unhappy to hear the flat had already gone.|有些累, 有些贵, 有些不好意思
 大小|dàxiǎo|n|size|这双鞋的大小正好，就是颜色不太好看。|These shoes are just the right size; I'm just not keen on the colour.|房间的大小, 大小不一样
 张|zhāng|mw|(for flat things: tables, beds, paper, tickets)|我的房间很小，只能放一张床和一张桌子。|My room is tiny. It only has space for a bed and a desk.|一张桌子, 两张票, 一张床
@@ -83,7 +83,7 @@ It's early March. Alex and 王浩 are tired of dorm life, so an agent is showing
 价格可以低一点儿吗？|能不能便宜点儿？|Could you come down a bit?|The everyday way to bargain. Fine with agents and at markets, not in a chain shop.
 ## fix
 一家人搬来了楼上。|楼上搬来了一家人。|For new arrivals, put the place first, then verb + 了, then who turned up.
-我们看了三个房子。|我们看了三套房子。|A flat is counted with 套. 个 is heard in casual speech, but 套 is standard.
+我们看了三张房子。|我们看了三套房子。/ 我们看了三个房子。|张 is for flat things such as beds and paper. A flat is counted with 套, or casually with 个.
 我满意这个房间。|我对这个房间很满意。|满意 is an adjective. Say what you're pleased with using 对.
 书店在五楼层。|书店在五层。/ 书店在五楼。|Use 层 or 楼 after the number, not both.
 ## translate

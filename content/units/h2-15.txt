@@ -8,10 +8,10 @@ New Year's Eve. 王浩 has gone home to Harbin, and 陈雨欣's family won't hea
 过年|guònián|v|to celebrate the (Lunar) New Year|今年你回家过年吗？|Are you going home for New Year this year?|回家过年, 在上海过年
 爷爷|yéye|n|grandfather (father's father)|爷爷每天早上看报纸、喝茶。|Grandpa reads the paper and drinks tea every morning.|我爷爷, 爷爷奶奶
 奶奶|nǎinai|n|grandmother (father's mother)|奶奶做的菜，别的地方吃不到。|You can't get Grandma's cooking anywhere else.|我奶奶, 老奶奶
-小孩儿|xiǎoháir|n|child, kid|楼下有几个小孩儿在踢球。|Some kids are kicking a ball about downstairs.|一个小孩儿, 小孩儿的衣服
+小孩儿|xiǎoháir|n|child, kid|楼下有几个小孩儿在踢球。|Some kids are kicking a ball around downstairs.|一个小孩儿, 小孩儿的衣服
 包|bāo|v|to wrap; (as a noun) bag, packet|我们一边包饺子，一边聊天儿。|We chatted while we made dumplings.|包饺子, 红包, 一个包
 已经|yǐjīng|adv|already|十二点了，孩子们已经睡了。|It's midnight. The children are already asleep.|已经走了, 已经吃过了
-好|hǎo|adv|so, really; (好多) a good many|今天好冷啊，多穿一点儿！|It's so cold today. Wrap up warm!|好多人, 好漂亮, 好久
+好|hǎo|adv|so, really; (好多) a good many|今天好冷啊，多穿一点儿！|It's so cold today. Dress warmly!|好多人, 好漂亮, 好久
 那|nà|conj|then, in that case|你不想出去？那我们在家吃吧。|You don't want to go out? Then let's eat at home.|那好吧, 那我走了
 床|chuáng|n|bed|孩子躺在床上不想起来。|The child is lying in bed and doesn't want to get up.|一张床, 起床, 床上
 起来|qǐlái|v|to get up; to stand up|快起来，都九点了！|Get up, it's nine already!|站起来, 早点儿起来
@@ -21,12 +21,12 @@ New Year's Eve. 王浩 has gone home to Harbin, and 陈雨欣's family won't hea
 旁白: 晚上五点，陈雨欣家里坐着十几个人。桌子上已经放着好多菜。|Five in the evening. There are more than a dozen people in Yuxin's home, and the table is already covered in dishes.
 林安: 叔叔阿姨过年好！爷爷奶奶过年好！|Happy New Year, Uncle, Auntie! Happy New Year, Grandpa, Grandma!
 奶奶: 过年好，过年好！快进来，外面好冷！你是怎么来的？|Happy New Year! Come in, it's so cold out! How did you get here?
-林安: 我是走路来的，今天路上没有车。|I walked. There are no cars on the road today.
+林安: 我是走路来的，今天打不到车。|I walked. You can't get a taxi today.
 陈雨欣: 林安，来，跟我们一起包春卷！|Alex, come and make spring rolls with us!
 林安: 春卷？过年不是吃饺子吗？|Spring rolls? Don't people eat dumplings at New Year?
 陈雨欣: 那是北方。王浩家吃饺子，我们家吃春卷和汤圆。|That's the north. Wang Hao's family has dumplings. We have spring rolls and 汤圆.
 旁白: 林安包了三个，陈雨欣看着他的春卷，笑了。|Alex makes three. Yuxin looks at his spring rolls and laughs.
-陈雨欣: 这个是你包的吧？它在睡觉吗？怎么站不起来？|You made this one, didn't you? Is it asleep? Why can't it stand up?
+陈雨欣: 这个是你包的吧？怎么开着口？它也饿了吗？|You made this one, didn't you? Why is its mouth open? Is it hungry too?
 小孩儿: 哥哥，你包得没有我好！|Mine are better than yours!
 奶奶: 第一次包，已经很好了！小林，这个红包给你，拿着。|For a first try they're very good! Young Lin, this red envelope is for you. Take it.
 林安: 不不不，奶奶，我已经二十岁了，不是小孩儿了！|No, no, Grandma, I'm twenty, I'm not a child any more!
@@ -39,7 +39,7 @@ New Year's Eve. 王浩 has gone home to Harbin, and 陈雨欣's family won't hea
 - 坐地铁|By metro
 - 打车|By taxi
 + 走路|On foot
-= 我是走路来的，今天路上没有车.
+= 我是走路来的，今天打不到车.
 ? 陈雨欣家过年吃什么？|What does Chen Yuxin's family eat at New Year?
 + 春卷和汤圆|Spring rolls and 汤圆
 - 饺子和面|Dumplings and noodles
@@ -56,7 +56,7 @@ New Year's Eve. 王浩 has gone home to Harbin, and 陈雨欣's family won't hea
 + 奶奶|Grandma
 = 奶奶给他拿来了大衣, and 陈雨欣's 你说呢？ means "isn't it obvious?".
 ## natural
-祝您新年快乐。|过年好！/ 新年好！|Happy New Year!|过年好 is what people say face to face during Spring Festival. 新年快乐 works for 1 January as well.
+祝您新年快乐。|过年好！/ 新年好！|Happy New Year!|过年好 is what people say face to face during Spring Festival. 新年快乐 works for January 1 as well.
 请你拿着这个红包。|拿着拿着，别客气！|Take it, take it, don't be shy!|Expect a friendly tug-of-war. Refusing once or twice, then accepting with both hands, is normal.
 你不想去吗？这样的话，我也不去。|你不去？那我也不去了。|You're not going? Then I'm not either.|那 is the everyday "in that case".
 ## fix
@@ -67,7 +67,7 @@ New Year's Eve. 王浩 has gone home to Harbin, and 陈雨欣's family won't hea
 Happy New Year! (at Spring Festival)|过年好！/ 新年好！/ 新年快乐！/ 春节快乐！
 There are a lot of books on the bed. (Use 着)|床上放着很多书。/ 床上放着好多书。
 When did you come back?|你是什么时候回来的？/ 你什么时候回来的？/ 你们是什么时候回来的？/ 您是什么时候回来的？
-You don't like coffee? Then have some tea.|你不喜欢喝咖啡？那喝茶吧。/ 你不喜欢咖啡？那喝茶吧。/ 你不喜欢喝咖啡？那喝点儿茶吧。/ 你不喜欢咖啡？那喝点儿茶吧。/ 你不喜欢咖啡？那你喝茶吧。/ 你不喜欢喝咖啡？那你喝茶吧。
+You don't like coffee? Then have some tea.|你不喜欢喝咖啡？那喝茶吧。/ 你不喜欢咖啡？那喝茶吧。/ 你不喜欢喝咖啡？那喝点儿茶吧。/ 你不喜欢咖啡？那喝点儿茶吧。/ 你不喜欢咖啡？那你喝茶吧。/ 你不喜欢喝咖啡？那你喝茶吧。/ 你不喜欢咖啡？那就喝茶吧。/ 你不喜欢喝咖啡？那就喝茶吧。
 They have already gone out.|他们已经出去了。/ 他们已经出门了。
 ## culture
 Not everyone eats dumplings|Dumplings at New Year belong above all to northern China. In Shanghai and the south, family tables are more likely to have spring rolls, 八宝饭 (sweet rice with dried fruit), a whole fish and 年糕, rice cakes whose name sounds like "higher every year". 汤圆, sweet rice balls in soup, suggest a family being together. Red envelopes, 红包, go from older or married people to children and often to unmarried younger relatives. Take one with both hands, say thank you, and open it later. Many people now also send small ones by phone in group chats, where grabbing them is a game.
@@ -77,9 +77,9 @@ Someone asks how your family celebrates a big holiday. Say who comes, what you e
 Send a New Year message to a Chinese family who invited you to dinner.|叔叔阿姨，过年好！那天的菜太好吃了，我已经告诉我妈妈，我会包春卷了。谢谢爷爷奶奶的红包。祝你们身体好，天天快乐！
 ## reading
 title: 第一次在中国过年|My first Chinese New Year in China|letter
-爸爸、妈妈、林美：|Dear Mum, Dad and Mei,
+爸爸、妈妈、林美：|Dear Mom, Dad and Mei,
 过年好！我是昨天晚上在陈雨欣家过的年。|Happy New Year! I spent last night at Chen Yuxin's.
-他们家不大，但是坐着十四个人，床上都坐着人！|Their home isn't big, but there were fourteen people in it. There were even people sitting on the bed!
+他们家不大，但是坐着十四个人，连床上都坐着人！|Their home isn't big, but there were fourteen people in it. There were even people sitting on the bed!
 菜都是陈叔叔和奶奶做的，他们早上五点就起来了。|Uncle Chen and Grandma did all the cooking. They'd been up since five in the morning.
 有一条很大的鱼，我刚想吃，雨欣说：“这条鱼别吃完，明年再吃！”|There was a very big fish. I was about to dig in when Yuxin said, "Don't finish that fish. Leave some for next year!"
 我问为什么要等一年，大家都笑了。明年就是明天！|I asked why we had to wait a year, and everybody laughed. "Next year" was tomorrow!

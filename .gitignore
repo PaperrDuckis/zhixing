@@ -5,3 +5,4 @@ dist
 data-src/complete.json
 *.log
 build
+public/audio

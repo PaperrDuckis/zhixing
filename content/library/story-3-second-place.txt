@@ -48,7 +48,7 @@ title: 第二名|Second Place|story
 “方圆。”|"Fang Yuan."
 “你怎么还在我后面？”|"What are you still doing behind me?"
 “我在你旁边！”我说。|"I was next to you!" I said.
-“今天是旁边。”她喝了一口水，“你知道上学的时候，我多怕你吗？”|"Today it was next to." She took a drink of water. "Do you know how scared of you I was at school?"
+“今天是旁边。”她喝了点儿水，“你知道上学的时候，我多怕你吗？”|"Today it was next to." She took a drink of water. "Do you know how scared of you I was at school?"
 我以为自己听错了。“你怕我？”|I thought I'd heard wrong. "You were scared of me?"
 “每次分数出来，我都先看你的，再看我的。别人都说，第一名有什么好怕的？可是第一名后面有人啊！我睡觉的时候都能听见你在后面写作业。”|"Every time the marks came out I looked at yours first and then at mine. Everyone said, what has the top student got to be scared of? But there's somebody behind the top student! Even in my sleep I could hear you back there doing your homework."
 “第二名后面也有人，”我说，“有四十个人。”|"There's somebody behind the second one too," I said. "There are forty of them."
@@ -104,4 +104,4 @@ title: 第二名|Second Place|story
 - 他应该再睡一会儿|He ought to sleep a bit longer
 = He doesn't believe her 我也没有 any more than she believes his. They're both in training.
 ## speak
-Tell the same race from Fang Yuan's side, from the moment she looks back at eighteen kilometres.|第十八公里，我听见后面有人，就回头看了一眼。是韩冬！十三年没见，他还在我后面，脸是紫色的。我马上跑得更快了，可是他也更快了。最后我们一起到了终点，时间一样。我告诉他北京的比赛我不去，其实我上个星期就报名了。
+Tell the same race from Fang Yuan's side, from the moment she looks back at eighteen kilometres.|第十八公里，我听见后面有人，就回头看了一眼。是韩冬！十三年没见，他还在我后面，脸是紫色的。我马上跑得更快了，可是他也更快了。最后我们两个人的时间一样，一秒也不差。我告诉他北京的比赛我不去，其实我上个星期就报名了。

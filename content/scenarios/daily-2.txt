@@ -3,17 +3,17 @@
 // ───────── Level 1 ─────────
 
 # s-d2-jianbing
-title: 早上的煎饼|A breakfast crêpe
+title: 早上的煎饼|A breakfast crepe
 place: lane        cat: daily
 level: 1
 npc: 老板
-background: It's 7.40 and there's a queue behind you at the jianbing cart. The owner cooks one crêpe a minute and talks just as fast.
+background: It's 7:40 and there's a line behind you at the jianbing cart. The owner cooks one crepe a minute and talks just as fast.
 goal: Get a jianbing the way you like it and pay for it.
-words: 煎饼|savoury crêpe, 鸡蛋|egg, 辣|spicy, 香菜|coriander, 扫|to scan
+words: 煎饼|savory crepe, 鸡蛋|egg, 辣|spicy, 香菜|cilantro, 扫|to scan
 hint: At a busy stall, short is not rude. A number, a noun and 谢谢 are plenty.
 @start 老板: 早！你要几个鸡蛋？|Morning! How many eggs do you want?
 > 我不要鸡蛋。|Say you don't want egg.|2|noegg|A clear 不要 is fine here. Egg is the heart of a jianbing, though, so expect him to be surprised.
-> 一个鸡蛋，谢谢。|One egg, thanks.|2|spicy|Number + 个 + noun and a quick thank-you: exactly the right length with a queue behind you.
+> 一个鸡蛋，谢谢。|One egg, thanks.|2|spicy|Number + 个 + noun and a quick thank-you: exactly the right length with a line behind you.
 > 我要二个鸡蛋。|Ask for two eggs.|1|spicy|He understands, but before a measure word "two" is 两: 两个鸡蛋. Keep 二 for counting and for numbers like 十二.
 @noegg 老板: 不要鸡蛋？那不好吃啊！|No egg? It won't taste of anything!
 > 我说了，我不要！|I said I don't want any!|0|spicy|我说了 sounds like you're telling him off. He was only being chatty; a smile and 没关系，不要 would do.
@@ -22,9 +22,9 @@ hint: At a busy stall, short is not rude. A number, a noun and 谢谢 are plenty
 @spicy 老板: 好。要辣的吗？|OK. Do you want it spicy?
 > 要一点儿，不要太辣。|A little, not too spicy.|2|herb|You give the amount and the limit. 不要太 + adjective works for sweet, salty and hot too.
 > 不要辣的，谢谢。|Not spicy, thanks.|2|herb|You repeat his own word, 辣的, so there's no room for a mix-up.
-> 我有一点儿辣。|Try to ask for a little chilli.|1|herb|This says "I'm a bit spicy"! 有一点儿 + adjective describes how something is. To ask for a small amount: 要一点儿辣的.
-@herb 老板: 香菜呢？要不要？|What about coriander? Yes or no?
-> 不要香菜。|No coriander.|2|pay|Clear. Plenty of people in China can't stand it either, so he hears this all morning.
+> 我有一点儿辣。|Try to ask for a little chili.|1|herb|This says "I'm a bit spicy"! 有一点儿 + adjective describes how something is. To ask for a small amount: 要一点儿辣的.
+@herb 老板: 香菜呢？要不要？|What about cilantro? Yes or no?
+> 不要香菜。|No cilantro.|2|pay|Clear. Plenty of people in China can't stand it either, so he hears this all morning.
 > 要，多放一点儿！|Yes, put in plenty!|2|pay|多 goes before the verb: 多放一点儿, not 放多一点儿. A very useful pattern for food stalls.
 > 请问，香菜是什么？|Excuse me, what's xiangcai?|2|what|Asking beats guessing. X是什么 is short enough even with people waiting.
 @what 老板: 你看，这个，绿色的。|Look, this one, the green stuff.
@@ -33,13 +33,13 @@ hint: At a busy stall, short is not rude. A number, a noun and 谢谢 are plenty
 @pay 老板: 好了！一共九块。|All done! That's nine kuai.
 > 我没有钱。|Try to say you have no cash.|1|broke|没有钱 means you're broke! No banknotes is 没有现金.
 > 太贵了，五块吧！|Too expensive, make it five!|0|end-cold|Breakfast stalls have fixed prices and he's already cooked it. Save bargaining for markets.
-> 好，我扫一下。|OK, I'll scan the code.|2|end-good|扫 is "to scan". With the payment code hanging on the cart, 我扫一下 is all anyone in the queue says.
+> 好，我扫一下。|OK, I'll scan the code.|2|end-good|扫 is "to scan". With the payment code hanging on the cart, 我扫一下 is all anyone in the line says.
 @broke 老板: 啊？没有钱？那你吃什么？|What? No money? So what are you going to eat?
 > 不是不是！我有手机，可以吗？|No, no! I have my phone, is that OK?|2|end-good|不是不是 is a quick, friendly way to undo a misunderstanding, and then you offer the solution.
-> 那我不要了。|Then I don't want it any more.|0|end-gone|不要了 is correct Chinese, but the crêpe is made to order and sitting in front of you.
+> 那我不要了。|Then I don't want it any more.|0|end-gone|不要了 is correct Chinese, but the crepe is made to order and sitting in front of you.
 @end-good! 老板: 好，你的煎饼！小心，很热。|Here's your jianbing! Careful, it's hot.|You walk to class with a hot jianbing made exactly how you like it.
-@end-cold! 老板: 不行，九块。后面的人，你要什么？|No, nine. Next person, what do you want?|You pay the full nine kuai, and he has already stopped looking at you.
-@end-gone! 老板: 哎，我都做好了！|Hey, I've already made it!|You leave hungry, and he has a crêpe nobody ordered.
+@end-cold! 老板: 不行，就九块。后面的，要什么？|No, nine. Next person, what do you want?|You pay the full nine kuai, and he has already stopped looking at you.
+@end-gone! 老板: 哎，我都做好了！|Hey, I've already made it!|You leave hungry, and he has a crepe nobody ordered.
 
 # s-d2-oden
 title: 便利店的热汤|Hot snacks at the convenience store
@@ -65,7 +65,7 @@ hint: You don't need every noun. 这个, 那个 and a pointing finger are real C
 > 你怎么不知道？|How come you don't know?|0|which|怎么 + 不知道 sounds like an accusation. She didn't make them; 没事 would keep things friendly. She just points at the tank.
 @which 店员: 这个是一个还是两个？|One of this kind, or two?
 > 是。|Answer "yes".|0|again|She asked A 还是 B, "A or B?". 是 doesn't answer it: choose one, 一个 or 两个.
-> 一个。都是一个。|One. One of each.|2|soup|都是一个 neatly settles all the items in four syllables.
+> 一个。都要一个。|One. One of each.|2|soup|都要一个 neatly settles all the items in four syllables.
 @again 店员: 嗯……一个？|Um… one?
 > 两个，谢谢。|Two, thanks.|2|soup|Now you're answering the actual question. Clear and polite.
 > 对，一个，不好意思。|Right, one. Sorry about that.|2|soup|对 confirms, and 不好意思 is a light sorry for the small muddle.
@@ -95,14 +95,14 @@ hint: 你好 or 您好 stops a trolley better than 喂, which is for the phone.
 > 你好，请问有什么吃的？|Hello, what do you have to eat?|2|menu|什么吃的 is "what sort of food". Friendly, and it stops her in the right row.
 > 您好，我要一个面包。|Hello, I'd like a bread roll.|2|drink|您好 gets her attention politely, and the order is complete in one go.
 > 喂！你！|Hey! You!|0|stop|喂 opens a phone call; across a carriage it's like snapping your fingers. 你好 works, and so does 您好，等一下.
-@stop 服务员: 您是说我吗？|Do you mean me?
+@stop 服务员: 您是叫我吗？|Are you calling me?
 > 对，我要面包。|Yes, I want bread.|1|drink|The order is clear, but you've skipped over the awkward start. Add 不好意思.
 > 对不起！您好，请问有吃的吗？|Sorry! Hello, do you have anything to eat?|2|menu|A quick 对不起 and a fresh start with 您好. That's all it takes.
 @menu 服务员: 有面包，八块；有盒饭，四十块。|There's bread for eight kuai and boxed meals for forty.
 > 四十块？太贵了吧！|Forty? That's really expensive!|1|pricey|Most passengers agree with you, but the price is printed on the menu and she can't change it.
 > 那我要一个面包。|Then I'll have a bread roll.|2|drink|那 shows you've compared the two and chosen.
 > 盒饭里有什么菜？|What's in the boxed meal?|2|lunch|Here 菜 means "dishes", not just vegetables. The right question before you spend forty kuai.
-@pricey 服务员: 火车上都是这个钱。要吗？|That's what everything costs on the train. Do you want one?
+@pricey 服务员: 火车上都是这个价。要吗？|That's what everything costs on the train. Do you want one?
 > 不要了，谢谢。|No thanks, I'll leave it.|2|end-hungry|不要了 = "not any more, I've decided against it". Polite, though your stomach may disagree.
 > 好，那我买面包。|OK, I'll take the bread then.|2|drink|You take the information, change your plan, and nobody is embarrassed.
 @lunch 服务员: 有鸡肉，有鸡蛋，还有米饭。很多人喜欢。|There's chicken, egg and rice. Lots of people like it.
@@ -118,7 +118,7 @@ hint: 你好 or 您好 stops a trolley better than 喂, which is for the phone.
 @pay 服务员: 好，都在这儿了。您怎么付？|OK, that's everything. How would you like to pay?
 > 你看，我没有钱。|Say you haven't got cash on you.|1|end-help|没有钱 is "I have no money at all". Say 我没有现金 if you just mean cash.
 > 我用手机，可以吗？|I'll use my phone, is that OK?|2|end-full|Statement + 可以吗 is the easiest polite request in Chinese.
-@end-full! 服务员: 可以，在这儿。谢谢您！|Yes, just here. Thank you!|You eat breakfast while the fields go by at 300 kilometres an hour.
+@end-full! 服务员: 可以，您扫这个。谢谢！|Sure, just scan this. Thank you!|You eat breakfast while the fields go by at 300 kilometers an hour.
 @end-help! 服务员: 没有钱？用手机也可以啊！|No money? You can use your phone, you know!|She laughs and holds out the code. You get your food, and she gets a story about a student with no money.
 @end-hungry! 服务员: 好的。前面的，有要水的吗？|All right. Anyone further up want water?|The trolley rolls away. You can hear your own stomach all the way to Suzhou.
 
@@ -135,25 +135,25 @@ hint: Say who the flowers are for. The florist will steer you away from trouble.
 > 我要买十个红玫瑰。|I want to buy ten red roses.|1|roses|Two things: flowers take 朵 (十朵), and red roses say "I love you".
 > 送一个阿姨，明天是她的生日。|They're for an auntie. It's her birthday tomorrow.|2|colour|You've told her who and why, the two things a florist needs. 阿姨 is fine for a woman about your parents' age.
 > 你说呢？|What do you think?|0|who|你说呢 throws the question back: "you tell me!" She has no way of knowing who they're for.
-@who 老板: 我不知道啊！是送女朋友，还是送妈妈？|How should I know! Is it for your girlfriend or your mum?
+@who 老板: 我不知道啊！是送女朋友，还是送妈妈？|How should I know! Is it for your girlfriend or your mom?
 > 都不是，是送一个阿姨。|Neither, it's for an auntie.|2|colour|都不是 = "none of those". Then you give the real answer. Neat.
 > 是的。|Yes.|0|roses|A 还是 question needs one of the options, or 都不是. After 是的 she picks the likelier one and reaches for the roses.
 @roses 老板: 红玫瑰？是送女朋友的吧？|Red roses? They're for your girlfriend, right?
 > 她不是我女朋友，她五十岁。|She's not my girlfriend, she's fifty.|1|colour|True, and it clears things up. 是送阿姨的 would do it without bringing up her age.
 > 对，我很爱她。|Yes, I love her very much.|0|end-roses|爱 is strong in Chinese. For someone you're fond of, use 喜欢, or say 她对我很好 ("she's very good to me").
-> 不是不是，是送一个阿姨的！|No, no, they're for an auntie!|2|colour|Repeating 不是 makes the correction quick and good-humoured. Disaster avoided.
-@colour 老板: 哦，送阿姨。她喜欢什么颜色？|Oh, for an auntie. What colour does she like?
+> 不是不是，是送一个阿姨的！|No, no, they're for an auntie!|2|colour|Repeating 不是 makes the correction quick and good-humored. Disaster avoided.
+@colour 老板: 哦，送阿姨。她喜欢什么颜色？|Oh, for an auntie. What color does she like?
 > 白的，都要白的。|White, all white.|1|white|White is lovely to you, but a bunch that is all white makes many older people in China think of funerals.
 > 我不知道。您看哪个好？|I don't know. Which do you think is good?|2|pick|您看 ("in your view") asks for her professional advice. Shopkeepers love it.
-> 红的吧，生日要红的。|Red, I think. Birthdays should be red.|2|pick|Bright, warm colours suit a birthday, and 吧 leaves her room to suggest something. Just not roses.
+> 红的吧，生日要红的。|Red, I think. Birthdays should be red.|2|pick|Bright, warm colors suit a birthday, and 吧 leaves her room to suggest something. Just not roses.
 @white 老板: 生日不送白的。阿姨可能不高兴。|You don't give white for a birthday. She might not be happy.
 > 没关系，我觉得白的好看。|It doesn't matter, I think white looks nice.|0|end-white|没关系 brushes off a kind warning. A gift is about how she will see it, not how you do.
 > 真的吗？谢谢您！那我不要白的了。|Really? Thank you! Then I won't have white.|2|pick|You thank her for the warning and change course at once. 不要……了 marks the change of mind.
-@pick 老板: 这个好，叫康乃馨，很多人送妈妈、送阿姨。|This is a good one. It's a carnation. Lots of people give them to mums and aunties.
+@pick 老板: 这个好，叫康乃馨，很多人送妈妈、送阿姨。|This is a good one. It's a carnation. Lots of people give them to moms and aunties.
 > 很漂亮！多少钱一朵？|They're beautiful! How much each?|2|price|多少钱一朵 is the standard "how much per flower", and 朵 is the right measure word.
 > 康什么？|Kang-what?|1|price|康什么 does work for a word you half heard, but it's casual. 请再说一次 is the politer version.
 > 我有六十块，可以买几朵？|I have sixty kuai. How many can I get?|2|price|Giving your budget first is honest and saves a lot of sums.
-@price 老板: 六块一朵。十朵六十，好不好？|Six each. Ten for sixty, OK?
+@price 老板: 康乃馨，六块一朵。十朵六十，好不好？|Carnations are six each. Ten for sixty, OK?
 > 好，要十朵。谢谢您！|OK, ten please. Thank you!|2|end-good|Ten is a nice round number in China: 十全十美, "perfect in every way".
 > 要四朵吧。|Make it four.|1|four|四 sounds like 死 ("die"), so many people avoid giving four of anything, above all for a birthday.
 @four 老板: 四朵不好，要六朵吧，六好听。|Four isn't good. Have six, six sounds nice.
@@ -205,7 +205,7 @@ hint: Tickets take 张. The time comes before the thing: 七点的电影.
 @help 售票员: 我看看。哎，这儿还有两个，在中间！|Let me see. Oh, there are two here, in the middle!
 > 太好了，我就要这两个！|Great, I'll have those two!|2|end-middle|这两个 = "these two": 这 + number + measure word. Perfect.
 > 中间的贵不贵？|Is the middle more expensive?|2|end-middle|贵不贵 is a handy adjective-not-adjective question. She shakes her head: same price.
-@end-middle! 售票员: 好，两张，中间的。七点别晚了！|Right, two in the middle. Seven o'clock, don't be late!|Best seats in the house. Sophie says you can buy the tickets every time.
+@end-middle! 售票员: 好，两张，中间的。七点开始，别晚了！|Right, two in the middle. Seven o'clock, don't be late!|Best seats in the house. Sophie says you can buy the tickets every time.
 @end-back! 售票员: 好，两张票，给你。|OK, here are your two tickets.|You and Sophie sit five seats apart and text each other through the whole film.
 @end-front! 售票员: 好，前面的，两张。|OK, two at the front.|You sit together, looking straight up. Sophie's neck hurts for two days and she mentions it often.
 @end-late! 售票员: 好，九点半的，两张。|OK, two for nine thirty.|Sophie sees the tickets and says one word: 不. You go back to the counter to change them.
@@ -220,7 +220,7 @@ npc: 路人
 background: Your parents want a photo of you on the Bund with the towers behind you. A woman about your age has just finished taking her own pictures.
 goal: Get a photo with both you and the skyline in it.
 words: 拍照|to take a photo, 张|measure word for photos, 楼|building, 再|again, 帮|to help
-hint: 能帮我……吗？ is the all-purpose way to ask a stranger a small favour.
+hint: 能帮我……吗？ is the all-purpose way to ask a stranger a small favor.
 @start 旁白: 她看了看手机里的照片，准备走了。|She looks through the photos on her phone and gets ready to leave.
 > 你好，我可以拍你吗？|Try to ask for a photo.|0|me|This asks "may I take a picture of you?". You want 你可以帮我拍一张吗？
 > 不好意思，能帮我拍张照吗？|Excuse me, could you take a photo of me?|2|yes|不好意思 to interrupt, then 能帮我……吗. This is the exact sentence local people use.
@@ -229,28 +229,28 @@ hint: 能帮我……吗？ is the all-purpose way to ask a stranger a small fav
 > 因为你后面的楼很好看。|Because the buildings behind you look great.|1|yes|Quick thinking, and now you're both laughing. She works out what you meant, but 我说错了 is safer.
 > 对不起，我说错了！请你帮我拍一张。|Sorry, I said it wrong! Please take one of me.|2|yes|我说错了 ("I said it wrong") is worth its weight in gold. Everyone forgives it.
 @rude 路人: 你跟谁说话呢？|Who do you think you're talking to?
-> 对不起，我中文不好。您能帮我拍一张吗？|I'm sorry, my Chinese isn't good. Could you take one for me?|2|yes|Apology, reason, and a proper request with 您. She softens straight away.
+> 对不起，我中文不好。您能帮我拍一张吗？|I'm sorry, my Chinese isn't good. Could you take one for me?|2|yes|Apology, reason, and a proper request with 您. She softens right away.
 > 跟你说话。|Talking to you.|0|end-alone|She wasn't asking for information. 你跟谁说话呢 means "mind your tone".
 @yes 路人: 哦，可以啊！你想怎么拍？|Oh, sure! How do you want it?
 > 随便拍一张就行。|Just any old shot will do.|1|quick|Easy-going, but 随便 invites a careless photo. Say what matters to you.
 > 我站这儿，后面的楼也要拍到。|I'll stand here, and get the buildings behind me in too.|2|first|拍到 = "succeed in getting it in the picture". The result word 到 makes your request precise.
 @quick 路人: 好，一、二、三！拍好了，你看看。|OK, one, two, three! Done, have a look.
-> 你拍得不好，再拍。|You took it badly. Do it again.|0|again|拍得不好 is correct grammar and bad manners when someone is doing you a favour.
+> 你拍得不好，再拍。|You took it badly. Do it again.|0|again|拍得不好 is correct grammar and bad manners when someone is doing you a favor.
 > 真好！就是看不见后面的楼。|Lovely! It's just that you can't see the buildings.|2|again|Praise first, then 就是…… ("it's just that…") for the small problem. A very common way to complain kindly.
 > 谢谢，很好。|Thanks, that's great.|1|end-wall|Polite, but the photo shows you and a wall. It's quite normal to ask for one more.
 @first 路人: 拍了两张，你看看行不行。|I took two. See if they're OK.
-> 太好了，谢谢你！我也帮你拍一张吧？|Perfect, thank you! Shall I take one of you too?|2|offer|Offering the same favour back is what many people do here, and it's often the start of a chat.
+> 太好了，谢谢你！我也帮你拍一张吧？|Perfect, thank you! Shall I take one of you too?|2|offer|Offering the same favor back is what many people do here, and it's often the start of a chat.
 > 你又拍一张，好吗？|Ask her to take another one.|1|again|又 is for something that has already happened again. For a future "again", use 再: 再拍一张.
 > 不好意思，能再拍一张吗？我没笑。|Sorry, could you take one more? I wasn't smiling.|2|again|再 = again, for something that hasn't happened yet. The little reason makes the request charming.
-@again 路人: 没问题！往左边走一点儿。好，笑！|No problem! Move left a bit. OK, smile!
+@again 路人: 没问题！往左边站一点儿。好，笑！|No problem! Move left a bit. OK, smile!
 > 能不能再拍二十张？|Could you take another twenty?|0|end-enough|能不能 is polite, but twenty isn't. One or two retakes is about the limit with a stranger.
 > 这张最好看！真谢谢你。|This one's the best! Thank you so much.|2|offer|最 + adjective singles out the winner, and 真 makes the thanks warmer.
 @offer 路人: 不客气！你是来旅游的吗？中文说得真好。|You're welcome! Are you here on holiday? Your Chinese is really good.
 > 对，我知道。|Yes, I know.|0|end-ok|As an answer to a compliment this sounds conceited. 谢谢 is perfectly fine; 哪里哪里 is the modest classic.
 > 哪里，我还在学呢。我在上海上大学。|Oh, not really, I'm still learning. I'm at university in Shanghai.|2|end-friend|哪里 plays down the compliment and you give her something to ask about next. That's how small talk grows.
-> 谢谢！我的妈妈想看照片。|Thanks! My mum wants to see the photos.|2|end-ok|Sweet and clear. With close family you can drop 的: 我妈妈, or just 我妈.
+> 谢谢！我的妈妈想看照片。|Thanks! My mom wants to see the photos.|2|end-ok|Sweet and clear. With close family you can drop 的: 我妈妈, or just 我妈.
 @end-friend! 路人: 是吗？我也是学生！那边拍照更漂亮，我带你去。|Really? I'm a student too! It's even prettier over there, I'll show you.|You send your parents twelve photos and end the evening with a new contact on WeChat.
-@end-ok! 路人: 哈哈，好。那我先走了，再见！|Haha, OK. I'm off then, bye!|A good photo with the whole skyline. Your mum makes it her screensaver.
+@end-ok! 路人: 哈哈，好。那我先走了，再见！|Haha, OK. I'm off then, bye!|A good photo with the whole skyline. Your mom makes it her screensaver.
 @end-wall! 路人: 不客气，再见！|You're welcome, bye!|Your dad replies: "Nice wall. Where are you?"
 @end-enough! 路人: 二十张？不好意思，我朋友在等我。|Twenty? Sorry, my friend's waiting for me.|She gives you back the phone and hurries off. At least you have one good picture.
 @end-alone! 路人: 那你自己拍吧。|Then take it yourself.|You take a selfie: one eye, half a tower, and a lot of sky.
@@ -286,7 +286,7 @@ hint: 换成 + the new thing. Say what stays the same as well as what changes.
 @check 店员: 好，一杯冰拿铁，一杯热美式。美式要不要糖？|OK, one iced latte, one hot Americano. Sugar in the Americano?
 > 要多糖。|Ask for lots of sugar.|1|here|多糖 is a menu label at a tea shop. In a sentence it's 多放点儿糖. And did he ask for any?
 > 不要糖，谢谢。|No sugar, thanks.|2|here|Clear. As it happens, 李老师 takes his without.
-> 我不知道，糖能放在旁边吗？|I'm not sure. Could you put the sugar on the side?|2|here|放在旁边 solves the problem without a phone call. Resourceful!
+> 我不知道，糖能另外给我吗？|I'm not sure. Could you give me the sugar separately?|2|here|另外给我 ("give it to me separately") solves the problem without a phone call. Resourceful!
 @here 店员: 好的。在这儿喝还是带走？|All right. For here or to take away?
 > 在这儿喝，我等我老师。|For here, I'm waiting for my teacher.|2|end-good|Place before verb, 在这儿喝, and it's a direct answer to the 还是 question.
 > 我们不走。|We're not leaving.|1|end-funny|She'll understand, but it sounds as if someone tried to throw you out. Use her words: 在这儿喝.
@@ -311,9 +311,9 @@ hint: Talk about the dish, not the person: 这个不是我点的 rather than 你
 > 不是！你们怎么这样？|No! What is wrong with you people?|0|end-row|怎么这样 is a complaint about character, not about a fish. Now it's a quarrel.
 > 不好意思，我说话太急了。我点的是鸡肉。|Sorry, I spoke too fast. What I ordered was chicken.|2|check|You take the heat out first, then use 我点的是…… to put the facts plainly.
 @eaten 旁白: 五分钟以后，服务员跑过来说：“对不起，这条鱼是八号桌的！”|Five minutes later the waitress runs over and says, "I'm sorry, that fish belongs to table eight!"
-> 是吗？我不知道，对不起！那现在怎么办？|Is it? I didn't realise, sorry! So what do we do now?|2|share|You say sorry without taking all the blame, and 怎么办 looks for a way out together.
+> 是吗？我不知道，对不起！那现在怎么办？|Is it? I didn't realize, sorry! So what do we do now?|2|share|You say sorry without taking all the blame, and 怎么办 looks for a way out together.
 > 是你给我的！|You gave it to me!|1|share|A fact, but it's defensive. You did see that it was a fish, and you said 谢谢.
-@share 服务员: 没事，是我没看清楚。这条鱼，您给一半的钱，行吗？|It's OK, I didn't check properly. Would you pay half price for this fish?
+@share 服务员: 没事，是我没看清楚。这条鱼，您付一半的钱，行吗？|It's OK, I didn't check properly. Would you pay half price for this fish?
 > 行，这样很好。鱼很好吃！|Yes, that's fair. The fish is delicious!|2|end-fish|这样很好 accepts the deal, and a compliment to the kitchen ends the matter kindly.
 > 我不给钱，我没点鱼。|I'm not paying. I didn't order fish.|0|end-row|没点 is right, 没 for something that didn't happen. But you've eaten half of it, and she met you halfway.
 @check 服务员: 我看一下。您是六号桌吧？您点了什么？|Let me look. You're table six, aren't you? What did you order?
@@ -328,8 +328,8 @@ hint: Talk about the dish, not the person: 这个不是我点的 rather than 你
 > 我一点有课，能快点儿吗？|I have a class at one. Could you be quicker?|2|end-fast|Reason first, then the request with 能……吗. Firm, polite and hard to refuse.
 > 可以，没事，我不急。|Sure, no problem, I'm in no hurry.|2|end-gift|没事 and 我不急 are what she's hoping to hear. Kindness often gets something back.
 @end-gift! 服务员: 谢谢您！这个水果送您，不要钱。|Thank you! Here's some fruit for you, on the house.|The chicken is good, the melon is free, and she remembers you next time.
-@end-fast! 服务员: 好，我现在就去跟厨房说！|OK, I'll go and tell the kitchen right now!|The chicken arrives in six minutes and you're in your seat at 12.58.
-@end-fish! 服务员: 您喜欢就好！下次我一定看清楚。|I'm glad you like it! Next time I'll check properly.|You've discovered a new favourite dish by accident, for half price.
+@end-fast! 服务员: 好，我现在就去跟厨房说！|OK, I'll go and tell the kitchen right now!|The chicken arrives in six minutes and you're in your seat at 12:58.
+@end-fish! 服务员: 您喜欢就好！下次我一定看清楚。|I'm glad you like it! Next time I'll check properly.|You've discovered a new favorite dish by accident, for half price.
 @end-row! 服务员: 您别生气，我去叫经理。|Please don't be angry, I'll get the manager.|The manager comes, people stare, and you leave with a red face and no idea how the chicken tasted.
 
 # s-d2-split-bill
@@ -338,9 +338,9 @@ place: restaurant        cat: daily
 level: 2
 npc: 女同学
 background: Dinner with four classmates you've only known for a week. Nobody has said who's paying, the menu isn't cheap, and you've got a small budget.
-goal: Agree on a fair split before anyone orders, and get the money together afterwards.
+goal: Agree on a fair split before anyone orders, and get the money together afterward.
 words: AA|to split the bill, 每个人|each person, 付|to pay, 转|to transfer (money), 群|group chat
-hint: Bring it up before the food arrives. Afterwards it sounds like a complaint about the bill.
+hint: Bring it up before the food arrives. Afterward it sounds like a complaint about the bill.
 @start 女同学: 人都到了！咱们点菜吧，吃什么？|Everybody's here! Let's order. What shall we have?
 > 今天谁请客？|Who's treating us today?|0|who|请客 means somebody pays for everyone. Asked by a guest, it sounds as though you've already decided it isn't you.
 > 点菜以前我问一下，今天咱们AA，好吗？|Before we order, can I just ask: shall we split it today?|2|agree|Perfect timing, and 咱们……好吗 makes it a suggestion for the group and not a demand. Splitting is very common among students.
@@ -354,16 +354,16 @@ hint: Bring it up before the food arrives. Afterwards it sounds like a complaint
 @poor 女同学: 没事，我请你吧！|Don't worry, I'll pay for you!
 > 真的吗？太好了！|Really? Great!|0|end-owe|She offered because she felt she had to. With someone you've known for a week, say no at least once: 不用不用.
 > 不用不用，谢谢！咱们AA，别点太贵的就行。|No, no, thank you! Let's split it, as long as we don't order anything too expensive.|2|agree|You refuse warmly, and then say what would really help. ……就行 = "and that'll be fine".
-@agree 女同学: 好啊，AA最好！不过我不喝酒，酒的钱我也要给吗？|Sure, splitting's best! But I don't drink. Do I have to pay for the beer too?
-> 不用，喝酒的人给酒的钱。|No, the people who drink pay for the drinks.|2|bill|Verb phrase + 的 + noun, 喝酒的人, is how Chinese says "the people who drink". Fair and clear.
+@agree 女同学: 好啊，AA最好！不过我不喝酒，酒钱我也要付吗？|Sure, splitting's best! But I don't drink. Do I have to pay for the beer too?
+> 不用，喝酒的人付酒钱。|No, the people who drink pay for the drinks.|2|bill|Verb phrase + 的 + noun, 喝酒的人, is how Chinese says "the people who drink". Fair and clear.
 > 那你也喝一点儿吧！|Then have a little too!|0|nodrink|It solves the sum but not the problem. If someone says 我不喝酒, that's an answer and not an invitation.
 > 都一样吧，这样好算。|Let's all pay the same, it's easier to work out.|1|same|好算 = "easy to work out", like 好吃 or 好看. But it's easy for the drinkers, and she's paying for their beer.
 @nodrink 女同学: 我真的不能喝，喝了就不舒服。|I really can't. I feel ill when I do.
 > 喝一点儿没关系！|A little won't hurt!|0|end-cool|She has now said no twice. Pushing a third time isn't friendly, whatever the language.
-> 对不起，那你别喝，酒的钱你也别给。|Sorry, then don't, and don't pay for the drinks either.|2|bill|别……也别…… settles both things at once, and the 对不起 is short and sincere.
-@same 女同学: 啊？我喝水也要给酒的钱啊？|What? I'm drinking water and I still pay for the beer?
-> 你说得对，你不用给酒的钱。|You're right, you don't have to pay for the drinks.|2|bill|你说得对 costs nothing and shows you've listened. 不用 = "there's no need to".
-> 没多少钱！|It's hardly anything!|0|end-cool|Perhaps not for you. An hour ago you were the one worrying about the price.
+> 对不起，那你别喝，酒钱你也别付。|Sorry, then don't, and don't pay for the drinks either.|2|bill|别……也别…… settles both things at once, and the 对不起 is short and sincere.
+@same 女同学: 啊？我喝水也要付酒钱啊？|What? I'm drinking water and I still pay for the beer?
+> 你说得对，你不用付酒钱。|You're right, you don't have to pay for the drinks.|2|bill|你说得对 costs nothing and shows you've listened. 不用 = "there's no need to".
+> 没多少钱！|It's hardly anything!|0|end-cool|Maybe not to you, but it's money she'd be paying for something she isn't drinking.
 @bill 女同学: 吃完了！菜三百块，酒六十块。谁先付？|All done! Three hundred for the food and sixty for the drinks. Who's paying first?
 > 我先付吧，你们一会儿转给我。|I'll pay first and you can transfer it to me in a bit.|2|each|This is how most groups do it: one person scans, the others send their share. 一会儿 keeps it relaxed.
 > 你先付吧，我不会用手机付钱。|You pay first. I don't know how to pay by phone.|1|youpay|会 is right for a skill. But if it's an excuse it won't last: you'll have to pay by phone tomorrow morning.
@@ -376,7 +376,7 @@ hint: Bring it up before the food arrives. Afterwards it sounds like a complaint
 > 随便给吧。|Oh, just give me whatever.|1|vague|It's meant to be easy-going, but now all of them have to guess what you really want.
 @vague 女同学: 那是多少？你算一下吧。|So how much is that? Work it out, will you?
 > 我算算。你六十，他们每个人七十五。|Let me see. Sixty for you, seventy-five each for them.|2|remind|我算算 buys you a few seconds, and doubling the verb makes it sound light. Clear figures at last.
-> 我数学不好，你算吧。|I'm bad at maths, you do it.|1|remind|A fair admission, and she does it in five seconds. But you paid, so the figures should come from you.
+> 我数学不好，你算吧。|I'm bad at math, you do it.|1|remind|A fair admission, and she does it in five seconds. But you paid, so the figures should come from you.
 @remind 旁白: 第二天，有一个同学还没转给你。你在群里写什么？|The next day one classmate still hasn't sent you the money. What do you write in the group?
 > 没转的那个人，你怎么不给我钱？|You who haven't paid, why aren't you giving me my money?|0|end-red|怎么不 accuses, and five people are reading. He most likely just forgot.
 > 昨天的菜真好吃！没转的同学别忘了，七十五，谢谢！|Yesterday's food was so good! If you haven't sent it yet, don't forget: seventy-five, thanks!|2|end-good|A warm opening, no names, the exact sum, and a thank-you. He can pay without losing face.
@@ -384,7 +384,7 @@ hint: Bring it up before the food arrives. Afterwards it sounds like a complaint
 @end-good! 男同学: 哎呀，我忘了！现在就转，不好意思！|Oh no, I forgot! Sending it now, sorry!|Everyone has paid, nobody is embarrassed, and the group is already planning next Friday.
 @end-paid! 女同学: 你真快！下次还一起吃啊！|That was quick! Let's eat together again!|You're square before you've left the table, and you're invited next time.
 @end-lost! 女同学: 你真好！不过下次别这样，大家都应该给。|You're so nice! But don't do that next time, everybody should pay.|Your dinner cost you a hundred and fifty. It was good, but it wasn't that good.
-@end-red! 男同学: 对不起，我忘了，现在转给你。|I'm sorry, I forgot. I'm sending it now.|You get the seventy-five straight away. The group chat stays very quiet all week.
+@end-red! 男同学: 对不起，我忘了，现在转给你。|I'm sorry, I forgot. I'm sending it now.|You get the seventy-five right away. The group chat stays very quiet all week.
 @end-owe! 女同学: 没事，下次你请我就行。|No problem, you can treat me next time.|You eat for free tonight, but you owe a dinner to someone whose surname you don't know yet.
 @end-broke! 女同学: 真的啊？那谢谢你！服务员，再来两个菜！|Really? Thank you! Waiter, two more dishes, please!|You pay for five people, and then it's noodles for the rest of the month.
 @end-cool! 女同学: 哦，好吧。|Oh. All right.|She doesn't argue. But the next dinner gets planned without you.
@@ -418,13 +418,13 @@ hint: Questions about age, home and marriage are often just friendliness. You ca
 @cool 大爷: 哦，我就是随便问问。|Oh, I was just asking.
 > 没事没事！我还没有女朋友，学习太忙了。|No, no, it's fine! I don't have one yet, I'm too busy studying.|2|family|没事没事 repairs the mood, and "too busy studying" is an answer most older people accept.
 > 好。|OK.|0|end-read|One flat syllable ends the chat. He gets the message and picks up the birdcage.
-@family 大爷: 我孙子还小。我孙女跟你差不多大，在银行工作，工资不错！想不想认识认识？|My grandson's still little. My granddaughter's about your age, works in a bank, good pay! Would you like to meet her?
+@family 大爷: 我孙子还小。我孙女比你大一点儿，在银行工作，工资不错！想不想认识认识？|My grandson's still little. My granddaughter's a little older than you, works in a bank, good pay! Would you like to meet her?
 > 哈哈，谢谢大爷！我中文还不行，先学好中文吧。|Haha, thank you, sir! My Chinese isn't up to it yet. Let me learn that first.|2|chess|A joke against yourself is one of the softest ways to say no. Nobody loses face, including the granddaughter.
 > 不想。|I don't want to.|0|chess|想不想 is a grammar pattern, not a demand for brutal honesty. A bare 不想 sounds like an insult to her.
 > 好啊！她漂亮吗？|Sure! Is she pretty?|0|pretty|To her grandfather! Asking 她喜欢什么？ would be much safer ground.
 @pretty 大爷: 你这个小伙子！当然漂亮，跟她奶奶一样！|You cheeky lad! Of course she is, just like her grandmother!
 > 我不相信。|I don't believe it.|0|end-read|Even as a joke, this one can't land. He's proud of both of them.
-> 那奶奶一定很漂亮！大爷，您每天都来这儿吗？|Then her grandmother must be very beautiful! Do you come here every day?|2|chess|You save yourself with a compliment and move to a safer topic. Skilful.
+> 那奶奶一定很漂亮！大爷，您每天都来这儿吗？|Then her grandmother must be very beautiful! Do you come here every day?|2|chess|You save yourself with a compliment and move to a safer topic. Skillful.
 @chess 大爷: 我退休了，每天早上都来这儿下棋。你会下棋吗？|I'm retired. I come here every morning to play chess. Can you play?
 > 会一点儿，不过现在我得去上课了。|A little, but I have to go to class now.|2|end-later|不过……得…… is a graceful exit: a yes, then a reason that isn't about him.
 > 我不会下棋，再见。|I can't play. Goodbye.|1|end-later|Clear, but abrupt. Give a reason before 再见: 我得走了.
@@ -434,7 +434,7 @@ hint: Questions about age, home and marriage are often just friendliness. You ca
 @end-read! 大爷: 走了，走了，咱们回家。|Off we go, let's go home.|He is talking to the bird. You finish the chapter in a very quiet park.
 
 # s-d2-charger
-title: 手机快没电了|Two per cent battery
+title: 手机快没电了|Two percent battery
 place: cafe        cat: daily
 level: 2
 npc: 女生
@@ -445,7 +445,7 @@ hint: 借 goes both ways. 借我用一下 means "lend it to me for a moment".
 @start 旁白: 她戴着耳机写作业，充电器就在她的电脑旁边。|She's doing her homework with earphones in. The charger is right beside her laptop.
 > 你好，我可以借你充电器吗？|Hi, try to ask for the charger.|1|lend|This can be heard as "can I lend you a charger?". Say 借我用一下 or 借一下你的充电器, with 的.
 > 我用一下你的充电器。|I'm using your charger for a bit. (You're already reaching for it.)|0|hey|This announces, it doesn't ask. Add 可以吗 at the end, and wait for the answer before you touch it.
-> 你好，不好意思，能借一下你的充电器吗？|Hi, sorry to bother you, could I borrow your charger for a moment?|2|sure|A greeting, an apology for interrupting, then 能借一下……吗. 一下 makes the favour sound small.
+> 你好，不好意思，能借一下你的充电器吗？|Hi, sorry to bother you, could I borrow your charger for a moment?|2|sure|A greeting, an apology for interrupting, then 能借一下……吗. 一下 makes the favor sound small.
 @hey 女生: 哎，等等，这是我的！|Hey, wait, that's mine!
 > 我知道，我只用一下。|I know, I'm just using it for a second.|0|end-no|我知道 makes it worse: you knew, and you were going to take it anyway.
 > 对不起对不起！我手机没电了，太急了。|I'm so sorry! My phone's dying and I panicked.|2|sure|Doubling 对不起 shows you mean it, and the reason explains it without excusing it.
@@ -465,13 +465,14 @@ hint: 借 goes both ways. 借我用一下 means "lend it to me for a moment".
 > 没问题，三点五十我就还给你。|No problem, I'll give it back at three fifty.|2|busy|就 shows it'll be early, and 还给你 (huán) is "give back to you". A precise time earns trust.
 > 好的好的。|OK, OK.|1|forgot|Friendly, but vague. When people lend you something, tell them when they'll get it back.
 @busy 旁白: 三点五十了，你的手机有电了。|It's three fifty and your phone has power again.
-> 给你，太谢谢你了！我请你喝杯咖啡吧。|Here you are, thank you so much! Let me get you a coffee.|2|end-coffee|You kept your word to the minute, and the offer fits the size of the favour.
+> 给你，太谢谢你了！我请你喝杯咖啡吧。|Here you are, thank you so much! Let me get you a coffee.|2|end-coffee|You kept your word to the minute, and the offer fits the size of the favor.
 > 还你。|Here, back to you.|1|end-ok|还你 is fine between friends, but a stranger deserves a 谢谢.
 @forgot 女生: 不好意思，四点了，我要走了。我的充电器……|Sorry, it's four, I have to go. My charger…
-> 能再用十分钟吗？|Can I use it for ten more minutes?|0|end-no|再 is correct, but she told you four o'clock. Asking now puts her in an awkward spot.
-> 啊，我忘了！对不起，给你，谢谢你！|Oh, I forgot! I'm sorry, here you are, thank you!|2|end-ok|Admit it, apologise, hand it over, thank her. Four things in four seconds.
+> 能再用十分钟吗？|Can I use it for ten more minutes?|0|end-rush|再 is correct, but she told you four o'clock. Asking now puts her in an awkward spot.
+> 啊，我忘了！对不起，给你，谢谢你！|Oh, I forgot! I'm sorry, here you are, thank you!|2|end-ok|Admit it, apologize, hand it over, thank her. Four things in four seconds.
 @end-coffee! 女生: 不用不用！下次吧，我每天都来这儿。|No, no need! Next time, maybe. I'm here every day.|Your phone is at 64%. Next week you meet again, and she lets you pay for the coffee.
 @end-ok! 女生: 没事，再见！|No problem, bye!|Your phone is at 60%, enough for the metro home and a note to yourself: buy a charger.
+@end-rush! 女生: 不好意思，真的不行，我要迟到了。|Sorry, I really can't. I'm going to be late.|You unplug at 60% and she runs for the door. You have enough battery to get home, and a chance to feel bad about it the whole way.
 @end-no! 女生: 不好意思，我现在就要用。|Sorry, I need it now.|The screen soon goes black. You walk home, which takes fifty minutes and is quite pretty.
 
 // ───────── Level 3 ─────────
@@ -481,19 +482,19 @@ title: 微辣到底有多辣？|How hot is "mild"?
 place: restaurant        cat: daily
 level: 3
 npc: 刘杰
-background: 刘杰, your colleague from Chengdu, is taking you to his favourite Sichuan hotpot place. He's holding the order sheet and a pencil, and he looks far too happy.
+background: 刘杰, your colleague from Chengdu, is taking you to his favorite Sichuan hotpot place. He's holding the order sheet and a pencil, and he looks far too happy.
 goal: End up with a pot that both of you can eat from.
-words: 微辣|mildly spicy, 特辣|extra hot, 鸳鸯锅|two-flavour pot, 锅底|soup base, 受不了|can't stand it
+words: 微辣|mildly spicy, 特辣|extra hot, 鸳鸯锅|two-flavor pot, 锅底|soup base, 受不了|can't stand it
 hint: "Mild" depends on who is speaking. Say what you can actually manage, with an example.
 @start 刘杰: 锅底我来选！咱们要特辣的，怎么样？|Let me choose the soup base! Shall we go for extra hot?
 > 你怎么不问我？我不吃辣。|Why didn't you ask me? I don't eat spicy food.|0|ask|He did ask: 怎么样？ With 怎么不, a dinner invitation turns into a complaint.
 > 没问题，我最喜欢吃辣的！|No problem, I love spicy food!|1|brave|Brave, but is it true? In front of someone from Chengdu, 我能吃一点儿辣 is a wiser boast.
-> 我怕受不了。微辣行吗？|I'm afraid I couldn't take it. Would mild be all right?|2|mild|怕 here isn't fear but "I'm afraid that…", a polite way to object. And you offer an alternative straight away.
+> 我怕受不了。微辣行吗？|I'm afraid I couldn't take it. Would mild be all right?|2|mild|怕 here isn't fear but "I'm afraid that…", a polite way to object. And you offer an alternative right away.
 @ask 刘杰: 我这不是在问你吗？那你说，要什么锅？|I am asking you, aren't I? So tell me, which pot do you want?
 > 不好意思，我说得不对。有没有不辣的？|Sorry, I put that badly. Is there one that isn't spicy?|2|half|You take back the tone and keep the request. That's a skill in any language.
 > 那就微辣吧，我试试。|Mild then, I'll give it a go.|2|mild|那就……吧 is how a compromise sounds in Chinese, and 我试试 shows willing.
 @brave 刘杰: 真的？你平时吃什么辣的？|Really? What spicy things do you usually eat?
-> 学校门口的牛肉面，少辣的那种。|The beef noodles by the campus gate. The kind with a little chilli.|2|laugh|Honest and concrete. A real example tells him far more than 能吃 or 不能吃.
+> 学校门口的牛肉面，少辣的那种。|The beef noodles by the campus gate. The kind with a little chili.|2|laugh|Honest and concrete. A real example tells him far more than 能吃 or 不能吃.
 > 什么都吃！特辣就特辣，来吧！|Everything! Extra hot it is, bring it on!|0|fire|什么都 + verb is perfect grammar. The decision isn't.
 @laugh 刘杰: 哈哈哈，那个不叫辣！听我的，要鸳鸯锅吧，一边辣，一边不辣。|Hahaha, that doesn't count as spicy! Trust me, let's get the split pot: one side hot, one side not.
 > 鸳鸯是什么？能吃吗？|What's a yuanyang? Can you eat it?|2|duck|A great question. The name has nothing to do with the ingredients.
@@ -512,15 +513,15 @@ hint: "Mild" depends on who is speaking. Say what you can actually manage, with 
 > 听你的，你点什么我吃什么。|Up to you. I'll eat whatever you order.|2|end-adventure|Question word twice, 什么……什么…… = "whatever". Fluent, trusting, and a little dangerous.
 > 鸭血？太恶心了！|Duck blood? That's disgusting!|0|end-quiet|恶心 about a food he grew up with hurts. 我吃不惯 ("I'm not used to it") is honest and kind.
 @fire 刘杰: 你才吃了几口，脸怎么这么红？没事吧？|You've only had a few mouthfuls. Why is your face so red? Are you OK?
-> 我不行了，有没有酸奶？|I'm done for. Is there any yoghurt?|2|milk|我不行了 is the everyday way to give up. And yoghurt works much better than water.
+> 我不行了，有没有酸奶？|I'm done for. Is there any yogurt?|2|milk|我不行了 is the everyday way to give up. And yogurt works much better than water.
 > 没事，一点儿也不辣。|I'm fine, it's not spicy at all.|1|end-tears|一点儿也不 + adjective is good Chinese. The tears are telling a different story.
-@milk 刘杰: 服务员，来两瓶酸奶！你怎么不早说？|Waiter, two yoghurts! Why didn't you say so earlier?
+@milk 刘杰: 服务员，来两瓶酸奶！你怎么不早说？|Waiter, two yogurts! Why didn't you say so earlier?
 > 都是因为你！|It's all your fault!|0|end-tears|He warned you, or you talked big, or both. As a joke this needs a grin; without one it's just unfair.
 > 我不好意思说。下次还是要鸳鸯锅吧。|I was too embarrassed. Next time let's get the split pot.|2|end-learn|不好意思说 is a reason he'll understand at once, and 还是……吧 is right for "it'd be better to…".
-@end-good! 刘杰: 行！来，先吃毛肚，数到十五就好了！|OK! Here, tripe first. Count to fifteen and it's done!|You eat for two hours and go home smelling of chilli oil. You even like the tripe.
+@end-good! 刘杰: 行！来，先吃毛肚，数到十五就好了！|OK! Here, tripe first. Count to fifteen and it's done!|You eat for two hours and go home smelling of chili oil. You even like the tripe.
 @end-adventure! 刘杰: 这可是你说的！服务员，再来一份猪脑！|You said it, not me! Waiter, some pig's brain as well!|The brain is a bit like tofu. You tell your sister about it, and she doesn't answer for a day.
 @end-quiet! 刘杰: 哦，那不点了，吃点儿菜吧。|Oh, I won't order it, then. Let's have some vegetables.|The food is fine, but he stops telling you about Chengdu.
-@end-learn! 刘杰: 下次你跟我说实话，我又不会笑你！|Next time just tell me the truth. I'm not going to laugh at you!|He does laugh, but he also walks you to the metro and buys you another yoghurt.
+@end-learn! 刘杰: 下次你跟我说实话，我又不会笑你！|Next time just tell me the truth. I'm not going to laugh at you!|He does laugh, but he also walks you to the metro and buys you another yogurt.
 @end-tears! 刘杰: 哎，喝点儿水吧，慢慢吃。|Oh dear, have some water. Take it slowly.|You finish three pieces of beef and a litre of water, and sleep very badly.
 
 # s-d2-cake
@@ -530,12 +531,12 @@ level: 3
 npc: 店员
 background: 王浩 turns 22 on Saturday. You're ordering a cake for six people. He says most cakes are too sweet, which has never stopped him.
 goal: Order the right size of cake, with the right words on it, for the right day.
-words: 订|to order in advance, 寸|inch (for cakes and screens), 蜡烛|candle, 口味|flavour, 取|to collect
+words: 订|to order in advance, 寸|inch (for cakes and screens), 蜡烛|candle, 口味|flavor, 取|to collect
 hint: Cake sizes are counted in 寸 (inches). If you don't know the size, give the number of people.
 @start 店员: 您好，是买现成的，还是订蛋糕？|Hello, would you like one from the counter or are you ordering a cake?
 > 订一个，朋友星期六过生日。|Ordering one. It's a friend's birthday on Saturday.|2|size|过生日 is "to have a birthday". You answer the 还是 question and give the date before she asks.
 > 我要一个大蛋糕。|I want a big cake.|1|howbig|大 means something different to everyone. Number of people, or 寸, tells her more.
-@howbig 店员: 那是要订一个。几个人吃？|You'll need to order one, then. How many people is it for?
+@howbig 店员: 那得订一个。几个人吃？|You'll need to order one, then. How many people is it for?
 > 六个人，不过有一个人特别能吃。|Six, but one of them can really eat.|2|flavour|能吃 describes a big eater, usually with affection. She knows exactly what to suggest.
 > 越大越好！|The bigger the better!|1|flavour|越……越…… used correctly, but be careful: the biggest one feeds thirty. She settles for something sensible.
 @size 店员: 好的。我们有六寸、八寸和十寸的，您要多大的？|Sure. We have six, eight and ten inch. What size would you like?
@@ -544,7 +545,7 @@ hint: Cake sizes are counted in 寸 (inches). If you don't know the size, give t
 @small 店员: 六寸有点儿小，两三个人吃差不多。|Six inch is a bit small. It's about right for two or three people.
 > 没关系，我们少吃一点儿。|It's OK, we'll eat less.|0|end-small|You're forgetting who the birthday boy is.
 > 啊，我以为一个人一寸！那听您的。|Ah, I thought it was one inch each! I'll go with what you say, then.|2|flavour|我以为 = "I thought (but I was wrong)". Exactly the right word for a mistaken belief.
-@flavour 店员: 那八寸的正好。要什么口味的？巧克力的，还是水果的？|Eight inch would be just right, then. What flavour? Chocolate or fruit?
+@flavour 店员: 那八寸的正好。要什么口味的？巧克力的，还是水果的？|Eight inch would be just right, then. What flavor? Chocolate or fruit?
 > 巧克力的，因为他是男的。|Chocolate, because he's a man.|1|words|Clear, though she'll wonder what one has to do with the other. A taste is a better reason: 他爱吃巧克力.
 > 都行，便宜的就行。|Either's fine, as long as it's cheap.|1|words|……就行 is a useful pattern. For a gift, 哪个比较实惠？ asks the same thing with more grace.
 > 水果的吧，别太甜，他不喜欢太甜的。|Fruit, I think. Not too sweet, he doesn't like things too sweet.|2|words|不太甜 is high praise for a cake here, so this is a request she knows well.
@@ -578,8 +579,8 @@ background: 周经理 has asked you, the intern, to book a table for eight on Fr
 goal: Book for eight people on Friday and make sure the details are right.
 words: 订座|to book a table, 包间|private room, 大厅|main dining area, 最低消费|minimum spend, 免贵|(polite) my surname is
 hint: On the phone nobody can see you nod. Repeat the details back.
-@start 餐厅服务员: 喂，您好！哪位？|Hello! Who's calling?
-> 你好，我是林安。|Hi, this is Lin An.|1|who|哪位 does ask who you are, but a restaurant wants to know what you're calling about.
+@start 餐厅服务员: 喂，您好，请讲。|Hello, how can I help you?
+> 你好，我是林安。|Hi, this is Lin An.|1|who|Polite, but your name alone tells a restaurant nothing. Open with what you're calling about: 我想订座.
 > 您好，我想订星期五晚上的座位，八个人。|Hello, I'd like to book for Friday evening, eight people.|2|time|The day, the time of day and the number in one sentence. She can start writing at once.
 > 你是谁？|Who are you?|0|who|You rang them! 你是谁 on the phone also sounds suspicious. If you're not sure you have the right number, say 请问是……餐厅吗？
 @who 餐厅服务员: 这里是餐厅，请问您有什么事？|This is the restaurant. How can I help you?
@@ -614,7 +615,7 @@ hint: On the phone nobody can see you nod. Repeat the details back.
 > 好的。我再说一遍：星期五六点半，八位，姓林，对吗？|OK. Let me repeat that: Friday, half past six, eight people, name of Lin, correct?|2|end-good|我再说一遍 is the best habit you can build for the phone. Any mistake shows up now, not on Friday.
 > 可以，再见！|Fine, bye!|1|end-late|It works. But you've accepted a deadline, so did you write it down?
 @end-good! 餐厅服务员: 对，都对！星期五见，林先生。|Yes, all correct! See you on Friday, Mr Lin.|Friday goes smoothly. 周经理 says "安排得不错", which in this office is a standing ovation.
-@end-late! 餐厅服务员: 好的，再见！|OK, goodbye!|You forget to tell anyone about ten to seven. The last colleague arrives at 6.49, running.
+@end-late! 餐厅服务员: 好的，再见！|OK, goodbye!|You forget to tell anyone about ten to seven. The last colleague arrives at 6:49, running.
 @end-hall! 餐厅服务员: 那给您留大厅的吧，门口那桌。|I'll put you in the main hall then, the table by the door.|周经理 gives a speech while the door opens and closes forty times.
 @end-wrong! 餐厅服务员: 那我先写两位，八点，好吧？|Then I'll put you down for two at eight, all right?|On Friday eight people stand round a table for two. 周经理 looks at you and says nothing at all.
 
@@ -626,7 +627,7 @@ npc: 工作人员
 background: You left your umbrella on Line 10 an hour ago. It's a new one, because 王浩 still has the old one. The man at the station service desk has a whole bucket of black umbrellas.
 goal: Describe your umbrella well enough to get it back.
 words: 丢|to lose, 落|to leave behind (là), 把|measure word for umbrellas, 把手|handle, 登记|to register
-hint: Colour is not enough. Think about size, handle, brand and what is different about yours.
+hint: Color is not enough. Think about size, handle, brand and what is different about yours.
 @start 工作人员: 您好，有什么需要帮忙的？|Hello, what can I do for you?
 > 我的雨伞不见了，是谁拿的？|My umbrella has disappeared. Who took it?|0|who|不见了 is good, but 是谁拿的 accuses somebody. You left it behind!
 > 我丢雨伞在地铁。|Try to say you lost your umbrella on the metro.|1|when|Use 把 and a result: 我把雨伞丢在地铁上了. The place follows 在, and 上 is needed after 地铁.
@@ -635,14 +636,14 @@ hint: Colour is not enough. Think about size, handle, brand and what is differen
 > 是我自己忘在车上了，不好意思。|I left it on the train myself, sorry.|2|when|自己 takes responsibility clearly, and that makes people keen to help.
 > 我不知道，反正没了。|I don't know. Anyway, it's gone.|1|when|反正 ("anyway") sounds careless. Even a guess helps him: 可能忘在车上了.
 @when 工作人员: 什么时候的事？您坐的几号线？|When was this? Which line were you on?
-> 大概一个小时以前，十号线，往虹桥方向。|About an hour ago, Line 10, towards Hongqiao.|2|look|Time, line and direction. 往……方向 is on metro signs, so it's easy to steal.
+> 大概一个小时以前，十号线，往虹桥方向。|About an hour ago, Line 10, toward Hongqiao.|2|look|Time, line and direction. 往……方向 is on metro signs, so it's easy to steal.
 > 今天下午。|This afternoon.|1|line|A start, but he also asked 几号线. Answer both parts, or he has to ask again.
 @line 工作人员: 几号线呢？在哪一站下的车？|Which line? And where did you get off?
 > 十号线，我是在同济大学站下的车。|Line 10. I got off at Tongji University.|2|look|是……的 is right for asking and telling where or when something past took place.
 > 我忘了。|I forget.|0|look|Then he can only guess. Your phone keeps a record: 我看一下手机 would help you both.
 @look 工作人员: 好，您的伞是什么样子的？|OK, what does your umbrella look like?
 > 黑色的，不长，把手是木头的。|It's black, not long, with a wooden handle.|2|bucket|Three details, from general to specific. The wooden handle is what will find it.
-> 很好看的，我很喜欢。|It's a really nice one, I like it a lot.|0|many|That tells him about you, not the umbrella. Say what he can see: colour, size, handle.
+> 很好看的，我很喜欢。|It's a really nice one, I like it a lot.|0|many|That tells him about you, not the umbrella. Say what he can see: color, size, handle.
 > 是黑色的雨伞。|It's a black umbrella.|1|many|Correct, but look at the bucket behind him.
 @many 工作人员: 您看后面，光黑色的就有十七把。您的有什么特别的地方吗？|Look behind me, there are seventeen black ones alone. Is there anything special about yours?
 > 我的比较新。|Mine's fairly new.|1|bucket|It helps a bit: ten of the seventeen are old. 比较 is an honest word here.
@@ -667,7 +668,7 @@ title: 不戴泳帽不能下水|No cap, no swim
 place: campus        cat: daily
 level: 3
 npc: 工作人员
-background: It's 34 degrees, you've paid for your ticket, and you're standing by the university pool in your trunks. An attendant is walking towards you, pointing at your head.
+background: It's 34 degrees, you've paid for your ticket, and you're standing by the university pool in your trunks. An attendant is walking toward you, pointing at your head.
 goal: Get into the water today, by the rules.
 words: 泳帽|swimming cap, 戴|to wear (on the head or face), 规定|rule, 深水区|deep end, 证|certificate
 hint: You can't win an argument with a rule, but you can ask 那怎么办？
@@ -692,13 +693,13 @@ hint: You can't win an argument with a rule, but you can ask 那怎么办？
 > 不好意思，我开玩笑的。我去买。|Sorry, I was joking. I'll go and buy one.|2|deep|我开玩笑的 is a graceful way back. Now go and get the cap.
 > 那我不游了。|Then I'm not swimming.|0|end-refund|不……了 = "not any more". Correct, and all for seven kuai.
 @lend 工作人员: 有是有，还是新的，不过是粉色的，你要吗？|Well, there is one, and it's new. But it's pink. Do you want it?
-> 粉色？那是女生戴的吧。|Pink? That's for girls, isn't it?|0|deep|He's doing you a favour, and there are women all around you. It's a cap. You put it on.
-> 没关系，粉色也挺好看的，谢谢您！|No problem, pink's rather nice, thank you!|2|deep|A 是 A (有是有) announces a "but". You took the "but" with good humour.
+> 粉色？那是女生戴的吧。|Pink? That's for girls, isn't it?|0|deep|He's doing you a favor, and there are women all around you. It's a cap. You put it on.
+> 没关系，粉色也挺好看的，谢谢您！|No problem, pink's rather nice, thank you!|2|deep|A 是 A (有是有) announces a "but". You took the "but" with good humor.
 @deep 工作人员: 这下可以了。对了，去深水区要有深水证，你有没有？|That's better. By the way, you need a deep-water certificate for the deep end. Do you have one?
 > 没有，那我就在浅的那边游。|No, so I'll just swim in the shallow part.|2|end-swim|You don't need the word 浅水区 when 浅的那边 is just as clear. Practical and safe.
 > 深水证怎么办？难不难？|How do I get one? Is it hard?|2|test|办证 is "to get a document issued", so here 怎么办 means "how do I get it?" and not "what shall I do?".
 > 我游得很好，不用证。|I swim very well, I don't need one.|0|end-watch|游得很好 is good grammar, but the certificate is how they know. Your word isn't enough.
-@test 工作人员: 不难，游两百米，中间不能停，再踩水三十秒。今天就能考。|It isn't. Swim two hundred metres without stopping, then tread water for thirty seconds. You can take it today.
+@test 工作人员: 不难，游两百米，中间不能停，再踩水三十秒。今天就能考。|It isn't. Swim two hundred meters without stopping, then tread water for thirty seconds. You can take it today.
 > 太好了，我现在就想试试！|Great, I'd like to try right now!|2|end-pass|现在就 shows you're keen. He goes to find his stopwatch.
 > 踩水是什么？踩哪儿？|What's caishui? What do I step on?|2|end-pass|踩 is "to step on", so it's a fair question. He shows you with his arms and legs: treading water.
 @end-swim! 工作人员: 行，去吧，下水以前先活动活动。|Fine, off you go. Warm up before you get in.|You swim for an hour in the shallow end between two grandmothers who are both faster than you.
@@ -711,7 +712,7 @@ title: 旧货市场砍价|Bargaining at the flea market
 place: lane        cat: daily
 level: 3
 npc: 摊主
-background: At a weekend flea market you've spotted a blue-and-white teacup, a perfect present for 陈叔叔. The stallholder has seen you pick it up twice.
+background: At a weekend flea market you've spotted a blue-and-white teacup, a perfect present for 陈叔叔. The vendor has seen you pick it up twice.
 goal: Buy the cup for eighty kuai or less, with both of you smiling.
 words: 砍价|to bargain, 最低|lowest, 摆摊|to run a stall, 手工|handmade, 口子|crack; chip
 hint: Don't show too much love for it. A number, a reason and a willingness to walk away do the work.
@@ -729,7 +730,7 @@ hint: Don't show too much love for it. A number, a reason and a willingness to w
 > 手工的啊，真好。那您最低多少钱？|Handmade, how nice. So what's your lowest price?|1|counter|最低多少钱 is a natural question, but he'll start high. Naming your own number is stronger.
 > 谢谢您说实话。那六十行不行？|Thanks for being honest. Would sixty do, then?|2|counter|You reward his honesty and use it: not an antique, so not an antique price.
 @offer 摊主: 那你说多少？给个价。|So how much do you say? Make me an offer.
-> 十块！|Ten!|0|insult|An offer that low isn't bargaining, it says the thing is rubbish. Aim for a third to a half.
+> 十块！|Ten!|0|insult|An offer that low isn't bargaining, it says the thing is trash. Aim for a third to a half.
 > 五十行吗？我是送朋友爸爸的。|How about fifty? It's a present for a friend's father.|2|counter|Under half is a common opening at a market like this, and the reason makes it personal.
 > 一百一十五？|A hundred and fifteen?|1|quick|You've started so high that there's nowhere to go. Start well below what you're willing to pay.
 @insult 摊主: 十块？十块你买个杯子盖儿吧！|Ten? For ten you can have a lid!
@@ -738,10 +739,10 @@ hint: Don't show too much love for it. A number, a reason and a willingness to w
 @quick 摊主: 行！一百一十五，成交！给你包起来？|Done! A hundred and fifteen! Shall I wrap it?
 > 等等，我再想想。八十吧，八十我就买。|Hang on, let me think again. Eighty. At eighty I'll buy it.|1|counter|You've gone back on your own offer, which isn't very good form. At least 八十我就买 is clear.
 > 好，包吧。|OK, wrap it up.|1|end-full|A deal is a deal. You saved five kuai and learned how fast 成交 can come.
-@counter 摊主: 那可不行，我进货都不止这个价。一百，不能再少了。|No way, I paid more than that for it myself. A hundred, and I can't go lower.
+@counter 摊主: 这个我进货就不便宜。一百，不能再少了。|It wasn't cheap for me to buy in the first place. A hundred, and I can't go lower.
 > 您看这儿，有个小口子。七十五，怎么样？|Look here, there's a tiny chip. Seventy-five, how about it?|2|chip|A visible, factual reason beats "too expensive". And 您 keeps it respectful.
 > 那我再去别的地方看看吧，谢谢。|I'll have a look round elsewhere then, thanks.|2|walk|The classic: polite, unhurried, already turning. Watch what happens before your third step.
-> 你骗人！|You're lying!|0|end-away|Stallholders often say they paid more themselves. It's part of the ritual, not a lie to be exposed.
+> 你骗人！|You're lying!|0|end-away|Vendors often talk about how much they paid themselves. It's part of the ritual, not a lie to be exposed.
 @walk 摊主: 哎哎哎，别走啊！八十，八十拿走！|Hey, hey, don't go! Eighty, take it for eighty!
 > 七十，七十我就回来。|Seventy, and I'll come back.|1|end-seventy|Bold, and it can work once. Push again after this and you'd lose his goodwill.
 > 好，八十。谢谢老板！|OK, eighty. Thanks, boss!|2|end-good|You stop when you reach your goal. After a deal like this, thanks and a smile are part of the price.
@@ -760,7 +761,7 @@ title: 充电宝没弹出来|The power bank that never came out
 place: mall        cat: daily
 level: 4
 npc: 客服
-background: You scanned a rental machine in a shopping centre. The app says the power bank is yours and the clock is running, but the slot never opened. You have 6% battery and a customer-service number.
+background: You scanned a rental machine in a mall. The app says the power bank is yours and the clock is running, but the slot never opened. You have 6% battery and a customer-service number.
 goal: Stop the charge and get your deposit back before your phone dies.
 words: 充电宝|power bank, 弹出来|to pop out, 订单|order, 押金|deposit, 编号|serial number
 hint: On a helpline, give facts in order: what you did, what happened, what you want.
@@ -775,8 +776,8 @@ hint: On a helpline, give facts in order: what you did, what happened, what you 
 > 我看一下，是三零七二。|Let me look, it's 3072.|2|wait|Read digits one by one, as she'll type them. In long numbers, 一 is often said yāo.
 > 你们自己查不到吗？|Can't you look it up yourselves?|0|battery|自己 + 吗 sounds scornful. Perhaps she can, but reading four digits is faster than an argument.
 > 我手机快没电了，能不能快一点儿？|My phone's nearly dead. Could you be quick?|1|battery|Important, but answer first and then explain. Otherwise you spend battery on a second question.
-@battery 客服: 理解您的心情。您报一下编号，我马上处理。|I understand. If you give me the number, I'll deal with it straight away.
-> 三零七二。我手机只剩百分之五了，要是断了，您能打给我吗？|3072. I've only got five per cent left. If we get cut off, could you ring me?|2|wait|A plan B with 要是……: calm, practical, and it shows you've thought ahead.
+@battery 客服: 理解您的心情。您报一下编号，我马上处理。|I understand. If you give me the number, I'll deal with it right away.
+> 三零七二。我手机只剩百分之五了，要是断了，您能打给我吗？|3072. I've only got five percent left. If we get cut off, could you ring me?|2|wait|A plan B with 要是……: calm, practical, and it shows you've thought ahead.
 > 你就会说“理解”。|"I understand" is all you ever say.|0|cold|就会说 = "all you can do is say". Everyone's thought it on a helpline; saying it won't open the slot.
 @cold 客服: 先生，没有编号，我真的没有办法。|Sir, without the number there really is nothing I can do.
 > 那我找你们领导！|Then I want to speak to your boss!|0|end-dead|It's a real option after a refusal, but she hasn't refused anything. And your battery is at 3%.
@@ -800,47 +801,47 @@ hint: On a helpline, give facts in order: what you did, what happened, what you 
 @end-dead! 客服: 好的，请您稍等，正在为您转接。|Certainly, please hold, I'm transferring you.|The screen goes black in the middle of the hold music. The app is still counting, somewhere, in the dark.
 
 # s-d2-queue
-title: 有人插队|Somebody jumps the queue
+title: 有人插队|Somebody jumps the line
 place: lane        cat: daily
 level: 4
 npc: 大叔
-background: You've been queuing for half an hour for the famous pork buns. A middle-aged man strolls up, looks at the menu, and slides in right in front of you. Everybody saw it, and nobody says anything.
+background: You've been waiting in line for half an hour for the famous pork buns. A middle-aged man strolls up, looks at the menu, and slides in right in front of you. Everybody saw it, and nobody says anything.
 goal: Get your place back without a scene.
-words: 插队|to jump the queue, 排队|to queue, 队尾|end of the queue, 素质|manners; civic behaviour, 公平|fair
+words: 插队|to jump the line, 排队|to line, 队尾|end of the line, 素质|manners; civic behavior, 公平|fair
 hint: Assume he didn't notice. It gives him a way to step back without losing face.
 @start 旁白: 一个大叔走过来，站到你前面，抬头看菜单。|A man walks up, stands in front of you and looks up at the menu.
 > 喂！你怎么插队啊？有没有素质？|Oi! Why are you pushing in? Have you no manners?|0|angry|没素质 is one of the harsher things you can say to a stranger in public. He now has to defend himself.
 > 唉，又得多等一会儿了……|Sigh, that'll be an even longer wait…|1|ignore|A sigh is a message in every language, but he can pretend not to hear this one.
-> 叔叔，不好意思，后面才是队尾。|Excuse me, sir, the end of the queue is back there.|2|oh|You act as if he simply didn't know. 才是 quietly corrects him: "that is the end, not here".
+> 叔叔，不好意思，那边才是队尾。|Excuse me, sir, the end of the line is over there.|2|oh|You act as if he simply didn't know. 才是 quietly corrects him: "that is the end, not here".
 @ignore 旁白: 大叔没反应，还往前走了一步。|There's no reaction. He even moves a step forward.
 > 现在的人啊，真是的！|People these days, honestly!|1|angry|Grumbling to nobody so that he hears it is common, but it embarrasses him and solves nothing.
-> 您好，请问您是在排队吗？|Hello, are you in the queue?|2|oh|A question with only one honest answer. It's polite on the surface and quite firm underneath.
+> 您好，请问您是在排队吗？|Hello, are you in the line?|2|oh|A question with only one honest answer. It's polite on the surface and quite firm underneath.
 @angry 大叔: 你说谁呢？我就买一个包子，几秒钟的事！|Who are you talking about? I'm only buying one bun, it'll take seconds!
 > 几秒钟也不行！到后面去！|Not even a few seconds! Get to the back!|0|crowd|You're right, and you've just turned a bun into a battle. An order leaves him no graceful exit.
-> 我说话急了点儿，您别介意。不过大家都排了半个小时了。|I spoke a bit sharply, please don't mind. But everyone's been queuing for half an hour.|2|hurry|You step back on tone, not on the facts. 大家 makes it about fairness and not about you against him.
+> 我说话急了点儿，您别介意。不过大家都排了半个小时了。|I spoke a bit sharply, please don't mind. But everyone's been waiting in line for half an hour.|2|hurry|You step back on tone, not on the facts. 大家 makes it about fairness and not about you against him.
 @oh 大叔: 啊？我就买一个包子，很快的，你让我一下嘛。|Huh? I'm only getting one bun, I'll be quick. Let me go first, will you?
-> 我只买两个，也很快，可我也在排队啊。|I'm only getting two, that's quick as well, but I'm still queuing.|1|hurry|A neat argument that turns his logic round. A little sharp, so say it with a smile.
+> 我只买两个，也很快，可我也在排队啊。|I'm only getting two, that's quick as well, but I'm still waiting in line.|1|hurry|A neat argument that turns his logic round. A little sharp, so say it with a smile.
 > 我也想让您，可是后面还有二十多个人呢，这样对他们不公平。|I'd like to, but there are over twenty people behind me. It wouldn't be fair on them.|2|hurry|You're on his side, but your hands are tied. 我也想……，可是…… is a model polite refusal.
 > 行吧，那您先买。|All right then, you go first.|1|behind|Generous, but it isn't only your place. The people behind you have been waiting as well.
 @behind 旁白: 大叔说了声谢谢，可是后面的阿姨不高兴了：“凭什么让他先买？”|The man says thanks, but the woman behind you isn't happy: "Why should he go first?"
-> 阿姨说得对，是我没想到。叔叔，您还是去后面排吧。|She's right, I didn't think. Sir, you'd better queue at the back after all.|2|hurry|You admit the mistake, and 您还是……吧 makes the change of mind sound like advice.
+> 阿姨说得对，是我没想到。叔叔，您还是去后面排吧。|She's right, I didn't think. Sir, you'd better line at the back after all.|2|hurry|You admit the mistake, and 您还是……吧 makes the change of mind sound like advice.
 > 是我让的，跟您没关系。|I let him, it's nothing to do with you.|0|crowd|It is to do with her: she waits longer as well. 跟你没关系 very often starts a row.
 @hurry 大叔: 可是我赶时间，孩子四点放学，我得去接他！|But I'm in a rush. My kid finishes school at four and I have to pick him up!
-> 谁不忙啊？|And who isn't busy?|0|crowd|A rhetorical question: "everybody's busy". Often heard in queues, and it rarely makes anyone calmer.
+> 谁不忙啊？|And who isn't busy?|0|crowd|A rhetorical question: "everybody's busy". Often heard in lines, and it rarely makes anyone calmer.
 > 那您跟大家说一声，大家同意就行。|Then tell everybody. If they all agree, it's fine.|2|askall|说一声 = "let people know". You leave the decision to the people it affects. Very fair.
-> 那我帮您带一个吧。您在旁边等，我一起买。|Then I'll get one for you. Wait over there and I'll buy it with mine.|2|kind|Creative! He gets his bun, the queue moves at the same speed, and you've turned an opponent into a friend.
+> 那我帮您带一个吧。您在旁边等，我一起买。|Then I'll get one for you. Wait over there and I'll buy it with mine.|2|kind|Creative! He gets his bun, the line moves at the same speed, and you've turned an opponent into a friend.
 @askall 大叔: 不好意思啊各位，我急着接孩子，能让我先买一个吗？|Sorry, everyone, I'm rushing to pick up my kid. Could I get just one first?
-> 您早这么说不就行了吗？|If you'd just said so from the start, eh?|1|end-fair|不就行了吗 is very idiomatic and a little superior. True, but he's already apologising.
+> 您早这么说不就行了吗？|If you'd just said so from the start, eh?|1|end-fair|不就行了吗 is very idiomatic and a little superior. True, but he's already apologizing.
 > 我没意见，大家看呢？|I don't mind. What does everybody think?|2|end-fair|没意见 = "no objection". You support him and still leave the others free to say no.
 @crowd 旁白: 大叔的脸红了，大家都在看你们。他说：“你这个年轻人怎么说话呢？”|The man goes red and everyone is watching. "What kind of way to talk is that, young man?" he says.
-> 对不起，我态度不好。但是队还是要排的。|I'm sorry about my tone. But the queue still applies.|2|end-back|You separate the two things: sorry for the tone, not for the point. 还是要……的 is calm and final.
+> 对不起，我态度不好。但是队还是要排的。|I'm sorry about my tone. But the line still applies.|2|end-back|You separate the two things: sorry for the tone, not for the point. 还是要……的 is calm and final.
 > 我怎么说话了？是你先插队的！|What's wrong with how I talk? You pushed in first!|0|end-row|是……的 puts the stress on "you". Factually right, and now neither of you can stop.
 @kind 大叔: 真的？哎呀，那太谢谢你了！我要一个鲜肉的，钱我转给你！|Really? Oh, thank you so much! One with fresh pork. I'll send you the money!
 > 不用转了，才三块钱。您快去接孩子吧。|Don't bother, it's only three kuai. You get off to your child.|2|end-friend|才 + number = "only". Waving away a tiny sum is generous without being showy.
 > 好，三块，您扫我。|OK, three kuai, scan my code.|2|end-friend|Perfectly fine! 您扫我 is what people say. Clear accounts, no fuss.
 @end-friend! 大叔: 小伙子，你人真好！我就住前面那栋楼，有事找我！|You're a good lad! I live in the building just ahead. If you ever need anything, come and find me!|He hurries off with a hot bun. The woman behind you says: "你这个办法好。"
-@end-fair! 大叔: 谢谢，谢谢大家！|Thank you, thank you all!|Everyone lets him through. It costs you forty seconds, and the whole queue is in a better mood.
-@end-back! 大叔: 行行行，我排，我排。|All right, all right, I'll queue.|He walks to the back, muttering. The person behind you gives you a small nod.
+@end-fair! 大叔: 谢谢，谢谢大家！|Thank you, thank you all!|Everyone lets him through. It costs you forty seconds, and the whole line is in a better mood.
+@end-back! 大叔: 行行行，我排，我排。|All right, all right, I'll line.|He walks to the back, muttering. The person behind you gives you a small nod.
 @end-row! 大叔: 我就不走了，怎么样？|Well, I'm not moving. What are you going to do about it?|Two people start filming. When you reach the window, the pork buns have just sold out.
 
 # s-d2-gym
@@ -901,13 +902,13 @@ place: metro        cat: daily
 level: 4
 npc: 客服
 background: You rode a shared bike to the metro for ten minutes. The lock jammed, so you left the bike and ran for your train. That evening the app shows a 36-kuai charge: four hours' riding plus a fee for parking outside the zone.
-goal: Get the unfair part of the charge cancelled, honestly.
+goal: Get the unfair part of the charge canceled, honestly.
 words: 共享单车|shared bike, 锁|lock; to lock, 调度费|relocation fee, 停车点|parking zone, 申诉|to appeal
 hint: Separate what was the company's fault from what was yours. Admitting the small part makes the big part believable.
 @start 客服: 您好，这里是客服中心，请讲。|Hello, customer service, go ahead.
 > 你们多收了我的钱，太不像话了！|You've overcharged me, it's outrageous!|0|detail|太不像话了 is what an angry grandfather says. She has to calm you before she can help you.
 > 我的单车很贵。|My bike is very expensive.|1|which|That sounds as if you own a fancy bike. 骑车的费用不对 ("the riding fee is wrong") is what you mean.
-> 您好，我想申诉一个订单。我只骑了十分钟，却收了我三十六块。|Hello, I'd like to appeal a charge. I only rode for ten minutes, but I was charged thirty-six kuai.|2|detail|申诉 is the official word, so she knows which form to open. 却 marks the contrast neatly.
+> 您好，我想申诉一个订单。我只骑了十分钟，却被收了三十六块。|Hello, I'd like to appeal a charge. I only rode for ten minutes, but I was charged thirty-six kuai.|2|detail|申诉 is the official word, so she knows which form to open. 却 marks the contrast neatly.
 @which 客服: 您是说您自己的车，还是骑我们的车收费有问题？|Do you mean your own bike, or is there a problem with what we charged you?
 > 都有问题。|Both are a problem.|0|detail|It's a joke to you, but she has to type it in. Keep to one problem per call.
 > 骑你们的车收费有问题：骑了十分钟，收了三十六。|A problem with your charge: ten minutes' riding, thirty-six kuai.|2|detail|You take her phrase and use it, then give two numbers. The contrast makes the case for you.
@@ -947,7 +948,7 @@ background: You're collecting your only white shirt from the dry cleaner's. You'
 goal: Get a fair solution, and something clean to wear tomorrow.
 words: 干洗|dry cleaning, 领子|collar, 洗掉|to wash out, 赔|to compensate, 差评|bad review
 hint: Point out what you see before you say whose fault it is. And don't forget that you need a shirt tomorrow.
-@start 老板娘: 来取衣服啊？给，洗好了，一共二十五。|Here for your clothes? There you are, all clean. That's twenty-five.
+@start 老板娘: 来取衣服啊？给，洗好了，二十五。|Here for your clothes? There you are, all clean. That's twenty-five.
 > 你把我的衬衫洗坏了！|You've ruined my shirt!|0|deny|A flawless 把 sentence, but it's a verdict before anyone has looked. She has to defend her shop now.
 > 好，给您二十五。|OK, here's twenty-five.|1|paid|Always look before you pay. Once you've paid and left, it's very hard to prove where the stain came from.
 > 等一下，您看这儿，领子上怎么有点儿蓝？|Just a moment. Look here, why is the collar a bit blue?|2|see|You show before you blame. 怎么 asks how it came about, and leaves her room to explain.
@@ -978,10 +979,10 @@ hint: Point out what you see before you say whose fault it is. And don't forget 
 > 行，谢谢您这么爽快。附近哪儿能买到白衬衫？|Yes, thank you for being so straightforward. Where can I buy a white shirt round here?|2|end-new|You close the deal warmly, and then you ask the person who knows clothes on this street best.
 > 一百太少了吧？|A hundred's a bit little, isn't it?|1|end-new|太……了吧 is soft enough to bargain with. She adds twenty, and you're both ready to finish.
 @night 老板娘: 八点，正好！你看，白得跟新的一样！钱我不收了，不好意思啊。|Eight on the dot! Look, white as new! I won't charge you. Sorry about that.
-> 太厉害了！谢谢您，忙到这么晚，辛苦了！|That's amazing! Thank you for staying so late, you've worked hard!|2|end-clean|辛苦了 recognises someone's effort, and there's no real English equivalent. She'll remember it.
+> 太厉害了！谢谢您，忙到这么晚，辛苦了！|That's amazing! Thank you for staying so late, you've worked hard!|2|end-clean|辛苦了 recognizes someone's effort, and there's no real English equivalent. She'll remember it.
 > 本来就不应该收钱。|You shouldn't be charging anyway.|0|end-cool|本来就 = "in the first place". It's true, but she's just spent her evening on your collar.
-@end-clean! 老板娘: 应该的！明天好好讲，以后你的衬衫我自己洗！|It's the least I could do! Good luck tomorrow. From now on I'll do your shirts myself!|周经理 notices one thing about your presentation, apart from the numbers: "衬衫不错。"
+@end-clean! 老板娘: 应该的！明天好好讲，以后你的衬衫我亲自洗！|It's the least I could do! Good luck tomorrow. From now on I'll do your shirts myself!|周经理 notices one thing about your presentation, apart from the numbers: "衬衫不错。"
 @end-new! 老板娘: 出门右边第二家，说是我介绍的，能便宜点儿。|Second shop on the right. Tell them I sent you and you'll get it a bit cheaper.|You buy a new shirt with her money and her discount. The blue-collared one becomes your painting shirt.
 @end-cool! 老板娘: 行，那你慢走。|Right. Off you go, then.|The shirt is perfect. The next time you come in, she counts your buttons in silence.
 @end-review! 老板娘: 你写吧！我还忙着呢，衣服你拿走。|Go ahead and write whatever you like! I'm busy. Take your clothes.|You write an angry review and wear the blue collar to work. 周经理 looks at it for exactly one second.
-@end-home! 旁白: 晚上，你用牙膏洗了半个小时，领子还是蓝的。|That night you scrub at it with toothpaste for half an hour. The collar is still blue.|You give your presentation in a jumper. The shirt is blue and smells of mint.
+@end-home! 旁白: 晚上，你用牙膏洗了半个小时，领子还是蓝的。|That night you scrub at it with toothpaste for half an hour. The collar is still blue.|You give your presentation in a sweater. The shirt is blue and smells of mint.

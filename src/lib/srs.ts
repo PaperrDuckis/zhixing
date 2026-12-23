@@ -5,7 +5,7 @@ import { DAY, uid } from './util'
 export const F = fsrs(generatorParameters({ request_retention: 0.9, enable_fuzz: true, enable_short_term: true }))
 export { Rating }
 export const SKILLS: Skill[] = ['rec', 'lis', 'rcl', 'wri']
-export const SKILL_NAME: Record<string, [string, string]> = { rec: ['Recognise', '认读'], lis: ['Hear', '听辨'], rcl: ['Produce', '说出'], wri: ['Write', '书写'], gra: ['Grammar', '语法'], rea: ['Reading', '阅读'], spk: ['Speaking', '口语'] }
+export const SKILL_NAME: Record<string, [string, string]> = { rec: ['Recognize', '认读'], lis: ['Hear', '听辨'], rcl: ['Produce', '说出'], wri: ['Write', '书写'], gra: ['Grammar', '语法'], rea: ['Reading', '阅读'], spk: ['Speaking', '口语'] }
 const toCard = (r: CardRow): Card => ({ due: new Date(r.due), stability: r.s, difficulty: r.d, elapsed_days: 0, scheduled_days: 0, learning_steps: r.steps, reps: r.reps, lapses: r.lapses, state: r.state as State, last_review: r.last ? new Date(r.last) : undefined })
 const fromCard = (id: string, word: string, skill: Skill, c: Card, now: number): CardRow => ({ id, word, skill, due: +c.due, s: c.stability, d: c.difficulty, reps: c.reps, lapses: c.lapses, state: c.state, last: c.last_review ? +c.last_review : 0, steps: c.learning_steps, updated: now })
 export const cardId = (word: string, skill: Skill) => `${word}:${skill}`

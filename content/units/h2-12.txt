@@ -3,7 +3,7 @@ Give and follow directions with left, right, in front and behind
 Keep a group together by message on a day out
 Say one thing happens as soon as another does (一…就…)
 ## scene
-The day trip to Hangzhou. By eleven o'clock the four of them have managed to end up in three different places round West Lake.
+The day trip to Hangzhou. By eleven o'clock the four of them have managed to end up in three different places around West Lake.
 ## words
 就|jiù|adv|then, right away; just, only|你到了就给我打电话。|Call me as soon as you arrive.|一到就, 就在这儿, 就一个
 走|zǒu|v|to walk; to leave|时间不早了，我们走吧！|It's getting late. Let's go!|往前走, 走吧, 走了十分钟
@@ -11,19 +11,19 @@ The day trip to Hangzhou. By eleven o'clock the four of them have managed to end
 打车|dǎchē|v|to take a taxi|下大雨了，我们打车回去吧。|It's pouring. Let's get a taxi back.|打车去, 打不到车
 过来|guòlái|v|to come over (here)|你过来看看，这个字对不对？|Come over and look. Is this character right?|快过来, 走过来
 过去1|guòqù|v|to go over (there)|他一个人在那边，我过去看看。|He's over there by himself. I'll go and see.|走过去, 跑过去
-左|zuǒ|n|left|到了前边的路口，往左走。|When you get to the junction ahead, go left.|往左走, 左手
+左|zuǒ|n|left|到了前边的路口，往左走。|When you get to the intersection ahead, go left.|往左走, 左手
 右|yòu|n|right|她用右手写字，左手吃饭。|She writes with her right hand and eats with her left.|往右走, 右手
 左边|zuǒbian|n|the left side|左边的车是谁的？|Whose car is the one on the left?|在左边, 左边的人
-右边|yòubian|n|the right side|这张照片里，我妈妈在最右边。|In this photo my mum's on the far right.|在右边, 门的右边
+右边|yòubian|n|the right side|这张照片里，我妈妈在最右边。|In this photo my mom's on the far right.|在右边, 门的右边
 前面|qiánmiàn|n|in front; ahead|前面人太多，我什么都看不见。|There are so many people in front that I can't see a thing.|在前面, 学校前面
 后面|hòumiàn|n|behind; at the back|别说话，老师就在你后面！|Stop talking, the teacher's right behind you!|在后面, 后面的人
 鸟|niǎo|n|bird|早上一开门，就听见鸟叫。|As soon as I open the door in the morning I hear birds singing.|小鸟, 一只鸟
 游|yóu|v|to swim|他从这边游到那边，就花了两分钟。|He swam from this side to the other in only two minutes.|游过去, 游得快, 游了一个小时
 ## story
-旁白: 星期六上午十一点，西湖边人很多。四个人走着走着，你找不到我，我找不到你了。|Saturday, 11 a.m. There are crowds of people round West Lake. The four of them have been walking along and have lost one another.
-陈雨欣: 你们都在哪儿？我一回头，就一个人都没有了！|Where are you all? I turned round and there wasn't a single one of you!
+旁白: 星期六上午十一点，西湖边人很多。四个人走着走着，你找不到我，我找不到你了。|Saturday, 11 a.m. There are crowds of people around West Lake. The four of them have been walking along and have lost one another.
+陈雨欣: 你们都在哪儿？我一回头，就一个人都没有了！|Where are you all? I turned around and there wasn't a single one of you!
 林安: 我在湖边看鸟呢。水里还有很多鱼，游过来游过去的。|I'm by the lake watching the birds. There are lots of fish in the water too, swimming back and forth.
-陈雨欣: 哪个湖边？西湖那么大！你前面有什么？|Which bit of the lake? West Lake is huge! What's in front of you?
+陈雨欣: 哪个湖边？西湖那么大！你前面有什么？|Which part of the lake? West Lake is huge! What's in front of you?
 林安: 前面是水。|Water.
 陈雨欣: ……后面呢？|… And behind you?
 林安: 后面有一家咖啡店，左边有一个卖水果的，右边是一条路。|There's a café behind me, a fruit seller on the left and a road on the right.
@@ -45,9 +45,9 @@ The day trip to Hangzhou. By eleven o'clock the four of them have managed to end
 ? 苏菲在哪儿？|Where is Sophie?
 + 在茶园|At the tea fields
 - 在咖啡店|In the café
-- 在火车站|At the railway station
+- 在火车站|At the train station
 = 我走累了，打车去茶园了！
-? 林安是怎么知道王浩在旁边的？|How does Alex realise Wang Hao is nearby?
+? 林安是怎么知道王浩在旁边的？|How does Alex realize Wang Hao is nearby?
 - 他听见了王浩的声音|He heard his voice
 + 王浩也说到了咖啡店和卖水果的|Wang Hao mentions the same café and fruit seller
 - 陈雨欣告诉他的|Chen Yuxin told him
@@ -66,13 +66,13 @@ The day trip to Hangzhou. By eleven o'clock the four of them have managed to end
 一下课，就他走了。|一下课，他就走了。/ 他一下课就走了。|就 comes after the subject, right before the verb.
 你去过来看看这个字。|你过来看看这个字。|过来 already includes the movement toward me, so 去 clashes with it.
 ## translate
-As soon as I got home, it started to rain.|我一到家就下雨了。/ 我一到家，就下雨了。/ 我一回家就下雨了。/ 我一回到家就下雨了。/ 我一到家，就开始下雨了。
-Go left, and the bookshop is on the right.|往左走，书店在右边。/ 往左走，书店就在右边。/ 你往左走，书店在右边。
-There's a bus stop in front of the school.|学校前面有一个公交车站。/ 学校前面有公交车站。/ 学校前面有个公交车站。/ 学校前面有一个车站。/ 学校前面有个车站。
+As soon as I got home, it started to rain.|我一到家就下雨了。/ 我一到家，就下雨了。/ 我一回家就下雨了。/ 我一回到家就下雨了。/ 我一到家，就开始下雨了。/ 我一到家就开始下雨了。/ 我一到家，外面就下雨了。
+Go left, and the bookstore is on the right.|往左走，书店在右边。/ 往左走，书店就在右边。/ 你往左走，书店在右边。
+There's a bus stop in front of the school.|学校前面有一个公交车站。/ 学校前面有公交车站。/ 学校前面有个公交车站。/ 学校前面有一个车站。/ 学校前面有个车站。/ 学校前面有一个公交站。/ 学校前面有个公交站。
 Come over here and have a look!|过来看看！/ 你过来看看！/ 快过来看看！/ 你过来看看吧！/ 过来看看吧！/ 你们过来看看！
-Shall we walk or take a taxi?|我们走路去还是打车去？/ 我们走路还是打车？/ 我们走路还是打车去？/ 走路还是打车？/ 我们走路去还是打车？
+Should we walk or take a taxi?|我们走路去还是打车去？/ 我们走路还是打车？/ 我们走路还是打车去？/ 走路还是打车？/ 我们走路去还是打车？
 ## culture
-West Lake and the group chat|Hangzhou's West Lake is free to visit and busy all year, so at weekends and holidays the paths near the railway-station side can be shoulder to shoulder. Go early, or walk toward the quieter western shore and the Longjing tea fields. Friends on a day out nearly always set up a WeChat group just for that trip, for sharing locations, train times, photos and who owes whom for lunch. When you part, people say 到家说一声, "let me know when you're home". It's a kind habit and a real request: send the message.
+West Lake and the group chat|Hangzhou's West Lake is free to visit and busy all year, so on weekends and holidays the paths near the train-station side can be shoulder to shoulder. Go early, or walk toward the quieter western shore and the Longjing tea fields. Friends on a day out nearly always set up a WeChat group just for that trip, for sharing locations, train times, photos and who owes whom for lunch. When you part, people say 到家说一声, "let me know when you're home". It's a kind habit and a real request: send the message.
 ## speak
 A friend is lost near your school or home. Ask what they can see, then tell them how to get to you.|你前面有什么？有一家超市吗？好，你往前走，到了路口往左走。我家就在书店的后面，楼前面有很多小鸟。你一到就给我打电话，我下去找你。
 ## write
@@ -80,7 +80,7 @@ Send a group message to three friends with the plan for a day out: where to meet
 ## reading
 title: 杭州一日游|A day in Hangzhou|itinerary
 早上七点半：上海虹桥火车站见，坐八点的火车。王浩，别起晚了！|7:30 a.m. Meet at Shanghai Hongqiao Station for the eight o'clock train. Wang Hao, don't oversleep!
-九点：一到杭州就坐地铁去西湖，坐三站。|9:00 As soon as we reach Hangzhou, take the metro to West Lake. Three stops.
+九点：一到杭州就坐地铁去西湖，坐两站。|9:00 As soon as we reach Hangzhou, take the metro to West Lake. Two stops.
 九点半到十一点：在湖边走走。左边是水，右边有很多小店，一直往前走就行。|9:30 to 11:00 Stroll by the lake. Water on your left, lots of little shops on your right. Just keep going straight.
 十一点半：吃午饭。饭馆在湖边咖啡店的后面，西湖的鱼很有名，但是有人喜欢，有人不喜欢。|11:30 Lunch. The restaurant is behind the lakeside café. West Lake fish is famous, but some people like it and some don't.
 下午一点：打车去茶园，二十多分钟。在那儿喝茶、看鸟、拍照。|1:00 p.m. Taxi to the tea fields, a little over twenty minutes. Tea, birdwatching and photos.

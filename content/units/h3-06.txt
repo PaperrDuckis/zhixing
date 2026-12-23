@@ -26,7 +26,7 @@ Saturday. Alex and 陈雨欣 have tickets for the 10:05 to Suzhou. She's been at
 汽车|qìchē|n|car, motor vehicle|弟弟小时候最喜欢玩儿小汽车。|When he was little, my brother loved playing with toy cars.|开汽车, 汽车站, 一辆汽车
 船|chuán|n|boat, ship|从外滩坐船去浦东，只要两块钱。|A boat from the Bund across to Pudong costs only two yuan.|坐船, 上船, 一条船
 河|hé|n|river|苏州有很多小河，有的人家门口就是水。|Suzhou has lots of little rivers. Some homes have water right at the front door.|河边, 一条河, 过河
-马上|mǎshàng|adv|right away, very soon|我马上到，你先点菜吧！|I'll be there any second. You go ahead and order!|马上来, 马上就好
+马上|mǎshàng|adv|right away, very soon|我马上就到，你们先点菜吧！|I'll be there any second. You go ahead and order!|马上来, 马上就好
 米|mǐ|mw|metre|往前走三百米就是地铁站。|The metro station is three hundred metres straight ahead.|一百米, 一米八
 急|jí|adj|urgent; in a rush|不急，你慢慢看，我们还有时间。|There's no rush. Take your time looking. We've still got a while.|很急, 急事, 不急
 差不多|chàbuduō|adj, adv|about the same; more or less|这两件衣服颜色差不多，哪件便宜买哪件。|These two tops are nearly the same colour. Buy whichever's cheaper.|差不多大, 差不多一样
@@ -102,7 +102,7 @@ Message a friend: you missed the train. Say why and give the new time.|对不起
 title: 苏州一日游（新的！）|A day in Suzhou (new version!)|itinerary
 写给林安，请你看三遍。|For Alex. Please read this three times.
 11:15 从上海虹桥站出发。是虹桥站，不是上海站！|11:15 Leave from Shanghai Hongqiao Station. Hongqiao, not Shanghai Station!
-11:45 到苏州。坐早上的车，十点半就能到；现在快十二点才到，所以上午的茶馆去不了了。|11:45 Arrive in Suzhou. On the morning train we'd have been there at half past ten. Now it'll be nearly twelve, so we can't do the teahouse this morning.
+11:45 到苏州。坐早上的车，十点半就能到；现在快十二点才到，所以上午不能去茶馆了。|11:45 Arrive in Suzhou. On the morning train we'd have been there at half past ten. Now it'll be nearly twelve, so we can't do the teahouse this morning.
 12:15 吃午饭。火车站旁边有一条老街，经过两个路口就到。那儿有一家面馆，面很细，汤有点儿甜。|12:15 Lunch. There's an old street near the station, two junctions away. It has a noodle place with thin noodles and slightly sweet broth.
 北方人可能吃不惯，王浩上次来，吃了一口就要了一瓶水。可是我觉得你会喜欢。|People from the north may not get used to it. Last time Wang Hao came, he had one mouthful and asked for a bottle of water. But I think you'll like it.
 13:30 坐公交车去老城，一共六站，差不多二十分钟。|13:30 Bus to the old town: six stops, about twenty minutes.
@@ -117,7 +117,7 @@ title: 苏州一日游（新的！）|A day in Suzhou (new version!)|itinerary
 + 他们到得太晚了|They'll arrive too late
 - 茶馆没有票了|There are no tickets left
 - 林安不喜欢喝茶|Alex doesn't like tea
-= 现在快十二点才到，所以上午的茶馆去不了了. 才 shows it's later than planned.
+= 现在快十二点才到，所以上午不能去茶馆了. 才 shows it's later than planned.
 ? 为什么得早点儿去坐船？|Why do they need to do the boat trip early?
 - 三点以后没有船|There are no boats after three
 - 坐船要很长时间|The trip takes a long time

@@ -1,0 +1,63 @@
+## a
+scene: The replacement rice cooker arrives. The old one beeped. This one has more to say.
+王浩: 新锅送到了！快检查一下，看看能不能开机。|The new cooker's here! Check it out, see if it turns on.
+林安: 好，有电，也能开机。|OK, there's power, and it turns on.
+电饭锅: 您好，很高兴为您服务！|Hello! It's a pleasure to serve you!
+王浩: 什么声音？谁在说话？|What was that? Who's talking?
+林安: 奇怪……好像是锅。|Weird… I think it's the cooker.
+电饭锅: 请先放水。|Please add water first.
+王浩: 我放了啊！它怎么没发现？|I did! How come it didn't notice?
+林安: 我在网站上查一下……“会说话的锅，老人孩子都喜欢。”|Let me look it up on the website… "The talking cooker. Loved by young and old."
+王浩: 能不能把声音关了？|Can you turn the sound off?
+林安: 我看看说明书。哎，说明书呢？|I'll check the manual. Hey, where's the manual?
+王浩: 是不是一张白色的纸？|Was it a white piece of paper?
+林安: 对，在哪儿？|Yeah. Where is it?
+王浩: ……被我跟米一块儿放进去了。|…I put it in with the rice.
+电饭锅: 您的饭四十分钟以后就好。|Your rice will be ready in forty minutes.
+? 是谁在说话？|Who's doing the talking?
+- 楼上的邻居|The upstairs neighbor
+- 网站的客服|The website's customer service
++ 新的电饭锅|The new rice cooker
+= 好像是锅, and the website confirms it: 会说话的锅.
+? 说明书在哪儿？|Where's the manual?
++ 在锅里|In the cooker
+- 在箱子里|In the box
+- 在网站上|On the website
+= 被我跟米一块儿放进去了. The 被 sentence tells you what happened to it and who did it.
+? 林安为什么要找说明书？|Why does Alex want the manual?
+- 他不知道放多少水|He doesn't know how much water to add
++ 他想把声音关了|He wants to turn the sound off
+- 锅开不了机|The cooker won't turn on
+= 王浩 asks 能不能把声音关了？ and Alex goes to look it up.
+## c
+scene: While they wait for the new cooker, Alex and Wang Hao go to Auntie Zhang's. She has noticed their absence.
+张阿姨: 你们俩最近去哪儿了？前天没来，昨天也没来。|Where have you two been lately? You didn't come the day before yesterday, and you didn't come yesterday.
+王浩: 我们在家自己做饭。|We've been cooking at home.
+张阿姨: 做得怎么样？|How'd it go?
+王浩: 前天，饭变成了汤。昨天的饭是硬的。|The day before yesterday, the rice turned into soup. Yesterday it was hard.
+张阿姨: 那你们吃什么了？|So what did you eat?
+林安: 方便面。还有……外卖。|Instant noodles. And… takeout.
+张阿姨: 外卖？！谁家的？|Takeout?! From whose place?
+王浩: ……对面那家的。可是我们就试了一次！|…The place across the street. But we only tried it once!
+张阿姨: 一次也不行！他们家的面那么差！|Once is still not OK! Their noodles are terrible!
+林安: 您怎么知道？您吃过？|How do you know? Have you had them?
+张阿姨: ……我也试过一次。|…I tried them once, too.
+王浩: 张阿姨，来两碗牛肉面，行吗？|Auntie Zhang, two beef noodles, OK?
+张阿姨: 行。……来，面好了。|OK. …Here you go, noodles are up.
+林安: 哎，其他客人都有牛肉，我这碗怎么没有？|Hey, all the other customers got beef. How come there's none in mine?
+张阿姨: 被外卖吃了。|The takeout ate it.
+? 昨天的米饭怎么样？|How was yesterday's rice?
+- 变成了汤|It turned into soup
++ 是硬的|It was hard
+- 变成了黑色的|It turned black
+= 昨天的饭是硬的. The soup was the day before.
+? 张阿姨为什么不高兴？|Why is Auntie Zhang annoyed?
++ 他们吃了对面的外卖|They got takeout from across the street
+- 他们说她的面差|They said her noodles were bad
+- 他们前天没付钱|They didn't pay the other day
+= Instant noodles pass without comment. It's 外卖？！谁家的？ that sets her off.
+? 林安的碗里少了什么？|What's missing from Alex's bowl?
+- 汤|The broth
+- 面|The noodles
++ 牛肉|The beef
+= 其他客人都有牛肉，我这碗怎么没有？ It's her joke of a punishment.

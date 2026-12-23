@@ -46,6 +46,21 @@ export function parseUnit(id, t, err) {
   return u
 }
 
+/** content/lessons/<unit>.txt: one short dialogue for lesson 1 (## a) and one for lesson 3 (## c) */
+export function parseLessons(id, t, err) {
+  const out = {}; let k, qs
+  for (const l of lines(t)) {
+    if (l.startsWith('## ')) { k = l.slice(3).trim(); if (!'ac'.includes(k)) err(`lessons ${id}: section must be a or c`); out[k] = { scene: '', lines: [], check: [] }; qs = []; out[k].qs = qs; continue }
+    if (!k) { if (!l.startsWith('#')) err(`lessons ${id}: text before ## a`); continue }
+    if (l.startsWith('scene:')) out[k].scene = l.slice(6).trim()
+    else if ('?+-='.includes(l[0])) qs.push(l)
+    else { const m = l.match(/^([^:：|]{1,8})[:：]\s*(.+)$/), [zh, en] = cut(m?.[2] ?? ''); if (!m || !zh || !en) err(`lessons ${id} ${k}: bad line: ${l}`); else out[k].lines.push({ who: m[1], zh, en }) }
+  }
+  for (const [k, x] of Object.entries(out)) { x.check = quiz(x.qs, err, `lessons ${id} ${k}`); delete x.qs; if (!x.scene) err(`lessons ${id} ${k}: no scene`); if (x.lines.length < 6) err(`lessons ${id} ${k}: needs 6+ lines`); if (x.check.length < 2) err(`lessons ${id} ${k}: needs 2+ questions`) }
+  for (const k of ['a', 'c']) if (!out[k]) err(`lessons ${id}: section ${k} missing`)
+  return out
+}
+
 export function parseGrammar(t, err) {
   const out = []; let g
   for (const l of lines(t)) {

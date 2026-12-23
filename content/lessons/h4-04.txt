@@ -1,0 +1,59 @@
+## a
+scene: The evening before the presentation. Chen Yuxin has agreed to be the most difficult person in the audience.
+陈雨欣: 好，你讲完了。我是听众，我举手了。|OK, you're done. I'm the audience, and my hand's up.
+林安: 这位同学，请说。|Yes, please go ahead.
+陈雨欣: 你说“很多年轻人都买”。“很多”是多少？太不准确了。|You said "lots of young people buy one." How many is "lots"? That's not accurate at all.
+林安: 百分之二十五。这张表里都有。|Twenty-five percent. It's all in this table.
+陈雨欣: 有，你就说出来啊。还有，你的报告到底分为几个部分？我竟然没听出来。|If it's there, say it. Also, how many parts is your presentation divided into? I actually couldn't tell.
+林安: 三个部分……你怎么连这个都要问？|Three… Do you have to ask about even that?
+陈雨欣: 我是记者嘛。最后一个问题：“保温时间长”怎么解释？你举个例子。|I'm a journalist. Last question: how would you explain "keeps warm for a long time"? Give me an example.
+林安: 例如我妈，早上六点倒的茶，到晚上还烫嘴呢。|Take my mom, for example. The tea she pours at six in the morning still burns her tongue at night.
+陈雨欣: 这个好！我确实听懂了，也记住了。|That's a good one! I really got it, and I'll remember it.
+林安: 明天的听众恐怕没有你这么难吧？|I'm guessing tomorrow's audience won't be as tough as you.
+陈雨欣: 所以啊，你还紧张什么？|Exactly, so what are you nervous about?
+林安: 我现在不怕他们了，我怕你也来。|I'm not scared of them anymore. I'm scared you'll come too.
+? 陈雨欣觉得“很多年轻人”这句话有什么问题？|What's wrong with "lots of young people," according to Chen Yuxin?
++ 没有说出数字，不准确|There's no number, so it isn't accurate
+- 跟保温杯没有关系|It has nothing to do with thermoses
+- 她听过太多次了|She has heard it too many times
+= “很多”是多少？太不准确了. The number was there in the table.
+? 林安举了谁的例子？|Whose example does Alex use?
+- 他的室友|His roommate's
+- 陈雨欣的|Chen Yuxin's
++ 他妈妈的|His mother's
+= 例如我妈，早上六点倒的茶，到晚上还烫嘴呢.
+? 最后林安是什么意思？|What does Alex mean at the end?
+- 他希望陈雨欣明天能来|He hopes Chen Yuxin can come tomorrow
++ 陈雨欣的问题比听众的更难|Her questions are harder than any real audience's
+- 他不想做这个报告了|He doesn't want to give the talk anymore
+= He's joking: after her questions, a hundred colleagues look easy.
+## c
+scene: The day after the presentation, Alex runs into Teacher Li, who already seems to know something.
+李老师: 看你的样子，昨天的报告不错？|By the look of you, yesterday's presentation went well?
+林安: 您怎么知道？我刚上去的时候，忽然一个字都说不出来，手上全是汗。|How do you know? When I first got up there I suddenly couldn't say a word. My hands were soaked.
+李老师: 停了多长时间？|How long did you stop for?
+林安: 同事说八秒，我觉得有八年。后来我讲了一个笑话，才好一点儿。|My coworker says eight seconds. It felt like eight years. Then I told a joke and it got better.
+李老师: 你刚来的时候那么害羞，连点菜都要先深吸一口气。现在竟然敢讲笑话了。|You were so shy when you first came. You had to take a deep breath even to order food. And now you actually dare to tell jokes.
+林安: 您这是在表扬我吗？|Is that praise?
+李老师: 是鼓励。你的口语比去年流利多了，不过人一有自信，就容易出现新问题。|It's encouragement. Your spoken Chinese is much more fluent than last year, but once people get confident, new problems tend to appear.
+林安: 什么问题？|What problems?
+李老师: 你昨天说的是“增加了百分之二十五”，还是“增加到百分之二十五”？|Yesterday, did you say it went up *by* twenty-five percent or *to* twenty-five percent?
+林安: ……恐怕是“到”吧。您这么一问，我的信心减少了一半。|… "To," I'm afraid. I think. Now that you ask, half my confidence is gone.
+李老师: 对了，就是“到”。能拿自己开玩笑，说明你的中文真的进步了。|"To" is right. And if you can joke about yourself, your Chinese really has improved.
+林安: 那这个星期的作业，能不能也减少一半？|Then could this week's homework go down by half too?
+李老师: 不行。鼓励是鼓励，作业是作业。|No. Encouragement is one thing. Homework is another.
+? 林安觉得自己停了多长时间？|How long did it feel to Alex that he stopped?
+- 八秒|Eight seconds
++ 非常长|A very long time
+- 一点儿也没停|He didn't stop at all
+= 八秒 is what the coworker measured. To Alex it was 八年.
+? 林安刚来上海的时候是什么样的？|What was Alex like when he first came to Shanghai?
+- 口语很流利|He spoke fluently
+- 特别喜欢讲笑话|He loved telling jokes
++ 很害羞|He was very shy
+= 连点菜都要先深吸一口气.
+? 李老师同意减少作业吗？|Does Teacher Li agree to cut the homework?
++ 不同意|No
+- 同意，减少一半|Yes, by half
+- 他还要考虑考虑|He'll think about it
+= 不行。鼓励是鼓励，作业是作业.

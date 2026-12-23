@@ -10,33 +10,33 @@ It's 陈雨欣's birthday, and she thinks everyone has forgotten. 王浩 has bee
 让|ràng|v|to let; to ask or tell (someone to do)|医生让我多喝水，早点儿睡觉。|The doctor told me to drink plenty of water and go to bed earlier.|让我看看, 让他来, 不让去
 跳舞|tiàowǔ|v|to dance|她唱歌唱得好，跳舞也不错。|She sings well and she's not a bad dancer either.|会跳舞, 跳了一个舞
 一起|yīqǐ|adv|together|明天我们一起去买东西吧。|Let's go shopping together tomorrow.|一起吃饭, 跟朋友一起
-开始|kāishǐ|v|to begin, to start|电影七点开始，别来晚了。|The film starts at seven. Don't be late.|开始上课, 从今天开始
+开始|kāishǐ|v|to begin, to start|电影七点开始，别来晚了。|The movie starts at seven. Don't be late.|开始上课, 从今天开始
 女孩儿|nǚháir|n|girl|那个高个子的女孩儿是谁？|Who's that tall girl?|小女孩儿, 一个女孩儿
 男孩儿|nánháir|n|boy|他们家有三个孩子，都是男孩儿。|They have three children, all boys.|小男孩儿, 一个男孩儿
 奶茶|nǎichá|n|milk tea, bubble tea|这杯奶茶太甜了，我喝不完。|This milk tea is too sweet. I can't finish it.|一杯奶茶, 喝奶茶
 那么|nàme|pron|so, that (much)|你那么忙，我怎么好意思找你？|You're so busy, how could I bother you?|那么贵, 那么多人
 咖啡|kāfēi|n|coffee|我早上不喝咖啡就想睡觉。|If I don't have coffee in the morning I'm half asleep.|一杯咖啡, 喝咖啡
-小时候|xiǎoshíhou|n|when (someone was) little, childhood|小时候我最怕上数学课。|When I was little I dreaded maths class.|我小时候, 小时候的朋友
+小时候|xiǎoshíhou|n|when (someone was) little, childhood|小时候我最怕上数学课。|When I was little I dreaded math class.|我小时候, 小时候的朋友
 ## story
-旁白: 星期六下午，王浩给陈雨欣打电话。|Saturday afternoon. Wang Hao phones Chen Yuxin.
-王浩: 雨欣，你现在来一下我们楼吧，林安病了！|Yuxin, come over to our building right now, Alex is ill!
-陈雨欣: 病了？是什么时候病的？|Ill? Since when?
+旁白: 星期六下午，王浩给陈雨欣打电话。|Saturday afternoon. Wang Hao calls Chen Yuxin.
+王浩: 雨欣，你现在来一下我们楼吧，林安病了！|Yuxin, come over to our building right now, Alex is sick!
+陈雨欣: 病了？是什么时候病的？|Sick? Since when?
 王浩: 啊……是……是昨天病的。你快来吧！|Er… since… since yesterday. Just hurry!
 旁白: 二十分钟以后，陈雨欣来了。房间里很黑，一个人都没有。|Twenty minutes later she arrives. The room is dark, and there's nobody there.
 大家: 生日快乐！|Happy birthday!
-陈雨欣: 啊！是你们！吓死我了！你们是怎么知道的？|Oh! It's you lot! You nearly scared me to death! How did you know?
+陈雨欣: 啊！是你们！吓死我了！你们是怎么知道的？|Oh! It's you guys! You nearly scared me to death! How did you know?
 林安: 是你爸爸告诉我们的。我们请他帮的忙。|Your dad told us. We asked him to help.
-陈雨欣: 林安，你没病啊？|Alex, so you're not ill?
+陈雨欣: 林安，你没病啊？|Alex, so you're not sick?
 林安: 没有！是王浩说的，不是我让他说的！|No! That was Wang Hao. I didn't tell him to say it!
 苏菲: 快来看，这个蛋糕是我做的！林安买了奶茶，王浩买了……咖啡。|Come and look, I made the cake! Alex bought milk tea, and Wang Hao bought… coffee.
 陈雨欣: 太好了，谢谢你们！我小时候，每年都是爸爸给我做一碗面。|This is wonderful, thank you! When I was little, my dad made me a bowl of noodles every year.
-林安: 你爸爸也让我们准备了面！是他下午两点做的，叫我三点去拿的。|Your dad had us bring noodles too! He made them at two this afternoon and told me to come and get them at three.
+林安: 今年他也给你做了面！是下午两点做的，他叫王浩三点去拿的。|He made you noodles this year, too! He made them at two this afternoon and had Wang Hao pick them up at three.
 陈雨欣: 他……他今天早上还问我，今天是几号。|He… This morning he even asked me what the date was.
 苏菲: 好了，别哭！开始唱歌，开始跳舞！|All right, no crying! Let's start singing, let's start dancing!
 王浩: 等一下，让我先吃一口蛋糕！|Hang on, let me have a bite of cake first!
 ## check
-? 王浩为什么说林安病了？|Why did Wang Hao say Alex was ill?
-- 林安昨天真的病了|Alex really was ill yesterday
+? 王浩为什么说林安病了？|Why did Wang Hao say Alex was sick?
+- 林安昨天真的病了|Alex really was sick yesterday
 + 他想让陈雨欣快点儿来|He wanted Chen Yuxin to come quickly
 - 林安叫他这样说的|Alex told him to say it
 = It was his idea to get her to the party. Alex says 不是我让他说的.
@@ -49,10 +49,10 @@ It's 陈雨欣's birthday, and she thinks everyone has forgotten. 王浩 has bee
 + 下午两点|At two in the afternoon
 - 下午三点|At three in the afternoon
 - 星期五晚上|On Friday evening
-= 是他下午两点做的. Three o'clock is when Alex fetched them.
+= 是下午两点做的. Three o'clock is when 王浩 picked them up.
 ? 陈雨欣的爸爸忘了她的生日吗？|Had her father forgotten her birthday?
 - 忘了，他问今天是几号|Yes, he asked what the date was
-+ 没忘，他让大家准备了面|No, he had everyone bring noodles
++ 没忘，他给她做了面|No, he made her noodles
 - 没忘，他也来了|No, he came too
 = He pretended to forget: 今天早上还问我，今天是几号, but he'd already made the noodles.
 ## natural
@@ -65,7 +65,7 @@ It's 陈雨欣's birthday, and she thinks everyone has forgotten. 王浩 has bee
 医生让我不喝咖啡。|医生不让我喝咖啡。/ 医生让我别喝咖啡。|To forbid, put 不 before 让, or use 别 after it.
 ## translate
 How did you come here?|你是怎么来的？/ 你怎么来的？/ 你们是怎么来的？/ 您是怎么来的？
-My mum doesn't let me drink coffee.|我妈妈不让我喝咖啡。/ 妈妈不让我喝咖啡。
+My mom doesn't let me drink coffee.|我妈妈不让我喝咖啡。/ 妈妈不让我喝咖啡。
 I bought this in Beijing. (Stress where)|这是我在北京买的。/ 这个是我在北京买的。/ 这个是在北京买的。/ 这是在北京买的。
 Let me have a look.|让我看看。/ 让我看一看。/ 让我看一下。
 Happy birthday! This is for you.|生日快乐！这是给你的。/ 生日快乐！这是送你的。/ 生日快乐！这个是给你的。/ 生日快乐！这是送给你的。
@@ -81,11 +81,11 @@ title: 给女儿的信|A letter to my daughter|letter
 生日快乐！今天早上我问你是几号，你说：“十三号啊，怎么了？”我说没什么。你有点儿不高兴，我看见了。|Happy birthday! This morning I asked you the date and you said, "The thirteenth. Why?" I said it was nothing. You were a little upset. I noticed.
 爸爸没忘，是你的朋友们让我别说的。|I hadn't forgotten. Your friends told me not to say anything.
 你是晚上九点十分出生的，那天下大雪。|You were born at ten past nine in the evening, and it was snowing hard.
-医生说：“是个女孩儿！”我高兴得不知道说什么，就去给你妈妈买了一杯热奶茶。|"It's a girl!" the doctor said. I was so happy I didn't know what to say, so I went and bought your mum a hot milk tea.
+医生说：“是个女孩儿！”我高兴得不知道说什么，就去给你妈妈买了一杯热奶茶。|"It's a girl!" the doctor said. I was so happy I didn't know what to say, so I went and bought your mom a hot milk tea.
 小时候，你每天问我一百个“为什么”。为什么天是蓝的？为什么茶是绿的？|When you were little you asked me a hundred "whys" a day. Why is the sky blue? Why is tea green?
 现在你学新闻，每天问别人“为什么”，这很好。|Now you study journalism and ask other people "why" every day, and that's a good thing.
 面是我今天下午做的，可能有点儿凉了，叫林安帮你热一热。|I made the noodles this afternoon, so they may have gone cold. Get Alex to warm them up for you.
-记得吃完，别让王浩都吃了。|Make sure you finish them. Don't let Wang Hao eat the lot.
+记得吃完，别让王浩都吃了。|Make sure you finish them. Don't let Wang Hao eat them all.
 爸爸|Dad
 ## readcheck
 ? 爸爸早上为什么没说生日的事？|Why didn't her father mention the birthday in the morning?

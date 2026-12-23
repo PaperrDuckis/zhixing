@@ -3,9 +3,9 @@ Compare two ideas and say which works better, and why
 Correct a wrong assumption with 不是…而是…
 Stack up advantages with 不仅/不光…还/而且…
 ## scene
-新月家居 needs an advert for the new thermos. Marketing wants a film star. Alex and 刘杰 have one photo, of a hand stuck in a cup.
+新月家居 needs an ad for the new thermos. Marketing wants a movie star. Alex and 刘杰 have one photo, of a hand stuck in a cup.
 ## words
-广告|guǎnggào|n|advertisement|地铁里到处都是手机广告。|The metro is full of mobile phone ads.|做广告, 电视广告, 广告词
+广告|guǎnggào|n|advertisement|地铁里到处都是手机广告。|The subway is full of cell phone ads.|做广告, 电视广告, 广告词
 吸引|xīyǐn|v|to attract|门口的香味把我们吸引进了那家包子店。|The smell at the door drew us into that bun shop.|吸引顾客, 吸引人, 被……吸引
 不仅|bùjǐn|conj|not only|她不仅会弹琴，还会自己写歌。|She doesn't just play the piano, she writes her own songs too.|不仅……还……, 不仅……而且……
 不光|bùguāng|conj|not only (spoken)|不光我觉得贵，大家都觉得贵。|It's not just me who thinks it's expensive. Everyone does.|不光……也……, 不光是钱的问题
@@ -20,7 +20,7 @@ Stack up advantages with 不仅/不光…还/而且…
 特点|tèdiǎn|n|characteristic|这家店最大的特点就是快，坐下五分钟就上菜。|The best thing about this place is its speed: food arrives five minutes after you sit down.|主要特点, 有特点, 性格特点
 适合|shìhé|v|to suit|蓝色很适合你，显得皮肤白。|Blue really suits you; it brings out your complexion.|适合年轻人, 不适合我, 最适合
 作用|zuòyòng|n|function; effect|这个按钮有什么作用？我一直没敢按。|What does this button do? I've never dared press it.|有作用, 起作用, 重要作用
-图片|túpiàn|n|picture; image|菜单上有图片，看不懂字也能点菜。|There are pictures on the menu, so you can order even if you can't read it.|一张图片, 发图片, 广告图片
+图片|túpiàn|n|picture; image|孩子还不认字，光看图片就能讲出一个故事。|The child can't read yet, but he can tell a whole story just from the pictures.|一张图片, 发图片, 广告图片
 幅|fú|mw|for paintings and pictures|客厅里挂着一幅画，是他女儿画的。|There's a painting on the living-room wall that his daughter did.|一幅画, 这幅图, 两幅地图
 演员|yǎnyuán|n|actor; actress|这个演员我见过，可是想不起来他叫什么。|I've seen this actor before, but I can't think what he's called.|电影演员, 有名的演员, 当演员
 幽默|yōumò|adj|humorous|老师很幽默，上她的课从来不想睡觉。|The teacher is funny; nobody ever feels sleepy in her class.|幽默的人, 说话幽默, 很幽默
@@ -28,8 +28,8 @@ Stack up advantages with 不仅/不光…还/而且…
 词语|cíyǔ|n|word; expression|这篇课文里有十五个新词语。|There are fifteen new words in this text.|新词语, 写词语, 词语练习
 文字|wénzì|n|written words; script|图片下面有一行文字，你念给我听。|There's a line of text under the picture. Read it to me.|文字说明, 一段文字, 中国文字
 普遍|pǔbiàn|adj|widespread; common|在上海，用手机付钱已经非常普遍了。|Paying by phone is already extremely common in Shanghai.|很普遍, 普遍认为, 普遍的问题
-多样|duōyàng|adj|diverse; varied|这家食堂的早饭很多样，中式西式都有。|Breakfast at this canteen is varied, with both Chinese and Western food.|多种多样, 内容多样
-推出|tuīchū|v|to launch; to bring out|这家奶茶店每个月都推出一种新口味。|This milk tea shop brings out a new flavour every month.|推出新商品, 刚推出, 推出活动
+多样|duōyàng|adj|diverse; varied|这家食堂的早饭很多样，中式西式都有。|Breakfast at this cafeteria is varied, with both Chinese and Western food.|多种多样, 内容多样
+推出|tuīchū|v|to launch; to bring out|这家奶茶店每个月都推出一种新口味。|This milk tea shop brings out a new flavor every month.|推出新商品, 刚推出, 推出活动
 牌子|páizi|n|brand; sign|你这双鞋是什么牌子的？穿着舒服吗？|What brand are those shoes? Are they comfortable?|有名的牌子, 什么牌子, 老牌子
 牌|pái|n|sign; plate; playing cards|过年的时候，一家人坐在一起打牌。|At New Year the whole family sits down to play cards.|打牌, 门牌, 车牌
 丰富|fēngfù|adj|rich; abundant|他经验丰富，问他准没错。|He's very experienced. You can't go wrong asking him.|内容丰富, 经验丰富, 丰富的菜
@@ -43,7 +43,7 @@ Stack up advantages with 不仅/不光…还/而且…
 用于|yòngyú|v|to be used in/for (formal)|这些钱将用于帮助山里的学生。|This money will be used to help students in the mountains.|主要用于, 用于教学
 便于|biànyú|v|to make it easy to|字写大一点儿，便于老人看清楚。|Make the writing bigger so that older people can read it easily.|便于理解, 便于携带, 便于记住
 优点|yōudiǎn|n|strong point; merit|他最大的优点是说到做到。|His greatest strength is that he does what he says.|有优点, 很多优点, 找优点
-缺点|quēdiǎn|n|shortcoming|这个房子唯一的缺点是没有电梯。|The flat's only drawback is that there's no lift.|小缺点, 有缺点, 缺点不少
+缺点|quēdiǎn|n|shortcoming|这个房子唯一的缺点是没有电梯。|The apartment's only drawback is that there's no elevator.|小缺点, 有缺点, 缺点不少
 尤其|yóuqí|adv|especially|我喜欢吃水果，尤其是西瓜。|I love fruit, especially watermelon.|尤其是, 尤其喜欢, 尤其重要
 起到|qǐdào|v|to play (a role); to have (an effect)|老师的一句话，有时能起到很大的作用。|One sentence from a teacher can sometimes make a big difference.|起到作用, 起到效果
 样子|yàngzi|n|look; appearance|她笑起来的样子跟她妈妈一模一样。|She looks exactly like her mother when she smiles.|好看的样子, 看样子, 老样子
@@ -57,11 +57,11 @@ Stack up advantages with 不仅/不光…还/而且…
 市场部同事: 哈哈！这不是刘杰的手吗？|Ha! Isn't that Liu Jie's hand?
 刘杰: 是我。真的卡住了，半个小时才拿出来。|It is. It really was stuck. It took me half an hour to get it out.
 林安: 文字只有六个字：“你的手还好吗？”我们想说的不是杯子多漂亮，而是它有多好洗。|There are only five words: "Is your hand all right?" What we want to say isn't how pretty the cup is but how easy it is to wash.
-市场部同事: 有趣是有趣，可是我怕大家觉得这个牌子的人有点儿笨。|It's funny, I'll give you that. But I'm afraid people will think this brand's customers are a bit dim.
-林安: 我觉得幽默是优点。大家笑了，不光会记住，还会发给朋友看。|I think humour is a strength. If people laugh, they won't just remember it, they'll send it to their friends.
+市场部同事: 有趣是有趣，可是我怕大家觉得这个牌子的人有点儿笨。|It's funny, I'll give you that. But I'm afraid people will think this brand's customers are a bit dumb.
+林安: 我觉得幽默是优点。大家笑了，不光会记住，还会发给朋友看。|I think humor is a strength. If people laugh, they won't just remember it, they'll send it to their friends.
 周经理: 你们都说自己的好。我们比的不是谁的主意好看，而是谁的有效。这样吧，两个都放到网上，试三天。|You each say yours is better. We're not comparing which idea looks better but which one works. Let's do this: put both online for three days.
 旁白: 三天以后。|Three days later.
-刘杰: 经理！看我们这张的人是那张的四倍！|Sir! Four times as many people looked at ours!
+刘杰: 经理！看我们这张的人是那张的四倍！|Manager Zhou! Four times as many people looked at ours!
 周经理: 别高兴得太早。看了你们广告的人里，有多少人记得是什么牌子？|Don't celebrate yet. Of the people who saw yours, how many remember the brand?
 林安: ……百分之九。|… Nine percent.
 市场部同事: 我们的是百分之四十。|Ours was forty percent.
@@ -91,10 +91,10 @@ Stack up advantages with 不仅/不光…还/而且…
 + 用刘杰的手，把牌子写大|Use Liu Jie's hand and make the brand bigger
 = 不用请演员了，就用刘杰的手。牌子写大一点儿.
 ? 从这个故事看，周经理是一个什么样的人？|What does the story show about Manager Zhou?
-+ 他看的是结果，不是谁的声音大|He looks at results, not at who is loudest
-- 他不喜欢年轻人的想法|He dislikes young people's ideas
-- 他觉得广告没有作用|He thinks advertising is useless
-= He tests both ideas online, then checks brand recall as well as views.
++ 她看的是结果，不是谁的声音大|She looks at results, not at who is loudest
+- 她不喜欢年轻人的想法|She dislikes young people's ideas
+- 她觉得广告没有作用|She thinks advertising is useless
+= She tests both ideas online, then checks brand recall as well as views.
 ## natural
 这个广告非常幽默。|这个广告挺逗的。|This ad's pretty funny.|逗 is everyday spoken Chinese for "funny". 幽默 is fine too but sounds more like a comment on style.
 我不同意你的主意。|有意思是有意思，就是……|It's interesting, it's just that…|A soft way to disagree: grant the point with X是X, then raise the problem.
@@ -111,7 +111,7 @@ What does this button do?|这个按钮有什么作用？/ 这个按钮是用来�
 I like fruit, especially grapes.|我喜欢吃水果，尤其是葡萄。/ 我喜欢水果，尤其是葡萄。/ 我爱吃水果，尤其是葡萄。
 What was your first impression of Shanghai?|你对上海的第一印象是什么？/ 你对上海的第一印象怎么样？/ 上海给你的第一印象是什么？
 ## culture
-Why adverts love four characters|Chinese slogans often lean on balance: two halves of equal length, or a four-character phrase that sounds complete. English adverts tend to translate badly for the same reason, so many foreign brands in China write new lines from scratch rather than translate. Humour travels unevenly too. Wordplay on sounds is popular online, while jokes that make the customer look foolish can go wrong. Test your line on a few people before you print it.
+Why ads love four characters|Chinese slogans often lean on balance: two halves of equal length, or a four-character phrase that sounds complete. English ads tend to translate badly for the same reason, so many foreign brands in China write new lines from scratch rather than translate. Humor travels unevenly too. Wordplay on sounds is popular online, while jokes that make the customer look foolish can go wrong. Test your line on a few people before you print it.
 ## speak
 Two friends' ideas for a class party: dinner out or a picnic in the park. Say which you prefer, using 不是…而是… and one advantage and one drawback.|我觉得去公园更好。我不是不喜欢去饭店，而是饭店太贵了，也太吵。去公园不仅便宜，还能一起玩儿游戏。缺点是可能会下雨，所以我们得先看看天气。
 ## write
@@ -122,21 +122,21 @@ title: 广告小组的群聊|The ad team's group chat|chat log
 林安：大家好，改过的广告图片发在上面了。请大家说说想法，尤其是缺点。|Alex: Hi all, the revised picture is above. Please tell me what you think, especially what's wrong with it.
 刘杰：我的手看起来好大……|Liu Jie: My hand looks huge…
 市场部小组长：手大没关系，便于看清楚。现在“新月”两个字很清楚，一眼就能看见，这是最大的优点。|Marketing lead: That's fine, it makes it easy to see. The word 新月 is very clear now and jumps out at once. That's its biggest strength.
-市场部同事：我有个问题。下面的文字太多了：“不仅好洗，而且保温时间长，颜色多样，价格合适，老人孩子都适合。”谁看得完啊？|Marketing colleague: One problem. There's too much text underneath: "Not only easy to wash, but keeps warm for hours, in a range of colours, at the right price, for young and old alike." Who's going to read all that?
+市场部同事：我有个问题。下面的文字太多了：“不仅好洗，而且保温时间长，颜色多样，价格合适，老人孩子都适合。”谁看得完啊？|Marketing colleague: One problem. There's too much text underneath: "Not only easy to wash, but keeps warm for hours, in a range of colors, at the right price, for young and old alike." Who's going to read all that?
 林安：可是这些都是真的……|Alex: But it's all true…
 市场部小组长：广告不是说明书。你什么都说，别人就什么都记不住。只留一个特点，我建议留“好洗”。|Marketing lead: An ad isn't a manual. Say everything and people remember nothing. Keep just one feature. I suggest "easy to wash".
 刘杰：同意。调查的时候，一半以上的人都选了这个。|Liu Jie: Agreed. More than half the people in the survey picked that.
 林安：好，我改。我以前觉得优点写得越多，效果越好，看来我想错了。|Alex: OK, I'll change it. I used to think the more strengths you list, the better it works. Looks like I was wrong.
 市场部同事：很多人都有这个想法，不是你笨，而是你太喜欢这个杯子了，哈哈。|Marketing colleague: Lots of people think that. It's not that you're slow, it's that you love this cup too much, haha.
 林安：那“你的手还好吗？”这句话留不留？|Alex: And do we keep "Is your hand all right?"
-市场部同事：留！我昨天把图片给我妈看，她不光笑了，还问我在哪儿买。|Marketing colleague: Keep it! I showed the picture to my mum yesterday. She didn't just laugh, she asked where she could buy one.
-刘杰：那你妈妈对我的手印象怎么样？|Liu Jie: And what was your mum's impression of my hand?
+市场部同事：留！我昨天把图片给我妈看，她不光笑了，还问我在哪儿买。|Marketing colleague: Keep it! I showed the picture to my mom yesterday. She didn't just laugh, she asked where she could buy one.
+刘杰：那你妈妈对我的手印象怎么样？|Liu Jie: And what was your mom's impression of my hand?
 市场部同事：她说，这个小伙子该剪指甲了。|Marketing colleague: She said that young man needs to cut his nails.
 刘杰：……|Liu Jie: …
-市场部小组长：说正事。广告下个星期一推出，先放在地铁站和网上，仅两个星期，看看效果。如果有效，九月再放大。|Marketing lead: Back to business. The ad comes out next Monday, in metro stations and online first, for two weeks only, to see how it does. If it works, we'll go bigger in September.
+市场部小组长：说正事。广告下个星期一推出，先放在地铁站和网上，仅两个星期，看看效果。如果有效，九月再放大。|Marketing lead: Back to business. The ad comes out next Monday, in subway stations and online first, for two weeks only, to see how it does. If it works, we'll go bigger in September.
 周经理：改得不错。记住，好广告不是让人觉得广告有意思，而是让人觉得杯子有意思。|Manager Zhou: Good changes. Remember: a good ad doesn't make people think the ad is interesting, it makes them think the cup is.
 林安：明白！我把这句话写在本子上了，就写在“两点”的下面。|Alex: Got it! I've written that down in my notebook, right under "two points".
-刘杰：经理，我现在就去剪指甲。|Liu Jie: Sir, I'm off to cut my nails.
+刘杰：经理，我现在就去剪指甲。|Liu Jie: Manager Zhou, I'm off to cut my nails.
 ## readcheck
 ? 小组长为什么说“广告不是说明书”？|Why does the team lead say "an ad isn't a manual"?
 - 她觉得图片太小|She thinks the picture is too small
@@ -145,7 +145,7 @@ title: 广告小组的群聊|The ad team's group chat|chat log
 = 你什么都说，别人就什么都记不住。只留一个特点.
 ? 最后广告会留下哪一个特点？|Which feature will the ad keep?
 + 好洗|Easy to wash
-- 颜色多样|A range of colours
+- 颜色多样|A range of colors
 - 保温时间长|Keeps warm a long time
 = 小组长 suggests 留“好洗”, and everyone agrees.
 ? 同事的妈妈看了图片以后怎么样？|How did the colleague's mother react to the picture?

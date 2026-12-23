@@ -7,6 +7,7 @@ There's an old vending machine in the metro station with twenty buttons, and the
 地铁站|dìtiězhàn|n|metro station|地铁站离我家走路五分钟。|The metro station is five minutes' walk from my home.|去地铁站, 地铁站出口
 出口|chūkǒu|n|exit|我们在三号出口见面吧。|Let's meet at Exit 3.|几号出口, 找出口
 掉|diào|v|to fall, to drop|你的手机掉在地上了。|You've dropped your phone on the floor.|掉下来, 掉在地上
+创可贴|chuāngkětiē|n|sticking plaster, Band-Aid|我的脚破了，你有创可贴吗？|I've cut my foot. Have you got a plaster?|一个创可贴, 买创可贴
 手套|shǒutào|n|gloves|我又丢了一只手套。|I've lost another glove.|一双手套, 戴手套
 豆奶|dòunǎi|n|soy milk drink|他早上喜欢喝热豆奶。|He likes hot soy milk in the morning.|一瓶豆奶, 喝豆奶
 ## reading
@@ -17,6 +18,7 @@ title: 没有字的按钮|The Button with No Words|story
 有一个女孩儿，下大雨没带伞，按了一下，出来一把伞。|There was a girl caught in heavy rain with no umbrella. She pressed it, and out came an umbrella.
 有一个男人，第二天要去见女朋友的爸妈，按了一下，出来一双新袜子。他低头一看，自己的袜子破了一个洞。|There was a man who was going to meet his girlfriend's parents the next day. He pressed it, and out came a new pair of socks. He looked down, and there was a hole in the ones he was wearing.
 网上有很多人聊这件事。有人说机器里有鬼，有人说机器很聪明，会看人的脸。还有一个大学生写了一篇文章，说它是“这个城市的心”。|A lot of people discuss it online. Some say there's a ghost in the machine. Some say the machine is clever and can read your face. One student wrote an article calling it "the heart of the city".
+那篇文章我看过。写得不错，就是太长了。|I've read that article. It's not bad, just too long.
 其实，是我。|Actually, it's me.
 我姓崔，四十六岁，我的工作是给自动售货机放饮料。我一共有三十一台机器，每天从晚上十点走到早上四点。|My name is Cui. I'm forty-six, and my job is filling vending machines. I have thirty-one of them, and every night I do my rounds from ten in the evening until four in the morning.
 第二十个按钮以前是卖豆奶的。前年公司不卖豆奶了，把上面的字拿掉了，那个地方就空了。|The twentieth button used to be for soy milk. The year before last the company stopped selling it and took off the label, and that slot was left empty.
@@ -25,9 +27,10 @@ title: 没有字的按钮|The Button with No Words|story
 为什么？我也说不清楚。那年我爱人刚走，家里突然多了很多东西，都没有人用了。|Why? I can't really explain it. My wife had just died that year, and suddenly there were so many things at home that nobody was using.
 第二天，伞没有了，机器里多了五块钱。|The next day the umbrella was gone, and there was an extra five yuan in the machine.
 后来，我每天都放一样东西。我不知道谁会来，所以只能想一想：明天这里会有什么人呢？|After that I put one thing in every day. I didn't know who would come, so all I could do was wonder: what sort of person will be here tomorrow?
-星期一放咖啡，因为大家星期一都像没睡醒。考试的季节，放两支铅笔，一块糖。天冷了，放手套。|On Mondays, coffee, because on Mondays everyone looks half asleep. In exam season, two pencils and a sweet. When it turned cold, gloves.
+星期一放咖啡，因为大家星期一都像没睡醒。考试的季节，放两支铅笔，一块糖。天冷了，放手套。创可贴什么时候都可以放，因为这个城市每天都有人穿新鞋。|On Mondays, coffee, because on Mondays everyone looks half asleep. In exam season, two pencils and a sweet. When it turned cold, gloves. Plasters are good at any time, because every day somebody in this city is wearing new shoes.
 有时候我也会放错。有一次我放了一只黄色的小鸭子，洗澡的时候玩的那种。它在里面坐了二十一天。|Sometimes I got it wrong. Once I put in a little yellow duck, the sort you play with in the bath. It sat in there for twenty-one days.
 第二十二天，它不见了。我想了一个星期，也没想出来，是谁在半夜需要一只小鸭子。|On the twenty-second day it was gone. I thought about it for a week and still couldn't work out who needs a duck in the middle of the night.
+公司的人问过我：“第二十个按钮不卖东西，怎么每天都有五块钱？”我说，可能是机器坏了。他说，那就别修了。|Someone from the company once asked me, "Button twenty doesn't sell anything, so why is there five yuan from it every day?" I said the machine was probably broken. In that case, he said, don't fix it.
 有时候我能看见他们。有一个穿西服的男人，夜里十一点多坐在地上，坐了很久，然后站起来，按了一下。|Sometimes I get to see them. There was a man in a suit sitting on the floor, some time after eleven at night. He sat there for ages, then he got up and pressed the button.
 出来一个苹果。|Out came an apple.
 他看着苹果，笑了，后来又哭了，最后他把苹果吃了。那本来是我的晚饭，那天我忘了买别的东西。|He looked at the apple and laughed, and then he cried, and in the end he ate it. It was supposed to be my supper. I'd forgotten to buy anything else that day.

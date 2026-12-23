@@ -6,11 +6,11 @@ Keep n and l, and f and h, apart
 The plane has landed at Pudong. Alex walks past sign after sign, reading each one aloud to 马女士, and announces that he's hungry. Almost.
 ## teach
 b and p differ by air, not by voicing|In English, b is usually voiced and p is not. In Mandarin neither is voiced: b is a p without a puff of air, like the p in "spin", and p has a strong puff, stronger than in "pin". Hold a strip of paper in front of your mouth. It should stay still for 爸 bà and jump for 怕 pà.
-The same rule gives you d/t and g/k|d is the t in "stop" and t is a t with a strong puff. g is the k in "sky" and k is a k with a strong puff. If you use heavily voiced English b, d, g you will still be understood, but weak puffs on p, t, k cause real mistakes: 肚子 (stomach) becomes 兔子 (rabbit), or the other way round.
+The same rule gives you d/t and g/k|d is the t in "stop" and t is a t with a strong puff. g is the k in "sky" and k is a k with a strong puff. If you use heavily voiced English b, d, g you will still be understood, but weak puffs on p, t, k cause real mistakes: 肚子 (stomach) becomes 兔子 (rabbit), or the other way around.
 m, f, n and l are close to English|m, f and n are as you expect. l is always the light, clear l of "leaf", with the tongue tip behind the teeth. Mandarin never ends a syllable in l, so the dark l of "full" is never needed.
 h has friction|English h is just breath. Mandarin h is made further back, with the back of the tongue raised so that you hear a light scrape, a softer version of the ch in Scottish "loch". Compare 喝 hē and 好 hǎo with English "her" and "how".
 b, p, m, f and the vowel o|bo, po, mo and fo are written without a u, but there's a quick w-like glide before the vowel: 我 wǒ and 破 pò rhyme. Don't say the English "oh". Keep the lips from closing at the end.
-Local accents you will meet|In parts of southern and south-western China some speakers mix n and l, so 牛奶 may sound like "liúnǎi", and some mix f and h. This is an accent, not something to imitate. Learn to recognise it and keep the pairs separate in your own speech.
+Local accents you will meet|In parts of southern and southwestern China some speakers mix n and l, so 牛奶 may sound like "liúlǎi", and some mix f and h. This is an accent, not something to imitate. Learn to recognize it and keep the pairs separate in your own speech.
 ## drills
 b or p?|爸|bà|dad
 b or p?|怕|pà|to be afraid
@@ -54,10 +54,10 @@ On airport signs|国内|guónèi|domestic
 旁白: 飞机到了。林安看见了很多汉字。|The plane has arrived. Alex sees lots of characters.
 林安: 地铁、饭店、出租车……这些字我都认识！|Metro, restaurant, taxi… I know all of these!
 女士: 真好！你坐地铁吗？|Very good! Are you taking the metro?
-林安: 不知道，我朋友在外边。女士，我的兔子饿了。|I don't know, my friend's outside. Ms Ma, my rabbit is hungry.
+林安: 不知道，我朋友在外边。马女士，我的兔子饿了。|I don't know, my friend's outside. Ms. Ma, my rabbit is hungry.
 女士: 兔子？你有兔子？在哪儿？|Rabbit? You have a rabbit? Where?
 林安: 不是，不是！是肚子！我的肚子饿了！|No, no! Stomach! My stomach's hungry!
-女士: 哈哈！那边有面包，去买一个吧！|Ha! There's bread over there. Go and buy some!
+女士: 哈哈！那边有面包，去买一个吧！|Ha! There's bread over there. Go buy some!
 ## check
 ? 林安想说什么？|What did Alex mean to say?
 - 他有一只兔子|He has a rabbit

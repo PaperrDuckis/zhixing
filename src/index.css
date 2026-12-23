@@ -3,7 +3,7 @@
 :root {
   --bg: #F8F7F3; --card: #FFFFFF; --sunk: #EFEDE5; --ink: #192D2A; --ink2: #52625E; --line: #DCD9CE; --jade: #176B5B; --jade-ink: #fff; --sage: #E2EEE8; --red: #B23F35; --red-bg: #F8E6E2; --gold: #8A6A22; --gold-bg: #F4EBD6; --grid: #D9A79F; --c1: #0A7F66; --c2: #B8862B;
   --sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans SC", "Noto Sans CJK SC", "Microsoft YaHei", "Segoe UI", Roboto, sans-serif;
-  --serif: ui-serif, "New York", "Songti SC", "Noto Serif SC", "Noto Serif CJK SC", Georgia, serif;
+  --serif: ui-serif, "New York", Georgia, "Times New Roman", "Songti SC", "Noto Serif SC", "Noto Serif CJK SC", serif;
   --zhserif: "Songti SC", "Noto Serif SC", "Noto Serif CJK SC", STSong, serif;
   --zh: 1; --nav: 4.25rem;
 }
@@ -56,7 +56,7 @@ input, textarea, select { font-size: max(16px, 1em); font-family: inherit; color
 
 /* Chinese */
 .zh { font-family: var(--sans); font-size: calc(1.3rem * var(--zh)); line-height: 1.75; letter-spacing: .01em; } .zh.big { font-size: calc(1.9rem * var(--zh)); line-height: 1.5; } .zh.sm { font-size: calc(1.08rem * var(--zh)); } .zh.serif { font-family: var(--zhserif); }
-.zh ruby { ruby-position: over; ruby-align: center; } .zh rt { font: 400 .54em/1.25 var(--sans); color: var(--ink2); letter-spacing: 0; user-select: none; padding: 0 .12em; } .zh.py { line-height: 2.25; }
+.zh ruby { ruby-position: over; ruby-align: center; white-space: nowrap; } .zh.py .tok { display: inline-block; line-height: 1.5; padding-top: .35em; } .zh rt { font: 400 .54em/1.25 var(--sans); color: var(--ink2); letter-spacing: 0; user-select: none; padding: 0 .12em; } .zh.py { line-height: 1.9; }
 .zh .tok { border-radius: 5px; cursor: pointer; } .zh .tok:hover { background: var(--sage); } .zh .new { text-decoration: underline dotted var(--gold); text-underline-offset: .28em; text-decoration-thickness: 1.5px; } .zh .hl { background: var(--gold-bg); border-radius: 4px; }
 .hero-zh { font: 600 calc(3.4rem * var(--zh))/1.15 var(--zhserif); }
 .gap { display: inline-block; min-width: 2.4em; border-bottom: 2px solid var(--jade); text-align: center; color: var(--jade); line-height: 1.2; }

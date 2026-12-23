@@ -1,0 +1,60 @@
+## a
+scene: The first sample cups from the Ningbo factory are on Liu Jie's desk. Something is wrong with the lids.
+林安: 刘杰，这个盖子盖不上。你看，太厚了。|Liu Jie, this lid won't close. Look, it's too thick.
+刘杰: 我这个更奇怪，盖上了，可是打不开了。|Mine's even stranger. It closed, but now it won't open.
+林安: 里面有东西吗？|Is there anything in it?
+刘杰: 有，我的茶。|Yes. My tea.
+林安: 质量这么差？五十个里，有多少不合格？|The quality's that bad? How many of the fifty aren't up to standard?
+刘杰: 我数过了，十二个盖不上。由于盖子不合格，因此，我今天没有茶喝。|I counted. Twelve won't close. Owing to substandard lids, I am therefore without tea today.
+林安: 你别学写报告了！这件事由谁跟工厂联系？|Stop talking like a report! Who's going to contact the factory about it?
+刘杰: 由你。对方姓赵，是厂里技术最好的师傅。|You are. The person to ask for is Mr. Zhao, the most skilled man in the factory.
+林安: 我？他的普通话标准吗？|Me? Is his Mandarin standard?
+刘杰: 跟你差不多，都有一点儿口音。|About like yours. You've both got a bit of an accent.
+林安: ……那他听得懂我说话吗？|… Then will he understand me?
+刘杰: 放心，厂里信号不好，说什么都听不清楚。来，先帮我把这个盖子打开。|Don't worry, the signal in the factory's so bad you can't hear anything anyway. Here, help me get this lid open first.
+林安: 我来……哎呀！盖子叫我弄破了。|Let me… Oops! I broke it.
+刘杰: 太好了，终于有茶喝了！|Wonderful, I can finally have my tea!
+? 刘杰的杯子有什么问题？|What's wrong with Liu Jie's cup?
+- 盖子盖不上|The lid won't go on
++ 盖子打不开|The lid won't come off
+- 杯子是坏的，会漏水|The cup is broken and leaks
+= 盖上了，可是打不开了. It's Alex's lid that won't close.
+? 谁负责给工厂打电话？|Who has to call the factory?
++ 林安|Alex
+- 刘杰|Liu Jie
+- 赵师傅|Mr. Zhao
+= 由谁联系？——由你. 由 names the person whose job it is.
+? 盖子最后怎么了？|What happens to the lid in the end?
+- 赵师傅把它换了|Mr. Zhao replaces it
+- 还是没有人能打开|Nobody can get it open
++ 被林安弄破了|Alex breaks it
+= 盖子叫我弄破了. Here 叫 works like 被.
+## c
+scene: Friday. The box of new lids from Ningbo has arrived, and it's much heavier than it should be.
+刘杰: 林安，赵师傅寄的货到了！怎么这么重啊？|Alex, the shipment from Mr. Zhao is here! Why is it so heavy?
+林安: 不对吧？一个盖子才四十五克，五十个也就两千多克。|That can't be right. A lid's only 45 grams. Fifty of them would be a little over two kilos.
+刘杰: 这个箱子至少有八千克。是不是地址写错了？|This box is at least eight kilos. Is it the wrong address?
+林安: 没错啊，“新月路18号，林安收”。打开看看吧。|No, it's right: "18 Xinyue Road, attention Alex Lin." Let's open it.
+刘杰: 我知道原因了。下面是盖子，上面全是年糕！|I've found the reason. The lids are at the bottom, and on top it's all rice cakes!
+林安: 还有一封信。赵师傅说，这是他们村里自己做的，让我们尝尝。|There's a letter too. Mr. Zhao says they make these in his village, and he'd like us to try them.
+刘杰: 那我们先量盖子，还是先吃年糕？|So do we measure the lids first or eat first?
+林安: 先量。要是不合格，这个年糕我就不好意思吃了。|Measure. If they aren't up to standard, I'll feel bad about eating these.
+刘杰: 三毫米，三毫米，还是三毫米……五十个，全部合格！|Three millimeters, three millimeters, three millimeters… All fifty pass!
+林安: 又轻又好看，有经验的师傅就是不一样！|Light, and nice to look at too. You can tell when someone has experience!
+刘杰: 这么大一包，两个人怎么吃得完？|How can two people finish a bag this big?
+林安: 放心，我家有一台“机器”，叫王浩。|Don't worry, I have a "machine" at home. It's called Wang Hao.
+? 箱子为什么这么重？|Why is the box so heavy?
+- 盖子比以前重了|The lids are heavier than before
+- 工厂寄了一台机器|The factory sent a machine
++ 里面还有年糕|There are rice cakes in it too
+= 下面是盖子，上面全是年糕.
+? 林安为什么要先量盖子？|Why does Alex want to measure the lids first?
++ 要是盖子不合格，他不好意思吃|If the lids fail, he'd feel awkward eating the gift
+- 他不喜欢吃年糕|He doesn't like rice cakes
+- 周经理在等结果|Manager Zhou is waiting for the result
+= 要是不合格，这个年糕我就不好意思吃了. It's hard to complain with your mouth full.
+? 林安说的“机器”是什么意思？|What does Alex mean by a "machine"?
+- 他家有一台做年糕的机器|He has a rice cake maker at home
++ 王浩特别能吃|Wang Hao can eat a huge amount
+- 王浩会修机器|Wang Hao can fix machines
+= The "machine" is his always-hungry roommate.

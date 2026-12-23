@@ -1,0 +1,59 @@
+## a
+scene: The day before the first livestream, they film a practice video. The family cat has plans of its own.
+陈雨欣: 爸，坐好，我点一下就开始拍了。|Dad, sit up straight. I'll tap this and we'll start filming.
+陈叔叔: 等等，镜子呢？我再照一下。|Wait, where's the mirror? Let me take one more look.
+陈雨欣: 你都照了五次了！开始！|You've looked five times already! Go!
+陈叔叔: 各位观众，大家好，今天我们……哎，下去！下去！|Hello, viewers. Today we… Hey, get down! Get down!
+林安: 糟了，猫一下就把茶叶全弄翻了！|Oh no, the cat knocked the tea over in one go!
+陈雨欣: 林安，你把猫抱走，我好接着拍。|Alex, take the cat away so I can keep filming.
+陈叔叔: 我刚才说到哪儿了？|Where was I?
+林安: 雨欣，这个视频你发出去了？已经有人转发了！|Yuxin, did you send this video out? Somebody's already forwarded it!
+陈雨欣: 什么？！我只发给我妈了啊！|What?! I only sent it to my mom!
+林安: 你妈妈转发到老师的群里了，并且写了一句：“我先生明天直播。”|Your mom forwarded it to her teachers' group chat, and she added, "My husband's livestreaming tomorrow."
+陈叔叔: 这么多人看了？甚至还有人问：“猫卖不卖？”|That many people have watched it? Someone's even asking, "Is the cat for sale?"
+陈雨欣: 回他：猫不卖，茶叶卖！另外，明天七点，欢迎观看！|Tell them: the cat isn't for sale, but the tea is! Also, join us tomorrow at seven!
+? 林安为什么要把猫抱走？|Why does Alex have to take the cat away?
+- 有人想买猫|Someone wants to buy it
+- 陈叔叔怕猫|Uncle Chen is scared of cats
++ 陈雨欣要接着拍视频|Chen Yuxin needs to keep filming
+= 你把猫抱走，我好接着拍. Here 好 means "so that I can".
+? 视频是怎么传开的？|How did the video spread?
++ 雨欣的妈妈转发了|Yuxin's mother forwarded it
+- 林安发到了网上|Alex put it online
+- 陈叔叔点错了|Uncle Chen tapped the wrong thing
+= 你妈妈转发到老师的群里了.
+? 从对话看，哪句话是对的？|Which is true, according to the dialogue?
+- 陈叔叔一点儿也不在意头发|Uncle Chen doesn't care how he looks
++ 直播明天七点开始|The livestream starts at seven tomorrow
+- 这只猫已经卖了|The cat has been sold
+= 另外，明天七点，欢迎观看！ And Uncle Chen has checked the mirror five times.
+## c
+scene: The day the magazine comes out, Chen Yuxin and Alex stop at a newsstand on the way to the tea shop.
+陈雨欣: 老板，这本杂志，我要十本。|Hi, I'd like ten copies of this magazine.
+老板: 十本？姑娘，这本真值得买这么多？|Ten? Is it really worth buying that many, miss?
+林安: 她是作者！您看第三十二页，这篇文章就是她写的！|She's the author! Look at page thirty-two. She wrote this article!
+陈雨欣: 你小声点儿……我激动得手都凉了。|Keep your voice down… I'm so excited my hands have gone cold.
+老板: 哟，是记者啊！那你给我签个名，我给你省五块钱。|Oh, a journalist! Then sign one for me and I'll save you five yuan.
+陈雨欣: 我又不著名，签了也不值钱啊。|I'm not famous. My autograph isn't worth anything.
+林安: 所以现在免费，以后就贵了。|That's why it's free now. Later it'll be expensive.
+陈雨欣: 快走，先给我爸送一本，我好看看他吃惊的样子。|Come on, let's take one to my dad first so I can see how surprised he looks.
+旁白: 他们推开茶叶店的门，桌子上放着二十本一样的杂志。|They push open the tea shop door. On the table are twenty copies of the same magazine.
+陈雨欣: 爸！你什么时候订的？|Dad! When did you order these?
+陈叔叔: 上个月。我……我是给会员准备的。文章嘛，我还没看呢。|Last month. They're… they're for the members. As for the article, I haven't read it yet.
+林安: 真的？叔叔，那您的眼睛怎么红了？|Really? Then why are your eyes red, Uncle?
+陈叔叔: ……今天的茶太热了。|… The tea's too hot today.
+? 老板为什么给陈雨欣省了五块钱？|Why does the newsstand owner take five yuan off?
+- 她买了十本|She bought ten copies
++ 她要给他签名|She'll sign a copy for him
+- 杂志不流行了|The magazine isn't popular anymore
+= 你给我签个名，我给你省五块钱.
+? 陈雨欣想看什么？|What does Chen Yuxin want to see?
++ 爸爸吃惊的样子|Her dad's surprised face
+- 杂志卖了多少本|How many copies have sold
+- 会员喜不喜欢文章|Whether the members like the article
+= 我好看看他吃惊的样子. In the end she's the one who is surprised.
+? 陈叔叔的眼睛为什么红了？|Why are Uncle Chen's eyes really red?
+- 茶太热了|The tea was too hot
+- 他昨天没睡好|He didn't sleep well
++ 他看了文章，很感动|He read the article and was moved
+= The tea is an excuse. He ordered twenty copies a month ahead, and he has clearly read it.

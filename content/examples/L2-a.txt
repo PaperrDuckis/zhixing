@@ -7,12 +7,12 @@
 好|外面好冷啊，快进来！|It's so cold outside. Come in, quick!
 好|我们好几年没见了。|We haven't seen each other for years.
 那|你不想去？那我自己去吧。|You don't want to go? Then I'll go on my own.
-那|“明天下雨。”“那我们在家看电影吧。”|"It's going to rain tomorrow." "Then let's stay in and watch a film."
+那|“明天下雨。”“那我们在家看电影吧。”|"It's going to rain tomorrow." "Then let's stay in and watch a movie."
 啊|是啊，我也觉得有点儿累。|Yeah, I'm feeling a bit tired too.
 啊|你怎么还没走啊？|How come you haven't left yet?
 爱好|我的爱好是跑步和游泳。|My hobbies are running and swimming.
 爱好|他没有什么爱好，就喜欢睡觉。|He doesn't really have any hobbies. He just likes sleeping.
-白色|那个穿白色裤子的人是谁？|Who's that in the white trousers?
+白色|那个穿白色裤子的人是谁？|Who's that in the white pants?
 白色|桌子我想买白色的，不要黑色的。|I want to buy a white desk, not a black one.
 班|我们班有十八个学生。|There are eighteen students in our class.
 班|这个星期我上晚班。|I'm on the late shift this week.
@@ -22,8 +22,8 @@
 帮忙|谢谢你昨天来帮忙。|Thanks for coming to help yesterday.
 包|你的包真大，里面有什么？|Your bag's huge. What's in it?
 包|过年的时候，我们一起包饺子。|We make dumplings together at Chinese New Year.
-本子|新词都在这个本子里。|All the new words are in this notebook.
-本子|快开学了，我去买几个本子。|Term's about to start, so I'm going to buy some notebooks.
+本子|新词都写在这个本子上了。|I've written all the new words in this notebook.
+本子|快开学了，我去买几个本子。|School's about to start, so I'm going to buy some notebooks.
 比|今天比昨天冷多了。|It's much colder today than yesterday.
 比|坐地铁比打车快。|The metro is faster than a taxi.
 笔|考试的时候要用黑色的笔。|You have to use a black pen in the exam.
@@ -35,7 +35,7 @@
 不错|你跳舞跳得不错啊！|You're a pretty good dancer!
 不错|这家酒店不错，离车站也近。|This hotel's pretty good, and it's near the station too.
 长|她头发很长，洗头要半个小时。|Her hair's so long that it takes her half an hour to wash it.
-长|这条裤子有点儿长，有小号的吗？|These trousers are a bit long. Do you have a small?
+长|这条裤子有点儿长，有小号的吗？|These pants are a bit long. Do you have a small?
 车站|我在车站等你，你快来。|I'm waiting for you at the station. Hurry up.
 车站|车站旁边有家咖啡店。|There's a café next to the station.
 出|出了地铁站往右走。|Turn right when you come out of the metro station.
@@ -49,10 +49,10 @@
 出门|出门的时候别忘了拿手机。|Don't forget your phone when you go out.
 出门|爷爷每天早上七点出门跑步。|Grandpa goes out for a run at seven every morning.
 出去|天晴了，我们出去走走吧。|It's cleared up. Let's go out for a walk.
-出去|她出去打电话了，一会儿回来。|She's stepped out to make a call. She'll be back in a bit.
+出去|她出去打电话了，一会儿就回来。|She's stepped out to make a call. She'll be back in a bit.
 词|这个词是什么意思？|What does this word mean?
 词|我每天学十个新词。|I learn ten new words every day.
-次|这个电影我看了三次。|I've seen this film three times.
+次|这个电影我看了三次。|I've seen this movie three times.
 次|下次我请你吃饭。|Next time the meal's on me.
 从|我从九月开始学汉语。|I've been learning Chinese since September.
 从|她从书包里拿出一本书。|She took a book out of her backpack.
@@ -60,7 +60,7 @@
 从小|她从小就喜欢画画。|She's loved drawing since she was little.
 错|这个字写错了，再写一次吧。|This character's wrong. Write it again.
 错|都是我的错，对不起。|It's all my fault. I'm sorry.
-打1|下课后我们去打球吧。|Let's go and play some ball after class.
+打1|下课后我们去打球吧。|Let's go play ball after class.
 打1|别打弟弟，他还小！|Don't hit your little brother. He's still small!
 打车|太晚了，没有地铁了，打车回去吧。|It's so late that the metro's stopped. Let's take a taxi back.
 打车|从机场打车到酒店要一百五十块。|A taxi from the airport to the hotel is a hundred and fifty yuan.
@@ -71,31 +71,31 @@
 但是|我很想去，但是没有票了。|I'd love to go, but there are no tickets left.
 但是|爷爷八十岁了，但是身体很好。|Grandpa's eighty, but he's in good health.
 得|昨天睡得好吗？|Did you sleep well last night?
-得|她跑得比我快。|She runs faster than me.
+得|她跑得比我快。|She runs faster than I do.
 地|孩子们高兴地跳了起来。|The children jumped for joy.
 地|他慢慢地打开了门。|He slowly opened the door.
 等1|车还没来，再等一会儿吧。|The bus isn't here yet. Let's wait a bit longer.
 等1|大家都在等你呢，快点儿！|Everyone's waiting for you. Hurry up!
 点2|四个人点六个菜，太多了吧？|Six dishes for four people? Isn't that too many?
 点2|点这里就可以买票。|Tap here to buy tickets.
-地铁|早上八点的地铁里人最多。|The metro is at its busiest at eight in the morning.
+地铁|早上八点，地铁里人最多。|The metro is at its busiest at eight in the morning.
 地铁|坐地铁的时候，他喜欢看书。|He likes to read on the metro.
 动|别动，你衣服上有东西！|Don't move, there's something on your clothes!
 动|我太累了，不想动。|I'm so tired I don't want to move.
 懂|老师说得太快，我没听懂。|The teacher spoke too fast and I didn't understand.
-懂|中文电影你看得懂吗？|Can you follow films in Chinese?
+懂|中文电影你看得懂吗？|Can you follow movies in Chinese?
 饭馆|这家小饭馆做的鱼最好吃。|The fish at this little restaurant is the best.
 饭馆|他在学校旁边开了一家饭馆。|He opened a restaurant next to the school.
 飞|你看，鸟都飞走了。|Look, the birds have all flown away.
 飞|我明天早上飞北京。|I'm flying to Beijing tomorrow morning.
 高|他比我高，但是没有我跑得快。|He's taller than me, but he can't run as fast as I can.
-高|那个楼真高，我们上去看看吧。|That building's so tall. Let's go up and have a look.
+高|那个楼真高，我们上去看看吧。|That building's so tall. Let's go up and take a look.
 告诉|你到了酒店告诉我一下。|Let me know when you get to the hotel.
 告诉|谁告诉你今天没有课的？|Who told you there's no class today?
 高中|高中的时候，我们每天七点上课。|In high school, we started class at seven every day.
 高中|她是我的高中同学。|She's a high school classmate of mine.
 跟|跟我来，教室在楼上。|Follow me, the classroom's upstairs.
-跟|这件事别跟妈妈说。|Don't tell Mum about this.
+跟|这件事别跟妈妈说。|Don't tell Mom about this.
 个子|他个子很高，喜欢打篮球。|He's tall and likes playing basketball.
 个子|我们家妹妹个子最高。|My little sister's the tallest in our family.
 公交车|几路公交车到医院？|Which bus goes to the hospital?
@@ -113,18 +113,18 @@
 还是|你喝咖啡还是奶茶？|Would you like coffee or milk tea?
 还是|还是坐地铁吧，快一点儿。|Let's take the metro after all. It's a bit faster.
 黑色|我的书包是黑色的，上面有名字。|My backpack is black and has my name on it.
-黑色|这条裤子还有黑色的吗？|Do these trousers come in black too?
+黑色|这条裤子还有黑色的吗？|Do these pants come in black too?
 红茶|两杯红茶，一杯不要牛奶。|Two black teas, one without milk.
 红茶|我奶奶只喝红茶，不喝咖啡。|My grandma only drinks black tea, not coffee.
 红色|她过生日的时候穿了红色的衣服。|She wore red on her birthday.
-红色|你看见那个红色的门了吗？就是我家。|See that red door? That's my place.
+红色|你看见那个红色的门了吗？那就是我家。|See that red door? That's my place.
 后面|我坐在你后面，看不见老师。|I'm sitting behind you and I can't see the teacher.
-后面|酒店后面有一个很大的商场。|There's a huge shopping centre behind the hotel.
+后面|酒店后面有一个很大的商场。|There's a huge mall behind the hotel.
 画|你画的是猫还是狗？|Is that a cat or a dog you've drawn?
 画|门上的画真漂亮。|The picture on the door is really pretty.
 花1|这些花是谁送的？|Who sent these flowers?
-花1|妈妈喜欢红色的花。|Mum likes red flowers.
-花2|买这条裤子花了我三百块。|These trousers cost me three hundred yuan.
+花1|妈妈喜欢红色的花。|Mom likes red flowers.
+花2|买这条裤子花了我三百块。|These pants cost me three hundred yuan.
 花2|别在手机上花太多时间。|Don't spend too much time on your phone.
 坏|牛奶坏了，别喝！|The milk's gone bad. Don't drink it!
 坏|王浩人不坏，就是不爱洗衣服。|Wang Hao's not a bad guy. He just hates doing laundry.
@@ -132,7 +132,7 @@
 回来|她从北京买回来很多好吃的。|She came back from Beijing with lots of good food.
 回去|你别送了，快回去吧。|No need to see me off. Go on back inside.
 回去|下个月我要回去看爷爷奶奶。|I'm going back to see my grandparents next month.
-间|这间教室有人上课，去那间吧。|There's a class in this room. Let's use that one.
+间|这间教室有人在上课，去那间吧。|There's a class in this room. Let's use that one.
 间|我们要两间房，住一个晚上。|We'd like two rooms for one night.
 教|你能教我游泳吗？|Can you teach me to swim?
 教|李老师教我们班汉语。|Professor Li teaches our class Chinese.
@@ -143,19 +143,19 @@
 记得|你还记得我吗？|Do you still remember me?
 记得|记得吃药，一天三次。|Remember to take your medicine, three times a day.
 介绍|请介绍一下你自己。|Please introduce yourself.
-介绍|这本书介绍了上海的老饭馆。|This book is a guide to Shanghai's old restaurants.
+介绍|这本书介绍了上海的老饭馆。|This book is about Shanghai's old restaurants.
 进|门开着，请进吧。|The door's open. Please come in.
 进|没有票不能进。|You can't go in without a ticket.
-近|我家离公司很近，走路就可以。|My place is close to the office, so I can just walk.
+近|我家离公司很近，走路就能到。|My place is close to the office, so I can just walk.
 近|你坐近一点儿，我听不见。|Sit a bit closer. I can't hear you.
 经常|王浩经常不吃早饭。|Wang Hao often skips breakfast.
 经常|你经常来这家咖啡店吗？|Do you come to this café often?
 进来|外面下雨呢，快进来坐。|It's raining outside. Come in and sit down.
 进来|是谁在门口？叫他进来。|Who's that at the door? Tell him to come in.
-进去|电影开始了，我们快进去吧。|The film's started. Let's hurry in.
+进去|电影开始了，我们快进去吧。|The movie's started. Let's hurry in.
 进去|你们进去吧，我还要等一个人。|You all go in. I'm still waiting for someone.
 机票|现在去北京的机票贵不贵？|Are flights to Beijing expensive right now?
-机票|妈妈已经帮我买好机票了。|Mum's already bought my plane ticket for me.
+机票|妈妈已经帮我买好机票了。|Mom's already bought my plane ticket for me.
 就|他五岁就会游泳了。|He could already swim at five.
 就|我一到家就给你打电话。|I'll call you as soon as I get home.
 酒店|酒店的早饭几点开始？|What time does breakfast start at the hotel?
@@ -164,13 +164,13 @@
 咖啡|咖啡太热，等一会儿再喝。|The coffee's too hot. Wait a bit before you drink it.
 开始|我们开始吧，人都到了。|Let's start. Everyone's here.
 开始|他从去年开始学做饭。|He started learning to cook last year.
-开学|你们学校什么时候开学？|When does term start at your school?
-开学|开学第一天，我就忘了教室在哪儿。|On the very first day of term, I forgot where the classroom was.
+开学|你们学校什么时候开学？|When does your school start?
+开学|开学第一天，我就忘了教室在哪儿。|On the very first day of school, I forgot where the classroom was.
 考|你昨天考得怎么样？|How did your exam go yesterday?
 考|明天考汉字，我还没准备呢。|There's a character test tomorrow and I haven't prepared yet.
 考试|下周有两个考试，我要累坏了。|I've got two exams next week. I'm going to be worn out.
-考试|考试考完了，我们去唱歌吧！|Exams are over. Let's go and do karaoke!
-可能|他可能已经睡了，明天再说吧。|He's probably asleep already. Let's leave it till tomorrow.
+考试|考试考完了，我们去唱歌吧！|Exams are over. Let's go sing karaoke!
+可能|他可能已经睡了，明天再说吧。|He's probably asleep already. Let's leave it until tomorrow.
 可能|这不可能！他昨天还在这儿呢。|That's impossible! He was here just yesterday.
 快|你走得太快了，等等我！|You're walking too fast. Wait for me!
 快|时间过得真快，一年了。|Time flies. It's been a year already.
@@ -178,19 +178,19 @@
 快乐|跟你们在一起，我很快乐。|I'm happy when I'm with you all.
 快要|快要下雨了，我们回去吧。|It's about to rain. Let's head back.
 快要|飞机快要起飞了，我不说了。|The plane's about to take off. I have to hang up.
-裤子|你穿这条裤子跑步舒服吗？|Are those trousers comfortable for running?
-裤子|我的裤子小了，不能穿了。|My trousers are too small now. I can't wear them any more.
+裤子|你穿这条裤子跑步舒服吗？|Are those pants comfortable for running?
+裤子|我的裤子小了，不能穿了。|My pants are too small now. I can't wear them anymore.
 篮球|每个星期六我都去打篮球。|I play basketball every Saturday.
 篮球|他篮球打得真好，我们都想跟他学。|He's so good at basketball that we all want to learn from him.
 累|今天开了一天车，真累。|I've been driving all day. I'm worn out.
 累|你累不累？我们坐一会儿吧。|Are you tired? Let's sit down for a while.
 离|学校离你家有多远？|How far is the school from your home?
-离|离考试还有三天。|There are three days left till the exam.
+离|离考试还有三天。|There are three days left until the exam.
 里面|教室里面太热，我们去外面吧。|It's too hot in the classroom. Let's go outside.
-里面|电影院在商场里面，三楼。|The cinema's inside the shopping centre, on the third floor.
-楼|我家在十二楼，能看见很远。|I live on the twelfth floor, so I can see a long way.
+里面|电影院在商场里面，三楼。|The movie theater's inside the mall, on the third floor.
+楼|我家在十二楼，可以看得很远。|I live on the twelfth floor, so I can see a long way.
 楼|前面那个白色的楼是医院。|The white building up ahead is a hospital.
-路|这条路晚上没有车。|There's no traffic on this road at night.
+路|这条路晚上没什么车。|There's hardly any traffic on this road at night.
 路|我不认识路，你能来车站等我吗？|I don't know the way. Could you meet me at the station?
 绿茶|杭州的绿茶很有名。|Hangzhou's green tea is famous.
 绿茶|我买了绿茶送给老师。|I bought some green tea for my teacher.
@@ -198,14 +198,14 @@
 绿色|她的眼睛是绿色的，真漂亮。|Her eyes are green. They're beautiful.
 路上|我在去机场的路上，你到了吗？|I'm on my way to the airport. Are you there yet?
 路上|路上车太多，我晚到了一会儿。|There was too much traffic, so I got here a little late.
-旅游|你喜欢一个人旅游吗？|Do you like travelling alone?
+旅游|你喜欢一个人旅游吗？|Do you like traveling alone?
 旅游|我爸妈下周来上海旅游。|My parents are coming to visit Shanghai next week.
 慢|吃慢点儿，还有很多呢。|Eat more slowly, there's plenty left.
 慢|他做事慢，但是做得很好。|He works slowly, but he does things well.
 每|我每个月给家里打两次电话。|I call home twice a month.
 每|每个人都要介绍自己。|Everyone has to introduce themselves.
 没意思|一个人吃饭太没意思了。|Eating alone is so boring.
-没意思|这本书很没意思，我不看了。|This book is really boring. I'm giving up on it.
+没意思|这本书真没意思，我不看了。|This book is really boring. I'm giving up on it.
 门|门坏了，打不开。|The door's broken. It won't open.
 门|学校有两个门，你在哪个门？|The school has two gates. Which one are you at?
 门口|门口那个人是你同学吗？|Is that your classmate at the door?
@@ -224,21 +224,21 @@
 奶奶|奶奶不会用手机买东西。|Grandma doesn't know how to buy things on her phone.
 那么|你怎么那么高兴？|Why are you so happy?
 那么|外面没有那么冷。|It's not that cold outside.
-男孩儿|那个男孩儿踢球踢得真好。|That boy's really good at football.
+男孩儿|那个男孩儿踢球踢得真好。|That boy's really good at soccer.
 男孩儿|她有两个孩子，都是男孩儿。|She has two children, both boys.
 那样|别那样说，他会不高兴的。|Don't talk like that. He'll be upset.
 那样|我也想有他那样的朋友。|I wish I had a friend like him too.
 鸟|早上起来，我听见鸟在叫。|When I got up in the morning, I heard birds singing.
-鸟|那是什么鸟？颜色真漂亮。|What bird is that? The colours are beautiful.
+鸟|那是什么鸟？颜色真漂亮。|What bird is that? The colors are beautiful.
 女孩儿|前面那个女孩儿是我们班的。|The girl in front is in our class.
-女孩儿|那个女孩儿一个人来中国旅游。|That girl came travelling in China all on her own.
+女孩儿|那个女孩儿一个人来中国旅游。|That girl came to travel in China all by herself.
 旁边|坐在我旁边的是苏菲。|The person sitting next to me is Sophie.
 旁边|药店就在超市旁边。|The pharmacy's right next to the supermarket.
 跑|快跑，车来了！|Run, the bus is coming!
-跑|狗跑出去了，快去找！|The dog's run out. Go and find it, quick!
+跑|狗跑出去了，快去找！|The dog ran out. Go find it, quick!
 跑步|我不喜欢跑步，太累了。|I don't like running. It's too tiring.
 跑步|跑步的时候，她喜欢听歌。|She likes listening to music when she runs.
-票|我买了两张电影票，一起去吧。|I've bought two cinema tickets. Come with me.
+票|我买了两张电影票，一起去吧。|I bought two movie tickets. Come with me.
 票|火车票已经卖完了。|The train tickets have already sold out.
 前面|前面就是外滩，我们下车吧。|The Bund's just ahead. Let's get off.
 前面|他坐在教室最前面。|He sits at the very front of the classroom.
@@ -251,11 +251,11 @@
 妻子|这是我妻子，她在医院工作。|This is my wife. She works at a hospital.
 妻子|妻子生日那天，他送了很多花。|He gave his wife lots of flowers on her birthday.
 让|医生让我多休息。|The doctor told me to get more rest.
-让|妈妈不让我晚上喝咖啡。|My mum won't let me drink coffee in the evening.
+让|妈妈不让我晚上喝咖啡。|My mom won't let me drink coffee in the evening.
 肉|饺子里有肉吗？我不吃肉。|Is there meat in the dumplings? I don't eat meat.
 肉|去超市买点儿肉，晚上包饺子。|Get some meat at the supermarket. We're making dumplings tonight.
-商场|我在商场里走了三个小时。|I walked around the shopping centre for three hours.
-商场|新开的商场里有电影院和饭馆。|The new shopping centre has a cinema and restaurants.
+商场|我在商场里走了三个小时。|I walked around the mall for three hours.
+商场|新开的商场里有电影院和饭馆。|The new mall has a movie theater and restaurants.
 上来|你在楼下吗？快上来吧。|Are you downstairs? Come on up.
 上来|菜都上来了，大家吃吧！|The dishes are all here. Dig in, everyone!
 上面|票上面写着你的名字。|Your name's written on the ticket.
@@ -275,10 +275,10 @@
 手|你的手怎么这么冷？|Why are your hands so cold?
 手|他手里拿着一杯咖啡。|He's holding a cup of coffee.
 手表|我的手表快了五分钟。|My watch is five minutes fast.
-手表|这个手表是爷爷送给我的。|Grandpa gave me this watch.
+手表|这块手表是爷爷送给我的。|Grandpa gave me this watch.
 书包|你的书包里怎么都是吃的？|Why is your backpack full of food?
 书包|女儿的书包比她还大。|My daughter's school bag is bigger than she is.
-舒服|天气不冷不热，真舒服。|It's not too hot and not too cold. It's lovely.
+舒服|天气不冷不热，真舒服。|It's not too hot and not too cold. It feels great.
 舒服|不舒服就回家休息吧。|If you're not feeling well, go home and rest.
 送|我送你去车站吧。|Let me take you to the station.
 送|他送了我一本中文书。|He gave me a Chinese book.
@@ -290,7 +290,7 @@
 疼|你哪儿疼？头还是眼睛？|Where does it hurt? Your head or your eyes?
 题|第三题我不会做。|I don't know how to do question three.
 题|考试有五十个题，我没做完。|The exam had fifty questions and I didn't finish.
-踢|弟弟每天下午去踢足球。|My little brother goes to play football every afternoon.
+踢|弟弟每天下午去踢足球。|My little brother goes to play soccer every afternoon.
 踢|别踢我的椅子！|Stop kicking my chair!
 条|有一条狗在门口睡觉。|There's a dog asleep in the doorway.
 条|走这条路近，走那条路远。|This way's shorter; that way's longer.
@@ -304,16 +304,16 @@
 外面|外面是谁在唱歌？|Who's that singing outside?
 完|等我写完这些字再去。|Let me finish writing these characters before we go.
 完|咖啡喝完了，再来一杯吧。|I've finished my coffee. I'll have another.
-万|这个车十五万，比那个便宜。|This car is 150,000 yuan. It's cheaper than that one.
+万|这辆车十五万，比那辆便宜。|This car is 150,000 yuan. It's cheaper than that one.
 万|我们大学有三万多学生。|Our university has over thirty thousand students.
 忘|我忘了他叫什么名字。|I've forgotten his name.
 忘|我的手机忘在车上了。|I left my phone in the car.
 往|往左走还是往右走？|Do we go left or right?
 往|别往下看，看前面！|Don't look down. Look straight ahead!
 网上|网上说这家饭馆很不错。|People online say this restaurant's really good.
-网上|这条裤子我是在网上买的。|I bought these trousers online.
+网上|这条裤子我是在网上买的。|I bought these pants online.
 位|您好，请问几位？|Hello, how many of you are there?
-位|那位老师教过我妈妈。|That teacher once taught my mum.
+位|那位老师教过我妈妈。|That teacher once taught my mom.
 为什么|你为什么学汉语？|Why are you learning Chinese?
 为什么|这么好的工作，她为什么不要？|It's such a good job. Why doesn't she want it?
 洗|这些苹果洗过了，可以吃。|These apples have been washed. You can eat them.
@@ -333,15 +333,15 @@
 姓|您好，请问您贵姓？|Hello, may I ask your surname?
 姓|我们班有五个人姓王。|Five people in our class are surnamed Wang.
 姓名|请在这里写姓名和电话。|Please write your full name and phone number here.
-姓名|机票上的姓名不能写错。|The name on a plane ticket has to be correct.
+姓名|机票上的姓名不能写错。|The name on a plane ticket can't have any mistakes in it.
 洗手间|请问洗手间在几楼？|Excuse me, which floor is the bathroom on?
 洗手间|我去一下洗手间，你等我。|I'm just going to the bathroom. Wait for me.
 希望|希望明天不下雨。|I hope it doesn't rain tomorrow.
-希望|妈妈希望我回上海工作。|My mum hopes I'll go back to Shanghai to work.
+希望|妈妈希望我回上海工作。|My mom hopes I'll go back to Shanghai to work.
 眼睛|看了一天电脑，眼睛很累。|My eyes are tired from looking at a computer all day.
-眼睛|她的眼睛大大的，很好看。|She has lovely big eyes.
-颜色|你最喜欢什么颜色？|What's your favourite colour?
-颜色|这个颜色的花我没见过。|I've never seen flowers this colour.
+眼睛|她的眼睛大大的，很好看。|She has beautiful big eyes.
+颜色|你最喜欢什么颜色？|What's your favorite color?
+颜色|这个颜色的花我没见过。|I've never seen flowers this color.
 药|这个药饭后吃，一天两次。|Take this medicine after meals, twice a day.
 药|我不想吃药，睡一觉就好了。|I don't want to take medicine. I'll be fine after a sleep.
 药店|药店晚上还开着吗？|Is the pharmacy still open at night?
@@ -355,8 +355,8 @@
 阴|今天是阴天，可能会下雨。|It's overcast today. It might rain.
 阴|天阴了，快回家吧。|It's clouding over. Let's hurry home.
 因为|因为下雪，飞机晚到了三个小时。|The plane arrived three hours late because of the snow.
-因为|我没去，因为我不知道时间。|I didn't go because I didn't know what time it was on.
-一起|你想跟我们一起去旅游吗？|Do you want to come travelling with us?
+因为|我没去，因为我不知道时间。|I didn't go because I didn't know what time it was.
+一起|你想跟我们一起去旅游吗？|Do you want to come traveling with us?
 一起|我和王浩住在一起。|I live with Wang Hao.
 意思|我不是这个意思，你听我说。|That's not what I meant. Hear me out.
 意思|这个汉字有两个意思。|This character has two meanings.
@@ -373,7 +373,7 @@
 游泳|天太热了，我们去游泳吧。|It's so hot. Let's go swimming.
 游泳|妹妹是去年学会游泳的。|My little sister learned to swim last year.
 鱼|水里有好多小鱼！|There are so many little fish in the water!
-鱼|我爸爸最爱做鱼。|Fish is my dad's favourite thing to cook.
+鱼|我爸爸最爱做鱼。|Fish is my dad's favorite thing to cook.
 远|你家离地铁站远不远？|Is your place far from the metro station?
 远|太远了，我看不见上面的字。|It's too far away. I can't see the writing on it.
 运动|你喜欢什么运动？|What sports do you like?
@@ -393,18 +393,18 @@
 周|这周我要去三次医院。|I have to go to the hospital three times this week.
 周|周五晚上一起吃饭吧？|How about dinner together on Friday evening?
 准备|你准备好了吗？我们要走了。|Are you ready? We're leaving.
-准备|我准备明年去上海工作。|I'm planning to go and work in Shanghai next year.
+准备|我准备明年去上海工作。|I'm planning to go work in Shanghai next year.
 自己|这个菜是我自己做的。|I made this dish myself.
 自己|孩子四岁了，能自己穿衣服。|The child is four and can get dressed on his own.
 走|他已经走了，你明天再来吧。|He's already left. Come back tomorrow.
 走|从这儿走到外滩要多长时间？|How long does it take to walk to the Bund from here?
 走路|走路的时候别玩手机。|Don't play on your phone while you're walking.
 走路|爷爷走路比我还快。|Grandpa walks even faster than I do.
-最|这是我最喜欢的咖啡店。|This is my favourite café.
+最|这是我最喜欢的咖啡店。|This is my favorite café.
 最|我们家爸爸起得最早。|Dad gets up the earliest in our family.
 左|往左一点儿，好，别动！|A bit to the left. OK, hold still!
 左|他用左手写字。|He writes with his left hand.
 左边|左边的是我，右边的是我姐姐。|That's me on the left and my older sister on the right.
 左边|洗手间在教室左边。|The bathroom's to the left of the classroom.
-足球|看足球的时候，爸爸不让人说话。|Dad won't let anyone talk while he's watching football.
-足球|下雨天他们也出去踢足球。|They go out to play football even on rainy days.
+足球|看足球的时候，爸爸不让人说话。|Dad won't let anyone talk while he's watching soccer.
+足球|下雨天他们也出去踢足球。|They go out to play soccer even on rainy days.

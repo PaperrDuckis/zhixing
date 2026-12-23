@@ -6,7 +6,7 @@ Read basic hotel and ticket information
 Alex has been in China for months and has only seen Shanghai. 苏菲 thinks this is a scandal. The plan: Hangzhou, one weekend, four people, not much money.
 ## words
 过|guo|part|(after a verb) have done before; as a verb, guò: to cross, to pass|你吃过上海的小笼包吗？|Have you ever had Shanghai soup dumplings?|去过, 看过, 没吃过
-旅游|lǚyóu|v|to travel, to go sightseeing|爸爸妈妈明年想来中国旅游。|My parents want to come travelling in China next year.|去旅游, 旅游的人
+旅游|lǚyóu|v|to travel, to go sightseeing|爸爸妈妈明年想来中国旅游。|My parents want to come traveling in China next year.|去旅游, 旅游的人
 还是|háishi|conj|or (in questions); still; had better|你喝咖啡还是喝茶？|Would you like coffee or tea?|茶还是咖啡, 今天还是明天
 网上|wǎngshàng|n|online|这个杯子是网上买的，不贵。|I bought this mug online. It wasn't expensive.|在网上买, 网上说
 上网|shàngwǎng|v|to go online|飞机上现在也可以上网了。|You can go online on planes now, too.|上网看看, 上网买东西
@@ -15,18 +15,18 @@ Alex has been in China for months and has only seen Shanghai. 苏菲 thinks this
 酒店|jiǔdiàn|n|hotel|这家酒店的早饭很好吃。|The breakfast at this hotel is delicious.|住酒店, 大酒店
 间|jiān|mw|(for rooms)|我们四个人，要两间房间。|There are four of us, so we'd like two rooms.|一间房间, 两间教室
 有意思|yǒu yìsi|phr|interesting, fun|爷爷说的事都很有意思，我们都爱听。|Grandpa's stories are always interesting. We all love listening.|很有意思, 真有意思
-没意思|méi yìsi|phr|boring, dull|一个人看电影有点儿没意思。|Going to the cinema by yourself is a bit dull.|真没意思, 没什么意思
+没意思|méi yìsi|phr|boring, dull|一个人看电影有点儿没意思。|Going to the movies by yourself is a bit dull.|真没意思, 没什么意思
 ## story
 苏菲: 林安，你去过杭州吗？|Alex, have you been to Hangzhou?
 林安: 没去过。我就去过上海。|No. I've only been to Shanghai.
-苏菲: 什么？你来中国三个多月了！太没意思了！|What? You've been in China for over three months! That's so dull!
+苏菲: 什么？你来中国快三个月了！太没意思了！|What? You've been in China for almost three months! That's so dull!
 陈雨欣: 杭州我去过很多次，西湖很漂亮，坐火车一个小时就到。|I've been to Hangzhou lots of times. West Lake is beautiful, and it's only an hour by train.
-苏菲: 那我们下周六去吧！坐火车还是开车？|Then let's go next Saturday! Shall we take the train or drive?
+苏菲: 那我们下个月找一个周六去吧！坐火车还是开车？|Then let's pick a Saturday next month! Should we take the train or drive?
 王浩: 开车！我会开车！|Drive! I can drive!
 陈雨欣: 你在上海开过车吗？|Have you ever driven in Shanghai?
 王浩: 没开过……|No, I haven't…
 陈雨欣: 那坐火车。|The train it is.
-苏菲: 我们去一天还是两天？|Shall we go for one day or two?
+苏菲: 我们去一天还是两天？|Should we go for one day or two?
 陈雨欣: 一天或者两天都可以。林安，你上网看看酒店贵不贵。|One or two, either's fine. Alex, go online and see whether hotels are expensive.
 林安: 网上说，周六一间房间六百块，两间一千二。|It says online that a room is six hundred on Saturday. Twelve hundred for two.
 王浩: 一天！去一天！晚上回来睡觉！|One day! We go for one day and come home to sleep!
@@ -67,8 +67,8 @@ Alex has been in China for months and has only seen Shanghai. 苏菲 thinks this
 ## translate
 Have you ever eaten Shanghai food?|你吃过上海菜吗？/ 你吃过上海菜没有？/ 你有没有吃过上海菜？
 I've been to Beijing twice.|我去过两次北京。/ 我去过北京两次。/ 北京我去过两次。
-Shall we go by train or by plane?|我们坐火车去还是坐飞机去？/ 我们坐火车还是坐飞机？/ 我们坐火车还是飞机去？/ 我们坐火车还是坐飞机去？/ 我们坐火车去还是飞机去？
-Saturday or Sunday are both fine.|星期六或者星期天都可以。/ 周六或者周日都可以。/ 星期六或者星期日都可以。/ 周六或者周日都行。/ 星期六或者星期天都行。
+Should we go by train or by plane?|我们坐火车去还是坐飞机去？/ 我们坐火车还是坐飞机？/ 我们坐火车还是飞机去？/ 我们坐火车还是坐飞机去？/ 我们坐火车去还是飞机去？
+Either Saturday or Sunday is fine.|星期六或者星期天都可以。/ 周六或者周日都可以。/ 星期六或者星期日都可以。/ 周六或者周日都行。/ 星期六或者星期天都行。/ 星期六、星期天都可以。/ 周六周日都可以。/ 周六、周日都行。
 I bought the tickets online.|我在网上买了票。/ 我在网上买票了。/ 票我在网上买了。/ 票是我在网上买的。/ 我在网上买的票。
 ## culture
 Buying train tickets|Train tickets in China are linked to your ID, so you need your passport number when you book, and you show the passport itself at the station if you don't have a Chinese ID card. Most people buy on the railway's official app, 12306, or on travel sites that charge a small fee. There's usually no paper ticket. Tickets go on sale about two weeks ahead, and seats for public holidays and Friday evenings can sell out within minutes. Hangzhou is roughly an hour from Shanghai on a fast train, which is why so many people do it as a day trip.
@@ -80,14 +80,14 @@ Message two friends to suggest a trip next weekend. Offer two choices of place a
 title: 杭州，住哪儿好？|Where to stay in Hangzhou|hotel listings
 西湖大酒店|West Lake Grand Hotel
 从酒店走五分钟就到西湖。房间很大，早饭很好吃。|Five minutes on foot to West Lake. Large rooms and an excellent breakfast.
-周末一间九百八十块，周一到周四七百二十块。|¥980 a room at weekends, ¥720 Monday to Thursday.
+周末一间九百八十块，周一到周四七百二十块。|¥980 a room on weekends, ¥720 Monday to Thursday.
 住过的人说：“什么都好，就是太贵了！”|Guest comment: "Everything was lovely, it's just too expensive!"
 小绿家|Little Green House
 一家很小的酒店，就八间房间。离西湖有点儿远，但是坐公交车两站就到。|A tiny hotel with only eight rooms. A little way from the lake, but only two stops by bus.
-一间二百六十块，周末也不贵。没有早饭，楼下有饭馆。|¥260 a room, and no more at weekends. No breakfast, but there's a restaurant downstairs.
+一间二百六十块，周末也不贵。没有早饭，楼下有饭馆。|¥260 a room, and no more on weekends. No breakfast, but there's a restaurant downstairs.
 住过的人说：“老板教我们喝绿茶，真有意思！我们下次还来。”|Guest comment: "The owner taught us about green tea. Really interesting! We'll be back."
-火车站酒店|Railway Station Hotel
-就在杭州火车站旁边，早上坐火车的人住这儿最好。|Right beside Hangzhou railway station. Ideal if you have a morning train.
+火车站酒店|Train Station Hotel
+就在杭州火车站旁边，早上坐火车的人住这儿最好。|Right beside Hangzhou train station. Ideal if you have a morning train.
 一间三百五十块，有早饭。|¥350 a room, breakfast included.
 住过的人说：“晚上车多，睡得不太好。”|Guest comment: "Lots of traffic at night. I didn't sleep very well."
 您想住哪一家？网上买，便宜二十块！|Which would you like? Book online and save ¥20!
@@ -95,14 +95,14 @@ title: 杭州，住哪儿好？|Where to stay in Hangzhou|hotel listings
 ? 哪家酒店离西湖最近？|Which hotel is closest to West Lake?
 - 小绿家|Little Green House
 + 西湖大酒店|West Lake Grand Hotel
-- 火车站酒店|Railway Station Hotel
+- 火车站酒店|Train Station Hotel
 = 走五分钟就到西湖. 小绿家 is two bus stops away.
 ? 住过小绿家的人觉得什么有意思？|What did the guest at Little Green House find interesting?
 - 楼下的饭馆|The restaurant downstairs
 - 坐公交车去西湖|Taking the bus to the lake
 + 跟老板学喝绿茶|Learning about green tea from the owner
 = 老板教我们喝绿茶，真有意思！
-? 在网上买，火车站酒店一间多少钱？|How much is a room at the Railway Station Hotel if you book online?
+? 在网上买，火车站酒店一间多少钱？|How much is a room at the Train Station Hotel if you book online?
 + 三百三十块|330 yuan
 - 三百五十块|350 yuan
 - 三百七十块|370 yuan

@@ -1,0 +1,59 @@
+## a
+scene: A few days before the talk, Alex asks Teacher Li about something he has wondered about for a long time.
+林安: 李老师，我下周去雨欣的学院谈师生关系，想先问您一个问题。|Teacher Li, next week I'm giving a talk about teachers and students at Yuxin's school. I'd like to ask you something first.
+李老师: 问吧。是语法的问题，还是功课的问题？|Go ahead. Is it about grammar or about homework?
+林安: 都不是。跟美国相比，这儿的学生为什么从来不叫老师的名字？|Neither. Compared with the US, why do students here never call teachers by their names?
+李老师: 你想叫我的名字？|You want to call me by my name?
+林安: 不是不是！我就是想知道，要是我这么跟您打招呼，会怎么样。|No, no! I just want to know what would happen if I said hello to you that way.
+李老师: 你可以试试。|You could try.
+林安: ……我不敢。|… I don't dare.
+李老师: 你看，这就是区别。|There you are. That's the difference.
+林安: 老师，说实话，我上了一年您的课，还不知道您叫什么名字。|To be honest, Teacher Li, I've been in your class for a year and I still don't know your first name.
+李老师: 第一节课，我写在黑板上了。|I wrote it on the board in the first class.
+林安: 那天我既紧张又困，什么都没记住。|I was both nervous and sleepy that day. I didn't remember a thing.
+李老师: 课程表上也有。来问我，不如自己去查。这也是教育。|It's on the course schedule too. Looking it up yourself is better than asking me. That's education too.
+? 林安想问李老师什么？|What does Alex ask Teacher Li about?
+- 一个语法问题|A grammar point
+- 怎么准备功课|How to do his homework
++ 学生为什么不叫老师的名字|Why students don't use teachers' names
+= He says 都不是 to grammar and homework, then asks about names.
+? 林安试着叫老师的名字了吗？|Does Alex try calling him by his name?
++ 没有，他不敢|No, he doesn't dare
+- 叫了，老师很高兴|Yes, and the teacher is pleased
+- 叫了，可是叫错了|Yes, but he gets it wrong
+= 我不敢. And as it turns out, he doesn't know the name either.
+? 林安要怎么知道李老师的名字？|How will Alex find out Teacher Li's name?
+- 李老师写给他|Teacher Li writes it down for him
++ 自己去看课程表|By checking the course schedule himself
+- 去问陈雨欣|By asking Chen Yuxin
+= 课程表上也有。来问我，不如自己去查.
+## c
+scene: After the talk the dean keeps his word and takes everyone to the cafeteria.
+院长: 大家随便点，别客气。|Order whatever you like, everyone. Don't be shy.
+王浩: 谢谢院长！两份红烧肉，一份鱼，再来三碗米饭。|Thank you, sir! Two orders of braised pork, one fish, and three bowls of rice.
+陈雨欣: 王浩！院长请客，不是请一个球队！|Wang Hao! He's treating us, not a whole team!
+院长: 没关系，学体育的，多吃一点儿很科学。|It's fine. He studies sports. Eating a lot is perfectly scientific.
+林安: 院长，您平常也在食堂吃吗？|Do you usually eat in the cafeteria too, sir?
+院长: 天天来。坐在这儿，能听见学生说真话。|Every day. If you sit here, you can hear what students really think.
+苏菲: 他们都说什么？|What do they say?
+院长: 昨天有个学生说：“高教授的课，预习不如自习，自习不如睡觉。”|Yesterday one student said, "With Professor Gao's class, studying on your own beats preparing for it, and sleeping beats studying."
+林安: 哈哈，那高教授知道吗？|Haha, does Professor Gao know?
+院长: 我就是高教授。|I am Professor Gao.
+旁白: 桌子上安静了三秒。|The table goes quiet for three seconds.
+王浩: 院长，我感觉，您的课既能学到知识，又能休息好，十分难得！|Sir, my feeling is that your class gives people both knowledge and a good rest. That's very rare!
+院长: 你比那个学生会说话。再来一碗？|You put it better than that student did. Another bowl?
+? 院长为什么常常在食堂吃饭？|Why does the dean often eat in the cafeteria?
+- 那儿的菜最好吃|The food there is the best
++ 能听见学生的真话|He can hear what students really think
+- 他要看着学生预习|To make sure students prepare for class
+= 坐在这儿，能听见学生说真话.
+? 那个学生觉得高教授的课怎么样？|What does that student think of Professor Gao's class?
+- 太难了，要先预习|It's hard, so you must prepare
+- 很有意思|It's fascinating
++ 没意思，不如睡觉|It's dull: you might as well sleep
+= 预习不如自习，自习不如睡觉: each option beats the one before.
+? 高教授是谁？|Who is Professor Gao?
++ 就是院长自己|The dean himself
+- 院长的老师|The dean's teacher
+- 院长的一个朋友|A friend of the dean's
+= 我就是高教授.

@@ -505,7 +505,7 @@ hint: Nobody cares how well you sing. A joke about yourself, a duet or a chorus 
 > 没有，就是有点儿累。你们先唱，我坐一会儿。|Say no, you're just tired: they should go on while you sit for a bit.|2|end-rest|就是…… shrinks the problem, and 你们先唱 keeps the party moving. Nobody loses face.
 > 说真的，我不喜欢别人逼我唱歌。|Say that honestly, you don't like being made to sing.|1|end-sorry|A fair boundary, and 说真的 marks it as serious. It's best said quietly to one person, as you're doing now, not to the whole room.
 @duet 同事: 没问题，我跟你一起唱！准备好了吗？|No problem, I'll sing with you! Ready?
-> 等一下，让我先喝口水。|Ask for a moment to have some water.|1|after|A good way to buy ten seconds. 让我先…… is useful whenever people are rushing you.
+> 等一下，让我先喝点儿水。|Ask for a moment to have some water.|1|after|A good way to buy ten seconds. 让我先…… is useful whenever people are rushing you.
 > 准备好了！要是跑调了，就是你的错。|Say you're ready, and any wrong notes are your partner's fault.|2|after|要是……就…… sets up the joke, and now you're a team. The singing hardly matters.
 @after 同事: 唱得不错嘛！再来一首？|That was pretty good! One more?
 > 不了不了，话筒给你，我也想听你唱！|Decline, hand over the microphone, and say you want to listen now.|2|end-good|You leave while they still want more, and pass the attention on. That's perfect KTV manners.
@@ -691,3 +691,249 @@ hint: Say exactly what he did. Then offer something of about the same size, with
 @end-word! 刘杰: 看见？看见什么？……我去问问周经理吧。|See? See what? … I'll go and ask the manager.|He's more confused than before. When you explain English, give the intention, not the dictionary.
 @end-pay! 刘杰: 哦……好，我转给你。|Oh… OK, I'll send it to you.|You bring the noodles, he pays, and last night's favour is still waiting to be returned.
 @end-alone! 刘杰: 行。|Fine.|He puts his headphones on. The next table you have to rebuild will be a long one.
+
+# s-o2-breakup
+title: 分手以后|After the break-up
+place: apartment        cat: social
+level: 4
+npc: 王浩
+background: You come home with takeaway. 王浩 is on the sofa in the dark, and for the first time since you met him, he isn't hungry.
+goal: Help him talk, and don't make it worse with quick fixes.
+words: 分手|to break up, 难受|to feel awful, 拉黑|to block someone, 陪|to keep someone company
+hint: Ask, listen, stay. Proverbs and solutions can wait until tomorrow.
+@start 王浩: 我没事，就是不想吃饭。|I'm fine. I just don't feel like eating.
+> 那你的饭我吃了？|Ask if you can have his food, then.|1|joke|On any other day, this is exactly how you two talk. Tonight you've missed the biggest warning sign he has.
+> 你不想吃饭？那肯定有事。出什么事了？|Say that if he's not eating, something's wrong, and ask what's happened.|2|tell|You noticed what's different about him, and that shows more care than 你怎么了 alone.
+> 你看起来很糟糕。|Tell him he looks terrible.|0|tell|It comes from "you look terrible", but here it sounds like a verdict. People say 你脸色不太好, "you don't look well".
+@joke 王浩: 吃吧，吃吧……反正我也吃不下。|Go ahead… I can't eat anyway.
+> 太好了，那我不客气了！|Say great, you'll help yourself.|0|tell|王浩 giving away food is an emergency. You're two mouthfuls in when he says the next sentence.
+> 等等，你是认真的？到底怎么了？|Stop: is he serious? Ask what's really going on.|2|tell|到底 says "tell me the real reason". Going from joking to serious in one breath is what friends do.
+@tell 王浩: ……我们分手了。她说两个人离得太远，看不到以后。|…We've broken up. She said we're too far apart, and she can't see a future.
+> 那你是不是做错什么了？|Ask if he did something wrong.|0|blame|You may just want the facts, but he'll hear "it's your fault". Ask how he is before you ask why.
+> 天下好女孩多的是，再找一个！|Say there are plenty of nice girls, he'll find another.|0|stock|A very common line, and it rarely helps. He isn't short of girls, he misses one.
+> 唉，你心里一定很难受。想说说吗？|Say he must feel awful, and ask if he wants to talk.|2|talk|You name the feeling and leave the door open. 想说说吗？ lets him say no, too.
+@stock 王浩: 我不想再找一个。我现在就是难受。|I don't want to find another one. I just feel awful right now.
+> 时间长了就好了。|Tell him it gets better with time.|1|talk|True, and people do say it. But it's about some future 王浩, and the one on the sofa needs company tonight.
+> 是我不会说话。你难受就难受，我在这儿呢。|Say you put it badly: he can feel as bad as he likes, you're here.|2|talk|你难受就难受 gives him permission to be sad. 我在这儿呢 is perhaps the most useful sentence tonight.
+@blame 王浩: 你也觉得是我的错？|You think it's my fault too?
+> 一个巴掌拍不响嘛。|Say it takes two hands to clap.|0|end-shut|The proverb means both sides share the blame. True of many arguments, and terribly timed.
+> 不是！我就是想知道发生了什么。你慢慢说。|Say no, you only wanted to know what happened, and tell him to take his time.|2|talk|A fast 不是, your real reason, then room for him to talk. 慢慢说 is much kinder than 快说.
+@talk 王浩: 其实她说得也有道理。可我刚才差点儿又给她发消息。|What she said makes sense, actually. But just now I nearly messaged her again.
+> 把她拉黑吧，一了百了。|Tell him to block her and be done with it.|1|night|Decisive, and some friends would say it. It's a big step to push on someone an hour after a break-up, though.
+> 想说的先写下来，别发，明天再看。|Suggest writing it down, not sending it, and looking at it tomorrow.|2|night|You don't forbid the feeling, you delay the button. Putting 先 and 明天再 together makes it sound doable.
+> 想发就发啊！|Tell him to send it if he wants to.|0|sent|想……就…… is supportive in most situations. Late at night after a break-up, a friend's job is the opposite.
+@sent 王浩: 我发了……她回了一个“嗯”。|I sent it… She replied with one "Mm".
+> 唉。手机给我，今天晚上我替你拿着。|Sigh, and offer to look after his phone tonight.|2|night|Practical and kind. 替你拿着 means you're doing it for him, not to him.
+> “嗯”是同意的意思吗？|Ask whether "Mm" means she agrees.|0|night|A single 嗯 in a chat can feel very cold. It's an interesting question for another day.
+@night 王浩: 唉，不说了。你今天晚上有事吗？|Ah, enough about that. Are you doing anything tonight?
+> 没事。走，出去走走，不说话也行。|Say no, and suggest a walk, no talking required.|2|end-walk|不说话也行 is the kindest part. He gets company without having to perform for it.
+> 没事，走，咱们去喝个够！|Say no, let's go and drink our fill.|1|end-drink|He might say yes, and it's a classic. But alcohol, sadness and a phone in his pocket make a bad team.
+> 我明天考试，不过现在能陪你一个小时。|Say you've an exam tomorrow, but you can give him an hour now.|2|end-hour|An honest limit is better than a distracted evening. 陪 is the word that matters: you're there for him.
+@end-walk! 王浩: 走。……要是路过老张面馆，就进去坐坐吧。|Let's go. … If we happen to pass Lao Zhang's, we could stop in.|You walk for an hour and hardly speak. At ten he orders a large bowl. He's going to be all right.
+@end-hour! 王浩: 一个小时够了。你先吃饭吧，都凉了。|An hour's plenty. Eat your food first, it's gone cold.|He talks for fifty minutes, then sends you off to study. Before bed he eats half your takeaway, which is a good sign.
+@end-drink! 王浩: 行……我手机先放你那儿。|OK… You'd better hold on to my phone.|He's wiser than your plan. Tomorrow both of you will have headaches, but at least no messages were sent.
+@end-shut! 王浩: ……我睡了。|…I'm going to bed.|His door closes. Tomorrow morning, skip the proverbs and leave breakfast outside it.
+
+# s-o2-foreigner
+title: “这是我们的老外！”|Introduced as "the foreigner"
+place: apartment        cat: social
+level: 4
+npc: 主人
+background: 陈雨欣 has brought you to a housewarming. Your host, a cheerful friend of hers whom you've never met, takes you by the shoulder and turns to a room full of strangers.
+goal: Become a person with a name, without making your host feel told off.
+words: 老外|foreigner (informal), 恶意|ill will, 歧视|discrimination, 双木林|the 林 made of two 木
+hint: 老外 is informal and usually meant neutrally, though people differ in how they feel about it. The quickest cure is to give them something better to call you.
+@start 主人: 大家看，这是雨欣带来的老外！他会说中文！|Look, everyone, this is the foreigner Yuxin's brought! He speaks Chinese!
+> 我不叫老外。|Say your name isn't "foreigner".|1|name|You're right, and the sentence is fine. But as your first words to a full room, with no smile, they come out like a slap.
+> 大家好，我叫林安，学商科的，雨欣天天给我改作文。|Say hello, give your name and subject, and mention that Yuxin corrects your essays.|2|show|You simply overwrite the label: a name, a fact and a funny detail. Now people have three things to ask about.
+> 对，我是老外，你们都是老内！|Say yes, and all of you are "lao nei".|2|laugh|老内 is a joke word built from 外 and 内, "outside" and "inside". It points at the label and lets everyone laugh at it together.
+@name 主人: 哎，我没有恶意啊，大家都这么说。|Hey, I didn't mean any harm, everybody says it.
+> “老外”这个词就是歧视。|Say that the word 老外 is discrimination.|0|tense|歧视 is a very strong charge. Most people use 老外 casually, and foreigners themselves disagree about it. Say what you prefer instead of passing sentence.
+> 我知道。不过叫我林安吧，我也想记住你的名字。|Say you know, but to call you 林安, and you'd like to learn your host's name too.|2|show|You accept the intention and still ask for the change. Wanting a name in return makes it a trade, not a complaint.
+> 没事没事，随便叫。|Say it's fine, they can call you anything.|1|show|The mood recovers, but you've given away the thing you wanted. Only say it if you truly don't mind.
+@laugh 主人: 哈哈哈，“老内”！我得记下来。那你叫什么？|Hahaha, "lao nei"! I have to write that down. So what's your name?
+> 林安，双木林，安静的安。不过我一点儿都不安静。|Explain the characters of your name, and add that you're not quiet at all.|2|show|双木林 is how people say which 林 it is. A joke about your own name makes it easy to remember.
+> 你就叫我老外吧。|Say to just call you the foreigner.|1|show|You had just got a stranger to ask for your name! Modesty has its moments, but this isn't one.
+@tense 主人: 歧视？没这么严重吧……|Discrimination? Surely it's not that serious…
+> 可能我说重了。我就是更喜欢别人叫我的名字。|Say you may have put it too strongly: you just prefer being called by your name.|2|show|说重了 takes back the force, not the point. A personal preference is something nobody can argue with.
+> 就是这么严重。|Say it is that serious.|0|end-cold|You may feel it deeply, but a stranger's living room is a hard place to win this argument. Say what you'd like people to do instead.
+@show 主人: 好好好！来，给大家说几句中文听听！|All right, all right! Come on, say a few words of Chinese for us!
+> 我不是来表演的。|Say you're not here to perform.|0|end-cold|A fair feeling, but your host is clumsy, not cruel. A light reply makes the same point and keeps the evening.
+> 我刚才说的是什么？法语吗？|Ask what you've been speaking until now: French?|2|think|A joke with a point: you've been speaking Chinese all along. People laugh, and they notice.
+> 你好，谢谢，多少钱，太贵了，再见。|Say, deadpan: hello, thanks, how much, too expensive, goodbye.|2|think|You perform the tourist phrasebook with a straight face. Laughing at the request is a stylish way to grant it.
+@think 主人: 哈哈，你真逗！哎，那你觉得中国人怎么样？|Haha, you're hilarious! So, what do you think of Chinese people?
+> 中国人都特别热情。|Say Chinese people are all very warm.|1|life|A compliment, but it does to 1.4 billion people what "the foreigner" did to you. Talk about the ones you know.
+> 十几亿人呢，我才认识几十个！雨欣嘛，有点儿凶。|Say there are over a billion and you've met a few dozen. Yuxin, though, is a bit fierce.|2|life|You turn an impossible question into a personal one, and tease the friend who brought you. 嘛 marks her as the new topic.
+@life 主人: 哈哈，雨欣，你听见了吗？说真的，你平时除了学习还干什么？|Haha, Yuxin, did you hear that? Seriously, what do you do besides study?
+> 你们中国人平时都干什么？|Ask what "you Chinese people" usually do.|0|end-line|你们中国人 draws the line you've spent ten minutes rubbing out. Just ask the person in front of you: 你呢？
+> 打羽毛球，每次都输给我室友。你打吗？|Say you play badminton and always lose to your room-mate, and ask if your host plays.|2|end-friend|A hobby, a small failure and a question. That's how strangers find something in common.
+> 跟大家一样，上课，写作业，抱怨食堂。|Say the same as everyone: classes, homework, complaining about the canteen.|2|end-same|跟大家一样 does quiet work here. Complaining about canteen food may be the most international hobby there is.
+@end-friend! 主人: 打啊！星期天我们正好缺一个人，你来不来？|I do! We happen to be one short on Sunday. Are you coming?|Nobody's said 老外 for a while. As of Sunday, you're the badminton player who always loses.
+@end-same! 主人: 哈哈哈，哪个学校的食堂都一样！来，坐这儿，喝什么？|Hahaha, canteens are the same everywhere! Come and sit here. What are you drinking?|Within ten minutes you're comparing the worst canteen dishes with three people, and nobody's asked you to perform again.
+@end-line! 主人: 我们？也就是上班、睡觉啊……你先坐，我去拿喝的。|Us? Just work and sleep, I suppose… Have a seat, I'll get some drinks.|The talk runs dry. It was going so well until 你们 met 我们.
+@end-cold! 主人: 啊，对不起对不起。那你随便坐吧。|Oh, sorry, sorry. Well, have a seat wherever you like.|Your host is embarrassed and avoids you all evening. You had a point, but the room only remembers the chill.
+
+# s-o2-wedding
+title: 一桌陌生人|A wedding table of strangers
+place: restaurant        cat: social
+level: 4
+npc: 阿姨
+background: 王浩's cousin is getting married and 王浩 has disappeared to help. You've been put at a round table with nine people you've never seen. The woman beside you is looking at you with great interest.
+goal: Hold your own at a table of strangers and offer the couple a proper good wish.
+words: 新郎|groom, 新娘|bride, 喜糖|wedding sweets, 百年好合|a hundred years of harmony
+hint: Explain your link to the couple, wait before you start eating, and have one good wish ready.
+@start 阿姨: 你是新郎的朋友，还是新娘的朋友？|Are you a friend of the groom or the bride?
+> 我谁都不认识。|Say you don't know anybody.|0|nobody|You mean at this table, but you've just said you don't know the couple either. Add 这一桌, "at this table".
+> 新郎。|Say the groom.|1|side|Correct, and rather like a police interview. Give her the connection: people at weddings collect them.
+> 都不是！新郎的表弟是我室友。您是哪边的亲戚？|Neither: the groom's cousin is your room-mate. Ask which side she's from.|2|side|A clear link and a question back. 哪边的 is how you ask whose family someone belongs to.
+@nobody 阿姨: 啊？那你是怎么进来的？|What? Then how did you get in?
+> 从那个门进来的。|Say you came in through that door.|0|side|She's asking how come you're here, not which door you used. 怎么 can mean "by what route" or "how come", and context decides.
+> 我是说，这一桌我谁都不认识！新郎的表弟是我室友。|Explain that you meant this table, and that the groom's cousin is your room-mate.|2|side|我是说…… is the best repair tool you have. The mistake even gave her something to laugh about.
+@side 阿姨: 哈哈，好！我是新娘的大姨。来，吃喜糖！你红包包了多少啊？|Haha, good! I'm the bride's eldest aunt. Here, have a sweet! How much did you put in your red envelope?
+> 您包了多少？|Ask how much she put in.|1|wish|Turning the question round works among friends. With an older stranger it's a bit cheeky, so do it with a big smile.
+> 跟我室友商量过的，一点儿心意。|Say you talked it over with your room-mate, and it's just a token.|2|wish|You show you took it seriously without giving a number. 一点儿心意 politely closes the topic.
+> 我没包，要包吗？|Say you didn't give one, and ask if you should have.|0|wish|Honest, but the whole table heard. Guests normally do give one, so check with whoever invited you before the day.
+@wish 阿姨: 心意到了就行！哎，新郎新娘来敬酒了，你会说祝福的话吗？|It's the thought that counts! Oh, the bride and groom are coming round to toast. Do you know what to wish them?
+> 恭喜你们结婚快乐！|Offer: "Congratulations you happy wedding!"|1|fish|Two phrases stuck together. Say 恭喜你们！ or 新婚快乐！ They'll smile either way.
+> 祝你们百年好合！|Offer: "A hundred years of happiness together!"|2|fish|A classic wedding wish, four characters, right for every couple. One good phrase is all you need.
+> 祝你们早生贵子！|Offer: "May you soon have a child!"|1|fish|Traditional, and you'll hear it from relatives. From a young guest who doesn't know the couple's plans, 百年好合 is safer.
+@fish 阿姨: 好，好，他们可高兴了！哎，这条鱼你怎么不吃？不合胃口？|Good, good, they were delighted! Oh, why aren't you having any fish? Not to your taste?
+> 有头的鱼我不敢吃。|Say you daren't eat a fish that still has its head.|0|bones|A whole fish is one of the proud dishes of a banquet, so this sounds like a complaint. Make it about your skills instead: 我不太会吃鱼.
+> 我在等您先动筷子呢。|Say you're waiting for her to start first.|2|match|Waiting for the older people to start is good manners, and saying so in this playful way makes her very happy.
+> 我不太会吐刺，怕出丑。|Admit you're bad with fish bones and afraid of looking silly.|2|bones|Honest and a little funny. Plenty of people at that table worry about bones too.
+@bones 阿姨: 这有什么！来，阿姨给你夹一块没刺的。|That's nothing! Here, let me give you a piece without bones.
+> 不用不用，我自己来！|Say no need, you'll help yourself.|1|match|Normal politeness, but it's already in your bowl. Accept it: putting food in your bowl is her way of welcoming you.
+> 谢谢阿姨！您也吃，别光照顾我。|Thank her, and tell her to eat too instead of only looking after you.|2|match|别光照顾我 sends the care back in her direction. You'll get the best piece of everything from now on.
+@match 阿姨: 哎，你们那儿结婚，也这么热闹吗？|So, are weddings this lively where you come from?
+> 我参加过的那几次，没有这么吵。|Say the ones you've been to weren't this noisy.|0|end-noise|She said 热闹, "lively", which is praise. You answered with 吵, "noisy", which is a complaint. Same volume, opposite feeling.
+> 每家不一样。我表姐的婚礼，一共才二十个人。|Say every family's different, and your cousin's wedding had only twenty people.|2|end-small|You avoid speaking for a whole country and give a real example, with a number she'll find surprising.
+> 热闹！吃完饭大家还要跳舞，跳得都很难看。|Say they are: everyone dances after dinner, very badly.|2|end-dance|You pick up her word and add a picture. 都很难看 includes you, so nobody's insulted.
+@end-dance! 阿姨: 跳舞？那咱们也跳！来，你教我！|Dancing? Then let's dance too! Come on, teach me!|When 王浩 finally comes back, you're teaching the bride's aunt to dance between two tables, and everyone's filming.
+@end-small! 阿姨: 二十个？我们光亲戚就一百多！你结婚，阿姨来给你凑热闹！|Twenty? We've over a hundred in relatives alone! When you get married, I'll come and join the fun!|You arrived knowing nobody and leave with a pocket full of sweets and a volunteer for your own wedding.
+@end-noise! 阿姨: 吵？结婚嘛，就是要热闹！来，吃菜，吃菜。|Noisy? It's a wedding, it's meant to be lively! Here, eat, eat.|She forgives you by filling your bowl. Next time, save 吵 for the building site and 热闹 for the party.
+
+# s-o2-funny-story
+title: 四十八包纸巾|Telling a funny story
+place: cafe        cat: social
+level: 4
+npc: 陈雨欣
+background: Yesterday you ordered tissues online. You thought 一件 meant one packet. In that shop it meant one case. 陈雨欣 sees you grinning at your phone.
+goal: Tell the story so that the funny part comes last.
+words: 纸巾|tissues, 一件|one item; one case (in shipping), 丢人|embarrassing, 退货|to return goods
+hint: Set-up, detail, punchline. Don't give the ending away, and don't start with breakfast.
+@start 陈雨欣: 你笑什么呢？一个人傻笑半天了。|What are you laughing at? You've been sitting there grinning for ages.
+> 昨天我干了一件特别丢人的事，你听我说。|Say you did something really embarrassing yesterday, and ask her to listen.|2|hook|丢人 promises that the joke is on you, and that's the kind of story people want. 你听我说 gets you the floor.
+> 没什么，你听不懂的。|Say it's nothing, she wouldn't get it.|0|pry|It sounds as if you're calling her slow. If it's hard to explain, say 说来话长, "it's a long story".
+> 我给你讲一个特别特别好笑的笑话！|Announce a very, very funny joke.|1|hook|Now it has to be extremely funny. Also, a 笑话 is usually a made-up joke. For something that really happened, say 一件好笑的事.
+@pry 陈雨欣: 你不说，我就更想知道了。快说！|If you won't say, I want to know even more. Come on!
+> 好吧，不过你得保证不写进你的文章里。|Agree, but she has to promise it won't end up in one of her articles.|2|hook|Asking for secrecy makes any story more interesting, and the detail is just for her: she studies journalism.
+> 真没什么，就是买了点儿东西。|Insist it's nothing, you just bought something.|1|hook|She's asking to hear it and you're making it smaller. Being modest about a story kills it.
+@hook 陈雨欣: 好，我准备好了，说吧！|OK, I'm ready, go!
+> 我买了四十八包纸巾，因为我看错了。|Say you bought forty-eight packs of tissues because you misread something.|0|spoilt|The best part went first, and there's nowhere left to go. In a story, the number should be the last thing she hears.
+> 昨天我七点起床，然后刷牙，然后吃早饭，然后……|Begin with getting up at seven, then brushing your teeth, then breakfast, then…|0|slow|A chain of 然后 is a timetable, not a story. Start one minute before things go wrong.
+> 我上网买纸巾，就想买一包，所以数量写了“一件”。|Say you wanted just one packet, so you ordered 一件.|2|set|Short, clear and innocent. Anyone who shops online here can already feel the disaster coming, and you haven't said a thing.
+@spoilt 陈雨欣: 四十八包？！等等，等等，你从头说！|Forty-eight?! Wait, wait, start from the beginning!
+> 就这些，说完了。|Say that's it, the end.|0|end-flat|She's asked for the story and you've closed the shop. 从头说 is a gift: take the second chance.
+> 我以为“一件”就是一包，谁知道是一整箱！|Say you thought 一件 was one packet, but who knew it was a whole case!|2|door|以为 is for something you believed wrongly, and 谁知道 delivers the surprise. Together they rescue the story.
+@slow 陈雨欣: 等一下，这件事跟刷牙有关系吗？|Hang on, does this have anything to do with brushing your teeth?
+> 有，你别急！然后我喝了一杯牛奶……|Say yes, be patient, and then you had a glass of milk…|0|end-flat|She's told you, kindly, that she's lost. When a listener asks where it's going, jump ahead.
+> 没关系！重点是，我在网上买了“一件”纸巾。|Say no: the point is that you bought 一件 tissues online.|2|set|重点是 is an emergency exit from any long story. You're back on track in one sentence.
+@set 陈雨欣: 一件？不会吧……然后呢？|One 件? Oh no… And then?
+> 然后来了很多纸巾。|Say then a lot of tissues came.|1|door|All the facts and none of the fun. How many? Who carried them? One picture is worth more than 很多.
+> 你猜怎么着？快递员打电话问我：“你家有电梯吗？”|Say guess what: the courier rang and asked, "Does your building have a lift?"|2|door|你猜怎么着 holds the moment, and the courier's question lets her work out the ending for herself. That's real comic timing.
+@door 陈雨欣: 哈哈哈！整整一箱！那王浩看见了，什么反应？|Hahaha! A whole case! So how did Wang Hao react when he saw it?
+> 他看了半天，问我：“你打算哭多久？”|Say he stared for ages, then asked, "How long are you planning to cry?"|2|after|Quote people directly and pause before the line. 问我 plus his exact words beats any description.
+> 他很惊讶。|Say he was surprised.|1|after|An adjective tells her about the feeling, and his words would let her hear it. What did he say?
+@after 陈雨欣: 笑死我了！那四十八包纸巾，你打算怎么办？|I'm dying! So what are you going to do with forty-eight packs of tissues?
+> 送你十包，你擦擦眼泪吧。|Offer her ten packs, to dry her tears.|2|end-good|She's crying with laughter, and you've got just the thing. Ending on your own props is perfect.
+> 你别笑了，这件事一点儿都不好笑。|Tell her to stop laughing, it isn't funny.|0|end-stop|You invited her to laugh! If it's started to sting, say so lightly: 行了行了，别笑了.
+> 我想退货，可是不知道怎么写。你帮我看看？|Say you'd like to return them but don't know how to word it, and ask her to help.|2|end-help|A practical ending. After making her laugh this much, you've earned a favour.
+@end-good! 陈雨欣: 哈哈哈，给我二十包！这个故事我要讲给我爸听。|Hahaha, give me twenty! I'm telling my dad this one.|By the weekend the whole tea shop knows it. When people retell your story, you told it well.
+@end-help! 陈雨欣: 行，拿来吧。……先等我笑完。|Sure, give it here. … Just let me finish laughing first.|She writes the request in two minutes. The seller agrees to take back forty-seven.
+@end-stop! 陈雨欣: 啊，对不起……不过真的很好笑。|Oh, sorry… But it really was funny.|She stops, puzzled. You told a great story and then took it back.
+@end-flat! 陈雨欣: 哦……挺好的。|Oh… that's nice.|挺好的 is the saddest review a story can get. You had tissues, a courier and 王浩: next time, use them.
+
+# s-o2-comfort
+title: 没被录取|Comforting a friend
+place: bund        cat: social
+level: 4
+npc: 陈雨欣
+background: You find 陈雨欣 on a bench by the river. Today a newspaper turned her down for the internship she wanted most, after three interviews.
+goal: Make her feel understood before you try to cheer her up.
+words: 录取|to accept (a candidate), 经验|experience, 失望|disappointed, 骄傲|proud
+hint: Name the effort or the feeling first. Encouragement works only once someone feels heard.
+@start 陈雨欣: 我没被录取。他们说我“缺少经验”。|I didn't get it. They said I "lack experience".
+> 没关系，下次再努力！|Say never mind, try harder next time.|1|effort|Encouraging on the surface, but 没关系 tells her it doesn't matter, and 再努力 hints that she didn't try hard enough.
+> 我早就觉得那家报社不怎么样。|Say you never thought much of that newspaper anyway.|0|paper|You want to be on her side, but it's the place she dreamed about. Running it down makes her feel foolish for wanting it.
+> 唉，你准备了那么久，换了谁都会难过。|Say that after so much preparation, anyone would be upset.|2|dad|You recognise the work and tell her that her feelings make sense. 换了谁都会…… says there's nothing wrong with her.
+@effort 陈雨欣: 你的意思是，我这次不够努力？|You mean I didn't try hard enough this time?
+> 当然不是！你准备得有多认真，我都看见了。|Say of course not, you saw how seriously she prepared.|2|dad|我都看见了 makes you a witness, not a cheerleader. That's worth much more to her.
+> 我就是想让你开心一点儿。|Say you only wanted to cheer her up.|1|dad|True and forgivable, but it's about what you meant, not how she feels. Answer her question first: 当然不是.
+@paper 陈雨欣: 你早就觉得？那你怎么不早说？|You always thought so? Then why didn't you say?
+> 我说了你也不会听。|Say she wouldn't have listened.|0|end-fight|Now there are two bad things in her day. Winning this exchange isn't worth it.
+> 其实我是想站在你这边，说得有点儿傻。|Admit you were trying to be on her side, and it came out stupidly.|2|dad|站在你这边 is exactly what you meant. Saying it plainly works much better than attacking the newspaper.
+@dad 陈雨欣: 最难受的是，我爸已经告诉所有的邻居了。|The worst part is, my dad's already told all the neighbours.
+> 那你打算怎么跟他们解释？|Ask how she's going to explain it to them.|0|pressure|A practical question, and one more thing to dread. She isn't ready for tomorrow yet.
+> 那是因为他为你骄傲。有没有这份工作，他都一样。|Say it's because he's proud of her, with or without this job.|2|doubt|You turn the embarrassment round and show what's behind it. 有没有……都一样 is quietly powerful.
+> 哈哈，所有的邻居？|Laugh: all the neighbours?|1|doubt|It is a bit funny, and later she'll laugh too. Let her laugh first, though, and then join in.
+@pressure 陈雨欣: 我不知道……你能不能先别问了？|I don't know… could you please not ask right now?
+> 可是你总得告诉他们啊。|Say she has to tell them sooner or later.|0|end-fight|总得 means "has to in the end", and it's true. But she asked you to stop, and you didn't.
+> 好，不问了。我陪你坐一会儿。|Say OK, no more questions, you'll just sit with her.|2|doubt|You heard her. A few quiet minutes by the river can do what no sentence can.
+@doubt 陈雨欣: 其实我是怕他失望。你说，我是不是不适合当记者？|Really, I'm afraid of letting him down. Tell me, am I just not cut out to be a journalist?
+> 一家报社说了不算。你写食堂的那篇，我看了三遍。|Say one newspaper doesn't get to decide, and you read her canteen piece three times.|2|really|说了不算 means "doesn't have the final word". Then you give evidence, and evidence comforts better than praise.
+> 你一定会成功的！|Tell her she'll definitely succeed.|1|really|Warm, but you can't know that, and she knows you can't. Point at something she's already done.
+> 可能吧。你可以试试别的工作。|Say maybe, and suggest trying another kind of work.|0|other|是不是不适合……？ sounded like a question, but she was hoping you'd disagree.
+@other 陈雨欣: 连你也这么想？|Even you think so?
+> 我只是说实话。|Say you're only being honest.|0|end-fight|You've been asked for a verdict on her whole future after one bad day. Honesty also needs good timing.
+> 不是！我是说路不止一条，不是说你不行。|Say no: you meant there's more than one way there, not that she can't do it.|2|really|我是说……，不是说…… separates what you meant from what she heard. A repair worth learning by heart.
+@really 陈雨欣: ……你真的这么觉得？|…Do you really think so?
+> 真的。走，我请你吃面，吃饱了再想。|Say yes, and take her for noodles: eat first, think later.|2|end-noodles|吃饱了再想 is simple wisdom. Food won't change the decision, but it changes the evening.
+> 真的。他们说你缺经验，又没说你缺水平。|Say yes: they said she lacks experience, not that she lacks ability.|2|end-lift|You use their own words to defend her. 又没说…… points out what they didn't say. A future journalist will enjoy that.
+@end-lift! 陈雨欣: ……这句话不错，我得记下来。|…That's a good line. I should write it down.|She takes out her notebook, and that's when you know she's still a journalist. Tomorrow she'll apply for the next one.
+@end-noodles! 陈雨欣: 那我要加两个鸡蛋。|Then I'm having two eggs in mine.|张阿姨 takes one look at her and adds a third egg for free. Nobody mentions the newspaper until the bowls are empty.
+@end-fight! 陈雨欣: 算了，我想一个人待一会儿。|Forget it. I'd like to be alone for a bit.|You leave her by the river. Send one short message tonight: 刚才是我不好. Don't give any advice.
+
+# s-o2-goodbye
+title: 机场告别|A proper goodbye
+place: airport        cat: social
+level: 4
+npc: 王浩
+background: You're flying home to Chicago. 王浩 has insisted on coming all the way to Pudong with you. Now you're both standing at the security gate, looking at your shoes.
+goal: Say what you really want to say before you go through.
+words: 托运|to check in luggage, 舍不得|hate to part with, 保重|take care of yourself, 说话算话|to keep one's word
+hint: One true, specific sentence is worth more than ten polite ones.
+@start 王浩: 行李都托运了吧？那……你进去吧，别误了飞机。|Bags all checked in? Well… you'd better go in. Don't miss your flight.
+> 好，拜拜！|Say OK, bye-bye.|0|quick|The same word you use when you pop out for milk. Between friends this close, on a day like this, it's far too light.
+> 还早呢。再待一会儿，我有话跟你说。|Say there's still time, and you've something to tell him.|2|words|He's giving you a way out because he finds this hard too. 我有话跟你说 tells him you're not taking it.
+> 你怎么比我还急？是不是怕哭啊？|Ask why he's in more of a hurry than you: is he afraid he'll cry?|2|tease|Teasing is the language you two share. It gets close to the truth without anybody having to say it yet.
+@quick 王浩: 就这么走了？当了这么久室友，就一句“拜拜”？|That's it? All this time as room-mates, and just "bye-bye"?
+> 不是……我是怕我说不好。|Say no… you're afraid you won't say it well.|2|words|The honest reason, and one he'll understand at once. Badly said beats not said.
+> 那再加一句：祝你工作顺利。|Add one more: wish him success at work.|1|words|A nice wish for a colleague or a greeting card. He's asking for something only you could say.
+@tease 王浩: 谁怕哭了？是这儿空调太冷！|Who's afraid of crying? It's the air conditioning in here!
+> 你别哭啊，多丢人。|Tell him not to cry, how embarrassing.|0|words|You're joking, but it closes the door he's just opened a little. Nobody should have to be embarrassed at an airport.
+> 好好好，是空调。不过我是真舍不得走。|Say fine, it's the air con, but you really don't want to leave.|2|words|You let him keep his excuse and then tell the truth yourself. 舍不得 has no neat English match: it hurts to part.
+@words 王浩: 行，有什么话你说，我听着。别太肉麻啊。|OK, say what you want to say, I'm listening. Just don't get too soppy.
+> 感谢你对我的关心和帮助。|Thank him for his concern and assistance.|1|thanks|Correct, and it belongs on a certificate. Replace the big nouns with one thing he really did.
+> 刚来的时候我什么都不懂。要不是有你，我早就回家了。|Say you knew nothing when you came, and without him you'd have gone home long ago.|2|thanks|要不是……，早就…… says how different things would have been. It's specific, it's true, and it isn't soppy. Well, slightly.
+> 你上次借我的充电器还没还呢。|Say he still hasn't given back the charger he borrowed.|2|charger|Of course he hasn't. A small complaint about something ordinary can carry a lot of affection.
+@charger 王浩: 哎呀！……在我包里呢。给你。|Oh no! … It's in my bag. Here.
+> 终于还了！以后可别再借人家东西不还了。|Say at last, and tell him to stop borrowing things without returning them.|1|thanks|Funny, but it's turning into a lecture, and you have about ten minutes left.
+> 你留着吧。下次见面再还我。|Tell him to keep it and give it back next time you meet.|2|thanks|You've turned a charger into a promise. As long as he owes you something, it isn't really goodbye.
+@thanks 王浩: 说这些干吗……哎，我妈给你寄了一袋红肠，路上吃。|What are you saying all that for… Oh, my mum sent you a bag of sausage, for the journey.
+> 肉带不进美国，你拿回去吧。|Say you can't take meat into the US, he should take it back.|0|when|You're right to be careful, but it's his mother's sausage, and it came all the way from Harbin. Thank her first, then find a solution.
+> 替我谢谢阿姨！肉不让带，咱俩现在就把它吃了吧。|Ask him to thank his mum, and suggest eating it together now, since meat isn't allowed in.|2|when|Thanks, the problem, and a perfect answer to it. Sharing one last snack is a very 王浩 way to say goodbye.
+> 太好了！我带回去给家里人尝尝。|Say great, you'll take it home for your family to try.|1|when|Warm, but US customs generally won't let travellers bring sausage in, so it could end up in a bin. Better to eat it here.
+@when 王浩: 行吧……那你什么时候再来？|All right… So when are you coming back?
+> 有机会再说吧。|Say you'll see if there's a chance.|0|vague|To many ears, 有机会再说 is a polite "probably never". He'd rather have an honest "I don't know".
+> 你先来芝加哥，住我家，我请你吃披萨！|Tell him to come to Chicago first: he can stay with you, and pizza's on you.|2|gate|An invitation with a place, a bed and a menu. That's how he'll know you mean it.
+> 明年夏天，我尽量。定了第一个告诉你。|Say next summer, if you can, and he'll be the first to know.|2|gate|尽量 is honest about the doubt, and 第一个告诉你 tells him where he stands.
+@vague 王浩: “有机会”？这不就是“再也不见”嘛。|"If there's a chance"? That's just "never again".
+> 不不不，我说真的！明年夏天，我一定来找你。|Say no, you mean it: next summer you'll come and find him.|2|gate|Three quick 不 and a date. 来找你 makes him the reason for the trip, not the city.
+> 我不想骗你，我真不知道。不过我会常给你打电话。|Say you don't want to lie, you don't know, but you'll call him often.|2|gate|Honest, with a promise you can keep. That's better than a big one you can't.
+@gate 王浩: 说话算话啊！……快去吧，前面开始排队了。|I'll hold you to that! … Go on, there's a queue forming.
+> 永别了，我的朋友！|Say "Farewell for ever, my friend!"|0|end-forever|永别 means never meeting again, usually because of death. For a friend you'll see again, 再见 is already perfect.
+> 祝你一路平安！|Wish him a safe journey.|1|end-metro|A lovely phrase for the wrong person. 一路平安 is for whoever's setting off on a long trip, and that's you. He should be saying it.
+> 你多保重。到了我给你发消息。|Tell him to take care, and say you'll message when you land.|2|end-good|保重 is the right weight for a long goodbye, and a message on arrival means the conversation isn't over.
+@end-good! 王浩: 嗯。一路平安！……别回头啊，我可没哭。|Mm. Have a safe trip! … Don't look back. I'm not crying.|You look back. He's wiping his eyes on his sleeve and waving with his whole arm.
+@end-metro! 王浩: 我？我坐地铁回去，平安得很！|Me? I'm taking the metro home, I'll be very safe indeed!|You both burst out laughing at the gate. It isn't how you planned to say goodbye, but you'll both remember it.
+@end-forever! 王浩: 呸呸呸！什么永别，是再见！再——见！|Touch wood! Not "farewell for ever", it's "see you again"! See you. Again!|He makes you say 再见 three times before he lets you go. It does mean "meet again", after all.

@@ -1,18 +1,18 @@
 ## goals
 Tell the time and say the date
 Say what you do at what time, in the right order
-Check a timetable with a teacher
+Check a schedule with a teacher
 ## scene
-Monday afternoon. Alex drops in on 李老师 to register and check his timetable. Classes start tomorrow, and he is about to misread one important number.
+Monday afternoon. Alex drops in on 李老师 to register and check his schedule. Classes start tomorrow, and he is about to misread one important number.
 ## words
 几|jǐ|num|how many (small number); which (number)|今天是几月几号？|What's the date today?|几点, 几个, 星期几
 点1|diǎn|mw|o'clock|飞机晚上十点到。|The plane gets in at ten at night.|几点, 八点半
 分|fēn|mw|minute (in clock time)|现在是七点零五分。|It's five past seven.|十分, 三点五分
-半|bàn|num|half|我们六点半吃晚饭，好吗？|Let's have dinner at half past six, OK?|两点半, 半天
+半|bàn|num|half|我们六点半吃晚饭，好吗？|Let's have dinner at six thirty, OK?|两点半, 半天
 现在|xiànzài|n|now|我现在在李老师的房间。|I'm in Professor Li's room right now.|现在几点, 现在去
 今天|jīntiān|n|today|今天你有几个小时的课？|How many hours of class do you have today?|今天早上, 今天晚上
 星期|xīngqī|n|week; day of the week|这个星期我没有时间。|I don't have time this week.|星期一, 上个星期, 两个星期
-星期天|xīngqītiān|n|Sunday|星期天书店不开门。|The bookshop is closed on Sundays.|星期天早上, 这个星期天
+星期天|xīngqītiān|n|Sunday|星期天书店不开门。|The bookstore is closed on Sundays.|星期天早上, 这个星期天
 日|rì|n|day; date (written)|他的生日是一月三十日。|His birthday is the thirtieth of January.|九月一日, 三日
 号|hào|n|day of the month; number|你十二号晚上能来吗？|Can you come on the evening of the twelfth?|几号, 二十号
 月|yuè|n|month|上海八月很热，十月很好。|Shanghai is hot in August and lovely in October.|几月, 一个月, 这个月
@@ -29,7 +29,7 @@ Monday afternoon. Alex drops in on 李老师 to register and check his timetable
 六|liù|num|six|我爸爸每天六点起床。|My dad gets up at six every day.|六个, 六月, 星期六
 七|qī|num|seven|从这儿到学校要七分钟。|It's seven minutes from here to the school.|七个, 七月, 七天
 八|bā|num|eight|明天我们八点上课，不是十点。|Class is at eight tomorrow, not ten.|八个, 八月, 八点
-九|jiǔ|num|nine|晚上九点他在看电影。|At nine in the evening he was watching a film.|九个, 九月, 九点
+九|jiǔ|num|nine|晚上九点他在看电影。|At nine in the evening he was watching a movie.|九个, 九月, 九点
 十|shí|num|ten|她十月去北京。|She's going to Beijing in October.|十个, 十月, 二十
 ## story
 林安: 李老师，您好！我是林安。|Hello, Professor Li! I'm Lin An.
@@ -42,7 +42,7 @@ Monday afternoon. Alex drops in on 李老师 to register and check his timetable
 李老师: 十点？你再看一下。|Ten? Look again.
 林安: 哦，八点上课，十点下课。|Oh. It starts at eight and finishes at ten.
 李老师: 对。你早上几点起床？|That's right. What time do you get up in the morning?
-林安: 我……九点半起床。|I… get up at half past nine.
+林安: 我……九点半起床。|I… get up at nine thirty.
 李老师: 明天请你七点起床。|Tomorrow, please get up at seven.
 林安: 好的，老师。我七点起床，八点来上课。|All right. I'll get up at seven and come to class at eight.
 李老师: 七点五十来！|Come at seven fifty!
@@ -55,12 +55,12 @@ Monday afternoon. Alex drops in on 李老师 to register and check his timetable
 ? 林安明天几点下课？|What time does Alex's class finish tomorrow?
 - 八点|Eight
 + 十点|Ten
-- 九点半|Half past nine
+- 九点半|Nine thirty
 = 八点上课，十点下课. He first mistook the finishing time for the start.
 ? 林安说他早上几点起床？|What time does Alex say he gets up?
 - 七点|Seven
 - 七点五十|Seven fifty
-+ 九点半|Half past nine
++ 九点半|Nine thirty
 = He admits it: 我……九点半起床. Seven is what 李老师 tells him to do tomorrow.
 ? 李老师要林安几点来？|What time does Professor Li want Alex to come?
 - 八点|Eight
@@ -76,21 +76,21 @@ Monday afternoon. Alex drops in on 李老师 to register and check his timetable
 我学汉语在上海。|我在上海学汉语。|The place where you do something goes before the verb.
 ## translate
 What time do you finish class?|你几点下课？/ 你们几点下课？
-It's half past three now.|现在三点半。/ 现在是三点半。
+It's three thirty now.|现在三点半。/ 现在是三点半。/ 现在三点三十分。
 I have class on Tuesday morning.|我星期二上午有课。/ 星期二上午我有课。/ 我星期二早上有课。/ 星期二早上我有课。
 We study Chinese at school in the afternoon.|我们下午在学校学汉语。/ 下午我们在学校学汉语。/ 我们下午在学校学习汉语。/ 下午我们在学校学习汉语。
 ## culture
-Early starts|Many Chinese universities begin the first class at 8:00 in the morning, and students call an eight o'clock class 早八 (zǎo bā), usually with a sigh. Classes often come in pairs of 45 minutes with a short break between them. Lunch is early too: canteens fill up from about 11:30 and the best dishes go first. Arriving a few minutes before a class or meeting is expected, and texting a teacher if you will be late is polite.
+Early starts|Many Chinese universities begin the first class at 8:00 in the morning, and students call an eight o'clock class 早八 (zǎo bā), usually with a sigh. Classes often come in pairs of 45 minutes with a short break between them. Lunch is early too: cafeterias fill up from about 11:30 and the best dishes go first. Arriving a few minutes before a class or meeting is expected, and texting a teacher if you will be late is polite.
 ## speak
-Tell a friend your timetable for tomorrow: when you get up, when class starts and ends, and what you do afterwards.|我明天早上七点起床，八点上课，十点下课。下课后，我和王浩去吃饭。下午我没有课。
+Tell a friend your schedule for tomorrow: when you get up, when class starts and ends, and what you do afterwards.|我明天早上七点起床，八点上课，十点下课。下课后，我和王浩去吃饭。下午我没有课。
 ## write
 Write to 李老师. Tell him who you are and ask what time class is on Thursday and where.|李老师，您好！我是林安。请问，我们星期四几点上课？在哪儿上课？谢谢您！
 ## reading
-title: 林安的一个星期|Alex's week|timetable
+title: 林安的一个星期|Alex's week|schedule
 星期一：上午没有课，下午两点上汉语课。|Monday: no class in the morning; Chinese at two in the afternoon.
 星期二：上午八点上课，十点下课。|Tuesday: class at eight, finishes at ten.
 星期三：上午十点到十二点，李老师的课。|Wednesday: Professor Li's class, ten to twelve.
-星期四：下午一点半到三点半，汉字课。|Thursday: characters class, half past one to half past three.
+星期四：下午一点半到三点半，汉字课。|Thursday: characters class, one thirty to three thirty.
 星期五：没有课！|Friday: no class!
 星期六、星期天：休息。|Saturday and Sunday: rest.
 李老师说：“请七点五十到，不是八点！”|Professor Li says: "Please be there at seven fifty, not eight!"

@@ -23,8 +23,8 @@ Monday, midday, at the dorm. 王浩 is carrying one of Alex's two suitcases when
 女|nǚ|adj|female|我们有八个女同学。|There are eight women in our class.|女的, 女老师, 女同学
 男朋友|nánpéngyou|n|boyfriend|苏菲的男朋友在巴黎。|Sophie's boyfriend is in Paris.|有男朋友, 她男朋友
 女朋友|nǚpéngyou|n|girlfriend|她不是我女朋友，是我妹妹。|She's not my girlfriend, she's my sister.|找女朋友, 我女朋友
-先生|xiānsheng|n|Mr; sir; husband|先生，这是您的茶。|Your tea, sir.|王先生, 那位先生
-女士|nǚshì|n|Ms; lady|女士您好，您找谁？|Hello, madam. Who are you looking for?|陈女士, 一位女士
+先生|xiānsheng|n|Mr.; sir; husband|先生，这是您的茶。|Your tea, sir.|王先生, 那位先生
+女士|nǚshì|n|Ms.; lady|女士您好，您找谁？|Hello, madam. Who are you looking for?|陈女士, 一位女士
 国|guó|n|country|她的朋友是哪国人？|What nationality is her friend?|哪国人, 国家
 好|hǎo|adj|good; well|那个老师人很好，我们都喜欢他。|That teacher is really nice. We all like him.|很好, 好人, 好朋友
 房间|fángjiān|n|room|你的房间真大！|Your room is huge!|我的房间, 大房间
@@ -85,14 +85,14 @@ Introduce a friend to your roommate. Say your friend's name and nationality, and
 ## write
 Describe the people you met today in three sentences.|今天我认识了三个新朋友。王浩和我住一个房间。陈雨欣是上海人，她的同学苏菲是法国人。
 ## reading
-title: 请不要拿错东西|Please don't take the wrong things|dorm notice
+title: 这些东西是谁的？|Whose things are these?|dorm notice
 同学们好！|Hello, everyone!
 这里有一些东西，不知道是谁的：|We have some things here and don't know whose they are:
 一个手机，白色的，在三零五房间外边。|A phone, white, found outside room 305.
 两本书，一本是汉语书，一本是英语书。|Two books, one Chinese and one English.
 一件男同学的衣服，里边有一个名字：王浩。|A man's jacket with a name inside: Wang Hao.
 这些是你的东西吗？|Are any of these yours?
-请来一零一房间找李女士。谢谢！|Please come to room 101 and ask for Ms Li. Thank you!
+请来一零一房间找李女士。谢谢！|Please come to room 101 and ask for Ms. Li. Thank you!
 ## readcheck
 ? 王浩为什么要去一零一房间？|Why should Wang Hao go to room 101?
 - 他的手机在那儿|His phone is there
@@ -102,5 +102,5 @@ title: 请不要拿错东西|Please don't take the wrong things|dorm notice
 ? 手机是在哪儿找到的？|Where was the phone found?
 + 三零五房间外边|Outside room 305
 - 一零一房间里|In room 101
-- 李女士家|At Ms Li's home
+- 李女士家|At Ms. Li's home
 = 一个手机，白色的，在三零五房间外边.

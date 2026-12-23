@@ -8,11 +8,11 @@ Sunday morning in the dorm. 王浩 wants to know why Alex didn't pick up his pho
 了|le|part|marks a completed action; a new situation|我今天喝了三杯茶。|I've had three cups of tea today.|吃了, 去了, 好了
 昨天|zuótiān|n|yesterday|昨天下午我在家看书。|I was at home reading yesterday afternoon.|昨天早上, 昨天的饭
 去年|qùnián|n|last year|去年八月我还在美国。|Last August I was still in America.|去年九月, 去年冬天
-电影|diànyǐng|n|film; movie|今天晚上有什么好电影？|Are there any good films on tonight?|看电影, 中国电影, 新电影
-电影院|diànyǐngyuàn|n|cinema|这家电影院有点儿贵。|This cinema is a bit pricey.|去电影院, 大电影院
+电影|diànyǐng|n|movie|今天晚上有什么好电影？|Are there any good movies on tonight?|看电影, 中国电影, 新电影
+电影院|diànyǐngyuàn|n|movie theater|这家电影院有点儿贵。|This movie theater is a bit pricey.|去电影院, 大电影院
 看见|kànjiàn|v|to see; to catch sight of|我看见李老师了，在超市里。|I saw Professor Li, in the supermarket.|看见他, 没看见
 出租车|chūzūchē|n|taxi|太晚了，我们坐出租车吧。|It's late. Let's take a taxi.|坐出租车, 开出租车, 叫出租车
-给|gěi|v|to give|妈妈给了我五百块钱。|Mum gave me five hundred yuan.|给我, 给你钱, 送给
+给|gěi|v|to give|妈妈给了我五百块钱。|Mom gave me five hundred yuan.|给我, 给你钱, 送给
 见|jiàn|v|to see; to meet up|我们六点在饭店外边见。|Let's meet outside the restaurant at six.|明天见, 见朋友, 再见
 回|huí|v|to go back; to return|我下个星期回美国。|I'm going back to America next week.|回家, 回国, 回学校
 坐|zuò|v|to sit; to travel by|这儿没有人，你坐吧。|No one's sitting here. Have a seat.|请坐, 坐车, 坐飞机
@@ -28,43 +28,43 @@ Sunday morning in the dorm. 王浩 wants to know why Alex didn't pick up his pho
 一半|yībàn|num|half|面包太大了，给你一半。|This bread's too big. Have half.|一半的人, 看了一半
 ## story
 王浩: 昨天晚上你在哪儿？我给你打了三个电话！|Where were you last night? I called you three times!
-林安: 对不起，我没看见。我和苏菲去看电影了。|Sorry, I didn't see. I went to see a film with Sophie.
-王浩: 你们去了哪个电影院？|Which cinema did you go to?
+林安: 对不起，我没看见。我和苏菲去看电影了。|Sorry, I didn't see. I went to see a movie with Sophie.
+王浩: 你们去了哪个电影院？|Which movie theater did you go to?
 林安: 两个都去了。|Both of them.
-王浩: 两个？你们看了两个电影？|Both? You saw two films?
+王浩: 两个？你们看了两个电影？|Both? You saw two movies?
 林安: 没有，看了一半。|No. We saw half of one.
 王浩: 我不明白。|I don't get it.
-林安: 苏菲给了司机一个名字，可是那个名字的电影院有两家！|Sophie gave the taxi driver a name, but there are two cinemas with that name!
+林安: 苏菲给了司机一个名字，可是那个名字的电影院有两家！|Sophie gave the taxi driver a name, but there are two movie theaters with that name!
 王浩: 哈哈！你们坐出租车去了第一家？|Ha! And the taxi took you to the first one?
-林安: 对，那儿没有我们的电影。我们再坐车去第二家，电影开始一个小时了。|Yes, and our film wasn't on there. We took another taxi to the second one, and by then it had been on for an hour.
-王浩: 电影好看吗？|Was the film any good?
-林安: 非常好看！可是我不知道谁是好人。|Brilliant! But I don't know who the good guy was.
+林安: 对，那儿没有我们的电影。我们又坐车去了第二家，电影已经开始一个小时了。|Yes, and our movie wasn't on there. We took another taxi to the second one, and by then it had been on for an hour.
+王浩: 电影好看吗？|Was the movie any good?
+林安: 非常好看！可是我不知道谁是好人。|It was great! But I don't know who the good guy was.
 王浩: 那个电影我上个星期看了。好人是……|I saw that one last week. The good guy is…
 林安: 不要说！我们今天再去看那一半！|Don't tell me! We're going back today to see the other half!
 ## check
 ? 昨天晚上林安做什么了？|What did Alex do last night?
 - 在房间睡觉了|He slept in his room
-+ 和苏菲看电影了|He saw a film with Sophie
++ 和苏菲看电影了|He saw a movie with Sophie
 - 给王浩打电话了|He called Wang Hao
 = 我和苏菲去看电影了. It was 王浩 who made the calls.
-? 他们为什么去了两个电影院？|Why did they go to two cinemas?
-- 他们想看两个电影|They wanted to see two films
+? 他们为什么去了两个电影院？|Why did they go to two movie theaters?
+- 他们想看两个电影|They wanted to see two movies
 - 第一家太贵了|The first one was too expensive
-+ 两家电影院的名字一样|The two cinemas have the same name
++ 两家电影院的名字一样|The two movie theaters have the same name
 = 那个名字的电影院有两家！ The driver took them to the wrong one.
-? 林安觉得电影怎么样？|What did Alex think of the film?
+? 林安觉得电影怎么样？|What did Alex think of the movie?
 + 非常好看|Really good
 - 不好看|Not good
 - 有点儿长|A bit long
 = 非常好看！可是我不知道谁是好人.
 ? 林安为什么说“不要说”？|Why does Alex say "don't tell me"?
-- 他在看电影|He's watching the film
+- 他在看电影|He's watching the movie
 + 他想今天再去看|He wants to go again today
 - 他不喜欢那个好人|He doesn't like the good guy
 = 我们今天再去看那一半！ He doesn't want the ending spoiled.
 ## natural
 昨天你去了什么地方？|昨天你去哪儿了？|Where did you go yesterday?|When you're simply asking what someone did, 了 goes at the end. 去了什么地方 sounds like a list is expected.
-电影非常好看。|电影特别好看。|The film was really good.|Both are fine. 特别 is what you'll hear more in conversation; 非常 is a little more formal.
+电影非常好看。|电影特别好看。|The movie was really good.|Both are fine. 特别 is what you'll hear more in conversation; 非常 is a little more formal.
 ## fix
 昨天我看电影了两个。|昨天我看了两个电影。|When the object has a number, 了 goes right after the verb and the number stays with its noun.
 我昨天没去了学校。|我昨天没去学校。|没 already says it didn't happen, so 了 goes.
@@ -72,31 +72,31 @@ Sunday morning in the dorm. 王浩 wants to know why Alex didn't pick up his pho
 ## translate
 I bought two books yesterday.|我昨天买了两本书。/ 昨天我买了两本书。
 She gave me an apple.|她给了我一个苹果。/ 她给我一个苹果。
-We took a taxi to the cinema.|我们坐出租车去了电影院。/ 我们坐出租车去电影院了。
+We took a taxi to the movie theater.|我们坐出租车去了电影院。/ 我们坐出租车去电影院了。/ 我们打车去了电影院。/ 我们打车去电影院了。
 I didn't see your phone.|我没看见你的手机。/ 我没有看见你的手机。
 ## culture
-Going to the cinema|Most people in China buy cinema tickets in an app and choose their seats at the same time, then collect the paper ticket from a machine. Chinese films are almost always shown with Chinese subtitles, a gift for learners: you can read what you miss. Foreign films usually come in two versions, dubbed (国语) and original sound (原版), so check before you pay. Cinema chains have many branches with nearly the same name, so give your driver the exact address, not just the brand.
+Going to the movies|Most people in China buy movie tickets in an app and choose their seats at the same time, then collect the paper ticket from a machine. Chinese movies are almost always shown with Chinese subtitles, a gift for learners: you can read what you miss. Foreign movies usually come in two versions, dubbed (国语) and original sound (原版), so check before you pay. Theater chains have many branches with nearly the same name, so give your driver the exact address, not just the brand.
 ## speak
 A friend asks what you did yesterday. Say where you went, who with, how you got there, and what you thought of it.|昨天下午我和朋友去看电影了。我们坐出租车去了电影院。电影非常好看，我们都很喜欢。晚上我们吃了饺子，八点回学校了。
 ## write
 Text a friend about something you bought or were given this week.|昨天是星期六，我去了一家小店。我买了一件衣服，非常便宜，八十块。店里的阿姨给了我一杯茶。那家店真好玩儿！
 ## reading
-title: 半个电影|Half a film|diary
-昨天是星期六，苏菲请我看电影。|Yesterday was Saturday. Sophie took me to see a film.
-我们六点坐出租车去，七点到了，可是那儿没有我们的电影！|We took a taxi at six and got there at seven, but our film wasn't on!
-司机给了我们一张纸，上边写了第二家电影院的名字。|The driver gave us a piece of paper with the name of the other cinema on it.
-我们八点到，电影院里人非常多。|We got there at eight. The cinema was packed.
+title: 半个电影|Half a movie|diary
+昨天是星期六，苏菲请我看电影。|Yesterday was Saturday. Sophie took me to see a movie.
+我们六点坐出租车去，七点到了，可是那儿没有我们的电影！|We took a taxi at six and got there at seven, but our movie wasn't on!
+司机给了我们一张纸，上边写了第二家电影院的名字。|The driver gave us a piece of paper with the name of the other movie theater on it.
+我们八点到，电影院里人非常多。|We got there at eight. The movie theater was packed.
 有的人在吃东西，有的人在看手机，还有一个孩子在睡觉。|Some people were eating, some were on their phones, and one child was asleep.
-电影里的人说得很快，我听见了很多我认识的字。|The people in the film spoke fast, but I heard lots of words I knew.
+电影里的人说得很快，我听见了很多我认识的字。|The people in the movie spoke fast, but I heard lots of words I knew.
 我非常高兴！|I was so happy!
 ## readcheck
-? 他们几点到第二家电影院？|When did they reach the second cinema?
+? 他们几点到第二家电影院？|When did they reach the second movie theater?
 - 六点|Six
 - 七点|Seven
 + 八点|Eight
-= 七点 was the first cinema. 我们八点到 is the second.
+= 七点 was the first movie theater. 我们八点到 is the second.
 ? 林安为什么高兴？|Why is Alex happy?
 - 苏菲给了他钱|Sophie gave him money
 + 他听见了很多认识的字|He heard lots of words he knew
-- 电影院里人很少|The cinema was quiet
+- 电影院里人很少|The movie theater was quiet
 = 我听见了很多我认识的字。我非常高兴！

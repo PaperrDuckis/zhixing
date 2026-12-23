@@ -3,12 +3,12 @@ Explain a misunderstanding (听错了, 看错了, 我以为…)
 Give both sides of a story with 虽然…但是…
 Give rough numbers with 几 and 多
 ## scene
-On Friday 李老师 gave the class some homework. On Monday everybody has brought a picture. Alex has brought something else.
+On Thursday 李老师 gave the class some homework. On Monday everybody has brought a picture. Alex has brought something else.
 ## words
 虽然|suīrán|conj|although|虽然外面很冷，但是他不想穿大衣。|Although it's freezing outside, he doesn't want to wear a coat.|虽然……但是……
 但是|dànshì|conj|but|我想去，但是我没有时间。|I'd like to go, but I don't have time.|虽然……但是……, 但是没关系
 但|dàn|conj|but (shorter, a little more written)|房间不大，但很干净。|The room isn't big, but it's clean.|虽然……但……, 但我不想去
-词|cí|n|word|这个词我学过，可是忘了。|I've learnt this word, but I've forgotten it.|生词, 一个词, 写词
+词|cí|n|word|这个词我学过，可是忘了。|I've learned this word, but I've forgotten it.|生词, 一个词, 写词
 万|wàn|num|ten thousand|这个学校有三万多名学生。|This university has more than thirty thousand students.|一万块钱, 三万多
 懂|dǒng|v|to understand|老师说的话我都听懂了。|I understood everything the teacher said.|听懂, 看懂, 不懂
 记得|jìde|v|to remember|你还记得我的名字吗？|Do you still remember my name?|记得他, 不记得, 记得来
@@ -19,11 +19,11 @@ On Friday 李老师 gave the class some homework. On Monday everybody has brough
 花1|huā|n|flower|桌子上的花是谁送的？|Who gave us the flowers on the table?|一朵花, 买花, 红花
 笑|xiào|v|to laugh; to smile|你笑什么？我说错了吗？|What are you laughing at? Did I say something wrong?|大笑, 笑了, 别笑我
 ## story
-旁白: 星期一上午，同学们都坐在教室里。林安拿了十几朵花进来。|Monday morning. The class is sitting in the classroom. Alex comes in carrying a dozen or so flowers.
+旁白: 星期一下午，同学们都坐在教室里。林安拿了十几朵花进来。|Monday afternoon. The class is sitting in the classroom. Alex comes in carrying a dozen or so flowers.
 苏菲: 哇，林安！这花是送我的吗？|Wow, Alex! Are those flowers for me?
 林安: 不是，这是作业啊！你的花呢？|No, this is the homework! Where are your flowers?
 苏菲: 什么花？|What flowers?
-李老师: 大家好！周五我让你们每个人准备一张画，都画好了吗？|Good morning! On Friday I asked each of you to prepare a picture. Have you all finished drawing?
+李老师: 大家好！周四我让你们每个人准备一张画，都画好了吗？|Good afternoon! On Thursday I asked each of you to prepare a picture. Have you all finished drawing?
 林安: 画？不是花吗？|A picture? Not flowers?
 旁白: 教室里的二十多个人都笑了。|All twenty-odd people in the room burst out laughing.
 李老师: 林安，你为什么买了这么多花？|Alex, why did you buy so many flowers?
@@ -36,11 +36,11 @@ On Friday 李老师 gave the class some homework. On Monday everybody has brough
 林安: 花了八十多块……|Eighty-something yuan…
 李老师: 这样吧，这些花很好看，放在前边，今天大家都来画林安的花！|Here's an idea. These flowers are beautiful. Put them at the front, and today everyone will draw Alex's flowers!
 ## check
-? 周五李老师让大家准备什么？|What did Professor Li ask everyone to prepare on Friday?
+? 周四李老师让大家准备什么？|What did Professor Li ask everyone to prepare on Thursday?
 - 一朵花|A flower
 + 一张画|A picture
 - 一句话|A sentence
-= 周五我让你们每个人准备一张画. Alex mixed up 画 (huà) and 花 (huā).
+= 周四我让你们每个人准备一张画. Alex mixed up 画 (huà) and 花 (huā).
 ? 什么可以告诉林安他听错了？|What could have told Alex that he'd misheard?
 - 老师写的字|The teacher's handwriting
 - 苏菲的画|Sophie's picture
@@ -65,7 +65,7 @@ On Friday 李老师 gave the class some homework. On Monday everybody has brough
 他二十岁多了。|他二十多岁了。|With round numbers 多 goes right after the number and before the measure word: 二十多岁, 三十多个.
 我错听了老师的话。|我听错了老师的话。|错 is the result, so it follows the verb: 听错, 看错, 写错.
 ## translate
-Although it's expensive, it's really comfortable.|虽然很贵，但是很舒服。/ 虽然有点儿贵，但是很舒服。/ 虽然贵，但是很舒服。/ 虽然很贵，但是非常舒服。/ 虽然很贵，但很舒服。
+Although it's expensive, it's really comfortable.|虽然很贵，但是很舒服。/ 虽然有点儿贵，但是很舒服。/ 虽然贵，但是很舒服。/ 虽然很贵，但是非常舒服。/ 虽然很贵，但很舒服。/ 虽然很贵，但是真的很舒服。/ 虽然很贵，但真的很舒服。
 I misheard, sorry.|对不起，我听错了。/ 不好意思，我听错了。/ 我听错了，对不起。/ 我听错了，不好意思。
 There are more than thirty people in our class.|我们班有三十多个人。/ 我们班有三十多个学生。/ 我们班有三十多名学生。/ 我们班有三十多人。
 What does this word mean?|这个词是什么意思？/ 这个词什么意思？
@@ -75,21 +75,21 @@ One tone away|Homework that turns on 花 and 画 is every learner's story, and n
 ## speak
 Tell a short story about a time you misheard or misread something in Chinese. What did you hear, what was it really, and what happened?|有一次，我在饭馆点菜。我想点“水饺”，但是说错了，说了“睡觉”。服务员笑了，说：“我们这儿不能睡觉。”虽然我有点儿不好意思，但是现在我记得很清楚！
 ## write
-Write to a classmate to check the homework because you're not sure you understood it.|苏菲，我想问问你，老师说的作业是什么？是写五十多个汉字，还是写五十多个词？虽然我听了两次，但是还没听懂。谢谢你！
+Write to a classmate to check the homework because you're not sure you understood it.|苏菲，我想问问你，老师说的作业是什么？是写五十多个汉字，还是写五十多个词？虽然我听了两次，但是还是没听懂。谢谢你！
 ## reading
 title: 我的花|My flowers|diary
-十二月八日　　星期一　　晴|Monday 8 December. Sunny.
+十二月八日　　星期一　　晴|Monday, December 8. Sunny.
 今天我很不好意思，但是也很高兴。|I was very embarrassed today, but happy too.
-周五老师说作业的时候，我正在想晚饭吃什么，所以没听清楚。|When the teacher gave out the homework on Friday I was thinking about dinner, so I didn't hear it properly.
-“一张画”，我听到的是“花”。|She said "a picture". What I heard was "flower".
+周四老师说作业的时候，我正在想晚饭吃什么，所以没听清楚。|When the teacher gave out the homework on Thursday I was thinking about dinner, so I didn't hear it properly.
+“一张画”，我听到的是“花”。|He said "a picture". What I heard was "flower".
 虽然我觉得有点儿奇怪，但是没问同学，也没问老师。|I did think it was a bit strange, but I didn't ask my classmates or the teacher.
 昨天下午我去了三家花店，花了八十多块钱，买了十几朵花。|Yesterday afternoon I went to three flower shops, spent over eighty yuan and bought a dozen or so flowers.
-今天上午，教室里二十多个同学都笑了。我也笑了。|This morning all twenty-odd classmates laughed. So did I.
+今天下午，教室里二十多个同学都笑了。我也笑了。|This afternoon all twenty-odd classmates laughed. So did I.
 后来大家一起画我的花。苏菲画得最好，王浩说我画的花像面条儿。|Afterwards everyone drew my flowers. Sophie's was the best. Wang Hao says mine look like noodles.
 现在那些花在李老师的桌子上，我的画在我的房间里。|Now the flowers are on Professor Li's desk and my picture is in my room.
-我学了六年汉语，会写一千多个字，但是今天才真的记住了两个字：花和画。|I've studied Chinese for six years and can write more than a thousand characters, but only today did two of them really stick: 花 and 画.
+我学了七年汉语，会写一千多个字，但是今天才真的记住了两个字：花和画。|I've studied Chinese for seven years and can write more than a thousand characters, but only today did two of them really stick: 花 and 画.
 ## readcheck
-? 林安周五为什么没听清楚？|Why didn't Alex hear properly on Friday?
+? 林安周四为什么没听清楚？|Why didn't Alex hear properly on Thursday?
 + 他在想吃什么|He was thinking about food
 - 老师说得太快|The teacher spoke too fast
 - 教室里人太多|The classroom was too crowded

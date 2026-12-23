@@ -11,7 +11,7 @@ The internship is his: the email came on Friday. But 新月家居 can only pay i
 卡|kǎ|n|card|妈妈，我的卡里只有三十块钱了！|Mum, there's only thirty yuan left on my card!|学生卡, 电话卡, 刷卡
 护照|hùzhào|n|passport|出国以前，先看看护照还能用多久。|Before going abroad, check how long your passport's still good for.|带护照, 看一下护照
 号码|hàomǎ|n|number|我换手机了，号码还是以前的那个。|I've got a new phone. The number's the same as before.|手机号码, 电话号码, 护照号码
-办|bàn|v|to do, to handle, to get (a document)|办一张学生卡要几天？|How many days does it take to get a student card?|办卡, 办护照, 办事
+办|bàn|v|to do, to handle, to get (a document)|请问，办一张学生卡要几天？|Excuse me, how many days does it take to get a student card?|办卡, 办护照, 办事
 办法|bànfǎ|n|way, solution|没办法，票都卖完了，我们明天再来吧。|There's nothing we can do. The tickets are sold out. Let's come back tomorrow.|想办法, 好办法, 没办法
 为了|wèile|prep|in order to; for the sake of|为了早点儿到公司，他搬到了地铁站旁边。|To get to work earlier, he moved next to the metro station.|为了学习, 为了孩子, 为了你
 为|wèi|prep|for (someone's benefit)|别为我担心，我在这儿挺好的。|Don't worry about me. I'm doing fine here.|为大家服务, 为你高兴
@@ -32,7 +32,7 @@ The internship is his: the email came on Friday. But 新月家居 can only pay i
 认得|rènde|v|to recognise, to know|几年不见，你还认得我吗？|It's been years. Do you still recognise me?|认得路, 不认得, 认得这个字
 ## story
 旁白: 星期一上午，林安到了学校旁边的银行。|Monday morning. Alex arrives at the bank by the university.
-柜员: 您好，您办什么？|Hello, what can I do for you?
+柜员: 您好，您办什么业务？|Hello, what can I do for you?
 林安: 我想办一张银行卡。为了七月去公司上班，我得有一张中国的卡。|I'd like to get a bank card. I'm starting work at a company in July, so I need a Chinese card.
 柜员: 好的。请把护照给我。|Certainly. Your passport, please.
 林安: 给您。这是学校写的信，也给您。|Here you are. And here's a letter from the university.

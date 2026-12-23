@@ -3,33 +3,33 @@
 爱|他们很爱这个小女儿。|They love their youngest daughter dearly.
 吧|太晚了，你坐出租车回家吧。|It's really late. Take a taxi home.
 吧|你是新来的学生吧？|You're the new student, aren't you?
-八|我八点下班，八点半能到家。|I finish work at eight and can be home by half past.
-八|我儿子今年八岁，上小学。|My son is eight and goes to primary school.
-爸爸|爸爸在家做饭，妈妈去超市了。|Dad's cooking at home and Mum's gone to the supermarket.
+八|我八点下班，八点半能到家。|I get off work at eight and can be home by eight thirty.
+八|我儿子今年八岁，上小学。|My son is eight and goes to elementary school.
+爸爸|爸爸在家做饭，妈妈去超市了。|Dad's cooking at home and Mom's gone to the supermarket.
 爸爸|你爸爸会说英语吗？|Does your dad speak English?
-百|这件衣服三百块，太贵了。|This top is three hundred yuan. That's too much.
+百|这件衣服三百块，太贵了。|This is three hundred yuan. That's too much.
 百|我们公司有一百多人。|There are over a hundred people at our company.
 白天|我的猫白天睡觉，晚上玩。|My cat sleeps all day and plays at night.
 白天|他白天上班，晚上学习汉语。|He works during the day and studies Chinese in the evening.
 半|儿子今天只吃了半个苹果。|My son only ate half an apple today.
-半|我们的汉语课是一个半小时。|Our Chinese class is an hour and a half long.
+半|我今天上了一个半小时的汉语课。|I had an hour and a half of Chinese class today.
 包子|这家店的包子两块钱一个。|The buns at this place are two yuan each.
 包子|我吃两个包子，你呢？|I'll have two buns. How about you?
 杯子|桌子上的杯子是谁的？|Whose cup is that on the table?
 杯子|我想买个大一点儿的杯子喝茶。|I'd like to buy a bigger cup for drinking tea.
 本1|桌子上有三本汉语书。|There are three Chinese textbooks on the desk.
 本1|你看的是哪本书？好看吗？|Which book are you reading? Is it good?
-边|医院东边有个小书店。|There's a small bookshop on the east side of the hospital.
+边|医院东边有个小书店。|There's a small bookstore on the east side of the hospital.
 边|水边人很多，孩子们都在玩。|There are lots of people by the water, and the children are all playing.
 病|他的病好了，明天能上班了。|He's recovered and can go back to work tomorrow.
-病|我病了，今天不能去学校。|I'm ill, so I can't go to school today.
+病|我病了，今天不能去学校。|I'm sick, so I can't go to school today.
 不|这个菜不贵，也很好吃。|This dish isn't expensive, and it's tasty too.
 不|妹妹不想睡觉，她想看电视。|My little sister doesn't want to sleep. She wants to watch TV.
 不客气|“谢谢你的水果！”“不客气，大家吃吧。”|"Thanks for the fruit!" "You're welcome. Help yourselves, everyone."
 不客气|不客气，有事再给我打电话。|You're welcome. Call me again if you need anything.
 不要|上课的时候不要看手机。|Don't look at your phone during class.
 不要|孩子在睡觉，你们不要说话了。|The baby's asleep, so please stop talking.
-菜|今天妈妈做了六个菜。|Mum made six dishes today.
+菜|今天妈妈做了六个菜。|Mom made six dishes today.
 菜|这个超市的菜很便宜。|Vegetables are really cheap at this supermarket.
 茶|医生说晚上不要喝茶。|The doctor says not to drink tea in the evening.
 茶|您想喝什么茶？我们这里有很多。|What kind of tea would you like? We have lots here.
@@ -51,82 +51,82 @@
 打电话|他在外边打电话呢，你坐一下。|He's outside on the phone. Have a seat for a moment.
 大家|大家好，我是新来的汉语老师。|Hello, everyone. I'm the new Chinese teacher.
 大家|这些水果是买给大家吃的。|I bought this fruit for everyone.
-到|妈妈的火车下午五点半到。|Mum's train gets in at half past five this afternoon.
+到|妈妈的火车下午五点半到。|Mom's train gets in at five thirty this afternoon.
 到|他昨天工作到晚上十一点。|He worked until eleven last night.
-大学|我姐姐在北京上大学。|My older sister is at university in Beijing.
-大学|你们大学的饭好吃吗？|Is the food at your university any good?
-大学生|很多大学生都喜欢来这家店。|A lot of university students like coming to this place.
-大学生|我儿子明年就是大学生了。|My son will be a university student next year.
+大学|我姐姐在北京上大学。|My older sister goes to college in Beijing.
+大学|你们大学的饭好吃吗？|Is the food at your college any good?
+大学生|很多大学生都喜欢来这家店。|A lot of college students like coming to this place.
+大学生|我儿子明年就是大学生了。|My son will be a college student next year.
 的|你买的面包在桌子上。|The bread you bought is on the table.
 的|这个房间是我和妹妹的。|This room belongs to me and my little sister.
 第|我是第一个到学校的。|I was the first to get to school.
 第|今天是他来上海的第三天。|Today is his third day in Shanghai.
-店|这家店的衣服都很便宜。|The clothes in this shop are all cheap.
+店|这家店的衣服都很便宜。|The clothes in this store are all cheap.
 店|店里人太多，我们去那家吧。|It's too crowded in here. Let's go to that other one.
 点1|你明天几点去医院？|What time are you going to the hospital tomorrow?
 点1|现在是晚上十一点，大家都睡了。|It's eleven at night and everyone's asleep.
 电话|你公司的电话是多少？|What's your office phone number?
-电话|有你的电话，是你妈妈。|There's a call for you. It's your mum.
+电话|有你的电话，是你妈妈。|There's a call for you. It's your mom.
 电脑|他每天坐在电脑前工作。|He sits working at a computer every day.
-电脑|这个电脑能看中文电影吗？|Can you watch Chinese-language films on this computer?
+电脑|这个电脑能看中文电影吗？|Can you watch Chinese movies on this computer?
 电视|我不看电视，我看手机。|I don't watch TV, I just watch things on my phone.
 电视|电视上说明天有大雨。|They said on TV there'll be heavy rain tomorrow.
-电影|这个电影有两个半小时。|This film is two and a half hours long.
-电影|你喜欢看哪国的电影？|Which country's films do you like?
-电影院|电影院里不能打电话。|You can't talk on the phone in the cinema.
-电影院|星期六电影院人很多。|The cinema gets busy on Saturdays.
-弟弟|弟弟今年七岁，是小学生。|My little brother is seven and goes to primary school.
+电影|这个电影有两个半小时。|This movie is two and a half hours long.
+电影|你喜欢看哪国的电影？|Which country's movies do you like?
+电影院|电影院里不能打电话。|You can't talk on the phone in a movie theater.
+电影院|星期六电影院人很多。|The movie theater gets busy on Saturdays.
+弟弟|弟弟今年七岁，是小学生。|My little brother is seven and goes to elementary school.
 弟弟|你弟弟喜欢玩什么？|What does your little brother like to play?
 东西|这些东西都是你的吗？|Is all this stuff yours?
 东西|我去超市买点儿吃的东西。|I'm going to the supermarket to get something to eat.
 都|我们一家人都爱吃饺子。|Everyone in our family loves dumplings.
 都|星期天你们都在家吗？|Will you all be at home on Sunday?
 读|请大家读一下第八课。|Everyone, please read Lesson Eight.
-读|我女儿读中学，儿子读小学。|My daughter's in secondary school and my son's in primary school.
+读|我女儿读中学，儿子读小学。|My daughter's in middle school and my son's in elementary school.
 对|对，医院在那边。|Yes, that's right, the hospital's over there.
 对|这个字我写对了吗？|Did I write this character correctly?
 对不起|对不起，我今天来晚了。|Sorry I'm late today.
-对不起|对不起，这本书我们没有了。|I'm sorry, we don't have this book any more.
+对不起|对不起，这本书我们没有了。|I'm sorry, we don't have this book anymore.
 多|今天工作太多了，我不能回家吃饭。|There's too much work today. I can't go home for dinner.
-多|商店里东西多，人也多。|There's a lot in the shop, and a lot of people too.
+多|商店里东西多，人也多。|There's a lot of stuff in the store, and a lot of people too.
 多少|你们学校有多少学生？|How many students does your school have?
 多少|坐出租车去机场多少钱？|How much is a taxi to the airport?
 读书|她女儿在法国读书。|Her daughter is studying in France.
 读书|我喜欢在那个店里喝茶读书。|I like to drink tea and read in that shop.
 二|请大家看第二课。|Everyone, please look at Lesson Two.
 二|我的房间是二零二，在那边。|My room is 202, over there.
-儿子|他儿子今年上中学了。|His son started secondary school this year.
+儿子|他儿子今年上中学了。|His son started middle school this year.
 儿子|我有两个儿子，没有女儿。|I have two sons and no daughters.
 饭|饭做好了，来吃吧！|The food's ready. Come and eat!
 饭|我想吃点儿饭，不想吃面。|I'd like some rice, not noodles.
 饭店|我们住的饭店在火车站那边。|The hotel we're staying at is over by the train station.
-饭店|晚上我请你去饭店吃吧。|Let me take you to a restaurant tonight.
+饭店|晚上我请你去饭店吃饭吧。|Let me take you out to dinner tonight.
 房间|他的房间里有很多书。|There are lots of books in his room.
 房间|请问，还有房间吗？我们住三天。|Excuse me, do you have any rooms left? We're staying for three days.
 非常|这个医生非常好，大家都找他看病。|This doctor is excellent. Everyone goes to him.
 非常|姐姐非常喜欢她的新工作。|My older sister really loves her new job.
 飞机|坐飞机去北京要两个小时。|It takes two hours to fly to Beijing.
-飞机|你看，那边有一个大飞机！|Look, there's a big plane over there!
+飞机|你看，外边那个飞机真大！|Look, that plane outside is huge!
 分|去苏州的火车九点零五分到。|The train to Suzhou gets in at 9:05.
 分|现在八点十五分，你还不起床？|It's 8:15. Aren't you getting up yet?
 分钟|我再睡十分钟，好吗？|Can I sleep for ten more minutes?
 分钟|坐车到公司要四十分钟。|It takes forty minutes to get to the office by bus.
-高兴|妈妈不高兴了，我们回去吧。|Mum's upset. Let's go back.
+高兴|妈妈不高兴了，我们回去吧。|Mom's upset. Let's go back.
 高兴|大家都来了，老师非常高兴。|Everyone came, and the teacher was delighted.
 个|我有两个中国朋友。|I have two Chinese friends.
 个|给我三个包子，谢谢。|Three buns, please.
-歌|这个歌是谁写的？|Who wrote this song?
+歌|这是谁写的歌？真好听！|Who wrote this song? It's really good!
 歌|他在车里听中文歌。|He's listening to Chinese songs in the car.
 哥哥|我哥哥在医院工作，很忙。|My older brother works at a hospital and is very busy.
-哥哥|她和哥哥都在上海上大学。|She and her older brother are both at university in Shanghai.
-给|妈妈给了我一百块钱。|Mum gave me a hundred yuan.
+哥哥|她和哥哥都在上海上大学。|She and her older brother both go to college in Shanghai.
+给|妈妈给了我一百块钱。|Mom gave me a hundred yuan.
 给|这本书是谁给你的？|Who gave you this book?
 公司|爸爸在一家小公司上班。|Dad works at a small company.
 公司|星期六公司里没有人。|There's no one at the office on Saturdays.
 工作|你喜欢现在的工作吗？|Do you like your current job?
-工作|她在书店工作了两年。|She worked in a bookshop for two years.
+工作|她在书店工作了两年。|She worked in a bookstore for two years.
 狗|我家有一猫一狗。|We have a cat and a dog at home.
-狗|你的狗叫什么名字？|What's your dog called?
+狗|你的狗叫什么名字？|What's your dog's name?
 贵|这个手机太贵了，我不买。|This phone's too expensive. I'm not buying it.
 贵|在这儿看病贵不贵？|Is it expensive to see a doctor here?
 国|你想去哪国上大学？|Which country do you want to go to university in?
@@ -143,16 +143,16 @@
 号|我在八号房间，你来吧。|I'm in room 8. Come on over.
 好|这个医院很好，医生也很多。|This hospital is good, and it has plenty of doctors.
 好|好，我们明天下午见。|OK, see you tomorrow afternoon.
-好吃|这儿的什么菜好吃？|Which dishes are good here?
-好吃|外边买的饺子没有家里的好吃。|Shop-bought dumplings aren't as good as homemade ones.
+好吃|这儿什么菜好吃？|Which dishes are good here?
+好吃|外边买的饺子没有家里的好吃。|Store-bought dumplings aren't as good as homemade ones.
 好看|你穿这件衣服真好看。|That looks great on you.
 好看|那本书不好看，我只看了一半。|That book wasn't any good. I only read half of it.
-好听|她女儿的名字真好听。|Her daughter has a lovely name.
+好听|她女儿的名字真好听。|Her daughter has a really pretty name.
 好听|有什么好听的中文歌吗？|Do you know any good Chinese songs?
 好玩儿|上海哪儿好玩儿？|Where's fun to go in Shanghai?
-好玩儿|我弟弟说小学不好玩儿。|My little brother says primary school is no fun.
+好玩儿|我弟弟说小学不好玩儿。|My little brother says elementary school is no fun.
 和1|我买了面包和牛奶。|I bought bread and milk.
-和1|你和谁去看电影？|Who are you going to the cinema with?
+和1|你和谁去看电影？|Who are you going to the movies with?
 喝|医生说我要多喝水。|The doctor says I need to drink more water.
 喝|茶太热了，现在不能喝。|The tea's too hot to drink right now.
 很|这家饭店很小，菜很好吃。|This restaurant is tiny, but the food's great.
@@ -162,24 +162,24 @@
 回|你今天几点回家？|What time are you coming home today?
 回|她明年回国工作。|She's moving back to her home country to work next year.
 会1|我妹妹不会做饭，只会吃。|My little sister can't cook. All she can do is eat.
-会1|明天会下雨吗？|Is it going to rain tomorrow?
-火车|我喜欢坐火车，能看外边。|I like taking the train because you can look out of the window.
+会1|你会写这个汉字吗？|Can you write this character?
+火车|我喜欢坐火车，可以看看外边。|I like taking the train because I can look out the window.
 火车|去西安的火车几点开？|What time does the train to Xi'an leave?
 几|你们学校有几个汉语老师？|How many Chinese teachers does your school have?
 几|这些书你看了几本？|How many of these books have you read?
-家|我不想去外边，我想在家。|I don't want to go out. I want to stay at home.
-家|这家书店有很多中文书。|This bookshop has a lot of Chinese books.
-见|明天上午九点见，不要晚了。|See you at nine tomorrow morning. Don't be late.
+家|我今天不想出去，想在家休息。|I don't want to go out today. I want to stay home and rest.
+家|这家书店有很多中文书。|This bookstore has a lot of Chinese books.
+见|明天上午九点见，不要来晚了。|See you at nine tomorrow morning. Don't be late.
 见|我很想见你的家人。|I'd really like to meet your family.
 件|这两件衣服，你喜欢哪件？|Which of these two tops do you like?
 件|有一件事，我想问问你。|There's something I want to ask you.
-叫|那边有人叫你。|Someone over there is calling you.
+叫|你好，我叫林美，是林安的妹妹。|Hi, my name's Lin Mei. I'm Alex's little sister.
 叫|我叫了出租车，五分钟后到。|I've called a taxi. It'll be here in five minutes.
-饺子|来中国后，我很爱吃饺子。|I've come to love dumplings since moving to China.
+饺子|来中国后，我爱吃饺子了。|I've come to love dumplings since moving to China.
 饺子|饺子还有吗？我还想吃。|Are there any dumplings left? I'd like some more.
-家人|我的家人都在美国。|My family are all in the US.
+家人|我的家人都在美国。|My family is all in the US.
 家人|她晚上要给家人打电话。|She's going to call her family tonight.
-鸡蛋|没有鸡蛋了，你去买点儿吧。|We're out of eggs. Could you go and get some?
+鸡蛋|没有鸡蛋了，你去买点儿吧。|We're out of eggs. Could you go get some?
 鸡蛋|面条儿里要鸡蛋吗？|Do you want an egg in your noodles?
 姐姐|姐姐明天下午坐飞机来看我。|My older sister is flying in tomorrow afternoon to see me.
 姐姐|他有两个姐姐，都是老师。|He has two older sisters, both teachers.
@@ -189,26 +189,26 @@
 今天|今天太热了，我们在家吃吧。|It's too hot today. Let's eat at home.
 九|他九月去北京上学。|He's going to Beijing to study in September.
 九|一个苹果九块？太贵了！|Nine yuan for one apple? That's way too expensive!
-觉得|你觉得这个电影怎么样？|What do you think of this film?
+觉得|你觉得这个电影怎么样？|What do you think of this movie?
 觉得|我觉得有点儿冷，你呢？|I'm feeling a bit cold. What about you?
 开|请开一下门，我手里有东西。|Could you get the door? My hands are full.
-开|超市早上七点就开了。|The supermarket is open from as early as seven.
+开|超市早上七点就开了。|The supermarket opens as early as seven in the morning.
 开车|开车的时候不要打电话。|Don't make phone calls while you're driving.
 开车|我不会开车，我姐姐会。|I can't drive, but my older sister can.
-看|大家请看，这是我的大学。|Have a look, everyone. This is my university.
+看|大家请看，这是我的大学。|Take a look, everyone. This is my university.
 看|我下午去医院看朋友。|I'm going to the hospital this afternoon to visit a friend.
 看病|去这家医院看病的人很多。|A lot of people go to this hospital for treatment.
-看病|妈妈明天要去看病，我也去。|Mum's seeing the doctor tomorrow, and I'm going too.
+看病|妈妈明天要去看病，我也去。|Mom's seeing the doctor tomorrow, and I'm going too.
 看见|你看见我的手机了吗？|Have you seen my phone?
-看见|我在电影院看见李老师了。|I saw Professor Li at the cinema.
+看见|我在电影院看见李老师了。|I saw Professor Li at the movie theater.
 课|我上午有四个小时的课。|I have four hours of class in the morning.
 课|你喜欢谁的课？|Whose class do you like?
 可以|我可以坐这儿吗？|May I sit here?
 可以|你不想去，可以不去。|If you don't want to go, you don't have to.
-口|我家三口人都爱看电影。|All three of us at home love films.
-口|你的茶真好喝，我能再喝一口吗？|Your tea's lovely. Could I have another sip?
+口|我家三口人都爱看电影。|All three of us at home love movies.
+口|你们家几口人？都在上海吗？|How many people are in your family? Are they all in Shanghai?
 块|一个面包八块，两个十五块。|One loaf is eight yuan, and two are fifteen.
-块|她只吃了一小块面包。|She only ate a small piece of bread.
+块|我只有五十块钱，能买什么？|I only have fifty yuan. What can I buy with that?
 来|你什么时候来上海？|When are you coming to Shanghai?
 来|来，大家吃水果。|Come on, everyone, have some fruit.
 老师|老师，这个字我不会读。|Professor, I don't know how to read this character.
@@ -221,22 +221,22 @@
 里|学校里有医院吗？|Is there a hospital on campus?
 两1|两个人住一个房间，可以吗？|Can two people share one room?
 两1|现在下午两点，我还没吃午饭。|It's two in the afternoon and I still haven't had lunch.
-零|他二零零四年上的小学。|He started primary school in 2004.
+零|他二零零四年上的小学。|He started elementary school in 2004.
 零|我们学校有一百零三个老师。|Our school has 103 teachers.
 六|我今天上了六个小时的课。|I had six hours of class today.
 六|星期六你能来我家吗？|Can you come over to my place on Saturday?
 吗|你喜欢住在上海吗？|Do you like living in Shanghai?
-吗|你能说一下你的名字吗？|Could you tell me your name?
+吗|你能再说一下你的名字吗？|Could you tell me your name again?
 卖|你们这儿卖椅子吗？|Do you sell chairs here?
-卖|那家店的牛奶卖三块钱。|That shop sells milk for three yuan.
+卖|那家店的牛奶卖三块钱。|That store sells milk for three yuan.
 买|你的手机在哪儿买的？|Where did you buy your phone?
 买|我不买，只看看。|I'm not buying, just looking.
-妈妈|妈妈，晚上吃什么？|Mum, what's for dinner?
-妈妈|她妈妈是中国人，爸爸是法国人。|Her mum is Chinese and her dad is French.
+妈妈|妈妈，晚上吃什么？|Mom, what's for dinner?
+妈妈|她妈妈是中国人，爸爸是法国人。|Her mom is Chinese and her dad is French.
 忙|你星期四忙不忙？|Are you busy on Thursday?
 忙|爸爸工作很忙，晚上十点回家。|Dad's busy with work and gets home at ten at night.
 猫|那边的猫是谁家的？|Whose cat is that over there?
-猫|我喜欢猫，我妈妈不喜欢。|I like cats, but my mum doesn't.
+猫|我喜欢猫，我妈妈不喜欢。|I like cats, but my mom doesn't.
 没关系|没关系，我们下个星期再去。|It's all right, we can go next week instead.
 没关系|“对不起，这是您的椅子吧？”“没关系，您坐。”|"Sorry, is this your chair?" "That's all right, have a seat."
 妹妹|妹妹三岁了，会说很多话。|My little sister is three now and can say a lot.
@@ -250,49 +250,49 @@
 面包|我不想做饭，吃面包吧。|I don't feel like cooking. Let's just have bread.
 面包|面包在桌子上，牛奶在哪儿？|The bread's on the table. Where's the milk?
 面条儿|爸爸会做面条儿，不会做菜。|Dad can make noodles, but he can't cook other dishes.
-面条儿|生病的时候，我只想吃面条儿。|When I'm ill, all I want is noodles.
+面条儿|生病的时候，我只想吃面条儿。|When I'm sick, all I want is noodles.
 米饭|一个菜，两个米饭，谢谢。|One dish and two portions of rice, please.
 米饭|中午我们吃米饭，晚上吃面。|We have rice at lunch and noodles in the evening.
 明年|我明年想去中国学汉语。|I want to go to China to study Chinese next year.
-明年|弟弟明年上中学。|My little brother starts secondary school next year.
+明年|弟弟明年上中学。|My little brother starts middle school next year.
 明天|明天的课是几点？|What time is tomorrow's class?
-明天|明天我休息，我们去看电影吧。|I'm off tomorrow. Let's go and see a film.
+明天|明天我休息，我们去看电影吧。|I'm off tomorrow. Let's go see a movie.
 名字|请在这里写您的名字。|Please write your name here.
-名字|她的猫没有名字，就叫“猫”。|Her cat doesn't have a name. It's just called "Cat".
+名字|她的猫没有名字，就叫“猫”。|Her cat doesn't have a name. It's just called "Cat."
 那|那是我爸爸工作的医院。|That's the hospital where my dad works.
 那|那两个小朋友是你的学生吗？|Are those two children your students?
 哪|哪件衣服是你的？|Which top is yours?
-哪|我们哪天去看电影？|Which day shall we go to the cinema?
-那边|那边有家水果店，我们去看看。|There's a fruit shop over there. Let's take a look.
+哪|我们哪天去看电影？|Which day should we go to the movies?
+那边|那边有家水果店，我们去看看。|There's a fruit store over there. Let's take a look.
 那边|那边太热，你坐这儿吧。|It's too hot over there. Sit here.
 那个|我想买那个大的。|I want to buy that big one.
-那个|那个小学有三百个学生。|That primary school has three hundred pupils.
+那个|那个小学有三百个学生。|That elementary school has three hundred students.
 哪个|这些手机，哪个便宜？|Which of these phones is cheaper?
 哪个|哪个是你弟弟？前边那个吗？|Which one's your little brother? The one at the front?
-那里|那里没有商店，多买点儿水吧。|There are no shops there, so buy plenty of water.
+那里|那里没有商店，多买点儿水吧。|There are no stores there, so buy plenty of water.
 那里|那里的人都非常好。|The people there are all really nice.
 哪里|先生，您要去哪里？|Where would you like to go, sir?
 哪里|你的中文是在哪里学的？|Where did you learn your Chinese?
 男|我们公司男的少，女的多。|There are few men and lots of women at our company.
 男|他们家有两个男孩子。|They have two boys.
-男朋友|她和男朋友在看电影呢。|She's watching a film with her boyfriend.
+男朋友|她和男朋友在看电影呢。|She's watching a movie with her boyfriend.
 男朋友|你男朋友会做饭吗？|Can your boyfriend cook?
 那儿|你的书在那儿，在椅子上。|Your book's there, on the chair.
-那儿|我们去老师那儿问问吧。|Let's go and ask the teacher.
+那儿|我们去老师那儿问问吧。|Let's go ask the teacher.
 哪儿|学生们在哪儿吃午饭？|Where do the students have lunch?
 哪儿|你好，哪儿不舒服？|Hello, what seems to be the trouble?
 那些|那些衣服太小了，不能穿了。|Those clothes are too small to wear now.
 那些|那些人在看什么？|What are those people looking at?
 哪些|你喜欢哪些中国菜？|Which Chinese dishes do you like?
 哪些|哪些汉字你还不会写？|Which characters can't you write yet?
-呢|我女儿上中学，你女儿呢？|My daughter's in secondary school. What about yours?
+呢|我女儿上中学，你女儿呢？|My daughter's in middle school. What about yours?
 呢|他在睡觉呢，你晚上再来吧。|He's sleeping. Come back this evening.
 能|明天你能来看我吗？|Can you come and see me tomorrow?
 能|医生说我明天能上班。|The doctor says I can go to work tomorrow.
-你|你的衣服真漂亮，在哪儿买的？|Your outfit's lovely. Where did you get it?
-你|我在电影院外边，没看见你。|I'm outside the cinema, but I can't see you.
+你|你的衣服真漂亮，在哪儿买的？|Your outfit's so pretty! Where did you get it?
+你|我在电影院外边，没看见你。|I'm outside the movie theater, but I can't see you.
 你好|你好，我是你的新同学。|Hi, I'm your new classmate.
-你好|你好，是王医生吗？|Hello, is that Dr Wang?
+你好|你好，是王医生吗？|Hello, is this Dr. Wang?
 年|他们在上海住了十五年。|They lived in Shanghai for fifteen years.
 年|我想在中国学一年汉语。|I want to study Chinese in China for a year.
 你们|你们想吃中国菜吗？|Do you all want Chinese food?
@@ -302,13 +302,13 @@
 牛奶|我的猫不能喝牛奶。|My cat can't drink milk.
 牛奶|早上喝一杯热牛奶吧。|Have a glass of hot milk in the morning.
 女|这家医院的女医生很多。|There are a lot of women doctors at this hospital.
-女|前边那个女的是谁？|Who's that woman in front?
+女|前边那个女孩子是谁？|Who's that girl up front?
 女儿|我女儿想学唱歌。|My daughter wants to learn to sing.
 女儿|女儿去北京后，我很想她。|I've really missed my daughter since she went to Beijing.
 女朋友|哥哥的女朋友是医生。|My older brother's girlfriend is a doctor.
-女朋友|你有女朋友了？什么时候认识的？|You've got a girlfriend? When did you two meet?
+女朋友|你有女朋友了？什么时候认识的？|You have a girlfriend? When did you two meet?
 女士|那位女士在找她的儿子。|That lady is looking for her son.
-女士|女士，您的出租车到了。|Madam, your taxi is here.
+女士|女士，您的出租车到了。|Ma'am, your taxi is here.
 朋友|我请朋友来家里吃饺子。|I've invited friends over for dumplings.
 朋友|你是怎么认识这个朋友的？|How did you meet this friend?
 便宜|坐火车便宜，坐飞机贵。|The train is cheap; flying is expensive.
@@ -322,7 +322,7 @@
 前|睡觉前不要喝茶。|Don't drink tea before bed.
 前|他五分钟前到的。|He got here five minutes ago.
 钱|我手机里没钱了。|I've run out of money on my phone.
-钱|买衣服的钱是妈妈给的。|Mum gave me the money for the clothes.
+钱|买衣服的钱是妈妈给的。|Mom gave me the money for the clothes.
 千|这个电脑六千块，有点儿贵。|This computer is six thousand yuan. It's a bit pricey.
 千|我们大学有两千个老师。|There are two thousand teachers at our university.
 起床|星期天你几点起床？|What time do you get up on Sundays?
@@ -331,13 +331,13 @@
 请|他请我们吃了晚饭。|He treated us to dinner.
 请问|请问，火车站在哪边？|Excuse me, which way is the train station?
 请问|请问，您是来看病的吗？|Excuse me, are you here to see a doctor?
-去|我们坐什么车去？|What transport are we taking to get there?
+去|我们坐什么车去？|How are we getting there? Bus, train, or taxi?
 去|下雨了，我不去了。|It's raining, so I'm not going after all.
 去年|去年我没有回美国。|I didn't go back to the US last year.
 去年|这件衣服是去年买的。|I bought this top last year.
 热|天气太热，我不想吃东西。|It's so hot that I don't feel like eating.
 热|来一杯热水，谢谢。|A cup of hot water, please.
-人|电影院里只有五个人。|There are only five people in the cinema.
+人|电影院里只有五个人。|There are only five people in the movie theater.
 人|家里没人，都去上班了。|There's no one at home. They've all gone to work.
 认识|认识你很高兴，我叫苏菲。|Nice to meet you. I'm Sophie.
 认识|这些字我都不认识。|I don't know any of these characters.
@@ -346,24 +346,24 @@
 三|三个苹果给你，三个给我。|Three apples for you, three for me.
 三|第三个房间是我的。|The third room is mine.
 上|你手上那个是什么？|What's that in your hand?
-上|我们上车后再吃吧。|Let's eat once we're on the train.
+上|车上人太多了，我们坐出租车吧。|The bus is too crowded. Let's take a taxi.
 上班|姐姐在医院上班，星期天也不休息。|My older sister works at a hospital and doesn't even get Sundays off.
 上班|上班的时候我喝很多茶。|I drink a lot of tea at work.
-商店|火车站里有很多商店。|There are lots of shops in the train station.
-商店|那个商店不大，什么都有。|That shop isn't big, but it has everything.
+商店|火车站里有很多商店。|There are lots of stores in the train station.
+商店|那个商店不大，什么都有。|That store isn't big, but it has everything.
 上课|上课了，大家请坐。|Class is starting. Please sit down, everyone.
-上课|他生病了，还想去上课。|He's ill but still wants to go to class.
+上课|他生病了，还想去上课。|He's sick but still wants to go to class.
 上午|星期三上午我要去看医生。|I'm seeing the doctor on Wednesday morning.
 上午|你上午给我打电话了吗？|Did you call me this morning?
-上学|孩子早上七点半上学。|The children go to school at half past seven in the morning.
+上学|孩子早上七点半上学。|The kids go to school at seven thirty in the morning.
 上学|妹妹六岁了，今年上学。|My little sister is six and starts school this year.
 少|今天来上课的人很少。|Very few people came to class today.
 少|少看点儿手机，早点儿睡。|Spend less time on your phone and go to bed earlier.
 谁|谁想喝热牛奶？|Who wants hot milk?
 谁|你在给谁打电话？|Who are you calling?
-生病|他生病了，在家休息呢。|He's ill and resting at home.
-生病|孩子生病了，妈妈一个晚上没睡。|The child was ill, and his mum was up all night.
-什么|你妈妈做什么工作？|What does your mum do for a living?
+生病|他生病了，在家休息呢。|He's sick and resting at home.
+生病|孩子生病了，妈妈一个晚上没睡。|The child was sick, and his mom was up all night.
+什么|你妈妈做什么工作？|What does your mom do for a living?
 什么|这是什么茶？真好喝。|What tea is this? It's really good.
 十|我们休息十分钟吧。|Let's take a ten-minute break.
 十|十个学生里，八个是女的。|Eight out of ten students are women.
@@ -372,19 +372,19 @@
 是|我是坐火车来的。|I came by train.
 是|前边是不是医院？|Is that a hospital up ahead?
 时候|你什么时候有时间？|When are you free?
-时候|我上大学的时候认识了她。|I met her when I was at university.
+时候|我上大学的时候认识了她。|I met her when I was in college.
 时间|我没有时间看电视。|I don't have time to watch TV.
 时间|时间不早了，我要回家了。|It's getting late. I should head home.
 手机|我的手机没电了。|My phone's out of battery.
 手机|他吃饭的时候也看手机。|He's on his phone even when he's eating.
 书|我在看一本中文书，很好看。|I'm reading a Chinese book, and it's really good.
 书|去年他写了一本书。|He wrote a book last year.
-书店|我们在书店见，好吗？|Shall we meet at the bookshop?
-书店|这个书店里能喝茶。|You can have tea in this bookshop.
+书店|我们在书店见，好吗？|Want to meet at the bookstore?
+书店|这个书店里能喝茶。|You can have tea in this bookstore.
 睡|你昨天睡了几个小时？|How many hours did you sleep last night?
 睡|爸爸在椅子上睡了三个小时。|Dad slept in the chair for three hours.
 水|这里的水能喝吗？|Is the water here safe to drink?
-水|你去买水，我在这儿坐一下。|You go and buy water. I'll sit here for a bit.
+水|你去买水，我在这儿坐一下。|You go get some water. I'll sit here for a bit.
 水果|你喜欢吃什么水果？|What fruit do you like?
 水果|饭后吃点儿水果吧。|Have some fruit after the meal.
 睡觉|十二点了，还不睡觉？|It's midnight. Aren't you going to bed?
@@ -394,12 +394,12 @@
 说话|他不爱说话，爱看书。|He doesn't like to talk. He prefers reading.
 说话|你和谁说话呢？|Who are you talking to?
 四|四个人的桌子还有吗？|Do you still have a table for four?
-四|四月的上海天气很好。|The weather in Shanghai is lovely in April.
+四|四月的上海天气很好。|The weather in Shanghai is beautiful in April.
 岁|你儿子几岁了？|How old is your son?
 岁|我二十岁的时候来了中国。|I came to China when I was twenty.
 他|他是医生，他爸爸也是。|He's a doctor, and so is his dad.
 他|我给他打了三个电话，他都没听见。|I called him three times and he didn't hear any of them.
-它|我的狗病了，它不吃东西。|My dog is ill. It won't eat.
+它|我的狗病了，它不吃东西。|My dog is sick. It won't eat.
 它|这是我的猫，它叫小白。|This is my cat. It's called Xiaobai.
 她|她不在房间，去上课了。|She's not in her room. She's gone to class.
 她|你给她买了什么？|What did you buy her?
@@ -410,7 +410,7 @@
 它们|它们是你的猫吗？真好看！|Are those your cats? They're gorgeous!
 它们|我喜欢小狗，它们会和我玩。|I like puppies. They play with me.
 她们|她们两个都想学开车。|Both of them want to learn to drive.
-她们|妈妈和姐姐去商店了，她们要买衣服。|Mum and my sister have gone to the shops. They want to buy clothes.
+她们|妈妈和姐姐去商店了，她们要买衣服。|Mom and my sister went to the store. They want to buy clothes.
 天|你在北京玩了几天？|How many days did you spend in Beijing?
 天|天冷了，多穿一件衣服吧。|It's turned cold. Put on another layer.
 天气|明天天气怎么样？|What will the weather be like tomorrow?
@@ -433,10 +433,10 @@
 晚饭|你们几点吃晚饭？|What time do you have dinner?
 晚上|晚上公司里只有他一个人。|He's the only one at the office in the evening.
 晚上|星期五晚上你想做什么？|What do you want to do on Friday night?
-喂1|喂，妈妈，我到学校了。|Hi, Mum, I'm at school now.
+喂1|喂，妈妈，我到学校了。|Hi, Mom, I'm at school now.
 喂1|喂，您好，请问您找谁？|Hello, who would you like to speak to?
-问|这个字你去问老师吧。|Go and ask the teacher about this character.
-问|妈妈问我什么时候回家。|Mum asked me when I'm coming home.
+问|这个字你去问老师吧。|Go ask the teacher about this character.
+问|妈妈问我什么时候回家。|Mom asked me when I'm coming home.
 问题|大家还有问题吗？|Any more questions, everyone?
 问题|没问题，明天我开车去。|No problem, I'll drive there tomorrow.
 我|我今天很忙，明天可以吗？|I'm really busy today. Would tomorrow work?
@@ -447,37 +447,37 @@
 五|五月有几天休息？|How many days off are there in May?
 午饭|学校的午饭十五块钱。|Lunch at school is fifteen yuan.
 午饭|吃了午饭，他想睡一下。|He wants to take a nap after lunch.
-下|你的猫在椅子下呢。|Your cat's under the chair.
-下|下个月我要回国。|I'm going back to my home country next month.
+下|你的猫在椅子下睡觉呢。|Your cat's sleeping under the chair.
+下|桌子下有什么？是猫吗？|What's under the table? Is it the cat?
 下雨|北京昨天下雨了，今天没下。|It rained in Beijing yesterday, but not today.
 下雨|下雨的时候我不想上班。|I don't feel like going to work when it rains.
-下班|妈妈下班后去买菜。|Mum goes grocery shopping after work.
+下班|妈妈下班后去买菜。|Mom goes grocery shopping after work.
 下班|你怎么还不下班？|Why haven't you left work yet?
 下课|下课了，同学们都去吃饭了。|Class is over, and everyone's gone to eat.
 下课|我下课后给你打电话。|I'll call you after class.
 想|你再想想，手机在哪儿？|Think again. Where's your phone?
-想|我很想家，想吃妈妈做的菜。|I'm really homesick. I want to eat my mum's cooking.
-先生|王先生今天不在公司。|Mr Wang isn't in the office today.
+想|我很想家，想吃妈妈做的菜。|I'm really homesick. I want to eat my mom's cooking.
+先生|王先生今天不在公司。|Mr. Wang isn't in the office today.
 先生|我先生也是老师。|My husband's a teacher too.
 现在|你现在能打电话吗？|Can you talk on the phone right now?
 现在|现在的手机都很大。|Phones these days are all big.
 小|我的房间很小，只有一个桌子。|My room is tiny. There's only a desk in it.
 小|小的时候，我不爱吃菜。|When I was little, I didn't like eating vegetables.
-小朋友|小朋友，你妈妈在哪儿？|Hey there, little one, where's your mum?
+小朋友|小朋友，你妈妈在哪儿？|Hey there, little one, where's your mom?
 小朋友|小朋友们在学唱歌。|The children are learning to sing.
 小时|弟弟玩了三个小时手机。|My little brother spent three hours on his phone.
 小时|医生说要睡八个小时。|The doctor says to get eight hours of sleep.
-小学|他们是小学同学。|They went to primary school together.
-小学|我妈妈在小学工作。|My mum works at a primary school.
-小学生|现在的小学生都有手机吗？|Do primary school children all have phones these days?
-小学生|这本书是给小学生看的。|This book is for primary school children.
+小学|他们是小学同学。|They went to elementary school together.
+小学|我妈妈在小学工作。|My mom works at an elementary school.
+小学生|现在的小学生都有手机吗？|Do elementary school kids all have phones these days?
+小学生|这本书是给小学生看的。|This book is for elementary school kids.
 下午|昨天下午你在做什么？|What were you doing yesterday afternoon?
-下午|下午两点的电影，你去吗？|The film's at two this afternoon. Are you coming?
+下午|下午两点的电影，你去吗？|The movie's at two this afternoon. Are you coming?
 写|我在写今天学的汉字。|I'm writing out the characters I learned today.
 写|请写一下您的电话。|Please write down your phone number.
 些|我买了些水果和牛奶。|I bought some fruit and milk.
 些|他在电话里说了些什么？|What did he say on the phone?
-谢谢|谢谢你请我看电影。|Thanks for taking me to the cinema.
+谢谢|谢谢你请我看电影。|Thanks for taking me to the movies.
 谢谢|谢谢大家，今天我非常高兴。|Thank you, everyone. I'm so happy today.
 喜欢|我喜欢早上学习，晚上休息。|I like to study in the morning and relax in the evening.
 喜欢|老师喜欢爱问问题的学生。|Teachers like students who enjoy asking questions.
@@ -488,16 +488,16 @@
 星期日|星期日医院休息吗？|Is the hospital closed on Sundays?
 星期日|我们星期日上午十点见。|Let's meet at ten on Sunday morning.
 星期天|星期天我想在家睡觉。|I want to stay home and sleep on Sunday.
-星期天|这个星期天是我妈妈的生日。|This Sunday is my mum's birthday.
+星期天|这个星期天是我妈妈的生日。|This Sunday is my mom's birthday.
 休息|你太忙了，休息一下吧。|You're too busy. Take a break.
-休息|病了要在家休息。|When you're ill, you should stay home and rest.
+休息|病了要在家休息。|When you're sick, you should stay home and rest.
 学|你想学做中国菜吗？|Do you want to learn to cook Chinese food?
 学|我学了半年汉语。|I studied Chinese for six months.
 雪|昨天的雪真大！|It snowed so hard yesterday!
 雪|外边都是雪，不能开车。|There's snow everywhere outside. You can't drive.
 学生|他是我的学生，学习很好。|He's a student of mine, and he does very well.
 学生|学生们下午四点下课。|The students finish class at four in the afternoon.
-学习|你在大学学习什么？|What do you study at university?
+学习|你在大学学习什么？|What are you studying in college?
 学习|学习汉字要花很多时间。|Learning characters takes a lot of time.
 学校|我家到学校要半个小时。|It takes half an hour to get from my home to school.
 学校|你们学校漂亮吗？|Is your campus nice?
@@ -517,11 +517,11 @@
 医生|她想做医生，不想做老师。|She wants to be a doctor, not a teacher.
 一下|我看一下你的电脑，可以吗？|Can I have a quick look at your computer?
 一下|你来一下我的房间。|Come to my room for a second.
-一些|妈妈给了我一些鸡蛋。|Mum gave me some eggs.
+一些|妈妈给了我一些鸡蛋。|Mom gave me some eggs.
 一些|我有一些问题想问您。|I have some questions I'd like to ask you.
-医院|他在医院住了一个星期。|He was in hospital for a week.
+医院|他在医院住了一个星期。|He was in the hospital for a week.
 医院|你去哪个医院看病？|Which hospital do you go to?
-椅子|这里有椅子，您坐吧。|There's a chair here. Do sit down.
+椅子|这里有椅子，您坐吧。|There's a chair here. Please, have a seat.
 椅子|四个人，只有三个椅子。|There are four of us but only three chairs.
 有|你有没有中国朋友？|Do you have any Chinese friends?
 有|有人在我的房间里！|There's someone in my room!
@@ -540,7 +540,7 @@
 再|明天再写吧，太晚了。|Write it tomorrow. It's too late now.
 再|再吃一点儿吧，还有很多。|Have a bit more. There's plenty left.
 在|你爸爸在家吗？|Is your dad home?
-在|我妹妹在写汉字呢。|My little sister is writing characters.
+在|你的手机在我这儿。|I have your phone here.
 再见|老师再见，明天见！|Bye, Professor! See you tomorrow!
 再见|她没说再见，也没打电话。|She didn't say goodbye, and she didn't call either.
 早|今天你起床真早！|You're up early today!
@@ -552,7 +552,7 @@
 怎么|去外滩怎么坐车？|How do I get to the Bund by public transport?
 怎么|你怎么不吃了？不好吃吗？|Why have you stopped eating? Don't you like it?
 怎么样|你们的新老师怎么样？|What's your new teacher like?
-怎么样|我们去喝茶，怎么样？|How about we go for tea?
+怎么样|我们去喝茶，怎么样？|How about we go get some tea?
 找|你在找什么？我也来找。|What are you looking for? I'll help you look.
 找|我哥哥想找新工作。|My older brother wants to find a new job.
 这|这是我姐姐做的，你吃吧。|My older sister made this. Go ahead and eat.
@@ -571,20 +571,20 @@
 这儿|我这儿没有你的书。|I don't have your book here.
 这些|这些鸡蛋是昨天买的。|I bought these eggs yesterday.
 这些|这些小朋友都是我的学生。|These kids are all my students.
-只|我只有十块钱。|I've only got ten yuan.
-只|他只喝水，不喝茶。|He only drinks water, not tea.
+只|这两只猫都是我妹妹的。|Both of these cats are my little sister's.
+只|你看，外边有一只小狗！|Look, there's a puppy outside!
 知道|你知道他住哪儿吗？|Do you know where he lives?
 知道|我不知道今天有课。|I didn't know there was class today.
 中国|去年我爸爸妈妈来中国看我。|My parents came to China to see me last year.
-中国|中国电影你喜欢哪个？|Which Chinese film do you like?
+中国|中国电影你喜欢哪个？|Which Chinese movie do you like?
 中文|你的中文老师是哪儿人？|Where's your Chinese teacher from?
 中文|请说中文，我想学。|Please speak Chinese. I want to learn.
 中午|中午我们吃饺子吧。|Let's have dumplings for lunch.
 中午|中午十二点到一点，医生休息。|The doctors are on break from twelve to one.
-中学|我们中学没有汉语课。|There are no Chinese classes at our secondary school.
-中学|她在中学做英语老师。|She teaches English at a secondary school.
-中学生|中学生不能开车。|Secondary school students aren't allowed to drive.
-中学生|我女儿是中学生，今年十四岁。|My daughter is fourteen and in secondary school.
+中学|我们中学没有汉语课。|There are no Chinese classes at our middle school.
+中学|她在中学做英语老师。|She teaches English at a middle school.
+中学生|中学生不能开车。|Middle school and high school students aren't allowed to drive.
+中学生|我女儿是中学生，今年十四岁。|My daughter is fourteen and in middle school.
 住|你一个人住吗？|Do you live alone?
 住|来上海的时候，你可以住我家。|You can stay at my place when you come to Shanghai.
 桌子|我想买个小桌子，在房间里学习。|I want to buy a small desk so I can study in my room.

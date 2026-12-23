@@ -1,0 +1,54 @@
+## a
+scene: Tuesday evening, Wang Hao's first turn to clean. Chen Yuxin has stopped by and is watching with interest.
+陈雨欣: 今天不是星期二吗？该你打扫了吧？|Isn't today Tuesday? Isn't it your turn to clean?
+王浩: 我知道。我正在想，应该先扫哪儿。|I know. I'm thinking about where I should start sweeping.
+陈雨欣: 你想了多长时间了？|How long have you been thinking?
+王浩: 一个小时。|An hour.
+陈雨欣: 这还需要想吗？哪儿脏就扫哪儿！|Do you really need to think about it? Sweep wherever it's dirty!
+王浩: 其实不用扫。你看，把灯一关，多干净！|Actually, there's no need. Look, turn off the light and it's spotless!
+陈雨欣: 林安回来不是要开灯吗？|Isn't Alex going to turn it on when he gets home?
+王浩: ……那得快点儿。他几点到家？|…Then I'd better hurry. What time does he get in?
+陈雨欣: 六点。这个碗怎么也没洗？你们不是说好了，必须当天洗吗？|Six. And why hasn't this bowl been washed? Didn't you two agree they have to be done the same day?
+王浩: 今天还没过完呢！|Today's not over yet!
+陈雨欣: 你得习惯吃完就洗。|You need to get used to washing up right after you eat.
+王浩: 好好好，你别生气，我现在就刷。|OK, OK, don't be mad. I'll scrub it right now.
+陈雨欣: 我没生气，我帮你看时间呢。还有十分钟。|I'm not mad. I'm keeping time for you. Ten minutes left.
+? 王浩为什么说不用扫地？|Why does Wang Hao say he doesn't need to sweep?
+- 他昨天已经扫过了|He already swept yesterday
++ 关了灯就看不见了|You can't see the dirt with the light off
+- 今天该林安打扫|It's Alex's turn today
+= 把灯一关，多干净！ His fix is to turn off the light.
+? 对话的最后，大概几点了？|About what time is it at the end of the conversation?
+- 五点|5:00
+- 六点十分|6:10
++ 五点五十|5:50
+= Alex gets home at 六点, and 陈雨欣 says 还有十分钟.
+## c
+scene: Two days later, there's hair all over the apartment again, and this time neither of them will take the blame.
+林安: 王浩，卫生间的地上怎么又有头发？你洗澡以后又忘记扫了吧？|Wang Hao, why is there hair on the bathroom floor again? You forgot to sweep after your shower again, didn't you?
+王浩: 我平时会忘记，可是今天真的扫了！|I usually do forget, but today I really did sweep!
+林安: 那沙发上呢？到处都是，还是黄色的。|Then what about the sofa? It's everywhere, and it's yellow.
+王浩: 我的头发不是黑的吗？那是别人的。|Isn't my hair black? It's somebody else's.
+林安: 谁的？昨天只有雨欣来过。|Whose? Yuxin's the only one who was here yesterday.
+王浩: 你最好别去问她。|You'd better not ask her about it.
+旁白: 这时候，洗衣机后面传来了一个声音。|Just then, a noise comes from behind the washing machine.
+王浩: 谁？出来！我手里有牙刷！|Who's there? Come out! I've got a toothbrush!
+林安: 你拿牙刷做什么？|What's a toothbrush going to do?
+旁白: 一只大黄猫慢慢地走了出来，嘴里还有半个包子。|A big orange cat strolls out with half a bun in its mouth.
+林安: 又是你！你总是自己进来。以后打扫，也得分给你一天！|You again! You're always letting yourself in. From now on, you're getting a cleaning day, too!
+王浩: 那它一定选星期天。|Then it'll definitely pick Sunday.
+? 地上的头发其实是谁的？|Whose hair is it really?
++ 黄猫的|The orange cat's
+- 雨欣的|Yuxin's
+- 王浩的|Wang Hao's
+= The hair is 黄色的, and then 一只大黄猫 walks out from behind the washing machine.
+? 王浩听见声音以后拿着什么？|What is Wang Hao holding when he hears the noise?
+- 半个包子|Half a bun
+- 林安的伞|Alex's umbrella
++ 一把牙刷|A toothbrush
+= 我手里有牙刷！ The bun is in the cat's mouth.
+? 王浩为什么说猫会选星期天？|Why does Wang Hao say the cat would pick Sunday?
+- 星期天家里没有人|Nobody's home on Sundays
++ 星期天不用打扫|There's no cleaning on Sundays
+- 星期天有鱼吃|There's fish on Sundays
+= In their house rules, Sunday is the one day nobody has to clean.

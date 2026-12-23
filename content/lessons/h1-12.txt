@@ -1,0 +1,44 @@
+## a
+scene: Rain in Shanghai, snow in Chicago. It's Monday evening for Alex and early Monday morning for his sister, who calls him.
+林美: 哥哥，下雪了！|Alex, it's snowing!
+林安: 下雪了？我们这儿下雨了。|Snowing? It's raining here.
+林美: 下雨不好玩儿，下雪好玩儿！|Rain's no fun. Snow is!
+林安: 你知道现在几点了吗？你不上学了？|Do you know what time it is? Aren't you going to school?
+林美: 雪太大了，今天不上学了！|There's too much snow. School's canceled!
+林安: 真好！|Lucky you!
+林美: 哥哥，我明年去中国看你，好吗？|Can I come see you in China next year?
+林安: 好，你来吧！我知道很多好吃的东西。|Sure, come! I know lots of good things to eat.
+林美: 太好了！我去玩雪了，再见！|Yay! I'm off to play in the snow. Bye!
+林安: 再见！不要穿太少了！|Bye! Don't go out without enough clothes on!
+? 林美今天为什么不上学？|Why isn't Mei going to school today?
+- 她生病了|She's sick
+- 今天星期日|It's Sunday
++ 雪太大了|There's too much snow
+= She says 雪太大了，今天不上学了.
+? 林美明年想做什么？|What does Mei want to do next year?
++ 去中国看哥哥|Go see her brother in China
+- 学唱中文歌|Learn to sing Chinese songs
+- 和哥哥去看雪|Go see snow with her brother
+= 去中国看你: first where she's going, then what for.
+## c
+scene: The following Saturday at the Bund. The sky is blue, and one person is missing.
+陈雨欣: 今天天气真好！大家都来了吗？|What great weather! Is everybody here?
+林安: 王浩还没来。|Wang Hao isn't here yet.
+苏菲: 他起床了吗？|Is he up?
+林安: 我起床的时候，他还在睡觉。我给他打电话吧。|He was still asleep when I got up. I'll call him.
+王浩: 喂，林安，早！|Hey, Alex, morning!
+林安: 早？现在十二点了，太晚了！|Morning? It's noon! You're so late!
+王浩: 没事！外滩白天不漂亮，晚上漂亮！|No biggie! The Bund isn't pretty in the daytime. It's pretty at night!
+陈雨欣: ……他说对了。|…He's right, actually.
+苏菲: 我喜欢晚上的外滩！大家去吃饭吧，晚上再来！|I love the Bund at night! Let's all go eat and come back this evening!
+王浩: 吃饭？我来了，我来了！|Eat? I'm coming, I'm coming!
+? 王浩为什么没来？|Why isn't Wang Hao there?
+- 他不喜欢外滩|He doesn't like the Bund
++ 他起床太晚了|He got up too late
+- 他去吃饭了|He went to eat
+= He was 还在睡觉 when Alex got up, and he says 早 at 十二点.
+? 王浩说，外滩什么时候漂亮？|When does Wang Hao say the Bund is pretty?
+- 早上|In the morning
+- 白天|In the daytime
++ 晚上|At night
+= 外滩白天不漂亮，晚上漂亮！ 陈雨欣 has to admit he has a point.
