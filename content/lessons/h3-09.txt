@@ -9,7 +9,7 @@ scene: Day three of training. It's six in the morning, and only one of the two r
 林安: 他跑步跑得真快！是运动员吧？|He runs so fast! He must be an athlete.
 王浩: 叔叔，您常参加比赛吗？|Sir, do you compete a lot?
 叔叔: 没有没有，我在体育馆工作，给你们开门的。|No, no. I work at the gym. I'm the one who opens up for you.
-林安: 那您跑步跑了多少年了？|So how many years have you been running?
+林安: 那您跑步跑了几年了？|So how many years have you been running?
 叔叔: 就一年。去年运动会以前，我太胖了，才开始跑的。|Just one. I only started before last year's sports meet, because I'd gotten too fat.
 旁白: 说完，他又跑远了。|With that, he's off again.
 林安: 王浩，他是开门的，你是体育系的。|Wang Hao, he opens the doors. You're a sports major.

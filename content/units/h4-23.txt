@@ -1,0 +1,147 @@
+## goals
+Give a short toast that sounds like you
+Argue warmly in spoken Chinese: 说什么也得…, 有什么好…的, 还…呢
+Say what won't change, even if everything else does: 即使…也…
+## scene
+Mid-September, just before the Mid-Autumn Festival. Alex flies back to Chicago in a week to finish his degree. 张阿姨 has put a sign on the door: "Closed tonight. Family dinner."
+## words
+友谊|yǒuyì|n|friendship (formal)|两位老人的友谊是从一盘没下完的棋开始的。|The two old men's friendship began with an unfinished game of chess.|友谊比赛, 建立友谊
+友情|yǒuqíng|n|friendship; bond between friends|这份友情不是喝酒喝出来的，是一起搬家搬出来的。|This friendship didn't come from drinking together. It came from moving apartments together.|珍惜友情, 多年的友情
+感动|gǎndòng|v|to move (emotionally); (adj) touched|他记得我随便说的一句话，让我很感动。|He remembered something I'd said in passing, and I was really touched.|很感动, 让人感动, 感动得哭了
+感谢|gǎnxiè|v|to thank; to be grateful|感谢那位捡到我护照的司机，他等了我两个小时。|I'm grateful to the driver who found my passport. He waited two hours for me.|非常感谢, 感谢信, 感谢大家
+感|gǎn|suf|sense of …; feeling (幽默感, 安全感)|家里养了一只大狗以后，奶奶更有安全感了。|Grandma's felt a lot safer since the family got a big dog.|幽默感, 安全感, 责任感
+回忆|huíyì|v|to recall; (n) memory|这首老歌一放，爸爸就开始回忆他的大学生活。|Put this old song on and Dad starts reminiscing about college.|美好的回忆, 回忆过去
+留|liú|v|to stay; to keep; to leave (for sb)|给你留了一块蛋糕，在冰箱里，快去吃。|I saved you a piece of cake. It's in the fridge. Go eat it.|留学, 留个电话, 给他留饭
+留下|liúxià|v|to leave behind; to stay behind|他走的时候只留下一张纸条，写着“我去买菜”。|All he left behind was a note that said, "Gone to buy groceries."|留下来, 留下印象, 留下地址
+邀请|yāoqǐng|v|to invite; (n) invitation|邻居邀请我们去吃饭，我们带了自己种的西红柿。|The neighbors invited us to dinner, and we brought tomatoes we'd grown.|接受邀请, 邀请朋友, 邀请信
+晚安|wǎn'ān|phr|good night|我都说了三遍晚安了，你怎么还不睡？|I've said good night three times. Why aren't you asleep yet?|说晚安, 晚安，明天见
+月饼|yuèbing|n|mooncake|一个月饼要切成四块吃，不然太甜了。|You need to cut a mooncake into four pieces. Otherwise it's too sweet.|吃月饼, 一盒月饼, 送月饼
+答|dá|v|to answer|老师问了我三个问题，我只答对了一个。|The teacher asked me three questions, and I only got one right.|回答, 答对了, 答不出来
+答案|dá'àn|n|answer; key|别急着看答案，先自己想五分钟。|Don't look at the answer yet. Think about it yourself for five minutes.|正确答案, 找答案, 没有答案
+试题|shìtí|n|exam question|今年的试题不难，就是太多，做不完。|The questions this year weren't hard. There were just too many to finish.|考试试题, 做试题, 数学试题
+期末|qīmò|n|end of the semester|一到期末，图书馆早上六点就有人占座位。|At the end of the semester, people are saving seats in the library by six in the morning.|期末考试, 期末成绩
+期中|qīzhōng|n|midterm|期中考试没考好，他把手机交给了妈妈。|After bombing his midterms, he handed his phone over to his mom.|期中考试, 期中以后
+作文|zuòwén|n|composition; school essay|弟弟的作文只写了一句话：“今天没有什么可写的。”|My brother's essay had just one sentence: "There was nothing to write about today."|写作文, 英语作文
+自学|zìxué|v|to teach oneself|他的吉他是自学的，邻居们都知道。|He taught himself guitar, as all the neighbors know.|自学汉语, 靠自学
+背|bèi|v|to learn by heart; (n) back|这篇课文我背了一晚上，早上起来全忘了。|I spent all night memorizing this text, and by morning it was all gone.|背单词, 背课文, 背疼
+背包|bēibāo|n|backpack|他的背包重得像装了石头，打开一看全是书。|His backpack was so heavy it felt like it was full of rocks. It turned out to be all books.|双肩背包, 打开背包
+暑假|shǔjià|n|summer vacation|这个暑假我哪儿也没去，学会了做十个菜。|I didn't go anywhere this summer. I learned to cook ten dishes.|放暑假, 暑假工作
+寒假|hánjià|n|winter vacation|寒假太短了，行李还没打开就该回学校了。|Winter break's too short. You haven't unpacked before it's time to go back.|放寒假, 寒假作业
+纸巾|zhǐjīn|n|tissue; paper napkin|看这部电影以前，请准备好纸巾。|Have tissues ready before you watch this movie.|一包纸巾, 餐巾纸, 拿张纸巾
+加油|jiāyóu|v|to fill up with gas; go!; you can do it!|最后一圈了，加油！大家都在等你！|Last lap, come on! Everybody's waiting for you!|给他加油, 去加油
+猜|cāi|v|to guess|你猜我在地铁上碰见谁了？小学的体育老师！|Guess who I ran into on the subway? My elementary school gym teacher!|猜对了, 猜一猜, 猜不出来
+道|dào|mw|for dishes and exam questions|最后一道菜上来的时候，谁都吃不动了。|By the time the last dish came, nobody could eat another bite.|一道菜, 两道题
+顿|dùn|mw|for meals (and scoldings)|昨天那顿饭吃了四个小时，话说得比菜多。|Dinner last night took four hours. There was more talk than food.|一顿饭, 三顿饭, 骂了一顿
+流|liú|v|to flow; (of tears, blood) to run|他跑了十公里，汗流得像刚洗过澡。|He ran ten kilometers and was sweating as if he'd just stepped out of the shower.|流泪, 流血, 流汗, 河水流得很快
+鲜花|xiānhuā|n|fresh flowers|他每个星期五都给妻子带一束鲜花回家。|Every Friday he brings his wife home a bunch of fresh flowers.|一束鲜花, 送鲜花
+有着|yǒuzhe|v|to have (something abstract, written)|这座小城有着两千年的历史。|This little town has two thousand years of history.|有着不同的看法, 有着相同的爱好
+得意|déyì|adj|pleased with oneself; proud|他考了第一名，得意得走路都在唱歌。|He came first in the test and was so pleased with himself that he sang as he walked.|很得意, 别太得意
+日子|rìzi|n|day; days; life|没有你的日子，家里安静得有点儿可怕。|The days without you were so quiet that it was a little scary.|过日子, 好日子, 这些日子
+各位|gèwèi|pron|everyone (polite address)|各位，请安静一下，导演有话要说。|Everyone, quiet please. The director has something to say.|各位朋友, 各位老师
+所有|suǒyǒu|adj|all; every one of|所有的窗户都关好了，可是还有风。|All the windows are shut, but there's still a draft.|所有的人, 所有问题
+任何|rènhé|pron|any (at all)|他没告诉任何人，一个人去看了那场比赛。|He didn't tell anyone. He went to see the game by himself.|任何人, 任何时候, 没有任何问题
+加上|jiāshàng|v|to add; plus; on top of that|今天又冷又累，加上没吃早饭，我差点儿哭了。|I was cold and tired, and on top of that I'd skipped breakfast. I nearly cried.|再加上, 加上我一共八个人
+整|zhěng|adj|whole; (of time) exactly|我等了他整整一个下午，他竟然记错了日子。|I waited for him a whole afternoon, and he'd gotten the date wrong.|八点整, 整个晚上, 一整天
+## story
+旁白: 晚上七点整，老张面馆的门上贴着一张纸：“今晚不营业，家里吃饭。”|Seven o'clock sharp. On the door of Lao Zhang's Noodles there's a note: "Closed tonight. Family dinner."
+张阿姨: 都坐都坐！今天这顿，谁跟我提钱，我跟谁急！|Sit, everybody, sit! If anyone mentions money tonight, they'll have me to deal with!
+刘杰: 阿姨，这都第十二道菜了，我们怎么也吃不完啊！|Auntie, this is already the twelfth dish. There's no way we can finish all this!
+张阿姨: 吃不完带走！小林，你的面。多辣，对吧？|Take home what you can't eat! Alex, your noodles. Extra spicy, right?
+林安: 对。两年前我说“少辣”，您还是放了三勺。|Right. Two years ago I said "not too spicy," and you still put in three spoonfuls.
+张阿姨: 那叫少辣！|That was not too spicy!
+陈雨欣: 我先说一个好消息。晚报给我打电话了，下个星期一就上班。|I have some good news first. The evening paper called. I start next Monday.
+王浩: 真的？！陈记者！以后写我的时候，把我写瘦一点儿。|Really?! Reporter Chen! When you write about me, make me a little thinner.
+李老师: 我也有一个礼物，不值钱。你们猜是什么。|I have a gift, too. It isn't worth anything. Guess what it is.
+旁白: 李老师从背包里拿出一张旧试卷，上面都是红色的字。|From his backpack Teacher Li takes out an old test paper covered in red ink.
+林安: 这是……我第一次的期中作文！您还留着呢？|That's… my first midterm essay! You still have it?
+李老师: 题目是《我的中国朋友》。你写：“我有一个中国朋友，他很好吃。”|The title was "My Chinese Friend." You wrote: "I have a Chinese friend. He is delicious."
+旁白: 所有的人都笑得直不起腰，王浩笑得最厉害。|Everyone doubles over laughing, Wang Hao most of all.
+王浩: 我本来就好吃嘛！……林安，我也有东西要给你。|But I am a big eater! … Alex, I have something for you, too.
+旁白: 王浩从桌子底下拿出一把黑色的雨伞，上面写着“林安”。|From under the table Wang Hao takes out a black umbrella with "Lin An" written on it.
+林安: 我的伞！我找了两年了！|My umbrella! I've been looking for it for two years!
+王浩: 搬家那天丢了，后来我在宿舍找到了，想还你，结果又忘在厦门了。昨天刚寄回来。|I lost it the day we moved. Then I found it at the dorm and meant to give it back, but I went and left it in Xiamen. It just came in the mail yesterday.
+林安: 一把伞，有什么好寄的，你留着吧。|It's just an umbrella. Why bother mailing it? You keep it.
+王浩: 不行！说什么也得还你。还了，你就没有理由回来找我要了……算了，还是我留着吧！|No way! No matter what, I have to give it back. But if I do, you won't have any reason to come back and get it… Forget it, I'll keep it!
+旁白: 林安笑着笑着，眼泪流下来了。苏菲把一整包纸巾递给他。|Alex laughs and laughs until tears are running down his face. Sophie hands him a whole pack of tissues.
+林安: 各位，我不太会说话。即使以后我把学过的词都忘了，也忘不了这张桌子。谢谢大家，干杯！|Everybody, I'm not much of a speaker. Even if I forget every word I've learned, I'll never forget this table. Thank you all. Cheers!
+张阿姨: 哭什么，菜都凉了！……谁把纸巾给我一张？|What's everyone crying for? The food's getting cold! … Can somebody pass me a tissue?
+## check
+? 今晚面馆为什么不营业？|Why is the restaurant closed tonight?
+- 张阿姨身体不舒服|Auntie Zhang isn't feeling well
++ 她要请大家吃饭|She's having everyone over for dinner
+- 菜都卖完了|The food's sold out
+= The sign says 家里吃饭: she counts them all as family.
+? 李老师送的礼物是什么？|What is Teacher Li's gift?
+- 一本作文书|A book of essays
+- 一支红笔|A red pen
++ 林安以前的一篇作文|An old essay of Alex's
+= 我第一次的期中作文. He had kept it for two years.
+? 作文里的“他很好吃”为什么好笑？|Why is 他很好吃 in the essay funny?
++ “很好吃”是说东西的味道好|很好吃 is said of tasty food
+- 王浩其实不爱吃东西|Wang Hao doesn't actually like eating
+- 林安把“吃”字写错了|Alex wrote 吃 wrong
+= hǎochī means "tasty". The other reading, hàochī, "fond of eating", is the one Wang Hao claims for himself.
+? 王浩最后为什么决定留着伞？|Why does Wang Hao decide to keep the umbrella in the end?
+- 他很喜欢这把伞|He really likes the umbrella
+- 他要去厦门|He's going to Xiamen
++ 他希望林安回来找他|He hopes Alex will come back for it
+= 还了，你就没有理由回来找我要了. His way of saying "come back".
+? 张阿姨为什么要纸巾？|Why does Auntie Zhang ask for a tissue?
+- 桌子上有油|There's oil on the table
++ 她也哭了|She's crying too
+- 面太辣了|The noodles are too spicy
+= She tells everybody not to cry, 哭什么, right before she needs one herself.
+## natural
+这没有什么值得谢的。|这有什么好谢的！|What's there to thank me for?|有什么好 + verb + 的 waves something away. Warm with friends, but blunt if you use it about something the other person cares about.
+我必须送你去机场。|我说什么也得送你去机场。|I'm taking you to the airport, no matter what.|说什么也得 leaves no room for a polite refusal. 必须 sounds like a duty.
+你已经是大学生了，应该会洗衣服。|还大学生呢，衣服都不会洗！|And you call yourself a college student! You can't even do laundry!|还…呢 teases somebody for not living up to a name. Only for people you're close to.
+## fix
+即使下雨了，我们昨天没去。|因为下雨，我们昨天没去。/ 即使下雨，我们明天也去。|即使 is for something imagined, and 也 has to follow.
+我怎么也记得他的名字。|我怎么也记不起他的名字。/ 我怎么也想不起来他的名字。|怎么也 needs a negative, usually a 不 potential: 想不起来, 吃不完.
+我感谢你的帮助非常。|非常感谢你的帮助。|非常 goes before the verb 感谢.
+任何人都喜欢吃他做的菜，除了我不喜欢。|除了我，所有人都喜欢吃他做的菜。|State the exception first with 除了. 任何人 means "anybody at all" and leaves no room for one.
+## translate
+Even if you're busy, you still have to eat.|即使你很忙，也得吃饭。/ 即使很忙，也要吃饭。/ 就是再忙，也得吃饭。/ 即使再忙，也要吃饭。
+What's there to be nervous about?|有什么好紧张的？/ 这有什么好紧张的？/ 紧张什么？/ 有什么可紧张的？
+I just can't remember where I put the keys.|我怎么也想不起来钥匙放在哪儿了。/ 我怎么也想不起来把钥匙放哪儿了。/ 我怎么也记不起来钥匙放在哪儿了。/ 钥匙放哪儿了，我怎么也想不起来。
+Guess who's coming to dinner tonight.|你猜今天晚上谁来吃饭。/ 你猜今晚谁来吃饭？/ 猜猜今天晚上谁来吃饭。/ 你猜谁今天晚上来吃饭。
+Thank you, everyone, for these two years.|感谢各位这两年的帮助。/ 谢谢大家这两年的帮助。/ 这两年谢谢大家了。/ 谢谢各位这两年的照顾。
+## culture
+Giving and taking gifts|When you leave a job or a city, small gifts go a long way: something from your hometown, or a card with one real memory in it. Some presents carry unlucky echoes. A clock (送钟) sounds like 送终, attending somebody's deathbed, and an umbrella (伞) sounds like 散, "to part", which makes 王浩's decision to keep Alex's rather fitting. Not everyone cares, and younger people often laugh about it. In many families a gift isn't opened in front of the giver unless they urge you to.
+## speak
+Give a one-minute toast at your own farewell dinner. Thank one person for something specific, tell one funny story, and end with 干杯.|各位，我说两句。首先感谢苏菲，去年期末考试以前，她陪我背了三个晚上的课文，最后她都会了，我还不会。这两年我说错了很多话，可是没有一个人让我别说了。即使以后我们不在一个城市，我也会想你们的。来，干杯！
+## write
+Write a card to someone who taught you something. Mention one small moment they may have forgotten.|张老师：您可能不记得了。有一次我把试题答得乱七八糟，下课后您没有批评我，只是问我：“昨天睡了几个小时？”从那以后，我再也没有因为怕错而不敢举手。感谢您。祝您暑假愉快！
+## reading
+title: 李老师的一封信|A letter from Teacher Li|letter
+林安：|Dear Alex,
+有些话，饭桌上太吵，说不清楚，所以写下来。你可以在飞机上看。看不懂的字，请不要查，先猜。|There are things I couldn't say properly at dinner. It was too noisy. So I'm writing them down. You can read this on the plane. If there's a character you don't know, please don't look it up. Guess first.
+第一次上课，我问你为什么学汉语。你站起来，背了一段准备好的话，每个字都对，每个声调也都对，可是我不记得你说了什么。第二个星期，你在走廊里跟王浩吵架，为了一双袜子，错了十几个地方，我却听得清清楚楚。那天我在本子上写：“这个学生会学好的。”|In our first class I asked why you were learning Chinese. You stood up and recited something you'd prepared. Every word was right and every tone was right, and I don't remember a thing you said. The next week you had an argument with Wang Hao in the hallway about a pair of socks. You made a dozen mistakes, and I understood you perfectly. That day I wrote in my notebook: "This student will do well."
+还有一件事，我得向你承认。你问过我，为什么上课的时候从来不笑。其实我常常想笑，特别是你把“我很感动”写成“我很感冒”的那一次。我不得不转过身去写黑板，写了两分钟，全班还以为我在想一个特别难的例子。|There's one more thing I have to confess. You once asked me why I never laugh in class. Actually, I often want to, especially the time you meant to write "I'm very touched" and wrote "I very much have a cold." I had no choice but to turn around and write on the board. I wrote for two minutes, and the whole class thought I was coming up with a particularly difficult example.
+我教书二十多年了，发现一件事：语言从来不是在考试里学会的。期中考试能告诉你哪儿不会，期末考试能告诉你忘了什么，可是没有任何一张试卷，能告诉你怎么安慰一个朋友，怎么跟一个生气的客人说对不起，怎么在一张桌子旁边坐下来。这些，你都是自学的。|In more than twenty years of teaching I've found one thing: nobody ever learned a language in an exam. A midterm can tell you what you don't know, and a final can tell you what you've forgotten. But no test paper can tell you how to comfort a friend, how to apologize to an angry customer, or how to take a seat at a table. You taught yourself all of that.
+你总担心回国以后会忘。会的。即使你每天练习，也会忘掉一些。不用怕。忘了的词像借出去的雨伞，你以为丢了，过一段日子，它自己又回来了。|You're always worrying that you'll forget it all once you go home. You will. Even if you practice every day, you'll lose some of it. Don't be afraid. Forgotten words are like umbrellas you've lent out. You think they're gone, and then one day they come back on their own.
+最后，我要改一改我自己的规定。以前我说：“先说，再说对。”现在你说对了，那么下一步是：说你自己的话。|Finally, I want to change my own rule. I used to say, "Speak first, then speak correctly." Now you can speak correctly. So the next step is: say things that are your own.
+下次见面，还是我请你喝茶。你别先看说明。|Next time we meet, the tea's still on me. Just don't read the label first.
+李老师|Teacher Li
+九月十三日|September 13
+## readcheck
+? 第一次上课，林安说得怎么样？|How did Alex do in the first class?
+- 错了很多|He made a lot of mistakes
++ 都对，可是老师没记住内容|It was all correct, but his teacher didn't remember what he said
+- 他什么也没说|He didn't say anything
+= 每个字都对……可是我不记得你说了什么.
+? 李老师为什么觉得林安会学好？|Why did Teacher Li think Alex would do well?
++ 他敢用汉语跟人吵架|He dared to argue with someone in Chinese
+- 他的声调很准|His tones were accurate
+- 他借给王浩袜子|He lent Wang Hao socks
+= Full of mistakes, but 我却听得清清楚楚: he had something real to say.
+? 李老师觉得考试怎么样？|What does Teacher Li think of exams?
+- 完全没有用|They're completely useless
+- 比练习更重要|They matter more than practice
++ 有用，可是有很多东西考不出来|They're useful, but there's a lot they can't test
+= Tests show 哪儿不会 and 忘了什么, but not how to comfort a friend.
+? “忘了的词像借出去的雨伞”是什么意思？|What does "forgotten words are like umbrellas you've lent out" mean?
+- 忘了就再也找不回来|Once they're forgotten, they're gone for good
++ 它们以后还会回来的|They'll come back later
+- 不应该借给别人东西|You shouldn't lend things to people
+= 过一段日子，它自己又回来了. Just like Alex's own umbrella.

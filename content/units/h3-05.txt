@@ -1,5 +1,5 @@
 ## goals
-Open a bank account: hand over documents, fill in a form, check details
+Open a bank account: hand over documents, fill out a form, check details
 Follow instructions with 把 (把护照给我, 把名字写在这儿)
 Give a reason or purpose with 为了
 ## scene
@@ -36,7 +36,7 @@ The internship is his: the email came on Friday. But 新月家居 can only pay i
 林安: 我想办一张银行卡。为了七月去公司上班，我得有一张中国的卡。|I'd like to get a bank card. I'm starting work at a company in July, so I need a Chinese card.
 柜员: 好的。请把护照给我。|Certainly. Your passport, please.
 林安: 给您。这是学校写的信，也给您。|Here you are. And here's a letter from the university.
-柜员: 请先把这张表填一下，一共两页。|Please fill in this form first. It's two pages.
+柜员: 请先把这张表填一下，一共两页。|Please fill out this form first. It's two pages.
 旁白: 林安拿出铅笔，认认真真地写了起来。|Alex takes out a pencil and starts writing very carefully.
 柜员: 不好意思，不能用铅笔，请用黑色的笔再写一遍。|Sorry, you can't use pencil. Please write it out again in black pen.
 林安: 啊？我都快写完了！|What? I'd nearly finished!

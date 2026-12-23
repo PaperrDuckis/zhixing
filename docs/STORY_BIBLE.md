@@ -15,3 +15,4 @@ Running threads to keep consistent:
 - Dorm: Alex and 王浩 are in 608; 苏菲 is one floor up. The shared apartment near 同济大学 station starts in h3-02. Internship starts in h3-16.
 - Term starts Tuesday 2 September; no class on Fridays. Birthday of 陈雨欣: 13 December. h2-16 is 1 March.
 - Minor characters: 马女士 (Alex's seatmate on the plane), 小吴 (receptionist at 新月家居), 赵总 / 赵敏 / 王总 (clients), 唐文, 小高.
+- Timeline: year 1 September (h1-01) to 26 August of year 2 (h3-20); HSK 4 runs May to September of year 3, after the internship was extended. Alex leaves two years after he arrived. 马女士 is the seatmate on the plane and returns in h4-24; the café owner in h4-08 is 白女士.

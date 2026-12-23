@@ -867,7 +867,7 @@ hint: Four parts: what's done, what's missing, why, and exactly when you'll hand
 > 要采访的两位老人临时有事，把时间改到了周末。|Say the two elderly people you're interviewing had something come up and moved it to the weekend.|2|howlong|The real reason, with details. 临时有事, "something came up at short notice", is a very common and very useful phrase.
 > 因为别的课作业太多了。|Say you had too much homework in other courses.|1|howlong|Probably true, but it tells him that his course came last. Mention the interviews.
 @granny 历史老师: 真的？严重吗？需要请假回国吗？|Really? Is it serious? Do you need leave to go home?
-> 对不起，不是这样的。其实是我的采访推迟到周末了。|Apologize, say that isn't true, and explain that the interviews have been postponed to the weekend.|2|howlong|That was hard to say. His concern was real, so a quick correction was the only decent way out.
+> 对不起，不是这样的。其实是我的采访改到周末了。|Apologize, say that isn't true, and explain that the interviews have been postponed to the weekend.|2|howlong|That was hard to say. His concern was real, so a quick correction was the only decent way out.
 > 不用不用，她……好多了。|Say no, no, she's… much better now.|0|howlong|A miracle recovery in four seconds. He may let it pass, but he won't forget it.
 @howlong 历史老师: 那你需要多长时间？|So how long do you need?
 > 越长越好。|Say the longer the better.|0|counter|Good grammar and an impossible request. If you don't name a date, he'll name one for you.

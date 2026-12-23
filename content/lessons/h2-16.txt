@@ -1,0 +1,54 @@
+## a
+scene: March 1, lunchtime. Alex stops by 老张面馆 for the first time since the holiday.
+张阿姨: 小林！好长时间没见了！快要开学了吧？|Young Lin! It's been ages! School's about to start, isn't it?
+林安: 明天就开学。阿姨，您累不累？|Tomorrow. Are you tired, Auntie?
+张阿姨: 不累！在家休息，有时候没意思，还是开店好。|Not at all! Sitting around at home gets boring sometimes. I'd rather have the place open.
+林安: 我经常想您的面，所以自己做了一次。|I kept thinking about your noodles, so I made some myself.
+张阿姨: 你自己做的？怎么样？|You made them yourself? How were they?
+林安: 虽然不好看，但是……也不好吃。|They didn't look good, but… they didn't taste good either.
+张阿姨: 你高中的时候没学过做饭吗？|Didn't you learn to cook in high school?
+林安: 没有，高中的时候都是我爸爸做的。|No. Back in high school my dad did all the cooking.
+张阿姨: 那你经常来，别自己做了！今天吃什么？|Then come here often and don't make your own! What'll it be today?
+林安: 饺子！一碗，不是一个！|Dumplings! A bowl, not one!
+? 张阿姨觉得在家休息怎么样？|How does Auntie Zhang feel about resting at home?
+- 很累|It's tiring
++ 有时候没意思|It's boring sometimes
+- 很舒服|It's comfortable
+= 在家休息，有时候没意思，还是开店好.
+? 林安做的面怎么样？|How were the noodles Alex made?
+- 好看，但是不好吃|They looked good but tasted bad
+- 不好看，但是好吃|They looked bad but tasted good
++ 不好看，也不好吃|They looked bad and tasted bad
+= After 虽然不好看，但是 you expect good news. There isn't any: 也不好吃.
+? 高中的时候，谁给林安做饭？|Who cooked for Alex when he was in high school?
++ 他爸爸|His dad
+- 他妈妈|His mom
+- 他自己|He did
+= 都是我爸爸做的.
+## c
+scene: Registration day for new international students. A nervous newcomer turns to the nearest person who looks like he knows what's going on.
+新同学: 你好……请问，“姓名”是什么意思？|Hi… Excuse me, what does "xìngmíng" mean?
+林安: 就是你的名字。写在这儿，慢慢地写，别急。|It's your full name. Write it here. Take your time, no rush.
+新同学: 谢谢老师！|Thank you, Professor!
+林安: 我不是老师，我也是外国学生。|I'm not a professor. I'm an international student too.
+新同学: 真的？你从小就说汉语吧？|Really? You must have grown up speaking Chinese.
+林安: 不是，我是中学的时候开始学的。|No, I started in middle school.
+新同学: 我希望以后也能那样说汉语。|I hope I can speak it like that someday.
+林安: 能！去年九月，我去饭馆点了一个饺子。|You will! Last September I went to a restaurant and ordered one dumpling.
+新同学: 一个？为什么就点一个？|One? Why only one?
+林安: 我说错了。没关系，先说，再说对！|I said it wrong. That's OK. Speak first, then get it right!
+? 新同学不懂哪个词？|Which word doesn't the new student understand?
++ 姓名|Full name
+- 外国|Foreign country
+- 希望|To hope
+= The first question is “姓名”是什么意思？ Alex answers 就是你的名字.
+? 新同学觉得林安是谁？|Who does the new student take Alex for?
+- 新来的学生|Another new student
++ 老师|A professor
+- 饭馆的服务员|A waiter
+= 谢谢老师！ Six months ago nobody would have made that mistake.
+? 林安是什么时候开始学汉语的？|When did Alex start learning Chinese?
+- 从小|As a small child
+- 去年九月|Last September
++ 中学的时候|In middle school
+= 我是中学的时候开始学的. 去年九月 is when he came to Shanghai, and ordered one dumpling.

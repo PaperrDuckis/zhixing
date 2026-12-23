@@ -1,32 +1,32 @@
 ## a
-scene: Alex is looking at a room near the tea shop. The landlady, a retired teacher, has written the contract herself.
-房东: 这间房家具都有，厨房和厕所你跟我一起用。东西坏了，我负责修。|The room's furnished. You'd share the kitchen and bathroom with me. If anything breaks, I'll get it fixed.
+scene: Alex is about to move into the spare room behind the tea shop, and Uncle Chen has insisted on a written contract.
+陈叔叔: 就是这间，家具都有，厨房和厕所咱们一起用。|This is the one. It's furnished, and we'll share the kitchen and bathroom.
 林安: 挺好的。厕所的门，关得上吗？|It's nice. Does the bathroom door close?
-房东: 当然关得上！你怎么问这个？|Of course it does! Why would you ask that?
-林安: 没什么，我有经验。|No reason. I have experience.
-房东: 这是合同，我自己写的，你看得懂吗？|Here's the contract. I wrote it myself. Can you read it?
-林安: “此房间租给林安使用，房租应于每月五日以前付。”您写得真正式！|"This room is rented to Alex Lin. Rent shall be paid by the fifth of each month." It's so official!
-房东: 往下看。|Keep reading.
-林安: “第四条：晚上十点以后，不能大声唱歌。”没问题，爱唱歌的那个不住这儿。|"Clause 4: No loud singing after ten p.m." No problem. The one who likes to sing isn't moving in.
-房东: 还有第五条呢。|There's a Clause 5, too.
-林安: “第五条：每个星期天下午，陪房东下一次棋。”……这也是法律规定的？|"Clause 5: Every Sunday afternoon the tenant shall play one game of chess with the landlady." … Is that required by law too?
-房东: 是我规定的。最终租不租给你，就看这一条。|It's required by me. In the end, whether you get the room comes down to that one.
-林安: 我会下，可是下得不太好，恐怕赢不了您。|I can play, but I'm not very good. I'm afraid I can't beat you.
-房东: 太好了！你哪天入住？|Perfect! When are you moving in?
+陈叔叔: 当然关得上！你怎么问这个？|Of course it does! Why would you ask that?
+林安: 没什么，我有经验。……叔叔，每个月我付多少？|No reason. I have experience. … Uncle, how much do I pay each month?
+陈叔叔: 都写在合同里了。雨欣说，要正式一点儿。|It's all in the contract. Yuxin said we should make it official.
+林安: “此房间租给林安使用，房租每月五百元。”五百？！在这条街租房，三千都租不到！|"This room is rented to Alex Lin for 500 yuan a month." Five hundred?! You can't get a room on this street for three thousand!
+陈叔叔: 往下看。|Keep reading.
+林安: “第四条：每个星期天下午，陪房东下一次棋。”……这也是法律规定的？|"Clause 4: Every Sunday afternoon the tenant shall play one game of chess with the landlord." … Is that required by law too?
+陈叔叔: 是我规定的。|It's required by me.
+林安: “第五条：直播的时候，由林安负责抱猫。”|"Clause 5: During livestreams, Alex shall be in charge of holding the cat."
+陈叔叔: 这条最重要。怎么样，签不签？|That one's the most important. So, are you signing?
+林安: 签！不过我下棋下得不好，恐怕赢不了您。|I am! But I'm not good at chess. I'm afraid I can't beat you.
+陈叔叔: 太好了！今天就入住！|Perfect! Move in today!
 ? 林安为什么问厕所的门？|Why does Alex ask about the bathroom door?
-- 他看见门坏了|He saw that it was broken
+- 他看见门坏了|He can see it's broken
 + 以前的房子，门关不上|At his last place, the door wouldn't close
-- 房东说门要修|The landlady said it needed fixing
+- 陈叔叔说门要修|Uncle Chen said it needed fixing
 = 我有经验: he has just been through a fight over exactly that.
-? 合同第五条要林安做什么？|What does Clause 5 require?
-+ 每个星期天陪房东下棋|Playing chess with the landlady every Sunday
-- 每月五号付房租|Paying the rent on the fifth
-- 十点以后不唱歌|No singing after ten
-= The rent and the singing come in earlier clauses.
-? 房东听说林安下得不好，为什么高兴？|Why is the landlady pleased that Alex isn't a good player?
-- 她想教他下棋赚钱|She wants to charge him for lessons
-- 她也不会下棋|She can't play either
-+ 这样她就能常常赢|She'll get to win a lot
+? 林安看到房租，为什么吃惊？|Why is Alex surprised by the rent?
++ 太便宜了|It's far too cheap
+- 太贵了|It's too expensive
+- 合同里没有写|It isn't in the contract
+= 五百？！在这条街租房，三千都租不到！
+? 听说林安下棋下得不好，陈叔叔为什么高兴？|Why is Uncle Chen pleased that Alex is bad at chess?
+- 他想教林安下棋|He wants to teach him
+- 他自己也不会下|He can't play either
++ 这样他就能常常赢|He'll get to win a lot
 = 恐怕赢不了您 — 太好了！
 ## c
 scene: Moving day. Wang Hao has tied everything he owns onto a borrowed electric scooter, and the guard at the gate stops him.

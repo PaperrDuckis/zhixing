@@ -34,7 +34,7 @@ scene: 苏菲 still thinks one day in Hangzhou isn't enough, so she calls a tiny
 苏菲: 没有，他们觉得没意思，就想去一天。|No, they think it's boring. They only want to go for a day.
 老板: 那你们就来喝杯茶吧！不住酒店也可以来。|Then just come by for a cup of tea! You don't have to be staying at the hotel.
 苏菲: 喝茶要不要买门票？|Do we need a ticket to have tea?
-老板: 我们这儿是酒店，不是西湖！不要门票！|This is a hotel, not a tourist attraction! No ticket!
+老板: 我们这儿是酒店，不是电影院！不要门票！|This is a hotel, not a movie theater! No ticket!
 ? 酒店周六还有几间房间？|How many rooms does the hotel have on Saturday?
 - 没有了|None
 + 一间|One

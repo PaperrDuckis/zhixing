@@ -440,7 +440,7 @@ level: 2
 npc: 女生
 background: Your phone is at 2% and your metro ticket home is on it. At the next table in the café a student is typing, with a charger lying unused beside her laptop.
 goal: Borrow the charger, and give it back.
-words: 充电器|charger, 借|to borrow; to lend, 没电|out of battery, 还|to give back, 用|to use
+words: 充电器|charger, 借|to borrow; to lend, 没电|out of battery, 还东西|to give something back, 用|to use
 hint: 借 goes both ways. 借我用一下 means "lend it to me for a moment".
 @start 旁白: 她戴着耳机写作业，充电器就在她的电脑旁边。|She's doing her homework with earphones in. The charger is right beside her laptop.
 > 你好，我可以借你充电器吗？|Hi, try to ask for the charger.|1|lend|This can be heard as "can I lend you a charger?". Say 借我用一下 or 借一下你的充电器, with 的.
@@ -626,7 +626,7 @@ level: 3
 npc: 工作人员
 background: You left your umbrella on Line 10 an hour ago. It's a new one, because 王浩 still has the old one. The man at the station service desk has a whole bucket of black umbrellas.
 goal: Describe your umbrella well enough to get it back.
-words: 丢|to lose, 落|to leave behind (là), 把|measure word for umbrellas, 把手|handle, 登记|to register
+words: 丢|to lose, 落东西|to leave something behind (là), 把|measure word for umbrellas, 把手|handle, 登记|to register
 hint: Color is not enough. Think about size, handle, brand and what is different about yours.
 @start 工作人员: 您好，有什么需要帮忙的？|Hello, what can I do for you?
 > 我的雨伞不见了，是谁拿的？|My umbrella has disappeared. Who took it?|0|who|不见了 is good, but 是谁拿的 accuses somebody. You left it behind!

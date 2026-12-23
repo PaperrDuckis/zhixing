@@ -1,0 +1,62 @@
+## a
+scene: A few days before the farewell dinner, Chen Yuxin and Wang Hao sit Alex down and hand him a "final exam."
+陈雨欣: 林安同学，期末考试现在开始。这份试题，我们俩写了一个晚上。|Alex Lin, your final exam begins now. The two of us spent all evening writing it.
+林安: 我都要回国了，还考试？……我太感动了。|I'm about to go home and I still have to take exams? … I'm so touched.
+陈雨欣: 第一题：张阿姨的“少辣”是几勺？|Question one: how many spoonfuls is Auntie Zhang's "not too spicy"?
+林安: 三勺！|Three!
+陈雨欣: 对。第二题：王浩借了东西，几天以后还？|Correct. Question two: when Wang Hao borrows something, how many days until he returns it?
+林安: 这道题没有答案。|There's no answer to that one.
+王浩: 谁说的！……算了，给他分吧。|Says who! … Fine, give him the points.
+陈雨欣: 第三题：有人问你“吃了吗”，你怎么答？|Question three: someone asks you "Have you eaten?" What do you say?
+林安: “吃了，您呢？”两年前我答的是：“吃了两个包子、一碗粥，还有一个鸡蛋。”|"I have, and you?" Two years ago I said, "I ate two buns, a bowl of porridge, and an egg."
+王浩: 最后一题，作文：《我和王浩的友情》，八百字！|Last question, the essay: "My Friendship with Wang Hao." Eight hundred characters!
+陈雨欣: 题目不是《友情》吗？谁改的？|Wasn't the title just "Friendship"? Who changed it?
+林安: 八百字？我怎么也写不出来啊！|Eight hundred? There's no way I can write that much!
+王浩: 我们的回忆那么多，八百字哪儿够？|We have so many memories! Eight hundred isn't nearly enough!
+林安: 那把伞的事，我能不能写？|Can I write about that umbrella?
+王浩: ……写四百字就行了。|… Four hundred will do.
+? 林安说哪道题没有答案？|Which question does Alex say has no answer?
+- 张阿姨放几勺辣椒|How much chili Auntie Zhang uses
++ 王浩几天以后还东西|How soon Wang Hao returns things
+- 怎么回答“吃了吗”|How to answer "Have you eaten?"
+= 这道题没有答案: Wang Hao is famous for not returning what he borrows.
+? 两年前有人问“吃了吗”，林安怎么答？|How did Alex answer "Have you eaten?" two years ago?
+- 只说“吃了”|He just said "Yes"
+- 他没听懂|He didn't understand it
++ 把吃的东西都说了一遍|He listed everything he had eaten
+= 吃了两个包子、一碗粥，还有一个鸡蛋. It's a greeting, not a real question.
+? 王浩最后为什么说四百字就行？|Why does Wang Hao settle for four hundred at the end?
++ 他不想让林安写伞的事|He doesn't want the umbrella story in it
+- 他觉得林安写得太慢|He thinks Alex writes too slowly
+- 陈雨欣说八百字太多|Chen Yuxin says 800 is too long
+= He borrowed that umbrella two years ago, so fewer characters are safer.
+## c
+scene: After the farewell dinner, the others have left. Alex stays behind to wash the dishes with Auntie Zhang.
+张阿姨: 放下放下！客人洗什么碗！|Put that down! Guests don't do dishes!
+林安: 您门上写的是“家里吃饭”，哪儿有客人？|Your sign says "family dinner." I don't see any guests.
+张阿姨: ……这孩子。行，你洗，我擦。|… This kid. All right, you wash, I'll dry.
+林安: 阿姨，这么多顾客，您怎么记得住所有人吃什么？|Auntie, with this many customers, how do you remember what every one of them eats?
+张阿姨: 那有什么难的？你第一顿吃的是牛肉面，小王第一顿吃了三碗。|What's so hard about that? Your first meal here was beef noodles. Wang Hao's first meal was three bowls.
+林安: 那我走了，您会不会忘了我的？|Then when I'm gone, will you forget mine?
+张阿姨: 忘什么忘！即使你十年不来，一坐下，我也知道是多辣。|Forget, nothing! Even if you don't come for ten years, the minute you sit down I'll know it's extra spicy.
+林安: 阿姨……|Auntie…
+张阿姨: 别又流眼泪，纸巾都用光了！来，猜猜这是什么？|Don't start crying again, we're out of tissues! Here, guess what this is.
+林安: 辣椒酱！您自己做的？|Chili sauce! Did you make it yourself?
+张阿姨: 加上花生，整整做了三天，任何地方都买不到！放箱子里，别放背包里，飞机上不让带。|With peanuts. It took me three whole days, and you can't buy it anywhere! Put it in your suitcase, not your backpack. They won't let you carry it on.
+林安: 谢谢阿姨！……咦，怎么只有半瓶？|Thank you, Auntie! … Huh? Why is it only half full?
+张阿姨: 王浩说，要帮你尝尝咸不咸。|Wang Hao said he'd taste it for you, to make sure it wasn't too salty.
+? 林安为什么说这里没有客人？|Why does Alex say there are no guests?
+- 别人都已经走了|Everyone else has left
+- 面馆已经关门了|The restaurant is closed
++ 门上写着“家里吃饭”|The sign says "family dinner"
+= He's using her own words: if it's family, he can wash the dishes.
+? “即使你十年不来”那句话是什么意思？|What does Auntie Zhang mean by "even if you don't come for ten years"?
++ 她不会忘了林安|She will never forget Alex
+- 她希望林安少吃辣的|She wants him to eat less chili
+- 她觉得林安不会回来了|She thinks he won't be back
+= 即使……也……: even then, 我也知道是多辣.
+? 辣椒酱为什么只有半瓶？|Why is the jar only half full?
+- 花生放得太少|There weren't enough peanuts
++ 王浩吃了不少|Wang Hao ate a good part of it
+- 飞机上只能带半瓶|You can only take half a jar on a plane
+= 帮你尝尝咸不咸: that was quite a taste.

@@ -1,0 +1,54 @@
+## a
+scene: Sunday morning at the dorm. 王浩 is carrying 苏菲's suitcase down from the seventh floor before she heads to the airport.
+王浩: 苏菲，你快要出门了吧？东西都拿好了吗？|Sophie, you're about to leave, right? Got everything?
+苏菲: 拿好了！机票、手机，都在这个包里。|Yep! Plane ticket, phone, all in this bag.
+王浩: 飞机几点飞？|What time's your flight?
+苏菲: 十二点。从学校到机场一个多小时，没问题。|Twelve. It's a little over an hour from here to the airport. No problem.
+王浩: 真好！出国有意思吧？我还没出过国呢。|Lucky you! It must be fun going abroad. I never have.
+苏菲: 那你来巴黎吧，住我家！|Then come to Paris and stay with us!
+王浩: 真的？你家离饭馆远不远？|Really? Is your place far from any restaurants?
+苏菲: 不远，一出门就是面包店！|Nope. Walk out the door and there's a bakery!
+王浩: 面包……有包子店吗？|Bread… Is there a steamed bun place?
+苏菲: 没有。所以你来的时候，给我带二十个包子！|No. So when you come, bring me twenty buns!
+? 苏菲的机票在哪儿？|Where is Sophie's plane ticket?
+- 在手机里|On her phone
++ 在包里|In her bag
+- 在王浩手里|In Wang Hao's hand
+= 机票、手机，都在这个包里. Remember that bag.
+? 王浩出过国吗？|Has Wang Hao ever been abroad?
++ 没出过|No, never
+- 出过一次|Once
+- 出过很多次|Many times
+= 我还没出过国呢: 没 + verb + 过.
+? 苏菲家门口有什么？|What is right outside Sophie's door?
+- 包子店|A steamed bun place
+- 饭馆|A restaurant
++ 面包店|A bakery
+= 一出门就是面包店！ To 王浩 that's not quite the same.
+## c
+scene: Pudong Airport, one minute after 苏菲 ran in. Alex is standing at the entrance with her bag, and a staff member is standing in front of Alex.
+工作人员: 先生，您没有机票，不能进去。|Sir, you can't go in without a ticket.
+林安: 这是我朋友的包！她的机票在里面！|This is my friend's bag! Her ticket's in it!
+工作人员: 别急。您给她打个电话，让她出来拿。|Take it easy. Call her and have her come out and get it.
+林安: 她的手机也在包里……|Her phone's in the bag too…
+工作人员: 那她叫什么？我进去帮您找。|What's her name, then? I'll go in and look for her.
+林安: 叫苏菲，法国人，个子不高，手表慢一个小时！|Sophie. She's French, not very tall, and her watch is an hour slow!
+工作人员: 是那个女孩儿吧？她正往回跑呢。|Is that her? She's running back this way.
+旁白: 苏菲拿了包，又跑进去了。|Sophie grabs the bag and runs back in.
+工作人员: 好了，她进去了，您可以回去了。|There, she's in. You can go home now.
+林安: 谢谢您！早上还阴着，现在天都晴了！|Thank you! It was cloudy this morning, and now the sun's out!
+? 林安为什么不能进去？|Why can't Alex go in?
++ 他没有机票|He doesn't have a ticket
+- 他的包太大|His bag is too big
+- 飞机已经飞了|The plane has already left
+= 您没有机票，不能进去.
+? 他为什么不给苏菲打电话？|Why doesn't he call Sophie?
+- 他的手机坏了|His phone's broken
+- 苏菲已经上飞机了|She's already on the plane
++ 苏菲的手机在包里|Her phone is in the bag
+= 她的手机也在包里, and the bag is in his hand.
+? 现在天气怎么样？|What's the weather like now?
+- 阴天|Cloudy
++ 晴天|Sunny
+- 下雨|Rainy
+= 早上还阴着，现在天都晴了.

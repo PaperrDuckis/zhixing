@@ -1,0 +1,54 @@
+## a
+scene: After class on Tuesday, Alex asks 李老师 the question every learner asks sooner or later.
+林安: 李老师，虽然我学了七年汉语，但是有时候还是听不懂。|Professor Li, I've studied Chinese for seven years, but sometimes I still can't follow.
+李老师: 你现在认识多少个词？|How many words do you know now?
+林安: 两千多个吧。我要学多少个词？|Two thousand or so, I think. How many do I need?
+李老师: 先学一万个。|Start with ten thousand.
+林安: 一万！我八十岁的时候能学完吗？|Ten thousand! Will I be done by the time I'm eighty?
+李老师: 一天学五个，四五年就学完了。|Five a day and you'll be done in four or five years.
+林安: 懂了。虽然不快，但也不太慢。|Got it. It's not fast, but it's not too slow either.
+李老师: 你今天的五个词，还记得吗？|Today's five words. Do you still remember them?
+林安: 记得！“画”，“花”，“画”……|I do! "Picture," "flower," "picture"…
+李老师: 那是两个。明天再来吧。|That's two. Come back tomorrow.
+? 林安现在认识多少个词？|How many words does Alex know now?
+- 七百多个|Over seven hundred
++ 两千多个|Two thousand or so
+- 一万多个|Over ten thousand
+= 两千多个: number + 多 = "and then some". Ten thousand (一万) is the target.
+? 李老师说，一天要学几个词？|How many words a day does Professor Li suggest?
+- 两个|Two
+- 四五个|Four or five
++ 五个|Five
+= 一天学五个. 四五年 is how long it will take.
+? 今天的词，林安记得几个？|How many of today's words does Alex remember?
++ 两个|Two
+- 三个|Three
+- 五个|Five
+= He says 画 twice, so 李老师 counts: 那是两个.
+## c
+scene: Alex has one flower left over from Monday, and he brings it to 老张面馆.
+林安: 阿姨，这个花送给您。|Auntie, this flower's for you.
+张阿姨: 送我花？你是什么意思啊？|A flower for me? And what do you mean by that?
+林安: 没什么意思！我听错了作业，买了十几个。|Nothing! I misheard the homework and bought a dozen or so.
+张阿姨: 哦，是大家不要的花啊？|Oh, so it's the one nobody wanted?
+林安: 不是，不是，我不是那个意思！|No, no, that's not what I mean!
+张阿姨: 我笑你呢！花真漂亮。花了多少钱？|I'm just teasing! It's beautiful. How much did they cost you?
+林安: 八十多块。|Eighty-something yuan.
+张阿姨: 八十多！能吃三四碗牛肉面了！|Eighty-something! That's three or four bowls of beef noodles!
+林安: 那下次我给您画一碗牛肉面吧，不花钱。|Then next time I'll draw you a bowl of beef noodles. It won't cost a thing.
+张阿姨: 好啊，别忘了多画点儿肉！|Good! And don't forget to draw plenty of meat!
+? 林安为什么有这个花？|Why does Alex have this flower?
+- 他想送给陈雨欣|He wanted to give it to Yuxin
+- 今天是张阿姨的生日|It's Auntie Zhang's birthday
++ 他听错了作业|He misheard the homework
+= 我听错了作业，买了十几个. The homework was a picture (画), not flowers (花).
+? 买花的钱能吃几碗牛肉面？|How many bowls of beef noodles would the flower money buy?
+- 十几碗|A dozen or so
++ 三四碗|Three or four
+- 八碗|Eight
+= 三四碗: two numbers side by side make an estimate.
+? 下次林安要送张阿姨什么？|What will Alex give Auntie Zhang next time?
++ 一张画|A picture
+- 一碗面|A bowl of noodles
+- 很多花|Lots of flowers
+= 我给您画一碗牛肉面: he'll draw it, not cook it.

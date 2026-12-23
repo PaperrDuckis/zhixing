@@ -35,7 +35,7 @@ scene: Half past seven on a freezing morning. Alex thought he'd have the campus 
 林安: 老师，等等我！您怎么比我快那么多？|Professor, wait up! How are you so much faster than me?
 李老师: 我快要五十岁了，跑得很慢了。|I'm almost fifty. I've gotten slow.
 林安: 您是我们学校跑得最快的老师吧？|You must be the fastest professor at the university!
-李老师: 不是，张老师比我快，他七十岁。|No, Professor Zhang is faster. He's seventy.
+李老师: 不是，张老师比我快，他六十岁了。|No, Professor Zhang is faster. He's sixty.
 李老师: 快要八点了，去教室吧。上课别比我慢。|It's almost eight. Off to the classroom. Try not to be slower than me at that too.
 ? 谁跑得最快？|Who is the fastest runner?
 - 林安|Alex
@@ -45,9 +45,9 @@ scene: Half past seven on a freezing morning. Alex thought he'd have the campus 
 ? 李老师多大了？|How old is Professor Li?
 + 快五十岁了|Almost fifty
 - 五十多岁了|Over fifty
-- 七十岁了|Seventy
-= 我快要五十岁了: about to be, not there yet. Seventy is 张老师.
-? 现在大概几点？|About what time is it at the end?
+- 六十岁了|Sixty
+= 我快要五十岁了: about to be, not there yet. Sixty is 张老师.
+? 现在几点了？|What time is it at the end?
 - 七点|Seven
 + 快八点了|Almost eight
 - 八点多了|After eight

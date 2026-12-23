@@ -9,7 +9,7 @@ Half past ten on a July night. Something is bouncing on the floor above. Alex ha
 刚|gāng|adv|just, only just|等一下，我刚到家，还没换鞋呢。|Hang on, I just got home. I haven't even changed my shoes yet.|刚来, 刚起床, 刚搬来
 刚才|gāngcái|n|just now, a moment ago|刚才有人找你，你去哪儿了？|Someone was looking for you just now. Where were you?|刚才的电话, 刚才在哪儿
 刚刚|gānggāng|adv|just, a moment ago|你没来晚，电影刚刚开始，快坐下！|You're not late, the movie's only just started. Sit down, quick!|刚刚好, 刚刚出去
-以后|yǐhòu|n|after; later, in future|下班以后，咱们一块儿去打球吧。|Let's go play ball together after work.|吃饭以后, 以后再说
+以后|yǐhòu|n|after; later, in the future|下班以后，咱们一块儿去打球吧。|Let's go play ball together after work.|吃饭以后, 以后再说
 以前|yǐqián|n|before; in the past|这儿以前是个小公园，现在都是高楼。|This used to be a little park. Now it's all high-rises.|睡觉以前, 很久以前
 后来|hòulái|n|later, afterwards (in the past)|我们小时候天天一起玩儿，后来他搬走了。|We played together every day as kids. Then he moved away.|后来呢, 后来怎么样了
 借|jiè|v|to borrow; to lend|能借我一支笔吗？下课就还你。|Can I borrow a pen? I'll give it back after class.|借书, 跟朋友借钱, 借给我
@@ -51,7 +51,7 @@ Half past ten on a July night. Something is bouncing on the floor above. Alex ha
 林安: 没关系，我家有。我下楼去拿几把。|No problem, we have some. I'll run down and get a few.
 旁白: 后来，绿豆汤喝完了，故事也讲了三个，姐妹俩终于睡着了。|In the end the soup was finished, three stories were told, and the sisters fell asleep at last.
 王阿姨: 谢谢你啊，小林！勺子我明天洗干净还你。|Thank you so much, Alex! I'll wash the spoons and bring them back tomorrow.
-林安: 不急，您先用着。以后孩子们不想睡，就叫我。|No rush, keep them for now. In future, if the girls won't sleep, just call me.
+林安: 不急，您先用着。以后孩子们不想睡，就叫我。|No rush, keep them for now. From now on, if the girls won't sleep, just call me.
 旁白: 第二天早上，王浩找了半天勺子。|The next morning Wang Hao spends ages looking for a spoon.
 王浩: 林安，这次可不是我拿的！|Alex, this time it wasn't me!
 ## check
@@ -91,10 +91,10 @@ Half past ten on a July night. Something is bouncing on the floor above. Alex ha
 我结婚他三年了。|我跟他结婚三年了。/ 我和他结婚三年了。|结婚 can't take a person as its object. Use 跟.
 ## translate
 Where were you just now?|你刚才在哪儿？/ 你刚才去哪儿了？/ 刚才你在哪儿？
-He's just got up.|他刚起床。/ 他刚刚起床。
+He just got up.|他刚起床。/ 他刚刚起床。
 We were neighbors, and later we became good friends.|我们以前是邻居，后来成了好朋友。/ 我们是邻居，后来变成了好朋友。/ 我们以前是邻居，后来变成了好朋友。
 Can I borrow your headphones?|能借我你的耳机吗？/ 我能借一下你的耳机吗？/ 可以借我用一下你的耳机吗？/ 你的耳机能借我用一下吗？/ 我能借你的耳机吗？/ 能借用一下你的耳机吗？/ 能借我用一下你的耳机吗？
-Come and visit us again soon (in future, often).|以后常来做客啊！/ 以后常来我们家做客。/ 以后常来玩儿。/ 以后常来做客。/ 以后常来玩儿啊！/ 以后常来我家玩儿。
+Come visit us often from now on.|以后常来做客啊！/ 以后常来我们家做客。/ 以后常来玩儿。/ 以后常来做客。/ 以后常来玩儿啊！/ 以后常来我家玩儿。
 ## culture
 Neighbors in a Shanghai compound|In older compounds, where many residents are retired, neighbors may know each other well: they chat downstairs, hold packages for each other and send up food. In new high-rises people may live next door for years without speaking, and dealings happen in the compound's WeChat group. For a noise problem, going up in person with a smile, once, is usually the best first step; after that you can ask the property office (物业) to help. If a neighbor gives you a dish of food, many people feel it's nicer not to return the bowl empty. Some fruit or a little candy will do.
 ## speak

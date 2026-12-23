@@ -14,7 +14,7 @@ export interface LibItem { id: string; kind: 'business' | 'realia' | 'story' | '
 export interface CharInfo { l: number; py: string[]; en: string; rad: string; dec: string; ety?: { type: string; hint?: string; phonetic?: string; semantic?: string }; n: number; hand: boolean }
 export type DictEntry = [string, [string, string, string][], number]
 export type ErrorCat = 'tone' | 'character' | 'vocabulary' | 'order' | 'particle' | 'measure' | 'aspect' | 'listening' | 'pinyin' | 'reading' | 'natural'
-interface ExBase { key: string; skill: Skill | 'gra' | 'rea' | 'spk'; label: [string, string]; word?: string; gram?: string; en?: string; zh?: string; t?: Tok[]; say?: string; who?: string; why?: string; cat: ErrorCat; blank?: string; hint?: string; passage?: Line[]; audio?: Line[] }
+interface ExBase { key: string; skill: Skill | 'gra' | 'rea' | 'spk'; label: [string, string]; word?: string; gram?: string; en?: string; /** instruction that must be visible before answering */ ask?: string; zh?: string; t?: Tok[]; say?: string; who?: string; why?: string; cat: ErrorCat; blank?: string; hint?: string; passage?: Line[]; audio?: Line[] }
 export type Ex = ExBase & (
   | { type: 'choice'; options: { text: string; sub?: string; t?: Tok[] }[]; answer: number }
   | { type: 'type'; accept: string[]; bad?: string }

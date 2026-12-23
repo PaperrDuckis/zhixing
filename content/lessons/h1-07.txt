@@ -9,7 +9,7 @@ scene: A quiet afternoon at 老张面馆. 张阿姨 has no other customers, so s
 张阿姨: 你妈妈想你吗？|Does your mom miss you?
 林安: 想！她说：“我儿子在中国吃什么？”|She does! She says, "What does my son eat in China?"
 张阿姨: 你和她说，她的孩子在张阿姨这儿，很好！|You tell her that her kid's at Auntie Zhang's, and he's doing fine!
-? 林安有什么人？|Who does Alex have in his family?
+? 林安家里有谁？|Who does Alex have in his family?
 - 一个哥哥|An older brother
 + 一个妹妹|A younger sister
 - 一个姐姐|An older sister

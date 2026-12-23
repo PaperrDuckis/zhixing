@@ -1,0 +1,62 @@
+## a
+scene: Five in the morning. Uncle Chen is driving everyone to the airport in a borrowed van, and they've stopped for gas.
+陈叔叔: 到加油站了，我去加点儿油，你们等我一下。|Here's the gas station. I'm going to fill up. Wait for me a minute.
+王浩: 我去买早饭！酸奶、馒头、巧克力，谁要？|I'll get breakfast! Yogurt, steamed buns, chocolate, who wants what?
+林安: 我什么都吃不下。|I can't eat a thing.
+陈雨欣: 登机还早呢，别紧张。护照、签证，都带了吧？|It's a long time till boarding, don't be nervous. You have your passport and visa, right?
+林安: 我是美国人，回美国不用签证啊。|I'm American. I don't need a visa to go to America.
+陈雨欣: ……对。看来我比你还紧张。|… Right. I guess I'm more nervous than you are.
+林安: 雨欣，你说，等飞机降落了，我第一句话会说英语还是汉语？|Yuxin, when the plane lands, do you think the first thing I say will be in English or in Chinese?
+陈雨欣: 你肯定会对前面的乘客说：“不好意思，借过一下。”|I know exactly what you'll say to the passenger in front of you: "不好意思，借过一下."
+旁白: 十分钟以后，王浩抱着一个大袋子跑了回来。|Ten minutes later Wang Hao comes running back, hugging a big bag.
+林安: 你怎么买了五支牙膏？|Why did you buy five tubes of toothpaste?
+王浩: 你不是最喜欢这个味道吗？距离那么远，以后你去哪儿买？|Isn't this your favorite flavor? You'll be so far away. Where are you going to buy it?
+林安: 可是这么多，过不了安检啊！|But I can't get that much through security!
+王浩: 放箱子里呗！箱子里不会没有地方吧？|Then put it in the suitcase! Don't tell me there's no room in there?
+陈叔叔: 真没有了，我刚放了八个馒头。|There really isn't. I just put in eight steamed buns.
+? 林安为什么不用签证？|Why doesn't Alex need a visa?
+- 签证还没有到期|His visa hasn't expired
++ 他是美国人，要回美国|He's an American going back to America
+- 他只在机场转机|He's only changing planes
+= 我是美国人，回美国不用签证啊. Chen Yuxin is too nervous to think straight.
+? 陈雨欣觉得林安下飞机会说什么？|What does Chen Yuxin think Alex will say when he lands?
++ 汉语|Something in Chinese
+- 英语|Something in English
+- 什么都不说|Nothing at all
+= “不好意思，借过一下” is what you say to squeeze past someone. By now it comes out on its own.
+? 箱子里为什么没有地方了？|Why is there no room in the suitcase?
+- 林安买了很多巧克力|Alex bought a lot of chocolate
+- 王浩放了五支牙膏|Wang Hao put in five tubes of toothpaste
++ 陈叔叔放了很多馒头|Uncle Chen put in a lot of steamed buns
+= 我刚放了八个馒头. The toothpaste comes too late.
+## c
+scene: On the drive back from the airport. The van is very quiet.
+陈叔叔: 你们看，那片云真漂亮。|Look at that cloud. Isn't it beautiful?
+王浩: 叔叔，您千万别跟我说话，我一说话就要哭。|Uncle, whatever you do, don't talk to me. If I say anything I'll cry.
+陈雨欣: 爸，郊区不堵，进了城就难说了。前面左转。|Dad, traffic's fine out here in the suburbs, but it's anyone's guess once we're in the city. Turn left up ahead.
+陈叔叔: 我知道，你别指了。|I know. You can stop pointing.
+陈雨欣: 我手机响了……是林安！他说他已经上飞机了。|My phone… It's Alex! He says he's on the plane.
+王浩: 还说什么了？|What else does he say?
+陈雨欣: “另外，提醒王浩，看看他的钥匙。”|"Also, remind Wang Hao to take a look at his keys."
+王浩: 钥匙？钥匙在我包里啊……哎，我钥匙上的那只小熊猫呢？|My keys? They're in my bag… Hey, where's the little panda that was on them?
+陈雨欣: 他又发了一条：“小熊猫我借走了，下个秋天还。”|He sent another one: "I've borrowed your panda. I'll return it next fall."
+王浩: 借走了？！他怎么能不说一声就拿走呢？|Borrowed it?! How could he just take it without even asking?
+陈雨欣: 你说呢？跟谁学的？|What do you think? Who did he learn that from?
+陈叔叔: 这样好。借了东西，就不能不回来还。|That's good. When you've borrowed something, you can't not come back to return it.
+王浩: ……叔叔，您停一下车，我要哭一会儿。|… Uncle, pull over. I need to cry for a bit.
+陈叔叔: 不行，前面有交警！|No can do, there's a traffic cop up ahead!
+? 王浩的小熊猫去哪儿了？|Where is Wang Hao's little panda?
+- 掉在机场了|He dropped it at the airport
+- 忘在宿舍了|He left it at the dorm
++ 被林安拿走了|Alex took it
+= 小熊猫我借走了，下个秋天还.
+? “跟谁学的？”是什么意思？|What is Chen Yuxin getting at with "Who did he learn that from?"
++ 王浩以前也常这样|Wang Hao has always done the same thing
+- 她想知道是谁教林安的|She really wants to know who taught him
+- 她觉得林安做错了|She thinks Alex did something wrong
+= Borrowing without asking, and returning very late, is Wang Hao's own specialty.
+? 陈叔叔为什么觉得这样好？|Why does Uncle Chen think it's a good thing?
+- 小熊猫不值钱|The panda isn't worth much
++ 林安一定会回来|It means Alex will have to come back
+- 王浩可以买新的|Wang Hao can buy a new one
+= 借了东西，就不能不回来还: a double negative, so he must come back.

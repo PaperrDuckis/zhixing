@@ -1,0 +1,61 @@
+## a
+scene: Auntie Wang, who lived upstairs from their old apartment, has given Alex two tickets for a Sunday show. He takes Wang Hao along.
+王浩: 京剧？我听不懂，一会儿睡着了怎么办？|Beijing opera? I won't understand it. What if I fall asleep?
+林安: 王阿姨送的票，不能不来。你看，上面写着“艺术与生活：老年京剧演出”。|Auntie Wang gave us the tickets. We couldn't not come. Look, it says "Art and Life: Senior Citizens' Beijing Opera."
+王浩: 老年？这么大的剧院，演的都是爷爷奶奶？|Senior citizens? It's all grandmas and grandpas, in a theater this big?
+林安: 别说话，开始了。|Shh, it's starting.
+旁白: 一位穿红衣服的演员走了出来，一开口，歌声又高又亮。|A performer in red comes out. The moment she opens her mouth, her voice rings out high and bright.
+王浩: 哇，太精彩了！这位演员有三十岁吗？真美！|Wow, amazing! Is she even thirty? She's beautiful!
+林安: 奇怪，我怎么觉得她一直在看我们？|That's weird. Why do I feel like she keeps looking at us?
+旁白: 演出结束以后，那位演员走到了他们面前。|After the show, the performer walks up to them.
+王阿姨: 小林，我演得怎么样？|So, Alex, how was I?
+林安: 王阿姨？！您不是天天在家看孩子吗？|Auntie Wang?! Aren't you home with the kids every day?
+王阿姨: 孩子要看，戏也要唱啊，我从上个世纪就开始唱了！为了今天这二十分钟，我练了三个月。|Kids need watching, but opera needs singing too. I've been at it since the last century! I practiced for three months for today's twenty minutes.
+王浩: 阿姨，您唱得太好了，我一分钟都没睡！|You were wonderful, Auntie. I didn't sleep for a single minute!
+王阿姨: 谢谢。小林，我孙女还等着听你讲故事呢，今天晚上来不来？|Thank you. Alex, my granddaughters are still waiting for one of your stories. Are you coming over tonight?
+? 林安为什么来看京剧？|Why has Alex come to see Beijing opera?
+- 他从小就喜欢|He has loved it since he was little
+- 王浩很想看|Wang Hao really wanted to
++ 王阿姨送了他票|Auntie Wang gave him tickets
+= 王阿姨送的票，不能不来: a double negative meaning they had to come.
+? 台上那位穿红衣服的是谁？|Who is the performer in red?
++ 王阿姨|Auntie Wang
+- 一位三十岁的歌手|A thirty-year-old singer
+- 王阿姨的女儿|Auntie Wang's daughter
+= Wang Hao guesses 三十岁, but afterwards she asks 小林，我演得怎么样？
+? 王阿姨为什么练了三个月？|Why did Auntie Wang practice for three months?
+- 为了给孩子讲故事|To tell the children stories
++ 为了今天的演出|For today's performance
+- 因为她忘了怎么唱|Because she'd forgotten how to sing
+= 为了今天这二十分钟，我练了三个月. 为了 gives the purpose.
+## c
+scene: In the tea house after the museum. Sophie has been drawing on a paper napkin.
+苏菲: 你们猜，我画的是什么？|Guess what I drew.
+林安: 熊？|A bear?
+苏菲: 是老虎！博物馆里那只布老虎！|It's a tiger! The cloth tiger from the museum!
+李老师: 这么像熊的老虎，很少见。|A tiger that looks this much like a bear. Very rare.
+苏菲: 老师！|Teacher Li!
+李老师: 我是说，你下了功夫。这两只眼睛一大一小，画得很巧。|I mean you put real work into it. One eye big, one eye small. That's skillful.
+林安: 老师，您也会画画吗？|Can you draw too, Teacher Li?
+李老师: 少年的时候学过，还拿过一个奖。|I took lessons as a boy. I even won a prize.
+苏菲: 您画的是什么？|What did you draw?
+李老师: 题目叫作“大桥”。当时四十个学生，三十九个画的是桥，只有我画的是桥底下卖西瓜的。|The topic was "The Great Bridge." There were forty of us. Thirty-nine drew the bridge. I was the only one who drew the man selling watermelons under it.
+林安: 所以您获奖了？|And that's why you won?
+李老师: 老师说我画错了题目。可是我画得太认真，她就给了我一个“最佳西瓜奖”。|The teacher said I'd missed the topic. But I'd worked so hard on it that she gave me a prize for Best Watermelon.
+苏菲: 哈哈，太感人了！那幅画还在吗？|Haha, that's so touching! Do you still have the picture?
+李老师: 仍挂在我母亲的厨房里。她说，每年夏天看着都想吃。|It still hangs in my mother's kitchen. She says that every summer it makes her want some.
+? 苏菲画的是什么？|What did Sophie draw?
+- 一只熊|A bear
++ 一只老虎|A tiger
+- 一个西瓜|A watermelon
+= 是老虎！ Alex guessed 熊, and Teacher Li can see why.
+? 李老师小时候画了什么？|What did Teacher Li draw as a boy?
+- 一座大桥|A big bridge
+- 一碗面|A bowl of noodles
++ 一个卖西瓜的人|A man selling watermelons
+= 三十九个画的是桥，只有我画的是桥底下卖西瓜的.
+? 老师为什么给了他奖？|Why did his teacher give him a prize?
++ 因为他画得很认真|Because he had worked so hard at it
+- 因为他画的桥最好|Because his bridge was the best
+- 因为题目就是西瓜|Because watermelons were the topic
+= 老师说我画错了题目。可是我画得太认真.

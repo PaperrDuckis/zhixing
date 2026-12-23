@@ -145,7 +145,7 @@ title: 接办公室的电话|Answering the office phone
 place: office
 cat: professional
 level: 2
-npc: 客户
+npc: 供应商
 background: Everyone else is in a meeting when 刘杰's desk phone rings. The caller works at a factory in Ningbo.
 goal: Take a message with the right name, the right number and the right time.
 words: 分机号|extension number, 哪位|which person (polite), 幺|one (when reading out numbers), 货|goods
@@ -837,7 +837,7 @@ hint: Don't just ask for less. Offer something in return: a bigger order, faster
 > 不远，都在上海。|Say it isn't far, it's all in Shanghai.|1|tax|Shanghai is a hundred kilometers across. Give him the district, or he'll add something "for distance" later.
 > 送到浦东，一次送完。|To Pudong, all in one delivery.|2|tax|一次送完 is good news for him: one trip, not five. You make it easy to say yes.
 @tax 销售: 运费我们出，没问题。不过这个价格不含税，要发票的话，另外加钱。|We'll cover delivery, no problem. But the price doesn't include tax. An invoice costs extra.
-> 您刚才怎么不说？！|Ask why he didn't say so before.|0|end-ok|Your surprise is fair, but it's a very common practice, so it's up to the buyer to ask. Move straight on to 加多少？
+> 您刚才怎么不说？！|Ask why he didn't say so before.|0|end-ok|Your surprise is fair. Sellers are supposed to issue invoices, but many quote a price without tax, so buyers learn to ask. Move straight on to 加多少？
 > 加多少？麻烦您把所有的钱都写在报价单上，我回去给经理看。|Ask how much, and have everything put in writing for your manager.|2|end-good|所有的钱 leaves no corner for surprises. Taking it back to your manager also gives you time to compare.
 @end-good! 销售: 行，下午就发给你。跟你做生意，清清楚楚的，挺好！|Right, I'll send it this afternoon. Clear as day. It's good doing business with you!|With tax it comes to slightly over your target, and you know it before signing. 周经理 checks the quote and nods once.
 @end-ok! 销售: 好，那就这样，我给你写个单子。|OK, that's settled. I'll write it up for you.|A fair price, but nobody's quite sure what it covers. 周经理 sends you back with three questions.

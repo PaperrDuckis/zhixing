@@ -1,0 +1,52 @@
+## a
+scene: The night before 陈雨欣's birthday. Alex, 王浩 and 苏菲 are dividing up the jobs for a surprise party.
+苏菲: 明天是雨欣的生日，我们下午四点开始，好吗？|Tomorrow's Yuxin's birthday. Let's start at four, OK?
+林安: 好。她爸爸让我三点去拿面。|OK. Her dad told me to come get the noodles at three.
+苏菲: 王浩，你给雨欣打电话，让她来我们楼。|Wang Hao, you call Yuxin and get her to come to our building.
+王浩: 我怎么说？“生日快乐，快来”？|What do I say? "Happy birthday, come over"?
+林安: 不能说生日！你就说，我们一起学习。|You can't mention her birthday! Just say we're all studying together.
+王浩: 我？学习？她会觉得我病了。|Me? Studying? She'll think I'm sick.
+苏菲: 那你自己想吧。她来了，我们先唱歌，再一起跳舞。|Then think of something yourself. When she gets here, we'll sing, and then we'll all dance.
+王浩: 跳舞我不会啊！|But I can't dance!
+苏菲: 没事，那时候大家都在看蛋糕，没人看你。|Don't worry, everyone will be looking at the cake by then, not at you.
+? 谁给陈雨欣打电话？|Who is going to call Yuxin?
++ 王浩|Wang Hao
+- 林安|Alex
+- 她爸爸|Her dad
+= 苏菲 says 王浩，你给雨欣打电话，让她来.
+? 王浩为什么不想说“一起学习”？|Why doesn't Wang Hao want to say they're studying together?
+- 雨欣不喜欢学习|Yuxin doesn't like studying
++ 他不爱学习，雨欣都知道|He doesn't like studying, and Yuxin knows it
+- 他真的病了|He really is sick
+= 她会觉得我病了: 王浩 studying would be the most suspicious thing of all.
+? 林安三点要做什么？|What does Alex have to do at three?
+- 买蛋糕|Buy a cake
+- 学跳舞|Learn to dance
++ 去拿面|Pick up the noodles
+= 她爸爸让我三点去拿面. The party starts at four.
+## c
+scene: At the party, 苏菲 finds an old photo that 陈叔叔 has slipped into the bag with the noodles.
+苏菲: 雨欣，这个男孩儿是谁啊？|Yuxin, who's this little boy?
+陈雨欣: 什么男孩儿？那是我小时候！|What little boy? That's me when I was little!
+林安: 啊？你的衣服怎么那么……那么大？|Huh? Why are your clothes so… so big?
+陈雨欣: 是我爸爸买的。他不知道女孩儿喜欢穿什么。|My dad bought them. He didn't know what girls like to wear.
+王浩: 你手里那杯是什么？咖啡？|What's that in your hand? Coffee?
+陈雨欣: 是茶！小时候，我爸爸不让我喝奶茶。|Tea! When I was little, my dad wouldn't let me have bubble tea.
+林安: 所以你现在那么爱喝奶茶？|So that's why you love it so much now?
+陈雨欣: 对。你们别告诉他，我一天喝两杯！|Yeah. Don't tell him I have two a day!
+王浩: 好，那你的蛋糕给我一半，我什么都不说。|OK. Give me half your cake and I won't say a word.
+? 照片里的孩子是谁？|Who is the child in the photo?
+- 一个男孩儿|A little boy
+- 苏菲|Sophie
++ 小时候的陈雨欣|Yuxin as a child
+= 那是我小时候！ The clothes fooled 苏菲.
+? 衣服是谁买的？|Who bought the clothes?
++ 陈雨欣的爸爸|Yuxin's dad
+- 陈雨欣的妈妈|Yuxin's mom
+- 陈雨欣自己|Yuxin herself
+= 是我爸爸买的: 是…的 puts the spotlight on who did it.
+? 什么事不能告诉她爸爸？|What mustn't her dad find out?
+- 她喜欢喝咖啡|She likes coffee
++ 她一天喝两杯奶茶|She drinks two bubble teas a day
+- 她给王浩一半蛋糕|She gave Wang Hao half her cake
+= 你们别告诉他，我一天喝两杯！ and 王浩 sees a business opportunity.

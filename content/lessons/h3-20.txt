@@ -4,7 +4,7 @@ scene: Friday morning. Alex goes to Manager Zhou's office with his answer and a 
 林安: 周经理，让您等久了。我决定了，我愿意再干几个月！|Manager Zhou, sorry to have kept you waiting. I've decided. I'd like to stay on for a few more months!
 周经理: 好。|Good.
 旁白: 林安等了等，可是周经理没有再说话。|Alex waits, but Manager Zhou doesn't say anything else.
-林安: 我还准备了三分钟的话，您想听吗？|I also prepared a three-minute speech. Would you like to hear it?
+林安: 我还准备了一段话，三分钟，您想听吗？|I also prepared a three-minute speech. Would you like to hear it?
 周经理: 说最后一句吧。|Just give me the last line.
 林安: “我是不会迟到的。”|"I will never be late."
 周经理: 这句最好。|That's the best one.
@@ -14,7 +14,7 @@ scene: Friday morning. Alex goes to Manager Zhou's office with his answer and a 
 周经理: 有。以前你一天问二十三个问题，现在问五个，都很聪明。|Yes. You used to ask twenty-three questions a day. Now you ask five, and they're all smart ones.
 林安: 谢谢经理！我去告诉刘杰！|Thank you! I'll go tell Liu Jie!
 周经理: 他比你早知道。他已经把一半的工作放在你桌子上了。|He knew before you did. He's already put half his work on your desk.
-? 周经理想听林安准备的话吗？|Does Manager Zhou want to hear Alex's speech?
+? 周经理想听林安准备的那段话吗？|Does Manager Zhou want to hear Alex's speech?
 - 想，她都听了|Yes, she listens to all of it
 + 她只想听最后一句|She only wants the last line
 - 不想，她要去开会|No, she has a meeting
@@ -23,11 +23,11 @@ scene: Friday morning. Alex goes to Manager Zhou's office with his answer and a 
 - 比以前多，也更难|There are more of them, and they're harder
 - 跟以前一样多|There are as many as before
 + 比以前少，可是更聪明|There are fewer, but they're smarter
-= 以前二十三个问题，现在问五个，都很聪明.
+= 以前你一天问二十三个问题，现在问五个，都很聪明.
 ? 刘杰做了什么？|What has Liu Jie done?
 + 分给林安很多工作|Given Alex a lot of his work
 - 请林安吃饭|Bought Alex lunch
-- 帮林安写了那些话|Written Alex's speech for him
+- 帮林安写了那段话|Written Alex's speech for him
 = 他已经把一半的工作放在你桌子上了.
 ## c
 scene: Monday, the last day of August. Alex stops by Mr. Li's office to tell him the news. The same books are on the same chair.

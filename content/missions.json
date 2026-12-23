@@ -50,7 +50,7 @@
   ["type","Ask if there's a cheaper one.",["有便宜一点儿的吗？","有没有便宜一点儿的？","你们有便宜一点儿的吗？","有便宜的吗？","有没有便宜的？","有更便宜的吗？","有没有更便宜的？","还有便宜一点儿的吗？"]]]},
  {"zh":"给张阿姨买花","en":"Buy flowers for 张阿姨","place":"mall","talk":"s-d2-flowers"},
  {"zh":"王浩叫我吃饭","en":"A message from 王浩","place":"dorm","ex":[
-  ["choice","The flowers are a surprise for tomorrow, and you're holding them. What do you answer?","我在张阿姨这儿吃面条儿，你也来吧！",["你吃吧，我们明天一起去。","好，我和花一起来！","张阿姨在吗？我买了花。","张阿姨，生日快乐！"],0,"If you turn up with flowers, or mention them, the surprise is gone. 明天一起去 keeps the secret and still says yes to eating together."],
+  ["choice","The flowers are a surprise for tomorrow, and you're holding them. What do you answer?","我在张阿姨这儿吃面条儿，你也来吧！",["你吃吧，我们明天一起去。","好，我和花都来！","张阿姨在吗？我买了花。","张阿姨，生日快乐！"],0,"If you turn up with flowers, or mention them, the surprise is gone. 明天一起去 keeps the secret and still says yes to eating together."],
   ["choice","An hour later you're out again and he's back in the dorm. What does he want to know?","你的苹果在哪儿？我能吃一个吗？",["If he can have one of your apples","If you want an apple","Where you bought the apples","How much the apples were"],0,"我能…吗 asks for permission. 一个 is one apple. With 王浩 it may not stay at one."],
   ["type","Tell him the apples are on the desk.",["苹果在桌子上。","在桌子上。","苹果都在桌子上。","苹果在桌子上面。","在桌子上面。","我的苹果在桌子上。"]]]},
  {"zh":"给张阿姨写生日卡","en":"Write the birthday card","place":"dorm","ex":[
@@ -115,7 +115,7 @@
   ["speak","Tell the doctor what's wrong: where it hurts, since when, your temperature, and what you've already taken.","医生，我嗓子疼，头也疼，已经四天了。昨天晚上我发烧，三十八度五。我吃了三天药，可是还没好。"]]},
  {"zh":"王浩去超市了","en":"王浩 goes to the store","place":"dorm","ex":[
   ["choice","The doctor said to eat light food. What do you answer?","我在超市呢，你想吃什么？",["粥和水果就行，谢谢！","很辣的火锅！","两瓶啤酒！","你去超市做什么？"],0,"粥 is rice porridge, what many people in China eat when they're sick. …就行 means \"that's all I need\"."],
-  ["type","Thank him for looking after you. (照顾)",["谢谢你照顾我。","谢谢你照顾我！","谢谢你的照顾。","谢谢你来照顾我。","谢谢你这么照顾我。","谢谢你这几天照顾我。","谢谢你一直照顾我。"]],
+  ["type","Thank him for looking after you. (照顾)",["谢谢你照顾我！","谢谢你的照顾。","谢谢你来照顾我。","谢谢你这么照顾我。","谢谢你这几天照顾我。","谢谢你一直照顾我。"]],
   ["choice","He puts the bag down and says this. What does he mean?","你快点儿好吧，没人跟我打球了。",["He misses playing ball with you","He's going out to play","He doesn't want to get sick","He wants to be paid back"],0,"快点儿好 = get better soon. It's a friend's way of saying he misses you."]]},
  {"zh":"去找李老师","en":"Explain it to 李老师","place":"office","talk":"s-absence"},
  {"zh":"病好了","en":"Better again","place":"campus","ex":[
@@ -134,18 +134,18 @@
   ["choice","How do you greet them?","",["叔叔好！阿姨好！我是王浩的室友林安。","爸爸好！妈妈好！我是林安。","你们好！你们是谁？","王先生，王女士，再见！"],0,"叔叔 and 阿姨 are the usual words for a friend's parents. Then say who you are."],
   ["order","Let me carry the suitcase for you.",["我","来","帮","您","拿","箱子。"]]]},
  {"zh":"路上聊聊天儿","en":"Chat on the way","place":"metro","ex":[
-  ["type","Ask them politely if they're tired.",["您累不累？","您累吗？","你们累不累？","你们累吗？","叔叔阿姨累不累？","叔叔阿姨累吗？","路上累不累？","路上累吗？","您们累吗？","您们累不累？"]],
-  ["choice","Listen to 王浩's father. You know that 王浩 is out playing ball every day. What's an honest, kind answer?","",["他天天打球，考试以前也看书，大家都喜欢他。","他从来不看书，就知道睡觉。","我不知道，我不认识他。","他看书看得比老师还多！"],0,"It's true, it's friendly, and it won't start a family fight. The last one is a lie that he'd have to live up to.","王浩在学校怎么样？他常常看书吗？"],
+  ["type","Ask them politely if they're tired.",["您累不累？","您累吗？","你们累不累？","你们累吗？","叔叔阿姨累不累？","叔叔阿姨累吗？","路上累不累？","路上累吗？"]],
+  ["choice","Listen to 王浩's father. You know that 王浩 is out playing ball every day. What's an honest, kind answer?","",["他天天打球，考试以前也看书，大家都喜欢他。","他从来不看书，每天上课都睡觉，老师很生气。","我不知道，我不认识他。","他看书看得比老师还多！"],0,"It's true, it's friendly, and it won't start a family fight. Saying he reads more than the teacher is a lie, and one day he'd have to prove it.","王浩在学校怎么样？他常常看书吗？"],
   ["choice","His mother asks about your family. Which answer fits you?","你家里有几口人？他们都在美国吗？",["四口人，爸妈和妹妹都在芝加哥。","四个朋友，他们都在上海。","我家很大，有三个房间。","我二十岁，还没有孩子。"],0,"口 counts family members. You have your parents and your younger sister, 林美."]]},
  {"zh":"一箱子好吃的","en":"A suitcase full of food","place":"apartment","ex":[
   ["choice","王浩's mother opens the big suitcase. What does she ask you to do?","这是哈尔滨的红肠，你们两个人一起吃，别让王浩一个人吃完！",["Make sure 王浩 doesn't eat it all","Cook it for 王浩 tonight","Keep it for 王浩's birthday","Give it to the neighbors"],0,"别让他… = don't let him… 红肠 is a smoked sausage that Harbin is famous for."],
   ["choice","She puts six of them in your hands. What do you say?","这些都是给你的。",["谢谢阿姨，您太客气了！","这么多？您拿回去吧。","多少钱？我给您。","我不要，我不饿。"],0,"Thanking her and saying she's too kind is all you need. Offering money for a gift would hurt her feelings."],
   ["choice","王浩 texts you about his mother. What is he asking for?","冰箱里的啤酒，别告诉我妈是我的！",["Don't say the beer is his","Put the beer in the fridge","Buy beer for his mother","Don't drink his beer"],0,"别告诉 = don't tell. 是我的 = that it's mine."],
-  ["choice","Two minutes later she's looking into the fridge. You don't want to lie, and you don't want to get him into trouble. What do you say?","这些啤酒是谁的？",["这个……您问问王浩吧。","都是我的，我天天喝。","是王浩的，他不让我说。","是上一个房客的。"],0,"您问问王浩吧 is honest and leaves it to him. She'll guess, but you haven't lied and you haven't told on him."]]},
+  ["choice","Two minutes later she's looking into the fridge. You don't want to lie, and you don't want to get him into trouble. What do you say?","这些啤酒是谁的？",["这个……您问问王浩吧。","都是我的，我天天喝。","是王浩的，他不让我说。","我也不知道，是它自己来的。"],0,"您问问王浩吧 is honest and leaves it to him. She'll guess, but you haven't lied and you haven't told on him."]]},
  {"zh":"请他们吃晚饭","en":"Dinner together","place":"restaurant","ex":[
   ["choice","Which dish can everybody eat?","叔叔不能吃辣的，阿姨不吃鱼。",["西红柿炒鸡蛋","辣子鸡","水煮鱼","酸菜鱼"],0,"辣子鸡 and 水煮鱼 are both hot, and 水煮鱼 and 酸菜鱼 are fish. Tomato and egg is safe."],
-  ["choice","Listen. You're really full. What do you say to his mother?","",["谢谢阿姨，太好吃了，我真的吃饱了。","不要，我不喜欢吃。","您也太瘦了！","好，那我不客气了，都给我吧。"],0,"Praise first, then 真的吃饱了. She'll probably put one more piece in your bowl anyway.","再吃一点儿！你太瘦了！"],
-  ["type","Raise your glass and welcome them to Shanghai.",["欢迎你们来上海！","欢迎叔叔阿姨来上海！","欢迎您来上海！","欢迎您们来上海！","欢迎二位来上海！","欢迎来上海！","欢迎你们来到上海！","欢迎叔叔阿姨来到上海！","欢迎您来到上海！","欢迎来到上海！"]],
+  ["choice","Listen. You're really full. What do you say to his mother?","",["谢谢阿姨，太好吃了，我真的吃饱了。","不要不要，我不太喜欢吃这个菜。","阿姨，您也太瘦了，您多吃点儿吧！","好，那我不客气了，都给我吧。"],0,"Praise first, then 真的吃饱了. She'll probably put one more piece in your bowl anyway.","再吃一点儿！你太瘦了！"],
+  ["type","Raise your glass and welcome them to Shanghai.",["欢迎你们来上海！","欢迎叔叔阿姨来上海！","欢迎您来上海！","欢迎二位来上海！","欢迎来上海！","欢迎你们来到上海！","欢迎叔叔阿姨来到上海！","欢迎您来到上海！","欢迎来到上海！"]],
   ["choice","王浩's father has already picked up the bill. What do you say?","你们还是学生，今天我来！",["谢谢叔叔！下次我们请您。","好，那您快点儿付吧。","您有那么多钱吗？","那我们再点几个菜吧。"],0,"今天我来 = it's on me today. Accept with thanks and promise to return it: 下次我们请您."]]},
  {"zh":"星期天去哪儿玩","en":"Sunday sightseeing","place":"lane","ex":[
   ["choice","Here's the plan for Sunday. Where are you at noon?","上午去外滩，中午去陈叔叔的茶店喝茶，下午四点去机场。",["At 陈叔叔's tea shop","On the Bund","At the airport","At home"],0,"中午 is around noon. 上午 comes before it and 下午 after it."],
@@ -154,11 +154,11 @@
  {"zh":"送他们回家","en":"Say goodbye","place":"airport","ex":[
   ["choice","What's a warm answer to this?","有时间来哈尔滨玩儿，就住我们家！",["谢谢阿姨，我一定去！","哈尔滨太冷了，我不去。","你们家有几个房间？","住一天多少钱？"],0,"She means it. 我一定去 is warm, and you can sort out the dates later."],
   ["speak","Say goodbye to them. Thank them for something, and wish them a good trip.","叔叔阿姨，谢谢你们的红肠，太好吃了！认识你们我真高兴。路上小心，到家了给我们发个微信。"],
-  ["write","That night 王浩's mother writes: 我们到家了，谢谢你！ Write back in two or three sentences.","阿姨，到家了就好！这两天跟你们一起玩儿，我很高兴。请您放心，我会帮您看着王浩的冰箱。你们早点儿休息吧！"]]}
+  ["write","That night 王浩's mother writes: 我们到家了，谢谢你！ Write back in two or three sentences.","阿姨，到家了就好！这两天跟你们一起玩儿，我很高兴。请您放心，我会帮您照顾王浩的冰箱。你们早点儿休息吧！"]]}
 ]},
 {"id":"m-internship","zh":"上班的第一个星期","en":"Your first week at work","place":"office","level":2,"intro":"Monday morning, eighth floor, 新月家居. By Friday you want to know everybody's name, take a phone message without mistakes, and still have somebody to eat lunch with.","steps":[
  {"zh":"看周经理的邮件","en":"Read the email from 周经理","place":"apartment","ex":[
-  ["choice","What time should you be there?","林安，你好！我们九点上班，请你星期一八点五十到。公司在八楼。请带护照。周",["8:50","9:00","8:15","9:50"],0,"九点上班 is when work starts, but she asks you to be there at 8:50."],
+  ["choice","What time should you be there?","林安，你好！我们九点上班，请你星期一八点五十到。公司在八楼。请带护照。周经理",["8:50","9:00","8:15","9:50"],0,"九点上班 is when work starts, but she asks you to be there at 8:50."],
   ["choice","What do you put in your bag tonight?","请带护照。",["Your passport","Two photos","Your student card","Your own lunch"],0,"带 = bring. A company needs your passport to do the paperwork."],
   ["type","Answer her: OK, see you on Monday!",["好的，周经理，星期一见！","好的，周经理，周一见！","好的，星期一见！","好的，周一见！","好，周经理，星期一见！","好，周经理，周一见！","好，星期一见！","好，周一见！","好的，谢谢您，星期一见！","谢谢您，星期一见！","周经理，好的，星期一见！"]]]},
  {"zh":"早上的地铁","en":"The Monday morning metro","place":"metro","ex":[
@@ -179,7 +179,7 @@
  {"zh":"开会的地方换了","en":"The meeting has moved","place":"office","ex":[
   ["choice","You're sitting in a meeting room on the eighth floor. What do you need to do?","三点的会换到五楼了，请大家带上电脑。",["Go down to the fifth floor with your laptop","Wait here until five o'clock","Go home, there's no meeting","Leave your laptop on the fifth floor"],0,"换到五楼 = moved to the fifth floor. The time hasn't changed: it's still three."],
   ["choice","It's 2:58, and this sign is on the elevator. What do you do?","电梯坏了，请走楼梯。",["Take the stairs","Wait for the repairman","Take the other elevator","Call the front desk"],0,"坏了 = broken. 楼梯 is the stairs, 电梯 the elevator."],
-  ["order","Please speak a little more slowly.",["请","您","说","慢","一点儿。"]]]},
+  ["order","Could you speak a little more slowly, please?",["请您","说得","慢","一点儿，","好吗？"]]]},
  {"zh":"星期五下班了","en":"Friday, six o'clock","place":"office","ex":[
   ["choice","What's a good answer to your boss?","第一个星期怎么样？",["学到了很多！有些话还听不懂，我会多问。","还行，就是没什么意思。","很累，下个星期我想休息。","您觉得呢？您累不累？"],0,"Say something good, be honest about one difficulty, and say what you'll do about it."],
   ["choice","Listen. What does 刘杰 tell you to do?","",["Go home","Work until six","Help him with something","Come in on Saturday"],0,"别忙了 = stop working. 都六点了: 都…了 adds \"already\".","别忙了，都六点了，快回家吧！"],
@@ -198,39 +198,39 @@
  {"zh":"填表","en":"Fill out the form","place":"bank","ex":[
   ["choice","Listen. What do you write in the name box?","",["LIN ALEX, as in your passport","林安","Alex 林安","Your signature in Chinese"],0,"按…写 = write it the way it appears there. To the bank, only the name in your passport exists.","名字请按护照上的写，不能写中文名。"],
   ["choice","This box is empty. What do you write?","职业：________",["学生","美国","男","二十岁"],0,"职业 = occupation. The others belong in 国籍, 性别 and 年龄."],
-  ["type","You made a mistake. Say: I wrote it wrong. Could you give me another form?",["我写错了，能再给我一张表吗？","我写错了，能再给我一张吗？","我写错了，可以再给我一张表吗？","我写错了，可以再给我一张吗？","我写错了，能不能再给我一张表吗？","我写错了，能不能再给我一张吗？","我写错了，可不可以再给我一张表吗？","我写错了，可不可以再给我一张吗？","我填错了，能再给我一张表吗？","我填错了，能再给我一张吗？","我填错了，可以再给我一张表吗？","我填错了，可以再给我一张吗？","我填错了，能不能再给我一张表吗？","我填错了，能不能再给我一张吗？","我填错了，可不可以再给我一张表吗？","我填错了，可不可以再给我一张吗？","我写错了，请再给我一张表。","我写错了，请再给我一张。","我填错了，请再给我一张表。","我填错了，请再给我一张。","我写错了，能再给我一张表格吗？","我写错了，可以再给我一张表格吗？","我写错了，能不能再给我一张表？","我写错了，能不能再给我一张？"]],
+  ["type","You made a mistake. Say: I wrote it wrong. Could you give me another form?",["我写错了，能再给我一张表吗？","我写错了，能再给我一张吗？","我写错了，可以再给我一张表吗？","我写错了，可以再给我一张吗？","我填错了，能再给我一张表吗？","我填错了，能再给我一张吗？","我填错了，可以再给我一张表吗？","我填错了，可以再给我一张吗？","我写错了，请再给我一张表。","我写错了，请再给我一张。","我填错了，请再给我一张表。","我填错了，请再给我一张。","我写错了，能再给我一张表格吗？","我写错了，可以再给我一张表格吗？","我写错了，能不能再给我一张表？","我写错了，能不能再给我一张？","我填错了，能不能再给我一张表？","我填错了，能不能再给我一张？"]],
   ["order","Please show me your passport.",["请","把","护照","给","我","看一下。"]]]},
  {"zh":"密码和验证码","en":"PINs and codes","place":"bank","ex":[
   ["choice","Listen. Which PIN follows her advice, if you were born on May 12, 2005?","",["739164","050512","7391","120505"],0,"六位数 = six digits. 7391 is too short, and the other two are made from your birthday.","请设一个六位数的密码，最好别用生日。"],
   ["choice","While you're waiting, a man calls: \"我是银行的，请把验证码告诉我。\" This text has just arrived. What do you say to him?","您的验证码是402815。请不要告诉任何人，银行的人也不会问您。",["不好意思，验证码我不能告诉你。","好的，是402815。","你等一下，我用微信发给你。","你先告诉我你的密码。"],0,"The message says it all: 不要告诉任何人. A real bank never calls to ask for a code. Hang up and tell the teller."],
   ["choice","The teller hands you the card. What does she want you to check?","卡办好了。您看一下名字对不对，没问题就在这儿签个字。",["That your name is right","That the card number is right","That the PIN works","That you have your passport back"],0,"看一下名字对不对 = check that the name is correct. 签字 = sign."]]},
  {"zh":"把卡连上手机","en":"Connect the card to your phone","place":"cafe","ex":[
-  ["choice","You've opened “我的银行卡” in the app. What do you do next?","第一步：打开“我的银行卡”。第二步：点“添加银行卡”。第三步：输入卡号。",["Tap “Add a bank card”","Type in the card number","Type in your phone number","Take a photo of the card"],0,"第二步 is step two. 添加 = add. 输入卡号 = enter the card number, step three."],
+  ["choice","You've opened “我的卡” in the app. What do you do next?","第一步：打开“我的卡”。第二步：点“添加银行卡”。第三步：输入卡号。",["Tap “Add a bank card”","Type in the card number","Type in your phone number","Take a photo of the card"],0,"第二步 is step two. 添加 = add. 输入卡号 = enter the card number, step three."],
   ["choice","The app shows this. What went wrong?","您输入的姓名与银行的信息不同，请检查后再试。",["The name you typed isn't the one the bank has","The card has no money on it","The code has expired","The card number is too short"],0,"与…不同 = different from. 姓名 is the formal word for name."],
   ["choice","雨欣 looks over your shoulder. What does she think happened?","你是不是又写“林安”了？",["You typed your Chinese name again","You forgot your PIN again","You brought the wrong card","You chose the wrong bank"],0,"又 is \"again\", for something that has already happened, and it sounds a bit fed up here."]]},
  {"zh":"交话费","en":"Pay the phone bill","place":"store","ex":[
-  ["choice","What happens if you ignore this text?","您的话费只剩3.2元了，请尽快充值，不然手机会停机。",["Your number will stop working","You'll pay a late fee","Your plan will change","You'll lose your number today"],0,"停机 = service is cut off. 充值 = add money. 只剩 = only … left."],
+  ["choice","What happens if you ignore this text?","您的手机话费只有3.2元了，请尽快充值，不然会停机。",["Your number will stop working","You'll pay a late fee","Your plan will change","You'll lose your number today"],0,"停机 = service is cut off. 充值 = add money."],
   ["choice","The total is higher than usual. What cost you the extra money?","这个月一共115元：套餐59元，国际长途56元。",["Calls abroad","Using too much data","A new phone","A late payment"],0,"套餐 is your plan. 国际长途 is international long distance."],
   ["choice","Listen. What's her advice?","",["Call home over WeChat","Call home less often","Buy a more expensive plan","Get a second phone"],0,"用微信打就行 = just call on WeChat. 不用花 = you don't need to spend.","给家里打电话，用微信打就行，不用花长途费。"],
-  ["type","Ask her to add 100 yuan to your phone. (充 / 话费)",["请帮我充一百块话费。","请帮我充一百元话费。","请帮我充一百块钱话费。","请帮我充100元话费。","请帮我充100块话费。","我想充一百块话费。","我想充一百元话费。","我想充一百块钱话费。","我想充100元话费。","我想充100块话费。","我要充一百块话费。","我要充一百元话费。","我要充一百块钱话费。","我要充100元话费。","我要充100块话费。","请帮我充一百块。","请帮我充一百元。","我想充一百块。","我想充一百元。"]]]},
+  ["type","Ask her to add 100 yuan to your phone. (充 / 话费)",["请帮我充一百块话费。","请帮我充一百元话费。","请帮我充一百块钱话费。","请帮我充100元话费。","我想充一百块话费。","我想充一百元话费。","我想充一百块钱话费。","我想充100元话费。","我要充一百块话费。","我要充一百元话费。","我要充一百块钱话费。","我要充100元话费。","请帮我充一百块。","请帮我充一百元。","我想充一百块。","我想充一百元。"]]]},
  {"zh":"告诉新同学怎么办","en":"Pass it on","place":"dorm","ex":[
   ["choice","The money has arrived. How much is on your phone now?","您已成功充值100元，现在一共有103.2元。",["¥103.20","¥100","¥3.20","¥96.80"],0,"成功 = successfully. Always wait for this message before you leave the counter."],
   ["choice","A new student asks this in the group. Which answer is true?","办银行卡能用朋友的手机号吗？",["不能，必须用自己的。","能，谁的都行。","不用手机号也可以办。","能，不过要带朋友一起去。"],0,"You found this out in step two: 必须是你自己的."],
-  ["write","Write her four or five tips: when to go, what to bring, how to write her name, and what never to tell anyone.","你最好星期五早上去，人比较少。别忘了带护照、学生证和手机，手机号必须是你自己的。写名字的时候，要按护照上的写，别写中文名。还有，银行发给你的验证码，千万别告诉别人！"]]}
+  ["write","Write her four or five tips: when to go, what to bring, how to write her name, and what never to tell anyone.","你最好星期五早上九点去，人比较少。别忘了带护照、学生证和手机，手机号必须是你自己的。写名字的时候，要按护照上的写，别写中文名。还有，银行发给你的验证码，千万别告诉别人！"]]}
 ]},
 {"id":"m-apartment","zh":"在上海租房","en":"Find and rent an apartment","place":"apartment","level":3,"intro":"You and 王浩 are moving out of the dorm. Find two rooms that you can afford, don't get rushed into anything, read before you sign, and get settled in.","steps":[
  {"zh":"看租房信息","en":"Read the listings","place":"dorm","ex":[
-  ["choice","You two need two rooms near 同济大学 for 6,000 yuan or less. Which listing do you call about?","",["两室一厅，五楼，走路十分钟到同济大学，一个月六千。","一室一厅，就在同济大学对面，一个月五千。","两室一厅，坐地铁五十分钟到同济大学，一个月四千五。","三室两厅，有花园，离地铁很近，一个月一万二。"],0,"两室一厅 = two bedrooms and a living room. The second one is too small, the third too far and the fourth too expensive."],
+  ["choice","You two need two rooms near 同济大学 for 6,000 yuan or less. Which listing do you call about?","",["两室一厅，五楼，走路十分钟到同济大学，一个月六千。","一室一厅，就在同济大学对面，一个月五千。","两室一厅，坐地铁五十分钟到同济大学，一个月四千五。","三室两厅，有花园，离地铁很近，一个月一万二。"],0,"两室一厅 = two bedrooms and a living room. 一室一厅 is too small, fifty minutes is too far, and twelve thousand is too much."],
   ["choice","What will you have to pay on top of the rent?","房租每月七千，水电费、网费自付。",["Water, electricity and internet","The agent's fee only","Nothing","The furniture"],0,"自付 = you pay it yourself. 水电费 is short for water and electricity."],
   ["type","Write to the agent: Can we see the apartment on Saturday?",["我们星期六可以看房吗？","我们星期六能看房吗？","我们周六可以看房吗？","我们周六能看房吗？","星期六可以看房吗？","星期六能看房吗？","周六可以看房吗？","周六能看房吗？","我们星期六可以去看房吗？","我们星期六能去看房吗？","星期六可以去看房吗？","星期六能去看房吗？","星期六可以看房子吗？","星期六能看房子吗？","我们星期六可以看看房子吗？","我们星期六能看看房子吗？","我们星期六可以去看房子吗？","我们星期六能去看房子吗？","我们星期六可以看这套房子吗？","我们星期六能看这套房子吗？"]]]},
  {"zh":"看第一套房子","en":"View the first apartment","place":"apartment","talk":"s-viewing-flat"},
  {"zh":"再看一套","en":"View another one","place":"apartment","ex":[
   ["choice","Listen. What's the drawback?","",["There's no elevator","It has no furniture","It's far from the metro","It's more expensive"],0,"就是 here means \"the only thing is…\". The bad news comes right after it.","这套便宜一点儿，六千，家具都有，离地铁站也近，就是没有电梯，在五楼。"],
   ["choice","You let the shower run for three minutes, and the water's still cold. What do you say?","",["热水器好像坏了，搬进来以前能修好吗？","没关系，我们不用热水。","热水器是多少钱买的？","你家的热水器也这么旧吗？"],0,"Point it out before you sign, and get a date: 搬进来以前."],
-  ["choice","The agent wants money today. What's the safest answer?","喜欢的人很多，你们现在付定金，我就给你们留着。",["我们得先看合同，看完再决定。","好，我现在就转给你。","那你留给别人吧，再见。","定金我可以付两次。"],0,"定金 usually isn't paid back if you change your mind, so see the contract first. You don't need to walk away, either."],
+  ["choice","The agent wants money today. What's the safest answer?","喜欢的人很多，你们现在付定金，我就给你们留着。",["我们得先看合同，看完再决定。","好，我现在就转给你。","那你留给别人吧，再见。","定金付了，合同就不用看了。"],0,"定金 usually isn't paid back if you change your mind, so see the contract first. You don't need to walk away, either."],
   ["order","Although the kitchen is a bit small, it's very clean.",["虽然厨房","有点儿小，","但是","非常","干净。"]]]},
  {"zh":"谈房租","en":"Talk about the rent","place":"cafe","ex":[
-  ["choice","You'd like to pay less. Which opening is most likely to work?","",["如果我们租一年，能不能便宜一点儿？","太贵了，谁会租啊！","别的房子都比你的好。","你为什么要这么多钱？"],0,"Offer the landlord something he wants, a full year, and then ask. Running the place down only annoys him."],
+  ["choice","You'd like to pay less. Which opening is most likely to work?","",["如果我们租一年，能不能便宜一点儿？","这么旧的房子，六千太贵了，谁会租啊！","我们昨天看的那套比你的好多了。","你为什么要这么多钱？"],0,"Offer the landlord something he wants, a full year, and then ask. Running the place down only annoys him."],
   ["choice","Listen. How much do you pay on the day you sign?","",["¥23,200","¥17,400","¥11,600","¥5,800"],0,"押一付三 = one month's deposit plus three months' rent, so four times 5,800.","租一年的话，每个月五千八，押一付三。"],
   ["type","Ask who pays if something breaks.",["如果东西坏了，谁付钱？","如果东西坏了，谁来付钱？","如果东西坏了，谁出钱？","如果东西坏了，谁来修？","要是东西坏了，谁付钱？","要是东西坏了，谁来付钱？","要是东西坏了，谁出钱？","要是东西坏了，谁来修？","东西坏了，谁付钱？","东西坏了，谁来付钱？","东西坏了，谁出钱？","东西坏了，谁来修？","如果东西坏了，修理费谁付？","如果东西坏了，修理费谁出？","要是东西坏了，修理费谁付？","要是东西坏了，修理费谁出？","东西坏了，修理费谁付？","东西坏了，修理费谁出？","如果有东西坏了，谁付钱？","要是有东西坏了，谁付钱？","有东西坏了，谁付钱？"]]]},
  {"zh":"看合同","en":"Read the contract","place":"office","ex":[
@@ -250,13 +250,13 @@
 ]},
 {"id":"m-hangzhou","zh":"去杭州过周末","en":"A weekend in Hangzhou","place":"station","level":3,"intro":"陈雨欣 went to Hangzhou this morning and is waiting for you there. All you have to do is catch the 2:24. Shanghai has other plans.","steps":[
  {"zh":"看清楚车票","en":"Read your ticket","place":"apartment","ex":[
-  ["choice","Which station do you leave from?","上海虹桥 → 杭州东，14:24开，检票口12，7车5F，二等座。",["上海虹桥站","上海站","上海南站","杭州东站"],0,"Shanghai has several railway stations. The ticket always gives the full name, and it's the first of the two."],
+  ["choice","Which station do you leave from?","上海虹桥 → 杭州东，14:24开，检票口8，7车5F，二等座。",["上海虹桥站","上海站","上海南站","杭州东站"],0,"Shanghai has several railway stations. The ticket always gives the full name, and it's the first of the two."],
   ["choice","Your train leaves at 14:24. When does the gate close?","开车前五分钟停止检票，你早点儿到啊！",["14:19","14:24","14:29","14:05"],0,"停止检票 = they stop checking tickets. Five minutes before 14:24 is 14:19."],
   ["choice","雨欣 has one more question. Which answer tells her that you're ready?","护照带了没有？没有护照可上不了车。",["带了，就在我包里。","不用带，我有车票。","我的护照是去年办的。","我到了车站再买。"],0,"You need the passport you booked with to get through the gate. 带了没有 = did you bring it or not?"]]},
  {"zh":"地铁坏了","en":"The metro breaks down","place":"metro","ex":[
   ["choice","Listen. What should you do?","",["Find another way to get there","Stay on the train","Wait five minutes","Move to the next car"],0,"故障 = breakdown. 换乘别的交通工具 = change to another means of transportation.","各位乘客，由于列车发生故障，本站停止服务，请您换乘别的交通工具。"],
   ["choice","It's 1:40 and your train leaves at 2:24. Which gives you the best chance?","",["打车，三十五分钟。","坐公交车，一小时十分钟。","骑共享单车，两个小时。","等地铁修好，不知道多久。"],0,"By taxi you could be there at 2:15, just before the gate closes. If the traffic is kind."],
-  ["type","Tell 雨欣: The metro broke down. I might be late. (可能)",["地铁坏了，我可能会迟到。","地铁坏了，我可能要迟到。","地铁坏了，我可能会晚到。","地铁坏了，我可能会晚一点儿到。","地铁坏了，我可能要晚一点儿到。","地铁坏了，我可能会晚一点儿。","地铁坏了，我可能会来晚。","地铁坏了，我可能迟到。","地铁坏了，我可能赶不上火车了。","地铁坏了，可能会迟到。","地铁坏了，可能会晚到。","地铁坏了，可能会晚一点儿到。"]]]},
+  ["type","Tell 雨欣: The metro broke down. I might be late. (可能)",["地铁坏了，我可能会迟到。","地铁坏了，我可能要迟到。","地铁坏了，我可能会晚到。","地铁坏了，我可能会晚一点儿到。","地铁坏了，我可能要晚一点儿到。","地铁坏了，我可能会晚一点儿。","地铁坏了，我可能会来晚。","地铁坏了，我可能迟到。","地铁坏了，我可能赶不上火车了。","地铁坏了，我可能来不及了。","地铁坏了，可能会迟到。","地铁坏了，可能会晚到。","地铁坏了，可能会晚一点儿到。"]]]},
  {"zh":"没赶上火车","en":"You've missed it","place":"station","talk":"s-l2-missedtrain"},
  {"zh":"终于上车了","en":"On the train at last","place":"station","ex":[
   ["choice","How do you get from the station to where 雨欣 is?","到了杭州东站，坐地铁一号线，在龙翔桥站下车。我在地铁口等你。",["Take Line 1 to 龙翔桥","Take a taxi to 龙翔桥","Walk to the metro and wait for her","Take Line 1 to the last stop"],0,"坐…号线，在…下车 gives you the line and the stop. 龙翔桥 is close to West Lake (西湖)."],
@@ -277,20 +277,20 @@
   ["speak","On the train home, tell 雨欣 what the best and worst parts of your weekend were, in three or four sentences.","最糟的是星期六，我到了火车站，车已经开走了。最好的是今天下午，雨停了，咱们坐在船上，湖上特别安静。下次我一定早一个小时出门！"]]},
  {"zh":"写给家里人","en":"Write home","place":"apartment","ex":[
   ["choice","Which sentence says you found out about the train only when you got to the station?","",["我到了车站，才知道车已经开了。","我到了车站，就知道车要开了。","我没到车站，就知道车开了。","我到了车站，车还没开呢。"],0,"才 = only then, later than you'd like. 就 would mean right away or early."],
-  ["write","Write to your family about the weekend in six or seven sentences: why you missed the train, how you solved it, and what you saw in Hangzhou.","这个周末我去杭州了。星期六地铁突然坏了，我打车去火车站，可是路上车很多，到的时候车已经开了。还好可以换票，我坐后面的车去了杭州。雨欣等了我一个下午，所以晚饭是我请的。星期天上午下大雨，我们就去喝茶，下午才坐船。西湖真漂亮，下次我想带你们一起去！"]]}
+  ["write","Write to your family about the weekend in six or seven sentences: why you missed the train, how you solved it, and what you saw in Hangzhou.","这个周末我去杭州了。星期六地铁突然坏了，我打车去火车站，可是路上车很多，到的时候车已经开了。还好可以换票，我坐晚一点儿的车去了杭州。雨欣等了我一个下午，所以晚饭是我请的。星期天上午下大雨，我们就去喝茶，下午才坐船。西湖真漂亮，下次我想带你们一起去！"]]}
 ]},
 {"id":"m-birthday","zh":"王浩的生日晚饭","en":"A birthday dinner for 王浩","place":"restaurant","level":3,"intro":"王浩 turns 22 on Saturday, and you've said you'll organize the dinner. Six people, one restaurant, one cake, one present, and a hundred yuan each.","steps":[
  {"zh":"找一个大家都行的时间","en":"Find a time that works","place":"apartment","ex":[
-  ["choice","When should dinner start?","雨欣：我六点以后才有空。小高：我九点得走。苏菲：我几点都行。",["六点半","五点","八点四十五","下午三点"],0,"六点以后才有空 = not free until after six. At 六点半 everybody can be there, and 小高 gets a whole evening."],
+  ["choice","When should dinner start?","雨欣：我六点以后才有时间。小高：我九点要走。苏菲：我几点都行。",["六点半","五点","八点四十五","下午三点"],0,"六点以后才有时间 = not free until after six. At 六点半 everybody can be there, and 小高 gets a whole evening."],
   ["choice","How many seats do you need?","来的人：雨欣、苏菲、小高、王浩的一个老同学，还有王浩和我。",["Six","Five","Four","Seven"],0,"Count them: 雨欣, 苏菲, 小高, one old classmate, 王浩 and you."],
-  ["type","Write to the group: Are you all free on Saturday evening?",["你们星期六晚上有空吗？","你们星期六晚上有时间吗？","你们周六晚上有空吗？","你们周六晚上有时间吗？","大家星期六晚上有空吗？","大家星期六晚上有时间吗？","大家周六晚上有空吗？","大家周六晚上有时间吗？","你们大家星期六晚上有空吗？","你们大家星期六晚上有时间吗？","你们大家周六晚上有空吗？","你们大家周六晚上有时间吗？","星期六晚上你们有空吗？","星期六晚上你们有时间吗？","星期六晚上大家有空吗？","星期六晚上大家有时间吗？","周六晚上你们有空吗？","周六晚上你们有时间吗？","周六晚上大家有空吗？","周六晚上大家有时间吗？","你们星期六晚上有没有空？","你们星期六晚上有没有时间？","你们周六晚上有没有空？","你们周六晚上有没有时间？","大家星期六晚上有没有空？","大家星期六晚上有没有时间？","大家周六晚上有没有空？","大家周六晚上有没有时间？"]]]},
+  ["type","Write to the group: Are you all free on Saturday evening?",["你们星期六晚上有时间吗？","你们星期六晚上有空吗？","你们周六晚上有时间吗？","你们周六晚上有空吗？","大家星期六晚上有时间吗？","大家星期六晚上有空吗？","大家周六晚上有时间吗？","大家周六晚上有空吗？","星期六晚上你们有时间吗？","星期六晚上你们有空吗？","星期六晚上大家有时间吗？","星期六晚上大家有空吗？","周六晚上你们有时间吗？","周六晚上你们有空吗？","周六晚上大家有时间吗？","周六晚上大家有空吗？","你们星期六晚上有没有空？","你们星期六晚上有没有时间？","你们周六晚上有没有空？","你们周六晚上有没有时间？","大家星期六晚上有没有空？","大家星期六晚上有没有时间？","大家周六晚上有没有空？","大家周六晚上有没有时间？"]]]},
  {"zh":"选饭馆","en":"Choose the restaurant","place":"apartment","ex":[
-  ["choice","Which restaurant works for everybody?","苏菲不吃牛肉，小高不能吃辣。每个人最多花一百块。",["东北菜馆：菜多，不辣，每人大概八十元。","四川火锅：很辣，每人大概九十元。","牛肉火锅：每人大概八十五元。","海鲜饭店：每人大概二百六十元。"],0,"The first one isn't hot, isn't all beef and fits the budget. It also happens to be food from 王浩's part of China."],
+  ["choice","Which restaurant works for everybody?","苏菲不吃牛肉，小高不能吃辣。每个人最多花一百块。",["东北菜馆：菜多，不辣，每人大概八十元。","四川火锅：很辣，每人大概九十元。","牛肉火锅：每人大概八十五元。","海鲜饭店：每人大概二百六十元。"],0,"东北菜 isn't hot, isn't all beef and fits the budget. It also happens to be food from 王浩's part of China."],
   ["choice","What does this review tell you to do?","菜又多又好吃，服务也热情。就是周末人太多，不提前订位子的话，得等一个多小时。",["Book ahead","Order less food","Go on Sunday","Ask for the hot dishes"],0,"提前订位子 = reserve in advance. 不…的话 = if you don't."]]},
  {"zh":"打电话订位子","en":"Book the table","place":"apartment","ex":[
   ["choice","Listen. What does she need to know?","",["How many people, and when you'll arrive","Your name and your phone number","What day, and what you'll order","How many people, and who's paying"],0,"几位 = how many people, politely. 几点到 = what time will you arrive?","您好！请问您几位？几点到？"],
-  ["speak","Book the table: how many people, which day, what time, and your name.","你好，我想订一个位子，星期六晚上六点半，六个人。我姓林，手机号是一三八，零零幺二，三四五六。"],
-  ["choice","Listen. You're six people with a hundred yuan each. What do you answer?","",["不用了，坐外面就行。","好，就要包间。","那我们要两个包间。","一千块？你们骗人吧！"],0,"包间 is a private room. Your limit is six hundred, so turn it down politely with 不用了.","我们还有一个包间，不过最少要花一千块，您要吗？"],
+  ["speak","Book the table: how many people, which day, what time, and your name.","你好，我想订一个位子，星期六晚上六点半，六个人。我姓林，双木林。请问可以吗？"],
+  ["choice","Listen. You're six people with a hundred yuan each. What do you answer?","",["不用了，我们坐大厅就行。","好，我们要这个包间。","那我们要两个包间。","一千块？你们骗人吧！"],0,"包间 is a private room. Your limit is six hundred, so turn it down politely with 不用了.","我们还有一个包间，不过最少要花一千块，您要吗？"],
   ["choice","Listen. Your table is booked for 6:30. When will they give it to someone else?","",["After 6:45","After 6:15","After 7:00","After 6:30"],0,"留 = keep or hold. 只能留十五分钟 = we can only hold it for fifteen minutes.","好的，位子只能留十五分钟，请您别来晚了。"]]},
  {"zh":"订生日蛋糕","en":"Order the cake","place":"store","talk":"s-d2-cake"},
  {"zh":"买一件礼物","en":"Buy a present together","place":"mall","ex":[
@@ -304,26 +304,26 @@
   ["order","I've already brought the cake here.",["我","已经","把","蛋糕","拿来","了。"]]]},
  {"zh":"老同学想跟你喝酒","en":"An old classmate wants to drink with you","place":"restaurant","talk":"s-o2-no-alcohol"},
  {"zh":"说几句祝福的话","en":"Say a few words","place":"restaurant","ex":[
-  ["choice","Which wish fits a friend's 22nd birthday?","",["祝你生日快乐，每天都有好吃的！","祝你早日恢复健康！","祝你们新婚快乐！","祝您一路平安！"],0,"The others are for someone who's ill, for newlyweds, and for someone setting off on a trip."],
-  ["speak","Stand up and give a short toast to 王浩: a wish, something he did for you, and a joke if you dare.","王浩，生日快乐！我来上海的第一天，是你来机场接我的。这一年你帮了我很多，也吃了我很多方便面。祝你天天开心，比赛都赢！来，干杯！"]]},
+  ["choice","Which wish fits a friend's 22nd birthday?","",["祝你生日快乐，每天都有好吃的！","祝你早点儿好起来，早点儿出院！","祝你们新婚快乐，永远幸福！","祝你一路平安，到了给我打电话！"],0,"The others are for someone who's ill, for newlyweds, and for someone setting off on a trip."],
+  ["speak","Stand up and give a short toast to 王浩: a wish, something he did for you, and a joke if you dare.","王浩，生日快乐！我来上海的第一天，是你来机场接我的。你帮了我很多忙，也吃了我很多方便面。祝你天天开心，比赛都赢！来，干杯！"]]},
  {"zh":"结账","en":"Pay the bill","place":"restaurant","ex":[
-  ["choice","You only ordered one 锅包肉. What do you say to the waiter?","锅包肉 两份 96元",["这个菜我们只点了一份，请您再看一下。","锅包肉太贵了，便宜点儿吧。","我们再来一份锅包肉。","这个菜是谁做的？"],0,"两份 = two portions. Name the dish and what you really ordered. 锅包肉, crispy pork in a sweet-and-sour sauce, is a Northeastern classic."],
+  ["choice","You only ordered one 锅包肉. What do you say to the waiter?","锅包肉 两份 96元",["这个菜我们就点了一份，请您再看一下。","锅包肉太贵了，便宜点儿吧。","我们再来一份锅包肉。","这个菜是谁做的？"],0,"两份 = two portions. Name the dish and what you really ordered. 锅包肉, crispy pork in a sweet-and-sour sauce, is a Northeastern classic."],
   ["choice","How much does each of you pay?","一共四百五十块。今天不能让王浩付钱，咱们几个人分吧。",["¥90","¥75","¥45","¥450"],0,"王浩 doesn't pay, so 450 is split five ways."],
-  ["write","Write to the group that night in three or four sentences: thank everyone, say what the best moment was, and tell them how much to send you.","谢谢大家今天晚上来给王浩过生日！最有意思的是他打开礼物的时候，马上就把新鞋穿上了，到现在还不想脱。晚饭每个人九十块，有空的时候转给我就行。下次再一起吃饭！"]]}
+  ["write","Write to the group that night in three or four sentences: thank everyone, say what the best moment was, and tell them how much to send you.","谢谢大家今晚来给王浩过生日！最有意思的是他打开礼物的时候，马上就把新鞋穿上了，到现在还不想脱。晚饭每个人九十块，有时间的时候转给我就行。下次再一起吃饭！"]]}
 ]},
 {"id":"m-group","zh":"小组作业的一周","en":"One week, one group project","place":"campus","level":4,"intro":"You, 苏菲 and 小高 have a week to find out why young people in Shanghai like cafés, and ten minutes to tell the class. One of you hasn't started.","steps":[
  {"zh":"定题目","en":"Agree on a topic","place":"campus","ex":[
-  ["choice","李老师 has posted the rules. Which topic meets them?","题目自己定，但是必须有你们自己的调查，不能只用网上的资料。每组十分钟。",["上海的年轻人为什么喜欢去咖啡馆？采访三十名学生","咖啡的历史：网上资料介绍","世界上最好喝的十种咖啡","为什么我每天都要喝咖啡"],0,"必须有你们自己的调查 is the key phrase. Only the first topic includes interviews that you do yourselves."],
+  ["choice","李老师 has posted the rules. Which topic meets them?","题目自己定，但是必须有你们自己的调查，不能只用网上的资料。每组十分钟。",["上海的年轻人为什么喜欢去咖啡馆？采访三十名学生","咖啡是从哪儿来的？根据网上的资料介绍咖啡的历史","世界上最受欢迎的十种咖啡，我们从网上选了照片","为什么我每天都要喝咖啡？谈谈我自己的习惯"],0,"必须有你们自己的调查 is the key phrase. Only the first topic includes interviews that you do yourselves."],
   ["choice","小高 writes this. Which reply gets a real answer out of him?","随便，你们定吧，我都行。",["那你更想写介绍，还是更想做采访？","你怎么总是说随便？","行，那你什么都不用做了。","你到底想不想参加？"],0,"A choice between two jobs is easy to answer. The angry questions just make him defensive."],
   ["type","Suggest to the group that you take a vote. (建议 / 投票)",["我建议大家投票决定。","我建议大家投票。","我建议我们投票决定。","我建议我们投票。","我建议咱们投票决定。","我建议咱们投票。","我建议投票决定。","我建议投票。","我建议大家投个票。","我建议我们投个票。","我建议咱们投个票。","我建议投个票。","我建议大家投票吧。","我建议我们投票吧。","我建议咱们投票吧。"]]]},
  {"zh":"分工","en":"Divide the work","place":"campus","ex":[
-  ["choice","What has to be finished by Wednesday evening?","苏菲采访十五个人；林安采访十五个人，整理数据；小高写介绍、找资料。周三晚上把各自的部分合在一起。",["Everybody's own part","Only the interviews","The final presentation","Only the introduction"],0,"各自的部分 = each person's own part. 合在一起 = put them together."],
-  ["choice","苏菲 says this. How do you disagree without starting a fight?","我口语最好，报告我一个人讲就行了。",["你讲得确实好，不过一人讲一段，大家都能得到练习。","你的口语哪有那么好？","那太好了，我就不用准备了。","你总是这样，什么都想自己来。"],0,"Agree with the part that's true (确实好), then 不过 and a reason that's good for everyone."],
+  ["choice","What has to be finished by Tuesday evening?","苏菲采访十五个人；林安采访十五个人，整理数据；小高写介绍、找资料。周二晚上把各自的部分合在一起。",["Everybody's own part","Only the interviews","The final presentation","Only the introduction"],0,"各自的部分 = each person's own part. 合在一起 = put them together."],
+  ["choice","苏菲 says this. How do you disagree without starting a fight?","我口语最好，报告我一个人讲就行了。",["你讲得确实好，不过一人讲一段，大家都能得到练习。","你的口语哪有那么好？上次你还说错了好几个词呢。","那太好了，我和小高就什么都不用准备了。","你总是这样，什么都想自己来。"],0,"Agree with the part that's true (确实好), then 不过 and a reason that's good for everyone."],
   ["order","Let's divide the work clearly first, and then get started.",["咱们","先把任务","分清楚，","再","开始做。"]],
-  ["write","Post the plan in the group chat: who does what, by when, and when you'll rehearse. Four or five sentences.","大家好，我把分工整理了一下。苏菲和我每人采访十五个学生，周二以前完成；小高写介绍，顺便找一些资料。周三晚上八点，我们把各自的部分合在一起。周四晚上一起练习两遍，周五就要讲了。如果谁有困难，请早点儿在群里说，我们一起想办法。"]]},
+  ["write","Post the plan in the group chat: who does what, by when, and when you'll rehearse. Four or five sentences.","大家好，我把分工整理了一下。苏菲和我每人采访十五个学生，周一完成；小高写介绍，顺便找一些资料。周二晚上八点，我们把各自的部分合在一起。周三晚上一起练习两遍，周四就要讲了。如果谁有困难，请早点儿在群里说，我们一起想办法。"]]},
  {"zh":"去咖啡馆采访","en":"Interview people","place":"cafe","ex":[
-  ["choice","How do you approach a stranger?","",["您好，我们是大学生，正在做一个小调查，能打扰您两分钟吗？","您好，请问您一个月花多少钱喝咖啡？","喂，你为什么来这儿？","您好，请把这些问题都回答一下。"],0,"Say who you are, what it's for and how long it takes. Then ask permission."],
-  ["choice","Listen. Why does she come here?","",["To study in peace","For the coffee","To meet friends","To get away from her roommate's music"],0,"主要是因为 introduces the main reason. 一般 = nothing special.","说实话，这儿的咖啡一般。我来主要是因为宿舍太吵，在这儿能安静地看书。"],
+  ["choice","How do you approach a stranger?","",["您好，我们是大学生，正在做一个小调查，能打扰您两分钟吗？","您好，请问您一个月赚多少钱，花多少钱喝咖啡？","喂，你为什么来这儿？这儿的咖啡好喝吗？","您好，这儿有二十个问题，请您都回答一下，谢谢。"],0,"Say who you are, what it's for and how long it takes. Then ask permission."],
+  ["choice","Listen. Why does she come here?","",["To study in peace","For the coffee","To meet friends","To get away from her roommate's music"],0,"主要是因为 introduces the main reason. 一般 = nothing special.","说实话，这儿的咖啡一般。我来主要是因为宿舍太吵，这儿安静，能好好看书。"],
   ["choice","Listen. What do you say?","",["没关系，打扰您了。","就两分钟，您别走！","您为什么这么着急？","那您先把电话号码留给我。"],0,"赶时间 = in a hurry. Let him go politely, and ask the next person.","不好意思，我赶时间。"]]},
  {"zh":"整理数据","en":"Make sense of the numbers","place":"dorm","ex":[
   ["choice","What percentage of the students go every week?","我们一共采访了三十名学生，其中十八名每周都去咖啡馆。",["60%","18%","30%","54%"],0,"18 ÷ 30 = 60%. 其中 = among them."],
@@ -332,7 +332,7 @@
  {"zh":"找小高谈谈","en":"Talk to 小高","place":"campus","talk":"s-group-project"},
  {"zh":"小高的介绍有问题","en":"Something's wrong with his introduction","place":"dorm","ex":[
   ["choice","小高 has sent his part. What has 苏菲 noticed?","小高写的这段，我在网上一搜就找到了，连一个标点都没改。",["He copied it from the internet","He forgot the punctuation","He sent the wrong file","He translated it from English"],0,"一搜就找到了 = found it with a single search. 连…都没改 = didn't change so much as a comma."],
-  ["choice","It's 10 p.m. What do you write to him?","",["这段跟网上的一样，交上去我们都会有麻烦。你用自己的话改一下，我帮你看，行吗？","你太过分了，我马上告诉李老师！","没关系，老师不一定看得出来。","算了，我替你重新写一遍。"],0,"Name the problem, explain why it affects everybody, and offer help. Keeping quiet puts all three of you at risk."],
+  ["choice","It's 10 p.m. What do you write to him?","",["这段跟网上的一样，交上去我们都会有麻烦。你用自己的语言改一下，我帮你看，行吗？","你怎么能这样？我现在就把这件事告诉李老师，你自己跟他解释吧！","没关系，老师那么忙，不一定看得出来，就这么交吧。","算了，你早点儿睡，我今天晚上替你重新写一遍。"],0,"Name the problem, explain why it affects everybody, and offer help. Keeping quiet puts all three of you at risk."],
   ["choice","What did 小高 believe?","啊？我不是故意的。我以为在最后写上网址就可以了。",["That giving the web address was enough","That nobody would check","That you had agreed to it","That the text had no author"],0,"我以为 = I thought (but I was wrong). 故意 = on purpose. Quoting a source is fine, but passing off its text as your own isn't."]]},
  {"zh":"一起练习","en":"Rehearse","place":"campus","ex":[
   ["choice","You're over ten minutes. What do you cut?","介绍一分钟；咖啡的历史四分钟；调查结果五分钟；总结一分半。",["咖啡的历史","调查结果","总结","介绍"],0,"You have eleven and a half minutes. The history is long, and it isn't your own research, which is what 李老师 asked for."],
@@ -357,7 +357,7 @@
   ["choice","Listen. What does 刘杰 think is behind the drop in March?","",["There was no promotion in March","The price went up in March","The factory was closed","Customers complained in February"],0,"做活动 = run a promotion. 很可能 tells you it's a likely reason, not a proven one, so say 可能 in your talk, too.","二月我们做了活动，三月没做。我看，这很可能就是三月卖得少的原因。"]]},
  {"zh":"改一改图和标题","en":"Improve your slides","place":"office","ex":[
   ["choice","What should you do?","字太多了。大家是来听你讲的，不是来看书的。每页留一句话就够了。",["Cut each slide down to one sentence","Add more explanation","Read the slides aloud","Print the slides as a booklet"],0,"留一句话 = leave one sentence. 就够了 = that's enough."],
-  ["choice","Which slide title does the most work?","",["六月的销售额是一月的三倍","销售情况","一些数据","上半年每个月的销售数字和有关情况的说明"],0,"A good title states the result. The next two say nothing, and nobody will finish reading the last one."],
+  ["choice","Which slide title does the most work?","",["六月的销售额是一月的三倍","销售情况","一些数据","上半年每个月的销售数字和有关情况的说明"],0,"A good title states the result. 销售情况 and 一些数据 say nothing, and nobody will finish reading the long one."],
   ["type","Move on to the next slide: Next, let's look at the reasons. (接下来)",["接下来，我们看一下原因。","接下来，我们看看原因。","接下来，我们来看看原因。","接下来，我们来看一下原因。","接下来，我们看原因。","接下来，请大家看一下原因。","接下来，请大家看看原因。","接下来，请大家来看看原因。","接下来，请大家来看一下原因。","接下来，请大家看原因。","接下来，咱们看一下原因。","接下来，咱们看看原因。","接下来，咱们来看看原因。","接下来，咱们来看一下原因。","接下来，咱们看原因。","接下来，让我们看一下原因。","接下来，让我们看看原因。","接下来，让我们来看看原因。","接下来，让我们来看一下原因。","接下来，让我们看原因。","接下来看一下原因。","接下来看看原因。"]]]},
  {"zh":"练习开头","en":"Practice the opening","place":"apartment","ex":[
   ["choice","Which opening makes people look up from their phones?","",["先问大家一个问题：三月我们为什么突然少卖了十万？","对不起，我的中文不太好，请大家原谅。","我今天要讲的内容有点儿多，也有点儿无聊。","大家好，我开始念了，第一页。"],0,"A question about their own business wakes everyone up. An apology only makes them listen for mistakes. (February 25, March 15: ten less.)"],
@@ -366,12 +366,12 @@
  {"zh":"开会以前出了问题","en":"Trouble before the meeting","place":"office","ex":[
   ["choice","The meeting was at ten in the third-floor room. What has changed?","各位同事，今天的会提前到九点半，地点改在五楼的大会议室。",["The time and the place","Only the time","Only the place","The day"],0,"提前到 = moved earlier to. 地点改在 = the place is now."],
   ["choice","Listen to 小吴 at the front desk. What's your best move?","",["我把图打印出来，发给大家。","那我下午再讲吧。","那我不讲了，太可惜了。","你能不能现在把它修好？"],0,"屏幕 = screen. With paper copies your talk can go ahead without one, and nobody has to wait.","五楼的大屏幕坏了，修理的师傅下午才能来。"],
-  ["choice","You have twenty minutes left. What does 刘杰 want you to do?","别再改了！喝口水，把第一句话再说一遍。",["Stop editing and say your first sentence again","Change the first sentence","Go and get him some water","Go through every page once more"],0,"别再改了 = stop changing things. If the first sentence works, the rest usually follows."]]},
+  ["choice","You have twenty minutes left. What does 刘杰 want you to do?","别再改了！先喝点儿水，把第一句话再讲一遍。",["Stop editing and say your first sentence again","Change the first sentence","Go and get him some water","Go through every page once more"],0,"别再改了 = stop changing things. If the first sentence works, the rest usually follows."]]},
  {"zh":"请看这张图","en":"Give the talk","place":"office","talk":"s-p2-chart"},
  {"zh":"有人提问","en":"Handle the questions","place":"office","ex":[
-  ["choice","A coworker doubts your survey. What's the strongest answer?","你只问了两百个人，能代表所有的顾客吗？",["不能完全代表，不过结果和店里的情况差不多。下个月我们会再多问一些人。","当然能，两百个人已经很多了！","这个问题您应该去问周经理。","对不起，我的调查没有用。"],0,"Admit the limit, say why it's still useful, and name the next step."],
+  ["choice","A coworker doubts your survey. What's the strongest answer?","你就问了两百个人，能代表所有的顾客吗？",["不能完全代表，不过结果和店里的情况差不多。下个月我们会再多问一些人。","当然能，两百个人已经很多了，我一个一个问的，问了整整两个星期！","这个问题您应该去问周经理，是她让我只问两百个人的。","对不起，您说得对，我的调查没有用。"],0,"Admit the limit, say why it's still useful, and name the next step."],
   ["choice","Listen. What does 周经理 want from you?","",["The exact number","Half of the report","Your opinion","A shorter answer"],0,"到底 presses for a clear answer. Bring the exact figure whenever you say 差不多.","你刚才说“差不多一半”。到底是多少？"],
-  ["type","You don't know. Say: I'll check, and tell you after the meeting. (会后)",["我查一下，会后再告诉您。","我查一下，会后告诉您。","我查一下，开完会再告诉您。","我查一下，开完会告诉您。","我查一下，开会以后再告诉您。","我查一下，开会以后告诉您。","我查一下，会议结束以后再告诉您。","我查一下，会议结束以后告诉您。","我会后查一下，再告诉您。","我开完会查一下，再告诉您。","我会后查一下再告诉您。","我会后查一下告诉您。","我开完会查一下再告诉您。","我开完会查一下告诉您。"]]]},
+  ["type","You don't know. Say: I'll check, and tell you after the meeting. (会后)",["我查一下，会后再告诉您。","我查一下，会后告诉您。","我查一下，开完会再告诉您。","我查一下，开完会告诉您。","我查一下，开会以后再告诉您。","我查一下，开会以后告诉您。","我查一下，会议结束以后再告诉您。","我查一下，会议结束以后告诉您。","我会后查一下再告诉您。","我会后查一下告诉您。","我开完会查一下再告诉您。","我开完会查一下告诉您。"]]]},
  {"zh":"发一封邮件","en":"Follow up","place":"office","ex":[
   ["choice","Which subject line do you choose?","",["上半年销售报告：总结和下一步计划","你好！","重要重要重要","昨天那件事"],0,"The reader should know what's inside before opening it, and be able to find it again in three months."],
   ["write","Write a short email to 周经理: thank her, give your main result, answer the question you couldn't answer, and suggest a next step.","周经理：您好！谢谢您今天给我机会做报告。上半年的主要结果是：六月的销售额是一月的三倍，三月减少可能跟没有做活动有关。您问的那个数字，我已经查清楚了：在两百位顾客中，有九十六位以前买过我们的杯子，占百分之四十八。我建议九月开学的时候再做一次活动。如果您同意，我下周一把计划发给您。林安"]]}
@@ -386,24 +386,24 @@
  {"zh":"师傅来了","en":"The repairman's visit","place":"apartment","ex":[
   ["choice","Listen. Why did the heater break?","",["The parts are old","You used it wrongly","It was put in badly","There was no water in it"],0,"零件 = parts. 不是你们弄坏的 = you didn't break it. You'll want that in writing.","这台热水器用了快十年了，里面的零件都旧了。不是你们弄坏的。"],
   ["type","Ask him to write the cause on the receipt. (原因 / 收据)",["您能把原因写在收据上吗？","您可以把原因写在收据上吗？","能把原因写在收据上吗？","可以把原因写在收据上吗？","能不能把原因写在收据上吗？","请您把原因写在收据上吗？","麻烦您把原因写在收据上吗？","请您把原因写在收据上。","麻烦您把原因写在收据上。","请把原因写在收据上。","您能不能把原因写在收据上？","能不能把原因写在收据上？"]],
-  ["choice","Listen. How much is it altogether?","",["¥330","¥280","¥230","¥380"],0,"上门费 is the fee for coming to your home. 280 + 50 = 330.","换零件两百八，上门费五十，我给你开张收据。"]]},
+  ["choice","Listen. How much is it altogether?","",["¥330","¥280","¥230","¥380"],0,"上门费 is the fee for coming to your home. 280 + 50 = 330.","换零件两百八，上门费五十，我给你写一张收据。"]]},
  {"zh":"看收据","en":"Read the receipt","place":"apartment","ex":[
-  ["choice","According to the receipt, whose fault is it?","更换零件：280元。上门费：50元。损坏原因：使用时间过长，零件老化。",["Nobody's: it wore out with age","The tenants'","The repairman's","The factory's"],0,"使用时间过长 = used for too long. 老化 = aging. This line is your best evidence."],
+  ["choice","According to the receipt, whose fault is it?","更换零件：280元。上门费：50元。损坏原因：使用时间太长，零件老化。",["Nobody's: it wore out with age","The tenants'","The repairman's","The factory's"],0,"使用时间太长 = used for too long. 老化 = aging. This line is your best evidence."],
   ["order","I've already paid the repair bill for you.",["我","已经","替您","付了","修理费。"]],
-  ["choice","What do you send your landlord?","",["收据的照片，再说一下修了什么、一共多少钱。","一句“热水器修好了”，别的不说。","王浩洗澡洗得很高兴的消息。","你们下个月不付房租的通知。"],0,"A photo and two facts, and he has everything he needs to pay you back."]]},
+  ["choice","What do you send your landlord?","",["收据的照片，还有修了什么、一共多少钱。","一句“热水器修好了”，别的不说。","王浩洗澡洗得很高兴的消息。","你们下个月不付房租的通知。"],0,"A photo and two facts, and he has everything he needs to pay you back."]]},
  {"zh":"房东变卦了","en":"The landlord changes his mind","place":"apartment","ex":[
   ["choice","What is he claiming?","我问了朋友，热水器一般能用十五年，肯定是你们用得不对。这钱我不能出。",["That you used it wrongly","That the repair was too expensive","That the heater was new","That he has already paid"],0,"用得不对 = used it incorrectly. 这钱我不能出 = I can't pay this."],
-  ["choice","How do you answer?","",["师傅说是零件老化，收据上也写了原因。我把照片再发给您，您看一下。","您骗人！下个月的房租我不付了！","算了算了，三百块也不多。","您朋友是谁？他懂什么？"],0,"Answer his guess with evidence. If you stop paying rent, you're the one breaking the contract."],
+  ["choice","How do you answer?","",["师傅说是零件老化，收据上也写了原因。我把照片再发给您，您看一下。","您骗人！您不出这个钱，下个月的房租我就不付了，您看着办吧！","算了算了，三百多块也不算多，这次就我们自己付吧。","您朋友是谁？他来看过我们的热水器吗？他懂什么？"],0,"Answer his guess with evidence. If you stop paying rent, you're the one breaking the contract."],
   ["choice","雨欣 reads the messages. What does she suggest you do if you two can't agree?","先跟他好好谈。要是实在谈不好，可以请居委会帮你们调解。",["Ask the neighborhood committee to mediate","Move out this month","Call the police at once","Pay half and forget it"],0,"居委会 is the neighborhood committee, and 调解 = mediate. It's a normal, free step before anything legal."]]},
  {"zh":"看合同怎么写","en":"Check the contract","place":"apartment","ex":[
-  ["choice","According to this, who pays?","房子里的家具、电器在正常使用中损坏的，由房东负责修理；因使用不当损坏的，由租客负责。",["The landlord, because you used it normally","You, because you live there","You and the landlord, half each","The company that made it"],0,"正常使用 = normal use. 使用不当 = improper use. The receipt shows which one it is."],
-  ["choice","Did you do what this line asks?","发现东西损坏以后，租客应及时告诉房东。",["Yes, you called him right away","No, you should have repaired it first","No, you should have told the neighbors","It doesn't apply to you"],0,"及时 = promptly. You called him the day after the water went cold."],
+  ["choice","According to this, who pays?","房子里的家具、电器在正常使用中损坏的，由房东负责修理；因为使用方法不对损坏的，由租客负责。",["The landlord, because you used it normally","You, because you live there","You and the landlord, half each","The company that made it"],0,"正常使用 = normal use. 使用方法不对 = used the wrong way. The receipt shows which one it is."],
+  ["choice","Did you do what this line asks?","发现东西损坏以后，租客应该及时告诉房东。",["Yes, you called him right away","No, you should have repaired it first","No, you should have told the neighbors","It doesn't apply to you"],0,"及时 = promptly. You called him the day after the water went cold."],
   ["type","Write to him: According to the contract, you should pay this money. (根据 / 由)",["根据合同，这笔钱应该由您付。","根据合同，这笔钱应该您付。","根据合同，这笔钱应该由您出。","根据合同，这笔钱应该您出。","根据合同，这笔钱应该由您来付。","根据合同，这笔钱应该您来付。","根据合同，这个钱应该由您付。","根据合同，这个钱应该您付。","根据合同，这个钱应该由您出。","根据合同，这个钱应该您出。","根据合同，这个钱应该由您来付。","根据合同，这个钱应该您来付。","根据合同，这些钱应该由您付。","根据合同，这些钱应该您付。","根据合同，这些钱应该由您出。","根据合同，这些钱应该您出。","根据合同，这些钱应该由您来付。","根据合同，这些钱应该您来付。","根据合同，这钱应该由您付。","根据合同，这钱应该您付。","根据合同，这钱应该由您出。","根据合同，这钱应该您出。","根据合同，这钱应该由您来付。","根据合同，这钱应该您来付。"]]]},
  {"zh":"打电话谈一谈","en":"Talk it through","place":"apartment","ex":[
   ["choice","Listen. What is he offering?","",["To split the cost","To pay it all","To buy a new heater","To lower the rent"],0,"一人一半 = half each. 这样吧 often opens a compromise.","这样吧，一人一半，你也别跟我争了。"],
-  ["choice","The contract is on your side. You want all the money back and you want to get along with him. What do you say?","",["谢谢您愿意商量。不过合同写得很清楚，这次还是应该由您来付。","一半？您想得美！","好吧，一半就一半。","那我去网上写您的坏话。"],0,"Thank him for moving, then stay with the contract. Half would be a gift from you, since you don't owe anything."],
+  ["choice","The contract is on your side. You want all the money back and you want to get along with him. What do you say?","",["谢谢您愿意商量。不过合同写得很清楚，这次还是应该由您来付。","一半？不可能！三百三十块，一分钱也不能少！","好吧，一半就一半，那我就自己付一百六十五块。","您不付也行，那我就去网上告诉大家您是什么样的人。"],0,"Thank him for moving, then stay with the contract. Half would be a gift from you, since you don't owe anything."],
   ["choice","Listen. Your rent is ¥5,800. How much do you transfer next month?","",["¥5,470","¥6,130","¥5,800","¥5,635"],0,"从房租里扣 = take it off the rent. 5,800 − 330 = 5,470.","行行行，听你的。三百三，你从下个月的房租里扣吧。"],
-  ["speak","Practice your side of the call in four or five sentences: what happened, what the repairman said, what the contract says, and what you're asking for.","您好，我想跟您商量一下修理费的事。热水器已经修好了，一共三百三十块，是我先付的。师傅说是零件太旧了，不是我们弄坏的，收据上也写着。根据合同，正常使用坏了的东西由您负责。所以我希望您能把这笔钱转给我，谢谢您！"]]},
+  ["speak","Practice your side of the call in four or five sentences: what happened, what the repairman said, what the contract says, and what you're asking for.","您好，我想跟您商量一下修理费的事。热水器已经修好了，一共三百三十块，是我先付的。师傅说是零件太旧了，不是我们弄坏的，收据上也写着。根据合同，正常使用的时候坏了的东西，由您负责。所以我希望您能把这笔钱转给我，谢谢您！"]]},
  {"zh":"写下来才放心","en":"Put it in writing","place":"apartment","ex":[
   ["choice","Why does 王浩 want you to send a message now?","你们电话里说好了没用，发个消息，以后谁也不能说不记得。",["So there's a record of the agreement","So the landlord feels guilty","Because the phone is too expensive","Because he didn't hear the call"],0,"说好了 = agreed out loud. A written message is something both of you can check later."],
   ["write","Write the landlord a friendly message that sets down what you agreed: what was repaired, the amount, how it will be paid back, and a word about the February electricity bill, from before you moved in.","您好！谢谢您今天跟我商量。我把我们说好的事写一下：热水器的修理费一共三百三十元，从下个月的房租里扣，所以五月我转给您五千四百七十元。另外，二月的电费是我们搬来以前的，请您有时间去处理一下。如果我哪儿写得不对，请告诉我。祝您周末愉快！林安"]]}
@@ -412,12 +412,11 @@
  {"zh":"最后一周的计划","en":"Plan the week","place":"apartment","ex":[
   ["choice","What do you have to do first?","图书馆提醒：您借的两本书星期二到期。书还清以后，才能办离校手续。",["Return the library books","Finish the paperwork for leaving","Buy two books","Pay the library"],0,"还清 = return everything. …以后，才能… = only after that can you…"],
   ["choice","What does 王浩 suggest you do with your bike and lamp?","都还能用，扔了多可惜！发到群里问问，说不定有人要。",["Offer them in the group chat","Throw them away","Mail them to Chicago","Leave them for the landlord"],0,"多可惜 = what a waste. 说不定 = maybe, you never know."],
-  ["choice","Which day still has a free evening?","周三：退房。周四：跟李老师告别。周六：大家在老张面馆吃饭。周日：上午的飞机。",["周五","周四","周六","周日"],0,"Nothing is written down for Friday. Keep it free: something always comes up."]]},
+  ["choice","Which day still has nothing on it?","周三：去银行。周四：跟李老师告别。周六：上午退房，晚上在老张面馆吃饭。周日：上午的飞机。",["周五","周四","周六","周日"],0,"Nothing is written down for Friday. Keep it free: something always comes up."]]},
  {"zh":"把自行车卖掉","en":"Sell your bike","place":"campus","ex":[
   ["choice","You've posted your bike. According to your own ad, what's wrong with it?","自行车，骑了一年，一百元。上个月刚换了轮胎，很好骑，就是铃不响了。",["The bell doesn't work","The tires are old","It's hard to ride","The brakes are broken"],0,"铃 = bell. 就是 introduces the one drawback. Saying so up front saves an argument later."],
-  ["choice","What is the buyer proposing?","八十行吗？行的话，我今天晚上就去骑走。",["¥80, and he'll take it tonight","¥80, if you deliver it","¥100, but next week","To try it out tonight"],0,"行的话 = if that's OK. 骑走 = ride it away."],
-  ["type","Agree to his offer: OK, see you at the campus gate at seven tonight.",["行，今天晚上七点在校门口见。","行，今天晚上七点在学校门口见。","行，今天晚上七点校门口见。","行，今天晚上七点学校门口见。","行，今晚七点在校门口见。","行，今晚七点在学校门口见。","行，今晚七点校门口见。","行，今晚七点学校门口见。","行，晚上七点在校门口见。","行，晚上七点在学校门口见。","行，晚上七点校门口见。","行，晚上七点学校门口见。","好，今天晚上七点在校门口见。","好，今天晚上七点在学校门口见。","好，今天晚上七点校门口见。","好，今天晚上七点学校门口见。","好，今晚七点在校门口见。","好，今晚七点在学校门口见。","好，今晚七点校门口见。","好，今晚七点学校门口见。","好，晚上七点在校门口见。","好，晚上七点在学校门口见。","好，晚上七点校门口见。","好，晚上七点学校门口见。","可以，今天晚上七点在校门口见。","可以，今天晚上七点在学校门口见。","可以，今天晚上七点校门口见。","可以，今天晚上七点学校门口见。","可以，今晚七点在校门口见。","可以，今晚七点在学校门口见。","可以，今晚七点校门口见。","可以，今晚七点学校门口见。","可以，晚上七点在校门口见。","可以，晚上七点在学校门口见。","可以，晚上七点校门口见。","可以，晚上七点学校门口见。","好的，今天晚上七点在校门口见。","好的，今天晚上七点在学校门口见。","好的，今天晚上七点校门口见。","好的，今天晚上七点学校门口见。","好的，今晚七点在校门口见。","好的，今晚七点在学校门口见。","好的，今晚七点校门口见。","好的，今晚七点学校门口见。","好的，晚上七点在校门口见。","好的，晚上七点在学校门口见。","好的，晚上七点校门口见。","好的，晚上七点学校门口见。","没问题，今天晚上七点在校门口见。","没问题，今天晚上七点在学校门口见。","没问题，今天晚上七点校门口见。","没问题，今天晚上七点学校门口见。","没问题，今晚七点在校门口见。","没问题，今晚七点在学校门口见。","没问题，今晚七点校门口见。","没问题，今晚七点学校门口见。","没问题，晚上七点在校门口见。","没问题，晚上七点在学校门口见。","没问题，晚上七点校门口见。","没问题，晚上七点学校门口见。"]]]},
- {"zh":"退房","en":"Give back the apartment","place":"apartment","talk":"s-l2-deposit"},
+  ["choice","What is the buyer proposing?","八十块可以吗？可以的话，我今天晚上就去骑走。",["¥80, and he'll take it tonight","¥80, if you deliver it","¥100, but next week","To try it out tonight"],0,"可以的话 = if that's OK. 骑走 = ride it away."],
+  ["type","Agree to his offer: OK, see you at seven tonight.",["行，今天晚上七点见。","行，今晚七点见。","行，晚上七点见。","好，今天晚上七点见。","好，今晚七点见。","好，晚上七点见。","可以，今天晚上七点见。","可以，今晚七点见。","可以，晚上七点见。","好的，今天晚上七点见。","好的，今晚七点见。","好的，晚上七点见。","没问题，今天晚上七点见。","没问题，今晚七点见。","没问题，晚上七点见。"]]]},
  {"zh":"银行卡和手机号","en":"Close your accounts","place":"bank","ex":[
   ["choice","You still have ¥1,260 on your card. What do you do first?","卡里的钱要先取出来，才能把卡注销。",["Take the money out","Close the card","Get a new PIN","Transfer the card to a friend"],0,"先…才能… = first this, and only then that. 注销 = close or cancel."],
   ["choice","Listen. What do you have to do before you give up your phone number?","",["Link your accounts to a different number","Pay next month's bill","Buy a new phone","Delete all your messages"],0,"换成别的号码 = change them to another number. Otherwise you could lock yourself out of your own accounts.","您的手机号还连着银行卡和微信。先把它们换成别的号码，再来注销。"],
@@ -427,18 +426,19 @@
   ["choice","The scale says 25.5 kilos. Which idea solves the problem?","",["把那几本厚书放进随身的包里。","把充电宝也放进大箱子里。","把毛衣从包里拿出来，放进箱子。","把箱子关好，不告诉他们。"],0,"You need to lose 2.5 kilos, and books are the heaviest thing you own. Two of the other ideas make the suitcase heavier."],
   ["order","Not even one more pair of socks will fit in.",["连","一双袜子","都","放不进去","了。"]]]},
  {"zh":"去看李老师","en":"Say goodbye to 李老师","place":"office","talk":"s-u2-farewell"},
+ {"zh":"退房","en":"Give back the apartment","place":"apartment","talk":"s-l2-deposit"},
  {"zh":"老张面馆的最后一晚","en":"Last night at 老张面馆","place":"restaurant","ex":[
   ["choice","For a year she's made your noodles 少辣. What do you say tonight?","还是老样子，少辣？",["今天不一样，我要多辣！","对，我姓林，谢谢。","老样子是什么菜？","少来一点儿，我不饿。"],0,"老样子 = the usual. Tonight you surprise her."],
   ["choice","What is 雨欣 teasing you about?","你还记得吗？你第一天说我的名字，说了五遍，没有一遍是对的。",["Your pronunciation","Your memory","Your handwriting","Being late"],0,"没有一遍是对的 = not one of the times was right. Being teased by an old friend is a kind of compliment."],
   ["choice","Listen. What does 张阿姨 mean?","",["Nobody else is allowed to pay","Everyone pays for themselves","She's in a hurry to close","Whoever pays first gets a discount"],0,"跟谁急 = I'll get mad at whoever does. She's paying, and it isn't open to discussion.","今天这顿我请！谁付钱，我跟谁急！"],
-  ["speak","Everyone's looking at you. Say a few words to your friends: what you'll miss, a thank-you to at least two people, and a promise.","谢谢大家今天晚上来送我。王浩，谢谢你当了我一年的室友，我会想你的，也会想我的雨伞。雨欣，没有你，我现在还不会说你的名字。张阿姨，芝加哥没有您做的面，所以我一定得回来。来，干杯！"]]},
- {"zh":"写一张卡片","en":"Write a card","place":"dorm","ex":[
-  ["choice","Which line belongs in a card to a good friend like 雨欣?","",["认识你，是我这一年最幸运的事。","我对你很有意思。","祝您生意越来越好，早日发财。","非常感谢您对我工作的支持。"],0,"我对你很有意思 means you have a crush on her. The last two are for a business partner. 幸运 = lucky."],
-  ["write","Write the card to 雨欣 in five or six sentences: a moment you remember, what she taught you, and when you'll see each other again.","雨欣：认识你，是我这一年最幸运的事。我还记得第一次去你家，我送给你爸爸的茶，竟然是从你妈妈那儿买的！你教我的不只是中文，还有怎么说真话。以后看到你写的新闻，我会告诉每个人，这是我的朋友写的。你一定要来芝加哥，这次换我去机场接你。林安"]]},
+  ["speak","Everyone's looking at you. Say a few words to your friends: what you'll miss, a thank-you to at least two people, and a promise.","谢谢大家今晚来送我。王浩，谢谢你当了我一年的室友，也谢谢你终于找到了我的雨伞。雨欣，没有你，我现在还不会说你的名字。张阿姨，芝加哥没有您做的面，所以我一定得回来。来，干杯！"]]},
+ {"zh":"写一张卡片","en":"Write a card","place":"cafe","ex":[
+  ["choice","Which line belongs in a card to a good friend like 雨欣?","",["认识你，是我这一年最幸运的事。","我对你很有意思。","祝您生意越来越好，早日发财。","非常感谢您对我工作的支持。"],0,"我对你很有意思 means you have a crush on her. The other two are for a business partner. 幸运 = lucky."],
+  ["write","Write the card to 雨欣 in five or six sentences: a moment you remember, what she taught you, and when you'll see each other again.","雨欣：认识你，是我这一年最幸运的事。我还记得第一次去你家，我送给你爸爸的茶，竟然是从你妈妈那儿买的！你教我的不只是中文，还有怎么说真话。以后看到你写的新闻，我会告诉每个人，这是我的朋友写的。你一定要来芝加哥，我去机场接你。林安"]]},
  {"zh":"在机场跟王浩告别","en":"Goodbye at the airport","place":"airport","talk":"s-o2-goodbye"},
  {"zh":"登机以前","en":"At the gate","place":"airport","ex":[
   ["choice","Listen. What has changed?","",["The gate","The time","The airline","The destination"],0,"登机口 = boarding gate. 改到 = changed to.","去芝加哥的旅客请注意，您的登机口改到七十二号，请到新的登机口等候。"],
   ["type","王浩 has texted: 到了吗？别哭啊！ Tell him you'll be back.",["我一定会回来的！","我一定会回来的，放心吧！","我一定会回来的，你等着！","我会回来的！","我会回来的，放心吧！","我会回来的，你等着！","我还会回来的！","我还会回来的，放心吧！","我还会回来的，你等着！","我肯定会回来的！","我肯定会回来的，放心吧！","我肯定会回来的，你等着！","我一定会再来的！","我一定会再回来的！","我还会再来的！","我还会再回来的！","我一定会回来！","我会回来！"]],
-  ["write","Write tonight's diary page while you wait: compare the person who arrived with the person who's leaving. Six to eight sentences.","一年以前，我也坐在这个机场里，连“行李”两个字都不认识。那时候我最怕别人跟我说话，现在我最怕没有人跟我说中文。这一年，我没赶上过火车，丢过手机，也跟房东争过钱。可是每次出了问题，都有人帮我。李老师常说：“先说，再说对。”我现在终于明白了，他说的不只是中文。飞机马上就要起飞了，我还没走，就已经开始想上海了。"]]}
+  ["write","Write tonight's diary page while you wait: compare the person who arrived with the person who's leaving. Six to eight sentences.","一年以前，我也在这个机场里，拉着一个箱子，连问路都不敢开口。那时候我最怕别人跟我说话，现在我最怕没有人跟我说中文。这一年，我没赶上过火车，丢过手机，也跟房东争过钱。可是每次出了问题，都有人帮我。李老师常说：“先说，再说对。”我现在终于明白了，他说的不只是中文。飞机马上就要起飞了，我还没走，就已经开始想上海了。"]]}
 ]}
 ]

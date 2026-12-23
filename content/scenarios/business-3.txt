@@ -1,0 +1,257 @@
+// Business conversations, set 3. 26 scenarios: level 2 (5), level 3 (9), level 4 (12).
+
+# s-b3-printer
+title: 打印机不动了|The printer has stopped
+place: office
+cat: professional
+level: 2
+npc: 刘杰
+background: It's twenty to two. You need ten copies of a six-page plan for the two o'clock meeting, and the printer has stopped. 刘杰 is at his desk with his headphones on, typing fast.
+goal: Get help quickly, print what you need, and learn to fix it yourself next time.
+words: 打印机|printer, 份|copy (of a document), 双面|double-sided, 纸盒|paper tray, 卡住|to get stuck
+hint: When you interrupt someone, say what happened and what you need in one breath. Then he can decide how urgent it is.
+@start 刘杰: 嗯？林安，你在这儿站了多久了？|Hm? Lin An, how long have you been standing there?
+> 打印机坏了！|Announce that the printer's broken.|0|broken|It drops a problem on his desk without saying what you need. And 坏了 is a big word for a machine that has only stopped.
+> 没事没事，你忙吧。|Say it's nothing.|0|nothing|Meant kindly, but you have twenty minutes. 没事 tells a busy person to go back to work, and he will.
+> 不好意思，你现在有空吗？打印机不动了，我两点要用文件。|Ask if he has a moment, and explain the problem and the deadline.|2|what|Apology, problem, deadline. He knows at once what it is and why it can't wait.
+@broken 刘杰: 坏了？上午还好好的啊。你做什么了？|Broken? It was fine this morning. What did you do?
+> 我什么都没做！|Say you didn't do anything.|0|what|He's looking for a clue, not for someone to blame. Tell him what you saw instead.
+> 我放了纸，可是它还是不动。|Say you put paper in, but it still won't go.|2|what|Now he has a fact to work with. What you tried is the most useful thing to tell anyone who's helping you.
+@nothing 刘杰: 没事？你的脸不像没事啊。|Nothing? That's not what your face says.
+> 打印机不动了，我两点要用十份文件。|Tell him the printer's stopped and you need ten copies by two.|2|what|Short and complete. If you'd opened with this, you'd be at the printer by now.
+> 你先忙，我等你。|Say you'll wait until he's done.|0|late|Considerate, but he doesn't know there's a clock running. Tell him the time and let him choose.
+@late 刘杰: 好，我写完了。现在一点五十了，什么事？|OK, I'm done. It's ten to two. What's up?
+> 打印机不动了，两点的会要用文件！|Say the printer's stopped and the meeting needs the files.|2|what|The right sentence, ten minutes late. You can still make it if you're quick.
+> 你会用打印机吗？|Ask if he knows how to use the printer.|1|what|It sounds like small talk. He has to guess that you're in trouble, and guessing takes time.
+@what 刘杰: 哦，打印机。它上面写着什么？|Oh, the printer. What does the screen say?
+> 我拍下来了，你看：“请检查纸盒”。|Show him a photo of the message.|2|open|A photo is quicker than a description, and it still works when you don't know every word.
+> 都是中文，我看不懂。|Say it's all in Chinese and you can't read it.|0|read|You can surely read some of it. Give him the part you know: 有一个“纸”字.
+> 写着“纸”什么的。|Say it's something about paper.|1|read|什么的 is a handy way to say "something like that". It's a real clue, even if it isn't the whole message.
+@read 刘杰: 走，去看看。……“请检查纸盒”。看得懂吗？|Come on, let's look. ..."Please check the paper tray." Can you read it?
+> 看得懂，看得懂。|Say you can, though you can't.|0|open|He'd have told you in two seconds. Now you'll meet the same message next week and still not know it.
+> “检查”我懂，“纸盒”是什么？|Say you know 检查, and ask what 纸盒 is.|2|open|Naming the part you do know shows how small the gap is. It's a much better question than "what does this mean?"
+@open 刘杰: 这个就是纸盒。你看，纸卡住了。你想自己试试吗？|This is the paper tray. See, the paper's stuck. Want to try it yourself?
+> 好，我来试试。是这样拉出来吗？|Say you'll try, and check that you're pulling the right way.|2|count|我来 takes the job on, and the question makes sure you don't tear anything. Next time you won't need him.
+> 你来吧，你比我快。|Ask him to do it because he's faster.|1|count|True, and today there's a rush. But if he fixes it every time, you'll be back at his desk every week.
+@count 刘杰: 好，动了！你要几份？|OK, it's moving! How many copies do you want?
+> 要很多。|Say a lot.|0|sheets|He's standing there with a finger on the button. Give him a number.
+> 十份，双面的，谢谢。|Ask for ten copies, double-sided.|2|code|份 is the measure word for a complete document. Two extra words, 双面的, save him the next question.
+> 十张。|Say ten sheets.|1|sheets|张 counts sheets of paper. For ten complete copies of a document you need 份.
+@sheets 刘杰: 等等，你的文件有六页。你要十张纸，还是十份？|Hang on, your document has six pages. Do you want ten sheets of paper or ten copies?
+> 十份，一共十个人开会。|Ten copies: there are ten people in the meeting.|2|code|The reason helps. If you'd got the number wrong, he could catch it now.
+> 六十张！|Say sixty sheets.|1|code|Your math is right for single-sided printing, but nobody orders that way. Say 十份 and let the machine count.
+@code 刘杰: 好。它要密码，密码每个月都换。你有吗？|OK. It wants a code, and the code changes every month. Do you have it?
+> 没有。这个月的密码，我应该问谁？|Say no, and ask who you should get it from.|2|done|You're asking how the system works, not just for today's answer. Coworkers notice the difference.
+> 没有，用你的吧。|Say no, and suggest using his.|1|done|It's fine in a hurry, but some offices count each person's pages. Ask, don't assume: 可以用你的吗？
+@done 刘杰: 先用我的吧。以后你问小吴，她那儿有。……好了，一点五十五，来得及！|Use mine for now. After this, ask Xiao Wu, she has it. ...Done. Five to two, you'll make it!
+> 太谢谢你了！下次我自己会弄了。|Thank him, and say you can do it yourself next time.|2|end-good|Thanks plus "you won't have to do this again" is the nicest thing a busy coworker can hear.
+> 好，我走了！|Say you're off, and run.|0|end-run|You're in a hurry, but he gave you ten minutes he didn't have. 谢谢 takes less than a second.
+> 谢谢！明天也帮我打一份，好吗？|Thank him, and ask him to print something tomorrow too.|0|end-again|Asking for the next favor before he's back in his chair turns help into a job.
+@end-good! 刘杰: 不客气！哎，别忘了拿你自己的那份。|You're welcome! Hey, don't forget your own copy.|Ten warm copies, on time. Next week the paper jams again, and someone comes to ask you.
+@end-run! 刘杰: 哎！还有两份在这儿呢！|Hey! There are still two copies here!|You arrive with eight copies for ten people. 刘杰 brings the other two, a little out of breath.
+@end-again! 刘杰: 明天？明天我教你，你自己打。|Tomorrow? Tomorrow I'll show you, and you'll print it yourself.|You get your copies, and also a small lesson about favors.
+
+# s-b3-elevator
+title: 八楼，谢谢|Eighth floor, please
+place: office
+cat: professional
+level: 2
+npc: 方总
+background: It's your third week. The elevator doors open and there's one other person inside, standing by the buttons: 方总, the head of the whole company. You've seen the photo on the wall downstairs. You have eight floors.
+goal: Have a light, friendly chat, and leave a good impression without saying too much.
+words: 按|to press, 团队|team, 习惯|to be used to, 锻炼|to exercise
+hint: Elevator talk is about being pleasant, not about being impressive. Answer, add one small detail, and ask something back.
+@start 方总: 早！几楼？|Morning! Which floor?
+> 八。|Say eight.|0|who|It answers the question, but one bare number to anybody, let alone the head of the company, sounds as if you're talking to the elevator.
+> 方总早！八楼。我自己来按吧。|Greet 方总 by title and offer to press the button yourself.|2|know|You use the title, and you don't leave the most senior person in the building pressing buttons for you.
+> 早上好！八楼，谢谢您。|Say good morning, eighth floor, thank you.|2|who|Warm and polite, and it would be right for anyone in the elevator. If you know the name, use it: 方总早！
+@who 方总: 八楼……你是新来的吧？在哪个部门？|Eighth floor... You're new, aren't you? Which department?
+> 我叫林安，是周经理团队的实习生，来了三个星期了。|Give your name, team and how long you've been here.|2|weather|Name, team, time: everything needed to place you, in one breath.
+> 对，新来的。您是谁？|Say yes, and ask who's asking.|0|me|The photo is on the wall downstairs. Even with a stranger, 您怎么称呼 or 请问您贵姓 is much softer than 您是谁.
+@me 方总: 我姓方，也在这儿上班。|I'm Fang. I work here too.
+> 啊，方总！对不起，我没认出您来。我叫林安，在周经理的团队。|Realize who it is, apologize, and introduce yourself.|2|weather|没认出来 is just right for "didn't recognize". A quick apology and a proper introduction, and it becomes a funny story.
+> 您也是新来的吗？|Ask if it's a new job for 方总 too.|0|years|A friendly question to exactly the wrong person. 也在这儿上班 was a joke, and it was also a clue.
+@years 方总: 哈哈，不新了，二十年了。这个公司是我开的。|Ha, not so new. Twenty years. I started this company.
+> 对不起，方总！我叫林安，三个星期以前刚来的。|Apologize, use the title, and introduce yourself.|2|weather|Don't try to explain the mistake. Fix it and carry on, and it stays small.
+> 真的吗？我不信。|Say you don't believe it.|0|weather|我不信 is for teasing friends. 方总 has no reason to prove anything to you between floors two and three.
+@know 方总: 没事，我按好了。你是周经理那儿的实习生吧？|That's all right, I've got it. You're Manager Zhou's intern, aren't you?
+> 对，我叫林安，来了三个星期了。|Say yes, with your name and how long you've been here.|2|weather|The name is the important part. 方总 knows there's an intern, and now knows there's a 林安.
+> 对。|Just say yes.|1|weather|True, but you've been handed an easy chance to say your name. Take it.
+@weather 方总: 今天真热啊。你是怎么来的？|It's hot today. How did you get here?
+> 坐地铁，四十分钟。您呢？|By metro, forty minutes, and ask back.|2|work|A fact and a question back. 您呢 is two syllables, and it turns an interview into a chat.
+> 坐地铁。人太多了，真难受！|By metro, and it was awfully crowded.|1|work|Everyone in Shanghai agrees with you, so it isn't rude. A complaint is just a weak first impression.
+> 是啊，真热。|Agree that it's hot.|1|work|Pleasant, but there were two sentences and you've answered only the first.
+@work 方总: 我是走路来的，就当锻炼了。怎么样，工作习惯了吗？|I walked. It counts as exercise. So, are you used to the work yet?
+> 还可以。|Say it's OK.|1|food|还可以 is modest, but it can also mean "not great". Add one good thing so nobody has to wonder.
+> 不太习惯，每天都开会，很累。|Say not really: meetings every day, and it's tiring.|0|deep|Honest, but there are thirty seconds left and no time to explain. To the head of the company it sounds like a complaint about your manager.
+> 习惯了。同事们都很帮我，我还学会了修打印机！|Say yes: your coworkers help a lot, and you've even learned to fix the printer.|2|food|You thank other people and give one small, funny detail. That's the bit that gets remembered.
+@deep 方总: 哦？什么会让你这么累？|Oh? What kind of meetings are tiring you out like that?
+> 周经理的会，每次都两个小时。|Say Manager Zhou's: two hours every time.|0|end-oops|You've just criticized your supervisor to the head of the company, by name. That's a talk to have with 周经理, not in an elevator.
+> 是我的中文还不够好，听得很累。不过每次都能学到新东西。|Say it's your Chinese: listening is tiring, but you learn something every time.|2|food|A good recovery, because it's also true. You move the problem from the meetings to yourself and end on something positive.
+@food 方总: 那就好。中午吃得怎么样？楼下的饭馆吃得惯吗？|Good to hear. How's lunch? Do you like the places downstairs?
+> 吃得惯，我常常跟同事去吃四川菜。您喜欢吃什么？|Say yes, you often go for Sichuan food with coworkers, and ask what 方总 likes.|2|door|吃得惯 picks up the exact words of the question. It also shows that you've found your place in the team.
+> 方总，今天中午我们一起吃饭吧！|Invite 方总 to lunch today.|0|door|Friendly, but an invitation like that usually comes from the senior person. Today you'd be putting 方总 on the spot.
+> 吃得惯。|Say yes, you do.|1|door|A correct answer that leaves a silence between floors six and eight. Add what you eat.
+@door 方总: 哈哈，好。八楼到了。|Ha, good. Here's the eighth floor.
+> 方总，等一下！我有一个想法，想跟您说十分钟。|Hold the door: you have an idea and need ten minutes.|0|end-door|A good idea deserves a better place. Holding the elevator open also puts everybody waiting downstairs in the conversation.
+> 我到了。方总，您忙，再见！|Say this is you, wish 方总 a good day, and get out.|2|end-good|您忙 is a natural way to leave someone senior: it means "I won't keep you". Short, warm, gone.
+> 拜拜！|Say bye-bye.|1|end-ok|Cheerful, and fine with coworkers your own age. With 方总, use the title and 再见.
+@end-good! 方总: 再见，林安。好好干！|Bye, Lin An. Keep it up!|Two days later 方总 asks 周经理 how "the one who fixes the printer" is doing.
+@end-ok! 方总: 哦，拜拜。|Oh. Bye-bye.|A nice enough ride. By the tenth floor 方总 is thinking about something else.
+@end-door! 方总: 十分钟？你先跟周经理说吧。门要关了。|Ten minutes? Talk to Manager Zhou first. The door's closing.|Now 周经理 will hear that you had an idea and took it over her head.
+@end-oops! 方总: 两个小时？好，我问问周经理。|Two hours? All right, I'll ask Manager Zhou about it.|The doors close. You have about five minutes to tell 周经理 before 方总 does.
+
+# s-b3-groupchat
+title: 收到请回复|Please confirm
+place: office
+cat: professional
+level: 2
+npc: 周经理
+background: It's five on a Monday afternoon. 周经理 has just posted in the project chat on WeChat, which has twelve people in it. You still have a sales table to finish for tomorrow.
+goal: Send clear work messages that nobody has to ask about twice.
+words: 群|group chat, 收到|"received"; got it, 回复|to reply, 语音|voice message, 销售表|sales table
+hint: A good work message says what it is, what you need and by when. One message, one read, no guessing.
+@start 周经理: 大家好，明天的会改到下午三点，在大会议室。收到请回复。|Hello everyone. Tomorrow's meeting has been moved to three p.m., in the big meeting room. Please confirm.
+> 哦。|Reply "oh".|0|oh|Spoken, 哦 can be friendly. Typed on its own, many people read it as cold or annoyed. In a work chat, write 收到.
+> 收到。|Reply "got it".|2|private|Exactly what she asked for. Two characters, and twelve people aren't scrolling past your message.
+> 好的，好的！没问题！谢谢周经理！明天见！|Reply with a string of friendly messages.|1|private|Warm, but imagine all twelve people doing it. In a group, 收到 is enough.
+@oh 刘杰: 林安，群里别只写“哦”，看起来像不高兴。|Lin An, don't just write "哦" in the group. It looks as if you're annoyed.
+> 是吗？那我写“收到”，好吗？|Ask if you should write 收到 instead.|2|private|You take the tip and check the fix. A coworker who tells you this privately is doing you a real favor.
+> 我没有不高兴啊。|Say you're not annoyed.|1|private|He knows. He's telling you how it looks to people who can't see your face.
+@private 周经理: 林安，上个星期的销售表做好了吗？|Lin An, is last week's sales table finished?
+> 做好了！|Say it's done.|0|bluff|It isn't, and the next message will be "send it over". A small lie in writing is still there tomorrow.
+> 还没有。|Say not yet.|0|when|Honest, but it leaves her with the next question. Add when it'll be ready.
+> 快做好了，今天六点以前发给您。|Say it's nearly done, and she'll have it by six.|2|file|The state of things plus a time. She can now forget about it until six.
+@bluff 周经理: 好，现在发给我吧。|Good. Send it to me now, please.
+> 对不起，还差一点儿。六点以前发给您。|Apologize: it isn't quite done, but she'll have it by six.|2|file|差一点儿 admits the gap without drama, and a real time makes up for the wobble.
+> 我的手机没电了，等一下。|Say your phone's out of battery.|0|file|You're writing this on your phone. One excuse to cover another makes people doubt the next true thing you say.
+@when 周经理: 那什么时候能做好？|So when can it be done?
+> 今天六点以前发给您。|Say by six today.|2|file|A time she can plan around. Next time put it in the first message.
+> 很快。|Say soon.|1|file|很快 might mean ten minutes or tonight. She'll have to set the time herself.
+@file 周经理: 好，那我六点看。|All right. I'll look at it at six.
+> 周经理，这是上个星期的销售表，请您看一下。|At six, send the file with a line saying what it is.|2|number|Even if she reads it in an elevator, she knows what the file is and what you want her to do with it.
+> 给您。|At six, send the file with "here you are".|1|which|She has fifty files called "table". Say which one this is.
+@which 周经理: 这是什么？哪个星期的？|What is this? Which week's?
+> 对不起，是上个星期的销售表，请您看一下。|Say it's last week's sales table, and ask her to have a look.|2|number|One extra line now saves two messages later. Put the week in the file name too.
+> 您打开看看就知道了。|Tell her she'll know when she opens it.|0|number|You're asking your manager to do the work of finding out what you sent. It also sounds impatient.
+@number 周经理: 看到了。第二页的数字好像不对。|I've seen it. The figures on page two don't look right.
+> 您说得对，是旧的。我现在改，十分钟以后发给您。|Say she's right, they're old figures, and you'll send new ones in ten minutes.|2|group|What's wrong, what you're doing, and when. She doesn't need to write back at all.
+> 喂，周经理，那个数字啊，是这样，我昨天问了刘杰，刘杰说……|Send a one-minute voice message explaining everything.|0|voice|Voice messages are easy for the sender and slow for the listener. Many managers dislike them for work, because you can't scan them in a meeting.
+> 不会吧？|Say that can't be.|0|group|It sounds as if you haven't checked. Look first and then answer, even if that takes three minutes.
+@voice 周经理: 我在开会，听不了语音。请打字。|I'm in a meeting and can't listen to voice messages. Please type.
+> 好的。第二页是旧数字，十分钟以后我发新的。|Type it: old figures on page two, new ones in ten minutes.|2|group|A minute of talking fits into one line. That's nearly always true.
+> 那我给您打电话吧？|Suggest calling her instead.|0|group|She's in a meeting, so a call is even harder than a voice message. Read the reason before you offer something else.
+@group 周经理: 新的发给我就行。还有，两位客户也进群了，你把明天的时间和地方再发一次。|Just send me the new one. Also, two clients have joined the group. Post tomorrow's time and place again.
+> 明天三点，别来晚了！|Post: three tomorrow, don't be late!|0|night|Fine between friends. To clients it sounds like a teacher with a class, and it doesn't say where.
+> 大家看上面的消息吧。|Tell everyone to look at the message above.|0|night|People who join a WeChat group can't see what was posted before they came in. The clients have nothing above to look at.
+> 大家好！明天下午三点开会，在我们公司八楼的大会议室。|Post a greeting, the time and the full location.|2|night|You added 我们公司八楼, because the clients don't know your building. You wrote it for the person who knows least.
+@night 周经理: 好。你改过的表我也看了，没问题。九点了，早点儿休息吧。|Good. I've looked at your corrected table too, and it's fine. It's nine o'clock. Get some rest.
+> 谢谢周经理，您也早点儿休息。|Thank her, and wish her a good rest too.|2|end-good|早点儿休息 is how a work chat says good night. Return it and stop there.
+> 周经理，我还有五个问题！|Say you have five more questions.|0|end-late|She's just closed the day. Unless something's on fire, save them for the morning and send them in one message.
+> 好的。|Say OK.|1|end-ok|Perfectly correct. Returning the wish, 您也早点儿休息, would leave a warmer last word.
+@end-good! 周经理: 好，明天见。|Good. See you tomorrow.|Everyone turns up at three, on the right floor, with the right table. Nobody had to ask you anything twice.
+@end-ok! 周经理: 明天见。|See you tomorrow.|The work's done and the messages were clear. A little warmth is the only thing left to add.
+@end-late! 周经理: 明天上班再说吧。|Let's talk about it at work tomorrow.|She turns her phone over. In the morning she asks you to send questions in one message, before six.
+
+# s-b3-dinner
+title: 十个人去哪儿吃？|Dinner for ten
+place: office
+cat: professional
+level: 2
+npc: 刘杰
+background: The team goes out for dinner once a month. This time it's your turn to arrange it, and 刘杰, who did it last month, is handing the job over.
+goal: Find a place that suits ten people, the date and the budget.
+words: 聚餐|group dinner, 包间|private room, 大厅|main dining room, 素菜|vegetable dish
+hint: Before you choose a restaurant, find out three things: when, how much, and what people can't eat.
+@start 刘杰: 林安，这个月的聚餐你来安排吧。一共十个人。|Lin An, you arrange this month's team dinner. Ten people in all.
+> 好！我们去老张面馆吧！|Say great, and suggest the noodle place by campus.|0|noodles|You've chosen a place before you know the day, the budget or the guests. Ask first.
+> 我不会，还是你来吧。|Say you can't, and he should do it.|0|cannot|It's a small job and a good way to get to know everyone. If you're unsure, ask how he does it.
+> 好啊。哪天？一个人大概多少钱？|Say sure, and ask which day and roughly how much each.|2|budget|Date and budget first. Everything else depends on them.
+@noodles 刘杰: 十个人，吃面？十分钟就吃完了！|Ten people, for noodles? We'd be done in ten minutes!
+> 那你说去哪儿？|Ask him to say where, then.|1|budget|It gives the job straight back to him. Ask for the facts and keep the decision.
+> 哈哈，也对。那哪天去？一个人多少钱？|Laugh, agree, and ask about the day and the budget.|2|budget|也对 gives way gracefully. A team dinner is for sitting and talking, so the table matters as much as the food.
+@cannot 刘杰: 不难！你先问我几个问题，再找饭馆。|It's not hard! Ask me a few questions first, then find a restaurant.
+> 好吧。那是哪天？一个人多少钱？|Agree, and ask about the day and the budget.|2|budget|He's shown you how to start, and you've started. That's all it took.
+> 什么问题？|Ask what questions.|1|budget|He'll tell you, but think about it: what would you want to know before you booked?
+@budget 刘杰: 我告诉你啊，星期四晚上，一个人一百块，别花太多。|I'll tell you: Thursday evening, a hundred kuai each. Don't go over.
+> 知道了，我现在就去订！|Say got it, you'll go and book now.|0|forgot|You know the day and the money, but nothing about the people. With ten guests, somebody always can't eat something.
+> 一共一千块。大家有什么不能吃的吗？|Work out the total, a thousand, and ask what people can't eat.|2|people|You did the math out loud, and then asked the question that saves dinners.
+@forgot 刘杰: 等等！你不问问谁不能吃什么吗？|Hang on! Aren't you going to ask who can't eat what?
+> 对对对，我忘了。有人不能吃辣吗？|Say you forgot, and ask if anyone can't eat spicy food.|2|people|Good catch, and spicy food is the first thing to ask about here.
+> 没关系，每个人自己点。|Say it doesn't matter, everyone can order their own.|0|people|At a group dinner the dishes are usually shared in the middle of the table. "Order your own" doesn't really work.
+@people 刘杰: 小吴不吃牛肉，还有两个人不能吃辣。|Xiao Wu doesn't eat beef, and two people can't take spicy food.
+> 那去吃上海菜吧，不辣，菜也多。|Suggest Shanghainese food: not spicy, and lots of dishes.|2|room|You give the reasons with the suggestion. A big menu is the easiest way to look after everyone.
+> 那去吃牛肉火锅吧，大家都喜欢。|Suggest beef hotpot, because everyone loves it.|0|hotpot|"Everyone" minus 小吴. He told you about her five seconds ago.
+> 四川菜也有不辣的。|Say Sichuan places have mild dishes too.|1|hotpot|That's true, and 刘杰 would be delighted. But two people would spend the evening looking for the three mild dishes.
+@hotpot 刘杰: 我当然喜欢！可是那三个人吃什么呢？|Well, I'd love it! But what would those three eat?
+> 你说得对。那去吃上海菜，大家都能吃。|Agree, and switch to Shanghainese food, which everyone can eat.|2|room|大家都能吃 is the right test for a team dinner. "What's my favorite?" is a different question.
+> 他们可以多吃点儿米饭。|Say they can have plenty of rice.|0|room|Funny once, but they'd remember it. 刘杰 finds a Shanghainese place for you.
+@room 刘杰: 上海菜，行！不过那家饭馆说，包间最少要花一千五。|Shanghainese food, good! But the restaurant says a private room has a minimum of fifteen hundred.
+> 没关系，包间舒服。|Say never mind, a private room is nice.|0|over|That's five hundred over, or fifty more each. It isn't only your money, so it isn't only your decision.
+> 那我们坐大厅吧。我请他们找一张安静一点儿的大桌子。|Go for the main room, and ask for a big table in a quiet spot.|2|time|You stay inside the budget and still think about the noise. That's arranging, not just booking.
+> 一千五？太贵了，那不去了。|Say it's too expensive, so forget it.|0|over|Only the room is too expensive, not the restaurant. Change one thing before you throw out the whole plan.
+@over 刘杰: 咱们一共才一千块。不要包间不就行了吗？|We only have a thousand altogether. Can't we just do without the private room?
+> 对，坐大厅就行。我去订一张大桌子。|Agree: the main room's fine, and you'll book a big table.|2|time|The simplest answer was there all along. 就行 means "that's enough", without complaint.
+> 可是大厅很吵。|Say the main room's noisy.|1|time|Maybe so, but a problem without a suggestion stops the conversation. Ask for a corner table.
+@time 刘杰: 好。那你订几点？星期四我们六点才开完会。|Good. What time will you book? Our meeting on Thursday doesn't finish until six.
+> 六点。|Say six.|0|tell|Nobody can leave a meeting and be in a restaurant at the same minute. The first cold dishes will arrive before you do.
+> 走路要二十分钟吧？那我订六点半。|Say it's about a twenty-minute walk, so half past six.|2|tell|You counted the walk and left ten minutes over. That's what people mean by someone who's good at arranging things.
+> 八点吧，不着急。|Say eight, there's no rush.|1|tell|Safe, but that's two hours with nothing to do, and people with children will want to get home.
+@tell 刘杰: 我看六点半最好。那你怎么告诉大家？|I'd say half past six is best. So how will you tell everyone?
+> 我一个一个地告诉他们。|Say you'll tell them one by one.|0|end-late|Nine conversations and nine chances to mix something up. Put it in the group once.
+> 我在群里发时间、地方，再问一下谁不能来。|Say you'll post the time and place in the group, and ask who can't come.|2|end-good|Asking who can't come gets you a real number. You'd rather know today than at the table.
+> 我在群里写：星期四聚餐！|Say you'll post "Team dinner Thursday!" in the group.|1|end-ask|Cheerful, but nine people will now ask you where and when. Put it all in one message.
+@end-good! 刘杰: 可以啊，林安！下个月还是你来吧。|Not bad, Lin An! You should do it next month too.|Ten people, one big round table, nine hundred and sixty kuai. 小吴 thanks you for remembering the beef.
+@end-ask! 刘杰: 哈哈，你看手机，已经有五个人问你在哪儿了。|Ha, look at your phone. Five people have already asked you where.|Dinner goes well. You spend the afternoon before it answering the same question.
+@end-late! 刘杰: 哎，你告诉周经理了吗？她怎么还没来？|Hey, did you tell Manager Zhou? Why isn't she here yet?|You told eight people out of nine. She arrives at seven and says it's fine, in a voice that isn't quite fine.
+
+# s-b3-early
+title: 客人来早了|The guest is early
+place: office
+cat: professional
+level: 2
+npc: 客人
+background: A client from Suzhou, 何总, has a meeting with 周经理 at ten. It's only twenty past nine, and she's already at the door. 周经理 is upstairs talking to another client, and you're the only one free.
+goal: Look after her for forty minutes, without telling her things she shouldn't hear.
+words: 何总|Ms. He (head of a company), 堵车|traffic jam, 密码|password, 涨价|to raise prices
+hint: A host's first job is to make the guest comfortable. The second is to know what isn't yours to talk about.
+@start 客人: 你好，我姓何，我找周经理。我是不是来早了？|Hello, my name's He. I'm here for Manager Zhou. Am I too early?
+> 对，您来早了，十点才开会。|Say yes, she's early, the meeting's at ten.|0|sorry|The facts are right and the welcome is missing. A guest who says she's early is hoping to hear that it doesn't matter.
+> 何总，您好！没关系，请进，路上辛苦了！|Greet her by title, say it's no problem, and welcome her in.|2|drink|路上辛苦了 is the classic greeting for someone who has traveled to see you. She feels expected, not early.
+> 您好，请坐。|Say hello and offer her a seat.|1|drink|Polite, but she asked a question and is still wondering about it. Add 没关系.
+@sorry 客人: 不好意思，我怕堵车，就早一点儿出来了。那我去外面等？|I'm sorry. I was worried about traffic, so I left early. Should I wait outside?
+> 不用不用！外面太热了，您请进，喝点儿水。|Say of course not: it's hot out, come in and have some water.|2|drink|Double 不用 sounds warm and quick, and you give her a reason to stay. You've saved it.
+> 好的，十点见。|Say OK, see you at ten.|0|end-out|She was being polite. Nobody who's come from Suzhou really wants to stand in the street for forty minutes.
+@drink 客人: 谢谢！你们办公室真漂亮。|Thank you! What a nice office.
+> 您喝点儿什么？有茶、咖啡，也有水。|Ask what she'd like: tea, coffee or water.|2|where|Naming the choices makes it easy to say yes. If you ask only 您喝水吗, many people will say 不用 out of politeness.
+> 您渴不渴？|Ask if she's thirsty.|1|nodrink|You mean well, but it asks her to admit a need. Offer something instead.
+> 是，去年刚装修的，花了很多钱。|Say yes, it was done up last year and cost a lot.|0|nodrink|装修 costs aren't a guest's business, and a supplier's money is a delicate subject. She'd still like something to drink.
+@nodrink 客人: 我不渴，不用麻烦了。|I'm not thirsty, please don't go to any trouble.
+> 好的。|Say OK.|0|where|不用麻烦了 is very often just good manners. Offer once more, or simply put a glass of water on the table.
+> 不麻烦！我给您倒杯茶吧，热的可以吗？|Say it's no trouble, and offer to pour her hot tea.|2|where|A second offer shows that you mean it. If she says no again, a glass of water on the table does no harm.
+@where 客人: 谢谢，你太客气了。周经理现在在忙吗？|Thank you, you're too kind. Is Manager Zhou busy at the moment?
+> 她在跟杭州来的赵经理开会，谈新杯子的价格。|Say she's meeting Manager Zhao from Hangzhou about prices for the new cups.|0|curious|You've told one client who the other one is and what they're discussing. "She's in a meeting" was enough.
+> 她在开会。我现在告诉她您到了。|Say she's in a meeting, and you'll let her know that Ms. He has arrived.|2|phone|True, short and useful. 周经理 can now decide whether to finish early.
+> 我不知道，我去找找。|Say you don't know, and you'll go look.|1|phone|You do know. "I don't know where my manager is" makes the whole company look a bit lost.
+@curious 客人: 哦，赵经理也来了？他们买多少？|Oh, Manager Zhao's here too? How many are they buying?
+> 不好意思，这个我不清楚。我先告诉周经理您到了。|Say you're not sure about that, and you'll tell Manager Zhou she's here.|2|phone|The leak stops here. 不清楚 is a gentle way of saying "I can't talk about that".
+> 三千个。|Say three thousand.|0|end-told|A second leak, and this one has a number in it. She'll use it, and she'd be right to.
+@phone 客人: 好，不着急。对了，这儿有网吗？我想看一下邮件。|All right, no hurry. By the way, is there Wi-Fi? I'd like to check my email.
+> 有，您用这个。密码是八个八，很好记。|Say yes, show her the guest network, and give her the password.|2|chat|You give the network and the password together. 很好记 adds a smile to a string of numbers.
+> 有。|Say yes.|0|chat|A yes/no answer to a question that isn't yes/no. She wants to use it, so tell her how.
+@chat 客人: 连上了，谢谢。你的中文真好！你是哪国人？|I'm connected, thanks. Your Chinese is really good! Where are you from?
+> 谢谢！我是美国人，来上海快一年了。苏州我也去过，真漂亮！|Thank her, say you're American, and mention that you've been to Suzhou.|2|ask|You bring the talk back to her: she's from Suzhou, and you've been there. That's how small talk grows.
+> 美国人。何总，您多大了？|Say American, and ask how old she is.|0|ask|Some older people do ask this, but a young host asking a client her age is awkward. Ask about the trip or her city.
+> 美国。|Say the U.S.|1|ask|Short answers are fine at a border, but you have thirty minutes to fill here.
+@ask 客人: 对了，我听说你们明年要涨价，是真的吗？|By the way, I hear you're raising prices next year. Is that true?
+> 对，我也听说了。|Say yes, you've heard that too.|0|end-told|You only repeated a rumor, but coming from inside the company it now sounds official.
+> 我是实习生，这个我真的不知道。一会儿您可以问问周经理。|Say you're an intern and really don't know, and she can ask Manager Zhou.|2|come|Your position is a perfectly good reason, and you point to the person who can answer. You stay friendly and give nothing away.
+> 这个是秘密！|Say it's a secret.|0|come|A joke, but it tells her that there's something to hide. 我不清楚 gives her nothing to work with.
+@come 客人: 好，那我问她。啊，周经理来了！|All right, I'll ask her. Ah, here's Manager Zhou!
+> 周经理，何总到了一会儿了。何总，那您先忙，我去拿资料。|Tell Manager Zhou that Ms. He's been here a while, then excuse yourself to fetch the papers.|2|end-good|One sentence hands the guest over, and then you step back. You've also let 周经理 know that she's been waiting.
+> 太好了，我可以走了！|Say great, now you can go!|0|end-ok|It sounds as if you've been let out of school. The guest will wonder if she was hard work.
+> 周经理，您怎么才来？|Ask Manager Zhou why she took so long.|0|end-ok|才 is a complaint, and you've made it in front of a client. She was working, and it isn't ten yet.
+@end-good! 客人: 谢谢你，小林！周经理，你们的实习生真会照顾人。|Thank you, Xiao Lin! Manager Zhou, your intern really knows how to look after people.|She waited forty minutes and it felt like ten. 周经理 heard the compliment.
+@end-ok! 客人: 哈哈，没事没事，是我来早了。|Ha, it's fine, I was the one who came early.|She laughs it off. 周经理 looks at you for one second longer than usual.
+@end-out! 客人: 哦……好，那我去找个地方喝咖啡。|Oh... all right, I'll go find a coffee somewhere.|She comes back at ten exactly, perfectly polite, and a good deal cooler than when she first arrived.
+@end-told! 客人: 是吗？那我得跟周经理好好谈谈。|Is that so? Then I need to have a proper talk with Manager Zhou.|She walks into the meeting knowing more than she should. By eleven, 周经理 knows where she heard it.

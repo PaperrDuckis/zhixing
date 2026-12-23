@@ -29,9 +29,9 @@ scene: Wednesday night in 608. Alex wants to get out of Friday's class, and 王�
 scene: Thursday, three o'clock, in 李老师's office. Before they start practicing, the professor has a small problem of his own.
 林安: 李老师好！您正忙着吗？|Hello, Professor Li! Are you in the middle of something?
 李老师: 没有，我正等你呢。你先帮我一个忙。|No, I was just waiting for you. First, do me a favor.
-林安: 我？我能帮您什么？|Me? What can I help you with?
+林安: 我？您找我帮忙？|Me? You want MY help?
 李老师: 一名美国老师给我写了信，有一个词我看不懂。|An American professor wrote to me, and there's one word I can't make out.
-林安: 我看看……他说，听您的课时，他非常高兴。|Let me see… He says he really enjoyed sitting in on your class.
+林安: 我看看……他说，上次听您的课时，他非常高兴。|Let me see… He says he really enjoyed sitting in on your class last time.
 李老师: 可能是客气吧。|He's probably just being polite.
 林安: 不是！他还想再来听一次。|No, he's not! He wants to come and sit in again.
 李老师: 好，让他明天来。明天有一名学生要说五分钟汉语。|Good. He can come tomorrow. One of my students is going to speak Chinese for five minutes.
@@ -46,7 +46,7 @@ scene: Thursday, three o'clock, in 李老师's office. Before they start practic
 - 他听不懂|He couldn't follow it
 - 他觉得太慢|He thought it was too slow
 + 他很喜欢|He really liked it
-= 听您的课时，他非常高兴, and he wants to come back.
+= 上次听您的课时，他非常高兴, and he wants to come back.
 ? 明天谁要说五分钟汉语？|Who is going to speak Chinese for five minutes tomorrow?
 + 林安|Alex
 - 李老师|Professor Li

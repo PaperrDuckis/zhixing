@@ -40,8 +40,8 @@ scene: Sunday evening. Alex and Wang Hao go upstairs for dinner, and Xiaoyu has 
 小雨妈妈: 小雨，大人的事，小孩子别问。|Xiaoyu, that's grown-up business. Children shouldn't ask.
 小雨: 那我问猫的事。它今天去你们家了吗？|Then I'll ask about the cat. Did he go to your place today?
 王浩: 来了，后来我的鱼就不见了。|He did. And after that, my fish was gone.
-小雨妈妈: 真对不起！这只猫太老了，我们养了十二年，谁的话都不听。|I'm so sorry! He's really old. We've had him for twelve years, and he doesn't listen to anyone.
-小雨: 它听我妹妹的话。|He listens to my little sister.
+小雨妈妈: 真对不起！这只猫太老了，我们养了十二年，谁说什么它都不听。|I'm so sorry! He's really old. We've had him for twelve years, and he doesn't listen to anyone.
+小雨: 它听我妹妹的。|He listens to my little sister.
 林安: 是吗？她怎么说的？|Oh yeah? What does she say to him?
 小雨: 她说：“快去，楼下有鱼！”|She says, "Go on, there's fish downstairs!"
 ? 林安为什么说小雨跟张阿姨一样？|Why does Alex say Xiaoyu is like Auntie Zhang?

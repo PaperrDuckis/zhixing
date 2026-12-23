@@ -4,29 +4,27 @@ Syllabus: 新版HSK考试大纲, November 2025, levels 1-4 (community transcript
 
 | | Covered |
 |---|---|
-| Units authored | 77/80 (96.3%) |
+| Units authored | 80/80 (100.0%) |
 | HSK 1 word entries taught with an example sentence | 300/300 (100.0%) |
 | HSK 2 word entries taught with an example sentence | 203/203 (100.0%) |
 | HSK 3 word entries taught with an example sentence | 506/506 (100.0%) |
-| HSK 4 word entries taught with an example sentence | 895/1017 (88.0%) |
+| HSK 4 word entries taught with an example sentence | 1017/1017 (100.0%) |
 | Syllabus characters with stroke data | 1096/1096 (100.0%) |
 | Grammar entries authored | 127/127 (100.0%) |
 | Official grammar items mapped to an entry | 339/339 (100.0%) |
-| Words with three or more example sentences | 1904/2026 (94.0%) |
-| Branching conversations | 146 |
+| Words with three or more example sentences | 2026/2026 (100.0%) |
+| Branching conversations | 158 |
 | Extra library pieces | 76 |
-| Individually authored exercise items | 3089 |
-| Sentences usable for generated drills | 8037 |
+| Individually authored exercise items | 3149 |
+| Sentences usable for generated drills | 8245 |
 
 ## Missing units
-- h4-22 The last project
-- h4-23 Goodbyes
-- h4-24 Until next time, Shanghai
+None.
 ## Missing words
-等1 (4)、安检 (4)、办理 (4)、背 (4)、背包 (4)、并 (4)、部 (4)、不便 (4)、猜 (4)、场 (4)、城 (4)、乘1 (4)、成功 (4)、乘客 (4)、乘坐 (4)、重新 (4)、此次 (4)、答 (4)、答案 (4)、道 (4)、到来 (4)、登机 (4)、得意 (4)、定 (4)、顿 (4)、发出 (4)、符合 (4)、复杂 (4)、感 (4)、感动 (4)、赶上 (4)、感谢 (4)、更加 (4)、各位 (4)、公共 (4)、过程 (4)、寒假 (4)、回忆 (4)、获得 (4)、降落 (4)、将要 (4)、交警 (4)、郊区 (4)、加强 (4)、加上 (4)、加油 (4)、加油站 (4)、基本 (4)、结果 (4)、积累 (4)、进入 (4)、距离 (4)、拉 (4)、列 (4)、另 (4)、留 (4)、流 (4)、留下 (4)、乱 (4)、馒头 (4)、面对 (4)、目前 (4)、片 (4)、前后 (4)、千万 (4)、签证 (4)、巧克力 (4)、期末 (4)、其中 (4)、期中 (4)、全 (4)、取得 (4)、仍然 (4)、任何 (4)、日子 (4)、入 (4)、稍 (4)、稍微 (4)、失败 (4)、使馆 (4)、试题 (4)、适应 (4)、暑假 (4)、算 (4)、酸奶 (4)、所有 (4)、提醒 (4)、通 (4)、晚安 (4)、往往 (4)、温度 (4)、下降 (4)、响 (4)、鲜花 (4)、性 (4)、细心 (4)、牙膏 (4)、邀请 (4)、钥匙 (4)、已 (4)、赢得 (4)、友情 (4)、友谊 (4)、有着 (4)、月饼 (4)、云 (4)、再次 (4)、再说 (4)、早晨 (4)、整 (4)、正常 (4)、正好 (4)、指 (4)、之间 (4)、纸巾 (4)、重视 (4)、转 (4)、装 (4)、转机1 (4)、自学 (4)、做法 (4)、作文 (4)
+None.
 ## Missing grammar entries
 None.
 ## Official grammar items not mapped
 None.
 ## Validator
-1 errors, 14 warnings.
+0 errors, 12 warnings.

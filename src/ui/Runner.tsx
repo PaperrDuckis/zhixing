@@ -42,6 +42,7 @@ export function Prompt({ ex, showEn, fill, locked }: { ex: Ex; showEn?: boolean;
   const run = async (rate?: number) => { sh(h => h + 1); if (ex.audio) { for (const l of ex.audio) { const r = await play(l.zh, { who: l.who, rate }); if (r === 'none') break; await new Promise(r => setTimeout(r, 250)) } } else await play(ex.say!, { who: ex.who, rate }) }
   useEffect(() => { if (listen) run() }, [])
   return <>
+    {ex.ask && <p className="my-2 font-serif text-xl leading-snug">{ex.ask}</p>}
     {ex.passage && <div className="card mb-4 max-h-[42dvh] overflow-y-auto px-4 py-3">{ex.passage.map((l, i) => <span key={i}><Zh tk={l.t} aid="chars" locked /> </span>)}</div>}
     {listen && <div className="my-3 flex items-center gap-3"><button className="btn go" onClick={() => run()}><Icon n="play" />{t(heard > 1 ? 'Play again' : 'Play', '播放')}</button><button className="btn" onClick={() => run(.7)}>{t('Slower', '慢一点')}</button></div>}
     {ex.type === 'type' && ex.bad && <p className="my-2 rounded-xl bg-redbg px-4 py-3"><Zh x={ex.bad} locked aid="chars" /></p>}

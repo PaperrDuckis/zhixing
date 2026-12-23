@@ -29,7 +29,7 @@ export function Shanghai() {
 const stepDone = (d: Map<string, number>, m: Mission, i: number) => (d.get(m.steps[i].talk ? 'talk:' + m.steps[i].talk : `mission:${m.id}:${i}`) ?? 0) >= .6
 export function toEx(it: Item, key: string): Ex {
   const [k, en, a, b, c, d, say] = it, base = { key, skill: 'spk' as const, cat: 'vocabulary' as const, en }
-  if (k === 'choice') { const o = shuffle((b as string[]).map((text, i) => ({ text, i })), rng(key.length * 31 + key.charCodeAt(key.length - 1))); return { ...base, skill: say ? 'lis' : 'rea', type: 'choice', cat: say ? 'listening' : 'reading', label: say ? ['Listen', '听一听'] : ['What do you do?', '怎么办？'], en: a ? `${en}` : en, zh: a || undefined, say, why: d, options: o.map(x => ({ text: x.text })), answer: o.findIndex(x => x.i === c) } as Ex }
+  if (k === 'choice') { const o = shuffle((b as string[]).map((text, i) => ({ text, i })), rng(key.length * 31 + key.charCodeAt(key.length - 1))); return { ...base, skill: say ? 'lis' : 'rea', type: 'choice', cat: say ? 'listening' : 'reading', label: say ? ['Listen', '听一听'] : ['What do you do?', '怎么办？'], ask: en, en: undefined, zh: a || undefined, say, why: d, options: o.map(x => ({ text: x.text })), answer: o.findIndex(x => x.i === c) } as Ex }
   if (k === 'type') return { ...base, skill: 'rcl', type: 'type', label: ['Say it in Chinese', '用中文说'], accept: a, say: a[0] } as Ex
   if (k === 'order') return { ...base, skill: 'gra', type: 'order', cat: 'order', label: ['Build the sentence', '连词成句'], parts: a, accept: [a.join('')], say: a.join('') } as Ex
   return { ...base, type: 'open', mode: k === 'write' ? 'write' : 'speak', label: k === 'write' ? ['Write', '写一写'] : ['Say it out loud', '开口说'], model: a, say: k === 'write' ? undefined : a } as Ex

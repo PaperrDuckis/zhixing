@@ -100,7 +100,7 @@ You're viewing an apartment. Tell the agent what you like, point out one problem
 Message 陈雨欣 about the apartment you've just seen: floor, size, neighbors, and whether you'll take it.|雨欣，我们今天看了一套房子，在五层，没有电梯。房间大小正好，间间都有太阳。楼上搬来了一家人，孩子们有点儿吵，可是我和王浩都很满意，打算下周搬过去！
 ## reading
 title: 出租：同济大学附近两室一厅|For rent: two bedrooms near Tongji|listing
-【房子】两室一厅，六十五平方米，在五层，没有电梯。|THE FLAT: Two bedrooms and a living room, 65 square meters, fifth floor, no elevator.
+【房子】两室一厅，六十五平方米，在五层，没有电梯。|THE APARTMENT: Two bedrooms and a living room, 65 square meters, fifth floor, no elevator.
 两个房间都朝南，冬天也有太阳。大的房间有一张大床，小的房间有一张小床和一张桌子。|Both bedrooms face south, so you get sun even in winter. The large room has a double bed; the small one has a single bed and a desk.
 【东西】空调两个，冰箱、洗衣机、沙发都有，都不太旧。|WHAT'S INCLUDED: Two air conditioners, plus a fridge, washing machine and sofa. None of it is very old.
 卫生间去年换了新的灯，可以洗澡，也可以洗衣服。|The bathroom got new lights last year. There's a shower and space for laundry.

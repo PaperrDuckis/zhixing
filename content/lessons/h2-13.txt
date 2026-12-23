@@ -1,0 +1,52 @@
+## a
+scene: Exam day, a quarter to nine, outside Room 203. 苏菲 opens her bag to get a pen.
+苏菲: 林安，我的笔呢？书包里没有笔，有两个包子！|Alex, where are my pens? There aren't any in my bag. There are two buns!
+林安: 这是王浩的书包吧？你昨天拿错了。|Isn't that Wang Hao's bag? You took the wrong one last night.
+苏菲: 那我的书包在他那儿！他今天也考试！|Then he has mine! And he has an exam today too!
+林安: 没事，他也要写题，正好用你的笔。|That's fine. He has a written part too, so he can use your pens.
+苏菲: 那我怎么考啊？|But how do I take MY exam?
+林安: 给你！我准备了两支，我们一人一支。|Here! I brought two, so that's one each.
+苏菲: 太谢谢你了！准备得真好！|Thank you so much! You really came prepared!
+林安: 你准备了多长时间？准备好了吗？|How long did you study? Are you ready?
+苏菲: 两天。够不够，考了就知道了！来，包子也一人一个！|Two days. I'll find out if that's enough when I take it! Here, one bun each too!
+? 苏菲为什么没有笔？|Why doesn't Sophie have a pen?
+- 她忘了准备|She forgot to get any ready
++ 她拿了王浩的书包|She took Wang Hao's bag
+- 王浩拿走了她的笔|Wang Hao took her pens out
+= 你昨天拿错了. The two buns are a pretty clear clue.
+? 林安准备了几支笔？|How many pens did Alex bring?
+- 一支|One
++ 两支|Two
+- 四支|Four
+= 我准备了两支，我们一人一支.
+? 苏菲准备了多长时间？|How long did Sophie study?
++ 两天|Two days
+- 两个星期|Two weeks
+- 一个晚上|One night
+= Asked 你准备了多长时间？ she says 两天. Two weeks was Alex.
+## c
+scene: After the exam, 李老师 keeps his promise and serves tea in the classroom. Nobody is talking.
+李老师: 每个人都有茶了吗？教室里面怎么这么安静？|Does everyone have tea? Why is it so quiet in here?
+苏菲: 老师，最后那个题这么难！|Professor, that last question was so hard!
+李老师: 每年都有人这样说。|Somebody says that every year.
+林安: 老师，我们班考得怎么样？|How did our class do, Professor?
+李老师: 没有二班那么好。|Not as well as Class 2.
+林安: 啊？真的吗？您这么快就看完了？|What? Really? You've read them all already?
+李老师: 没有，还没看呢。我每年都这样说。|No, I haven't looked at them yet. I say that every year.
+苏菲: 老师！您这样不好！|Professor! That's not nice!
+李老师: 你看，现在大家都说话了。来，喝茶！|See? Now everybody's talking. Come on, drink your tea!
+? 李老师说，一班考得怎么样？|What does Professor Li say about how Class 1 did?
++ 没有二班好|Not as well as Class 2
+- 比二班好|Better than Class 2
+- 跟二班一样|The same as Class 2
+= 没有二班那么好: A 没有 B 那么 + adjective.
+? 他看完考试了吗？|Has he finished reading the exams?
+- 看完了|Yes
+- 看了一半|He's halfway through
++ 还没看|He hasn't started
+= He owns up: 还没看呢. 我每年都这样说.
+? 他为什么这样说？|Why did he say it?
+- 他不喜欢一班|He doesn't like Class 1
++ 他想让大家说话|He wanted to get everyone talking
+- 二班的老师告诉他的|Class 2's teacher told him
+= The room was too quiet. 你看，现在大家都说话了.

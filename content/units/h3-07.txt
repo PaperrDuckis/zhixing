@@ -80,7 +80,7 @@ Alex bought a rice cooker online so he and 王浩 could stop living on takeout. 
 ## natural
 我要求退货。|你好，这个我想退一下。|Hi, I'd like to return this.|要求 sounds like a formal complaint. 想…一下 gets the same result with less friction.
 我的手机被我弄丢了。|我手机丢了。|I've lost my phone.|If who did it is obvious, you don't need 被. Use it when someone else, or something unexpected, is involved.
-这个东西的质量不好。|这个用了两天就坏了。|It broke after two days.|A concrete fact is more persuasive, and more polite, than a judgement.
+这个东西的质量不好。|这个用了两天就坏了。|It broke after two days.|A concrete fact is more persuasive, and more polite, than a judgment.
 ## fix
 我的面包被吃王浩了。|我的面包被王浩吃了。|被 + person + verb. The one who did it comes straight after 被.
 那本书被他买。|那本书被他买走了。/ 那本书被他买了。|Like 把, 被 needs something after the verb: a result, a direction or 了.

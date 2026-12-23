@@ -32,9 +32,7 @@ scene: The replacement rice cooker arrives. The old one beeped. This one has mor
 ## c
 scene: While they wait for the new cooker, Alex and Wang Hao go to Auntie Zhang's. She has noticed their absence.
 张阿姨: 你们俩最近去哪儿了？前天没来，昨天也没来。|Where have you two been lately? You didn't come the day before yesterday, and you didn't come yesterday.
-王浩: 我们在家自己做饭。|We've been cooking at home.
-张阿姨: 做得怎么样？|How'd it go?
-王浩: 前天，饭变成了汤。昨天的饭是硬的。|The day before yesterday, the rice turned into soup. Yesterday it was hard.
+王浩: 我们在家自己做饭。可是前天，饭变成了汤。昨天的饭是硬的。|We've been cooking at home. But the day before yesterday, the rice turned into soup. Yesterday it was hard.
 张阿姨: 那你们吃什么了？|So what did you eat?
 林安: 方便面。还有……外卖。|Instant noodles. And… takeout.
 张阿姨: 外卖？！谁家的？|Takeout?! From whose place?

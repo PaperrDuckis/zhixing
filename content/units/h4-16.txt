@@ -99,7 +99,7 @@ Use double negatives such as 不得不 and 没有…不…
 + 陪他去操场跑步|He went running with him
 = 走，去操场。你跑，我陪你.
 ## natural
-我不得不走了。|我得走了。|I've got to go.|不得不 stresses that you had no choice, so it sounds heavy for a simple goodbye.
+我不得不走了。|我得走了。|I have to go.|不得不 stresses that you had no choice, so it sounds heavy for a simple goodbye.
 你应该停止吸烟。|少抽点儿吧，对身体不好。|Ease up on those, they're bad for you.|A friend asks for less first. 抽烟 is the everyday word; 吸烟 is what signs and doctors say.
 我身体不太舒服。|我有点儿难受。|I'm not feeling great.|难受 covers both body and feelings, so listeners may ask 哪儿难受？
 ## fix

@@ -1,0 +1,53 @@
+## a
+scene: The morning of the Hangzhou trip, 7:45, Shanghai Hongqiao Station. The train leaves at eight. Three people are here.
+陈雨欣: 王浩，你到哪儿了？|Wang Hao, where are you?
+王浩: 我一起床就打车了，快到了！|I got in a taxi the second I got up. I'm almost there!
+林安: 我走的时候，你不是说“我马上就起床”吗？|When I left, didn't you say "I'm getting up right now"?
+王浩: 你一走，我就又睡着了……|The second you left, I fell asleep again…
+陈雨欣: 你离车站还有多远？|How far are you from the station?
+王浩: 不远，但是前面都是车，走不了。我走路过去吧！|Not far, but it's bumper to bumper and we're stuck. I'll go on foot!
+苏菲: 走路过来？跑过来！|On foot? RUN!
+林安: 你一进门就往左走，我们在那儿等你！|As soon as you're through the doors, go left. We'll be waiting there!
+王浩: 好！你们吃早饭了吗？我买了包子！|OK! Have you had breakfast? I bought buns!
+陈雨欣: ……你还去买了包子？！|…You stopped to buy BUNS?!
+? 王浩为什么来晚了？|Why is Wang Hao late?
+- 他坐错车了|He took the wrong train
++ 他又睡着了|He fell asleep again
+- 他找不到车站|He couldn't find the station
+= 你一走，我就又睡着了: as soon as Alex left, he was gone too.
+? 他怎么去车站？|How does he cover the last stretch?
+- 坐地铁|By metro
+- 一直坐出租车|By taxi all the way
++ 自己跑过去|He runs
+= The taxi is stuck, he offers 走路过去, and 苏菲 orders 跑过来！
+? 进门以后，他要往哪边走？|Which way should he go inside?
++ 往左|Left
+- 往右|Right
+- 往前|Straight ahead
+= 你一进门就往左走.
+## c
+scene: Together again by West Lake, the four of them want one group photo. A large bird wants something else.
+林安: 你们站好了，我来拍！王浩，往右一点儿。|Stand still, I'll take it! Wang Hao, a bit to the right.
+王浩: 我的右边还是你的右边？|My right or your right?
+林安: 你的右边！苏菲，你站在雨欣左边。|Yours! Sophie, stand on Yuxin's left.
+苏菲: 你们看，后面有一只大鸟，它游过来了！|Look, there's a huge bird behind us. It's swimming this way!
+陈雨欣: 在哪儿？它在我后面吗？|Where? Is it behind me?
+林安: 不在，它在王浩前面。它在看王浩的包子……|No, it's in front of Wang Hao. It's looking at his bun…
+王浩: 别过来！这是我的！|Stay back! It's mine!
+陈雨欣: 王浩，你别跑啊！|Wang Hao, don't run!
+林安: 好了，拍好了。左边两个女孩儿，右边一只鸟，没有王浩。|OK, got it. Two girls on the left, a bird on the right, and no Wang Hao.
+? 大鸟想要什么？|What does the big bird want?
+- 水里的鱼|The fish in the water
++ 王浩的包子|Wang Hao's bun
+- 苏菲的手机|Sophie's phone
+= 它在看王浩的包子, and it isn't just looking.
+? 林安让苏菲站在哪儿？|Where does Alex tell Sophie to stand?
++ 雨欣左边|On Yuxin's left
+- 雨欣后面|Behind Yuxin
+- 王浩右边|On Wang Hao's right
+= 苏菲，你站在雨欣左边. The one told to go right is 王浩.
+? 照片里没有谁？|Who isn't in the picture?
+- 陈雨欣|Yuxin
+- 苏菲|Sophie
++ 王浩|Wang Hao
+= 没有王浩: he ran, and the bird took his place.

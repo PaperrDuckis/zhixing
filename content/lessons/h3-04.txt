@@ -21,7 +21,7 @@ scene: The night before the interview. Wang Hao plays the manager so that Alex c
 ? 林安没回答好哪个问题？|Which question does Alex fail to answer well?
 + 为什么要给他机会|Why he should get the opportunity
 - 他为什么迟到|Why he's late
-- 他了不了解公司|Whether he knows the company
+- 他了解不了解公司|Whether he knows the company
 = He gets as far as 因为我很努力，也很……很…… and then runs out of words.
 ## c
 scene: The following Tuesday, the receptionist at Xinyue Home calls Alex. He's on a crowded bus.

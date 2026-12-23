@@ -1,0 +1,53 @@
+## a
+scene: 陈雨欣 has gone upstairs to help her mother, leaving Alex alone in the tea shop. An elderly regular walks in.
+奶奶: 门开着，我就进来了。小陈呢？|The door was open, so I came on in. Where's young Chen?
+林安: 您好！请进，请坐！陈叔叔在楼上呢。|Hello! Come in, have a seat! Uncle Chen's upstairs.
+奶奶: 你是谁啊？雨欣的丈夫？|And who are you? Yuxin's husband?
+林安: 不是，不是！我介绍一下，我叫林安，是她的同学。|No, no! Let me introduce myself. I'm Lin An. I go to school with her.
+奶奶: 哦，同学。那你有妻子吗？|Oh, from school. So do you have a wife?
+林安: 没有！我二十岁。|No! I'm twenty.
+奶奶: 二十岁？我二十岁的时候，已经认识我丈夫了。|Twenty? By the time I was twenty, I'd already met my husband.
+林安: ……您喝茶吗？|…Would you like some tea?
+奶奶: 喝。别站着，你也坐着喝。|I would. Don't stand there. Sit down and have some too.
+陈雨欣: 林安，你的脸怎么这么红？|Alex, why is your face so red?
+? 奶奶是怎么进来的？|How did the old lady get in?
+- 陈叔叔让她进来的|Uncle Chen let her in
++ 门开着，她自己进来的|The door was open, so she walked in
+- 林安给她开的门|Alex opened the door for her
+= 门开着，我就进来了: 着 describes the state the door was in.
+? 奶奶觉得林安是谁？|Who does she take Alex for?
++ 雨欣的丈夫|Yuxin's husband
+- 雨欣的同学|Yuxin's schoolmate
+- 店里的服务员|The shop assistant
+= Her first guess is 雨欣的丈夫？ He has to 介绍一下 himself.
+? 林安为什么问她喝不喝茶？|Why does Alex offer her tea?
+- 她说她想喝茶|She said she wanted some
+- 陈叔叔让他问的|Uncle Chen told him to
++ 他不想再说妻子的事|He doesn't want to talk about wives anymore
+= She's asking about marriage and he changes the subject, but his face has already gone red.
+## c
+scene: After lunch, 陈叔叔 asks Alex to get something from the shelf.
+陈叔叔: 林安，你帮我拿个盒子，在桌子旁边。|Lin An, get me a box, would you? It's next to the table.
+林安: 上面的还是下面的？|The top one or the bottom one?
+陈叔叔: 上面那个白色的，你打开看看。|The white one on top. Open it up.
+林安: 里面有一个杯子，上面写着“林”。这是我的姓啊！|There's a cup inside, and it has "Lin" written on it. That's my last name!
+陈叔叔: 是我昨天给你写的。雨欣说你姓林。|I wrote it for you yesterday. Yuxin told me your last name was Lin.
+林安: 给我的？谢谢叔叔！|It's for me? Thank you, Uncle Chen!
+陈叔叔: 以后你来喝茶，就用这个。|From now on, use it whenever you come for tea.
+林安: 那下面这个小的呢？也是给客人的吗？|And this little one down here? Is that for guests too?
+陈叔叔: 别拿那个！那是猫的。你还是用你自己的吧！|Not that one! That's the cat's. You'd better stick with your own!
+? 白色的盒子里面是什么？|What is in the white box?
+- 绿茶|Green tea
++ 一个写着“林”的杯子|A cup with "Lin" on it
+- 猫的杯子|The cat's cup
+= Alex opens it and finds a cup: 上面写着“林”.
+? 陈叔叔怎么知道林安姓林？|How did Uncle Chen know Alex's last name?
+- 林安昨天告诉他的|Alex told him yesterday
+- 杯子上写着|It was on the cup
++ 雨欣告诉他的|Yuxin told him
+= 雨欣说你姓林. He got the cup ready the day before.
+? 下面的小杯子是谁的？|Whose is the little cup down below?
++ 猫的|The cat's
+- 客人的|The guests'
+- 雨欣的|Yuxin's
+= 别拿那个！那是猫的.

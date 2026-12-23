@@ -1,0 +1,53 @@
+## a
+scene: New Year's Eve, around six. 王浩 video-calls from Harbin, where his whole family is around the table making dumplings.
+王浩: 林安，过年好！你在哪儿过年呢？|Alex, happy New Year! Where are you celebrating?
+林安: 过年好！我在雨欣家，爷爷奶奶都在。|Happy New Year! At Yuxin's. Her grandparents are here and everything.
+王浩: 你看，我们家正在包饺子，已经包了两百个了！|Look, we're making dumplings. We've already made two hundred!
+林安: 两百个？旁边那个小孩儿在做什么？|Two hundred? What's that kid next to you doing?
+王浩: 他在找钱呢！有一个饺子里包着钱。|Looking for money! One of the dumplings has a coin in it.
+林安: 饺子里包钱？为什么？|A coin in a dumpling? Why?
+王浩: 谁吃到，谁这一年都快乐！|Whoever gets it will be happy all year!
+林安: 那你今天要吃多少个？|So how many are you going to eat tonight?
+王浩: 吃到有钱的那个！我已经吃了三十个了。|Until I find the one with the money! I've had thirty already.
+林安: 王浩，钱可不能吃啊！|Wang Hao, just don't eat the money!
+? 小孩儿在找什么？|What is the kid looking for?
+- 他的饺子|His dumpling
++ 饺子里的钱|The money in a dumpling
+- 他的爷爷奶奶|His grandparents
+= 有一个饺子里包着钱. Many families in northern China do this at New Year.
+? 林安在哪儿过年？|Where is Alex spending New Year's Eve?
+- 在哈尔滨|In Harbin
+- 在学校|On campus
++ 在陈雨欣家|At Yuxin's home
+= 我在雨欣家. The dumpling factory is 王浩's family in Harbin.
+? 王浩为什么吃那么多饺子？|Why is Wang Hao eating so many dumplings?
++ 他想吃到有钱的那个|He wants to get the one with the money
+- 他一天没吃饭了|He hasn't eaten all day
+- 奶奶让他吃完|His grandma told him to finish them
+= He'll stop at 有钱的那个. Thirty so far, no luck.
+## c
+scene: New Year's Day, ten in the morning. 陈雨欣 calls Alex, who is still in bed at the dorm.
+陈雨欣: 林安，起来了吗？|Alex, are you up?
+林安: 没有，还在床上呢。昨天吃了好多，不想起来。|No, still in bed. I ate so much yesterday. I don't want to get up.
+陈雨欣: 快起来！奶奶问你今天还来不来吃饭。|Come on, get up! Grandma wants to know if you're coming to eat again today.
+林安: 还吃？昨天的菜还没吃完吗？|Eat again? Isn't last night's food gone yet?
+陈雨欣: 还有好多呢！王浩还没回来，你不来，谁吃啊？|There's still so much! Wang Hao isn't back yet, so if you don't come, who's going to eat it?
+林安: 那好吧。我先出去给奶奶买点儿水果。|All right, then. I'll go out first and get your grandma some fruit.
+陈雨欣: 今天很多店都不开，你来就好。|A lot of stores are closed today. Just bring yourself.
+林安: 那我拿着昨天的红包来，给奶奶。|Then I'll bring yesterday's red envelope and give it back to her.
+陈雨欣: 别！那你回去的时候，衣服里就有两个红包了！|Don't! You'll go home with two of them in your coat!
+? 林安为什么不想起来？|Why doesn't Alex want to get up?
+- 外面太冷|It's too cold out
+- 他病了|He's sick
++ 他昨天吃得太多|He ate too much yesterday
+= 昨天吃了好多，不想起来. Here 好多 means "so much".
+? 陈雨欣为什么给他打电话？|Why is Yuxin calling?
++ 请他来吃饭|To invite him over to eat
+- 让他买水果|To ask him to buy fruit
+- 问他红包在哪儿|To ask where the red envelope is
+= 奶奶问你今天还来不来吃饭. The fruit is his own idea.
+? 他把红包给奶奶，会怎么样？|What would happen if he gave the red envelope back?
+- 奶奶会很高兴|Grandma would be happy
++ 奶奶会再给他一个|Grandma would give him another one
+- 雨欣会拿走|Yuxin would take it
+= 你回去的时候，衣服里就有两个红包了！ You can't win against a grandma.

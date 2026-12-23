@@ -34,7 +34,7 @@ scene: Friday. Alex is at a Xinyue Home store in the center of the city, trying 
 店员: 你站在门口干什么？客人都不进来了。|What are you doing standing in the doorway? The customers have stopped coming in.
 林安: 我在等机会，想跟他们聊聊天儿。|I'm waiting for a chance to chat with them.
 店员: 注意，你面前就有一位。|Heads up. There's one right in front of you.
-林安: 阿姨您好！您常常用勺子吗？|Hello, ma'am! Do you often use a spoon?
+林安: 阿姨您好！您常用勺子吗？|Hello, ma'am! Do you often use a spoon?
 客人: ……谁不用勺子？|…Who doesn't?
 林安: 对对对。我是说，这三把中，您最喜欢哪一把？|Right, right. I mean, of these three, which one do you like best?
 客人: 这把小的，我儿子用正好。|This small one. It's just right for my son.

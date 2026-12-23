@@ -1,0 +1,305 @@
+// Campus scenarios, third set (s-c3-…). Earlier university sets: university.txt, university-2.txt.
+
+# s-c3-firstnight
+title: 608的第一个晚上|First night in 608
+place: dorm        cat: university
+level: 1
+npc: 王浩
+background: You've been in Shanghai for five hours. Wang Hao (王浩) has just opened the door of room 608, your home for the year. You slept maybe forty minutes on the plane.
+goal: Choose a bed, get to sleep, and stay on good terms with your new roommate.
+words: 张|measure word for beds, 一样|the same, 声音|sound, 叫我|to wake me
+hint: 可以吗？ at the end turns a decision into a friendly question.
+@start 王浩: 你看，这就是我们的房间！两张床，你睡哪张？|Look, this is our room! Two beds. Which one do you want?
+> 我要大的。|Say you want the big one.|0|same|我要 to someone you met today sounds bossy. And have another look at those beds.
+> 我睡这张，可以吗？|Say you'll take this one, if that's OK.|2|hungry|You made a choice and left him room to object. 张 is for flat things: beds, tables, paper.
+> 都可以。|Say either is fine.|1|decide|Polite, but he asked because he wants you to choose. After 都可以 people often have to ask again.
+@same 王浩: 大的？哈哈，两张床一样大！|The big one? Haha, the beds are the same size!
+> 啊，对不起。那我睡这张，可以吗？|Apologize, and ask if you can take this one.|2|hungry|那 means "in that case". It moves you on without any drama.
+> 不一样，你那张大。|Insist that his is bigger.|0|hungry|You're arguing about furniture in your first five minutes. He lets it go, because he's a nice guy.
+@decide 王浩: 那你睡这张吧。那张床上都是我的衣服。|Then take this one. That bed's covered in my clothes.
+> 好，谢谢！|Say fine, and thank him.|2|hungry|Quick and easygoing. That's how the clothes stay where they are, too.
+> 你的衣服真多！|Say he has a lot of clothes!|1|hungry|Friendly teasing, and 真多 is good Chinese. With someone you've just met, add a smile.
+@hungry 王浩: 你想吃东西吗？我这儿有面包，有牛奶，还有六个鸡蛋！|Want something to eat? I've got bread, milk, and six eggs!
+> 我不想吃，谢谢你。你吃吧。|Say no thanks, and tell him to go ahead.|2|when|No, thank you, and permission for him to start. He's been looking at those eggs since you came in.
+> 不要。|Say "Don't want."|0|when|A bare 不要 pushes the food away, and him with it. Say 谢谢，我不饿 or 我不想吃，谢谢.
+> 谢谢！我吃一个鸡蛋吧。|Thank him and say you'll have one egg.|2|when|Taking a little is a good way to accept kindness. 吧 makes it relaxed.
+@when 王浩: 我一点睡觉。你呢？|I go to bed at one. How about you?
+> 你不能一点睡觉！|Tell him he can't go to bed at one!|0|asleep|It's his room as well. Say what you need, not what he can't do.
+> 我也一点。|Say one o'clock for you too.|1|asleep|You're trying to fit in, but your eyes are already closing. It's fine to be tired.
+> 我想现在睡觉，可以吗？我今天太累了。|Ask if you can go to sleep now, as you're too tired today.|2|morning|A wish, a question and a reason, all in short sentences. Nobody could mind that.
+@asleep 王浩: 林安？林安！你睡了吗？|Alex? Alex! Are you asleep?
+> 没有，我在听你说话。|Say no, you're listening.|0|morning|He asked you something two minutes ago and you didn't answer. He's laughing already.
+> 对不起，我太累了，想睡觉。|Apologize and say you're too tired and want to sleep.|2|morning|There it is. 想睡觉 would have worked the first time too.
+@morning 王浩: 好，你睡吧。我不说话了。你明天几点起床？|OK, go to sleep. I'll be quiet. What time are you getting up tomorrow?
+> 我八点起床。你能叫我吗？|Say eight, and ask if he can wake you.|2|snore|叫 is "to call", and 叫我 or 叫我起床 is how you ask for a wake-up. Good way to start trusting a roommate.
+> 八点。|Say eight.|1|snore|Correct. But he goes to bed at one, so ask him too: 你呢？
+> 明天我不起床。|Say you're not getting up tomorrow.|1|snore|A good joke on a night like this. He'll still want to know when the light goes on.
+@snore 王浩: 我想说一下……我睡觉的时候，声音有点儿大。|There's something I should mention… I'm a bit loud when I'm asleep.
+> 没关系，我听音乐睡觉。|Say it's OK, you sleep with music on.|2|end-good|You took the problem away without complaining. He'll remember that when he finds out about your own habits.
+> 你不能有声音。|Tell him he can't make any noise.|0|end-loud|Nobody can promise that. He was being honest; a little humor helps more than a rule.
+> “声音”是什么意思？|Ask what 声音 means.|2|end-learn|If a new word seems important, ask. In about five minutes you'll hear exactly what it means.
+@end-good! 王浩: 太好了！睡吧，明天我请你吃早饭。|Great! Go to sleep. Breakfast's on me tomorrow.|You sleep for nine hours. In the morning there are five eggs left, and two of them are for you.
+@end-learn! 王浩: 你现在不知道，晚上就知道了！|You don't know now, but you will tonight!|At two in the morning you understand the word 声音 perfectly. It's the first word he teaches you.
+@end-loud! 王浩: 那……我不睡了？|So… I just won't sleep?|He's joking, mostly. You both lie awake for a while. Try 没关系 first and buy earplugs tomorrow.
+
+# s-c3-building
+title: 三号楼在哪儿？|Where's Building 3?
+place: campus        cat: university
+level: 1
+npc: 同学
+background: It's ten to ten, your class is in Building 3 (三号楼), and every building on campus looks like Building 3. A student with a big backpack is standing by the gate.
+goal: Find the right Building 3 before ten.
+words: 三号楼|Building 3, 后边|behind, 宿舍|dorm, 一起|together
+hint: 请问 plus the place plus 在哪儿 gets you anywhere.
+@start 同学: 你好！你在找什么？|Hi! What are you looking for?
+> 三号楼！三号楼！|Say "Building 3! Building 3!"|0|what|She hears a place, but no question. Add 请问 and 在哪儿.
+> 你知道三号楼吗？|Ask if she knows Building 3.|1|know|Good grammar, but it only asks what she knows. You need 在哪儿.
+> 你好！请问，三号楼在哪儿？|Say hi, and ask where Building 3 is.|2|new|Greeting, 请问, place, 在哪儿. The place comes first in Chinese.
+@what 同学: 三号楼怎么了？|What about Building 3?
+> 请问，三号楼在哪儿？|Ask where it is.|2|new|Now there's something she can answer.
+> 我去。|Say "I go."|0|new|Go where, when, how? She works it out in the end. 我想去三号楼 would do it.
+@know 同学: 知道啊，三号楼很大。|I do. It's really big.
+> 对不起，我想问，三号楼在哪儿？|Say sorry, you wanted to ask where it is.|2|new|我想问 is a good way to try again when your first question missed.
+> 很大，很好！|Say big is good!|0|new|A pleasant chat about architecture, and it's eight minutes to ten.
+@new 同学: 我看一下手机……对不起，我今天也是第一天来！|Let me look at my phone… Sorry, it's my first day here too!
+> 那我去问别人。|Say you'll ask someone else, then.|1|alone|Understandable with so little time, but it sounds as if she's failed a test. Start with 没关系，谢谢.
+> 没关系，我们一起找吧！|Say no problem, let's look for it together!|2|two|没关系 takes away her embarrassment, and 一起 gives you two pairs of eyes.
+> 你为什么不知道？|Ask why she doesn't know.|0|alone|She just told you why. 为什么 plus 不 often sounds like blame.
+@alone 同学: 等一下！我找到了！三号楼，在这儿！|Wait! I've found it! Building 3, right here!
+> 太好了，谢谢你！我们一起去吧。|Say great, thank her, and suggest going together.|2|two|You made up for a cool moment in one line.
+> 你说你不知道！|Say she told you she didn't know!|0|two|She didn't, and then she looked it up for you. The word you want is 谢谢.
+@two 同学: 你看，有两个三号楼。一个是上课的，一个是学生宿舍。你去哪个？|Look, there are two Building 3s. One's for classes and one's a dorm. Which one do you want?
+> 我去三号楼。|Say you're going to Building 3.|0|sleep|They're both Building 3! After 哪个, say what makes yours different.
+> 我去上课的那个。|Say the one for classes.|2|where|上课的那个, "the one for having class". 的 lets you point at things without knowing their names.
+> 我十点有课。|Say you have class at ten.|1|where|She can guess from that, so it works. 上课的那个 answers what she asked.
+@sleep 同学: 上课，还是睡觉？|Classes, or sleeping?
+> 上课！我十点有课。|Say classes, you have one at ten.|2|where|Short and complete. The time tells her to hurry as well.
+> 我不想睡觉，谢谢。|Say you don't want to sleep, thanks.|1|where|Haha, close enough. She was asking about buildings, but now she knows.
+@where 同学: 那个楼在图书馆后边。你看见图书馆了吗？|That one's behind the library. Can you see the library?
+> 看见了。在图书馆后边，对吗？|Say you can see it, and check: behind the library, right?|2|go|You repeated the important half. 后边 comes after the landmark: 图书馆后边.
+> 图书馆在三号楼后边。|Say the library's behind Building 3.|0|go|You've turned the campus around. The landmark comes first: 三号楼在图书馆后边.
+> 看见了。|Say you can see it.|1|go|True. Repeat 在后边 as well, so that you both know you caught the part that matters.
+@go 同学: 对了，你上什么课？|By the way, what class do you have?
+> 汉语课。你也去三号楼吗？|Say Chinese class, and ask if she's going to Building 3 too.|2|end-both|One answer, one question back. You might not be the only person looking for that room.
+> 我没有时间，再见！|Say you have no time, and goodbye!|0|end-run|It's true, but cold after all that help. 谢谢你！我十点有课，再见！ takes two seconds more.
+> 汉语课。谢谢你，再见！|Say Chinese class, thank her, and say goodbye.|2|end-thanks|Answer, thanks, goodbye. Quick and still warm.
+@end-both! 同学: 对，我去三号楼找李老师。走，快点儿！|Yes, I'm going there to see Professor Li. Come on, quick!|You walk in together at nine fifty-nine. She's Professor Li's new assistant, and she tells him you're very polite.
+@end-thanks! 同学: 不客气！在图书馆后边，别忘了！|You're welcome! Behind the library, don't forget!|You find it on the first try and sit down at nine fifty-eight.
+@end-run! 同学: 你去哪儿？图书馆在那边！|Where are you going? The library's that way!|You run hard in the wrong direction and arrive at ten past ten. A slower goodbye would have been faster.
+
+# s-c3-dish
+title: 这个菜里有什么？|What's in this dish?
+place: campus        cat: university
+level: 1
+npc: 食堂阿姨
+background: The cafeteria at noon. There are fifteen dishes behind the glass, eleven of them red. You like fish and you can't take much spice. The line behind you is long.
+goal: Find out what's in a dish before it's on your tray.
+words: 菜|dish, 鱼|fish, 辣|spicy, 肉|meat, 食堂|cafeteria
+hint: …里有什么？ asks what's inside anything: a dish, a bag, a dumpling.
+@start 食堂阿姨: 同学，吃什么？后边人很多！|What'll it be? There are a lot of people behind you!
+> 这个菜里有什么？|Ask what's in this dish.|2|inside|菜里 is "in the dish". Pointing plus this question gets you through any cafeteria.
+> 我不知道。|Say you don't know.|0|hurry|Honest, but nobody can cook 我不知道. Point at something and ask.
+> 这是什么？|Ask what this is.|1|name|You'll get a name, and Chinese dish names can be poetry. 里有什么 gets you the ingredients.
+@hurry 食堂阿姨: 这个好吃，那个也好吃，都好吃！|This one's good, that one's good, they're all good!
+> 那个是什么？里边有什么？|Point at one and ask what it is and what's in it.|2|inside|Two short questions and she knows how to help.
+> 我要都好吃。|Say "I want all delicious."|0|name|都好吃 describes the dishes; it isn't one you can order. Point and say 我要这个.
+@name 食堂阿姨: 这个？这个是“鱼香肉丝”。|This one? This is "yúxiāng ròusī".
+> 我知道“鱼”！我喜欢吃鱼，我要这个。|Say you know the word for fish, you like fish, and you'll have it.|1|nofish|Good listening. Sadly, 鱼香 means "fish-fragrant": it's a seasoning, and there's no fish in it.
+> 里边有鱼吗？|Ask if there's fish in it.|2|nofish|You heard 鱼 and checked it instead of trusting it. That will save you from many surprises.
+@nofish 食堂阿姨: 哈哈，这个菜里没有鱼！有肉，也有点儿辣。|Haha, there's no fish in that one! There's meat, and it's a little spicy.
+> 没有鱼？那为什么叫“鱼”？|No fish? Ask why it's called fish, then.|1|why|Everybody asks this once, and it's good Chinese. The line behind you has heard it before.
+> 我不能吃辣的。哪个菜不辣？|Say you can't eat spicy food, and ask which dish isn't spicy.|2|mild|Your limit first, then a question she can answer with one finger.
+> 没关系，我要这个。|Say that's OK, you'll have this one.|1|hot|Brave! But she just said 辣. If that's a problem for you, say it now.
+@why 食堂阿姨: 你问我，我问谁？快说，要不要？|You're asking me? Who am I supposed to ask? Come on, do you want it or not?
+> 不要了，谢谢。哪个菜不辣？|Say no thank you, and ask which one isn't spicy.|2|mild|要不要 needs a yes or a no, and you gave one, with a 谢谢.
+> 你不知道？|Say, "You don't know?"|0|hot|She serves four hundred lunches a day. It isn't a good moment for a quiz.
+@inside 食堂阿姨: 有鸡肉，有菜，有点儿辣。你能吃辣的吗？|There's chicken and vegetables, and it's a little spicy. Can you eat spicy food?
+> 能，能，能！|Say yes, yes, yes!|0|hot|You can't, and she's about to believe you. A Shanghai cafeteria's 有点儿辣 can still be a lot.
+> 不能。哪个菜不辣？|Say no, and ask which dish isn't spicy.|2|mild|能吗？ gets 能 or 不能. Then you moved straight on to what you want.
+> 一点儿可以。|Say a little is OK.|1|hot|Sensible, but her 一点儿 and yours may be different. Asking for 不辣的 is safer.
+@hot 食堂阿姨: 你看，红的都是辣的。真的要？|Look, all the red bits are chili. Are you sure?
+> 啊，太多了！我要那个不辣的。|Say that's too much, and ask for the one that isn't spicy.|2|mild|那个不辣的, "the one that isn't spicy". Nobody minds you changing your mind before it's on the plate.
+> 真的，我要。|Say yes, really, you want it.|1|end-tears|A clear answer. Take a big glass of water with you.
+@mild 食堂阿姨: 这个鸡蛋的不辣，那个鱼也不辣。你要哪个？|This one with eggs isn't spicy, and that fish isn't either. Which do you want?
+> 我要鱼，谢谢阿姨！|Ask for the fish, and thank her.|2|end-fish|Real fish this time. 谢谢阿姨 is a warm way to finish.
+> 我要不辣。|Say "I want not spicy."|0|end-egg|You need 的 to make it a thing: 不辣的. And here both of them are, so choose one.
+> 两个都要。|Say you'll have both.|2|end-both|两个都要 is what a hungry local says. 都 comes after the things and before the verb.
+@end-fish! 食堂阿姨: 好，这个里边有鱼，真的鱼！|There you go. This one has fish in it. Real fish!|You get fish that is fish. Tomorrow you'll know what to ask before the red bits land on your rice.
+@end-both! 食堂阿姨: 能吃！好，多吃点儿！|You can eat! Good, get it down you!|Two dishes, no tears, fourteen yuan. She now calls you "the one who asks about fish".
+@end-egg! 食堂阿姨: 好，鸡蛋的，给你！下一个！|Fine, the eggs. Here! Next!|She chose for you, and it's tomato and egg, which almost everyone likes. Next time point and say 我要这个.
+@end-tears! 食堂阿姨: 同学，你怎么哭了？|Hey, why are you crying?|You finish half of it and three glasses of water. The words to remember are 我不能吃辣的.
+
+# s-c3-bike
+title: 你的车能借我吗？|Borrowing a bike
+place: dorm        cat: university
+level: 1
+npc: 王浩
+background: You need to be at a clinic across campus in fifteen minutes. Wang Hao owns a bike. He also still has your umbrella.
+goal: Borrow the bike, learn what's wrong with it, and say when you'll bring it back.
+words: 自行车|bicycle, 借|to borrow or lend, 钥匙|key, 雨伞|umbrella, 还|to give back
+hint: 车 can be a car, a bus or a bike. 自行车 is only a bike.
+@start 王浩: 你怎么跑来跑去？要去哪儿？|Why are you running around like that? Where are you going?
+> 我要你的车。|Say you want his car/bike.|0|car|我要 means you want to have it, maybe forever. For a loan use 借: 能借我一下吗？
+> 我要去学校医院。你的自行车能借我吗？|Say you're going to the campus clinic, and ask if you can borrow his bike.|2|when|Reason first, then the favor. 能借我吗？ is short, friendly and complete.
+> 我去医院。|Say you're going to the hospital.|1|sick|You answered him, but he'll worry, and he still doesn't know about the bike.
+@car 王浩: 我的车？我没有车啊！我还不会开车呢。|My car? I don't have a car! I can't even drive.
+> 不是，是你的自行车。能借我一下吗？|Say no, his bicycle, and ask if you can borrow it for a bit.|2|when|You cleared up the word and softened the request. 一下 makes it small.
+> 有，在楼下！|Say he does, it's downstairs!|1|when|He gets it after a moment. The word 自行车 would have saved you both the moment.
+@sick 王浩: 你生病了？我和你一起去！|Are you sick? I'll come with you!
+> 没有，我去拿药。我能借一下你的自行车吗？|Say no, you're picking up some medicine, and ask to borrow his bike.|2|when|You calmed him down and then asked. That's the right order.
+> 不要，你的车给我。|Say no, give me your bike.|0|when|He offered to come with you, and he got an order back. Start with 没事，谢谢你.
+@when 王浩: 可以啊！你什么时候还我？|Sure! When will you bring it back?
+> 我不知道。|Say you don't know.|0|need|He's not worried yet, but that answer could change it. Give him a time, even a rough one.
+> 下午三点以前还你。|Say you'll give it back before three this afternoon.|2|problem|A time makes you easy to trust. 还 is read huán here, "give back".
+> 很快！|Say very soon!|1|need|Friendly, but 很快 can be an hour or a week. You know this from your umbrella.
+@need 王浩: 我五点要去打球，没有车不行。|I've got a game at five and I can't get there without it.
+> 好，三点以前还你，没问题。|Say OK, you'll return it before three, no problem.|2|problem|He told you his limit, and your time is safely inside it.
+> 你可以走路。|Tell him he can walk.|0|problem|It's his bike! Even as a joke it's risky before you have the key.
+@problem 王浩: 给你钥匙。这个车有一个小问题……|Here's the key. The bike has one small problem…
+> 没关系，我走了！|Say never mind, and leave!|0|stop|A small problem with a bike can become a big problem on a hill. Let him finish.
+> 什么问题？|Ask what the problem is.|2|brake|Two words that may save your knees.
+> 你的东西都有问题。|Say all his things have problems.|1|brake|He laughs, since it's true. Now listen to the answer.
+@stop 王浩: 等一下！你还没听我说呢！|Wait! You haven't heard what it is yet!
+> 对不起，你说。什么问题？|Apologize, and ask what the problem is.|2|brake|你说 gives him back his turn. It's one of the most useful little phrases there is.
+> 我没有时间听。|Say you don't have time to listen.|0|end-wall|You save ten seconds. The bike will use them later.
+@brake 王浩: 它能走，不能停。你慢慢骑，用脚停。|It goes, but it doesn't stop. Ride slowly, and stop with your feet.
+> 那我不骑了，我走路去。谢谢你！|Say you won't ride it, then. You'll walk, and thank him.|2|umbrella|Safe and polite. 不骑了 means you've changed your mind.
+> 好，我慢慢骑，用脚停。|Repeat: ride slowly, stop with your feet.|2|umbrella|You repeated the two things that matter. Wang Hao calls this a feature.
+@umbrella 王浩: 好！哦，今天下雨，你有雨伞吗？|OK! Oh, it's raining today. Have you got an umbrella?
+> 我的雨伞在你那儿！|Say your umbrella's with him!|2|end-umbrella|在你那儿, "at your place" or "with you", is just right, and the facts are on your side.
+> 没有。|Say no.|1|end-wet|True, and a little sad. Do you remember who has yours? 我的雨伞在你那儿.
+@end-umbrella! 王浩: 啊……对！我找一下……你先用我的帽子吧！|Uh… right! Let me look… Use my hat for now!|You get to the clinic on time in a Harbin winter hat. You bring everything back before three. Your umbrella doesn't come back yet.
+@end-wet! 王浩: 我也没有。你快去吧！|I don't have one either. Off you go!|You get there on time and very wet, and remember on the way that your umbrella is under his bed.
+@end-wall! 旁白: 两分钟以后，你知道是什么问题了。|Two minutes later, you find out what the problem is.|The bike has no brakes and the library has a very soft hedge. You're fine. Always ask 什么问题？
+
+# s-c3-wifi
+title: 怎么上网？|Getting on the Wi-Fi
+place: dorm        cat: university
+level: 1
+npc: 宿管阿姨
+background: You've had no internet in the dorm for a day. The login page wants two things and you can read neither. The dorm supervisor at the front desk has helped a hundred students this week.
+goal: Get your login number and password, type them correctly, and get online.
+words: 上网|to go online, 学号|student number, 密码|password, 幺|one (when reading out numbers)
+hint: When people read out long numbers, 1 is often yāo (幺) and not yī, because yī sounds like qī.
+@start 宿管阿姨: 同学，有事吗？|Yes? Can I help you?
+> 阿姨好！我不能上网，怎么办？|Say hello, say you can't get online, and ask what to do.|2|number|A greeting, the problem and a request for help. 阿姨好 works well with dorm staff.
+> 我没有网。|Say you have no net.|1|fish|People do say this, and she'll understand. 我不能上网 is clearer about what's wrong.
+> 你的网坏了！|Tell her that her internet's broken!|0|fish|She didn't build it. And it isn't broken: you just haven't logged in.
+@fish 宿管阿姨: 网没坏，别的同学都能上。你看见“学号”和“密码”了吗？|It's working, everyone else is online. Can you see "xuéhào" and "mìmǎ"?
+> 看见了，但是我不知道是什么意思。|Say you see them, but don't know what they mean.|2|number|You told her exactly where you're stuck.
+> 没看见。|Say you don't see them.|0|number|They're the only two words on the page. If you can't read something, show her: 您看一下.
+@number 宿管阿姨: 学号就是你的学生号，在学生证上。你有吗？|The "xuéhào" is your student number. It's on your student card. Do you have one?
+> 有。是这个吗？|Say yes, and ask if it's this one.|2|read|Showing it and asking 是这个吗？ is better than guessing. There are three long numbers on that card.
+> 我是学生。|Say you're a student.|0|card|She believes you! 学生证 is the card, and 学号 is the number on it.
+> 我的手机号可以吗？|Ask if your phone number will do.|1|card|Clear and polite, but it's a different 号. 学号 is the number your school gave you.
+@card 宿管阿姨: 不是。你看，这个小本子，上边有你的照片。|No. Look, this little booklet, with your photo on it.
+> 啊，有！是这个吗？|Say oh, you do have that, and ask if this is it.|2|read|She described it, you found it. Teamwork.
+> 照片不好看。|Say the photo isn't nice.|1|read|Nobody's is. She smiles and points at the number herself.
+@read 宿管阿姨: 好，你听：二五幺零七三。|Good, listen: two five yāo zero seven three.
+> 二五七零七三？|Repeat: two five seven zero seven three?|1|yao|Checking was right! It's 幺, though: 1. This mix-up is exactly why people say yāo.
+> 对不起，“幺”是几？|Say sorry, and ask what number yāo is.|2|yao|You put your finger on the one word you didn't know. 是几？ asks for a number.
+> 好，我知道了。|Say OK, you've got it.|0|wrong|Did you? One wrong digit and the page says no. Repeat numbers back every time.
+@wrong 宿管阿姨: 你看，手机说“不对”。你写的是几？|See, your phone says "incorrect". What did you put?
+> 二五七零七三。不对吗？|Read out what you typed, and ask if it's wrong.|2|yao|Now she can hear the mistake. Saying it aloud is faster than trying ten times.
+> 手机不好。|Say the phone's no good.|0|yao|The phone is innocent. Read her the number.
+@yao 宿管阿姨: “幺”就是一。二、五、一、零、七、三。|"Yāo" just means one. Two, five, one, zero, seven, three.
+> 知道了，是一，不是七。谢谢您！密码呢？|Say you see, it's one and not seven. Thank her and ask about the password.|2|password|是…，不是… shows her you've got it, and 密码呢？ moves on to the next thing.
+> 为什么不说“一”？|Ask why people don't just say yī.|1|password|A good question: yī and qī sound alike on the phone. She has only one answer, though.
+@password 宿管阿姨: 密码是你的生日。你是哪天生日？|The password's your birthday. When's your birthday?
+> 您为什么问我的生日？|Ask why she's asking about your birthday.|0|birthday|She just told you: it's the password. You caught the question but not the sentence before it.
+> 密码是我的生日？好，我写一下。|Check that the password's your birthday, and say you'll type it in.|2|online|You repeated the key fact and didn't read your password out to the whole lobby. Smart.
+> 三月五号。|Say March fifth.|1|online|A correct date. But that's your password now, and there are six people behind you.
+@birthday 宿管阿姨: 不是我想知道，是手机想知道！|It's not me who wants to know, it's your phone!
+> 啊，对不起！我写一下。|Say oh, sorry, and type it in.|2|online|One small laugh and you're nearly there.
+> 我不想说。|Say you don't want to tell.|1|online|That's fine, you don't have to say it aloud. Just type it.
+@online 宿管阿姨: 好了吗？能上网了吗？|Done? Are you online?
+> 能了！谢谢阿姨，太好了！|Say yes, thank her, and say that's great!|2|end-good|能了, "now I can". The 了 says things have changed.
+> 能。再见。|Say yes, and goodbye.|1|end-ok|The internet's back and your manners have gone offline. Add a 谢谢.
+@end-good! 宿管阿姨: 不客气！别玩太晚啊，十一点睡觉！|You're welcome! Don't stay up playing on it. Bed at eleven!|You're online, you know what 幺 is, and the most powerful person in the building likes you.
+@end-ok! 宿管阿姨: 哎，学生证！你的学生证还在我这儿！|Hey, your card! I've still got your student card!|You're online, and back at her desk ten seconds later. A slower goodbye would have included the card.
+
+# s-c3-anyone
+title: 这儿有人吗？|Is anyone sitting here?
+place: campus        cat: university
+level: 1
+npc: 同学
+background: The cafeteria at ten past twelve. You're holding a tray of hot soup and there's one empty chair in sight, with a bag on it.
+goal: Get a seat, share a table with a stranger, and leave politely.
+words: 有人|taken (there's someone), 坐|to sit, 汤|soup, 慢慢吃|take your time eating
+hint: 有人 can mean "somebody's here" or "this seat's taken". An empty chair can 有人.
+@start 旁白: 食堂里人很多。这儿有一把椅子，椅子上有一个书包。|The cafeteria's packed. There's one chair here, and there's a backpack on it.
+> 这是谁的书包？|Ask whose backpack this is.|1|bag|It works, but it sounds as if the bag is in trouble. 这儿有人吗？ is the usual question.
+> 你好，这儿有人吗？|Say hi, and ask if the seat's taken.|2|taken|The phrase to know in every cafeteria, library and train station in China.
+> 我要坐这儿。|Say you want to sit here.|0|taken|You're telling, not asking. With a stranger's bag on the chair, ask first.
+@bag 同学: 我的。怎么了？|Mine. Why?
+> 对不起，请问这儿有人吗？|Say sorry, and ask if the seat's taken.|2|taken|Now it's a request and no longer an investigation.
+> 椅子是坐的，不是放书包的。|Say chairs are for sitting on, not for bags.|0|taken|Correct, and a bad start to a lunch. You'd like something from this person.
+@taken 同学: 有人，他去买饭了。|It's taken. He's gone to get his food.
+> 没有人啊，我看了！|Say there's nobody there, you looked!|0|empty|有人 here means "someone has this seat". You're arguing about a person who's buying rice.
+> 好的，谢谢。|Say OK, thanks.|1|soup|Polite, and it's the right end to the question. The soup is still hot, though. Is there another seat nearby?
+> 好的。那边有人吗？|Say OK, and ask about the seat over there.|2|soup|You accepted the answer and asked the next question. 那边 is "over there".
+@empty 同学: 他在那边，你看。他一会儿就来。|He's over there, look. He'll be here in a minute.
+> 啊，不好意思，我知道了。|Say oh, sorry, you understand now.|2|soup|不好意思 is right for a small misunderstanding like this.
+> 那我坐一会儿，他来了我走。|Say you'll sit for a bit and leave when he comes.|1|soup|Good Chinese, and some people would say yes. With hot soup it means moving twice.
+@soup 旁边的同学: 同学，你坐这儿吧！我拿走我的书包。|Hey, sit here! I'll move my bag.
+> 太好了，谢谢你！|Say great, and thank him.|2|food|Take the kindness quickly. The soup is getting heavy.
+> 你不走吗？|Ask, "You're not leaving?"|0|food|You mean "do you mind sharing?", but it sounds as if you'd like the table to yourself. Just say 谢谢.
+> 我一个人，可以吗？|Say it's just you, and ask if that's OK.|2|food|一个人 tells him how many are coming. It's a thoughtful thing to say with a small table.
+@food 旁边的同学: 没事。你吃的是什么？真香！|No problem. What's that you're eating? It smells great!
+> 这是牛肉面。你吃什么？|Say beef noodles, and ask what he's having.|2|name|Answer and ask back. Food is the safest topic in the country.
+> 这是我的。|Say it's yours.|0|name|He doesn't want to take it! He asked what it is: 这是什么 needs a name.
+> 我不知道叫什么，但是很好吃。|Say you don't know what it's called, but it's good.|2|name|Honest and friendly, and now he can tell you the name. That's how you learn a menu.
+@name 旁边的同学: 你汉语真好！你来上海多久了？|Your Chinese is really good! How long have you been in Shanghai?
+> 我来了两个星期了。你呢？|Say two weeks now, and ask him.|2|leave|The second 了 says "so far". And 你呢？ keeps lunch going.
+> 我很好，谢谢。|Say you're fine, thanks.|0|leave|That's the answer to a different question. 多久 asks how long.
+> 两个星期。|Say two weeks.|1|leave|Right, and a bit short. Give him something back: 你呢？
+@leave 旁边的同学: 我要去上课了。你慢慢吃！|I have to go to class. Take your time!
+> 我吃得不慢！|Say you don't eat slowly!|0|end-slow|慢慢吃 isn't about your speed. It's what you say when you leave the table first: enjoy the rest of your meal.
+> 好，再见！|Say OK, bye!|2|end-bye|Simple and right. When you're the one leaving, you can say 慢慢吃 too.
+> 你也慢慢吃！|Tell him to take his time too!|1|end-funny|Sweet, but his bowl's empty. The person who leaves says it; you say 再见 or 慢走.
+@end-bye! 旁边的同学: 再见！我天天中午都坐这儿。|Bye! I sit here every day at lunchtime.|You got a seat, a chat and an open invitation. Tomorrow you'll ask 这儿有人吗？ with a smile.
+@end-funny! 旁边的同学: 哈哈，我吃好了！明天见！|Haha, I'm finished! See you tomorrow!|He tells the story to his roommates, kindly. Tomorrow he keeps a seat for you.
+@end-slow! 旁边的同学: 不是，不是，我是说……没事，再见！|No, no, I meant… never mind, bye!|He leaves a little confused. Now you know what 慢慢吃 is for, and you'll hear it tomorrow.
+
+# s-c3-mom
+title: 王浩的妈妈来电话了|Wang Hao's mom is on the phone
+place: dorm        cat: university
+level: 1
+npc: 王浩的妈妈
+background: Wang Hao is in the shower. His phone rings and he shouts at you to pick up: it's his mother in Harbin. You've never spoken to her.
+goal: Tell her where he is, answer her questions, and pass on the message.
+words: 洗澡|to take a shower, 阿姨|auntie, 多穿|to wear more, 哈尔滨|Harbin
+hint: A friend's mother is 阿姨. Start with 阿姨好.
+@start 王浩的妈妈: 喂？浩浩，你吃饭了吗？|Hello? Haohao, have you eaten?
+> 我不是浩浩。|Say you're not Haohao.|1|who|True, and she might panic a little. Say who you are as well.
+> 阿姨好！我是林安，王浩的室友。|Say hello, and that you're Lin An, Wang Hao's roommate.|2|where|Greeting, name, connection. In three seconds she knows she's in good hands.
+> 吃了。|Say you've eaten.|0|who|You answered as if you were her son, and she's known that voice for twenty-one years.
+@who 王浩的妈妈: 你是谁？你怎么有浩浩的手机？|Who are you? How come you have Haohao's phone?
+> 对不起，阿姨！我是他的室友林安。|Apologize, and say you're his roommate, Lin An.|2|where|阿姨 and 室友 make everything all right again.
+> 是他给我的。|Say he gave it to you.|0|where|She's imagining all sorts of things now. Your name is what she needs.
+@where 王浩的妈妈: 哦，林安！我知道你！浩浩在哪儿呢？|Oh, Lin An! I know about you! Where's Haohao?
+> 他在洗澡。您等一下，可以吗？|Say he's in the shower, and ask if she can hold on.|2|study|在 plus a verb is what he's doing now. 您 is right for a friend's mother.
+> 他在。|Say he's in.|1|study|In what? He's here, but he can't talk. 他在洗澡 tells her the rest.
+> 他不在。|Say he's not here.|0|study|He's three meters away, singing. She can hear him, too.
+@study 王浩的妈妈: 没事，我和你说。浩浩现在学习忙吗？|That's OK, I'll talk to you. Is Haohao busy with his studies?
+> 他不学习，他天天玩手机。|Say he doesn't study, he's on his phone every day.|0|trouble|It may be a little bit true, but he has to live with her and you have to live with him.
+> 他很忙，他天天打球。|Say he's very busy, he plays ball every day.|2|weather|True, kind and complete: he is a sports student, after all. She laughs.
+> 我不知道。|Say you don't know.|1|trouble|Safe for you, but mothers hear a lot in 我不知道.
+@trouble 王浩的妈妈: 啊？他是不是不上课？|What? Is he skipping class?
+> 没有没有，他天天都去上课。|Say no, no, he goes to class every day.|2|weather|A quick double 没有没有 is what people really say to calm someone. And it's true.
+> 有时候不去。|Say sometimes he doesn't go.|0|weather|You'll be hearing about this from Wang Hao tonight. Some questions belong to him.
+@weather 王浩的妈妈: 那就好。上海冷不冷？你们穿得多吗？|That's good. Is it cold in Shanghai? Are you two dressed warmly?
+> 不太冷，我们都穿得很多。您那儿冷吗？|Say it's not too cold, you're both well wrapped up, and ask about her weather.|2|visit|You answered both questions and asked one back. Asking about her makes you a favorite.
+> 我是芝加哥人，我不怕冷！|Say you're from Chicago, you're not afraid of the cold!|2|visit|Funny and true, and Harbin respects that. 不怕冷 is a point of pride up there.
+> 阿姨，您问了很多问题。|Tell her she's asked a lot of questions.|0|visit|Mothers from Harbin to Chicago ask these. 穿得多吗？ means "I care about you two".
+@visit 王浩的妈妈: 好孩子！明年和浩浩一起来哈尔滨，阿姨给你做饺子！|Good kid! Come to Harbin with Haohao next year, and I'll make you dumplings!
+> 谢谢阿姨！我很喜欢吃饺子！|Thank her, and say you love dumplings!|2|message|Warm and simple. You've accepted the feeling without fixing a date.
+> 几月几号？|Ask what month and day.|0|message|An invitation like this is mostly affection. Say thank you now; the date can wait.
+> 不用，不用。|Say no need, no need.|1|message|You're trying to be modest, but it can sound as if you don't want to come. 谢谢阿姨 is enough.
+@message 王浩的妈妈: 林安，你和浩浩说，明天给妈妈打电话，好吗？|Lin An, tell Haohao to call his mom tomorrow, OK?
+> 好的，明天给您打电话。阿姨再见！|Say OK, he'll call you tomorrow, and goodbye.|2|end-good|You repeated the message, so nothing gets lost, and said goodbye properly.
+> 他在这儿，我给他手机！|Say he's here now, and take him the phone!|0|end-wet|He's in the shower! It's a video call, too. Think about it.
+> 好。|Say OK.|1|end-short|Fine, but she'd feel better if she heard the message back: 明天给您打电话.
+@end-good! 王浩的妈妈: 好，好！你们早点儿睡觉！|Good, good! Get to bed early, you two!|You pass on the message. A week later a box of Harbin sausage arrives, and your name is on it before his.
+@end-short! 王浩的妈妈: 好，再见！你多吃点儿啊！|OK, bye! And eat more, you hear?|You remember the message at midnight. Wang Hao calls her at seven the next morning, and she's been up since five.
+@end-wet! 王浩: 林安！你在做什么？出去！|Alex! What are you doing? Get out!|His mother laughs so hard she forgets why she called. He doesn't speak to you until breakfast.

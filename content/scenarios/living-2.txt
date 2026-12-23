@@ -106,7 +106,7 @@ hint: Guards are doing their job, not picking on you. A greeting first makes eve
 > 那我不知道了。|Say you don't know, then.|0|unsure|Don't give up over one word. You had the right number.
 > 不是八楼，是八号楼，对不起。|Correct yourself: not the eighth floor, Building 8.|2|know|不是……，是…… is the neatest way to correct yourself.
 @unsure 保安: 那你给你朋友打个电话吧。|Then give your friend a call.
-> 好，我现在打。……他说是八号楼。|Call her and report that it's Building 8.|2|know|You took his suggestion and passed on the answer.
+> 好，我现在打。……他说是八号楼。|Call him and report that it's Building 8.|2|know|You took his suggestion and passed on the answer.
 > 他很忙，我不想打电话。|Say he's busy and you don't want to call.|0|end-out|He's expecting you for dinner. A call is far less trouble to him than an empty chair.
 @know 保安: 他知道你今天来吗？|Does he know you're coming today?
 > 知道，他请我来吃晚饭。|Say yes, he's invited you to dinner.|2|phone|知道 answers him, and the reason makes everything clear. 请 here means "invite".
@@ -336,7 +336,7 @@ level: 2
 npc: 志愿者阿姨
 background: You've brought one big bag of everything down to the compound's trash point. A retired volunteer is standing next to the bins, and she has noticed.
 goal: Sort your trash with the volunteer's help and find out when you can bring it.
-words: 垃圾|trash, 袋子|bag, 扔|throw away, 倒|pour out, 干垃圾|residual (dry) waste, 湿垃圾|food (wet) waste, 志愿者|volunteer
+words: 垃圾|trash, 袋子|bag, 扔|throw away, 倒出来|pour out, 干垃圾|residual (dry) waste, 湿垃圾|food (wet) waste, 志愿者|volunteer
 hint: In Shanghai food waste goes in loose, and the bag goes in the dry bin. Asking before you throw is always welcome.
 @start 志愿者阿姨: 哎，小伙子，等一下！你这个袋子里是什么垃圾？|Hey, young man, hang on! What sort of trash is in your bag?
 > 阿姨好！什么都有，我不太会分。|Say hello, admit it's a bit of everything, and that you're not good at sorting.|2|open|Asking for help is the best strategy here. Volunteers would much rather teach you than tell you off.
@@ -725,7 +725,7 @@ hint: Say which tooth, what sets it off and how long it's been going on.
 @which 牙医: 哪颗牙？什么时候最疼？|Which tooth? When does it hurt most?
 > 右边最里面这颗，吃东西的时候最疼。|Say the last one on the right, and that it's worst when you eat.|2|look|颗 is the measure word for teeth, and you've answered both parts.
 > 都疼。|Say they all hurt.|0|look|Pain does spread, but try to point to where it started: 是从这儿开始疼的.
-@look 牙医: 张嘴，我看看。……是智齿，已经发炎了。平时刷牙刷得到里面吗？|Open wide, let me see. … It's a wisdom tooth, and it's inflamed. Do you reach right to the back when you brush?
+@look 牙医: 张嘴，我看看。……是智齿，已经发炎了。平时刷牙，能刷到里面吗？|Open wide, let me see. … It's a wisdom tooth, and it's inflamed. Do you reach right to the back when you brush?
 > 刷得到，每天刷三次，每次十分钟。|Say yes, three times a day, ten minutes each time.|0|truth|She's looking straight at the evidence. No dentist in the world believes this one.
 > “智齿”是哪颗牙？|Ask which tooth a 智齿 is.|2|explain|Good question. A word you'll only need once or twice in your life, but today's the day.
 > 说实话，里面经常刷不到。|Admit that you often don't reach the back.|2|option|刷不到: you brush, but don't get there. An honest, precise potential complement.
@@ -813,7 +813,7 @@ level: 4
 npc: 客服
 background: The washing machine stopped halfway through, full of water and all of 王浩's sports clothes. You call the manufacturer's service line.
 goal: Describe the fault, try what they suggest and book a repair if it's needed.
-words: 客服|customer service, 转|spin or turn, 排水|drain, 过滤网|filter, 拧|twist or screw, 保修期|warranty period, 上门费|service charge
+words: 客服|customer service, 不转了|won't spin, 排水|drain, 过滤网|filter, 拧|twist or screw, 保修期|warranty period, 上门费|service charge
 hint: Say what it was doing when it stopped and what it's doing now.
 @start 客服: 您好，很高兴为您服务。请问有什么问题？|Hello, how may I help you today?
 > 你们的洗衣机质量太差了！|Say their washing machines are terrible quality!|0|sorry|She didn't build it. You'll get a scripted apology and lose two minutes.

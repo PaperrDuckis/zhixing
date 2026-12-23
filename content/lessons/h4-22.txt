@@ -1,0 +1,61 @@
+## a
+scene: Ten o'clock on the night before the launch. The tea shop has closed, but Alex is still sitting there with his script.
+陈叔叔: 这么晚了，还不回去睡觉？|It's this late and you're still not going home to bed?
+林安: 睡不着。稿子我背了二十遍，仍然会忘。|I can't sleep. I've gone over this script twenty times and I still forget it.
+陈叔叔: 紧张很正常。我第一次面对手机，准备了三天，就说出来一句“这个是茶”。|Being nervous is normal. The first time I faced that phone, I'd prepared for three days, and all I got out was "This is tea."
+林安: 可是您后来成功了啊。|But you made it in the end.
+陈叔叔: 前十次，有八次都是失败的。有一回我讲了半个小时，才发现手机没打开。|Of the first ten, eight were failures. Once I talked for half an hour before I found out the phone wasn't on.
+林安: 啊？那怎么办？|What? What did you do?
+陈叔叔: 重新讲一遍呗。第二遍往往比第一遍好。|Did it all over again. The second time usually goes better than the first.
+林安: 要是明天也出问题呢？|What if something goes wrong tomorrow too?
+陈叔叔: 肯定会出问题。你放心吧。|Something definitely will. So relax.
+旁白: 这时候，林安的手机响了，是刘杰。|Just then Alex's phone rings. It's Liu Jie.
+刘杰: 你也没睡？正好！明天的过程，我又重新写了一遍。细是细，就是有点儿长。|You're up too? Perfect! I've rewritten the plan for tomorrow. It's thorough, all right, it's just a little long.
+林安: 多长？|How long?
+刘杰: 二十六页。|Twenty-six pages.
+? 陈叔叔第一次直播怎么样？|How did Uncle Chen's first livestream go?
+- 一下就成功了|It was an instant success
++ 他只说出来一句话|He managed only one sentence
+- 他忘了打开手机|He forgot to turn on the phone
+= 就说出来一句“这个是茶”. The phone that wasn't on was another time.
+? 陈叔叔为什么说“你放心吧”？|Why does Uncle Chen tell him to relax?
++ 出问题很正常，不用怕|Things always go wrong, so there's no need to fear it
+- 明天什么问题都不会有|Nothing will go wrong tomorrow
+- 他明天会来帮忙|He'll come and help tomorrow
+= 肯定会出问题: his point is that you simply do it again.
+? 刘杰写的计划怎么样？|What is Liu Jie's plan like?
+- 又短又清楚|Short and clear
+- 很乱，看不懂|A mess nobody can follow
++ 很细，但是太长了|Thorough, but too long
+= 细是细，就是有点儿长: twenty-six pages of it.
+## c
+scene: Two days after the launch, Alex calls Mr. Zhao at the factory with good news and one small request.
+林安: 赵师傅，两天卖了三千四百个！其中绿色的，第一天中午就没了！|Mr. Zhao, we sold thirty-four hundred in two days! And the green ones were gone by noon on day one!
+赵师傅: 我知道！全厂都看了新闻，你的照片就贴在我们食堂里！|I know! The whole factory saw the news. Your picture's up in our cafeteria!
+林安: 啊？……赵师傅，我想跟您商量一下，绿色的能不能稍微多做一点儿？|What? … Mr. Zhao, I wanted to ask, could you make slightly more of the green?
+赵师傅: 多做多少？|How many more?
+林安: 三千个。|Three thousand.
+赵师傅: 三千个算“稍微”？！|You call three thousand "slightly"?!
+林安: 原来定的一万个不变，把其中三千个换成绿色就行。|The ten thousand we agreed on stays the same. Just switch three thousand of them to green.
+赵师傅: 说得简单！换一次颜色，机器得全洗一遍，温度也得再调。|Easy for you to say! Every time we change colors, we have to wash out the whole machine and reset the temperature.
+旁白: 林安没有说话。五秒，十秒……|Alex doesn't say anything. Five seconds, ten…
+赵师傅: 喂？小林？信号又不好了？|Hello? Alex? Is the signal bad again?
+林安: 信号好是好，就是我在等您算时间。|The signal's fine. It's just that I'm waiting for you to work out the timing.
+赵师傅: 哈哈，跟你们经理学的吧！结果每次都是我让步。行，十月二十号，三千个绿的！|Haha, you learned that from your manager! And every time I end up being the one who gives in. All right, October 20, three thousand green ones!
+林安: 太谢谢您了！|Thank you so much!
+赵师傅: 再说，我爱人也要一个绿的。你给我留好了！|Besides, my wife wants a green one too. Make sure you save me one!
+? 林安想请赵师傅做什么？|What does Alex want Mr. Zhao to do?
+- 一共多做一万个|Make ten thousand extra
++ 把三千个换成绿色|Switch three thousand to green
+- 把价格降低一点儿|Lower the price a little
+= 原来定的一万个不变，把其中三千个换成绿色就行.
+? 换颜色为什么麻烦？|Why is changing colors a hassle?
+- 绿色的材料太贵|Green material costs too much
+- 工人不喜欢绿色|The workers don't like green
++ 要洗机器，还要再调温度|The machine has to be washed and the temperature reset
+= 机器得全洗一遍，温度也得再调.
+? 林安为什么不说话？|Why does Alex go silent?
++ 他在学周经理的办法|He's using Manager Zhou's method
+- 电话信号不好|The phone signal is bad
+- 他不知道说什么|He doesn't know what to say
+= 跟你们经理学的吧！ The silence worked in Ningbo, and it works again.

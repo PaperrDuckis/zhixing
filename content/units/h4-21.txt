@@ -32,9 +32,9 @@ Say what you see in a painting, and what you think of it
 桥|qiáo|n|bridge|过了桥就是老城，那边的房子都不超过三层。|The old town is just over the bridge. None of the houses there are more than three stories high.|过桥, 一座桥, 大桥
 功夫|gōngfu|n|kung fu; skill; time and effort|这碗面看着简单，其实很花功夫。|This bowl of noodles looks simple, but it actually takes a lot of work.|中国功夫, 花功夫, 功夫茶
 首|shǒu|mw|for songs and poems|这首歌一响，全车的人都跟着唱起来了。|As soon as this song came on, everyone in the car started singing along.|一首歌, 两首诗
-首都|shǒudū|n|capital city|很多人以为澳大利亚的首都是悉尼，其实不是。|A lot of people think Sydney is the capital of Australia, but it isn't.|中国的首都, 首都机场
+首都|shǒudū|n|capital city|我第一次去首都，先看的不是长城，是早上的公园。|The first time I went to the capital, what I saw first wasn't the Great Wall. It was a park in the morning.|中国的首都, 首都机场
 为1|wéi|v|(written) to be; as|他以书为友，家里连厨房都放着书。|Books are his friends. Even his kitchen has books in it.|成为, 以此为例, 分为三种
-叫作|jiàozuò|v|to be called; to be known as|这种点心叫作“老婆饼”，可是里面没有老婆。|This pastry is called "wife cake," but there's no wife in it.|被叫作, 叫作什么
+叫作|jiàozuò|v|to be called; to be known as|村口那座桥叫作“回家桥”，过了桥就到家了。|The bridge outside the village is called Homecoming Bridge. Once you're over it, you're home.|被叫作, 叫作什么
 之中|zhīzhōng|n|among; in the middle of|三个孩子之中，老二最像爸爸。|Of the three children, the middle one is the most like Dad.|朋友之中, 在忙乱之中
 当时|dāngshí|n|at that time; then|当时没觉得有多难，现在想想真有点儿后怕。|It didn't seem that hard at the time. Looking back, it's a little scary.|当时的情况, 当时我还小
 感人|gǎnrén|adj|touching; moving|这部动画片太感人了，爸爸看得一直擦眼镜。|The cartoon was so touching that Dad kept wiping his glasses.|感人的故事, 很感人
@@ -56,8 +56,8 @@ Say what you see in a painting, and what you think of it
 苏菲: 真美！你们看，桥上那么多人，都在往下看。|It's beautiful! Look at all those people on the bridge. They're all looking down.
 林安: 因为那条船快撞到桥了！这个人在喊，那个人在扔绳子……哎，这个人什么也不管，坐在那儿吃面！|Because that boat's about to hit the bridge! This man's shouting, that one's throwing a rope… Hey, this guy doesn't care at all. He's just sitting there eating noodles!
 李老师: 你看，没看说明，你已经看了五分钟了。这是新画的，原来的那幅在首都，叫作《清明上河图》。|You see? Without reading any label, you've been looking for five minutes. This is a modern copy. The original's in the capital. It's called "Along the River During the Qingming Festival."
-苏菲: 当时的人为什么要画这么多普通人？画国王不是更重要吗？|Why did people back then paint so many ordinary people? Wouldn't it be more important to paint kings?
-李老师: 这就是它的精彩之处。九百年过去了，国王的名字你们不一定知道，可是那个吃面的，你一眼就认识。|That's what's so brilliant about it. Nine hundred years have gone by. You may not know the emperor's name, but the man eating noodles you recognize at a glance.
+苏菲: 当时的人为什么要画这么多普通人？画皇帝不是更重要吗？|Why did people back then paint so many ordinary people? Wouldn't it be more important to paint emperors?
+李老师: 这就是它的精彩之处。九百年过去了，皇帝的名字你们不一定知道，可是那个吃面的，你一眼就认识。|That's what's so brilliant about it. Nine hundred years have gone by. You may not know the emperor's name, but the man eating noodles you recognize at a glance.
 旁白: 林安又往前走，在一个小杯子前面停了下来。杯子不大，白色，边上破了一块。|Alex walks on and stops in front of a small cup. It isn't big. It's white, with a chip in the rim.
 林安: 我不看说明，猜一猜……做它的人手很巧，用它的人很小心。破了还留着，说明他很喜欢它。|I'm not going to read it, I'm going to guess… Whoever made it had skilled hands, and whoever used it was careful. It got chipped and they kept it anyway, so they must have really loved it.
 李老师: 现在可以看了。|Now you can read it.
@@ -80,10 +80,10 @@ Say what you see in a painting, and what you think of it
 - 有人在桥下卖面|Someone is selling noodles under the bridge
 = 那条船快撞到桥了！
 ? 李老师为什么喜欢这幅画？|Why does Teacher Li like this painting?
-- 它画了很多国王|It shows a lot of kings
+- 它画了很多皇帝|It shows a lot of emperors
 - 它是新画的|It's a new painting
 + 它让我们看见普通人的生活|It lets us see ordinary people's lives
-= 国王的名字你们不一定知道，可是那个吃面的，你一眼就认识.
+= 皇帝的名字你们不一定知道，可是那个吃面的，你一眼就认识.
 ? 林安从破了的杯子上猜到了什么？|What does Alex guess from the chipped cup?
 - 做杯子的人很有名|The maker was famous
 + 用杯子的人很喜欢它|The person who used it loved it
@@ -114,12 +114,12 @@ A river full of people|《清明上河图》 is a handscroll more than five mete
 ## speak
 Stand in front of a picture you like, at home or online. Without reading anything about it, say what you see, what you guess about the person who made it, and how it makes you feel.|这张照片里有一位老人，坐在一条很窄的街上修自行车。旁边有一只猫，好像在等他。我猜拍照的人跟他很熟，因为他一点儿也不紧张。看着这张照片，我觉得很安静，也有点儿想我爷爷。
 ## write
-Write a four-sentence museum label for an ordinary object you own, for visitors in the year 2800.|手机，二十一世纪初。当时的人与它形影不离，吃饭、走路、睡觉之前都要看。边上的裂口说明，它至少掉下来过一次。使用者不详，但是从照片来看，他养了一只很胖的猫。
+Write a four-sentence museum label for an ordinary object you own, for visitors in the year 2800.|手机，二十一世纪初。当时的人一天也离不开它，吃饭、走路、睡觉之前都要看。边上破了一点儿，说明它至少掉下来过一次。使用者不详，但是从照片来看，他养了一只很胖的猫。
 ## reading
 title: 夜场语音讲解：一把刀、一首歌、一只老虎|Evening audio guide: a knife, a song, a tiger|audio guide script
 各位晚上好，欢迎来到博物馆夜场。今晚的讲解一共三站，大约十分钟。请把手机的声音调小，跟我一起慢慢走。|Good evening, everyone, and welcome to the museum's evening opening. Tonight's tour has three stops and takes about ten minutes. Please turn your phone volume down and walk slowly with me.
 第一站，请看左边这把小刀。它只有一只手那么长，刀上什么都没有写，也没有画。很多参观者看一眼就走了。可是请您弯下腰，看看手拿的地方：那里比别处薄一点儿，也亮一点儿。为什么？因为有人用了它几十年，每天都拿着同一个地方。它不是艺术家的作品，却记住了一个人的手。|First stop. Please look at the small knife on your left. It's only as long as a hand, with nothing written or drawn on it. Many visitors take one look and move on. But please bend down and look at the handle: that part is a little thinner than the rest, and a little shinier. Why? Because someone used it for decades and held it in the same place every day. It isn't an artist's work, yet it has remembered a person's hand.
-第二站在您的前方。这里没有东西，只有声音。请听。（歌声）这是上个世纪三十年代的一位歌手，在上海录的一首歌。由于当时的机器不好，您会听到“沙沙”的声音，像下雨一样。有人问我们，为什么不把雨声去掉？我们试过。去掉以后，歌还在，那个晚上却不在了。|The second stop is straight ahead. There's nothing to see here, only sound. Please listen. (Singing) This is a song recorded in Shanghai by a singer in the 1930s. Because the equipment then wasn't very good, you'll hear a soft crackle, like rain. People ask why we don't take the rain out. We tried. The song was still there without it, but that evening was gone.
+第二站在您的前方。这里没有东西，只有声音。请听。（歌声）这是上个世纪三十年代的一位歌手，在上海录的一首歌。由于当时的机器不好，您会听到“沙沙”的声音，像下雨一样。有人问我们，为什么不把雨声去掉？我们试过。去掉以后，歌还在，那个晚上却不在了，所以我们把雨留下了。去年有一位九十岁的老太太来听，听了六遍还舍不得走。她说，这是她妈妈年轻时候的声音。请您闭上眼睛，再听一遍。|The second stop is straight ahead. There's nothing to see here, only sound. Please listen. (Singing) This is a song recorded in Shanghai by a singer in the 1930s. Because the equipment then wasn't very good, you'll hear a soft crackle, like rain. People ask why we don't take the rain out. We tried. The song was still there without it, but that evening was gone, so we kept the rain. Last year a woman of ninety came to listen. She played it six times and still couldn't bring herself to leave. It was her mother's voice, she said, when her mother was young. Please close your eyes and listen once more.
 第三站是孩子们最喜欢的。这只布老虎来自山东农村，是一位奶奶为了孙子的生日做的。它的眼睛一只大，一只小，看起来不可怕，倒有点儿像刚睡醒。奶奶说：“老虎太厉害，孩子会害怕；太可爱，又保护不了他。这样正好。”|The third stop is the children's favorite. This cloth tiger comes from rural Shandong. A grandmother made it for her grandson's birthday. One of its eyes is big and the other small, so rather than frightening, it looks like it just woke up. The grandmother said, "If the tiger's too fierce, he'll be scared. If it's too cute, it can't protect him. This is just right."
 今晚的讲解到这里就结束了。这三件作品都没有得过奖，作者的名字，我们也只知道一个。可是美好的东西，不一定都有名字。祝您晚安。|That's the end of tonight's tour. None of these three pieces ever won a prize, and we know the name of only one of the people who made them. But not everything beautiful has a name. Good night.
 ## readcheck

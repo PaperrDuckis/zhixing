@@ -29,7 +29,7 @@ scene: A few days after the shopping trip. Alex has washed his new black pants, 
 林安: 对啊，天这么冷，热水舒服。|Well, yeah. It's freezing. Hot water feels nice.
 王浩: 你舒服，裤子不舒服啊！|Nice for you. Not so nice for the pants!
 林安: 我花了一百块呢！去商场问问，可以吗？|I spent a hundred yuan on them! Could I go ask at the mall?
-王浩: 你好意思去吗？来，给我试试。|Wouldn't you be embarrassed? Here, let me try them.
+王浩: 你不好意思去吧？来，给我试试。|You'd be too embarrassed, wouldn't you? Here, let me try them.
 旁白: 王浩试了试，不长也不短。|Wang Hao tries them on. Not too long, not too short.
 王浩: 真舒服！不好意思，这条是我的了！|So comfy! Sorry, these are mine now!
 ? 裤子怎么了？|What happened to the pants?

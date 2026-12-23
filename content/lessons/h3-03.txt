@@ -35,7 +35,7 @@ scene: The next morning there's hair all over the apartment again, and neither o
 王浩: 谁？出来！我手里有牙刷！|Who's there? Come out! I've got a toothbrush!
 林安: 你拿牙刷做什么？|What's a toothbrush going to do?
 旁白: 一只大黄猫慢慢地走了出来，嘴里还有半个包子。|A big orange cat strolls out with half a bun in its mouth.
-林安: 又是你！你总是自己进来。以后打扫，也得分给你一天！|You again! You're always letting yourself in. From now on, you're getting a cleaning day, too!
+林安: 又是你！你总是自己进来。以后打扫，也得给你分一天！|You again! You're always letting yourself in. From now on, you're getting a cleaning day, too!
 王浩: 那它一定选星期天。|Then it'll definitely pick Sunday.
 ? 地上的头发其实是谁的？|Whose hair is it really?
 + 黄猫的|The orange cat's
