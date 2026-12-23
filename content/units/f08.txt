@@ -1,0 +1,77 @@
+## goals
+Understand the instructions teachers use most
+Ask someone to repeat, slow down or explain
+Keep a conversation in Chinese when you get lost
+## scene
+Alex's first proper class with 李老师. Within thirty seconds he understands nothing, and he has to decide whether to nod or to speak up.
+## teach
+Rescue phrases first|The most useful sentences in your first weeks are the ones that keep a conversation alive: 请再说一遍 (say it once more, please) and 请说慢一点儿 (a bit slower, please). Learn them until they come out without thinking. Nodding along feels polite, but it ends the learning.
+没听懂 or 听不懂|没听懂 means you didn't catch what was just said, so the speaker will repeat it. 听不懂 means you can't understand, so the speaker may switch to English. In class, 我没听懂 usually gets you the better result.
+Ask about words in Chinese|There are three questions to memorise. 这个字怎么读？ asks for the pronunciation, 这个词是什么意思？ asks for the meaning, and 这个用汉语怎么说？ asks for the Chinese word. With these you can learn new words without leaving Chinese.
+Soften with 一下 and 请|A bare verb can sound like an order. Adding 请 before it or 一下 after it makes it polite: 请等一下, 您能写一下吗？ With teachers use 您. Between friends 等一下 on its own is perfectly friendly.
+What the teacher will say|You'll hear 请打开书 (open your books), 跟我读 (read after me), 看第十页 (look at page ten), and 有问题吗？ (any questions?). 懂了吗？ checks whether you've understood. Answer honestly: 懂了 or 还不太懂.
+Buy yourself time|Fluent speakers pause too; they just do it in Chinese. Use 嗯…… or 那个…… while you think, or say 让我想一下, "let me think". One of these sounds far more natural than a silence or an English "um".
+Speak first, then correct|李老师's rule is 先说，再说对: speak first, then get it right. Most mistakes don't stop people from understanding you, and a corrected mistake is remembered better than a perfect silence. If you're corrected, just repeat the right version and carry on.
+## drills
+Asking for help|请再说一遍。|qǐng zài shuō yī biàn|Please say that again.
+Asking for help|请说慢一点儿。|qǐng shuō màn yīdiǎnr|A bit slower, please.
+Asking for help|我没听懂。|wǒ méi tīngdǒng|I didn't catch that.
+Asking for help|我听不懂。|wǒ tīng bù dǒng|I don't understand.
+Asking for help|请等一下。|qǐng děng yīxià|One moment, please.
+Asking for help|您能写一下吗？|nín néng xiě yīxià ma|Could you write it down?
+Asking about words|这个字怎么读？|zhège zì zěnme dú|How do you read this character?
+Asking about words|这个字怎么写？|zhège zì zěnme xiě|How do you write this character?
+Asking about words|这是什么意思？|zhè shì shénme yìsi|What does this mean?
+Asking about words|这个用汉语怎么说？|zhège yòng Hànyǔ zěnme shuō|How do you say this in Chinese?
+Asking about words|是第几声？|shì dì jǐ shēng|Which tone is it?
+What the teacher says|请打开书。|qǐng dǎkāi shū|Open your books, please.
+What the teacher says|请看第十页。|qǐng kàn dì shí yè|Look at page ten, please.
+What the teacher says|跟我读。|gēn wǒ dú|Read after me.
+What the teacher says|大家一起说。|dàjiā yīqǐ shuō|Everyone say it together.
+What the teacher says|有问题吗？|yǒu wèntí ma|Any questions?
+What the teacher says|懂了吗？|dǒng le ma|Do you understand?
+What the teacher says|现在休息十分钟。|xiànzài xiūxi shí fēnzhōng|Let's take a ten-minute break.
+Answering|懂了。|dǒng le|I understand now.
+Answering|还不太懂。|hái bùtài dǒng|I don't quite get it yet.
+Answering|我不知道。|wǒ bù zhīdào|I don't know.
+Answering|我忘了。|wǒ wàng le|I've forgotten.
+Answering|我有一个问题。|wǒ yǒu yī gè wèntí|I have a question.
+Answering|让我想一下。|ràng wǒ xiǎng yīxià|Let me think.
+Getting by|我会说一点儿汉语。|wǒ huì shuō yīdiǎnr Hànyǔ|I speak a little Chinese.
+Getting by|请和我说汉语。|qǐng hé wǒ shuō Hànyǔ|Please speak Chinese with me.
+Getting by|对不起，我来晚了。|duìbuqǐ wǒ lái wǎn le|Sorry I'm late.
+Getting by|没关系。|méiguānxi|That's all right.
+Getting by|洗手间在哪儿？|xǐshǒujiān zài nǎr|Where's the toilet?
+## story
+李老师: 同学们好！请打开书，看第十页。|Good morning, everyone! Open your books at page ten, please.
+林安: 对不起，老师，我没听懂。请您再说一遍。|Sorry, I didn't catch that. Could you say it again, please?
+李老师: 请打开书，看第十页。|Open your books at page ten, please.
+林安: 老师，请您说慢一点儿！|Could you say it a bit more slowly, please?
+李老师: 请——打开——书！|Open — your — books!
+林安: 懂了！老师，“页”是什么意思？|Got it! What does 页 mean?
+李老师: 你看，这是一页，这也是一页。|Look, this is a page, and this is a page too.
+林安: 谢谢老师！我的汉语不好，对不起。|Thank you! My Chinese isn't good. I'm sorry.
+李老师: 没关系！先说，再说对！|That's all right! Speak first, then speak correctly!
+## check
+? 李老师要大家做什么？|What does Professor Li want everyone to do?
+- 写汉字|Write characters
++ 打开书|Open their books
+- 休息一下|Take a break
+= 请打开书，看第十页. The sentence comes back twice, the second time slowly.
+? 老师说得太快，你可以说什么？|The teacher is speaking too fast. What can you say?
++ 请您说慢一点儿|Could you speak a bit more slowly?
+- 请您坐一下|Please sit down for a moment
+- 您说得很慢|You speak very slowly
+= 慢 is "slow", and 一点儿 makes it "a bit slower".
+? “页”是什么意思？|What does 页 mean?
+- 书|A book
+- 字|A character
++ 书里的一页|A page of a book
+= 李老师 turns the pages: 这是一页，这也是一页.
+? “先说，再说对”是什么意思？|What does 先说，再说对 mean?
+- 说对了，再说话|Only speak once you're sure it's right
++ 说错了也没关系，你先说|Mistakes are fine, so speak up first
+- 不要说话|Don't talk
+= 先 is "first" and 再 is "then": speak first, then get it right.
+## speak
+You didn't understand your teacher's last sentence. Say so, ask for a repeat, and ask about one word.|对不起，老师，我没听懂。请您再说一遍，说慢一点儿，好吗？谢谢！我还有一个问题：“页”是什么意思？

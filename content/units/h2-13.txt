@@ -1,0 +1,106 @@
+## goals
+Talk about preparing for an exam
+Say one thing isn't as … as another (没有…那么…)
+Say how long you've been doing something
+## scene
+Early January. The exam is tomorrow morning, and three students are sharing one table in an empty classroom. 陈雨欣 has come to help. 王浩 has come with a very full bag.
+## words
+考试|kǎoshì|n|exam; to take an exam|下个星期有考试，我不能出去玩儿。|There's an exam next week, so I can't go out.|汉语考试, 准备考试
+考|kǎo|v|to test; to take (an exam)|这次你考得怎么样？|How did you do in the exam this time?|考汉语, 考得好, 考我
+准备|zhǔnbèi|v|to prepare, to get ready|你准备好了吗？我们要出门了。|Are you ready? We're about to leave.|准备考试, 准备晚饭
+题|tí|n|question (in a test), problem|这个题我不会做，你教教我。|I can't do this question. Show me how.|考试题, 做题, 第一题
+笔|bǐ|n|pen, pencil|你有笔吗？我想写个电话号码。|Have you got a pen? I want to write down a phone number.|一支笔, 红笔
+书包|shūbāo|n|school bag, backpack|孩子的书包比他自己还大。|The child's school bag is bigger than he is.|一个书包, 在书包里
+每|měi|pron|every, each|他每个月都给爷爷打电话。|He phones his grandpa every month.|每天, 每个人, 每次
+班|bān|n|class (group of students); shift|我们班有八个国家的学生。|There are students from eight countries in our class.|一班, 我们班, 上班
+教室|jiàoshì|n|classroom|教室里怎么一个人都没有？|Why is there nobody in the classroom?|去教室, 一间教室
+里面|lǐmiàn|n|inside|你猜猜，这个包里面有什么？|Guess what's inside this bag.|在里面, 房间里面
+这么|zhème|pron|so, this (much)|这么晚了，你怎么还不睡？|It's so late. Why aren't you asleep yet?|这么多, 这么贵, 这么说
+这样|zhèyàng|pron|like this, this way|这个字这样写，你看，先写上面。|You write this character like this. Look, start with the top.|这样做, 这样的人
+## story
+旁白: 晚上八点，教室里面坐着四个人。明天上午考试。|Eight in the evening. There are four people in the classroom. The exam is tomorrow morning.
+陈雨欣: 林安，你准备了多长时间了？|Alex, how long have you been preparing?
+林安: 准备了两个星期了。每天写三个小时汉字，但是我还是没有苏菲写得好。|Two weeks. I write characters for three hours every day, but I still don't write as well as Sophie.
+苏菲: 我没有你那么紧张，我就准备了两天。|I'm not as nervous as you. I've only been preparing for two days.
+陈雨欣: 好，我来考考你们。第一题：“我去过北京”和“我去了北京”，意思一样吗？|Right, let me test you. Question one: do 我去过北京 and 我去了北京 mean the same thing?
+林安: 不一样！“去过”是说以前有这样的事，“去了”是说他去了，可能还没回来。|No! 去过 means it has happened before. 去了 means he went, and maybe he isn't back yet.
+陈雨欣: 不错！王浩，你别笑，你来做第二题。|Not bad! Wang Hao, stop laughing. You do question two.
+王浩: 我？我又不考汉语。我明天考运动。|Me? I'm not taking the Chinese exam. Mine's sports science.
+苏菲: 那你的考试没有我们的难吧？|So your exam isn't as hard as ours?
+王浩: 谁说的？我要跑步，还要写一个小时的题！|Says who? I have to run, and then write answers for an hour!
+林安: 那你准备了多长时间？|So how long have you been preparing?
+王浩: 我今天准备了一个下午。你看，我的书包都满了！|I spent all afternoon preparing. Look, my bag's completely full!
+陈雨欣: 这么认真？书包里面是什么书？|That hard-working? What books have you got in there?
+旁白: 王浩打开书包。里面没有书，也没有笔，有六个包子、四个苹果，还有四杯奶茶。|Wang Hao opens the bag. There are no books and no pens inside. There are six buns, four apples and four bubble teas.
+王浩: 每个人一杯！不吃饭怎么考试啊？|One each! How can you take an exam on an empty stomach?
+林安: 王浩，你准备得比我们都好。|Wang Hao, you're better prepared than any of us.
+## check
+? 谁准备考试的时间最长？|Who has been preparing the longest?
+- 苏菲|Sophie
+- 王浩|Wang Hao
++ 林安|Alex
+= 林安: 两个星期. 苏菲: 两天. 王浩: 一个下午.
+? 林安觉得苏菲怎么样？|What does Alex think about Sophie?
++ 她汉字写得比他好|She writes characters better than he does
+- 她汉字没有他写得好|She doesn't write characters as well as he does
+- 她比他紧张|She's more nervous than he is
+= 我还是没有苏菲写得好: "I'm still not as good as Sophie at writing."
+? 王浩明天考什么？|What exam does Wang Hao have tomorrow?
+- 汉语|Chinese
++ 运动|Sports science
+- 他明天不考试|He has no exam
+= 我又不考汉语。我明天考运动.
+? 王浩的书包里没有什么？|What isn't in Wang Hao's bag?
+- 吃的|Food
+- 喝的|Drinks
++ 书和笔|Books and pens
+= 里面没有书，也没有笔. It was food he spent the afternoon preparing.
+## natural
+我很紧张，因为明天有考试。|明天考试，紧张死了！|Exam tomorrow, I'm so nervous!|…死了 is a very common exaggeration between friends. Not for a message to your teacher.
+祝你考试成功。|加油！好好考！|Good luck! Do your best!|加油 ("add fuel") covers exams, races and hard weeks at work.
+这个题不像那个题那么难。|这个没那个难。|This one's not as hard as that one.|In speech 没有 often shrinks to 没 in comparisons.
+## fix
+我不比他那么高。|我没有他那么高。/ 我没有他高。|"Not as … as" is 没有, with an optional 那么. 不比 doesn't go with 那么.
+昨天我学习汉语了三个小时。|昨天我学了三个小时汉语。/ 昨天我学汉语学了三个小时。|The time goes right after the verb, not after the object. Or say the verb twice: 学汉语学了三个小时.
+每学生都要考试。|每个学生都要考试。|每 needs a measure word: 每个学生, 每个班. Only 天, 年, 周 and 分钟 go straight after it.
+## translate
+This exam wasn't as hard as the last one.|这次考试没有上次难。/ 这次考试没有上次那么难。/ 这次考试没有上次的难。/ 这次考试没有上次的那么难。/ 这个考试没有上个难。
+I've been studying Chinese for seven years.|我学汉语学了七年了。/ 我学了七年汉语了。/ 我学了七年的汉语了。/ 我汉语学了七年了。/ 我学中文学了七年了。/ 我学了七年中文了。
+Are you ready?|你准备好了吗？/ 你们准备好了吗？/ 准备好了吗？/ 您准备好了吗？
+How do you do this question?|这个题怎么做？/ 这道题怎么做？/ 这题怎么做？
+He isn't as tall as his younger sister.|他没有他妹妹高。/ 他没有妹妹高。/ 他没有他妹妹那么高。/ 他没有妹妹那么高。
+## culture
+加油 and exam season|In the weeks before final exams, Chinese university libraries fill up early in the morning, and a book left on a chair often means "taken", though many libraries now try to stop the habit. Friends share notes and old questions, and say 加油 to one another. For most students the really big exam lies behind them: the 高考, the university entrance exam taken in June at the end of high school. Streets near the schools go quiet, and many parents wait outside the gates. If you want to get an adult talking, ask about their 高考.
+## speak
+Tell a friend about an exam you're preparing for: when it is, how long you've been preparing, and how it compares with the last one.|我下周三考汉语，已经准备了三个星期了。每天写一个小时汉字，再做几个题。我觉得这次没有上次那么难，但是题很多，我有点儿怕写不完。
+## write
+Invite classmates to a study group: where, when, how long, and what to bring.|大家好！周四晚上七点，我们一起准备考试吧。在三楼的大教室，学习两个小时。每个人准备五个题，考考大家。别忘了带笔和书，我买奶茶！
+## reading
+title: 汉语考试，大家看这里！|Chinese exam: please read!|exam notice
+一班、二班的同学们：|To all students in Classes 1 and 2:
+明天上午九点考试，考一个半小时，十点半完。|The exam is tomorrow at 9 a.m. It lasts an hour and a half and finishes at 10.30.
+一班在二零三教室，二班在二零五教室。二班的教室没有一班的大，请大家早点儿来。|Class 1 is in Room 203 and Class 2 in Room 205. Class 2's room isn't as big as Class 1's, so please come early.
+每个人准备两支黑色的笔，别用红色的。|Each person needs two black pens. Don't use red.
+手机和书都放在书包里面，书包放在教室前面。|Put phones and books in your bag, and leave your bag at the front of the room.
+一共四十个题：听力十五个，看汉字二十个，写汉字五个。|There are forty questions: fifteen listening, twenty reading and five writing.
+这次的听力没有上次那么快，听两次，别怕。|The listening isn't as fast as last time, and you'll hear it twice. Don't worry.
+不会的题先别做，做完后面的再回来看。|If you can't do a question, leave it, finish the rest and then come back to it.
+今天晚上别学到两三点，睡觉比做题重要。|Don't stay up till two or three tonight. Sleep matters more than practice questions.
+考完试，我请大家喝茶。（考得不好的人也有茶喝。）|After the exam the tea is on me. (There's tea for those who do badly, too.)
+李老师|Professor Li
+## readcheck
+? 为什么让二班的同学早点儿来？|Why are Class 2 students told to come early?
+- 他们九点以前考试|Their exam is before nine
++ 他们的教室小一点儿|Their room is smaller
+- 他们的题比一班多|They have more questions than Class 1
+= 二班的教室没有一班的大.
+? 这次的听力怎么样？|What will the listening be like this time?
++ 比上次慢|Slower than last time
+- 比上次快|Faster than last time
+- 就听一次|You hear it only once
+= 没有上次那么快 = slower. It's played twice.
+? 不会做的题怎么办？|What should you do with a question you can't answer?
+- 问老师|Ask the teacher
+- 看手机|Look at your phone
++ 先做后面的，再回来做|Do the later ones, then come back
+= 不会的题先别做，做完后面的再回来看.

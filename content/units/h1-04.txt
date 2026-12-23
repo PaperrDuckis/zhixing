@@ -21,6 +21,17 @@ It's Alex's first evening on campus. 王浩 takes him to 老张面馆, the noodl
 要|yào|v|to want; to need|您要大碗还是小碗？|Would you like a large bowl or a small one?|我要这个, 不要
 想|xiǎng|v|would like to; to think|我想去外面吃饭。|I'd like to go out to eat.|想吃, 想去
 饭店|fàndiàn|n|restaurant; hotel|学校外边有很多小饭店。|There are lots of little restaurants outside the campus.|小饭店, 去饭店
+面包|miànbāo|n|bread|苏菲说上海的面包也很好吃。|Sophie says the bread in Shanghai is good too.|吃面包, 一个面包
+早饭|zǎofàn|n|breakfast|我没吃早饭，喝了一杯牛奶。|I didn't have breakfast, just a glass of milk.|吃早饭, 做早饭
+午饭|wǔfàn|n|lunch|你们学校几点吃午饭？|What time is lunch at your school?|吃午饭, 今天的午饭
+晚饭|wǎnfàn|n|dinner|今天的晚饭我来做吧。|Let me make dinner today.|吃晚饭, 做晚饭
+做饭|zuòfàn|v|to cook|我爸爸很会做饭，我不会。|My dad is a good cook. I'm not.|会做饭, 在家做饭
+中午|zhōngwǔ|n|midday; noon|中午人多，我们十一点半去吧。|It's crowded at midday. Let's go at half past eleven.|今天中午, 中午十二点
+早上|zǎoshang|n|early morning|早上太忙了，我没喝茶。|I was too busy this morning to have tea.|今天早上, 早上七点
+晚上|wǎnshang|n|evening; night|你今天晚上想吃什么菜？|What dishes do you want tonight?|明天晚上, 晚上九点
+多|duō|adj|many; much|今天的菜太多了，你也吃一点儿。|There's too much food today. You have some too.|很多, 太多了, 多吃
+少|shǎo|adj|few; little|我的米饭太少了，他的很多。|I've got too little rice, and he's got lots.|很少, 太少了, 多少
+店|diàn|n|shop|那个小店卖水果，也卖牛奶。|That little shop sells fruit, and milk too.|小店, 书店, 饭店
 ## story
 张阿姨: 你们好！吃点儿什么？|Hello! What'll you have?
 王浩: 张阿姨好！我要一碗牛肉面。|Hi, Auntie Zhang! I'd like a bowl of beef noodles.

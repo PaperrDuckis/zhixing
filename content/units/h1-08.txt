@@ -1,0 +1,105 @@
+## goals
+Say what you can and can't do
+Tell apart 会 (know how), 能 (be able) and 可以 (be allowed)
+Ask A-not-A questions such as 会不会 and 是不是
+## scene
+Friday, no class. The four friends are on a bench outside the dorm, planning a day out, and the question is who is going to drive.
+## words
+会1|huì|v|can; to know how to|我会写你的名字，你看！|I can write your name. Look!|会说, 会做, 不会
+能|néng|v|can; to be able to|今天我太忙了，不能去。|I'm too busy today, I can't go.|能来, 不能, 能吃
+可以|kěyǐ|v|may; can; to be allowed to|老师，我可以问一个问题吗？|May I ask a question, please?|可以吗, 不可以, 可以坐
+开|kāi|v|to open; to turn on; to drive|这家书店早上几点开门？|What time does this bookshop open in the morning?|开门, 开车, 开电视
+开车|kāichē|v|to drive|我爸爸每天开车去上班。|My dad drives to work every day.|会开车, 学开车
+车|chē|n|car; vehicle|这车是谁的？真好看！|Whose car is this? It looks great!|开车, 坐车, 新车
+唱|chàng|v|to sing|你们唱吧，我爱听。|You sing. I like listening.|唱歌, 会唱
+歌|gē|n|song|这首歌很好听，叫什么名字？|This is a nice song. What's it called?|唱歌, 听歌, 中文歌
+写|xiě|v|to write|请在这儿写你的名字。|Please write your name here.|写字, 写名字, 写汉字
+字|zì|n|character; handwriting|李老师的字很漂亮。|Professor Li's handwriting is beautiful.|写字, 这个字, 认识字
+汉字|Hànzì|n|Chinese character|我认识很多汉字，会写的不多。|I recognise lots of characters but can't write many.|写汉字, 学汉字
+读|dú|v|to read aloud; to read|“喝”这个字怎么读？|How do you read the character 喝?|读书, 怎么读
+读书|dúshū|v|to read; to study|我弟弟不爱读书，爱玩。|My younger brother likes playing, not studying.|爱读书, 在北京读书
+小学|xiǎoxué|n|primary school|我家后边有一个小学。|There's a primary school behind my home.|上小学, 小学老师
+小学生|xiǎoxuéshēng|n|primary school pupil|那些小学生在学唱歌。|Those schoolchildren are learning to sing.|一个小学生, 小学生的书
+中学|zhōngxué|n|secondary school|她妈妈在中学工作，是老师。|Her mum works at a secondary school. She's a teacher.|上中学, 中学同学
+中学生|zhōngxuéshēng|n|secondary school student|在中国，中学生不可以开车。|In China, high-school students aren't allowed to drive.|一个中学生, 女中学生
+小朋友|xiǎopéngyǒu|n|child (friendly)|小朋友，你几岁了？|How old are you, little one?|小朋友们, 那个小朋友
+好听|hǎotīng|adj|pleasant to listen to|她唱歌真好听！|She sings beautifully!|很好听, 好听的歌
+好看|hǎokàn|adj|good-looking; good (film, book)|昨天的电影好看吗？|Was yesterday's film any good?|很好看, 好看的衣服
+学|xué|v|to learn|我想学开车，你呢？|I want to learn to drive. What about you?|学汉语, 学做饭, 在学
+学习|xuéxí|v|to study|她每天晚上学习三个小时。|She studies for three hours every evening.|学习汉语, 学习中文, 在学习
+一点儿|yīdiǎnr|num|a little; a bit|我会做一点儿中国菜。|I can cook a bit of Chinese food.|吃一点儿, 会一点儿, 大一点儿
+问|wèn|v|to ask|你去问老师吧，我也不知道。|Go and ask the teacher, I don't know either.|问老师, 问问题, 请问
+怎么|zěnme|pron|how; how come|这个菜怎么做？我想学。|How do you make this dish? I'd like to learn.|怎么说, 怎么写, 怎么去
+请|qǐng|v|please; to invite|请坐，你想喝什么？|Have a seat. What would you like to drink?|请坐, 请喝茶, 请你吃饭
+## story
+苏菲: 今天没有课，我们去外边玩吧！林安，你会开车吗？|No class today, let's go out somewhere! Alex, can you drive?
+林安: 会。在美国，我每天开车上学。|I can. In America I drove to school every day.
+王浩: 太好了！你开车，我们坐车！|Great! You drive and we'll ride!
+林安: 不行，我没有中国的驾照，在这儿不可以开车。|No good, I don't have a Chinese licence. I'm not allowed to drive here.
+苏菲: 陈雨欣，你会不会开车？|Yuxin, can you drive or not?
+陈雨欣: 我会，可是我没有车。|I can, but I don't have a car.
+苏菲: 好吧……你们会不会唱歌？我会唱中文歌！|Oh well… Can you lot sing? I can sing Chinese songs!
+王浩: 你能唱中文歌，会写汉字吗？|You can sing in Chinese, but can you write characters?
+苏菲: 会一点儿。我会写“一”，会写“二”，还会写“三”！|A bit. I can write 一, I can write 二, and I can even write 三!
+陈雨欣: 太难了！王浩，你会什么？|Oh, so hard! Wang Hao, what can you do?
+王浩: 我会吃！我能吃三十个饺子！|I can eat! I can eat thirty dumplings!
+林安: 我们可以坐地铁去吃饺子吗？|Can we take the metro and go for dumplings?
+王浩: 可以，可以！坐地铁我也会！|We can, we can! Taking the metro is something I can do too!
+## check
+? 林安为什么不开车？|Why isn't Alex driving?
+- 他不会开车|He doesn't know how
++ 他没有中国的驾照|He has no Chinese licence
+- 他今天有课|He has class today
+= He can drive (会), but he isn't allowed to: 在这儿不可以开车.
+? 陈雨欣会开车吗？|Can Chen Yuxin drive?
++ 会，可是她没有车|Yes, but she has no car
+- 不会，她想学|No, but she wants to learn
+- 不会，可是她有车|No, but she has a car
+= 我会，可是我没有车.
+? 苏菲会写很多汉字吗？|Can Sophie write many characters?
+- 会写很多|Yes, a lot
+- 一个字也不会写|She can't write any
++ 会写一点儿|She can write a few
+= She says 会一点儿, and her examples are the three easiest characters.
+? 他们怎么去吃饺子？|How will they get to the dumplings?
+- 林安开车去|Alex will drive
++ 坐地铁去|By metro
+- 坐陈雨欣的车去|In Chen Yuxin's car
+= Alex suggests 坐地铁去吃饺子 and 王浩 agrees at once.
+## natural
+我不会说很多汉语。|我会说一点儿汉语。|I speak a little Chinese.|Chinese speakers put the positive part first. 会说一点儿 sounds modest and friendly.
+我可以坐这儿吗？|这儿有人吗？|Is anyone sitting here?|Both work. In a canteen or café, 有人吗 is the quick, everyday version. If nobody is, you'll hear 没人，你坐吧.
+## fix
+你会不会开车吗？|你会不会开车？/ 你会开车吗？|会不会 already asks the question, so drop 吗.
+我会汉语一点儿。|我会一点儿汉语。/ 我会说一点儿汉语。|一点儿 comes before the noun: 一点儿汉语.
+今天我很忙，我不会去吃饭。|今天我很忙，不能去吃饭。/ 今天我很忙，我不能去吃饭。|You know how to eat; it's circumstances that stop you. Use 不能.
+## translate
+Can you write this character?|你会写这个字吗？/ 你会不会写这个字？/ 你会写这个汉字吗？/ 你会不会写这个汉字？
+May I sit here?|我可以坐这儿吗？/ 我可以坐在这儿吗？/ 我能坐这儿吗？/ 我可以坐这里吗？/ 我能坐在这儿吗？
+How do you say this in Chinese?|这个用汉语怎么说？/ 这个汉语怎么说？/ 这个中文怎么说？/ 这个用中文怎么说？
+Can you come tomorrow or not?|你明天能不能来？/ 你明天能来吗？/ 明天你能不能来？/ 明天你能来吗？
+## culture
+Driving in China|A foreign licence, even an international permit, isn't valid for driving in mainland China. Long-stay residents can convert their licence, which usually means a theory test in English or another language and a health check. Most students never bother. Shanghai has one of the world's largest metro systems, buses are cheap, and shared bikes are everywhere. You can legally drive a car from eighteen, and many Chinese students spend the summer after school-leaving exams getting their licence.
+## speak
+Tell a new friend two things you can do, one thing you can do a little, and one thing you can't do but want to learn.|我会开车，也会做饭。我会说一点儿汉语。我不会唱中文歌，可是我很想学。你可以教我吗？
+## write
+Ask 陈雨欣 for help with a character you can't read. Be polite.|陈雨欣，你现在忙吗？我想问你一个字。这个字怎么读？我会写，可是不会读。谢谢！
+## reading
+title: 谁想学做中国菜？|Who wants to learn Chinese cooking?|club notice
+你会做饭吗？|Can you cook?
+不会？没关系，请来和我们学！|No? No problem, come and learn with us!
+星期三晚上七点，我们在三号楼一楼学做饺子。|Wednesday at seven in the evening, ground floor of Building 3: we're learning to make dumplings.
+会说一点儿汉语的同学都可以来，不会说的也可以来。|Anyone who speaks a little Chinese can come, and so can anyone who doesn't.
+你可以请朋友，可是一个人不能请十个朋友，房间太小了！|You can invite friends, but not ten each. The room is too small!
+学做饭，十块钱一个人。吃饺子，不要钱！|The lesson is ten yuan per person. Eating the dumplings is free!
+## readcheck
+? 不会说汉语的同学可以来吗？|Can students who don't speak Chinese come?
++ 可以|Yes
+- 不可以|No
+- 要问老师|They have to ask a teacher
+= 不会说的也可以来.
+? 为什么不能请很多朋友？|Why can't you invite lots of friends?
+- 饺子太少了|There aren't enough dumplings
++ 房间太小了|The room is too small
+- 太贵了|It's too expensive
+= 一个人不能请十个朋友，房间太小了！

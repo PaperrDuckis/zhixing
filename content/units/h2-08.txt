@@ -1,0 +1,110 @@
+## goals
+Talk about hobbies and what you like best (最喜欢)
+Compare people and things with 比
+Say that something is about to happen (快要…了)
+## scene
+Thursday afternoon on the university sports ground. 王浩's basketball team has a match in ten minutes and only four players.
+## words
+爱好|àihào|n|hobby|我的爱好是听歌和做饭。|My hobbies are listening to music and cooking.|有什么爱好, 我的爱好
+运动|yùndòng|n|sport, exercise; to do sport|医生让他少吃饭，多运动。|The doctor told him to eat less and exercise more.|做运动, 爱运动
+球|qiú|n|ball; ball game|小狗跑过去，拿了球就回来了。|The puppy ran over, got the ball and came back.|打球, 看球, 一个球
+篮球|lánqiú|n|basketball|他们打篮球打了一个下午。|They played basketball all afternoon.|打篮球, 篮球队
+足球|zúqiú|n|football, soccer|我哥哥踢足球踢得很好。|My older brother is very good at football.|踢足球, 看足球
+打1|dǎ|v|to play (with hands); to hit; to make (a call)|别打了，你们俩都是哥哥！|Stop fighting! You're both supposed to be the big brothers!|打球, 打人, 打电话
+踢|tī|v|to kick; to play (football)|门没坏，你别踢，用手开！|The door isn't broken. Don't kick it, use your hand!|踢球, 踢足球
+跑|pǎo|v|to run|车快要开了，快跑！|The bus is about to leave. Run!|跑得快, 跑过去, 快跑
+跑步|pǎobù|v|to run, to jog|他每天早上六点起床跑步。|He gets up at six every morning to go running.|去跑步, 跑了一会儿步
+游泳|yóuyǒng|v|to swim|我不会游泳，你能教我吗？|I can't swim. Could you teach me?|去游泳, 学游泳
+比|bǐ|prep|than (comparing)|今天比昨天冷，多穿点儿衣服。|It's colder than yesterday. Put more clothes on.|比我高, 比昨天热, 三比二
+最|zuì|adv|most, -est|这么多中国菜，你最喜欢哪个？|Of all the Chinese dishes, which do you like best?|最喜欢, 最好, 最大
+高|gāo|adj|tall; high|这个楼真高，他家在四十二楼。|This building is really tall. His flat is on the forty-second floor.|很高, 高楼, 高高的
+个子|gèzi|n|height, build (of a person)|他个子不高，但是跑得很快。|He isn't tall, but he runs fast.|个子高, 小个子
+快要|kuàiyào|adv|about to, going to soon|天快要黑了，我们回家吧。|It'll be dark soon. Let's go home.|快要下雨了, 快要到了
+## story
+旁白: 星期四下午，运动场上，王浩的球队快要比赛了。|Thursday afternoon on the sports ground. Wang Hao's team is about to play a match.
+王浩: 林安！你来得太好了！你会打篮球吗？|Alex! Perfect timing! Can you play basketball?
+林安: 会一点儿，打得不好。我的爱好是跑步和游泳。|A bit, not well. My hobbies are running and swimming.
+王浩: 没关系！你个子比我高，跑得也比我快！|Doesn't matter! You're taller than me and you run faster than me!
+林安: 你们不是有五个人吗？|Don't you have five people?
+王浩: 小刘昨天踢足球，今天走不了路。比赛快要开始了，我们就四个人！|Liu played football yesterday and can't walk today. The match is about to start and there are only four of us!
+林安: 但是我没有球衣啊。|But I don't have a kit.
+王浩: 穿我的！|Wear mine!
+林安: 王浩，这件衣服几天没洗了？|Wang Hao, how many days since you washed this?
+王浩: 一个星期吧。比上次好，上次是两个星期！|A week, I guess. That's better than last time. Last time it was two weeks!
+旁白: 比赛快要完了，三十比三十一。球在林安的手里。|The match is nearly over. Thirty to thirty-one. The ball is in Alex's hands.
+王浩: 林安，快跑！往右！|Alex, run! Go right!
+旁白: 林安跑得很快，但是球没进。王浩的球队输了一分。|Alex runs fast, but the ball doesn't go in. Wang Hao's team loses by one point.
+林安: 对不起，都是我不好……|I'm sorry, it's all my fault…
+王浩: 什么啊！上次我们输了三十分，这次就输了一分！你是我们队最好的！|What do you mean? Last time we lost by thirty. This time it's one! You're the best player we have!
+林安: 真的吗？那……下次我还来！|Really? Then… I'll come again next time!
+王浩: 好！那件球衣送你了，你回去洗洗吧。|Great! You can keep the shirt. Go home and give it a wash.
+## check
+? 王浩为什么让林安打篮球？|Why does Wang Hao ask Alex to play?
+- 林安打得最好|Alex is the best player
++ 他们少一个人|They're a player short
+- 林安想学篮球|Alex wants to learn basketball
+= 小刘 can't walk today, so 我们就四个人.
+? 林安和王浩，谁的个子高？|Who is taller, Alex or Wang Hao?
++ 林安|Alex
+- 王浩|Wang Hao
+- 他们两个人一样高|They're the same height
+= 王浩 says 你个子比我高.
+? 比赛怎么样了？|How did the match end?
+- 王浩的球队赢了一分|Wang Hao's team won by one
+- 王浩的球队输了三十分|They lost by thirty
++ 王浩的球队输了一分|They lost by one
+= 球没进……输了一分. Thirty was last time.
+? 王浩为什么很高兴？|Why is Wang Hao pleased?
+- 林安帮他洗了衣服|Alex washed his clothes
++ 这次比上次打得好|They played better than last time
+- 小刘快要来了|Liu is about to arrive
+= 上次我们输了三十分，这次就输了一分！
+## natural
+你的爱好是什么？|你平时喜欢干什么？|What do you like doing in your free time?|爱好 suits forms and introductions. Friends just ask what you like doing.
+他比我个子很高。|他比我高多了。|He's much taller than me.|很 can't go with 比. For "much", add 多了 after the adjective.
+比赛将要开始了。|快开始了，快来！|It's about to start, come on!|将要 is news-report language. In speech use 快…了 or 要…了.
+## fix
+今天比昨天很冷。|今天比昨天冷。/ 今天比昨天冷多了。|No 很 in a 比 sentence.
+我比他不高。|我没有他高。/ 我不比他高。|To say "not as tall as", use 没有. 不比 means "no taller than" (perhaps the same).
+快要下雨。|快要下雨了。/ 要下雨了。|快要 needs 了 at the end: the change is nearly here.
+## translate
+My younger brother is taller than me.|我弟弟比我高。/ 弟弟比我高。/ 我弟弟个子比我高。/ 我弟弟比我个子高。
+Basketball is more interesting than football.|篮球比足球有意思。/ 打篮球比踢足球有意思。/ 篮球比足球好玩儿。
+The film is about to start.|电影快要开始了。/ 电影要开始了。/ 电影快开始了。/ 电影就要开始了。
+What sport do you like best?|你最喜欢什么运动？/ 你最喜欢哪个运动？/ 你最喜欢做什么运动？
+He is two years older than me.|他比我大两岁。/ 他大我两岁。
+## culture
+打, 踢 and square dancing|Games played with the hands take 打 (打篮球, 打网球) and football takes 踢, "to kick", so you can hear how a sport works from its verb. On campus, basketball courts are full from late afternoon, and joining strangers for a game is normal: ask 能一起打吗？ Badminton and table tennis have fans of every age, and in many parks the busiest players are retired. In the evenings you may also see 广场舞, group dancing in public squares, popular above all with women in their fifties and sixties. Not everyone upstairs loves the music.
+## speak
+Talk about your hobbies: what you like best, how often you do it, and compare yourself with a friend who does it too.|我的爱好是游泳和听歌，我最喜欢游泳。我每个星期游两次，一次一个小时。我朋友也喜欢游泳，他个子比我高，游得也比我快。
+## write
+Write a short post looking for someone to do a sport with you. Say which sport, when, and how good you are.|大家好！我想找一个人一起打篮球。我打得一般，但是跑得很快。每周二和周四下午四点，在学校的运动场。你打得比我好？太好了，来教教我吧！
+## reading
+title: 我们要你！三号楼篮球队找人|We want you! Building 3 basketball team|recruitment poster
+你喜欢运动吗？你下课以后是不是就在房间里玩手机？|Do you like sport? Or do you just play on your phone in your room after class?
+来打篮球吧！|Come and play basketball!
+我们是三号楼的篮球队。我们有六个人，个子最高的一米九，最小的一米六五。|We're the Building 3 team. There are six of us. The tallest is 1.90 m and the shortest 1.65 m.
+个子高的人很好，个子不高、跑得快的人更好！|Tall is good. Not tall but fast is even better!
+不会打？没关系，王浩教你。他打得不是最好的，但是他说得比别人都多。|Can't play? No problem, Wang Hao will teach you. He isn't the best player, but he talks more than anyone else.
+时间：每周二、周四下午四点到六点。|When: Tuesdays and Thursdays, 4 to 6 p.m.
+在哪儿：学校运动场，足球场的旁边。|Where: the university sports ground, next to the football pitch.
+要带什么：一件运动衣、一瓶水。球我们有。|Bring: a sports top and a bottle of water. We have balls.
+上次比赛我们输了一分，这次我们一定要赢！|We lost the last match by one point. This time we're going to win!
+快要比赛了，快来吧！电话：王浩，三号楼二零六。|The next match is coming up, so hurry! Contact: Wang Hao, Room 206, Building 3.
+打完球，王浩请大家喝水。（吃饭你们自己买。）|After practice Wang Hao will buy everyone water. (You pay for your own dinner.)
+## readcheck
+? 球队想找什么样的人？|What kind of player does the team most want?
+- 打得最好的人|The best players
+- 个子一米九的人|People who are 1.90 m tall
++ 跑得快的人|People who can run fast
+= 个子不高、跑得快的人更好！ Even beginners are welcome.
+? 他们说王浩怎么样？|What do they say about Wang Hao?
++ 他说话很多|He talks a lot
+- 他打得最好|He's the best player
+- 他个子最高|He's the tallest
+= 他打得不是最好的，但是他说得比别人都多.
+? 来打球要带什么？|What do you need to bring?
+- 一个篮球|A basketball
++ 运动衣和水|A sports top and water
+- 吃的东西|Food
+= 要带什么：一件运动衣、一瓶水。球我们有.

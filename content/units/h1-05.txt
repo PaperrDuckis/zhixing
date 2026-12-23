@@ -1,0 +1,109 @@
+## goals
+Ask what something costs and understand the answer
+Say you'd like a cheaper price, a bigger one or a smaller one
+Choose between 二 and 两
+## scene
+Alex's desk is dark and he has nothing to drink from. The small shop outside the campus gate sells everything, and its owner, 老板, enjoys a little bargaining.
+## words
+二|èr|num|two (in counting and numbers)|今天是十二月二号，星期二。|Today is Tuesday the second of December.|二月, 十二, 星期二
+两1|liǎng|num|two (before a measure word)|我买了两个面包，你吃一个吧。|I bought two bread rolls. Have one.|两个, 两点, 两块钱
+零|líng|num|zero|我的房间是五零二，不是五二零。|My room is 502, not 520.|一百零一, 零点
+百|bǎi|num|hundred|这件衣服三百块，我不买。|This jacket is three hundred yuan. I'm not buying it.|一百, 两百块, 几百
+千|qiān|num|thousand|他想买一个两千块的手机。|He wants to buy a phone for two thousand yuan.|一千, 几千块
+钱|qián|n|money|我没有钱了，下个月再买吧。|I'm out of money. I'll buy it next month.|多少钱, 有钱, 五块钱
+块|kuài|mw|yuan (spoken)|一杯牛奶六块，一个面包八块。|A glass of milk is six yuan, a bread roll is eight.|十块钱, 几块钱
+元|yuán|mw|yuan (written, on price tags)|这本书四十八元，不便宜。|This book is 48 yuan. Not cheap.|一百元, 五元
+多少|duōshao|pron|how many; how much|你们学校有多少学生？|How many students are there at your school?|多少钱, 多少人
+买|mǎi|v|to buy|妈妈想给我买一件新衣服。|Mum wants to buy me some new clothes.|买东西, 买水果, 去买
+卖|mài|v|to sell|那个商店卖手机，也卖电脑。|That shop sells phones, and computers too.|卖水果, 怎么卖, 卖东西
+贵|guì|adj|expensive|这个手机太贵了，我不要。|This phone is too expensive. I don't want it.|很贵, 不贵, 太贵了
+便宜|piányi|adj|cheap|在学校里吃饭很便宜。|Eating on campus is cheap.|便宜一点儿, 不便宜, 便宜的
+个|gè|mw|general measure word|王浩有三个手机，都是旧的。|Wang Hao has three phones, all old ones.|一个人, 两个苹果, 几个
+苹果|píngguǒ|n|apple|妈妈给我们一人一个苹果。|Mum gave us an apple each.|买苹果, 大苹果
+水果|shuǐguǒ|n|fruit|你去超市吗？请买一点儿水果。|Are you going to the supermarket? Please get some fruit.|吃水果, 买水果, 水果店
+杯子|bēizi|n|cup; glass|这个大杯子是王浩的，小的是我的。|The big cup is Wang Hao's, the small one's mine.|大杯子, 新杯子, 两个杯子
+桌子|zhuōzi|n|table; desk|你的手机在桌子上。|Your phone's on the table.|一张桌子, 大桌子
+椅子|yǐzi|n|chair|椅子上的东西是谁的？|Whose is the stuff on the chair?|一把椅子, 坐椅子
+商店|shāngdiàn|n|shop; store|这个商店晚上九点关门。|This shop closes at nine in the evening.|去商店, 小商店
+超市|chāoshì|n|supermarket|超市里人真多，我们明天再来吧。|The supermarket is packed. Let's come back tomorrow.|去超市, 大超市
+东西|dōngxi|n|thing; stuff|我去买点儿东西，你要什么？|I'm going to buy a few things. What do you need?|买东西, 吃东西, 好东西
+这个|zhège|pron|this one; this|这个是给你的，那个是给你妹妹的。|This one's for you, and that one's for your sister.|这个人, 这个月
+那个|nàge|pron|that one; that|那个杯子真好看，我也想买。|That cup is really nice. I want to buy one too.|那个人, 那个大的
+哪个|nǎge|pron|which one|大的和小的，你想要哪个？|The big one or the small one: which do you want?|哪个好, 哪个学校
+大|dà|adj|big; large|这件太大了，有小一点儿的吗？|This one is too big. Is there a smaller one?|很大, 大房间, 多大
+小|xiǎo|adj|small; young|我的房间很小，也没有椅子。|My room is small, and there's no chair either.|很小, 小狗, 小的
+太|tài|adv|too; so (with 了)|太好了，今天下午没有课！|Brilliant, there's no class this afternoon!|太贵了, 太大了, 不太
+## story
+老板: 你好！买什么？|Hello! What are you after?
+林安: 你好！这个灯多少钱？|Hello! How much is this lamp?
+老板: 大的一百二，小的五十。|A hundred and twenty for the big one, fifty for the small one.
+林安: 太贵了！便宜一点儿，可以吗？|That's too much! Could you make it a bit cheaper?
+老板: 小的四十五。|Forty-five for the small one.
+林安: 好，我要小的。杯子怎么卖？|OK, I'll take the small one. How much are the cups?
+老板: 十块钱一个。|Ten yuan each.
+林安: 我要二个……不，两个！两个十八，可以吗？|I'd like 二个… no, 两个! Two for eighteen, OK?
+老板: 可以，可以！你还要什么？|Fine, fine! Anything else?
+林安: 苹果多少钱一个？|How much is an apple?
+老板: 两块钱一个，十块钱六个。|Two yuan each, or six for ten.
+林安: 我要六个。给您一百块。|I'll take six. Here's a hundred.
+老板: 灯四十五，杯子十八，苹果十块。找你二十七块。|Lamp forty-five, cups eighteen, apples ten. That's twenty-seven change.
+王浩: 林安，你买了两个杯子？那个是给我的吗？谢谢！|Alex, you bought two cups? Is that one for me? Thanks!
+## check
+? 林安买的灯多少钱？|How much did Alex pay for the lamp?
+- 一百二|120 yuan
+- 五十块|50 yuan
++ 四十五块|45 yuan
+= The small lamp was fifty, but after bargaining the owner says 小的四十五.
+? 林安买了几个苹果？|How many apples did Alex buy?
+- 两个|Two
++ 六个|Six
+- 十个|Ten
+= 十块钱六个, and Alex says 我要六个. Two is the number of cups.
+? 买这些东西要多少钱？|How much did everything cost?
++ 七十三块|73 yuan
+- 二十七块|27 yuan
+- 一百块|100 yuan
+= 45 + 18 + 10 = 73. He pays a hundred and gets 27 back.
+? 王浩为什么说“谢谢”？|Why does Wang Hao say thank you?
+- 林安给他苹果|Alex gives him an apple
++ 他想要一个杯子|He's hoping one of the cups is for him
+- 林安给他钱|Alex gives him money
+= He asks 那个是给我的吗？ and says 谢谢 before Alex can answer.
+## natural
+这个杯子是多少钱？|这个怎么卖？|How much is this?|多少钱 works everywhere. 怎么卖 is common at markets and small shops, especially for things sold by weight.
+这个太贵了，我不买。|太贵了，便宜点儿吧。|That's a bit much, how about a better price?|Fine at markets and small independent shops. Don't try it in supermarkets, malls or cafes, where prices are fixed.
+## fix
+我要二个杯子。|我要两个杯子。|Before a measure word (个, 本, 杯), use 两.
+苹果是多少钱一个吗？|苹果多少钱一个？|多少 is already the question word, so no 吗.
+我有三朋友。|我有三个朋友。|A number can't touch a noun directly. Put a measure word between them.
+## translate
+How much is this?|这个多少钱？/ 这个是多少钱？/ 这个怎么卖？
+It's too expensive. Could it be a bit cheaper?|太贵了，便宜一点儿，可以吗？/ 太贵了，可以便宜一点儿吗？/ 太贵了，能便宜一点儿吗？/ 太贵了，便宜一点儿吧。/ 太贵了，便宜点儿吧。
+I'd like two big ones and one small one.|我要两个大的和一个小的。/ 我想要两个大的和一个小的。/ 我要两个大的，一个小的。/ 我想要两个大的，一个小的。
+Which one do you want to buy?|你想买哪个？/ 你要买哪个？/ 您想买哪个？
+## culture
+Cash, cards and phones|In Chinese cities most people pay with a phone, using 微信 or 支付宝. You scan the shop's code, or the cashier scans yours. Foreign visitors can link many overseas bank cards to both apps, so set this up before you travel. Shops are legally required to accept cash, but small ones may struggle to find change for a hundred. In speech people say 块 for yuan, and often drop the last unit: 一百二 is 120, not 102. To say 102, use 一百零二.
+## speak
+You're in a small shop. Ask the price of a cup, say it's too expensive, and say how many you want.|你好！这个杯子多少钱？二十五块？太贵了，便宜一点儿吧！二十块，可以吗？好，我要两个。
+## write
+Text your roommate from the supermarket. Tell him what you're buying and ask what he wants.|我在超市呢。我想买苹果和牛奶，苹果很便宜，十块钱六个。你要什么？
+## reading
+title: 我不要了，你要吗？|I don't need it. Do you?|second-hand post
+我明年回国，这些东西卖给新同学！|I'm going home next year, so these are for sale to new students!
+大桌子一张，两百块。桌子很新，也很好看。|One large desk, 200 yuan. Nearly new, and nice-looking.
+椅子两把，五十块一把，两把九十。|Two chairs, 50 yuan each or 90 for both.
+杯子六个，三块钱一个。|Six cups, 3 yuan each.
+英语书二十本，五块钱一本。|Twenty English books, 5 yuan each.
+小电视一个，不要钱，请来我房间拿！|One small TV, free. Come to my room and get it!
+我住三号楼五零二，晚上七点后在房间。|I'm in Building 3, room 502, in after 7 pm.
+## readcheck
+? 买两把椅子要多少钱？|How much are both chairs together?
+- 五十块|50 yuan
++ 九十块|90 yuan
+- 一百块|100 yuan
+= 五十块一把，两把九十. Buying both saves ten yuan.
+? 什么东西不要钱？|What's free?
++ 电视|The TV
+- 桌子|The desk
+- 杯子|The cups
+= 小电视一个，不要钱.

@@ -1,0 +1,104 @@
+## goals
+Say that something has changed with 了 at the end of a sentence
+Say where you're going and what for: 去…吃…, 来…看…
+Tell someone not to do something with 不要
+## scene
+Friday afternoon. 陈雨欣 has planned the perfect Saturday at the Bund (外滩). Shanghai's weather has other ideas.
+## words
+雨|yǔ|n|rain|今天雨太大了，我们坐车去吧。|The rain's too heavy today. Let's go by car.|下雨, 大雨, 小雨
+下雨|xiàyǔ|v|to rain|你看，外边下雨了！|Look, it's started raining!|下雨了, 下雨天, 没下雨
+雪|xuě|n|snow|王浩说哈尔滨的雪很大。|Wang Hao says it snows heavily in Harbin.|下雪, 大雪
+再见|zàijiàn|v|goodbye|老师再见！我们星期一见！|Goodbye! See you on Monday!|说再见, 再见了
+不要|bùyào|adv|don't|看书的时候不要看手机。|Don't look at your phone while you're reading.|不要说话, 不要去, 不要买
+星期日|xīngqīrì|n|Sunday (more formal)|我们店星期日休息。|Our shop is closed on Sundays.|星期日上午, 这个星期日
+明年|míngnián|n|next year|她明年要去法国学习。|She's going to study in France next year.|明年九月, 明年见
+知道|zhīdào|v|to know (a fact)|你知道他住哪儿吗？|Do you know where he lives?|不知道, 知道了
+来|lái|v|to come|你明天能来我们学校吗？|Can you come to our school tomorrow?|来中国, 来吃饭, 过来
+第|dì|pref|makes ordinals: first, second…|今天是我第一天上班。|Today is my first day at work.|第一, 第二个, 第三天
+上学|shàngxué|v|to go to school|下雪了，孩子们今天不上学。|It's snowing, so the children aren't at school today.|去上学, 在上海上学
+晚|wǎn|adj|late|太晚了，不要再看电视了。|It's too late. No more TV.|来晚了, 很晚, 晚一点儿
+早|zǎo|adj|early; good morning|现在还早，我们再喝杯茶吧。|It's still early. Let's have another cup of tea.|很早, 早一点儿, 老师早
+天气|tiānqì|n|weather|今天天气真好，我们出去玩吧。|The weather's lovely today. Let's go out.|好天气, 天气很热, 上海的天气
+新|xīn|adj|new|你的新衣服在哪儿买的？|Where did you get your new clothes?|新朋友, 新手机, 新来的
+起床|qǐchuáng|v|to get up|星期天我十点起床。|On Sundays I get up at ten.|早上起床, 没起床
+白天|báitiān|n|daytime|她白天上班，晚上在家学汉语。|She works during the day and studies Chinese at home in the evening.|白天睡觉, 白天很热
+漂亮|piàoliang|adj|pretty; beautiful|外滩的晚上非常漂亮。|The Bund is really beautiful at night.|很漂亮, 真漂亮, 漂亮的衣服
+没事|méishì|v|it's fine; to be free|没事，我可以坐出租车去。|It's fine, I can take a taxi.|没事了, 今天没事
+大家|dàjiā|pron|everyone|大家都到了吗？我们走吧。|Is everyone here? Let's go.|大家好, 我们大家
+明天|míngtiān|n|tomorrow|我们明天早上八点见。|See you at eight tomorrow morning.|明天见, 明天晚上
+喜欢|xǐhuan|v|to like|我喜欢下雨天，你呢？|I like rainy days. How about you?|很喜欢, 喜欢吃, 不喜欢
+## story
+陈雨欣: 明天天气很好，我们去外滩玩吧！早上九点，不要来晚了！|The weather will be lovely tomorrow. Let's go to the Bund! Nine in the morning, and don't be late!
+旁白: 星期六早上八点。|Saturday, eight in the morning.
+林安: 王浩，起床吧……啊，下雨了！|Wang Hao, get up… oh, it's raining!
+王浩: 下雨了？太好了，我可以睡觉了！|It's raining? Great, now I can sleep!
+林安: 喂，陈雨欣，雨很大，我们还去外滩吗？|Hello, Yuxin, it's pouring. Are we still going to the Bund?
+陈雨欣: 不去外滩了。中午我们去张阿姨那儿吃饺子吧！|Not any more. Let's go to Auntie Zhang's for dumplings at noon!
+林安: 好！王浩，不要睡了！我们去吃饺子！|OK! Wang Hao, stop sleeping! We're going for dumplings!
+王浩: 饺子？我起床了！林安，我没有伞，你的给我，好吗？|Dumplings? I'm up! Alex, I don't have an umbrella. Give me yours, OK?
+林安: 好，给你。我和苏菲用一把。|Fine, here you go. I'll share with Sophie.
+旁白: 中午，大家都到了。|Noon. Everyone's here.
+张阿姨: 哎呀，雨真大！来，喝点儿热茶。|Goodness, what rain! Here, have some hot tea.
+林安: 王浩，我的伞呢？|Wang Hao, where's my umbrella?
+王浩: 你的伞……我知道在哪儿！我下个星期给你！|Your umbrella… I know where it is! I'll give it to you next week!
+陈雨欣: 没事，下个星期六我们再去外滩。大家周末见！|Never mind, we'll go to the Bund next Saturday instead. See you all at the weekend!
+## check
+? 他们为什么不去外滩了？|Why aren't they going to the Bund any more?
++ 下雨了|It's raining
+- 王浩没起床|Wang Hao isn't up
+- 陈雨欣生病了|Chen Yuxin is ill
+= Alex calls: 雨很大，我们还去外滩吗？ and 陈雨欣 says 不去外滩了.
+? 王浩为什么起床了？|Why does Wang Hao get up?
+- 他想去外滩|He wants to go to the Bund
+- 他要去上课|He has to go to class
++ 他想吃饺子|He wants dumplings
+= He was happy to stay in bed until he heard 饺子.
+? 林安的伞给谁了？|Who did Alex give his umbrella to?
+- 苏菲|Sophie
++ 王浩|Wang Hao
+- 张阿姨|Auntie Zhang
+= 王浩 asks for it and Alex says 好，给你. Alex then shares with 苏菲.
+? 他们什么时候再去外滩？|When will they go to the Bund instead?
+- 今天晚上|This evening
++ 下个星期六|Next Saturday
+- 明年|Next year
+= 下个星期六我们再去外滩.
+## natural
+我们不去外滩了。|外滩去不成了。|The Bund's off.|去不成了 says a plan has fallen through because of circumstances. You'll hear it often; at this level just recognise it.
+请你不要迟到。|别迟到啊！|Don't be late!|不要 is clear and standard. Between friends, 别 is shorter and, with 啊, warmer.
+## fix
+昨天我想去外滩，现在我不去。|昨天我想去外滩，现在我不去了。|A plan has changed, so put 了 at the end: 不去了 means "not going any more".
+我去吃饭张阿姨那儿。|我去张阿姨那儿吃饭。|Say the actions in the order they happen: first go to the place, then do the thing.
+大家不说话！|大家不要说话！|不 states a fact or a refusal. To tell people not to do something, use 不要.
+## translate
+It's raining now! (It wasn't before.)|下雨了！/ 下雨了。/ 外边下雨了。/ 外边下雨了！/ 现在下雨了。
+Let's go to the shop to buy some fruit.|我们去商店买水果吧。/ 我们去商店买一些水果吧。/ 我们去商店买一点儿水果吧。/ 我们去商店买点儿水果吧。
+Don't talk in the cinema.|不要在电影院说话。/ 不要在电影院里说话。/ 在电影院不要说话。/ 在电影院里不要说话。/ 请不要在电影院里说话。
+I'm not going any more. I'm too tired.|我不去了，我太累了。/ 我不去了，太累了。
+## culture
+Making and changing plans|Among students, weekend plans are usually made late and loosely, often the evening before, in a group chat. Changing them isn't rude if you say so early. A soft maybe such as 到时候再说吧 ("let's see when the time comes") often means "probably not". Shanghai's rainy season, 梅雨, runs from about mid-June to early July, and typhoons can arrive in late summer. Shops, restaurants and metro stations often have shared umbrellas, so nobody needs to stay wet, or to take a roommate's umbrella and keep it.
+## speak
+You planned to go out with friends today but the weather has changed. Tell them, and suggest something else.|大家早！外边下雨了，雨很大。我们今天不去外滩了，好吗？我们去看电影吧！下午两点在电影院见，不要来晚了！
+## write
+Write to a friend at home about your life in Shanghai: new friends, weather, and what you do each week.|我在上海三个月了。我认识了很多新朋友，他们人都很好。现在天气有点儿冷，常下雨。我星期一到星期四上课，星期六和朋友去玩。你什么时候来上海？
+## reading
+title: 给妹妹的信|A letter to my sister|letter
+林美，你好！|Dear Mei,
+我来上海三个月了，现在是十二月，天气冷了。|I've been in Shanghai for three months. It's December now, and it's turned cold.
+第一个月，我不认识路，听不懂老师说什么。|In the first month I didn't know my way around and couldn't understand what my teacher said.
+现在我能去饭店点菜，能坐出租车，还能和张阿姨说很多话。|Now I can order in a restaurant, take a taxi, and chat away with Auntie Zhang.
+王浩是我最好的朋友。他爱吃、爱睡觉，还爱用我的东西！|Wang Hao is my best friend. He loves eating, loves sleeping, and loves using my things!
+昨天下雨了，我没有伞，因为我的伞在他那儿。|It rained yesterday and I had no umbrella, because he's got mine.
+你明年来中国玩吧！不要忘了学汉语！|Come and visit China next year! And don't forget to study your Chinese!
+哥哥 林安|Your brother, Alex
+## readcheck
+? 林安来上海多长时间了？|How long has Alex been in Shanghai?
+- 一个月|One month
++ 三个月|Three months
+- 一年|One year
+= 我来上海三个月了.
+? 林安现在能做什么？|What can Alex do now?
+- 用汉语写电影|Write films in Chinese
+- 开出租车|Drive a taxi
++ 在饭店点菜|Order in a restaurant
+= 现在我能去饭店点菜，能坐出租车. He takes taxis; he doesn't drive them.

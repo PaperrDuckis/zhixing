@@ -1,0 +1,107 @@
+## goals
+Greet someone and say who you are and where you're from
+Ask and answer simple yes/no questions with 吗
+Correct a mistake politely with 不是
+## scene
+Monday morning at Pudong Airport. Alex has just landed after a very long flight. His new roommate 王浩 is waiting at arrivals, but he has only ever seen one blurry photo.
+## words
+你好|nǐ hǎo|phr|hello|你好！请问，你是王浩吗？|Hello! Excuse me, are you Wang Hao?|你好吗, 说你好
+你|nǐ|pron|you|你的飞机几点到？|What time does your flight get in?|你的, 你和我
+您|nín|pron|you (polite)|李老师，您今天忙吗？|Professor Li, are you busy today?|您好, 您的
+我|wǒ|pron|I; me|我不是老师，我是学生。|I'm not a teacher, I'm a student.|我的, 我和他
+他|tā|pron|he; him|他是我的同学，他家在哈尔滨。|He's my classmate; his home is in Harbin.|他的, 他是谁
+她|tā|pron|she; her|她会说汉语，也会说英语。|She can speak Chinese, and English too.|她的, 她叫什么
+是|shì|v|to be (links two nouns)|这是你的手机，不是我的。|This is your phone, not mine.|不是, 是我的
+吗|ma|part|turns a statement into a yes/no question|你认识那个人吗？|Do you know that person?|是吗, 好吗
+不|bù|adv|not; no|我不喝茶，谢谢。|No tea for me, thanks.|不是, 不好, 不去
+叫|jiào|v|to be called|那个学生叫什么？|What's that student called?|叫什么, 我叫
+名字|míngzi|n|name|你的中文名字真好听！|Your Chinese name sounds lovely!|叫什么名字, 中文名字
+人|rén|n|person; people|今天飞机上人很多。|There were a lot of people on the plane today.|中国人, 一个人
+中国|Zhōngguó|n|China|我爸爸现在在中国工作。|My dad is working in China at the moment.|中国人, 去中国
+汉语|Hànyǔ|n|Chinese (the language)|我妹妹也想学汉语。|My younger sister wants to learn Chinese too.|说汉语, 学汉语
+中文|Zhōngwén|n|Chinese (language, written or spoken)|你看，这本书是中文的。|Look, this book is in Chinese.|中文书, 中文名字
+说|shuō|v|to speak; to say|您说什么？我没听见。|What did you say? I didn't hear.|说汉语, 你说
+学生|xuésheng|n|student|这儿的学生都住在学校里。|The students here all live on campus.|大学生, 男学生
+大学生|dàxuéshēng|n|university student|他不是中学生，他是大学生。|He isn't a high-school student, he's at university.|一个大学生, 大学生活
+飞机|fēijī|n|plane|飞机上的饭不太好吃。|The food on the plane isn't great.|坐飞机, 飞机票
+很|hěn|adv|very (often just links subject and adjective)|上海很大，人也很多。|Shanghai is big, and there are a lot of people.|很好, 很多, 很大
+高兴|gāoxìng|adj|happy; pleased|你能来，我真高兴！|I'm so glad you could come!|很高兴, 不高兴
+认识|rènshi|v|to know (a person); to meet|我不认识那个女学生。|I don't know that girl.|认识你, 不认识
+到|dào|v|to arrive|我到学校了，你在哪儿？|I'm at school now. Where are you?|到家, 到上海, 几点到
+对|duì|adj|right; correct|对，这是我的名字。|Yes, that's my name.|很对, 不对, 对吗
+谢谢|xièxie|v|to thank; thanks|谢谢您的茶，很好喝。|Thank you for the tea, it's lovely.|谢谢你, 谢谢老师
+不客气|bù kèqi|phr|you're welcome|不客气，我们是朋友。|You're welcome. We're friends.|您不客气, 说不客气
+## story
+旁白: 星期一上午九点，林安的飞机到上海了。|Nine o'clock on Monday morning: Alex's plane arrives in Shanghai.
+王浩: 你好！你是林安吗？|Hello! Are you Lin An?
+先生: 不是，我不叫林安。|No, my name isn't Lin An.
+王浩: 对不起，对不起！|Sorry, sorry!
+林安: 你好，我是林安。你是王浩吗？|Hello, I'm Lin An. Are you Wang Hao?
+王浩: 对，我是王浩！认识你很高兴。|Yes, I'm Wang Hao! Nice to meet you.
+林安: 我也很高兴。谢谢你来！|Nice to meet you too. Thanks for coming!
+王浩: 不客气。你是中国人吗？|No problem. Are you Chinese?
+林安: 不是，我是美国人。林安是我的中文名字。|No, I'm American. Lin An is my Chinese name.
+王浩: 你的汉语很好！|Your Chinese is really good!
+林安: 不，不，我还在学。|No, no, I'm still learning.
+王浩: 没关系，在这儿大家都说汉语。你吃早饭了吗？|Never mind, everyone speaks Chinese here. Have you had breakfast?
+林安: 吃了，我在飞机上吃了。|I have, I ate on the plane.
+王浩: 你吃了，我没吃！我们去吃饭吧！|You've eaten. I haven't! Let's go and eat!
+## check
+? 林安是哪国人？|What nationality is Alex?
+- 中国人|Chinese
++ 美国人|American
+- 法国人|French
+= 王浩 asks 你是中国人吗？ and he answers 不是，我是美国人.
+? 王浩为什么说“对不起”？|Why does Wang Hao say sorry?
+- 他没吃早饭|He hasn't had breakfast
+- 飞机到了|The plane has landed
++ 那位先生不是林安|That man isn't Lin An
+= He asks the wrong man, who says 我不叫林安.
+? 林安吃早饭了吗？|Has Alex had breakfast?
++ 吃了，在飞机上吃的|Yes, on the plane
+- 没吃，他想和王浩吃|No, he wants to eat with Wang Hao
+- 没吃，飞机上没有饭|No, there was no food on the plane
+= He says 我在飞机上吃了. It's 王浩 who hasn't eaten.
+? “林安”是什么？|What is "林安"?
+- 一个中国学生的名字|The name of a Chinese student
++ 他的中文名字|His Chinese name
+- 王浩的名字|Wang Hao's name
+= He explains: 林安是我的中文名字.
+## natural
+我的名字是林安。|我叫林安。|I'm Lin An.|Both are correct. 我叫… is what people say when they introduce themselves; 我的名字是… sounds like a form being read aloud.
+不客气。|没事儿。|No problem.|不客气 is polite and always safe. Between friends, 没事儿 is lighter and very common.
+## fix
+我是很高兴。|我很高兴。|Adjectives don't take 是. Use 很 to link the person and the feeling.
+你叫什么名字吗？|你叫什么名字？|什么 already makes it a question, so there is no 吗.
+他美国人。|他是美国人。|Two nouns need 是 between them.
+## translate
+Are you Chinese?|你是中国人吗？/ 您是中国人吗？
+He isn't a teacher, he's a student.|他不是老师，他是学生。/ 他不是老师，是学生。
+I don't know her.|我不认识她。
+I'm very glad to meet you.|认识你很高兴。/ 认识你，我很高兴。/ 很高兴认识你。/ 我很高兴认识你。/ 认识您很高兴。/ 很高兴认识您。
+## culture
+Chinese names|A Chinese name puts the family name first: in 王浩, 王 is the family name and 浩 the given name. Most family names have one syllable. Classmates usually call each other by the full name, which sounds normal and friendly, not stern. Many foreign students take a Chinese name, often with help from a teacher, because it is easier for everyone to remember and to type. In more formal settings, use the family name plus a title: 李老师, 周经理, 王先生.
+## speak
+You've just met your roommate at the airport. Greet him, say your name and nationality, and say you're pleased to meet him.|你好！我叫林安，我是美国人。认识你很高兴。谢谢你来！
+## write
+Write a short message to your new classmates: your name, where you're from, and what you study.|大家好！我叫林安，我是美国人，也是大学生。我现在在上海学汉语。认识大家很高兴！
+## reading
+title: 大家好，我是林安|Hello everyone, I'm Lin An|group-chat post
+大家好！我叫林安，这是我的中文名字。|Hello everyone! I'm Lin An. That's my Chinese name.
+我是美国人，我家在芝加哥。|I'm American, from Chicago.
+我今年二十岁，是大学生。|I'm twenty, and I'm a university student.
+我学汉语七年了，可是我说得不好，对不起！|I've been learning Chinese for seven years, but I don't speak it well. Sorry!
+今天上午我到上海了。上海很大！|I arrived in Shanghai this morning. It's big!
+王浩是我的同学。他不是上海人，他家在哈尔滨。|Wang Hao is my classmate. He isn't from Shanghai; his home is in Harbin.
+认识大家很高兴。请和我说汉语！谢谢！|It's lovely to meet you all. Please speak Chinese with me! Thanks!
+## readcheck
+? 王浩是哪里人？|Where is Wang Hao from?
+- 上海人|Shanghai
+- 美国人|The United States
++ 哈尔滨人|Harbin
+= 他不是上海人，他家在哈尔滨.
+? 林安想和大家说什么？|What does Alex want people to speak with him?
++ 汉语|Chinese
+- 英语|English
+- 法语|French
+= The last line: 请和我说汉语！

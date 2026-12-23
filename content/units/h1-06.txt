@@ -1,0 +1,108 @@
+## goals
+Ask where a place is and understand simple directions
+Say what is in front of, behind, inside or on something
+Know when to use 在 and when to use 有
+## scene
+李老师 has told Alex to buy a textbook from the bookshop in the library (图书馆). Alex is sure he can find it without a map.
+## words
+在|zài|v|to be at; to be in|王浩不在房间，他在外边吃饭。|Wang Hao isn't in his room, he's out eating.|在家, 在学校, 不在
+有|yǒu|v|to have; there is|图书馆里有很多中文书。|There are lots of Chinese books in the library.|没有, 有人, 有时间
+哪儿|nǎr|pron|where|下课后你想去哪儿？|Where do you want to go after class?|在哪儿, 去哪儿
+哪里|nǎlǐ|pron|where|请问，哪里可以买水？|Excuse me, where can I buy water?|在哪里, 哪里人
+那儿|nàr|pron|there|那儿人太多，我们去外边吧。|It's too crowded there. Let's go outside.|在那儿, 去那儿
+那里|nàlǐ|pron|there|我去年在那里工作。|I worked there last year.|在那里, 去那里
+这儿|zhèr|pron|here|这儿有人吗？我可以坐吗？|Is this seat taken? May I sit here?|在这儿, 来这儿
+这里|zhèlǐ|pron|here|同学，这里不能打电话。|Excuse me, you can't make phone calls here.|在这里, 来这里
+这边|zhèbiān|pron|over here; this side|先生，您请坐这边。|Please sit over here, sir.|来这边, 这边的
+那边|nàbiān|pron|over there; that side|男同学住这边，女同学住那边。|The men live on this side and the women on that side.|去那边, 在那边
+边|biān|suf|side (makes place words)|你看，桌子下边有一只猫。|Look, there's a cat under the table.|上边, 里边, 前边
+里|lǐ|n|inside; in|杯子里没有水了。|There's no water left in the glass.|房间里, 学校里, 里边
+上|shàng|n|on; on top of; above|桌子上的苹果是谁买的？|Who bought the apples on the table?|桌子上, 书上, 上边
+下|xià|n|under; below|王浩在楼下，他找你。|Wang Hao is downstairs. He's looking for you.|桌子下, 下边, 楼下
+前|qián|n|in front; before|学校前边有很多小商店。|There are lots of little shops in front of the school.|前边, 三天前
+后|hòu|n|behind; after|医院在超市后边。|The hospital is behind the supermarket.|后边, 下课后
+外|wài|n|outside|他在门外打电话呢。|He's outside the door on the phone.|外边, 门外, 国外
+外边|wàibian|n|outside|外边太冷了，我们坐里边吧。|It's too cold outside. Let's sit inside.|在外边, 学校外边
+找|zhǎo|v|to look for|你在找什么？你的手机吗？|What are you looking for? Your phone?|找人, 找工作, 找书
+书店|shūdiàn|n|bookshop|这个书店有很多英语书。|This bookshop has a lot of English books.|去书店, 小书店
+学校|xuéxiào|n|school; university campus|我们学校在上海，不在北京。|Our school is in Shanghai, not Beijing.|去学校, 学校里
+请问|qǐngwèn|phr|excuse me, may I ask|请问，您是周经理吗？|Excuse me, are you Manager Zhou?|请问一下, 请问您找谁
+大学|dàxué|n|university|他哥哥在北京上大学。|His older brother is at university in Beijing.|上大学, 大学老师
+去|qù|v|to go|我去超市，你去吗？|I'm going to the supermarket. Are you coming?|去学校, 去中国, 不去
+书|shū|n|book|李老师的房间里都是书。|Professor Li's room is full of books.|看书, 买书, 一本书
+本1|běn|mw|measure word for books|我想买一本汉语书。|I want to buy a Chinese textbook.|一本书, 两本, 这本
+对不起|duìbuqǐ|phr|sorry|对不起，我不知道书店在哪儿。|Sorry, I don't know where the bookshop is.|说对不起, 真对不起
+没关系|méiguānxi|phr|it doesn't matter; that's OK|没关系，我们再找一下。|It's OK, let's look again.|没关系的, 说没关系
+## story
+林安: 你好！请问，书店在哪儿？|Hi! Excuse me, where's the bookshop?
+同学: 学校里有两个书店。你找哪个？|There are two bookshops on campus. Which one do you want?
+林安: 图书馆里的那个。|The one in the library.
+同学: 图书馆在那边。你看，前边有一个大楼。|The library's over there. Look, there's a big building ahead.
+林安: 好，谢谢你！|OK, thank you!
+旁白: 十分钟后，林安给陈雨欣打电话。|Ten minutes later, Alex phones Chen Yuxin.
+林安: 陈雨欣，我在图书馆，可是这儿没有书店！|Yuxin, I'm in the library, but there's no bookshop here!
+陈雨欣: 你前边有什么？|What's in front of you?
+林安: 有很多桌子和椅子。很多人在吃饭。|Lots of tables and chairs. Lots of people eating.
+陈雨欣: 吃饭？那儿不是图书馆，是吃饭的地方！你后边有什么？|Eating? That isn't the library, that's the place where you eat! What's behind you?
+林安: 后边有一个大楼……哦，图书馆在我后边！|There's a big building behind me… oh, the library's behind me!
+陈雨欣: 对。书店在图书馆里，在一楼。|Right. The bookshop's inside the library, on the ground floor.
+林安: 谢谢！对不起，你在哪儿？你忙吗？|Thanks! Sorry, where are you? Are you busy?
+陈雨欣: 没关系，我不忙。我在你前边吃饭呢！|It's fine, I'm not busy. I'm right in front of you, having lunch!
+## check
+? 林安在找什么？|What is Alex looking for?
+- 吃饭的地方|Somewhere to eat
++ 书店|The bookshop
+- 陈雨欣|Chen Yuxin
+= His first question is 请问，书店在哪儿？
+? 打电话的时候，林安在哪儿？|Where is Alex when he makes the call?
++ 在吃饭的地方|In the place where people eat
+- 在图书馆|In the library
+- 在书店|In the bookshop
+= He thinks he's in the library, but 陈雨欣 says 那儿不是图书馆，是吃饭的地方.
+? 图书馆在哪儿？|Where is the library?
+- 在林安前边|In front of Alex
+- 在学校外边|Off campus
++ 在林安后边|Behind Alex
+= He turns round: 图书馆在我后边！
+? 陈雨欣在做什么？|What is Chen Yuxin doing?
+- 在买书|Buying books
++ 在吃饭|Having a meal
+- 在找林安|Looking for Alex
+= 我在你前边吃饭呢！ She could see him all along.
+## natural
+请问，书店在什么地方？|请问，书店怎么走？|Excuse me, how do I get to the bookshop?|在哪儿 asks for the location. 怎么走 asks for the route, which is usually what you need when you are lost.
+对不起，请问……|你好，请问一下……|Excuse me, could I ask…|To stop a stranger, start with 你好 or 请问. 对不起 is an apology, so save it for when you've done something.
+## fix
+图书馆有在学校里。|图书馆在学校里。|To say where something is, use 在 on its own. 有 is for saying that something exists.
+桌子上在一本书。|桌子上有一本书。|To say that something exists in a place, use place + 有 + thing.
+我的手机在里边书包。|我的手机在书包里边。/ 我的手机在书包里。|The position word comes after the noun: 书包里, not 里书包.
+## translate
+Excuse me, where's the hospital?|请问，医院在哪儿？/ 请问，医院在哪里？/ 你好，请问医院在哪儿？/ 请问医院在哪儿？
+There's a supermarket behind the school.|学校后边有一个超市。/ 学校后边有超市。/ 学校后边有一家超市。
+Your book is on the chair.|你的书在椅子上。/ 你的书在椅子上边。
+Sorry, I don't know.|对不起，我不知道。
+## culture
+Asking the way|If you're lost in Shanghai, students and shop staff are usually happy to help, and many will simply take out a phone and show you the route. Older residents often give directions with landmarks. In northern cities such as 北京, people may use compass points: "go north, then east". Shanghai speakers more often say left and right. When someone helps you, 谢谢 is enough. If they say 没事 or 不客气, there's no need to keep thanking them.
+## speak
+You're lost on campus. Stop someone, say what you're looking for, and check whether it's ahead of you.|你好！请问，书店在哪儿？我在找图书馆里的书店。在前边吗？哦，在后边！谢谢你！
+## write
+Tell a friend where your dorm room is, using at least two place words.|我住三号楼，在学校里。楼前边有一个小超市，后边有一家饭店。我的房间在你房间上边。
+## reading
+title: 新同学，你好！|Hello, new students!|campus guide
+图书馆在学校里边，前边有很多椅子。|The library is in the middle of campus, with lots of benches in front.
+图书馆一楼有书店，早上九点开门。|There's a bookshop on the ground floor of the library. It opens at nine.
+学校里有两个超市：大的在三号楼前边，小的在图书馆后边。|There are two supermarkets on campus: the big one is in front of Building 3, the small one behind the library.
+学校外边有一家医院，在一个小学后边。|There's a hospital off campus, behind a primary school.
+想吃面条儿吗？去老张面馆，在学校外边。|Fancy noodles? Go to Lao Zhang's, just outside the campus.
+不知道在哪儿？请问一下老师和同学！|Don't know where something is? Just ask a teacher or another student!
+## readcheck
+? 大超市在哪儿？|Where's the big supermarket?
+- 在图书馆后边|Behind the library
+- 在学校外边|Off campus
++ 在三号楼前边|In front of Building 3
+= 大的在三号楼前边. The one behind the library is the small one.
+? 图书馆里有什么？|What's in the library?
++ 有书店|A bookshop
+- 有超市|A supermarket
+- 有医院|A hospital
+= 图书馆一楼有书店.

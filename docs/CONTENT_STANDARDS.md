@@ -129,3 +129,6 @@ Nodes ending `!` are endings and carry a third field: the outcome. 5-9 turns, 2-
 The compiler adds pinyin automatically. If a polyphone comes out wrong in one place, add a line to `content/readings/<your-file>.txt`:
 `fragment of the sentence|character or word|correct pinyin`, e.g. `我还得还他书|还|huán` (first occurrence inside the fragment, so choose the fragment to start near it: `还他书|还|huán`).
 Inspect the result with `node tools/show.mjs h3-05` (prints every sentence with its pinyin).
+
+## Extra example sentences `content/examples/L<level>-<part>.txt`
+One per line: `word|sentence|English`. `word` exactly as in `syllabus/words-N.txt`. Two per word, on top of the one in its unit: one everyday-life sentence and one showing a different collocation, pattern or setting (study, travel, work). Same rules as unit example sentences. Every sentence in the whole project must be unique.

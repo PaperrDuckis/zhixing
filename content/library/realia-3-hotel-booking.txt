@@ -1,0 +1,43 @@
+## goals
+Check a hotel booking and its cancellation rules
+## scene
+You've booked a weekend in Hangzhou. The confirmation arrives, and you want to be sure about breakfast, check-in time and your money.
+## words
+预订|yùdìng|v|to book in advance|我预订了两个晚上的房间。|I've booked a room for two nights.|预订房间, 预订成功
+入住|rùzhù|v|to check in|下午两点以后才能入住。|You can only check in after two.|入住时间, 办理入住
+退房|tuìfáng|v|to check out|退房以前看看有没有忘东西。|Before you check out, see if you've forgotten anything.|退房时间
+大床房|dàchuángfáng|n|room with a double bed|大床房只有一张床，双床房有两张。|A 大床房 has just one bed. A 双床房 has two.|一间大床房
+含早|hánzǎo|phr|breakfast included|这个房间含早，两个人都能吃。|Breakfast's included in this room, for two people.|不含早, 含双早
+押金|yājīn|n|deposit|押金退房的时候还给您。|You'll get your deposit back when you check out.|付押金, 两百块押金
+前台|qiántái|n|front desk; reception|行李可以放在前台。|You can leave your luggage at reception.|酒店前台, 问前台
+## reading
+title: 预订成功！|Your booking is confirmed!|booking confirmation
+您好，您在西湖小院酒店的预订已经成功。|Hello. Your booking at the West Lake Courtyard Hotel is confirmed.
+入住：11月14日，星期六，下午两点以后。|Check-in: Saturday 14 November, after 2 p.m.
+退房：11月16日，星期一，中午十二点以前。|Check-out: Monday 16 November, before noon.
+房间：大床房一间，两个晚上，在三楼，能看见花园。|Room: one double-bed room, two nights, third floor, garden view.
+价格：每晚四百二十元，一共八百四十元，已经付了。|Price: 420 yuan a night, 840 yuan in total. Paid.
+这个价格含早饭，一个房间两份，早上七点到九点半，在一楼餐厅。|The price includes breakfast for two per room, from 7 to 9.30 a.m. in the ground-floor restaurant.
+入住的时候要付两百元押金，退房以后还给您。|A deposit of 200 yuan is payable at check-in and returned after check-out.
+请带好护照，每位客人都要登记。|Please bring your passport. Every guest must be registered.
+如果您到得比较早，可以先把行李放在前台，不要钱。|If you arrive early, you can leave your luggage at reception free of charge.
+取消预订：11月12日晚上六点以前可以免费取消，钱都还给您。|Cancellation: free until 6 p.m. on 12 November, with a full refund.
+12日晚上六点以后取消，要付第一个晚上的钱。|If you cancel after 6 p.m. on the 12th, you'll be charged for the first night.
+从火车东站坐地铁大约四十分钟，出站以后走十分钟就到了。|From Hangzhou East Station it's about forty minutes by metro, then a ten-minute walk.
+有问题请打电话给前台，二十四小时都有人。|If you have any questions, call reception. Someone's there twenty-four hours a day.
+## readcheck
+? 11月13日取消预订，会怎么样？|What happens if you cancel on 13 November?
+- 钱都还给你|You get all your money back
++ 要付四百二十元|You pay 420 yuan
+- 要付八百四十元|You pay 840 yuan
+= After 6 p.m. on the 12th you pay 第一个晚上的钱, which is 420.
+? 上午十一点到酒店，可以做什么？|You arrive at 11 a.m. What can you do?
++ 先放行李，然后去玩儿|Leave your luggage and go out
+- 马上进房间休息|Go straight to your room to rest
+- 去餐厅吃早饭|Have breakfast in the restaurant
+= Rooms are ready 下午两点以后 and breakfast ends at 9.30, but reception will keep your luggage.
+? 入住的时候还要付钱吗？|Do you have to pay anything at check-in?
+- 不用，都付了|No, it's all been paid
+- 要付早饭的钱|Yes, for breakfast
++ 要付两百元押金|Yes, a 200 yuan deposit
+= 入住的时候要付两百元押金，退房以后还给您.

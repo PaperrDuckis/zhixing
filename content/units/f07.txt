@@ -1,0 +1,91 @@
+## goals
+Name the basic strokes and follow the main stroke-order rules
+Use radicals to guess what a character is about
+Use sound components to guess how it is pronounced
+## scene
+The noodle place at the airport has a menu with no pictures. Alex can't read half of it, but he has a method.
+## teach
+Eight basic strokes|Characters are built from a small set of strokes: 横 (horizontal), 竖 (vertical), 撇 (falling left), 捺 (falling right), 点 (dot), 提 (rising), 折 (turn) and 钩 (hook). Horizontals go left to right and verticals go top to bottom. 口 has three strokes, not four, because the top and right side are one turning stroke.
+Order rules worth knowing|Top before bottom (三), left before right (你), horizontal before vertical when they cross (十), left-falling before right-falling (人), and outside before inside, closing the box last (国). Good order makes handwriting faster, and it lets handwriting input on your phone recognise what you write.
+Radicals hint at meaning|The radical is the part dictionaries file a character under, and it often points to the topic. 氵 is water (河, 汤, 酒), 饣 is food (饭, 饺), 讠 is speech (说, 请) and 艹 is plants (茶, 菜). It's a hint, not a definition: 法 "law" has the water radical too.
+The same radical changes shape|Many radicals are squeezed versions of full characters: 人 becomes 亻, 水 becomes 氵, 手 becomes 扌, 心 becomes 忄, 火 becomes 灬 at the bottom. Learn the pairs together. Then 打, 找 and 拿 are all visibly about hands.
+Sound components hint at pronunciation|Most characters combine a meaning part and a sound part. 妈 is 女 (woman) plus 马 mǎ. 清, 请, 情 and 晴 all contain 青 qīng. Tones often differ, and sometimes sounds have drifted, but the hint is good enough to make a guess and to help you remember.
+Look-alikes need a deliberate look|Returning learners read by overall shape and slip on pairs like 买 and 卖, 我 and 找, 大 and 太, 牛 and 午. When you confuse two characters, write them side by side and name the one stroke or part that differs. Five seconds of comparison beats fifty more flashcards.
+How much to write by hand|In daily life you'll type almost everything. Handwriting still matters for forms, notes and memory, and writing a character a few times makes its parts stick. A sensible aim: recognise everything in your course, and be able to write the few hundred most common characters.
+## drills
+Water: 氵|汤|tāng|soup
+Water: 氵|酒|jiǔ|alcohol
+Water: 氵|河|hé|river
+Water: 氵|洗|xǐ|to wash
+Food: 饣|饭|fàn|meal; rice
+Food: 饣|饺子|jiǎozi|dumplings
+Food: 饣|饿|è|hungry
+Food: 饣|饮料|yǐnliào|drinks
+Plants: 艹|茶|chá|tea
+Plants: 艹|菜|cài|vegetables; dish
+Plants: 艹|苹果|píngguǒ|apple
+Plants: 艹|草|cǎo|grass
+Speech: 讠|说|shuō|to speak
+Speech: 讠|请|qǐng|please; to invite
+Speech: 讠|谁|shéi|who
+Hands: 扌|打|dǎ|to hit; to make (a call)
+Hands: 扌|找|zhǎo|to look for
+Hands: 扌|把|bǎ|handful; measure word
+Fire: 火 and 灬|炒|chǎo|to stir-fry
+Fire: 火 and 灬|烤|kǎo|to roast
+Fire: 火 and 灬|热|rè|hot
+Fire: 火 and 灬|煮|zhǔ|to boil
+Same sound part: 青|青|qīng|blue-green; young
+Same sound part: 青|请|qǐng|please; to invite
+Same sound part: 青|情|qíng|feeling
+Look-alikes|买|mǎi|to buy
+Look-alikes|卖|mài|to sell
+Look-alikes|我|wǒ|I; me
+Look-alikes|找|zhǎo|to look for
+Look-alikes|大|dà|big
+Look-alikes|太|tài|too
+Look-alikes|牛|niú|cow; ox
+Look-alikes|午|wǔ|noon
+Look-alikes|喝|hē|to drink
+Look-alikes|渴|kě|thirsty
+Look-alikes|人|rén|person
+Look-alikes|入|rù|to enter
+Look-alikes|己|jǐ|self
+Look-alikes|已|yǐ|already
+Stroke names|横|héng|horizontal stroke
+Stroke names|竖|shù|vertical stroke
+Stroke names|撇|piě|left-falling stroke
+Stroke names|捺|nà|right-falling stroke
+Stroke names|点|diǎn|dot
+## story
+林安: 王浩，这个字有三点水，是喝的吗？|Wang Hao, this character has the water radical. Is it something to drink?
+王浩: 对，是“汤”。|Yes, it's "soup".
+林安: 这个有草字头，是菜吗？|This one has the plant radical. Is it a vegetable?
+王浩: 不是，是“茶”。|No, it's "tea".
+林安: 这两个字都有“火”，我不认识。|These two both have "fire" in them. I don't know them.
+王浩: 是“炒”和“烤”。这些菜都很好吃！|They're "stir-fried" and "roasted". Those dishes are all delicious!
+林安: 这个我认识，是“饺子”！我们吃这个吧！|This one I know, it's "dumplings"! Let's have these!
+王浩: 好！你看，你会看菜单了！|OK! See, now you can read a menu!
+## check
+? “汤”有什么部首？|Which radical does 汤 have?
+- 火|Fire
++ 三点水|Water
+- 草字头|Plants
+= 氵 is called 三点水, "three dots of water". Soup is a liquid.
+? 林安觉得“茶”是什么？|What did Alex think 茶 was?
++ 菜|A vegetable
+- 汤|Soup
+- 饺子|Dumplings
+= Both 茶 and 菜 have 艹 on top. The radical gives the topic, not the exact meaning.
+? “妈”的读音和哪个部分有关？|Which part of 妈 hints at its pronunciation?
+- 女|woman
+- 口|mouth
++ 马|horse
+= 女 gives the meaning and 马 mǎ gives the sound.
+? “口”有几画？|How many strokes does 口 have?
+- 两画|Two
++ 三画|Three
+- 四画|Four
+= The top and right side are written as one turning stroke, so there are three.
+## speak
+You're looking at a menu with a friend. Point at a character you don't know, say what part of it you recognise, and order something.|这个字我不认识，它有三点水。是汤吗？太好了！我想要一碗汤，还要十五个饺子。

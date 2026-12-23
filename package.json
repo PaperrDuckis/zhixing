@@ -1,18 +1,20 @@
 {
   "name": "zhixing",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "directories": {
-    "doc": "docs"
-  },
+  "description": "知行 Zhixing: a personal, offline-first Mandarin course (HSK 1-4) as a web app",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "vite",
+    "content": "node tools/build-content.mjs",
+    "typecheck": "tsc -p .",
+    "build": "node tools/build-content.mjs && tsc -p . && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "audio": "node tools/audio-jobs.mjs",
+    "test:e2e": "node test/e2e.cjs"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "license": "UNLICENSED",
   "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0",
     "dexie": "^4.4.7",
     "hanzi-writer": "^3.7.3",
     "pinyin-pro": "^3.29.5",
@@ -34,5 +36,7 @@
     "vite": "^8.4.5",
     "vite-plugin-pwa": "^2.0.0",
     "vitest": "^5.1.2"
-  }
+  },
+  "private": true,
+  "type": "module"
 }

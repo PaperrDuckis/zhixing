@@ -1,0 +1,104 @@
+## goals
+Make a simple phone call and ask for someone
+Say what someone is doing right now with 在 and 正在
+Make suggestions with 吧 and bounce a question back with 呢
+## scene
+Saturday, three in the afternoon. Alex has finished his homework and is bored, so he starts working through his contacts.
+## words
+喂1|wèi|intj|hello (on the phone; often said wéi)|喂，请问李老师在吗？|Hello, is Professor Li there, please?|喂你好
+电话|diànhuà|n|phone; phone call; number|这是我的电话，你写一下。|Here's my number, jot it down.|打电话, 我的电话, 一个电话
+打电话|dǎ diànhuà|v|to make a phone call|她正在给家人打电话。|She's on the phone to her family.|给他打电话, 在打电话
+手机|shǒujī|n|mobile phone|对不起，我的手机没电了。|Sorry, my phone's dead.|新手机, 看手机, 买手机
+呢|ne|part|and what about…?; marks an ongoing action|王浩呢？他不来吃饭吗？|What about Wang Hao? Isn't he coming to eat?|你呢, 在做什么呢
+吧|ba|part|let's…; how about…; …, right?|太晚了，我们回学校吧。|It's late. Let's go back to campus.|好吧, 走吧, 吃吧
+正在|zhèngzài|adv|right in the middle of (doing)|李老师正在上课，你下午来吧。|Professor Li is teaching right now. Come this afternoon.|正在吃饭, 正在看书
+做|zuò|v|to do; to make|你星期天做什么？我们去玩吧。|What are you doing on Sunday? Let's go out.|做饭, 做工作, 做什么
+睡|shuì|v|to sleep|我昨天睡了九个小时。|I slept for nine hours yesterday.|睡了, 在睡, 不想睡
+睡觉|shuìjiào|v|to sleep; to go to bed|你几点睡觉？我十一点睡。|What time do you go to bed? I go at eleven.|去睡觉, 在睡觉, 睡午觉
+电视|diànshì|n|television|我弟弟每天看两个小时电视。|My younger brother watches two hours of TV a day.|看电视, 开电视
+电脑|diànnǎo|n|computer|我想买一个小一点儿的电脑。|I want to buy a slightly smaller computer.|用电脑, 新电脑
+听|tīng|v|to listen|坐车的时候，我爱听歌。|I like listening to songs when I'm on the bus.|听歌, 听老师说, 好听
+听见|tīngjiàn|v|to hear|你听见了吗？有人在唱歌。|Can you hear that? Someone's singing.|听见了, 没听见
+看|kàn|v|to look at; to watch; to read|他在看书，我在看手机。|He's reading and I'm looking at my phone.|看书, 看电视, 看电影
+忙|máng|adj|busy|你这个星期忙不忙？|Are you busy this week?|很忙, 不忙, 太忙了
+上班|shàngbān|v|to go to work; to be at work|我妈妈早上八点上班。|My mum starts work at eight in the morning.|去上班, 在上班
+下班|xiàbān|v|to finish work|你爸爸今天几点下班？|What time does your dad finish work today?|下班了, 六点下班
+休息|xiūxi|v|to rest; to have a day off|你太忙了，休息一下吧。|You're overdoing it. Take a break.|休息一下, 在家休息
+玩|wán|v|to play; to have fun|孩子们在外边玩呢。|The children are playing outside.|去玩, 玩手机, 出去玩
+说话|shuōhuà|v|to talk|上课的时候请不要说话。|Please don't talk during class.|爱说话, 在说话
+时间|shíjiān|n|time|明天下午你有时间吗？|Are you free tomorrow afternoon?|有时间, 没时间, 什么时间
+问题|wèntí|n|question; problem|我有一个问题想问老师。|I have a question for the teacher.|问问题, 没问题, 大问题
+## story
+林安: 喂，王浩，你在做什么呢？|Hello, Wang Hao, what are you doing?
+王浩: 我在睡觉呢……|I'm asleep…
+林安: 现在下午三点了！起床吧，我们去玩！|It's three in the afternoon! Get up, let's go and do something!
+王浩: 三点？太早了，我再睡一个小时。再见！|Three? Too early. I'll sleep another hour. Bye!
+林安: 喂，陈雨欣，你有时间吗？|Hello, Yuxin, do you have time?
+陈雨欣: 没有，我正在写东西，写了三千字了。你呢？|No, I'm in the middle of writing something. Three thousand characters so far. And you?
+林安: 我没事做。你忙吧！|I've got nothing to do. I'll let you get on!
+林安: 喂，苏菲，你也很忙吗？|Hello, Sophie, are you busy too?
+苏菲: 对！我正在看电视呢，是中国的。你听！|Yes! I'm watching TV, a Chinese show. Listen!
+林安: 他们在说什么？|What are they saying?
+苏菲: 我不知道！可是很好看！|No idea! But it's really good!
+旁白: 没有人有时间。林安给妹妹打电话。|Nobody has time. Alex calls his sister.
+林安: 喂，林美，你在做什么呢？|Hello, Lin Mei, what are you doing?
+林美: 哥哥……我在睡觉！我们这儿是半夜两点！|Alex… I'm sleeping! It's two in the morning here!
+## check
+? 林安打电话的时候，王浩在做什么？|What is Wang Hao doing when Alex calls?
+- 在吃饭|Eating
+- 在写东西|Writing something
++ 在睡觉|Sleeping
+= 我在睡觉呢…… at three in the afternoon.
+? 陈雨欣为什么没有时间？|Why doesn't Chen Yuxin have time?
++ 她在写东西|She's writing something
+- 她在上课|She's in class
+- 她在看电视|She's watching TV
+= 我正在写东西，写了三千字了. It's 苏菲 who is watching TV.
+? 苏菲知道电视里的人在说什么吗？|Does Sophie understand what they're saying on TV?
+- 都知道|All of it
++ 不知道|No
+- 知道一点儿|A little
+= She says 我不知道！可是很好看！
+? 林美那儿是几点？|What time is it where Lin Mei is?
+- 下午三点|Three in the afternoon
+- 晚上八点|Eight in the evening
++ 半夜两点|Two in the morning
+= She's in Chicago, thirteen hours behind Shanghai: 我们这儿是半夜两点！
+## natural
+你正在做什么？|你干嘛呢？|What are you up to?|Casual and very common among friends. It can sound sharp with teachers or strangers, so ask them 您现在忙吗？ instead.
+我没有事情做。|我闲着呢。|I'm not doing anything.|A relaxed way to say you're free. It hints that you'd like an invitation.
+## fix
+我在吃饭吧，你呢？|我在吃饭呢，你呢？|吧 makes suggestions and guesses. For an action in progress, end with 呢.
+他睡觉在。|他在睡觉。|在 goes before the verb, not after it.
+我打电话他。|我给他打电话。|打电话 already has its object (电话), so the person you call needs 给 before the verb.
+## translate
+What are you doing?|你在做什么？/ 你在做什么呢？/ 你正在做什么？/ 你做什么呢？/ 你在干什么？
+He's watching TV.|他在看电视。/ 他正在看电视。/ 他在看电视呢。/ 他正在看电视呢。/ 他看电视呢。
+Let's take a break.|我们休息一下吧。/ 我们休息吧。/ 休息一下吧。
+I'm busy this afternoon. What about tomorrow?|我今天下午很忙，明天呢？/ 今天下午我很忙，明天呢？/ 今天下午我很忙。明天呢？/ 我今天下午很忙。明天呢？
+## culture
+Phoning and messaging|People answer the phone with 喂, usually with a rising tone: wéi? Among friends, though, an unplanned voice call has become unusual. Most people send a 微信 message first, something like 现在方便打电话吗？ ("Is now a good time to call?"). Voice messages are common with family, less welcome at work, because the listener can't skim them. When a call ends, expect several rounds of closing words such as 好好好, 那就这样, 拜拜, before anyone hangs up.
+## speak
+Call a friend. Say hello, ask what they're doing, and suggest doing something together.|喂，苏菲，你在做什么呢？你忙吗？今天天气很好，我们去外边玩吧！我三点去找你，好吗？
+## write
+Send a message to your group chat saying what you're doing right now and asking what everyone else is up to.|我正在房间听歌呢。你们都在做什么？晚上有时间吗？我们去吃面条儿吧！
+## reading
+title: 晚上吃什么？|What shall we eat tonight?|group chat
+林安：你们在做什么呢？今天晚上我们去饭店吧！|Alex: What are you all doing? Let's go out for dinner tonight!
+苏菲：我正在和妈妈打电话，我们说了一个小时了。|Sophie: I'm on the phone with my mum. We've been talking for an hour.
+陈雨欣：我在书店呢，六点能到。|Yuxin: I'm at the bookshop. I can be there at six.
+林安：好。王浩呢？他还在睡觉吗？|Alex: Good. What about Wang Hao? Is he still asleep?
+王浩：我没睡，我在饭店呢！|Wang Hao: I'm not asleep. I'm at the restaurant!
+林安：现在四点，你在饭店做什么？|Alex: It's four o'clock. What are you doing at the restaurant?
+王浩：吃饭！没关系，六点我还能吃！|Wang Hao: Eating! Don't worry, I can eat again at six!
+## readcheck
+? 陈雨欣在哪儿？|Where is Chen Yuxin?
+- 在家|At home
++ 在书店|At the bookshop
+- 在饭店|At the restaurant
+= 我在书店呢，六点能到.
+? 王浩六点还去吃饭吗？|Will Wang Hao still go to dinner at six?
++ 去，他还能吃|Yes, he can eat more
+- 不去，他吃了|No, he's already eaten
+- 不去，他要睡觉|No, he wants to sleep
+= 没关系，六点我还能吃！

@@ -1,0 +1,105 @@
+## scene
+Nobody at Eat Together has the heart to tell the users. Five people, five days, one coffee machine to sell, and one customer who has complained every single day for two years.
+## words
+创业|chuàngyè|v|to start a business|他三十五岁才开始创业，家里人都不同意。|He was thirty-five before he started his own business, and his whole family was against it.|创业公司, 一起创业
+用户|yònghù|n|user (of an app or service)|这个软件的用户大多是老年人。|Most of this app's users are elderly.|老用户, 用户越来越少
+软件|ruǎnjiàn|n|software, app|你用什么软件学汉字？|What app do you use to learn characters?|一个软件, 下载软件
+投资人|tóuzīrén|n|investor|投资人问了十个问题，九个跟钱有关。|The investors asked ten questions, and nine were about money.|找投资人, 投资人的钱
+账上|zhàng shang|phr|in the (company's) account|账上的钱只够发两个月的工资。|There's only enough in the account for two months' wages.|账上没钱了, 账上还有多少钱
+客服|kèfú|n|customer service|我给客服打了三次电话，每次都是同一首歌。|I rang customer service three times and got the same song each time.|联系客服, 当客服
+投诉|tóusù|v|to complain (formally); complaint|楼上晚上唱歌，邻居已经投诉好几次了。|The people upstairs sing at night; the neighbours have complained several times.|投诉电话, 收到投诉
+退钱|tuì qián|v|to refund money|演唱会取消了，三天以内退钱。|The concert is cancelled; money will be refunded within three days.|给用户退钱, 不能退钱
+二手|èrshǒu|adj|second-hand|我这辆自行车是二手的，才两百块。|My bike is second-hand. It only cost two hundred yuan.|二手家具, 买二手的
+行政|xíngzhèng|n|office administration|她是公司的行政，买水、修灯、订票都找她。|She does admin at the company: water, lights, tickets, you go to her for all of it.|做行政, 行政工作
+尽力|jìnlì|v|to do one's best|医生说他们已经尽力了。|The doctor said they had done everything they could.|尽力了, 我会尽力
+## reading
+title: 最后一个星期|The Last Week|story
+星期一|Monday
+早上九点半，方远让大家到会议室开会。其实不用去会议室，公司只剩五个人了，坐在自己的位子上也能听见。|At half past nine Fang Yuan asked everyone into the meeting room. There was no real need: only five of us were left, and we could all have heard him from our desks.
+方远说：“账上的钱，到星期五。”|"The money in the account," said Fang Yuan, "lasts until Friday."
+没有人吃惊。上个月，公司楼下的咖啡已经不让我们月底一起付了。|No one was surprised. A month ago the café downstairs had stopped letting us pay at the end of the month.
+我叫郑好，是这家公司的行政。我们做了一个软件，叫“一起吃”。一个人不想自己吃饭，就在上面找一个附近的人，一起去吃。|My name's Zheng Hao and I do the admin here. We made an app called Eat Together. If you don't feel like eating alone, you use it to find someone nearby and go together.
+方远是老板，今年三十一岁。两年前他一个人在上海吃了一整年外卖，就想出了这个主意。|Fang Yuan is the boss. He's thirty-one. Two years ago, after a whole year of eating takeaways alone in Shanghai, he came up with the idea.
+投资人那时候很喜欢。他们说：“孤独是一个很大的市场。”|The investors loved it back then. "Loneliness," they said, "is a very big market."
+后来我们发现，孤独的人很多，但是真的愿意跟不认识的人吃饭的，不多。|Later we discovered that there are plenty of lonely people, but not many who really want to have dinner with a stranger.
+这个星期我有三个任务：卖家具，给用户退钱，回复客服信息。最后一个本来不是我的工作，可是负责客服的小田上个月已经走了。|I have three jobs this week: sell the furniture, refund the users, and answer customer service messages. The last one wasn't mine, but Xiao Tian, who used to do it, left last month.
+星期二|Tuesday
+来了一个收二手家具的人，姓蒋，进门先看椅子，再看人。|A man who buys second-hand furniture came by. His name was Jiang. He looked at the chairs first and at us second.
+“这张桌子我认识。”他说，“三年前我卖给做游戏的，去年我又从他们那儿买回来，卖给了你们。”|"I know this table," he said. "Three years ago I sold it to a games company. Last year I bought it back from them and sold it to you."
+“那它的运气不太好。”我说。|"It hasn't had much luck, then," I said.
+“桌子没问题。”他说。|"There's nothing wrong with the table," he said.
+他给了我们三千六。椅子搬走的时候，方远一直站在门口说：“小心，小心。”好像那是医院，椅子是病人。|He gave us three thousand six hundred. While the chairs were being carried out, Fang Yuan stood in the doorway saying "Careful, careful", as if this were a hospital and the chairs were patients.
+下午我开始看客服信息。小田在电脑里留了一个文件，名字叫“0017号”。|In the afternoon I started on the customer service messages. Xiao Tian had left a file on the computer called "No. 0017".
+0017号是我们最老的用户之一。两年里，这个人差不多每天都投诉，一共投诉了六百多次。可是，一次饭都没跟别人吃过。|Number 0017 is one of our oldest users. In two years this person has complained nearly every day, more than six hundred times in all, and has never once had a meal with anyone.
+小田在文件里写：“别生气，慢慢回。这个人不坏，就是有点儿奇怪。”|In the file Xiao Tian had written: "Don't get cross, and take your time replying. This person isn't nasty, just a bit odd."
+我看了几条。|I read a few.
+“字太小了，看不清楚。”“这个红色不好看。”“你们几点下班？”“十一点了怎么还有人回信息？”|"The writing's too small, I can't read it." "This red is ugly." "What time do you people finish work?" "It's eleven o'clock, why is someone still answering messages?"
+还有一条是去年冬天的：“上海今天零下二度，你们办公室有没有空调？”|And one from last winter: "It's two below zero in Shanghai today. Does your office have heating?"
+星期三|Wednesday
+咖啡机卖了，八百块。大家站在旁边，喝了最后一杯，谁也没说话，好像在送一位同事。|The coffee machine went for eight hundred yuan. We stood round it and drank a last cup. No one spoke; it was like seeing off a colleague.
+晚上方远没走。他坐在地上写给用户的信，因为椅子已经卖了。|Fang Yuan stayed on in the evening. He sat on the floor writing the letter to our users, because the chairs were gone.
+他写了一句，删一句。我问他要不要吃点儿什么，他说不饿。|He'd write a sentence and delete a sentence. I asked if he wanted something to eat. He said he wasn't hungry.
+做“一起吃”的人，自己常常不吃饭。这件事我从来没告诉过投资人。|The man who made Eat Together often doesn't eat. I never mentioned that to the investors.
+十点的时候，0017号又来了：“你们老板吃饭了吗？”|At ten o'clock 0017 was back: "Has your boss had his dinner?"
+我往前翻了翻。原来这句话，0017号差不多每个星期都问一次。小田每次都回答：“吃了，谢谢您的关心。”|I scrolled back. It turned out that 0017 asked this about once a week. Every time, Xiao Tian had answered: "He has, thank you for asking."
+我看了一眼坐在地上的方远，写：“还没有。”|I glanced at Fang Yuan on the floor and typed: "Not yet."
+那边一直显示“正在输入”，过了很久，只来了三个字：“知道了。”|For a long time the screen said "typing...". Then just a few words arrived: "I see."
+四十分钟以后，有人敲门。是一个送外卖的，手里拿着一份西红柿鸡蛋面，多加了一个鸡蛋。|Forty minutes later there was a knock at the door. It was a delivery rider with a bowl of tomato and egg noodles, with an extra egg.
+方远问：“谁点的？”我说：“不知道，可能送错了。你先吃吧。”|"Who ordered that?" said Fang Yuan. "No idea," I said. "Maybe it's a mistake. Eat it anyway."
+他吃得很快。吃到一半，他说：“奇怪，这个味道有点儿像我家的。”|He ate fast. Halfway through he said, "That's funny. This tastes a bit like home."
+星期四|Thursday
+信发出去了。信很短：|The letter went out. It was short:
+“各位用户，‘一起吃’明天就要关了。我们尽力了。没花完的钱三天以内退给您。谢谢您跟我们，或者跟别人，一起吃过饭。”|"Dear users: Eat Together closes tomorrow. We did our best. Any money left in your account will be refunded within three days. Thank you for having eaten with us, or with someone else."
+我们以为大家会骂我们。结果回信有四百多条。|We expected to be shouted at. Instead we got over four hundred replies.
+有一个人说，他在这上面认识了现在打羽毛球的朋友。有一个人说，她用过一次，那个男的一直在讲自己的车，太难受了，不过那家烤鱼真的很好吃。|One man said it was how he'd met the friends he now plays badminton with. One woman said she'd used it once and the guy talked about his car the whole time, which was unbearable, but the grilled fish at that place was really good.
+还有一对夫妻，发来了孩子的照片。做技术的老许看了那张照片，去外面站了十分钟。|One couple sent a photo of their baby. Lao Xu, our engineer, looked at it and went and stood outside for ten minutes.
+退钱的时候，我需要每个用户的真名。电脑上，0017号后面写着：吴秀英，五十八岁，无锡。|To make the refunds I needed each user's real name. On the screen, next to 0017, it said: Wu Xiuying, fifty-eight, Wuxi.
+我觉得这个名字在哪儿见过。想了半天，我打开了柜子里的员工资料。方远的那一张，第三行：紧急联系人，吴秀英。关系：母亲。|I felt I'd seen that name before. After racking my brains, I opened the staff files in the cupboard. Fang Yuan's form, third line: Emergency contact, Wu Xiuying. Relationship: mother.
+星期五|Friday
+上午还有很多事。我把钥匙还给了大楼，把最后两盆花送给了楼下的咖啡店。|There was still a lot to do in the morning. I gave the keys back to the building and took the last two plants down to the café.
+我一直在想要不要告诉方远。他妈妈从来没说过，可能是不想让他知道，也可能是在等他发现。|All day I wondered whether to tell Fang Yuan. His mother had never said anything. Maybe she didn't want him to know. Or maybe she was waiting for him to notice.
+下午五点，软件要关了。五个人坐在地上，围着老许的电脑。|At five in the afternoon it was time to switch the app off. The five of us sat on the floor around Lao Xu's computer.
+就在这个时候，来了最后一条信息。是0017号。|Just then one last message came in. It was from 0017.
+老许念了出来：“看到你们的信了。写得还可以。我想问一下，你们老板以后是不是有时间回家吃饭了？”|Lao Xu read it out: "I saw your letter. It wasn't badly written. May I ask: will your boss have time to come home for dinner now?"
+大家都笑了，只有方远没笑。他把电脑拿过去，从今天开始，一条一条往前看。看到去年冬天那条的时候，他的手停住了。|Everyone laughed except Fang Yuan. He took the computer and began with today's, reading back one message at a time. When he got to the one from last winter, his hand stopped.
+看了很久，他才开始写字。写了删，删了写。最后发出去的只有五个字：|It was a long time before he started typing. He typed and deleted, deleted and typed. What he sent in the end was just a few words:
+“妈，几点吃饭？”|"Mum, what time's dinner?"
+老许等那条信息显示“已读”，然后关了电脑。|Lao Xu waited until the message was marked "read". Then he shut the computer down.
+## readcheck
+? “一起吃”这个软件失败的主要原因是什么？|What is the main reason the app failed?
+- 软件的字太小了|The writing in it was too small
++ 愿意跟不认识的人吃饭的人不多|Not many people want to eat with strangers
+- 老板没有认真工作|The boss didn't work hard
+= 孤独的人很多，但是真的愿意跟不认识的人吃饭的，不多.
+? 收家具的人说“桌子没问题”，这句话有意思在哪儿？|What's the point of the furniture man saying "There's nothing wrong with the table"?
+- 他想少付一点儿钱|He wants to pay less
+- 他觉得桌子应该修一下|He thinks the table needs repairing
++ 有问题的是用过桌子的那些公司|It's the companies that used it that had problems
+= The narrator jokes about the table's bad luck; he answers that the table is fine, so the trouble lies with the start-ups that keep closing.
+? 0017号每天“投诉”，真正想知道的是什么？|What does No. 0017 really want to know with all those complaints?
++ 儿子过得怎么样|How her son is getting on
+- 软件什么时候降价|When the app will get cheaper
+- 附近有什么好吃的|What's good to eat nearby
+= She asks when they finish work, whether the office is heated and whether the boss has eaten. She turns out to be his mother.
+? 星期三晚上的面，最可能是谁点的？|Who most likely ordered the noodles on Wednesday night?
+- 郑好|Zheng Hao
++ 0017号|No. 0017
+- 一个送错了的外卖员|A rider who made a mistake
+= Zheng Hao writes 还没有, gets 知道了, and forty minutes later the noodles arrive with an extra egg.
+? 郑好为什么没有马上把发现告诉方远？|Why doesn't Zheng Hao tell Fang Yuan straight away?
+- 她怕方远不给她工资|She was afraid he wouldn't pay her
+- 她觉得这件事不重要|She thought it didn't matter
++ 她不知道他妈妈想不想让他知道|She didn't know whether his mother wanted him to know
+= 可能是不想让他知道，也可能是在等他发现.
+? 方远看到去年冬天的那条信息，手为什么停住了？|Why does Fang Yuan's hand stop at last winter's message?
++ 他明白了那是妈妈在担心他|He realises it was his mother worrying about him
+- 他想起空调还没卖|He remembers they haven't sold the air conditioner
+- 他觉得那条投诉没有道理|He thinks the complaint was unfair
+= The message asked if the office was heated when it was below zero. The text shows only his hand; the reason is for you to work out.
+? 哪个题目也适合这个故事？|Which title would also suit this story?
+- 怎么找到投资人|How to find an investor
++ 最老的用户|The oldest user
+- 二手家具的生意|The second-hand furniture business
+= The closing of the company is the frame; the thread that runs from Tuesday to the last line is user 0017.
+## speak
+Would you use an app like Eat Together? Say why or why not, and what you think went wrong for the company.|我可能会用一次，可是不会常用。跟不认识的人吃饭有点儿尴尬，要是没有话说，一个小时特别长。我觉得他们的主意不错，但是很多人想要的不是一个陌生人，而是一个关心自己的人。这个很难用软件解决。

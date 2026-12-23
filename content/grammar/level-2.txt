@@ -1,0 +1,658 @@
+// HSK 2 grammar. reviewed: no
+
+# redup-verb
+pattern: A A  ·  A 一 A  ·  A 了 A  ·  AB AB
+explain: Saying a verb twice makes the action short and light: 看看 is "have a look", 等一等 is "hang on a second". English does this with "have a…" or "a bit". Because it plays the action down, it's the standard way to soften requests and suggestions.
+explain: One-syllable verbs: 看看 or 看一看 (same meaning). Already done: 看了看. Two-syllable verbs double as a block, ABAB, with no 一: 休息休息, 介绍介绍. Verb-object words double only the verb: 帮帮忙, 跑跑步, 跳跳舞, 游游泳.
+explain: A doubled verb is a small, open-ended action, so it can't take anything that measures it or fixes its result: no 三次, no 完, no 着 or 过. It isn't used for what's happening right now either.
+seg: 你=subject 看看=verb 这条裤子=object
+ex: 你看看这条裤子怎么样。|Have a look at these trousers. What do you think?
+ex: 请等一等，我就来。|Hang on a second, I'm just coming.
+ex: 他看了看手表，笑了。|He glanced at his watch and smiled.
+ex: 我来介绍介绍，这是我同学苏菲。|Let me introduce you. This is my classmate Sophie.
+ex: 你能帮帮忙吗？我不认识路。|Could you help me out? I don't know the way.
+ex: 周末我喜欢跑跑步、听听歌。|At the weekend I like to go for a run and listen to some music.
+wrong: 我在看看书。|我在看书。|在 shows an action in progress; doubling says it's brief. They clash.
+wrong: 我们休休息息吧。|我们休息休息吧。|Two-syllable verbs go ABAB. AABB is for adjectives.
+wrong: 你帮忙帮忙我吧。|你帮帮我吧。/ 你帮帮忙吧。|帮忙 is verb + object, so only 帮 doubles.
+compare: 看一下 and 看看 both soften a request and often swap. 一下 suits a one-off quick action (来一下); doubling suits relaxed or repeated activity (周末看看书), where 一下 sounds wrong.
+drill: Have a look at this ticket.|你看看这张票。/ 看看这张票。/ 你看一看这张票。/ 你看一下这张票。
+drill: You're tired. Have a rest.|你累了，休息休息吧。/ 你累了，休息一下吧。/ 你累了，休息休息。
+drill: Can I try it?|我可以试试吗？/ 我能试试吗？/ 我可以试一试吗？/ 可以试试吗？/ 能试试吗？/ 我能试一试吗？/ 我可以试一下吗？
+cloze: 他___我，没说话。|看了看|看看了,看了看完|For a finished action, 了 goes between the two verbs.
+cloze: 周末我们___吧。|运动运动|运运动动,运动一运动|Two-syllable verbs repeat as a whole, without 一.
+cloze: 你能___吗？|帮帮忙|帮忙帮忙,帮忙忙|Only the verb part doubles.
+order: 请你 / 介绍介绍 / 你的学校|Please tell us a bit about your school.
+order: 我 / 想 / 听听 / 你的 / 意思|I'd like to hear what you think.
+related: redup-adj, separable-verbs, buyao
+syllabus: 2-3 2-5
+
+# redup-adj
+pattern: AA(的/地)  ·  AABB(的/地)
+explain: Doubling an adjective makes it vivid. 大眼睛 is just "big eyes"; 大大的眼睛 lets you see them, and usually sounds fond. One-syllable: 高高, 慢慢, 长长. Two-syllable: AABB, so 高兴 → 高高兴兴, 漂亮 → 漂漂亮亮.
+explain: The doubling already includes "quite", so don't add 很, 非常 or 不. 很高 and 高高的 are both adjective phrases that do the same job; choose one.
+explain: What follows depends on the job. Before a noun or at the end of a sentence add 的: 长长的头发, 他的眼睛大大的. Before a verb add 地, which one-syllable words often drop: 慢慢(地)走, 高高兴兴地回家. Not every adjective can double (好看 and 有意思 can't), so learn them one at a time.
+seg: 她=subject 有=verb 一双=number 大大的=adjective 眼睛=object
+ex: 那个小孩儿的眼睛大大的，很可爱。|That child has lovely big eyes.
+ex: 没事，你慢慢吃，我等你。|It's fine, take your time eating. I'll wait for you.
+ex: 孩子们高高兴兴地去上学了。|The children went off to school in high spirits.
+ex: 她今天穿得漂漂亮亮的，要去见朋友。|She's all dressed up today; she's going to meet a friend.
+ex: 他高高的个子，长长的头发。|He's tall, with long hair.
+ex: 我想在家舒舒服服地睡一天。|I want to stay at home and have a lovely long sleep all day.
+wrong: 她的眼睛很大大的。|她的眼睛大大的。/ 她的眼睛很大。|Doubling already means "quite". Don't add 很.
+wrong: 他们高兴高兴地回家了。|他们高高兴兴地回家了。|Adjectives double AABB. ABAB is the verb pattern.
+wrong: 她有长长头发。|她有长长的头发。|A doubled adjective needs 的 before a noun.
+compare: 慢走 on a sign is an instruction, "slow". 慢慢走 is caring: "take your time". As a send-off, shopkeepers say 慢走 as a set phrase.
+drill: Take your time (eating).|慢慢吃。/ 你慢慢吃。/ 您慢慢吃。/ 你慢慢吃吧。
+drill: The children went home happily.|孩子们高高兴兴地回家了。
+drill: She has long hair. (vivid)|她的头发长长的。/ 她有长长的头发。
+cloze: 他有一双___的眼睛。|大大|很大大,大大很|No 很 with a doubled adjective.
+cloze: 他们___地去旅游了。|高高兴兴|高兴高兴,很高高兴兴|AABB, and nothing in front.
+cloze: 不要急，___走。|慢慢|慢慢慢,很慢慢|One-syllable doubled adverb straight before the verb.
+order: 他 / 慢慢地 / 走进 / 教室|He walked slowly into the classroom.
+order: 弟弟 / 高高兴兴地 / 去 / 踢足球了|My little brother went off happily to play football.
+related: redup-verb, de-three
+syllabus: 2-9 2-40
+
+# guo
+pattern: Subject + verb + 过 (+ object)  ·  没 + verb + 过
+explain: 过 after a verb says you've had the experience at some time or other: 我去过杭州, "I've been to Hangzhou". When doesn't matter; it's on your list. The negative keeps 过: 我没去过. That differs from 了, which disappears after 没.
+explain: 了 reports one particular event. 他去了北京 tells you about one trip, and he may well still be there. 他去过北京 tells you he knows the place and is back. Use 了 for what happened, 过 for "have you ever".
+explain: Often used with 次 to count experiences: 去过两次. 已经…了 means "already", and 还没…(呢) "not yet": 我还没吃过上海菜. English "have been to" vs "have gone to" is close to 去过 vs 去了.
+seg: 我=subject 去=verb 过=particle 杭州=place
+ex: 你去过杭州吗？|Have you ever been to Hangzhou?
+ex: 我没坐过中国的火车。|I've never been on a train in China.
+ex: 这个电影我看过两次。|I've seen this film twice.
+ex: 他已经去机场了，他去了北京。|He's already left for the airport. He's gone to Beijing.
+ex: 我还没吃过张阿姨做的饺子。|I haven't tried Auntie Zhang's dumplings yet.
+ex: 你见过我姐姐，你忘了吗？|You've met my older sister. Have you forgotten?
+wrong: 我没去了北京。|我没去过北京。|For "I've never been", use 没…过.
+wrong: 昨天我去过超市，买过水果。|昨天我去超市买了水果。|You're telling what happened on one particular day, so use 了. 过 is for "ever".
+wrong: 我学习过汉语三年了。|我学汉语学了三年了。/ 我学了三年汉语了。|Still studying? Then it isn't a past experience. Use 了.
+compare: 我去年去了杭州 tells the story of last year. 我去过杭州，去年去的 first says you've had the experience, and then adds when. A question with 过 asks "ever"; one with 了 asks "did you (this time)".
+drill: I've never seen snow.|我没见过雪。/ 我没看过雪。/ 我没看见过雪。/ 我还没见过雪。/ 我没有见过雪。
+drill: Have you ever had Shanghai food?|你吃过上海菜吗？/ 你吃过上海菜没有？/ 你有没有吃过上海菜？
+drill: I've been to Beijing three times.|我去过三次北京。/ 我去过北京三次。/ 北京我去过三次。
+cloze: 我没去___北京，我很想去。|过|了,着|Never had the experience.
+cloze: 他不在上海，他去___北京，下个星期回来。|了|过,着|He's there now, so it's one event, not a past experience.
+cloze: 这个电影我看___三次，你也看看吧。|过|着,在|Counting experiences.
+order: 你 / 学过 / 游泳 / 吗|Have you ever learned to swim?
+order: 我 / 没 / 坐过 / 飞机|I've never been on a plane.
+related: le-completed, bu-mei, duration
+syllabus: 2-13 2-16 2-31 2-74
+
+# zhe
+pattern: Subject + verb + 着 (+ object)  ·  Place + verb + 着 + (number + measure word) + noun
+explain: 着 says that a state set up by an action continues: 门开着 "the door is open", 她穿着红裤子 "she's wearing red trousers". The action (opening, putting on) is over; the result stays. English uses "is open", "is wearing", "is sitting".
+explain: That's the difference from 在. 他在穿衣服 is "he's getting dressed"; 他穿着白衣服 is "he's in white". With actions like rain or conversation, which don't leave a state behind, 着 pictures them going on in the background: 外面正下着雨.
+explain: Place first, to describe a scene: 门口坐着一位老人. It answers "what's there, and in what position?", and it's livelier than 有. To say something isn't in that state: 没 + verb + 着 (门没开着).
+seg: 门口=place 坐=verb 着=particle 两个=number 学生=object
+ex: 教室的门开着，里面没有人。|The classroom door is open, but there's no one inside.
+ex: 她今天穿着一条红色的裤子。|She's wearing red trousers today.
+ex: 外面正下着雨，你等一会儿再走吧。|It's raining outside. Wait a while before you go.
+ex: 商场门口坐着很多人。|There are a lot of people sitting at the entrance to the shopping centre.
+ex: 他手里拿着两杯奶茶。|He's holding two milk teas.
+ex: 本子上写着他的名字。|His name is written on the notebook.
+wrong: 她在穿一条红色的裤子，很漂亮。|她穿着一条红色的裤子，很漂亮。|在穿 means she's putting them on. For wearing, use 穿着.
+wrong: 我正在吃着饭了。|我正在吃饭。/ 我正吃着饭呢。|着 describes something continuing, so 了 can't end it.
+wrong: 门口在坐着一个人。|门口坐着一个人。|In place-first sentences there's no 在 before the place or the verb.
+compare: 门开了 = the door opened (an event). 门开着 = the door is open (a state). 在 + verb = in the middle of doing it. In short: event, state, process.
+drill: The door is open. (describing how it is now)|门开着。/ 门是开着的。/ 门开着呢。
+drill: He's wearing white clothes.|他穿着白色的衣服。/ 他穿着白衣服。/ 他穿着一件白色的衣服。/ 他穿着一件白衣服。
+drill: It's raining outside.|外面下着雨。/ 外面正下着雨。/ 外面在下雨。/ 外面正在下雨。/ 外面下着雨呢。
+cloze: 外面下___雨，我们在家吃饭吧。|着|完,懂|Rain going on in the background.
+cloze: 我进去的时候，教室里___一个人。|坐着|在坐,坐在|Place first, then the position.
+cloze: 你看，王浩今天___一件新衣服。|穿着|在穿着了,穿过着|What he has on now.
+order: 他 / 手里 / 拿着 / 一本 / 书|He has a book in his hand.
+order: 门口 / 坐着 / 一只 / 小狗|There's a little dog sitting in the doorway.
+related: zai-progressive, existential-3, you
+syllabus: 2-16 2-32 2-60 2-72 2-73
+
+# result-1
+pattern: Verb + 完 / 懂 / 错 / 好 / 会  ·  没 + verb + result
+explain: Many Chinese verbs only say what you tried to do. A second word says how it turned out: 听 is listening, 听懂 is listening and understanding. English often uses a different verb (look / see, study / master); Chinese adds the result.
+explain: 完 finished, 懂 understood, 错 wrongly, 好 done and ready, 会 learned how. The pair behaves like one word: 了 and the object go after it: 写错了一个字, never 写了错.
+explain: A result that didn't come about takes 没 and no 了: 我没听懂. 不听懂 is wrong. Compare 完 and 好: 饭做完了 only means the cooking is over; 饭做好了 means it's ready to eat.
+seg: 我=subject 没=adverb 听=verb 懂=complement
+ex: 对不起，我没听懂。|Sorry, I didn't understand (what I heard).
+ex: 饭做好了，快来吃吧！|Food's ready. Come and eat!
+ex: 我坐错车了，我要去机场。|I've got on the wrong train. I'm going to the airport.
+ex: 这本书我看完了，你看吧。|I've finished this book. You can have it.
+ex: 他三天就学会了游泳。|He learned to swim in just three days.
+ex: 你写错了两个字。|You've written two characters wrong.
+wrong: 我不听懂。|我没听懂。|The result didn't happen, so use 没.
+wrong: 我写了错他的名字。|我写错了他的名字。|Verb and result stick together. 了 goes after the pair.
+wrong: 我没做完了。|我没做完。|没 and 了 cancel out.
+compare: 我看了这本书 says you spent time reading it. 我看完了这本书 says you reached the end. If the result matters to the listener, the plain 了 sentence isn't enough.
+drill: I haven't finished eating.|我没吃完。/ 我还没吃完。/ 我还没吃完呢。/ 我没有吃完。
+drill: You've got the wrong number. (phone)|你打错了。/ 您打错了。/ 你打错电话了。/ 您打错电话了。
+drill: Did you understand (listening)?|你听懂了吗？/ 听懂了吗？/ 你听懂了没有？/ 你们听懂了吗？
+cloze: 老师说得太快了，我没听___。|懂|会,错|Listening, but no understanding.
+cloze: 对不起，我打___电话了，我找李老师。|错|懂,会|Wrong number.
+cloze: 你们都准备___了吗？我们走吧！|好|懂,错|Done and ready.
+cloze: 我___做完，等我一会儿。|还没|还不,不|A result not reached yet takes 没.
+order: 我 / 还没 / 做完 / 这些题|I haven't finished these questions yet.
+order: 妹妹 / 学会 / 游泳 / 了|My little sister has learned to swim.
+related: result-2, potential-1, bu-mei
+syllabus: 2-34 2-48
+
+# direction-1
+pattern: Verb + 来/去  ·  Verb + 上/下/进/出/回/过/起 + 来/去
+explain: 来 points towards the speaker, 去 away. Added to a movement verb, they show where you're standing: 进来 "come in" (I'm inside), 进去 "go in" (I'm outside). English "go in / come in" works the same way, but in Chinese you usually have to say it.
+explain: Two layers can combine: how you move + direction + viewpoint, as in 走进来, 跑出去, 拿过来. 起 only pairs with 来 (起来 "get up").
+explain: A place splits the pair and sits before 来/去: 回家去, 走进教室来, 上楼去. It can't come after: 回去家 is wrong. If you're carrying a thing, it can go in either position: 拿一把椅子来 / 拿来一把椅子.
+seg: 他=subject 走=verb 进=complement 教室=place 来=complement
+ex: 外面冷，快进来吧！|It's cold out. Come in!
+ex: 他不在，他下楼去了。|He's not here. He's gone downstairs.
+ex: 李老师走进教室来，笑了笑。|Teacher Li came into the classroom and smiled.
+ex: 你明天几点回宿舍来？我们等你吃饭。|What time are you coming back to the dorm tomorrow? We'll wait and eat with you.
+ex: 你可以拿一把椅子过来吗？|Could you bring a chair over?
+ex: 别睡了，快起来！|Stop sleeping, get up!
+ex: 小狗跑出去了，你快去找！|The dog's run out. Go and look for it!
+wrong: 我要回去家。|我要回家去。/ 我要回家。|The place comes before 来/去.
+wrong: 你在楼上吗？我现在上来。|你在楼上吗？我现在上去。|You're downstairs, so going up takes you away: 去. (On the phone, some speakers do take the listener's side and say 上来.)
+wrong: 他进去教室了。|他进教室去了。/ 他进教室了。|A place name sits in the middle: 进教室去.
+compare: 来 and 去 as main verbs simply mean "come" and "go". After another verb they lose weight (often unstressed) and only give the direction, so 他跑过来了 describes one movement, not two.
+drill: Come in, please! (you're inside)|请进来！/ 请进！/ 请进来。/ 快进来吧！
+drill: He's gone home (away from here).|他回家去了。/ 他回家了。/ 他回去了。
+drill: Bring those books over here. |你拿那些书来吧。/ 拿那些书过来。/ 你拿那些书过来吧。/ 请拿那些书过来。/ 把那些书拿过来。/ 把那些书拿来。
+cloze: 我在楼上，你上___吧。|来|去,起|Towards the speaker.
+cloze: 我们都在学校，他一个人回家___了。|去|来,出|Away from where the speakers are.
+cloze: 他跑___了。|进教室来|进来教室,来教室进|The place goes before 来.
+order: 她 / 从楼上 / 走 / 下来 / 了|She came down from upstairs.
+order: 爸爸 / 走进 / 房间 / 去 / 了|Dad walked into the room (away from me).
+related: direction-2, serial-verbs, ba
+syllabus: 2-49 2-50 2-51
+
+# de-manner
+pattern: Verb + 得 + adjective  ·  (Verb +) object + verb + 得 + adjective
+explain: To say how well or how something is done, put 得 after the verb and then the description: 他跑得很快. This judges the action, usually after you've seen it. English adds an adverb at the end ("runs fast"); 得 marks that spot.
+explain: 得 has to touch the verb, so an object can't come between them. Either repeat the verb (他说汉语说得很好) or move the object to the front (他汉语说得很好). The second is shorter and very common.
+explain: The negative goes after 得: 说得不好, not 不说得好. In a question: 他说得怎么样？ or 说得好不好？ An adjective here still needs its 很 in plain statements.
+seg: 他=subject 汉语=topic 说=verb 得=particle 很=adverb 好=complement
+ex: 王浩跑得很快。|Wang Hao runs fast.
+ex: 你汉语说得真好！|You speak Chinese really well!
+ex: 她跳舞跳得非常好看。|She dances beautifully.
+ex: 昨天我睡得不太好。|I didn't sleep very well last night.
+ex: 你们在上海玩儿得怎么样？|How was your time in Shanghai?
+ex: 老师，您能说得慢一点儿吗？|Could you speak a bit more slowly, please?
+wrong: 他说汉语得很好。|他说汉语说得很好。/ 他汉语说得很好。|得 must follow a verb. After an object, repeat the verb.
+wrong: 他跑很快。|他跑得很快。|Without 得 the description has nothing to attach to.
+wrong: 我不睡得好。|我睡得不好。|It's the quality you're denying, so 不 goes after 得.
+compare: 快跑！ tells someone to run fast (manner in advance). 他跑得很快 judges how he runs. An adjective before the verb plans or orders; after 得 it reports.
+drill: He cooks very well.|他做饭做得很好。/ 他饭做得很好。/ 他做菜做得很好。/ 他菜做得很好。
+drill: How did you sleep last night?|你昨天晚上睡得怎么样？/ 你昨晚睡得怎么样？/ 昨天晚上你睡得怎么样？/ 昨天晚上睡得怎么样？/ 你昨天晚上睡得好吗？
+drill: I swim slowly.|我游泳游得很慢。/ 我游得很慢。/ 我游得慢。
+cloze: 他走___很快，三分钟就到了。|得|的,地|Describing how the action goes.
+cloze: 她唱歌___很好听。|唱得|得,得唱|After an object, the verb is repeated.
+cloze: 昨天我睡得___。|不好|没好,不好了睡|Negate the description, not the verb.
+order: 他 / 写汉字 / 写得 / 很漂亮|He writes characters beautifully.
+order: 弟弟 / 吃得 / 太快 / 了|My little brother ate too fast.
+related: de-three, verb-copy, potential-1
+syllabus: 2-30 2-52
+
+# duration
+pattern: Verb + 了 + length of time (+ 的) (+ object)  ·  … + length of time + 了
+explain: "How long" goes after the verb, not before it: 我睡了八个小时. A clock time sets the scene and goes before the verb, but a length measures the action, so it follows. Ask with 多长时间.
+explain: With an object, the length comes in between: 学了三年(的)汉语. With verb-object words, split them: 游了一个小时泳, 跑了半个小时步. A second 了 at the end says it's still going on: 学了三年汉语了 "have been studying for three years (and counting)".
+explain: Some actions are over in a moment: 来, 到, 走, 认识 (get to know). With them, the length counts the time since it happened: 我来上海三个月了 "I've been in Shanghai for three months". The length still goes at the end. For how often, 每天 and 经常 go before the verb: 我每天跑步.
+seg: 我=subject 学=verb 了=particle 三年=time 汉语=object
+ex: 昨天晚上我睡了十个小时。|I slept for ten hours last night.
+ex: 我学了七年汉语了。|I've been learning Chinese for seven years.
+ex: 我来上海三个月了。|I've been in Shanghai for three months.
+ex: 你等了多长时间？|How long did you wait?
+ex: 他每天游一个小时泳。|He swims for an hour every day.
+ex: 我经常走路去学校，要走二十分钟。|I often walk to school. It takes twenty minutes.
+wrong: 我三年学了汉语。|我学了三年汉语。|A length of time comes after the verb.
+wrong: 我游泳了一个小时。|我游了一个小时泳。/ 我游泳游了一个小时。|游泳 splits; put the time in the middle or repeat the verb.
+wrong: 我三个月来上海了。|我来上海三个月了。|"It's been three months since I came": the length comes last.
+compare: 我学了三年汉语 (I studied for three years, may have stopped) and 我学了三年汉语了 (three years so far). One extra 了 at the end makes the difference. When: 下午三点睡觉. How long: 睡三个小时.
+drill: I waited for an hour.|我等了一个小时。/ 我等了一小时。/ 我等了一个小时了。
+drill: How long have you been in Shanghai?|你来上海多长时间了？/ 你来上海多久了？/ 你在上海多长时间了？/ 你在上海住了多长时间了？
+drill: She watched TV for two hours.|她看了两个小时电视。/ 她看了两个小时的电视。/ 她看电视看了两个小时。/ 她看了两小时电视。
+cloze: 我昨天___。|看了三个小时书|三个小时看了书,看书了三个小时|The length sits between verb and object.
+cloze: 他来中国___了。|两年|两点,第二年|Time since he came.
+cloze: 我___八个小时。|睡了|在睡了,八点睡|A completed action, then how long.
+order: 我们 / 坐了 / 三个小时 / 火车|We were on the train for three hours.
+order: 她 / 学 / 跳舞 / 学了 / 两年|She studied dance for two years.
+related: time-date, time-place-order, separable-verbs, verb-copy
+syllabus: 2-5 2-8 2-17 2-53 3-64
+
+# bi
+pattern: A + 比 + B + adjective (+ amount)
+explain: 比 sets B up as the standard, and then you say which side has more: 我比他高. It comes before the adjective, where English puts "than B" at the end.
+explain: Don't add 很, 非常 or 真. The comparison already gives the direction, so all you can add is how big the difference is, and that goes after the adjective: 高一点儿, 高得多, 高多了, 大三岁, 贵五块钱.
+explain: To compare how well something is done, put 比 before or after 得: 他比我跑得快 = 他跑得比我快. For the top of a group, use 最: 我们班王浩最高. The negative "not as…as" is usually 没有, not 不比 (see meiyou-compare).
+seg: 我=subject 比=marker 他=object 大=adjective 三岁=complement
+ex: 今天比昨天冷。|It's colder today than yesterday.
+ex: 我比妹妹大三岁。|I'm three years older than my little sister.
+ex: 坐地铁比打车便宜得多。|The metro is much cheaper than a taxi.
+ex: 王浩跑得比我快多了。|Wang Hao runs a lot faster than me.
+ex: 这条裤子比那条贵一点儿。|These trousers are a bit more expensive than those.
+ex: 我们班王浩个子最高。|Wang Hao is the tallest in our class.
+wrong: 今天比昨天很冷。|今天比昨天冷。/ 今天比昨天冷得多。|很 has no place in a comparison. Put the amount after the adjective.
+wrong: 我高比他。|我比他高。|"Than him" comes before the adjective.
+wrong: 我比他三岁大。|我比他大三岁。|The size of the gap follows the adjective.
+compare: 有点儿 can't be used here. 有点儿贵 means "a bit (too) expensive" on its own; "a bit more expensive than" is 比…贵一点儿.
+drill: I'm taller than him.|我比他高。
+drill: The bus is slower than the metro.|公交车比地铁慢。/ 坐公交车比坐地铁慢。
+drill: Your Chinese is much better than mine.|你的汉语比我好得多。/ 你的汉语比我的好得多。/ 你的汉语比我好多了。/ 你汉语比我好得多。/ 你的汉语比我的好多了。
+drill: He's two years older than me.|他比我大两岁。
+cloze: 今天比昨天___。|冷一点儿|很冷,有点儿冷|The gap comes after the adjective, and no 很.
+cloze: 我姐姐比我大___。|三岁|很,有点儿|How big is the difference?
+cloze: 我们班里他___高，没有人比他高。|最|比,太|Top of the group.
+order: 这家饭馆 / 比 / 那家 / 好吃 / 得多|This restaurant is much tastier than that one.
+order: 哥哥 / 比 / 我 / 大 / 五岁|My older brother is five years older than me.
+related: meiyou-compare, compare-2, you-yidianr
+syllabus: 2-14 2-25 2-54 2-61 2-62 2-64
+
+# meiyou-compare
+pattern: A + 没有 + B (+ 这么/那么) + adjective
+explain: This is "A isn't as … as B". Think of it as "A doesn't have B's level": 我没有他高, "I don't reach his height". Use it when A falls short.
+explain: 那么 and 这么 mean "that / this much", and point at B's level: 那么 if it's away from you, 这么 if it's right here. They're optional. You can also ask or say it positively with 有: 他有你这么高吗？ A positive statement mostly means "has reached the level of": 弟弟已经有我这么高了.
+explain: 这么/那么 go before adjectives. To say "do it this way", before a verb you can also use 这样 or 那样: 这样写, 别那样说.
+seg: 我=subject 没有=marker 他=object 那么=adverb 高=adjective
+ex: 我没有王浩那么高。|I'm not as tall as Wang Hao.
+ex: 今天没有昨天热。|Today isn't as hot as yesterday.
+ex: 我的汉语没有你说的那么好。|My Chinese isn't as good as you say.
+ex: 他女儿已经有他这么高了！|His daughter is already as tall as him!
+ex: 坐公交车没有坐地铁快。|The bus isn't as fast as the metro.
+ex: 这个字不能这样写。|You can't write this character like this.
+wrong: 我不比他那么高。|我没有他那么高。|不比 doesn't pair with 那么, and "not as tall as" is 没有.
+wrong: 今天没有昨天很热。|今天没有昨天热。/ 今天没有昨天那么热。|Only 这么/那么 can go before the adjective here.
+wrong: 我没有他高三岁。|我比他小三岁。|没有 only says "less", without an amount. To give a number, turn it round with 比.
+compare: 我没有他高 = I'm shorter. 我不比他高 = I'm no taller than him (maybe the same), a reply to someone who thinks you are. For a plain "not as…as", use 没有.
+drill: Shanghai isn't as cold as Beijing.|上海没有北京冷。/ 上海没有北京那么冷。
+drill: My room isn't as big as yours.|我的房间没有你的大。/ 我的房间没有你的那么大。/ 我的房间没有你的房间大。
+drill: I'm not as busy as him.|我没有他忙。/ 我没有他那么忙。
+cloze: 我___他那么高。|没有|不比,比|Falling short of his level.
+cloze: 今天没有昨天___冷。|那么|很,最|Pointing at yesterday's level.
+cloze: 你看，“我”字___写。|这样|这么多,那个|Showing how to do something.
+order: 这个商场 / 没有 / 那个 / 大|This shopping centre isn't as big as that one.
+order: 我 / 没有 / 我妹妹 / 那么 / 忙|I'm not as busy as my little sister.
+related: bi, compare-2, buru-xiangbi
+syllabus: 2-8 2-59 2-63
+
+# shi-de
+pattern: Subject + 是 + time / place / manner / person + verb + 的
+explain: You use this when both people already know that something happened, and the news is only when, where, how or who with. 你来了 tells me you came. 你是什么时候来的？ takes that for granted and asks for the detail.
+explain: 是 stands before the detail being asked about, and 的 closes the sentence. 是 is often dropped in speech, but 的 can't be: 你什么时候来的？ The negative always has 是: 我不是坐地铁来的.
+explain: Only for the past. Never add 了. English speakers miss this pattern because English uses the same past tense for both. Listen for the follow-up question: "How did you get here?" is nearly always 你怎么来的？ 自己 is common here too: 是我自己做的 "I made it myself".
+seg: 我=subject 是=marker 昨天=time 来=verb 的=particle
+ex: 你是什么时候来上海的？|When did you come to Shanghai?
+ex: 我是坐飞机来的，不是坐火车来的。|I came by plane, not by train.
+ex: 这个蛋糕是谁做的？|Who made this cake?
+ex: 是我自己做的，好吃吗？|I made it myself. Is it good?
+ex: 我们是在学校认识的。|We met at school.
+ex: 你的裤子在哪儿买的？真好看。|Where did you buy your trousers? They look great.
+wrong: 你什么时候来了？|你什么时候来的？/ 你是什么时候来的？|The coming is known. Asking for the time needs 的, not 了.
+wrong: 我是昨天来了的。|我是昨天来的。|了 doesn't go in a 是…的 sentence.
+wrong: 我没是坐地铁来的。|我不是坐地铁来的。|Negate 是 with 不.
+compare: 我昨天去医院了 tells news: I went to hospital. 我是昨天去医院的 corrects or answers: it was yesterday that I went. Ask yourself: is the event the news, or only the detail?
+drill: How did you come here?|你是怎么来的？/ 你怎么来的？/ 你们是怎么来的？/ 你们怎么来的？
+drill: I bought it on the internet.|我是在网上买的。/ 我在网上买的。/ 是在网上买的。/ 在网上买的。
+drill: Who told you? (the news)|谁告诉你的？/ 是谁告诉你的？
+cloze: 你是几点起床___？|的|了,过|Asking for the time of a known event.
+cloze: 我___坐地铁来的，不是打车来的。|是|在,有|Focusing on how.
+cloze: 她不是一个人去的，是跟朋友一起去___。|的|了,着|的 closes the pattern.
+order: 我们 / 是 / 在上海 / 认识 / 的|It was in Shanghai that we met.
+order: 他 / 不是 / 自己 / 来 / 的|He didn't come by himself.
+related: le-completed, shi-de-2
+syllabus: 2-7 2-65
+
+# haishi-huozhe
+pattern: A 还是 B？ (question)  ·  A 或者 B (statement)
+explain: English "or" does two jobs. When you ask someone to choose, use 还是: 你喝茶还是喝咖啡？ When you're listing possibilities and not asking, use 或者: 我想喝茶或者咖啡.
+explain: 还是 makes the sentence a question on its own, so no 吗. When a choice is embedded, as in "I don't know whether…", it's still a choice, so it's still 还是: 我不知道他来还是不来.
+explain: "Sometimes… sometimes…" is 有时候…，有时候…: 有时候坐地铁，有时候走路. That's a pattern over time, not a choice.
+seg: 你=subject 喝茶=object 还是=connector 喝咖啡=object
+ex: 你想喝茶还是喝咖啡？|Would you like tea or coffee?
+ex: 我们坐地铁去还是打车去？|Shall we go by metro or take a taxi?
+ex: 周末我一般在家看书或者看电影。|At weekends I usually read or watch a film at home.
+ex: 我不知道他是老师还是学生。|I don't know whether he's a teacher or a student.
+ex: 你可以给我打电话或者发微信。|You can ring me or send me a WeChat message.
+ex: 我有时候走路去学校，有时候坐公交车。|Sometimes I walk to school, sometimes I take the bus.
+wrong: 你喝茶或者咖啡？|你喝茶还是咖啡？|You're asking them to choose, so 还是.
+wrong: 你喝茶还是喝咖啡吗？|你喝茶还是喝咖啡？|还是 already makes it a question.
+wrong: 明天还是后天我去看你。|明天或者后天我去看你。|A statement of possibilities takes 或者.
+compare: 你喝茶或者咖啡吗？ asks "would you like a tea or a coffee, or anything like that?", yes or no. 你喝茶还是咖啡？ asks "which one?" 还是 also means "still" (see suiran-danshi) and "had better" (see haishi-ba).
+drill: Do you want to go by metro or by bus?|你想坐地铁还是坐公交车？/ 你想坐地铁去还是坐公交车去？/ 你要坐地铁还是坐公交车？/ 你想坐地铁还是公交车？
+drill: I'd like to eat noodles or dumplings.|我想吃面条儿或者饺子。/ 我想吃面条或者饺子。
+drill: Is this your phone or his?|这是你的手机还是他的？/ 这个手机是你的还是他的？/ 这是你的手机还是他的手机？
+cloze: 你喜欢红色___喜欢白色？|还是|或者,和|A choice in a question.
+cloze: 我想买一条裤子___一件衣服。|或者|还是,所以|Possibilities in a statement.
+cloze: 他___在家吃，有时候在外面吃。|有时候|还是,或者|One of two habits.
+order: 你 / 坐飞机 / 去 / 还是 / 坐火车去|Are you going by plane or by train?
+order: 我 / 不知道 / 去 / 还是 / 不去|I don't know whether to go or not.
+related: haishi-ba, suiran-danshi, huozhe-huozhe
+syllabus: 2-16 2-29 2-56 2-68
+
+# yinwei-suoyi
+pattern: 因为 + reason，所以 + result
+explain: In English "because" and "so" are alternatives: choose one. In Chinese the pair frames the sentence, reason first, then result: 因为下雨，所以我没去. Dropping one of them is fine in speech, and very common. Dropping both and letting the order do the work is fine too.
+explain: The order is cause then effect. You can also put the reason second, but then it stands out as an explanation after the fact: 我没去，因为下雨了. Then leave out 所以.
+explain: 因为 can also take just a noun: 因为你，我来晚了 "I'm late because of you". Ask for the reason with 为什么: 你为什么没来？ It goes where the reason would go, before the verb.
+seg: 因为=connector 下雨=verb 所以=connector 我没去=verb
+ex: 因为下雨，所以我们没去踢足球。|We didn't go to play football because it was raining.
+ex: 他生病了，所以今天没来。|He's ill, so he didn't come today.
+ex: 你为什么学汉语？|Why are you learning Chinese?
+ex: 因为我想在上海工作。|Because I want to work in Shanghai.
+ex: 因为你，我们都来晚了！|Because of you, we're all late!
+ex: 地铁上人太多，我就走路来了。|The metro was packed, so I walked.
+wrong: 我没去所以下雨了。|我没去，因为下雨了。/ 因为下雨了，所以我没去。|所以 comes before the result, not the reason.
+wrong: 为什么你没来吗？|你为什么没来？/ 为什么你没来？|为什么 already asks. No 吗.
+wrong: 我生病因为，没去上课。|我因为生病，没去上课。/ 因为生病，我没去上课。|因为 comes before the reason, not after it.
+compare: 为什么 asks for a reason. 怎么 before a verb usually asks "how", but 你怎么没来？ means "how come you didn't come?" and sounds surprised, sometimes put out. In a formal setting, choose 为什么.
+drill: I'm tired, so I'm not going.|我很累，所以不去。/ 我累了，所以不去了。/ 因为我很累，所以不去。/ 我很累，所以我不去了。/ 因为我累了，所以我不去了。
+drill: Why are you laughing?|你为什么笑？/ 你笑什么？/ 你为什么在笑？
+drill: I didn't call you because my phone had no charge. (use 没电)|因为我的手机没电了，所以没给你打电话。/ 我的手机没电了，所以没给你打电话。/ 我没给你打电话，因为我的手机没电了。/ 因为手机没电了，所以我没给你打电话。
+cloze: ___他生病了，所以没来上课。|因为|虽然,但是|The first half gives the reason.
+cloze: 你___没来上课？|为什么|因为,所以|Asking for the reason.
+cloze: 路上车太多了，___我来晚了。|所以|因为,但是|The second half gives the result.
+order: 因为 / 太累了， / 所以 / 我 / 没去跑步|I was too tired, so I didn't go running.
+order: 她 / 为什么 / 不 / 高兴|Why is she unhappy?
+related: suiran-danshi, youyu-yinci, weile-yinwei
+syllabus: 2-6 2-27 2-29 2-70
+
+# suiran-danshi
+pattern: 虽然 + fact，但是 + unexpected fact
+explain: English chooses between "although" and "but". Chinese uses both, one in each half: 虽然很累，但是我很高兴. The first half gives something true; the second half says it didn't have the effect you'd expect.
+explain: 但是 (or just 但) can stand alone, and that's the everyday choice in speech. 虽然 alone sounds unfinished. The second half needs 但是, 但, or at least 还是 ("still"): 虽然下雨了，他还是来了. 可是 means the same as 但是 and sounds more conversational.
+explain: 虽然 must be a fact. For something you're only imagining ("even if"), you'll learn 即使 later. Subject shared? Put it before 虽然: 他虽然很累，但是….
+seg: 虽然=connector 很累=adjective 但是=connector 我=subject 很高兴=adjective
+ex: 虽然今天很累，但是我很高兴。|Although I'm tired today, I'm happy.
+ex: 这家饭馆很小，但是菜很好吃。|This restaurant is small, but the food is great.
+ex: 虽然下雨了，王浩还是去跑步了。|Although it was raining, Wang Hao still went for a run.
+ex: 他虽然学了三年汉语，但说得不太好。|Although he's been studying Chinese for three years, he doesn't speak it very well.
+ex: 虽然这条裤子很贵，可是苏菲很喜欢。|These trousers are expensive, but Sophie loves them.
+ex: 我知道路很远，但是我想走路去。|I know it's a long way, but I'd like to walk.
+wrong: 虽然他很忙，所以他来了。|虽然他很忙，但是他来了。|Being busy isn't the cause of coming. The partner of 虽然 is 但是.
+wrong: 虽然我喜欢他，他不喜欢我。|虽然我喜欢他，但是他不喜欢我。|In careful speech, don't leave 虽然 without its partner.
+wrong: 虽然明天下雨，但是我去跑步。|明天下雨我也去跑步。|虽然 is for known facts. The rain tomorrow is only a possibility.
+compare: 因为…所以… says the second half follows naturally. 虽然…但是… says it's a surprise. The same two facts can take either, and your choice tells the listener what you expected: 因为他是上海人，所以他喜欢吃甜的 / 虽然他是上海人，但是他不喜欢….
+drill: Although it's cold, I want to go out.|虽然很冷，但是我想出去。/ 虽然很冷，但我想出去。/ 虽然天气很冷，但是我想出去。/ 虽然冷，但是我想出去。/ 虽然很冷，可是我想出去。/ 虽然今天很冷，但是我想出去。
+drill: This phone is good, but it's too expensive.|这个手机很好，但是太贵了。/ 这个手机不错，但是太贵了。/ 虽然这个手机很好，但是太贵了。/ 这个手机很好，可是太贵了。
+drill: Although he was ill, he still came to class.|虽然他生病了，但是他还是来上课了。/ 他虽然生病了，但是还是来上课了。/ 虽然他生病了，他还是来上课了。/ 虽然他生病了，但他还是来上课了。
+cloze: 他___很忙，但是每天都运动。|虽然|因为,所以|The pair is 虽然…但是….
+cloze: 我和他是同学，___我不知道他姓什么。|但是|所以,因为|A surprising contrast.
+cloze: 虽然很晚了，他___在看书。|还是|所以,或者|"Still", despite the first half.
+order: 虽然 / 很远， / 但是 / 我 / 想走路去|It's far, but I want to walk there.
+order: 他 / 很有钱， / 但是 / 不 / 快乐|He's rich but not happy.
+related: yinwei-suoyi, jinguan-raner, jishi-ye
+syllabus: 2-20 2-29 2-69 3-88
+
+# yi-jiu
+pattern: 一 + verb 1，就 + verb 2
+explain: The two events are pressed together: as soon as the first happens, the second follows. 我一到家就给你打电话. 一 and 就 both stand directly before their own verbs, never before the subject.
+explain: It covers "as soon as" for one occasion and "whenever" for a habit: 他一喝咖啡就睡不着. If there are two subjects, the second one comes before 就: 老师一问，他就回答.
+explain: 就 pushes ahead: early, quickly, straight away. 再 holds back: do this first, and only then that. 吃了饭就走 is a quick departure; 吃了饭再走 is an invitation to stay for the meal. Both use verb + 了 for the first action, even in the future.
+seg: 我=subject 一=adverb 到家=verb 就=adverb 给你打电话=verb
+ex: 我一到家就给你打电话。|I'll call you as soon as I get home.
+ex: 他一看书就想睡觉。|Whenever he opens a book, he wants to sleep.
+ex: 你一出地铁站就能看见商场。|As soon as you leave the metro station you'll see the shopping centre.
+ex: 林安一进门，王浩就笑了。|The moment Alex walked in, Wang Hao started laughing.
+ex: 别走，吃了饭再走吧！|Don't go. Eat first, then go!
+ex: 这个字我认识，一看就懂了。|I know this character. I understood it at a glance.
+wrong: 一我到家就给你打电话。|我一到家就给你打电话。|一 goes directly before the verb.
+wrong: 妈妈一说，就他去了。|妈妈一说，他就去了。|就 follows the second subject.
+wrong: 我吃饭了就去学校明天。|我明天吃了饭就去学校。|For "after doing", 了 goes straight after the verb, and the time word goes first.
+compare: 一…就… puts no gap between the events. 吃了饭就走 also means "right after eating", but it doesn't stress "the instant". 再 instead of 就 means "not until then".
+drill: I'll tell you as soon as I know.|我一知道就告诉你。
+drill: He laughs whenever he sees me.|他一看见我就笑。/ 他一见我就笑。/ 他一看到我就笑。
+drill: Finish your coffee before you go. (Then go.)|喝了咖啡再走吧。/ 你喝了咖啡再走吧。/ 喝完咖啡再走吧。/ 你喝完咖啡再走吧。/ 喝完咖啡再走。
+cloze: 他一吃完饭___去打篮球了。|就|再,还|Immediately after.
+cloze: 现在下着雨呢，等一会儿___走吧。|再|就,都|Hold back, then go.
+cloze: 孩子们一听___高兴了。|就|再,还|就 comes before the second verb.
+order: 他 / 一 / 起床 / 就 / 喝水|He drinks water as soon as he gets up.
+order: 李老师 / 一 / 来， / 大家 / 就 / 不说话了|As soon as Teacher Li came, everyone stopped talking.
+related: jiang-le, cai-jiu, xian-ranhou
+syllabus: 2-19 2-71 3-94
+
+# jiang-le
+pattern: 快(要) / 就要 / 要 + verb / time + 了
+explain: This is "about to": 快下雨了, 飞机要起飞了. 要 shows it's coming, and the 了 at the end marks the change that's about to arrive. 快…了 and 快要…了 say it's near; you can also use 快 with a time: 快十点了 "it's almost ten".
+explain: If you give an exact time, use 就要 or 要, not 快要: 我明天就要回国了. 快要 already says "soon" on its own, so it clashes with "tomorrow at nine".
+explain: 都…了 looks back at the clock instead: 都十点了！ "It's already ten!" It often carries a complaint or a push to hurry. For a guess, put 可能 before the verb: 可能要下雨 "it might rain".
+seg: 快=adverb 下雨=verb 了=particle
+ex: 快下雨了，我们回去吧。|It's about to rain. Let's go back.
+ex: 我的生日快到了。|It'll be my birthday soon.
+ex: 苏菲明天就要回国了。|Sophie is going back to her country tomorrow.
+ex: 都十点了，你怎么还不起床？|It's already ten! Why aren't you up yet?
+ex: 我们快要考试了，每天都要学习。|We've got exams soon, so we have to study every day.
+ex: 今天很阴，可能要下雨。|It's overcast today. It might rain.
+wrong: 我明天快要回国了。|我明天就要回国了。|With an exact time, use 就要.
+wrong: 快要下雨。|快要下雨了。|了 is part of the pattern, because it's a change that's coming.
+wrong: 都十点，快起床！|都十点了，快起床！|都 meaning "already" also needs 了.
+compare: 快十点了 means it's not ten yet. 都十点了 means it's ten, and that's later than it should be. 了 is the same, but 快 looks forward and 都 looks back.
+drill: The train is about to leave.|火车快要开了。/ 火车要开了。/ 火车就要开了。/ 火车快开了。
+drill: It's almost twelve o'clock.|快十二点了。/ 快要十二点了。
+drill: It's already eleven! Go to sleep!|都十一点了，快睡觉吧！/ 都十一点了，睡觉吧！/ 都十一点了，快睡觉！/ 都十一点了，去睡觉吧！
+cloze: 快下雨___，你快回家吧。|了|过,着|了 completes the pattern.
+cloze: 我们明天___考试了。|就要|快要,已经|With an exact time, not 快要.
+cloze: ___十二点了，你怎么还没睡？|都|还,再|Later than it should be.
+cloze: 他今天没来，___生病了。|可能|没有,不要|A guess.
+order: 飞机 / 快要 / 到 / 上海 / 了|The plane is about to arrive in Shanghai.
+order: 他下个星期 / 就要 / 考试 / 了|He's got an exam next week.
+related: le-change, yi-jiu, xiang-yao
+syllabus: 2-4 2-16 2-20 2-43 2-44
+
+# causative-1
+pattern: A + 请 / 叫 / 让 + B + verb
+explain: One person gets another to do something: 妈妈让我早点儿睡觉. B plays two roles, object of the first verb and doer of the second, so there's no "to" and no repeated pronoun: "mum tells me sleep early".
+explain: Choosing: 让 is the most useful. It covers "tell / make / let". 请 is a polite request or an invitation, often with you paying: 我请你吃饭 "dinner's on me". 叫 is "tell", casual and common in speech, usually to someone your own age or younger.
+explain: 不 and 没 go before the first verb: 妈妈不让我去 "mum won't let me go". That can mean "didn't allow" as well as "told me not to"; for a clear "told me not to", say 妈妈叫我别去.
+seg: 妈妈=subject 让=verb 我=object 早点儿睡觉=verb
+ex: 妈妈让我每天给她打电话。|Mum makes me phone her every day.
+ex: 今天我请你吃饭！|Dinner's on me today!
+ex: 老师叫我们明天早点儿来。|The teacher told us to come earlier tomorrow.
+ex: 爸爸不让弟弟玩儿手机。|Dad won't let my little brother play on his phone.
+ex: 请你帮我看一下这个字，好吗？|Could you look at this character for me, please?
+ex: 让我想想……|Let me think…
+wrong: 妈妈让我去到睡觉。|妈妈让我去睡觉。|No "to" between B and the second verb.
+wrong: 爸爸让我不去。|爸爸不让我去。/ 爸爸叫我别去。|To forbid, put 不 before 让, or use 别 after 叫/让.
+wrong: 我请他，他来吃饭。|我请他来吃饭。|Don't repeat B; it already does the second action.
+compare: 叫 also means "be called" (我叫林安) and, much later, a passive marker. 让 also means "let", so 让我去 can be "tell me to go" or "let me go". Context decides, and usually clearly.
+drill: The teacher told us to read this book.|老师让我们看这本书。/ 老师叫我们看这本书。/ 老师要我们看这本书。
+drill: My mum won't let me drink coffee.|我妈妈不让我喝咖啡。/ 妈妈不让我喝咖啡。
+drill: I'll treat you to milk tea.|我请你喝奶茶。/ 我请你喝奶茶吧。
+cloze: 妈妈___我早点儿回家。|让|给,对|Telling someone to do something.
+cloze: 老师___我们看手机。|不让|让不,没给|The negative comes before 让.
+cloze: 今天我___你吃饭，你别给钱！|请|对,从|Offering to pay.
+order: 老师 / 让 / 我们 / 写 / 三次|The teacher had us write it three times.
+order: 他爸爸 / 不让 / 他 / 晚上出去|His dad won't let him go out at night.
+related: causative-shi, passive-2, serial-verbs
+syllabus: 2-37 2-66
+
+# prep-2
+pattern: Subject + 从 / 往 / 离 / 给 / 跟 + noun + verb
+explain: Like 在, these small words bring a noun with them and stand before the main verb. English puts "from Chicago", "with me", "to my mum" after the verb. In Chinese they come first: 我从芝加哥来, 我跟他一起去, 我给妈妈打电话.
+explain: 从 = from, a starting point in space or time (从…到… = from…to…), or a way through: 从这儿走. 往 = towards, a direction: 往右走. 离 = the distance between two places, with no movement: 学校离地铁站很近. 跟 = with (often with 一起), or simply "and", like 和. 给 = to/for someone who receives or benefits.
+explain: 给 also attaches after verbs of handing over: 送给他一本书, 还给我. Asking the way, you'll often hear 就 confirm the spot: 往前走，前面就是地铁站.
+seg: 我=subject 跟=marker 朋友=object 一起=adverb 去=verb 杭州=place
+ex: 我跟王浩一起去打篮球。|I'm going to play basketball with Wang Hao.
+ex: 从学校到机场要一个小时。|It takes an hour from school to the airport.
+ex: 往前走，前面就是地铁站。|Go straight ahead. The metro station is right there in front.
+ex: 我每个星期给妈妈打电话。|I phone my mum every week.
+ex: 陈叔叔送给我一包茶。|Uncle Chen gave me a packet of tea.
+ex: 我家离学校很近，走路五分钟。|I live very near the school, five minutes' walk.
+wrong: 我打电话给妈妈每天。|我每天给妈妈打电话。|给妈妈 goes before the verb, and the time goes first.
+wrong: 学校从地铁站很远。|学校离地铁站很远。|A distance between two places needs 离. 从 is for movement.
+wrong: 我去跟我朋友。|我跟我朋友一起去。|With whom comes before the verb.
+compare: 跟 and 和 are almost interchangeable here; 跟 is more spoken in the north, and only 跟 also means "follow". 往前走 gives a direction; 从前面走 gives a route ("go by way of the front").
+drill: I want to go with you.|我想跟你一起去。/ 我想和你一起去。/ 我想跟你去。
+drill: Is it far from here to the airport? (use 离)|机场离这儿远吗？/ 这儿离机场远吗？/ 机场离这里远吗？/ 这里离机场远吗？
+drill: I'll call you tomorrow.|我明天给你打电话。/ 明天我给你打电话。
+drill: Go right. (giving directions)|往右走。/ 请往右走。/ 你往右走。
+cloze: 他是___芝加哥来的，不是法国人。|从|往,离|Starting point.
+cloze: 学校___地铁站很近。|离|从,往|Distance, not movement.
+cloze: 我明天___你打电话。|给|往,离|For the person who receives the call.
+cloze: 我不想一个人去，你___我一起去吧。|跟|给,往|Company.
+order: 他 / 从 / 教室里 / 走 / 出来 / 了|He walked out of the classroom.
+order: 我常常 / 跟 / 他 / 一起 / 吃饭|I often eat with him.
+related: time-place-order, double-object, xiangdui-prep
+syllabus: 2-15 2-20 2-21 2-22 2-23 2-24 2-26 2-28 2-67
+
+# de-three
+pattern: describer + 的 + noun  ·  describer + 地 + verb  ·  verb + 得 + description
+explain: All three sound the same (de), and Chinese people mix them up in messages too. In writing, look at what comes next. 的 before a noun: 漂亮的衣服. 地 before a verb: 高兴地说. 得 after a verb, before a comment on it: 说得很好.
+explain: Think of what they build. 的 makes a noun phrase (a thing described). 地 makes a verb phrase whose first part says in what manner. 得 makes a verb phrase whose second part gives the result or quality.
+explain: 的 is also English "that / which / who", with the whole description in front: 我昨天买的书 "the book I bought yesterday". Leave the noun out and "the … one" is left: 红色的, 我买的. Never use 地 or 得 there.
+seg: 他=subject 高兴=adverb 地=marker 说=verb
+ex: 这是我昨天买的书。|This is the book I bought yesterday.
+ex: 她高兴地说：“我考得很好！”|"I did really well in the exam!" she said happily.
+ex: 他跑得很快，我跑得很慢。|He runs fast; I run slowly.
+ex: 你要红色的还是白色的？|Do you want the red one or the white one?
+ex: 穿白衣服的那个人是谁？|Who's the person in white?
+ex: 林安慢慢地走进了教室。|Alex walked slowly into the classroom.
+wrong: 这是我昨天买了书。|这是我昨天买的书。|The description of the book needs 的 before 书.
+wrong: 她很高兴的唱歌。|她很高兴地唱歌。|Before a verb, write 地.
+wrong: 他说的很好。|他说得很好。|After the verb, before a comment, write 得.
+compare: 他说的很好 isn't always a mistake. It can mean "what he said is good", with 说的 as a noun ("what was said"). 他说得很好 means "he speaks well". Written differently, they mean different things.
+drill: The food my mum makes is delicious.|我妈妈做的饭很好吃。/ 妈妈做的饭很好吃。/ 我妈妈做的菜很好吃。/ 妈妈做的菜很好吃。
+drill: He slowly drank his coffee.|他慢慢地喝咖啡。/ 他慢慢地喝了咖啡。/ 他慢慢喝咖啡。
+drill: This is the café I often go to.|这是我常去的咖啡店。/ 这是我经常去的咖啡店。/ 这是我常常去的咖啡店。/ 这是我常去的咖啡馆。
+cloze: 他高兴___走了。|地|的,得|In what manner he left.
+cloze: 他写汉字写___很慢。|得|的,地|A comment after the verb.
+cloze: 这是我昨天买___裤子。|的|地,得|A clause describing the noun.
+cloze: “你喜欢哪件衣服？”“白色___。”|的|地,得|"The white one."
+order: 我昨天 / 买的 / 裤子 / 太长了|The trousers I bought yesterday are too long.
+order: 弟弟 / 高兴 / 地 / 跳了起来|My little brother jumped up happily.
+related: de-possession, de-manner, redup-adj
+syllabus: 2-30 2-35 2-38 2-39 2-47
+
+# approx-1
+pattern: 几 + measure word  ·  number + 多 + measure word  ·  number + measure word + 多
+explain: Three ways to be vague. 几 in a statement is "a few" (under ten): 我买了几本书. 几 after a ten or 十几 covers the gap: 十几个人 "ten-odd people", 几十个人 "dozens of people".
+explain: 多 is "and a bit more". After a round number it comes before the measure word: 二十多个人, 三百多块钱. After a number that isn't round, with something that can be divided, it follows the measure word: 三年多, 两个多小时, 一米八多. The point is where the leftover falls: more people, or a bit more of a year.
+explain: Two neighbouring numbers also give a range: 两三个, 七八天. 好多 is "lots of", more spoken than 很多. The measure word is still needed: 几位老师, 十多名学生, 三间房, 几条裤子, 两包茶. 有 can mark a level reached: 他有一米八高 "he's about one metre eighty".
+seg: 教室里=place 有=verb 二十多=number 个=measure 人=object
+ex: 我买了几个苹果。|I bought a few apples.
+ex: 我们班有二十多个学生。|There are twenty-odd students in our class.
+ex: 我学了三年多汉语。|I've studied Chinese for over three years.
+ex: 昨天来了十几位老师。|A dozen or so teachers came yesterday.
+ex: 他有一米八高。|He's about one metre eighty tall.
+ex: 请等我两三分钟。|Wait two or three minutes for me, please.
+ex: 这儿离机场有一百多公里。|It's over a hundred kilometres from here to the airport.
+wrong: 我有很多几本书。|我有几本书。/ 我有很多书。|几 means "a few". Choose one amount.
+wrong: 我学了三多年汉语。|我学了三年多汉语。|三 isn't a round number, so 多 goes after 年.
+wrong: 教室里有二十个多学生。|教室里有二十多个学生。|After a round number, 多 comes before the measure word.
+compare: 几 asks or counts under ten; 多少 has no limit but still asks. When you put two numbers side by side, the smaller one comes first: 两三个, 七八天.
+drill: I have a few Chinese friends.|我有几个中国朋友。
+drill: There are over thirty people here.|这儿有三十多个人。/ 这里有三十多个人。/ 这儿有三十几个人。/ 这里有三十几个人。
+drill: I waited over two hours.|我等了两个多小时。
+cloze: 教室里有十___个学生。|几|多少,两|Ten-odd people, no exact count.
+cloze: 我来上海半年___了。|多|几,些|A bit more than half a year.
+cloze: 这条裤子要二百___块钱。|多|些,少|After a round number, before the measure word.
+order: 我们学校 / 有 / 一千多 / 名 / 学生|Our school has over a thousand students.
+order: 王浩 / 吃了 / 十几个 / 包子|Wang Hao ate a dozen or so steamed buns.
+related: numbers-money, approx-4, measure-3
+syllabus: 2-10 2-11 2-12 2-59 2-76 2-77 2-78 3-96
+
+# topic-predicate
+pattern: Topic + comment (a full sentence about it)
+explain: Chinese likes to put the thing you're talking about first and then say something about it: 他身体很好 "as for him, health is good". English forces one subject; Chinese lets a topic lead and gives the comment its own subject.
+explain: This is how to say "I have a headache": 我头疼 (I, head hurts). It's how you describe people: 他个子很高, 她眼睛很大. A noun phrase can also do the describing by itself: 他高高的个子. For what kind something is, 是 + …的 works: 这条裤子是红色的.
+explain: The topic can also be what the action is done to: 饭做好了 "the food's ready", 作业写完了. The passive marker 被 isn't needed when it's obvious: food doesn't cook itself.
+seg: 他=topic 个子=subject 很=adverb 高=adjective
+ex: 他身体不太好，经常生病。|His health isn't great; he's often ill.
+ex: 我头疼，今天不去上课了。|I've got a headache. I'm not going to class today.
+ex: 上海车很多，人也很多。|Shanghai has a lot of cars and a lot of people.
+ex: 票买好了，我们明天走。|The tickets have been bought. We leave tomorrow.
+ex: 那个电影我看过三次。|I've seen that film three times.
+ex: 我的手机是黑色的，这个不是我的。|My phone is black. This one isn't mine.
+wrong: 我有头疼。|我头疼。|Pain is what happens to your head, not a thing you have.
+wrong: 他的身体是好。|他身体很好。|No 是 before an adjective, and the topic doesn't need 的.
+wrong: 饭被做好了，来吃吧！|饭做好了，来吃吧！|It's obvious the food didn't cook itself, so no passive marker.
+compare: 我的头疼 sounds as if my head is being compared with other heads. 我头疼 is how you tell a doctor. Leave 的 out when the topic is a person and the comment is about their body or feelings.
+drill: I've got a stomach ache. (use 肚子)|我肚子疼。
+drill: She has long hair.|她头发很长。/ 她的头发很长。
+drill: The tickets have been bought.|票买好了。/ 票买了。/ 票已经买好了。/ 票已经买了。
+cloze: 他___，今天没来上课。|头疼|疼头,有头疼|Topic, then what hurts.
+cloze: 饭___了，快来吃。|做好|好做,被做|The food is the topic; no passive needed.
+cloze: 这个电影我___。|看过了|它看过,看过它了|The topic is already named. Don't repeat it.
+order: 他 / 个子 / 不 / 高|He isn't tall.
+order: 我的裤子 / 已经 / 洗好 / 了|My trousers have already been washed.
+related: word-order, de-manner, bei
+syllabus: 2-45 2-46 2-55 2-58
+
+# particles-2
+pattern: … + 啊 / 呢 / 吧 / 的 / 什么的
+explain: Particles at the end of a sentence carry tone of voice, which English does with intonation. A sentence without them isn't wrong, just flat. They show your attitude towards the listener, so they matter for sounding friendly.
+explain: 啊 makes an exclamation, a reminder or a question warmer: 多漂亮啊！ 是啊！ 你去哪儿啊？ It slides into the last sound: after -a, -i, -o you'll often hear ya; after -n, na. 多/好 + adjective + 啊 means "how…!": 好漂亮啊！
+explain: 吧 at the end of a guess asks for confirmation: 你是林安吧？ "You're Alex, aren't you?" 呢 also softens a statement of fact: 早着呢, "it's still early". 的 at the end adds certainty or reassurance: 会好的, "it'll be fine". 什么的 ends a list: "and so on".
+seg: 多=adverb 漂亮=adjective 啊=particle
+ex: 这儿多漂亮啊！|How beautiful it is here!
+ex: 你就是林安吧？王浩说过你。|You must be Alex. Wang Hao's mentioned you.
+ex: 别着急，他会来的。|Don't worry, he'll come.
+ex: 你怎么不说话啊？|Why aren't you saying anything?
+ex: 我买了面包、牛奶、水果什么的。|I bought bread, milk, fruit and so on.
+ex: 现在还早呢，我们慢慢走吧。|It's still early. Let's take our time walking.
+wrong: 别着急，他会来了。|别着急，他会来的。|Reassurance about the future takes 的. 了 would report a change.
+wrong: 多漂亮的花吧！|多漂亮的花啊！|An exclamation takes 啊. 吧 softens or guesses.
+wrong: 我买了什么的面包和牛奶。|我买了面包、牛奶什么的。|什么的 goes at the end of the list.
+compare: 你是学生吗？ asks with no expectation. 你是学生吧？ asks someone to confirm what you think. 你是学生啊？ shows surprise at what you've just found out.
+drill: You're American, aren't you?|你是美国人吧？/ 您是美国人吧？
+drill: How cute! (of a dog)|多可爱啊！/ 好可爱啊！/ 真可爱啊！/ 太可爱了！/ 好可爱！/ 真可爱！
+drill: It'll be fine. (reassuring)|会好的。/ 没事的。/ 会没事的。
+cloze: 你就是雨欣的同学___？我听她说过你。|吧|呢,的|You're nearly sure.
+cloze: 这儿的花多漂亮___！|啊|吗,呢|An exclamation with 多.
+cloze: 没事，他会来___。|的|吗,过|Reassuring certainty.
+cloze: 我买了苹果、面包___。|什么的|什么,怎么样|"And so on."
+order: 你今天 / 好 / 漂亮 / 啊|You look so pretty today!
+order: 你 / 是 / 新来的 / 老师 / 吧|You're the new teacher, aren't you?
+related: ne-ba, shi-de, haishi-ba
+syllabus: 2-14 2-33 2-41
+
+# bie
+pattern: 别 + verb  ·  别 + verb + 了
+explain: 别 is the everyday way to say "don't". It's a merged, shorter 不要, and sounds more natural in speech and among friends. 不要 is a little heavier and is what you'll see on signs: 不要说话.
+explain: 别…了 means "stop, you're already doing it": 别说了! Without 了, it can be about the future: 别忘了给我打电话 (忘了 is one word here, "forget").
+explain: 别 speaks to the listener, so it doesn't work about yourself or the past. "I didn't talk" is 我没说话. "Don't worry" is 别担心 or 没事.
+seg: 你=subject 别=adverb 忘了=verb 带手机=object
+ex: 别着急，慢慢说。|Don't rush. Take your time.
+ex: 你别喝咖啡了，喝点儿水吧。|Stop drinking coffee. Have some water.
+ex: 别忘了明天早上八点见！|Don't forget: tomorrow morning at eight!
+ex: 妈，你别来机场了，我自己能回去。|Mum, don't come to the airport. I can get back by myself.
+ex: 上课的时候别看手机。|Don't look at your phone in class.
+ex: 别哭了，没事的。|Don't cry. It's all right.
+wrong: 不忘了打电话给我！|别忘了给我打电话！|A "don't" needs 别 or 不要.
+wrong: 你没说话了，孩子在睡觉。|你别说话了，孩子在睡觉。|没 reports on the past. To tell someone to stop, use 别…了.
+wrong: 我昨天别去学校。|我昨天没去学校。|别 only addresses the listener about now or later. For the past, use 没.
+compare: 别客气 and 不客气 are both replies to 谢谢. 不客气 is a set phrase for "you're welcome"; 别客气 also means "make yourself at home, help yourself".
+drill: Don't worry. (use 担心)|别担心。/ 你别担心。/ 不要担心。
+drill: Stop laughing!|别笑了！/ 你别笑了！/ 不要笑了！
+drill: Don't forget to buy milk.|别忘了买牛奶。/ 你别忘了买牛奶。/ 不要忘了买牛奶。
+cloze: 你___说话了，孩子在睡觉。|别|没,不是|Telling someone to stop.
+cloze: 我___说话，是他说的。|没|别,不要|About yourself, in the past.
+cloze: 他很累，你___叫他了。|别|没,没有|A request, not a report.
+order: 你 / 别 / 忘了 / 吃 / 药|Don't forget to take your medicine.
+order: 你们 / 别 / 在教室里 / 吃 / 东西|Don't eat in the classroom.
+related: buyao, bu-mei
+syllabus: 2-18 2-57
+
+# haishi-ba
+pattern: (Subject +) 还是 + verb + 吧
+explain: After weighing things up, 还是…吧 gives your recommendation: "we'd better…", "let's just… after all". 今天太冷了，我们还是在家吧. It sounds considered, not pushy.
+explain: The logic comes from 还是 "still": having thought about it, this option still looks best. It's often the more cautious choice, or a return to the original plan. The reason usually comes first.
+explain: 那 ("in that case") often opens the reply, reacting to what you've just heard: 那我们还是坐地铁吧. Subject before 还是, 吧 at the end. Without 吧 it's a decision you've already made.
+seg: 我们=subject 还是=adverb 坐地铁=verb 吧=particle
+ex: 今天太冷了，我们还是在家吃饭吧。|It's too cold today. Let's just eat at home.
+ex: “地铁人太多了。”“那我们还是打车吧。”|"The metro's packed." "Then we'd better take a taxi."
+ex: 你还是听医生的吧。|You'd better do what the doctor says.
+ex: 这条裤子太贵了，还是不买了吧。|These trousers are too expensive. Better not buy them.
+ex: 我还是喝茶吧，咖啡喝多了睡不着。|I'd better have tea. If I drink too much coffee I can't sleep.
+ex: 已经很晚了，你还是明天再去吧。|It's already late. You'd better go tomorrow.
+wrong: 太冷了，还是我们在家吧。|太冷了，我们还是在家吧。|The subject goes before 还是.
+wrong: 太远了，我们或者打车吧。|太远了，我们还是打车吧。|或者 only lists options. To recommend one, use 还是…吧.
+wrong: 太冷了，我们还是在家吗。|太冷了，我们还是在家吧。|吗 only asks a question. A recommendation ends in 吧.
+compare: 我们在家吧 is a plain suggestion. 我们还是在家吧 shows you've compared it with another option, usually one someone just suggested. Use it to disagree gently.
+drill: It's too far. We'd better take the metro.|太远了，我们还是坐地铁吧。/ 太远了，还是坐地铁吧。/ 路太远了，我们还是坐地铁吧。
+drill: You'd better go to see a doctor.|你还是去看医生吧。/ 你还是去医院吧。/ 你还是去看病吧。/ 你还是去医院看看吧。
+drill: In that case, let's go tomorrow instead.|那我们还是明天去吧。/ 那还是明天去吧。/ 那我们明天去吧。
+cloze: 外面下雨呢，我们___坐地铁去吧。|还是|或者,虽然|Recommending after weighing it up.
+cloze: 你生病了，还是休息___。|吧|吗,呢|吧 closes the recommendation.
+cloze: “明天可能下雨。”“___我们下个星期去吧。”|那|还,但|"In that case".
+order: 你 / 还是 / 早点儿 / 回家 / 吧|You'd better go home early.
+order: 天太热了， / 我们 / 还是 / 坐车 / 吧|It's too hot. Let's take the bus instead.
+related: haishi-huozhe, ne-ba, particles-2
+syllabus: 2-20 2-29 2-42

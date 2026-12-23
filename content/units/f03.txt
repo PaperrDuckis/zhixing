@@ -1,0 +1,88 @@
+## goals
+Place your tongue correctly for j q x, zh ch sh r and z c s
+Tell apart easily confused syllables such as 是 and 四, 少 and 小
+Say the name 陈雨欣 so that its owner recognises it
+## scene
+In the long queue for passport control, Alex reads an email from the university: his language partner is called 陈雨欣. He'd like to get her name right before he meets her.
+## teach
+Three families, three tongue positions|Mandarin has three sets of sounds where English has one or two. For z c s the tongue tip touches or points at the back of the upper teeth. For zh ch sh r the tip lifts and pulls back to just behind the gum ridge. For j q x the tip goes down behind the lower teeth and the middle of the tongue does the work.
+j q x: tip down, lips spread|Rest the tip of your tongue against your lower front teeth, smile slightly, and push air over the middle of the tongue. x is a thin, bright hiss between "she" and "see". j is like a tight, unpuffed "jee", and q is j with a strong puff. These three only ever come before i or ü sounds, so j q x never compete directly with zh ch sh.
+zh ch sh r: tip up and back|Start from English "sh", then pull the tongue tip further back and keep the lips relaxed. ch has a strong puff and zh has none. r is the same position with the voice switched on, closer to the s in "measure" than to an American r, and the lips don't round unless a u or o follows.
+z c s: tip at the teeth|s is English s. z is the ts in "cats", without a puff. c is the same ts with a strong puff: 菜 cài starts like "ts-high". Reading c as k or s is the most common mistake here.
+The i that isn't "ee"|After zh ch sh r and z c s, the letter i doesn't mean "ee". It just means: keep the tongue where it is and let the voice buzz. So 是 shì, 吃 chī, 四 sì and 字 zì contain no "ee" sound at all. After j q x, i really is "ee": 西 xī, 七 qī.
+Aspiration again|j/q, zh/ch and z/c differ in exactly the way b/p do: the second one has a puff of air. If a listener confuses your 九 and 七, or 知 and 吃, check the puff first and the tongue second.
+What you'll hear in Shanghai|Many speakers in Shanghai and across the south pronounce zh ch sh close to z c s, so 是 may sound like 四 and 上海 like "Sànghǎi". Context usually makes the meaning clear. Aim for the standard distinction yourself, but don't be thrown when a taxi driver doesn't make it.
+## drills
+j, q, x|鸡|jī|chicken
+j, q, x|七|qī|seven
+j, q, x|西|xī|west
+j, q, x|经|jīng|to pass through
+j, q, x|清|qīng|clear
+j, q, x|星|xīng|star
+zh, ch, sh, r|知|zhī|to know
+zh, ch, sh, r|吃|chī|to eat
+zh, ch, sh, r|师|shī|teacher; master
+zh, ch, sh, r|日|rì|sun; day
+z, c, s|字|zì|character
+z, c, s|次|cì|time; occurrence
+z, c, s|四|sì|four
+z, c, s|早|zǎo|early
+z, c, s|草|cǎo|grass
+z, c, s|扫|sǎo|to sweep
+s or sh?|四|sì|four
+s or sh?|是|shì|to be
+s or sh?|三|sān|three
+s or sh?|山|shān|mountain
+s or sh?|扫|sǎo|to sweep
+s or sh?|少|shǎo|few
+z or zh?|早|zǎo|early
+z or zh?|找|zhǎo|to look for
+z or zh?|走|zǒu|to walk; to leave
+z or zh?|肘|zhǒu|elbow
+c or ch?|粗|cū|thick
+c or ch?|出|chū|to go out
+x or sh?|小|xiǎo|small
+x or sh?|少|shǎo|few
+x or sh?|西|xī|west
+x or sh?|诗|shī|poem
+q or ch?|七|qī|seven
+q or ch?|吃|chī|to eat
+r or l?|热|rè|hot
+r or l?|乐|lè|happy
+r or l?|肉|ròu|meat
+r or l?|漏|lòu|to leak
+Names|陈雨欣|Chén Yǔxīn|Alex's language partner
+Names|周经理|Zhōu jīnglǐ|Manager Zhou
+Names|张阿姨|Zhāng āyí|Auntie Zhang
+Names|上海|Shànghǎi|Shanghai
+## story
+旁白: 学校给了林安一个名字：陈雨欣。|The university has given Alex a name: Chen Yuxin.
+林安: 女士，请问，这个名字怎么读？“陈雨身”？|Ms Ma, how do you read this name? "Chen Yushen"?
+女士: 不是“身”，是“欣”。“欣”和“心”一样。|Not shēn but xīn. 欣 sounds the same as 心.
+林安: 欣……欣……陈雨欣。对吗？|Xīn… xīn… Chén Yǔxīn. Is that right?
+女士: 对！她是谁？是你女朋友吗？|Yes! Who is she? Your girlfriend?
+林安: 不是！是我的新同学。我还不认识她。|No! She's a new classmate. I don't know her yet.
+女士: “欣”是高兴的意思。认识她，你会很高兴！|欣 means "happy". You'll be happy to meet her!
+## check
+? “欣”和哪个字的音一样？|Which character sounds the same as 欣?
+- 身|shēn
++ 心|xīn
+- 星|xīng
+= “欣”和“心”一样: both are xīn. 身 begins with sh, and 星 ends in ng.
+? 说j、q、x的时候，舌尖在哪儿？|Where is the tip of the tongue for j, q and x?
+- 在上边|Up behind the gum ridge
+- 在外边|Between the teeth
++ 在下边|Down behind the lower teeth
+= Tip down, middle of the tongue up. Lifting the tip gives you zh, ch, sh.
+? “是”里边有“ee”的音吗？|Is there an "ee" sound in 是?
++ 没有|No
+- 有|Yes
+- 有的时候有|Sometimes
+= After zh ch sh r z c s, the letter i is only a buzz in the same tongue position.
+? 陈雨欣是林安的什么人？|Who is Chen Yuxin to Alex?
+- 女朋友|His girlfriend
++ 新同学|A new classmate
+- 老师|His teacher
+= He says 不是！是我的新同学.
+## speak
+Record a short voice message for your new language partner. Say her name slowly once, then at normal speed.|陈雨欣，你好！我叫林安，是你的新同学。我今天到上海。认识你很高兴！

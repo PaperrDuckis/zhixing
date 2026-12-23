@@ -1,0 +1,41 @@
+## goals
+Follow a delivery rider's messages and reply quickly
+## scene
+You've ordered dinner on an app. The rider's at the gate, it's raining, and he can't get into the compound.
+## words
+外卖|wàimài|n|food delivery; takeaway|今天下雨，我们叫外卖吧。|It's raining. Let's order in.|叫外卖, 送外卖
+骑手|qíshǒu|n|delivery rider|骑手说他五分钟就到。|The rider says he'll be here in five minutes.|外卖骑手
+保安|bǎo'ān|n|security guard|门口的保安不让他进来。|The guard at the gate won't let him in.|小区保安
+放在|fàng zài|phr|to leave at; to put at|放在门口就行，谢谢！|Just leave it at the door, thanks!|放在桌子上, 放在门口
+好评|hǎopíng|n|good review|他送得很快，我给了他一个好评。|He was very quick, so I gave him a good review.|给好评, 五星好评
+打不通|dǎbutōng|phr|can't get through (on the phone)|你的电话打不通，怎么了？|I can't get through to you. What's wrong?|电话打不通
+## reading
+title: 外卖到了吗？|Is the food here yet?|app messages
+系统：您的外卖已经开始做了，大概六点四十到。|System: Your order's being prepared. Estimated arrival 6.40.
+系统：骑手小马已经拿到您的外卖。|System: Your rider, Xiao Ma, has picked up your order.
+小马：您好，我是送外卖的。下雨了，路上车多，可能晚十分钟，对不起！|Xiao Ma: Hello, it's your delivery rider. It's raining and there's a lot of traffic. I may be ten minutes late, sorry!
+我：没关系，路上小心，不着急。|Me: No problem. Take care on the road, there's no rush.
+小马：我到了，在小区门口，保安不让我进去。您住几号楼？|Xiao Ma: I'm here, at the gate, but the guard won't let me in. Which building are you in?
+我：我住八号楼。你告诉他八号楼五零二，他就让你进来了。|Me: Building 8. Tell him Building 8, 502, and he'll let you in.
+小马：好的，进来了。我看见六号楼和七号楼，八号楼在哪儿？|Xiao Ma: OK, I'm in. I can see Buildings 6 and 7. Where's 8?
+我：在七号楼后面，前面有很多自行车。|Me: Behind Building 7. There are lots of bikes in front.
+小马：找到了！您的电话打不通，外卖放在哪儿？|Xiao Ma: Found it! I can't get through on your phone. Where shall I leave the food?
+我：不好意思，手机快没电了。放在门口的椅子上吧，谢谢你！|Me: Sorry, my phone's nearly dead. Leave it on the chair by the door, please. Thank you!
+小马：放好了，汤有点儿热，请小心。如果可以，请给我一个好评，谢谢！|Xiao Ma: Done. The soup's a bit hot, so be careful. If you can, please give me a good review. Thanks!
+系统：您的外卖已经送到。六点五十二分。|System: Your order has been delivered. 6.52.
+## readcheck
+? 外卖为什么晚了？|Why was the food late?
+- 饭店做得太慢|The restaurant was slow
++ 下雨，路上车多|It was raining and there was traffic
+- 骑手去错了小区|The rider went to the wrong compound
+= 下雨了，路上车多，可能晚十分钟.
+? 八号楼在哪儿？|Where is Building 8?
+- 小区门口旁边|Next to the gate
+- 六号楼前面|In front of Building 6
++ 七号楼后面|Behind Building 7
+= 在七号楼后面，前面有很多自行车.
+? 外卖最后放在哪儿了？|Where was the food left in the end?
++ 门口的椅子上|On the chair by the door
+- 保安那儿|With the guard
+- 自行车上|On a bike
+= 放在门口的椅子上吧, and the rider replies 放好了.

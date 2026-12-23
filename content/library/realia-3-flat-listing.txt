@@ -1,0 +1,41 @@
+## goals
+Read a flat listing and spot what it doesn't say
+## scene
+A listing on a housing app. The photos are sunny. The text is honest, if you know how to read it.
+## words
+出租|chūzū|v|to rent out|这套房子不卖，只出租。|This flat isn't for sale, only to rent.|房子出租, 出租房间
+室|shì|n|room (in listings: bedroom)|两室一厅就是两个房间、一个客厅。|两室一厅 means two bedrooms and a living room.|两室一厅
+押一付三|yā yī fù sān|phr|one month's deposit, three months' rent up front|押一付三，第一次要付四个月的钱。|With 押一付三 you pay four months' money the first time.
+朝南|cháo nán|phr|facing south|房间朝南，冬天很暖和。|The room faces south, so it's warm in winter.|朝南的房间
+合租|hézū|v|to share a rented flat|我跟两个同学合租。|I share a flat with two classmates.|找人合租
+中介费|zhōngjièfèi|n|agency fee|找房东直接租，不用付中介费。|If you rent straight from the owner, there's no agency fee.|没有中介费
+家电|jiādiàn|n|household appliances|家电都有，您带衣服来就行。|All the appliances are there. Just bring your clothes.|家电齐全
+## reading
+title: 地铁站旁边，两室一厅出租|Two-bedroom flat to rent, next to the metro|flat listing
+房租：每月六千八百元，押一付三。没有中介费，我就是房东。|Rent: 6,800 yuan a month. One month's deposit and three months' rent up front. No agency fee: I'm the owner.
+大小：五十八平方米，两室一厅一卫。|Size: 58 square metres. Two bedrooms, living room, one bathroom.
+楼层：五楼，一共六层，没有电梯。每天爬楼，不用去健身房！|Floor: fifth of six, no lift. Climb the stairs every day and you won't need the gym!
+位置：走路六分钟到地铁十号线，楼下有菜市场和两家早饭店。|Location: six minutes' walk from metro Line 10. There's a food market and two breakfast places downstairs.
+大房间朝南，有阳台。小房间朝北，夏天凉快，冬天有点儿冷。|The big room faces south and has a balcony. The small one faces north: cool in summer, a bit cold in winter.
+家电：空调两个、冰箱、洗衣机都有。洗衣机有点儿旧，但是还能用。|Appliances: two air conditioners, a fridge and a washing machine. The washing machine's rather old, but it still works.
+水电费自己付，网费一个月一百块，也要自己付。|You pay for your own water and electricity, and for the internet, which is a hundred yuan a month.
+可以做饭，可以养猫，不可以养大狗，楼下奶奶怕狗。|Cooking's fine and cats are fine. No big dogs: the old lady downstairs is afraid of them.
+两个人合租可以，三个人不行，房子太小。|Two people sharing is OK. Three isn't, the flat's too small.
+早上五点半，菜市场开始有声音，睡觉轻的朋友请考虑一下。|The market starts to get noisy at half past five in the morning. Light sleepers, please bear that in mind.
+最少租一年，十月一号可以住。周末下午可以看房，请先发消息。|One year minimum. Available from 1 October. Viewings on weekend afternoons, please message first.
+## readcheck
+? 第一次一共要付多少钱？|How much must you pay the first time?
+- 六千八百元|6,800 yuan
+- 两万零四百元|20,400 yuan
++ 两万七千二百元|27,200 yuan
+= 押一付三 is four months: 6,800 × 4 = 27,200.
+? 谁不太适合租这套房子？|Who wouldn't this flat suit?
++ 怕吵、睡觉轻的人|Someone who hates noise and sleeps lightly
+- 喜欢做饭的人|Someone who likes cooking
+- 养猫的人|Someone with a cat
+= 早上五点半，菜市场开始有声音. Cooking and cats are both allowed.
+? 房东说“不用去健身房”，其实是什么意思？|What does the owner really mean by "you won't need the gym"?
+- 楼下有健身房|There's a gym downstairs
++ 每天要爬五层楼|You have to climb to the fifth floor every day
+- 房子里可以锻炼|You can exercise in the flat
+= It's a joke about 没有电梯.

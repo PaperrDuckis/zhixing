@@ -1,0 +1,107 @@
+## goals
+Tell a doctor what hurts and how long it has hurt
+Follow simple instructions about medicine
+Tell someone not to do something (别…)
+## scene
+Alex has had a headache for three days. 王浩 marches him to the hospital, partly out of friendship and partly to get out of his morning class.
+## words
+头|tóu|n|head|你别只点头，说话啊！|Don't just nod. Say something!|头疼, 点头, 洗头
+疼|téng|adj|sore, aching; to hurt|写了三个小时汉字，我手很疼。|I've been writing characters for three hours and my hand really hurts.|头疼, 手疼, 很疼
+眼睛|yǎnjing|n|eye|那个孩子的眼睛大大的，真好看。|That child has lovely big eyes.|大眼睛, 眼睛疼
+身体|shēntǐ|n|body; health|爸爸身体很好，每天走一万步。|Dad's in good health. He walks ten thousand steps a day.|身体好, 身体不舒服
+手|shǒu|n|hand|她手里拿着两杯咖啡。|She's holding two cups of coffee.|洗手, 手里, 左手
+药|yào|n|medicine|这个药饭后吃，一天三次。|Take this medicine after meals, three times a day.|吃药, 买药, 中药
+药店|yàodiàn|n|pharmacy|请问，这儿有没有药店？|Excuse me, is there a pharmacy around here?|去药店, 一家药店
+别1|bié|adv|don't (telling someone not to)|太晚了，别给他打电话了。|It's too late. Don't phone him now.|别说话, 别去, 别忘了
+一会儿|yīhuìr|n|a little while|你累了吧？坐下休息一会儿。|You must be tired. Sit down and rest for a bit.|等一会儿, 睡一会儿
+次|cì|mw|time (occurrence)|这家药店我去过两次，都没开门。|I've been to this pharmacy twice, and both times it was closed.|一次, 两次, 上次, 下次
+洗手间|xǐshǒujiān|n|toilet, bathroom|洗手间在二楼，电影院的旁边。|The toilets are on the second floor, next to the cinema.|去洗手间, 男洗手间
+动|dòng|v|to move|别动，你头上有一只小鸟！|Don't move, there's a little bird on your head!|别动, 动一动, 走不动
+## story
+旁白: 星期三上午，林安头疼，王浩跟他一起去医院。|Wednesday morning. Alex has a headache, and Wang Hao goes to the hospital with him.
+医生: 你好，请坐。哪里不舒服？|Hello, have a seat. What's the trouble?
+林安: 医生，我头疼，眼睛也疼。|Doctor, I have a headache, and my eyes hurt too.
+医生: 疼了几天了？|How many days has it been hurting?
+林安: 三天了。|Three days now.
+医生: 别动，我看看你的眼睛。……眼睛很红啊！昨天晚上你睡了几个小时？|Don't move, let me look at your eyes. … They're very red! How many hours did you sleep last night?
+林安: 睡了四个小时。|Four.
+医生: 四个小时！那你晚上都在做什么？|Four hours! So what do you do all night?
+王浩: 他用手机学汉字，每天晚上都学三四个小时。|He studies characters on his phone, three or four hours every night.
+医生: 学汉字很好，但是觉也要睡啊。|Studying characters is great, but you do have to sleep.
+林安: 对不起，医生。那我要吃药吗？|I'm sorry, Doctor. So do I need medicine?
+医生: 这个药一天吃两次，饭后吃。晚上别看手机了，多休息。|Take this twice a day, after meals. No phone in the evenings, and get more rest.
+林安: 好的，谢谢您。药在哪儿买？|I will. Thank you. Where do I buy it?
+医生: 医院一楼有药店，在洗手间的旁边。|There's a pharmacy on the first floor, next to the toilets.
+王浩: 医生，我手疼，您也帮我看看吧！|Doctor, my hand hurts. Take a look at me too!
+医生: 你的手怎么了？|What happened to your hand?
+王浩: 昨天打篮球，打了五个小时。|I played basketball yesterday. For five hours.
+医生: 你的药就是：别打了，回去睡觉！|Here's your prescription: stop playing and go home to bed!
+## check
+? 林安哪里不舒服？|What's wrong with Alex?
+- 手疼|His hand hurts
++ 头疼，眼睛也疼|His head and his eyes hurt
+- 肚子不舒服|He has an upset stomach
+= He says 我头疼，眼睛也疼. The sore hand is 王浩's.
+? 林安为什么每天睡得很少？|Why does Alex sleep so little?
+- 他打篮球打到很晚|He plays basketball till late
+- 王浩晚上说话|Wang Hao talks at night
++ 他晚上用手机学汉字|He studies characters on his phone at night
+= 王浩 tells the doctor: 他用手机学汉字，每天晚上都学三四个小时.
+? 林安的药怎么吃？|How should Alex take the medicine?
++ 一天两次，饭后吃|Twice a day, after meals
+- 一天三次，饭后吃|Three times a day, after meals
+- 一天两次，睡觉前吃|Twice a day, before bed
+= 这个药一天吃两次，饭后吃. Three is the number of days he has been in pain.
+? 医生让王浩做什么？|What does the doctor tell Wang Hao to do?
+- 去药店买药|Buy medicine at the pharmacy
++ 别打球了，回去休息|Stop playing and go and rest
+- 帮林安学汉字|Help Alex with characters
+= His "medicine" is 别打了，回去睡觉！
+## natural
+你有什么病？|你哪儿不舒服？|What's wrong?|Never ask a friend 你有病吗？ It's an insult, close to "are you crazy?".
+请你多休息。|别太累了，早点儿睡。|Don't overdo it. Get an early night.|This is how friends and family show they care: with small instructions.
+厕所在哪儿？|请问，洗手间在哪儿？|Where's the bathroom, please?|厕所 is correct and common on signs, but 洗手间 is the polite choice in restaurants and offices.
+## fix
+我两天头疼了。|我头疼了两天。/ 我头疼两天了。|How long something lasts comes after the verb or adjective, not before it.
+昨天我四个小时睡了。|昨天我睡了四个小时。|Duration follows the verb: 睡了四个小时.
+请不别说话。|请别说话。/ 请不要说话。|别 is short for 不要, so the "not" is already inside it.
+## translate
+My head has been hurting for three days.|我头疼三天了。/ 我头疼了三天了。/ 我的头疼了三天了。/ 我头疼了三天。/ 我的头疼三天了。
+Don't look at your phone, go to sleep!|别看手机了，睡觉吧！/ 别看手机了，去睡觉吧！/ 别看手机了，快睡觉！/ 别看手机，去睡觉！/ 别看手机了，快去睡觉吧！
+How many times a day do I take this medicine?|这个药一天吃几次？/ 这个药每天吃几次？/ 这药一天吃几次？/ 这个药一天要吃几次？
+Rest for a while.|休息一会儿吧。/ 休息一会儿。/ 你休息一会儿吧。/ 你休息一会儿。
+I slept for ten hours yesterday.|我昨天睡了十个小时。/ 昨天我睡了十个小时。/ 我昨天睡了十个小时的觉。
+## culture
+Going to hospital for a headache|In most Chinese cities people go straight to a hospital even for small problems, because family doctors aren't yet common everywhere. You register first (挂号), choosing the department, then wait for your number on the screen. You usually pay for tests and medicine before you get them, by phone or card. The visit itself may last only a few minutes, so have your key sentence ready: what hurts and for how many days. Universities often have their own small clinic, which is cheaper and quicker for coughs and headaches. Bring your passport or student card the first time.
+## speak
+You're at the doctor's. Say what hurts, how long it has hurt and how you've been sleeping, then ask how to take the medicine.|医生，您好！我头疼，疼了两天了，眼睛也不舒服。昨天晚上我就睡了五个小时。请问，这个药一天吃几次？饭前吃还是饭后吃？
+## write
+王浩 is ill in bed. Write him a short message: tell him not to do two things, and offer to bring him something.|王浩，别玩手机了，多睡一会儿，多喝水。今天别去打球了，身体最重要！我下课以后给你买点儿吃的，你想吃什么？
+## reading
+title: 药怎么吃？|How to take your medicine|medicine instructions
+姓名：林安　　男　　二十岁|Name: Alex Lin, male, aged 20
+哪里不舒服：头疼、眼睛疼，三天了。|Symptoms: headache and sore eyes, for three days.
+白色的药：一天两次，早饭后和晚饭后吃，一次吃两个。吃五天。|White tablets: twice a day, after breakfast and after dinner, two at a time. Take for five days.
+红色的药：头很疼的时候吃，一次一个。不疼就别吃。|Red tablets: only when your head hurts badly, one at a time. If it doesn't hurt, don't take them.
+吃了药可能想睡觉，这没关系，但是别开车。|The medicine may make you sleepy. That's all right, but don't drive.
+吃药的时候多喝水，别喝酒，也别喝咖啡。|Drink plenty of water with it. No alcohol and no coffee.
+眼睛要休息：看书看了一个小时，就站起来走一走，看看远的地方。|Rest your eyes: after an hour of reading, get up, walk about and look at something far away.
+晚上十一点以前睡觉，每天睡七八个小时。|Be asleep before eleven, and sleep seven or eight hours a night.
+五天以后头还疼，就请再来医院看看。|If your head still hurts after five days, please come back and see us.
+谁的药谁吃，别给朋友吃！|This medicine is only for you. Don't give it to your friends!
+## readcheck
+? 林安一天吃几个白色的药？|How many white tablets does Alex take a day?
+- 两个|Two
++ 四个|Four
+- 五个|Five
+= 一天两次，一次吃两个: two times two. Five is the number of days.
+? 什么时候吃红色的药？|When should he take the red ones?
++ 头很疼的时候|When his head hurts badly
+- 每天早饭后|After breakfast every day
+- 睡觉以前|Before bed
+= 头很疼的时候吃……不疼就别吃.
+? 吃了药以后，不能做什么？|What mustn't he do after taking the medicine?
+- 睡觉|Sleep
+- 喝水|Drink water
++ 开车|Drive
+= 吃了药可能想睡觉……别开车.

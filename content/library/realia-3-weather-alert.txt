@@ -1,0 +1,42 @@
+## goals
+Act on a weather warning
+Know the four colours of Chinese weather alerts
+## scene
+Friday afternoon, late August. Every phone in the library buzzes at once. A typhoon is on its way.
+## words
+台风|táifēng|n|typhoon|台风来的时候，别站在大树下面。|Don't stand under big trees when a typhoon comes.|刮台风, 台风天
+预警|yùjǐng|n|advance warning; alert|手机收到了橙色预警。|My phone got an orange alert.|台风预警, 发布预警
+停课|tíngkè|v|to cancel classes|因为台风，明天全市停课。|All classes in the city are cancelled tomorrow because of the typhoon.|停课通知, 停课一天
+阵风|zhènfēng|n|gust of wind|最大阵风能把人吹倒。|The strongest gusts can knock a person over.|十级阵风
+积水|jīshuǐ|n|standing water; flooding|有积水的地方不要走。|Don't walk where the water's standing.|路面积水, 有积水
+取消|qǔxiāo|v|to cancel|下午的火车都取消了。|This afternoon's trains have all been cancelled.|取消航班, 取消活动
+## reading
+title: 台风橙色预警|Orange typhoon alert|weather alert
+上海气象台8月23日下午四点发出台风橙色预警。|The Shanghai weather office issued an orange typhoon alert at 4 p.m. on 23 August.
+今年第十一号台风今天夜里到明天上午会经过上海东边的海面。|Typhoon No. 11 of this year will pass over the sea east of Shanghai between tonight and tomorrow morning.
+今天晚上八点开始，风会越来越大，市区阵风八到九级，海边十到十一级。|From eight this evening the wind will get stronger and stronger, with gusts of force 8 to 9 in the city and 10 to 11 on the coast.
+明天全天有大雨，有的地方会有积水。|There'll be heavy rain all day tomorrow, and some places may flood.
+请大家注意：|Please note:
+一、今天晚上七点以后，如果没有重要的事，请不要出门。|1. After seven this evening, please don't go out unless it's important.
+二、把阳台上的花、衣服和别的东西都拿进屋里，关好门窗。|2. Bring plants, clothes and anything else on your balcony indoors, and close all doors and windows.
+三、给手机充好电，准备一些水和吃的。|3. Charge your phone and get some water and food ready.
+四、不要去海边、公园和正在盖房子的地方。骑车和送外卖的朋友请特别小心。|4. Keep away from the seaside, parks and building sites. Cyclists and delivery riders, please take extra care.
+五、明天的火车和飞机可能会晚点或者取消，出发以前请先上网查一下。|5. Trains and flights may be late or cancelled tomorrow. Check online before you set off.
+六、明天全市的中小学停课。大学请看学校的通知。|6. All primary and secondary schools in the city are closed tomorrow. University students should check their university's notices.
+预警的颜色从低到高是：蓝色、黄色、橙色、红色。|The alert colours from lowest to highest are blue, yellow, orange and red.
+## readcheck
+? 橙色预警的意思是什么？|What does an orange alert mean?
+- 最严重|The most serious
++ 很严重，但是还有更高的|Serious, but there's a higher level
+- 不太严重|Not very serious
+= 从低到高: 蓝色、黄色、橙色、红色. Orange is second from the top.
+? 预警没有让大家做什么？|What does the alert not tell people to do?
+- 把阳台上的东西拿进来|Bring things in from the balcony
+- 给手机充电|Charge their phones
++ 去学校帮忙|Go and help at school
+= Schools are closed. The notice asks people to stay in.
+? 明天要坐飞机的人应该怎么办？|What should people flying tomorrow do?
++ 先上网查一下|Check online first
+- 今天晚上七点以后去机场|Go to the airport after seven tonight
+- 换成坐火车|Take the train instead
+= 出发以前请先上网查一下. Trains may be cancelled as well.

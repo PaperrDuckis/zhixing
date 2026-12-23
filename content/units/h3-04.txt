@@ -1,0 +1,131 @@
+## goals
+Answer common interview questions about your studies, skills and interests
+Put steps in order with 先…，再/然后…
+Tell apart 知道 (know a fact), 认识 (know a person) and 了解 (understand well)
+## scene
+新月家居, a homeware brand, takes a few summer interns. Alex has a borrowed shirt, a prepared speech, and an interview with 周经理.
+## words
+经理|jīnglǐ|n|manager|经理不在，您明天再来吧。|The manager isn't in. Could you come back tomorrow?|周经理, 当经理, 女经理
+办公室|bàngōngshì|n|office|李老师的办公室在二层，门上有他的名字。|Mr Li's office is on the second floor. His name's on the door.|去办公室, 老师的办公室
+要求|yāoqiú|n, v|requirement; to require|这个工作的要求不高，会说汉语就行。|They don't ask much for this job. You just need to speak Chinese.|工作要求, 要求很高, 要求大家早到
+认真|rènzhēn|adj|conscientious, careful|她做事特别认真，写完了总要看三次。|She's extremely careful in her work. She always checks it three times when she's finished.|认真学习, 认真听, 很认真
+努力|nǔlì|adj, v|hard-working; to make an effort|弟弟今年很努力，每天学到十一点。|My younger brother is working hard this year. He studies till eleven every night.|努力学习, 努力工作, 再努力一点儿
+机会|jīhuì|n|opportunity, chance|在上海，每天都有机会说汉语。|In Shanghai there's a chance to speak Chinese every day.|好机会, 找机会, 给我一个机会
+简单|jiǎndān|adj|simple|这个菜做起来很简单，十分钟就好了。|This dish is simple to make. It takes ten minutes.|很简单, 简单的问题, 简单说
+了解|liǎojiě|v|to understand, to know well|我跟他是同学，可是不太了解他。|He and I are classmates, but I don't really know what he's like.|了解中国, 了解一下, 很了解
+迟到|chídào|v|to be late|第一天上班可不能迟到。|You really can't be late on your first day at work.|上课迟到, 迟到十分钟, 别迟到
+先|xiān|adv|first|你先坐一会儿，我去给你倒杯水。|Have a seat first, and I'll get you a glass of water.|先走, 先吃饭, 你先说
+然后|ránhòu|conj|then, after that|我们先坐地铁，然后走路过去。|We'll take the metro first, then walk over.|先…然后…
+兴趣|xìngqù|n|interest|他对足球没有兴趣，就喜欢看书。|He has no interest in football. He just likes reading.|有兴趣, 没有兴趣, 兴趣和爱好
+感兴趣|gǎnxìngqù|v|to be interested in|我从小就对中国历史感兴趣。|I've been interested in Chinese history since I was little.|对音乐感兴趣, 不感兴趣
+回答|huídá|v, n|to answer; answer|老师问了三次，没有一个人回答。|The teacher asked three times, and not one person answered.|回答问题, 我的回答
+清楚|qīngchu|adj|clear|对不起，我没听清楚，您能再说一次吗？|Sorry, I didn't catch that. Could you say it again?|说清楚, 看不清楚, 很清楚
+工作日|gōngzuòrì|n|working day, weekday|银行工作日九点开门，周末十点。|The bank opens at nine on weekdays and at ten at weekends.|三个工作日, 工作日的早上
+以上|yǐshàng|n|above, over|来参加的人都要十八岁以上。|Everyone taking part has to be eighteen or over.|两年以上, 六十分以上
+来自|láizì|v|to come from|我们班的学生来自十二个国家。|The students in our class come from twelve countries.|来自美国, 来自不同的城市
+怎样|zěnyàng|pron|how; what kind of (slightly formal)|怎样才能把声调说对？|How can you get your tones right?|怎样学习, 怎样的人
+成绩|chéngjì|n|results, marks|这次的成绩比上次好多了，妈妈一定很高兴。|These results are much better than last time. Mum's bound to be pleased.|考试成绩, 成绩很好
+外语|wàiyǔ|n|foreign language|会一门外语，找工作容易一些。|If you know a foreign language, finding a job is a bit easier.|学外语, 两门外语, 外语水平
+难题|nántí|n|difficult problem|怎么把沙发搬上五楼，这真是个难题。|How to get the sofa up to the fifth floor: now that's a real problem.|一道难题, 遇到难题
+年轻|niánqīng|adj|young|他看起来很年轻，其实已经四十多了。|He looks young, but he's actually in his forties.|年轻人, 又年轻又漂亮
+大概|dàgài|adv|roughly, probably|从我家到公司大概要四十分钟。|It takes about forty minutes from my place to the office.|大概两点, 大概知道
+## story
+旁白: 星期三下午两点，新月家居公司。林安穿着王浩的白衬衫，有些大。|Two o'clock on Wednesday, at Xinyue Home. Alex is wearing Wang Hao's white shirt. It's rather big.
+周经理: 请坐。你早到了二十分钟。|Have a seat. You're twenty minutes early.
+林安: 我怕迟到，所以先来看了看。|I was afraid of being late, so I came early to have a look around.
+周经理: 先简单介绍一下你自己吧。|Start by introducing yourself briefly.
+林安: 我叫林安，来自美国芝加哥，今年二十岁，在同济大学学习汉语。|I'm Alex Lin, from Chicago in the US. I'm twenty, and I'm studying Chinese at Tongji University.
+周经理: 你知道我们公司做什么吗？|Do you know what our company does?
+林安: 知道，做杯子、碗、灯，还有小桌子。我家的勺子就是你们的。|Yes: cups, bowls, lamps and small tables. The spoons in my flat are yours.
+周经理: 那你了解我们的客人吗？|And do you understand our customers?
+林安: 不太了解。我只认识一位，就是张阿姨。|Not really. I only know one, and that's Auntie Zhang.
+旁白: 周经理没有笑，在本子上写了几个字。|Manager Zhou doesn't smile. She writes a few words in her notebook.
+周经理: 如果客人不满意，你会怎样做？|If a customer isn't happy, what would you do?
+林安: 我先听客人说，把问题听清楚，然后告诉您，再一起想怎么办。|I'd listen to the customer first and make sure I've understood the problem, then tell you, and then we'd work out what to do together.
+周经理: 你为什么对这个工作感兴趣？|Why are you interested in this job?
+林安: 我以后想做国际生意，可是我只在书上学过。我想看看真的公司是什么样的。|I want to go into international business, but I've only learned about it from books. I'd like to see what a real company is like.
+周经理: 你的汉语不错，可是有的地方说得太快，听不清楚。|Your Chinese is good, but in places you speak too fast and it isn't clear.
+林安: 对不起，我一紧张就说得快。|Sorry. I talk fast when I'm nervous.
+周经理: 没关系，回答得很认真。我们要的人，七月和八月得每个工作日都能来，可以吗？|That's all right. You answered conscientiously. We need someone who can come every working day in July and August. Is that possible?
+林安: 可以！没问题！|Yes! No problem!
+周经理: 好，大概一个星期以后，我们会告诉你。|Good. We'll let you know in about a week.
+旁白: 林安站起来，说了“谢谢”，然后……走进了卫生间的门。|Alex stands up, says thank you, and then… walks through the door to the toilets.
+## check
+? 林安为什么来得那么早？|Why did Alex arrive so early?
+- 他看错了时间|He misread the time
++ 他怕迟到|He was afraid of being late
+- 周经理让他早来|Manager Zhou asked him to
+= 我怕迟到，所以先来看了看.
+? 林安说自己认识一位客人，那是谁？|Alex says he knows one customer. Who is it?
+- 王浩|Wang Hao
+- 陈雨欣|Chen Yuxin
++ 张阿姨|Auntie Zhang
+= 我只认识一位，就是张阿姨.
+? 客人不满意，林安说他先做什么？|If a customer is unhappy, what does Alex say he'd do first?
++ 听客人说清楚问题|Listen until the problem is clear
+- 给客人换一个新的|Give the customer a new one
+- 马上给经理打电话|Phone the manager at once
+= 我先听客人说，把问题听清楚，然后告诉您. Telling the manager comes second.
+? 周经理觉得林安的汉语怎么样？|What does Manager Zhou think of Alex's Chinese?
+- 说得太慢|He speaks too slowly
++ 不错，可是有时候太快|Good, but sometimes too fast
+- 听不懂|She can't understand it
+= 你的汉语不错，可是有的地方说得太快.
+? 这个工作要求什么？|What does the job require?
+- 每个周末都要来|Coming in every weekend
+- 明天就开始上班|Starting tomorrow
++ 七月和八月的工作日都能来|Being there every weekday in July and August
+= 七月和八月得每个工作日都能来.
+## natural
+请您再说一遍。|不好意思，我没听清楚，您能再说一次吗？|Sorry, I didn't catch that. Could you repeat it?|In an interview, give the reason first. 请再说一遍 alone can sound like a teacher.
+我对这个职业有很大的兴趣。|我对这个工作挺感兴趣的。|I'm quite interested in this job.|挺…的 is relaxed but still fine with an interviewer.
+我不知道。|这个我还不太了解，可以去查一下。|I'm not familiar with that yet, but I can look it up.|In an interview, a bare 我不知道 closes the conversation. This keeps it open.
+## fix
+我知道张阿姨，我们常常聊天儿。|我认识张阿姨，我们常常聊天儿。|For people you've met, use 认识. 知道 would mean you've only heard of her.
+我感兴趣中国历史。|我对中国历史感兴趣。|The thing you're interested in goes before, with 对.
+先我介绍一下自己。|我先介绍一下自己。|先 is an adverb: it follows the subject.
+他来自从上海。|他来自上海。/ 他是从上海来的。|来自 already contains "from". Don't add 从.
+## translate
+First listen to the question clearly, then answer.|先把问题听清楚，然后再回答。/ 先听清楚问题，再回答。/ 先听清楚问题，然后回答。
+I know who he is, but I don't know him.|我知道他是谁，但是不认识他。/ 我知道他是谁，可是我不认识他。
+I've been interested in business since I was little.|我从小就对做生意感兴趣。/ 我从小对做生意感兴趣。/ 我从小就对生意感兴趣。
+How long does it take, roughly?|大概要多长时间？/ 大概需要多长时间？/ 大概要多久？
+Sorry I'm late.|对不起，我迟到了。/ 不好意思，我迟到了。
+## culture
+An interview at a Chinese company|For internships in Shanghai, first interviews are often short and may be on video. Interviewers commonly open with 简单介绍一下你自己, and one or two minutes is about right. Arriving ten minutes early is a safe choice; much earlier can put people under pressure. Many candidates describe themselves modestly, but plain facts such as what you've studied, what you did and what you learned are welcome everywhere. Address the interviewer by surname plus title, such as 周经理, until told otherwise. Foreign students need permission from their university, and the right papers, before starting an internship.
+## speak
+Introduce yourself in an interview: where you're from, what you study, and why this job interests you.|您好，我叫林安，来自美国，现在在上海学习汉语。我对中国的公司很感兴趣，也想多了解客人。我做事认真，不怕难题，希望能有这个机会。
+## write
+Write a short thank-you message to the interviewer.|周经理，您好！谢谢您今天给我这个机会。听了您的介绍以后，我对新月家居更了解了，也更感兴趣了。如果您还需要了解什么，请告诉我。祝您工作顺利！林安
+## reading
+title: 我们在找你！|We're looking for you!|job advert
+新月家居夏天需要三位年轻的大学生，和我们一起工作两个月。|Xinyue Home is looking for three young university students to work with us for two months this summer.
+我们是谁？|Who are we?
+新月家居是一家上海的公司，做碗、杯子、灯和小桌子。我们的东西不贵，但是每一件都做得很认真。|Xinyue Home is a Shanghai company that makes bowls, cups, lamps and small tables. Our things aren't expensive, but each one is made with care.
+现在我们有十二家店，客人来自中国各地，也有外国朋友。|We now have twelve shops. Our customers come from all over China and from abroad too.
+你要做什么？|What will you do?
+先用一个星期了解公司和我们的东西，然后去店里听客人的想法，最后和同事一起想办法，让客人更满意。|You'll spend the first week getting to know the company and our products, then go into the shops to hear what customers think, and finally work with colleagues on ways to make them happier.
+我们有什么要求？|What are we looking for?
+一、学习认真，成绩在八十分以上。|1. A serious student with marks of 80 or above.
+二、会一门外语，能清楚地回答客人的问题。|2. You know a foreign language and can answer customers' questions clearly.
+三、对家里用的小东西感兴趣，喜欢问“为什么”。|3. You're interested in small things for the home, and you like asking "why".
+四、不迟到。真的，我们经理最不喜欢别人迟到。|4. You're never late. We mean it: lateness is the thing our manager likes least.
+工作时间：七月一日到八月三十一日，工作日上午九点到下午五点半。|Hours: 1 July to 31 August, 9 a.m. to 5.30 p.m. on weekdays.
+想试试吗？请在三月二十日以前，用中文写一写你是怎样的人，大概三百字，发到我们的邮箱。|Want to give it a try? By 20 March, write about 300 characters in Chinese on what kind of person you are, and send it to our email address.
+以前没有工作过？没关系，每个人都有第一次。我们等着你！|Never had a job before? That's fine. Everyone has a first time. We look forward to hearing from you!
+## readcheck
+? 第一个星期要做什么？|What happens in the first week?
+- 去店里工作|Working in a shop
++ 了解公司和东西|Getting to know the company and its products
+- 回答客人的问题|Answering customers' questions
+= 先用一个星期了解公司和我们的东西，然后去店里….
+? 下面哪个学生不合适？|Which of these students isn't suitable?
++ 一个平时总是迟到的学生|One who is always late
+- 一个没工作过的学生|One who's never had a job
+- 一个来自法国的学生|One from France
+= Requirement 4 is 不迟到. No experience is fine (没关系), and nothing excludes students from abroad.
+? 想要这个工作，先要做什么？|What do you have to do first to apply?
+- 给经理打电话|Phone the manager
+- 去公司介绍自己|Go to the office and introduce yourself
++ 用中文写三百字|Write 300 characters in Chinese
+= 用中文写一写你是怎样的人，大概三百字，发到我们的邮箱.

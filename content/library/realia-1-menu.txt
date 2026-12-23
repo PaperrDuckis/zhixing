@@ -1,0 +1,38 @@
+## goals
+Read a handwritten menu and work out a bill
+## scene
+A board outside a small restaurant near campus. Under the usual dishes, somebody has added today's specials in red chalk.
+## words
+今日特价|jīnrì tèjià|phr|today's special offer|今日特价：鱼，二十五块。|Today's special: fish, twenty-five yuan.|今日特价菜
+卖完了|màiwánle|phr|sold out|对不起，饺子卖完了。|Sorry, the dumplings are sold out.|都卖完了
+份|fèn|mw|portion|我要两份米饭。|I'd like two portions of rice.|一份菜, 两份面
+送|sòng|v|to give free of charge|买两碗面，送一杯茶。|Buy two bowls of noodles and get a cup of tea free.|送一杯, 送水果
+## reading
+title: 小雨饭店|Xiaoyu's Restaurant|menu board
+小雨饭店，每天中午和晚上开门|Xiaoyu's Restaurant. Open every day for lunch and dinner
+米饭，两块钱一碗|Rice, 2 yuan a bowl
+鸡蛋面，十二块钱|Egg noodles, 12 yuan
+牛肉面，二十块钱|Beef noodles, 20 yuan
+苹果茶，热的，六块钱一杯|Apple tea, hot, 6 yuan a cup
+今日特价！|Today's specials!
+一、鱼，二十八块钱一个，今天二十块！|1. Fish: usually 28 yuan each, today 20!
+二、三十个饺子，今天二十二块，送一杯热茶。|2. Thirty dumplings: 22 yuan today, with a free cup of hot tea.
+三、妈妈做的菜：今天是什么？来问我！|3. Mum's dish: what is it today? Come and ask me!
+包子卖完了，明天早上再来。|Steamed buns are sold out. Come back tomorrow morning.
+学生有学生证，少两块钱。|Students with a student card: 2 yuan off.
+## readcheck
+? 今天的鱼多少钱？|How much is the fish today?
+- 二十八块|28 yuan
++ 二十块|20 yuan
+- 二十二块|22 yuan
+= 二十八块钱一个 is the usual price. 今天二十块 is the special.
+? 吃饺子的人喝什么不要钱？|What can people who order the dumplings drink for free?
++ 热茶|Hot tea
+- 苹果茶|Apple tea
+- 牛奶|Milk
+= 送一杯热茶. The apple tea costs six yuan.
+? 今天晚上不能吃什么？|What can't you eat this evening?
+- 牛肉面|Beef noodles
+- 鱼|Fish
++ 包子|Steamed buns
+= 包子卖完了，明天早上再来.

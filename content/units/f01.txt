@@ -1,0 +1,87 @@
+## goals
+Hear and produce the four tones and the neutral tone
+Fix the two tones that returning learners most often blur: second and third
+Say tone pairs, not single syllables
+## scene
+Fourteen hours from Chicago to Shanghai. Alex introduces himself to the woman in the next seat and discovers how much one tone can change.
+## teach
+Tones live on the vowel, not on the word|Every Mandarin syllable has a pitch shape, and that shape is part of the word, just like its consonant. 妈 mā, 麻 má, 马 mǎ and 骂 mà are four unrelated words. If you remember a word without its tone, you have only learned part of it.
+First tone: high and level|Start near the top of your comfortable range and hold the pitch steady, as if singing one note: 妈 mā, 飞 fēi. The usual mistake is starting too low or letting the note sag at the end. If your first tone is too low, all your other tones get squeezed.
+Second tone: a real rise|Start in the middle and climb to the top, like the "huh?" you say when you didn't hear something: 国 guó, 人 rén. Many learners start too high and have nowhere to go. Begin lower than feels natural and keep rising right to the end of the syllable.
+Third tone: think "low", not "dip"|Textbooks draw the third tone as a deep V, but the full dip only appears when the syllable stands alone or ends a phrase. In normal speech it is simply low and creaky: in 老师 lǎoshī and 美国 Měiguó, 老 and 美 stay at the bottom and don't rise. If you make every third tone fall and rise, your sentences will sound slow and your third tones will be mistaken for second tones.
+Fourth tone: a fast fall|Drop quickly from the top to the bottom, like a firm "No!": 是 shì, 饭 fàn. It isn't angry, just short and complete. Learners often start it too low, which makes it sound like a weak third tone.
+Neutral tone: short and light|Some syllables lose their own tone and become quick and quiet: 妈妈 māma, 谢谢 xièxie, 朋友 péngyou. Pinyin leaves them unmarked. The pitch depends on the tone before: after a third tone the neutral syllable is relatively high (奶奶 nǎinai), and after the others it is lower.
+English melody is the enemy|English raises the voice for questions and doubt. In Mandarin, a rising voice on 你是学生吗 can turn a neutral 吗 into another word and distort the tones before it. Keep each word's tone, and let 吗 and the overall pitch do the asking.
+Practise in pairs|Single syllables are easy; two in a row is where tones break. There are twenty basic combinations (four tones, each followed by four tones or a neutral tone). Learn one familiar word for each, such as 中国 for 1-2 and 汉语 for 4-3, and use it as a model when you meet a new word with the same pattern.
+## drills
+Four tones: ma|妈|mā|mum
+Four tones: ma|麻|má|hemp; numb
+Four tones: ma|马|mǎ|horse
+Four tones: ma|骂|mà|to scold
+Four tones: tang|汤|tāng|soup
+Four tones: tang|糖|táng|sugar; sweets
+Four tones: tang|躺|tǎng|to lie down
+Four tones: tang|烫|tàng|scalding hot
+Second or third?|白|bái|white
+Second or third?|百|bǎi|hundred
+Second or third?|鱼|yú|fish
+Second or third?|雨|yǔ|rain
+Second or third?|国|guó|country
+Second or third?|果|guǒ|fruit
+Third or fourth?|买|mǎi|to buy
+Third or fourth?|卖|mài|to sell
+Third or fourth?|水|shuǐ|water
+Third or fourth?|睡|shuì|to sleep
+Third or fourth?|吻|wěn|to kiss
+Third or fourth?|问|wèn|to ask
+Pairs starting with 1|飞机|fēijī|plane
+Pairs starting with 1|中国|Zhōngguó|China
+Pairs starting with 1|铅笔|qiānbǐ|pencil
+Pairs starting with 1|商店|shāngdiàn|shop
+Pairs starting with 2|明天|míngtiān|tomorrow
+Pairs starting with 2|银行|yínháng|bank
+Pairs starting with 2|牛奶|niúnǎi|milk
+Pairs starting with 2|学校|xuéxiào|school
+Pairs starting with 3 (keep it low)|老师|lǎoshī|teacher
+Pairs starting with 3 (keep it low)|美国|Měiguó|the United States
+Pairs starting with 3 (keep it low)|米饭|mǐfàn|rice
+Pairs starting with 4|汽车|qìchē|car
+Pairs starting with 4|去年|qùnián|last year
+Pairs starting with 4|汉语|Hànyǔ|Chinese
+Pairs starting with 4|再见|zàijiàn|goodbye
+Ending in a neutral tone|妈妈|māma|mum
+Ending in a neutral tone|朋友|péngyou|friend
+Ending in a neutral tone|奶奶|nǎinai|grandma
+Ending in a neutral tone|谢谢|xièxie|thanks
+## story
+旁白: 林安在飞机上。|Alex is on the plane.
+女士: 你好！你会说汉语吗？|Hello! Can you speak Chinese?
+林安: 会一点儿。我叫林安。|A little. My name's Lin An.
+女士: 林安，这个名字很好听！我是马女士。|Lin An, what a nice name! I'm Ms Ma.
+林安: 妈女士，您好！|Hello, Ms "Mum"!
+女士: 妈？我不是你妈妈！|Mum? I'm not your mother!
+林安: 对不起，对不起！马女士，您好！|Sorry, sorry! Hello, Ms Ma!
+女士: 对，马，第三声。你说得很好！|That's it: mǎ, third tone. You said it very well!
+## check
+? “马”是第几声？|Which tone is 马?
+- 第一声|First tone
++ 第三声|Third tone
+- 第四声|Fourth tone
+= 马女士 says so herself: 马，第三声. It's written mǎ.
+? 女士为什么说“我不是你妈妈”？|Why does the woman say "I'm not your mother"?
++ 林安说的是第一声|Alex used the first tone
+- 林安说的是第二声|Alex used the second tone
+- 林安不会说汉语|Alex can't speak Chinese
+= He said mā (first tone, "mum") instead of mǎ, her family name.
+? 说“老师”的时候，“老”怎么说？|How do you pronounce 老 in 老师?
+- 很高|High
+- 从下到上|Rising from low to high
++ 很低|Low
+= Before another tone (except a third), the third tone just stays low. It doesn't rise.
+? 哪个词的第二个字是轻声？|In which word is the second syllable neutral?
+- 中国|Zhōngguó
++ 朋友|péngyou
+- 汉语|Hànyǔ
+= 友 has no tone mark in péngyou: it is short and light.
+## speak
+Introduce yourself to the person in the next seat. Before you speak, say each tone pair slowly, then at normal speed.|您好！我叫林安，我是美国学生。认识您很高兴！

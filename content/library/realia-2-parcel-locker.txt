@@ -1,0 +1,41 @@
+## goals
+Use a parcel locker from its text messages
+Notice time limits and fees
+## scene
+Four messages from the parcel locker downstairs. You've been away for the weekend and have only just looked at them.
+## words
+快递柜|kuàidìguì|n|parcel locker|快递柜在一号楼的左边。|The parcel locker's on the left of Building 1.|打开快递柜
+取件码|qǔjiànmǎ|n|pickup code|取件码是六个数字。|The pickup code is six digits.|输入取件码
+包裹|bāoguǒ|n|parcel|你有两个包裹，一大一小。|You have two parcels, one big and one small.|取包裹, 寄包裹
+超过|chāoguò|v|to go over (a limit)|超过两天，每天要一块钱。|After two days it costs one yuan a day.|超过时间, 超过一天
+退回|tuìhuí|v|to send back|没有人取，快递就退回去了。|Nobody collected it, so the parcel was sent back.|退回商店
+扫码|sǎomǎ|v|to scan a code|用手机扫码，门就开了。|Scan the code with your phone and the door opens.|扫码打开, 扫码付钱
+## reading
+title: 快递柜短信|Messages from the parcel locker|text messages
+星期五，下午三点十分|Friday, 3.10 p.m.
+您好！您的包裹到了，在三号楼门口的快递柜里。取件码：602 815。|Hello! Your parcel has arrived. It's in the locker by the entrance to Building 3. Pickup code: 602 815.
+请在二十四个小时里取走。超过时间，每天一块钱，最多三块。|Please collect it within twenty-four hours. After that it costs 1 yuan a day, 3 yuan at most.
+星期六，下午三点十分|Saturday, 3.10 p.m.
+您的包裹已经在快递柜里一天了。从现在开始，每天要一块钱。|Your parcel has been in the locker for one day. From now on there's a charge of 1 yuan a day.
+星期日，上午九点|Sunday, 9 a.m.
+您又有一个包裹！它比较大，快递柜放不下，送到学校门口的快递店了。|You have another parcel! It's too big for the locker, so it's been taken to the parcel shop by the campus gate.
+这个包裹不要钱，但是请带学生证。快递店早上九点开门，晚上七点关门。|There's no charge for this one, but please bring your student card. The shop opens at 9 a.m. and closes at 7 p.m.
+星期日，下午三点十分|Sunday, 3.10 p.m.
+您的第一个包裹还没有取。如果星期二还没有人取，我们就把它退回去。|Your first parcel still hasn't been collected. If nobody has collected it by Tuesday, we'll send it back.
+有问题请打电话：400 100 0000。请不要回这个短信。|If you have any problems, please call 400 100 0000. Please don't reply to this message.
+## readcheck
+? 第一个包裹在哪儿？|Where is the first parcel?
++ 三号楼的快递柜里|In the locker at Building 3
+- 学校门口的快递店里|In the parcel shop by the gate
+- 已经退回去了|It's already been sent back
+= The Friday message says 三号楼门口的快递柜. Only the big one is in the shop.
+? 如果星期六晚上取第一个包裹，要多少钱？|How much would the first parcel cost on Saturday evening?
+- 不要钱|Nothing
++ 一块|1 yuan
+- 三块|3 yuan
+= Twenty-four hours were over at 3.10 p.m. on Saturday, so one day's charge applies.
+? 取第二个包裹要带什么？|What do you need for the second parcel?
+- 取件码|The pickup code
+- 一块钱|One yuan
++ 学生证|Your student card
+= 这个包裹不要钱，但是请带学生证.

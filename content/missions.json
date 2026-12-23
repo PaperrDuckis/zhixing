@@ -1,0 +1,34 @@
+[
+{"id":"m-first-day","zh":"来上海的第一天","en":"Your first day in Shanghai","place":"airport","level":1,"intro":"You land at Pudong with one suitcase and a phone that isn't connected yet. Get to your dorm, get set up, meet your roommate and eat something.","steps":[
+ {"zh":"看懂机场的牌子","en":"Read the airport signs","place":"airport","ex":[
+  ["choice","You need your suitcase. Which sign do you follow?","",["行李提取","国际出发","登机口","贵宾室"],0,"行李 is luggage; 提取 means collect."],
+  ["choice","You want the metro into town.","",["地铁","出租车","长途汽车","停车场"],0,"地铁 is the metro. 停车场 is the car park."],
+  ["choice","Which way out?","",["出口","入口","安检","问讯处"],0,"出口 = exit, 入口 = entrance, 问讯处 = information desk."]]},
+ {"zh":"买地铁票","en":"Buy a metro ticket","place":"metro","ex":[
+  ["choice","The machine asks this. What does it want?","请选择目的地",["Where you're going","How you'll pay","How many tickets","Your language"],0,"目的地 is destination."],
+  ["type","Ask a staff member how to get to East Nanjing Road.",["请问，去南京东路怎么走？","请问去南京东路怎么走？","请问，南京东路怎么走？","去南京东路怎么走？","请问，怎么去南京东路？","怎么去南京东路？"]],
+  ["choice","Listen. Where do you change trains?","",["Longyang Road","People's Square","East Nanjing Road","Pudong Airport"],0,"在…换 marks where you change.","你坐二号线，在龙阳路换十六号线。"]]},
+ {"zh":"到宿舍登记入住","en":"Check into the dormitory","place":"dorm","ex":[
+  ["choice","Listen. What does the woman at the desk want to see?","",["Your passport","Your student card","Your phone number","Your room key"],0,"护照 is passport. 看一下 softens the request.","你好，请给我看一下你的护照。"],
+  ["type","Tell her you're a new student.",["我是新来的学生。","我是新学生。","你好，我是新学生。","你好，我是新来的学生。","我是新生。","你好，我是新生。"]],
+  ["choice","Listen. Which room are you in?","",["305","503","315","350"],0,"Room numbers are read digit by digit: 三零五.","你的房间是三零五，这是钥匙。"]]},
+ {"zh":"认识室友","en":"Meet your roommate","place":"dorm","ex":[
+  ["choice","王浩 says this. What's a natural answer?","你好你好！你就是我的新室友吧？",["对，我叫林安。认识你很高兴！","不客气。","我很好，谢谢，你呢？","再见！"],0,"He's guessing who you are, so confirm it and give your name."],
+  ["order","I'm American. I'm here to study Chinese.",["我","是","美国人，","来","这里","学习","中文。"]],
+  ["speak","Introduce yourself to 王浩: name, where you're from, and one thing you like.","你好！我叫林安，是美国人。我很喜欢打篮球，你呢？"]]},
+ {"zh":"买生活用品","en":"Shop for essentials","place":"supermarket","ex":[
+  ["choice","You need something to dry your hands and face with.","",["毛巾","牙刷","枕头","杯子"],0,"毛巾 towel, 牙刷 toothbrush, 枕头 pillow, 杯子 cup."],
+  ["type","Ask how much this towel is. (measure word: 条)",["这条毛巾多少钱？","请问，这条毛巾多少钱？","请问这条毛巾多少钱？"]],
+  ["choice","Listen. How much do you pay?","",["¥46.50","¥64.50","¥45.60","¥40.65"],0,"四十六块五 leaves out 毛; the 5 is five 毛.","一共四十六块五。"]]},
+ {"zh":"办校园卡","en":"Get a student card","place":"campus","ex":[
+  ["choice","What does this notice tell you to bring?","办卡请带护照和一张照片。",["Passport and one photo","Passport and cash","Two photos","Student letter and one photo"],0,"带 = bring; 一张照片 = one photo."],
+  ["order","I'd like to get a student card.",["你好，","我","想","办","一张","学生卡。"]],
+  ["choice","Listen. When will the card be ready?","",["Tomorrow afternoon","This afternoon","Tomorrow morning","The day after tomorrow"],0,"明天下午 = tomorrow afternoon.","好了，你明天下午来拿吧。"]]},
+ {"zh":"办手机卡","en":"Set up your phone number","place":"store","talk":"s-sim-card"},
+ {"zh":"点第一顿晚饭","en":"Order your first dinner","place":"restaurant","talk":"s-noodles"},
+ {"zh":"坐地铁去看外滩","en":"Take the metro to the Bund","place":"bund","talk":"s-directions"},
+ {"zh":"用中文写今天的日记","en":"Write about your day","place":"dorm","ex":[
+  ["choice","Which sentence says you arrived today?","",["我今天到上海了。","我今天去上海。","我在上海到今天。","我今天上海到了。"],0,"到 + place + 了 reports that you've arrived."],
+  ["write","Write four or five sentences about today: when you arrived, who you met, what you ate, how you feel.","今天我到上海了！我坐地铁来学校。我的室友叫王浩，他是哈尔滨人，人很好。晚上我们一起吃了牛肉面，很好吃。今天很累，可是我很高兴。"]]}
+]}
+]

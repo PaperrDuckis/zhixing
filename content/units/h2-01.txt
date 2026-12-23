@@ -1,0 +1,106 @@
+## goals
+Take the metro on your own and ask for help when it goes wrong
+Say where you're coming from and which way you're heading (从, 往)
+Say how an action turned out (坐错, 看懂, 吃完)
+## scene
+Alex has always followed someone else through the metro. Today he is taking Line 10 by himself to meet 陈雨欣 at Nanjing East Road, with his green notebook of Chinese words on his knee.
+## words
+地铁|dìtiě|n|metro; subway|坐地铁去外滩，四块钱就到了。|It's only four yuan to the Bund by metro.|坐地铁, 地铁站
+站1|zhàn|v|to stand; (as a noun) a stop, a station|车上人太多，我站了四十分钟。|The train was so full that I stood for forty minutes.|站在门口, 下一站, 到站
+车站|chēzhàn|n|(bus or train) station, stop|从车站到我家，走路要十分钟。|It's a ten-minute walk from the station to my place.|去车站, 公交车站
+路|lù|n|road; bus route|这条路很长，我们坐车去吧。|This road is long. Let's go by car.|一条路, 走路, 三路公交车
+路上|lùshang|n|on the road; on the way|我在路上呢，十分钟就到。|I'm on my way. I'll be there in ten minutes.|在路上, 路上小心
+往|wǎng|prep|toward, in the direction of|再往前走一点儿就是书店。|Go a little further on and you'll see the bookshop.|往前走, 往回走, 往右走
+从|cóng|prep|from|你每天从哪儿坐车来上班？|Where do you get on when you come to work each day?|从家里, 从上海到北京
+离|lí|prep|(distance) from|我们学校离地铁站很近。|Our school is very close to the metro station.|离这儿, 离学校很远
+错|cuò|adj|wrong; by mistake|对不起，我打错电话了。|Sorry, I've dialled the wrong number.|坐错车, 写错, 看错
+远|yuǎn|adj|far|火车站太远了，我们打车吧。|The railway station is too far. Let's take a taxi.|很远, 不远, 离家远
+近|jìn|adj|near|超市很近，你走五分钟就到。|The supermarket is nearby, just five minutes on foot.|很近, 离学校近
+本子|běnzi|n|notebook|谁的本子在我书包里？|Whose notebook is in my bag?|一个本子, 写在本子上
+公交车|gōngjiāochē|n|(city) bus|下雨天公交车开得很慢。|Buses go slowly on rainy days.|坐公交车, 等公交车
+坏|huài|adj|broken; bad|我的手机坏了，不能打电话。|My phone is broken, so I can't make calls.|坏了, 坏天气, 坏人
+## story
+旁白: 星期六上午，林安一个人坐地铁十号线去南京东路。|Saturday morning. Alex is taking Line 10 to Nanjing East Road by himself.
+陈雨欣: 你上车了吗？路上没问题吧？|Are you on the train? Everything OK on the way?
+林安: 上车了！从学校到南京东路，很近，没问题！|I'm on! It's not far from campus to Nanjing East Road. No problem!
+广播: 下一站，国权路。|Next stop: Guoquan Road.
+林安: 国权路？不是四平路吗？|Guoquan Road? Shouldn't it be Siping Road?
+林安: 你好，请问，这个车去南京东路吗？|Hello, excuse me, does this train go to Nanjing East Road?
+女孩儿: 不去。你坐错车了，这个车往五角场那边走，离南京东路很远。|No, you're on the wrong train. This one's heading for Wujiaochang, a long way from Nanjing East Road.
+林安: 啊？那我怎么去？|What? So how do I get there?
+女孩儿: 没事，你在下一站下车，坐那边的车往回走。|Don't worry. Get off at the next stop and take the train on the other side back.
+旁白: 到站了，林安下了车。那个女孩儿也跑下来了。|The train stops and Alex gets off. The girl comes running out after him.
+女孩儿: 等一下！这个绿色的本子是你的吗？|Wait! Is this green notebook yours?
+林安: 是我的！我学的汉字都在这个本子里。太谢谢你了！|It's mine! All the characters I've learnt are in it. Thank you so much!
+林安: 雨欣，对不起，我坐错车了，正在往回走呢。|Yuxin, I'm sorry. I took the wrong train. I'm on my way back now.
+陈雨欣: 你没看懂站名吗？|Couldn't you read the station names?
+林安: 站名都看懂了，但是车上错了。|I read all the names fine. I just got on the wrong train.
+陈雨欣: 没关系，我早饭还没吃完呢。慢慢来！|Never mind, I haven't finished my breakfast yet. Take your time!
+## check
+? 林安坐车的时候怎么了？|What happened to Alex on the metro?
+- 他的手机坏了|His phone broke
++ 他坐错车了|He took the wrong train
+- 他没有座位，站了很长时间|He had no seat and stood for a long time
+= The girl tells him 你坐错车了, and he repeats it to 陈雨欣 on the phone.
+? 女孩儿告诉林安怎么做？|What does the girl tell Alex to do?
++ 在下一站下车，往回坐|Get off at the next stop and go back
+- 坐公交车去南京东路|Take a bus to Nanjing East Road
+- 给陈雨欣打电话|Phone Chen Yuxin
+= 在下一站下车，坐那边的车往回走: off at the next stop, then the opposite platform.
+? 女孩儿为什么也下车了？|Why does the girl get off too?
+- 她也坐错车了|She was on the wrong train too
+- 她家在国权路|She lives at Guoquan Road
++ 林安的本子在车上，她拿给他|Alex left his notebook on the train and she brings it to him
+= She calls out 这个绿色的本子是你的吗？ It was still on the train.
+? 林安打电话的时候，陈雨欣在做什么？|What is Chen Yuxin doing when Alex calls?
+- 在南京东路等他|Waiting for him at Nanjing East Road
++ 在吃早饭|Having breakfast
+- 在坐地铁|Riding the metro
+= 我早饭还没吃完呢 means breakfast is still going on. So much for being on time.
+## natural
+我现在在路上。|我在路上了，马上到！|I'm on my way, be there in a minute!|What people text when meeting up. How long 马上 really means depends on the person.
+请问，我应该怎么去南京东路？|请问，去南京东路怎么走？|Excuse me, how do I get to Nanjing East Road?|去 + place + 怎么走 is the set way to ask a stranger. It covers walking and transport.
+我在错的地铁上。|我坐错车了。|I'm on the wrong train.|Chinese makes the mistake part of the verb: 坐错, 走错, 打错.
+## fix
+我错坐地铁了。|我坐错地铁了。|错 is the result, so it comes after the verb: 坐错, 看错, 写错.
+我家从地铁站很远。|我家离地铁站很远。|For distance use A 离 B 远/近. 从 is for a starting point: 从我家到地铁站.
+你走往前五分钟。|你往前走五分钟。|往 + direction goes before the verb: 往前走, 往右走.
+## translate
+I took the wrong bus.|我坐错公交车了。/ 我坐错车了。/ 我上错车了。/ 我上错公交车了。
+Is your school far from the metro station?|你们学校离地铁站远吗？/ 你们学校离地铁站远不远？/ 你的学校离地铁站远吗？
+Go straight ahead and you'll be there in five minutes.|往前走，五分钟就到。/ 往前走，五分钟就到了。/ 往前走五分钟就到了。/ 一直往前走，五分钟就到。
+I haven't finished reading this book yet.|这本书我还没看完。/ 我还没看完这本书。/ 这本书我还没读完。/ 我还没读完这本书。
+How long does it take from here to the airport?|从这儿到机场要多长时间？/ 从这里到机场要多长时间？/ 从这儿到机场多长时间？/ 从这儿去机场要多长时间？
+## culture
+Which way is this train going?|Shanghai's metro signs name the line and the last station in each direction, for example 往虹桥火车站. So before you go down to the platform, check the final stop, not only the line number. Most people pay by scanning a QR code on their phone at the gate, and you scan again on the way out because the fare depends on distance. Bags go through a scanner at the entrance. At busy stations in the rush hour it's normal to be pressed together, and people who are getting off may ask 下车吗？ to find out whether you're in the way.
+## speak
+You're on the metro and you think you're going the wrong way. Ask someone if this train goes to 人民广场, say you took the wrong train, and ask what to do.|你好，请问，这个车去人民广场吗？啊，我坐错车了！那我在哪一站下车？谢谢你！
+## write
+Text a friend: you're on the way, you got on the wrong train, and you'll arrive in twenty minutes.|不好意思，我在路上，但是我坐错车了，现在往回走呢。二十分钟以后到。你先喝杯茶吧！
+## reading
+title: 来我家怎么走？|How to get to my place|chat message
+林安，明天下午来我家玩吧！我告诉你怎么走。|Alex, come over tomorrow afternoon! Here's how to get here.
+你从学校门口坐地铁，十号线，往南京东路那边坐。|Get on the metro at the campus gate: Line 10, in the direction of Nanjing East Road.
+上车以前看一看，这次别坐错了！|Check before you get on. Don't take the wrong one this time!
+坐三站，在海伦路站下车。|Ride three stops and get off at Hailun Road.
+从二号口出来，往前走，你会看见一家水果店。|Come out of Exit 2 and walk straight ahead till you see a fruit shop.
+水果店旁边有一个公交车站。你可以坐公交车，坐一站就到。|There's a bus stop next to the fruit shop. You can take the bus; it's just one stop.
+但是我觉得你走路来就好，我家离那儿很近，走七八分钟就到了。|But I'd just walk. My place is very close, only seven or eight minutes on foot.
+下雨的时候别走路，在地铁站等我，我去找你。|If it rains, wait for me at the metro station and I'll come and find you.
+对了，我们楼的电梯坏了，我家在六楼。你多穿一点儿没关系，走上来就热了！|Oh, and the lift in our building is broken, and we're on the sixth floor. Don't worry if you're cold: you'll be warm by the time you've climbed up!
+## readcheck
+? 林安要坐几站地铁？|How many stops does Alex ride?
+- 一站|One
++ 三站|Three
+- 六站|Six
+= 坐三站，在海伦路站下车. One stop is the bus, and six is her floor.
+? 从地铁站到她家，她觉得怎么去好？|How does she think he should get from the station to her place?
+- 坐公交车|By bus
+- 打车|By taxi
++ 走路|On foot
+= 我觉得你走路来就好: it's only seven or eight minutes.
+? 到了她家楼下，林安要做什么？|What will Alex have to do at her building?
++ 自己走到六楼|Walk up to the sixth floor
+- 在楼下等她|Wait for her downstairs
+- 去水果店买水果|Go and buy fruit
+= 电梯坏了，我家在六楼. No lift, so it's the stairs.

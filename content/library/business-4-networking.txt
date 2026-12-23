@@ -1,0 +1,70 @@
+## goals
+Introduce yourself at an event and keep in touch afterwards
+Write a short, correct business email in Chinese
+## scene
+It's Alex's first industry event. He has fifty business cards in his pocket, and after twenty minutes he still has fifty.
+## words
+名片|míngpiàn|n|business card|他双手递给我一张名片。|He handed me a business card with both hands.|一张名片, 交换名片
+人脉|rénmài|n|network of contacts|她在这一行做了二十年，人脉很广。|She's been in this field for twenty years and knows a lot of people.|积累人脉, 人脉很广
+行业|hángyè|n|industry; line of business|家居行业的人几乎都来参加这个展会。|Nearly everyone in the home products industry comes to this trade fair.|这个行业, 行业活动
+展会|zhǎnhuì|n|trade fair; exhibition|展会上有三百多家公司。|There are over three hundred companies at the fair.|参加展会, 国际展会
+主办方|zhǔbànfāng|n|organiser|主办方准备了咖啡和小点心。|The organisers have provided coffee and small snacks.|活动主办方, 联系主办方
+嘉宾|jiābīn|n|guest speaker; honoured guest|今天的嘉宾是一位有名的设计师。|Today's guest speaker is a well-known designer.|邀请嘉宾, 特别嘉宾
+久仰|jiǔyǎng|phr|I've heard so much about you (formal)|久仰！我读过您的书。|I've heard so much about you! I've read your book.|久仰大名
+幸会|xìnghuì|phr|a pleasure to meet you (formal)|幸会，幸会！请问您在哪家公司？|A pleasure! May I ask which company you're with?|幸会幸会
+附件|fùjiàn|n|attachment|合同在附件里，请您查收。|The contract's in the attachment. Please check you've received it.|打开附件, 看附件
+抄送|chāosòng|v|to copy in (cc)|这封邮件请抄送给周经理。|Please copy Manager Zhou in on this email.|抄送给同事, 忘了抄送
+跟进|gēnjìn|v|to follow up|见面以后三天内要跟进，不然对方就忘了你。|Follow up within three days of meeting, or they'll have forgotten you.|及时跟进, 跟进客户
+贵公司|guì gōngsī|phr|your company (respectful)|我对贵公司的产品很感兴趣。|I'm very interested in your company's products.|了解贵公司, 与贵公司合作
+## story
+林安: 杰哥，我站在这儿二十分钟了，还没跟一个人说过话。|Jie, I've been standing here for twenty minutes and I haven't spoken to a single person.
+刘杰: 你站在饮料旁边，这个位置最好。有人来拿水，你就说话。|You're next to the drinks. That's the best spot. When someone comes for water, talk to them.
+林安: 说什么？“久仰久仰”？|And say what? 久仰久仰?
+刘杰: 千万别！你又没听说过人家。说点儿普通的就行。|Whatever you do, don't! You've never heard of them. Just say something ordinary.
+唐文: 不好意思，请问这个水是免费的吗？|Excuse me, is this water free?
+林安: 是的，请。您是第一次来这个展会吗？|Yes, help yourself. Is it your first time at this fair?
+唐文: 第一次。我做茶具的，自己开的小公司。这是我的名片。|My first. I make tea sets. It's a small company of my own. Here's my card.
+林安: 谢谢！唐文，唐总您好。我叫林安，在新月家居实习。这是我的。|Thank you! Tang Wen. Hello, Ms Tang. I'm Alex, an intern at Xinyue Home. This is mine.
+唐文: 别叫唐总，公司一共三个人，包括我妈。|Don't call me 唐总. There are three of us in the company, including my mum.
+林安: 哈哈，那您一定很忙。茶具主要卖给什么人？|Ha, you must be busy, then. Who do you mainly sell to?
+唐文: 年轻人。他们想喝茶，又嫌麻烦，所以我做的茶具一个人用正好。|Young people. They want to drink tea but can't be bothered with the fuss, so mine are just right for one person.
+林安: 我朋友的爸爸在虹口开茶叶店，他可能会很感兴趣。我加您微信，介绍你们认识，可以吗？|My friend's father has a tea shop in Hongkou. He might be very interested. May I add you on WeChat and introduce you?
+唐文: 太好了！我扫你。|That'd be great! I'll scan yours.
+刘杰: 看见没有？你不是在认识人，你是在帮人。这样最容易。|You see? You weren't "networking", you were helping someone. That's the easiest way.
+## reading
+title: 展会后的邮件|An email after the fair|email
+收件人：唐文。抄送：陈志明。主题：介绍茶叶店的陈先生|To: Tang Wen. Cc: Chen Zhiming. Subject: Introducing Mr Chen from the tea shop
+唐女士，您好！|Dear Ms Tang,
+我是林安，在新月家居实习，上周六我们在展会上聊过，就在饮料旁边。|This is Alex, the intern from Xinyue Home. We talked at the fair last Saturday, next to the drinks.
+谢谢您给我介绍您的茶具。那个一个人用的茶壶，我一直没忘。|Thank you for telling me about your tea sets. I haven't forgotten that teapot for one.
+我想介绍您认识一下陈志明先生。他在虹口开茶叶店，已经二十多年了。|I'd like to introduce you to Mr Chen Zhiming. He's had a tea shop in Hongkou for over twenty years.
+最近来他店里的年轻客人多了，很多人问有没有简单一点儿的茶具。|He's been getting more young customers lately, and a lot of them ask if he has any simpler tea sets.
+我把您的产品照片给他看了，他很想看看样品。|I showed him the photos of your products, and he'd very much like to see some samples.
+附件里是他店里的几张照片和地址。店每天早上十点到晚上八点开门，星期一休息。|Attached are some photos of his shop and the address. It's open from ten in the morning to eight in the evening, closed on Mondays.
+您如果方便，可以直接跟他联系，也可以先告诉我时间，我来安排。|If it suits you, you can contact him directly. Or tell me when you're free and I'll arrange it.
+希望你们合作愉快！|I hope you'll enjoy working together!
+祝工作顺利！|Best wishes,
+林安|Alex Lin
+## readcheck
+? 林安为什么写这封邮件？|Why does Alex write this email?
+- 他想买一个茶壶|He wants to buy a teapot
++ 他想介绍两个人认识|He wants to introduce two people
+- 他想去唐女士的公司工作|He wants to work for Ms Tang
+= 我想介绍您认识一下陈志明先生.
+? 林安怎么让唐女士想起他？|How does Alex remind Ms Tang who he is?
+- 他把自己的照片放在附件里|He attaches a photo of himself
+- 他说他会说中文|He mentions that he speaks Chinese
++ 他说了见面的时间和地点|He says when and where they met
+= 上周六我们在展会上聊过，就在饮料旁边. A small detail does more than a job title.
+? 唐女士哪天不能去茶叶店？|On which day can't Ms Tang visit the shop?
++ 星期一|Monday
+- 星期六|Saturday
+- 星期天|Sunday
+= 店每天…开门，星期一休息.
+## natural
+很高兴认识您，请多多关照。|您好您好！您是做什么的？|Hello! What line are you in?|At a casual event people skip the formal line and ask 您是做什么的？ straight away. It means "what's your field?" and isn't considered nosy.
+请查看附件中的文件。|资料在附件里，您看一下。|The information's attached. Have a look when you can.|Friendlier for someone you've already met. 请查收 is the standard formal closing for attachments.
+## write
+You met a designer at a fair yesterday. Write a short follow-up: where you met, one thing you remember and one small next step.|王女士，您好！我是昨天在展会上跟您聊过的林安。您说好的杯子应该“拿起来就不想放下”，这句话我记住了。附件里是我们新产品的照片，很想听听您的意见。您下周哪天方便，我请您喝杯咖啡？
+## culture
+Cards, codes and titles|Paper business cards are less common than they were. At many events people simply scan each other's WeChat codes, though cards still matter with older managers, government offices and overseas visitors. If you're given one, take it with both hands and read it before you put it away. As for titles, surname + 总 (唐总, 马总) is a safe, flattering way to address someone who runs something. Small-business owners may laugh it off. After you add someone on WeChat, send a message straight away with your name and company. Otherwise, in a month's time, neither of you will know who the other is.

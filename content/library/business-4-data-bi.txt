@@ -1,0 +1,68 @@
+## goals
+Describe trends and compare figures
+Question a number politely before you trust it
+## scene
+Alex has made his first dashboard. The line for September goes straight up, and everybody's delighted until 周经理 asks one short question.
+## words
+数据库|shùjùkù|n|database|所有的订单都存在这个数据库里。|All the orders are stored in this database.|查数据库, 客户数据库
+报表|bàobiǎo|n|report (table of figures)|每周一上午，大家都会收到一份销售报表。|Everyone gets a sales report on Monday morning.|做报表, 看报表
+指标|zhǐbiāo|n|metric; indicator|一页上放二十个指标，谁也看不懂。|If you put twenty metrics on one page, nobody can read it.|重要指标, 完成指标
+同比|tóngbǐ|adv|compared with the same period last year|九月的销售额同比增长了百分之十。|September sales were up ten per cent on a year ago.|同比增长, 同比下降
+环比|huánbǐ|adv|compared with the previous period|十月环比下降，是因为九月有活动。|October was down on the previous month because there was a promotion in September.|环比增长, 环比下降
+平均值|píngjūnzhí|n|average; mean|一个大客户就能把平均值拉高。|A single big client can pull the average up.|算平均值, 低于平均值
+趋势|qūshì|n|trend|只看一个月的数字，看不出趋势。|You can't see a trend from one month's figures.|上升趋势, 长期趋势
+看板|kànbǎn|n|dashboard|打开看板，就能看到今天卖了多少。|Open the dashboard and you can see how much we've sold today.|数据看板, 做看板
+可视化|kěshìhuà|n|visualisation|好的可视化能让人五秒钟就看懂。|Good visualisation lets people understand it in five seconds.|数据可视化, 可视化工具
+折线图|zhéxiàntú|n|line chart|看变化用折线图，比大小用柱状图。|Use a line chart for change and a bar chart to compare sizes.|画折线图, 一张折线图
+柱状图|zhùzhuàngtú|n|bar chart|这张柱状图的颜色太多了。|There are too many colours in this bar chart.|画柱状图, 用柱状图
+异常|yìcháng|adj|abnormal; anomalous|系统发现了异常数据，自动发了一条提醒。|The system found some abnormal data and sent an alert automatically.|异常数据, 数据异常
+## story
+林安: 大家看这张折线图，九月的销售额比八月增长了百分之七十！|Everyone, look at this line chart. September sales are up seventy per cent on August!
+刘杰: 哇，那我们今年能发奖金了吧？|Wow, does that mean we'll get a bonus this year?
+周经理: 先等等。九月哪天卖得最多？|Hold on. Which day in September sold the most?
+林安: 我看看……十六号，一天卖了四十万。别的日子差不多都是两万。|Let me see… The sixteenth: four hundred thousand in one day. The other days are all around twenty thousand.
+周经理: 一天四十万，正常吗？|Four hundred thousand in a day. Is that normal?
+林安: 不太正常……可能有一个大客户？|Not really… Maybe there was a big client?
+周经理: 是“可能”，还是你查过了？|Is that "maybe", or have you checked?
+林安: 我现在就查。……啊，是一个订单，酒店订的，两千个杯子，可是单价写成了两百块！|I'll check now. …Ah, it's one order, from a hotel: two thousand cups. But the unit price was entered as two hundred yuan!
+刘杰: 应该是二十吧？有人多打了一个零。|Shouldn't it be twenty? Somebody typed an extra zero.
+周经理: 所以那天酒店的订单不是四十万，是四万。奖金先别想了。|So the hotel's order that day was forty thousand, not four hundred thousand. Forget the bonus for now.
+林安: 对不起，我看到增长太高兴了，没有先检查数据。|I'm sorry. I was so pleased to see growth that I didn't check the data first.
+周经理: 数字特别好的时候，跟特别差的时候一样，都要多问一句为什么。|When the figures are especially good, just as when they're especially bad, ask "why" one more time.
+林安: 那我把这句话写在看板上面，行吗？|Can I put that sentence at the top of the dashboard?
+周经理: 不用写我的名字。|You needn't put my name on it.
+## reading
+title: 九月销售数据说明|Notes on the September sales data|data report
+这份报表使用9月1日到9月30日的数据，来自网店和酒店两个渠道。|This report uses data from 1 to 30 September, from two channels: the online shop and hotels.
+重要说明：9月16日有一个订单的价格写错了，已经改正。旧的看板请不要再使用。|Important: one order on 16 September had the wrong price and has been corrected. Please don't use the old dashboard any more.
+一、总销售额六十六万元，环比增长百分之十，同比增长百分之三十二。|1. Total sales were 660,000 yuan, up ten per cent on the month before and thirty-two per cent on the year before.
+二、网店五十五万元，占百分之八十三左右。酒店十一万元。|2. The online shop brought in 550,000 yuan, about eighty-three per cent. Hotels brought in 110,000.
+三、网店每个订单的平均值是九十八元，跟八月差不多。|3. The average online order was 98 yuan, about the same as in August.
+四、周末的订单比平时多三成，主要集中在晚上九点到十一点。|4. There are thirty per cent more orders at weekends, mostly between nine and eleven in the evening.
+五、绿色杯子的销量连续三个月下降，这个趋势需要注意。|5. Sales of green cups have fallen three months in a row. This trend needs watching.
+怎么看这些数字？九月中旬有开学活动，所以增长不一定能继续。|How should we read these figures? There was a back-to-school promotion in mid-September, so the growth may not continue.
+我们建议等十月的数据出来以后，再决定要不要增加库存。|We suggest waiting for the October data before deciding whether to increase stock.
+如果您发现异常数据，请告诉市场部林安。|If you find any abnormal data, please tell Alex in Marketing.
+## readcheck
+? 为什么不要再用旧的看板？|Why should the old dashboard no longer be used?
+- 颜色不好看|The colours aren't nice
++ 里面有一个订单的价格是错的|One of its orders has the wrong price
+- 它只有八月的数据|It only has August data
+= 9月16日有一个订单的价格写错了，已经改正.
+? 跟去年九月比，今年九月怎么样？|How did this September compare with last September?
+- 增长了百分之十|Up ten per cent
++ 增长了百分之三十二|Up thirty-two per cent
+- 增长了百分之八十三|Up eighty-three per cent
+= 同比 compares with the same month last year; 环比 (ten per cent) compares with the month before.
+? 报告为什么建议先不增加库存？|Why does the report suggest not increasing stock yet?
++ 九月的增长可能跟开学活动有关系|September's growth may have come from the back-to-school promotion
+- 仓库已经满了|The warehouse is already full
+- 酒店不想再买杯子了|Hotels don't want to buy any more cups
+= 九月中旬有开学活动，所以增长不一定能继续.
+## natural
+销售额有所增长。|涨了一点儿，不多。|It's gone up a little, not much.|有所增长 is report language that hides the size of the change. In a meeting people will ask 涨了多少？, so give the figure.
+这个数据的准确性需要确认。|这个数对吗？我怎么觉得有点儿怪？|Is this figure right? It looks a bit odd to me.|Good between colleagues. 我怎么觉得 makes it sound like your own doubt and not an attack.
+## write
+Write three sentences for a report: one figure, one comparison and one careful explanation.|十月网店销售额是五十二万元，环比下降百分之五，同比增长百分之二十。下降可能是因为九月有开学活动，十月没有。我们还需要看十一月的数据，才能确定趋势。
+## culture
+同比 or 环比?|Chinese business news and reports rarely say just "up ten per cent". They say 同比, against the same period a year ago, or 环比, against the period just before. Mixing them up can turn good news into bad. With seasonal products 同比 is usually fairer, since Spring Festival falls in January one year and February the next. Two more traps: 增长了两倍 literally means tripled, not doubled, though people use it loosely, and 八成 is eighty per cent. When a figure matters, write the actual numbers beside the percentage.

@@ -1,0 +1,103 @@
+## goals
+Say you're ill and describe how you feel
+Choose between 不 and 没
+Use 有点儿 for a mild complaint and 一点儿 for a small amount
+## scene
+A cold Tuesday morning in November, ten to eight. 王浩 is dressed for once. Alex is still under the blanket.
+## words
+没（有）|méiyǒu|v|not have; there isn't; didn't|我今天没有课，在房间休息。|I have no class today, so I'm resting in my room.|没有时间, 没有钱, 没来
+有（一）点儿|yǒudiǎnr|adv|a bit, rather (often a complaint)|今天有点儿冷，多穿一件衣服吧。|It's a bit cold today. Put on another layer.|有点儿贵, 有点儿忙, 有点儿大
+生病|shēngbìng|v|to fall ill|王浩生病了，今天没来上课。|Wang Hao's ill. He didn't come to class today.|生病了, 没生病
+病|bìng|n|illness; to be ill|你的病好了吗？|Are you over your illness?|大病, 病了, 看病
+看病|kànbìng|v|to see a doctor|我明天上午要去医院看病。|I have to go to the hospital to see a doctor tomorrow morning.|去看病, 给人看病
+医院|yīyuàn|n|hospital|这家医院人太多了，我们去那家吧。|This hospital's too crowded. Let's go to that one.|去医院, 在医院工作
+医生|yīshēng|n|doctor|医生说我没有大问题。|The doctor says it's nothing serious.|看医生, 女医生
+觉得|juéde|v|to feel; to think|我觉得这个菜不太好吃。|I don't think this dish is very good.|觉得冷, 觉得好, 我觉得
+怎么样|zěnmeyàng|pron|how is…?; how about it?|你们学校的饭怎么样？|What's the food like at your school?|天气怎么样, 觉得怎么样
+冷|lěng|adj|cold|哈尔滨的一月非常冷。|January in Harbin is extremely cold.|很冷, 太冷了, 冷水
+热|rè|adj|hot|房间里太热了，开一下门吧。|It's too hot in here. Open the door, would you?|很热, 热水, 热茶
+天|tiān|n|day|我在北京住了五天。|I stayed in Beijing for five days.|一天, 两天, 每天
+再|zài|adv|again; some more|太早了，你再睡一个小时吧。|It's too early. Sleep for another hour.|再说一下, 再来, 再吃一点儿
+穿|chuān|v|to wear; to put on|你今天穿的衣服真好看！|I love what you're wearing today!|穿衣服, 穿什么
+衣服|yīfu|n|clothes|我想去买衣服，你去吗？|I want to go clothes shopping. Coming?|一件衣服, 新衣服, 穿衣服
+件|jiàn|mw|measure word for clothes and matters|这件有没有大一点儿的？|Does this one come in a bigger size?|一件衣服, 这件事
+一些|yīxiē|num|some|我买了一些水果给你。|I bought some fruit for you.|一些人, 一些东西, 好一些
+些|xiē|mw|some; a few|这些天我很忙，没给你打电话。|I've been busy these past few days and haven't called you.|这些, 那些, 有些
+有些|yǒuxiē|pron|some (of them)|有些人爱喝热水，有些人不爱。|Some people like drinking hot water and some don't.|有些人, 有些时候
+小时|xiǎoshí|n|hour|坐火车去北京要五个小时。|It's five hours to Beijing by train.|一个小时, 半个小时
+分钟|fēnzhōng|n|minute (length of time)|大家休息十分钟，再上课。|Take a ten-minute break, everyone, then we'll carry on.|五分钟, 几分钟
+真|zhēn|adv|really|今天真热，我不想出门。|It's really hot today. I don't want to go out.|真好, 真漂亮, 真大
+## story
+王浩: 林安，起床吧！现在七点五十了！|Alex, get up! It's seven fifty already!
+林安: 王浩，我不太舒服。|Wang Hao, I don't feel very well.
+王浩: 你怎么了？|What's wrong?
+林安: 我有点儿冷，不想吃东西。|I'm a bit cold, and I don't want to eat anything.
+王浩: 不想吃东西？你真的病了！|You don't want to eat? You really are ill!
+王浩: 昨天那么冷，你穿了几件衣服？|It was so cold yesterday. How many layers did you wear?
+林安: 一件。|One.
+王浩: 一件？在哈尔滨，我们穿五件！去医院看病吧。|One? In Harbin we wear five! Go and see a doctor.
+林安: 不去，我没有大问题。我再睡一下。|No, it's nothing serious. I'll sleep a bit more.
+王浩: 好，你休息吧。我给李老师打电话。|All right, get some rest. I'll call Professor Li.
+旁白: 中午十二点，王浩下课了。|Noon. Wang Hao is back from class.
+王浩: 现在觉得怎么样？|How are you feeling now?
+林安: 好一些了。我有点儿想吃东西。|A bit better. I sort of feel like eating.
+王浩: 太好了！这是张阿姨给你做的面。她说：“多喝热水，多穿衣服！”|Great! These are noodles Auntie Zhang made for you. She says: "Drink lots of hot water and wear more clothes!"
+## check
+? 王浩怎么知道林安真的病了？|How does Wang Hao know Alex is really ill?
+- 林安没起床|Alex hasn't got up
++ 林安不想吃东西|Alex doesn't want to eat
+- 医生说的|The doctor said so
+= 不想吃东西？你真的病了！ For 王浩, that's proof.
+? 林安昨天穿了几件衣服？|How many layers did Alex wear yesterday?
++ 一件|One
+- 两件|Two
+- 五件|Five
+= He answers 一件. Five is what people wear in Harbin, according to 王浩.
+? 林安去医院了吗？|Did Alex go to the hospital?
+- 去了，和王浩去的|Yes, with Wang Hao
+- 去了，医生说没问题|Yes, and the doctor said he was fine
++ 没去，他在房间睡觉|No, he slept in his room
+= He says 不去……我再睡一下.
+? 中午林安觉得怎么样？|How does Alex feel at midday?
+- 更不舒服了|Even worse
++ 好一些了|A bit better
+- 非常冷|Extremely cold
+= 好一些了。我有点儿想吃东西.
+## natural
+我生病了。|我有点儿不舒服。|I'm not feeling great.|生病 states a fact. 有点儿不舒服 is softer, and it's what people usually say first, for example when asking for time off.
+你怎么样？|好点儿了吗？|Feeling any better?|The natural thing to ask or text someone who has been ill.
+## fix
+今天一点儿冷。|今天有点儿冷。|Before an adjective, "a bit" is 有点儿. 一点儿 comes after: 冷一点儿.
+我不有时间。|我没有时间。/ 我没时间。|有 is never negated with 不.
+昨天我不去上课。|昨天我没去上课。|For something that didn't happen, use 没. 不 is for habits, plans and refusals.
+## translate
+I'm not feeling well today.|我今天不太舒服。/ 今天我不太舒服。/ 我今天不舒服。/ 今天我不舒服。/ 我今天有点儿不舒服。/ 今天我有点儿不舒服。
+I didn't sleep last night.|昨天晚上我没睡觉。/ 我昨天晚上没睡觉。/ 我昨天晚上没睡。/ 昨天晚上我没睡。
+This one is a bit expensive.|这个有点儿贵。/ 这件有点儿贵。
+How are you feeling now?|你现在觉得怎么样？/ 现在觉得怎么样？/ 你现在怎么样？/ 你觉得怎么样？
+## culture
+"Drink more hot water"|多喝热水 is the classic Chinese advice for a cold, a stomach ache or just a bad day. Many people prefer warm water all year round, and trains, airports and dorms have hot water taps. It's sincere care, though young people also joke about it, because it can sound like what someone says when they can't think of anything better. In China people often go straight to a hospital even for a cold. Universities usually have a small clinic, which is cheaper and quicker.
+## speak
+Call your teacher. Say who you are, that you're not feeling well, and that you can't come to class today.|喂，李老师，您好！我是林安。我今天有点儿不舒服，不能去上课。对不起！我明天去，好吗？
+## write
+Your friend is ill. Send a kind message asking how they are and offering to bring something.|苏菲，你现在觉得怎么样？好一些了吗？多喝水，多休息。你想吃什么？我下课后去买。
+## reading
+title: 李老师，对不起|Sorry, Professor Li|message to a teacher
+李老师，您好！我是林安。|Hello, Professor Li. This is Alex.
+我生病了，今天没去上课，对不起。|I'm ill and didn't come to class today. I'm sorry.
+我昨天穿得太少，晚上有点儿冷，今天早上觉得不舒服。|I didn't wear enough yesterday and got rather cold in the evening, and this morning I felt unwell.
+我睡了四个小时，现在好一些了。|I've slept for four hours and I'm a bit better now.
+今天学了哪些汉字？我想在房间看书。|Which characters did you cover today? I'd like to study in my room.
+明天上午我能来。谢谢老师！|I can come tomorrow morning. Thank you!
+李老师：今天没有新汉字。多休息，不要看书！|Professor Li: No new characters today. Get plenty of rest, and don't study!
+## readcheck
+? 林安什么时候能去上课？|When can Alex go to class?
+- 今天下午|This afternoon
++ 明天上午|Tomorrow morning
+- 星期五|Friday
+= 明天上午我能来.
+? 李老师要林安做什么？|What does Professor Li want Alex to do?
++ 休息|Rest
+- 看书|Study
+- 去医院|Go to the hospital
+= 多休息，不要看书！

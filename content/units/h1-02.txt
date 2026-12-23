@@ -1,0 +1,106 @@
+## goals
+Introduce one person to another
+Say who things belong to with 的
+Ask who, what and which with 谁, 什么 and 哪
+## scene
+Monday, midday, at the dorm. 王浩 is carrying one of Alex's two suitcases when they run into 陈雨欣 and Sophie (苏菲) on the stairs.
+## words
+这|zhè|pron|this|这是谁的手机？是你的吗？|Whose phone is this? Is it yours?|这是, 这本书
+那|nà|pron|that|那是我们的汉语老师。|That's our Chinese teacher.|那是, 那本书
+哪|nǎ|pron|which|你是哪个大学的学生？|Which university are you at?|哪国人, 哪天
+谁|shéi|pron|who; whom|那个穿白衣服的人是谁？|Who's that person in white?|谁的, 是谁
+什么|shénme|pron|what|你下午想做什么？|What do you want to do this afternoon?|什么书, 做什么, 叫什么
+的|de|part|'s; links a description to a noun|王浩的衣服在我椅子上。|Wang Hao's clothes are on my chair.|我的, 朋友的, 好看的
+朋友|péngyou|n|friend|我在上海有很多朋友。|I have lots of friends in Shanghai.|好朋友, 中国朋友
+同学|tóngxué|n|classmate; fellow student|我和她是中学同学。|She and I were at high school together.|新同学, 女同学
+们|men|suf|plural ending for people|同学们，请看这儿。|Class, look here, please.|朋友们, 孩子们
+我们|wǒmen|pron|we; us|我们不住这儿，我们住外边。|We don't live here, we live off campus.|我们的, 我们学校
+你们|nǐmen|pron|you (plural)|你们认识苏菲吗？|Do you all know Sophie?|你们好, 你们的
+他们|tāmen|pron|they; them|他们都是法国人吗？|Are they all French?|他们的, 他们俩
+她们|tāmen|pron|they; them (all female)|她们是陈雨欣的好朋友。|They're good friends of Chen Yuxin's.|她们的, 她们学校
+和1|hé|conj|and; with|我和王浩住一个房间。|Wang Hao and I share a room.|你和我, 茶和水
+男|nán|adj|male|那个男老师叫什么名字？|What's the name of that male teacher?|男的, 男同学, 男老师
+女|nǚ|adj|female|我们有八个女同学。|There are eight women in our class.|女的, 女老师, 女同学
+男朋友|nánpéngyou|n|boyfriend|苏菲的男朋友在巴黎。|Sophie's boyfriend is in Paris.|有男朋友, 她男朋友
+女朋友|nǚpéngyou|n|girlfriend|她不是我女朋友，是我妹妹。|She's not my girlfriend, she's my sister.|找女朋友, 我女朋友
+先生|xiānsheng|n|Mr; sir; husband|先生，这是您的茶。|Your tea, sir.|王先生, 那位先生
+女士|nǚshì|n|Ms; lady|女士您好，您找谁？|Hello, madam. Who are you looking for?|陈女士, 一位女士
+国|guó|n|country|她的朋友是哪国人？|What nationality is her friend?|哪国人, 国家
+好|hǎo|adj|good; well|那个老师人很好，我们都喜欢他。|That teacher is really nice. We all like him.|很好, 好人, 好朋友
+房间|fángjiān|n|room|你的房间真大！|Your room is huge!|我的房间, 大房间
+住|zhù|v|to live; to stay|你住学校里吗？|Do you live on campus?|住在上海, 住这儿
+一下|yīxià|phr|briefly; softens a request|请看一下，这个字怎么读？|Could you take a quick look? How do you read this character?|看一下, 问一下, 认识一下
+## story
+陈雨欣: 王浩！这是你朋友吗？|Wang Hao! Is this your friend?
+王浩: 对，这是我朋友。来，你们认识一下。|Yes, this is my friend. Come on, let me introduce you.
+林安: 你们好！我叫林安，是美国人。|Hello! I'm Lin An. I'm American.
+陈雨欣: 你好！我叫陈雨欣，是上海人。|Hello! I'm Chen Yuxin, from Shanghai.
+林安: 我知道你的名字，你好！这位是……？|Hi, I know your name! And this is…?
+陈雨欣: 她是我同学，叫苏菲。|She's my classmate. Her name's Sophie.
+林安: 苏菲，你是哪国人？|Sophie, what country are you from?
+苏菲: 我是法国人。我的房间在你们上边。|I'm French. My room is above yours.
+林安: 王浩，我们的房间呢？|Wang Hao, what about our room?
+王浩: 我们住六零八。你看，这是我们的房间！|We're in 608. Look, this is our room!
+林安: 这些是谁的衣服？|Whose clothes are these?
+王浩: 我的。|Mine.
+林安: 那些书是谁的？|Whose books are those?
+王浩: 也是我的。对不起，对不起！|Also mine. Sorry, sorry!
+## check
+? 陈雨欣是哪里人？|Where is Chen Yuxin from?
++ 上海人|Shanghai
+- 法国人|France
+- 美国人|The United States
+= She introduces herself: 我叫陈雨欣，是上海人.
+? 苏菲是谁？|Who is Sophie?
+- 王浩的女朋友|Wang Hao's girlfriend
+- 林安的老师|Alex's teacher
++ 陈雨欣的同学|Chen Yuxin's classmate
+= 陈雨欣 says 她是我同学，叫苏菲.
+? 房间里的衣服和书是谁的？|Whose clothes and books are in the room?
+- 林安的|Alex's
++ 王浩的|Wang Hao's
+- 苏菲的|Sophie's
+= He admits it twice: 我的 and 也是我的.
+? 苏菲的房间在哪儿？|Where is Sophie's room?
++ 在林安和王浩的上边|Above Alex and Wang Hao's
+- 她不住在学校|She doesn't live on campus
+- 在六零八|It's room 608
+= 我的房间在你们上边. 608 is the boys' room.
+## natural
+这是我的朋友。|这是我朋友。|This is my friend.|With close people (friends, family, your own school) speakers usually drop 的. Keeping it is also correct.
+她是谁？|这位是……？|And this is…?|Trailing off after 这位是 is a tactful way to ask for an introduction when the person is standing right there.
+## fix
+这是谁的书吗？|这是谁的书？|谁 already asks the question, so drop 吗.
+她是我妹妹的朋友好。|她是我妹妹的好朋友。|Descriptions go before the noun: 好朋友.
+什么是你的名字？|你叫什么名字？/ 你的名字是什么？|Question words stay where the answer would go. They don't jump to the front as in English.
+## translate
+Whose phone is this?|这是谁的手机？/ 这个手机是谁的？
+What nationality is your friend?|你朋友是哪国人？/ 你的朋友是哪国人？
+That's not my room.|那不是我的房间。/ 那不是我房间。
+Who's that man?|那个男的是谁？/ 那个人是谁？/ 那个男人是谁？/ 那位先生是谁？
+## culture
+Boys' floors, girls' floors|In many Chinese universities, students live on campus and share a room, often four to a room for local students and two for international students. Men and women usually live in separate buildings or on separate floors, and visitors may have to sign in at the front desk, where an 阿姨 or 叔叔 keeps an eye on things. Rules differ a lot between universities. Sharing a room makes people close quickly: 室友 (roommates) often stay friends for decades.
+## speak
+Introduce a friend to your roommate. Say your friend's name and nationality, and how you know each other.|你们认识一下。这是我朋友，她叫苏菲。她是法国人，是我的汉语课同学。
+## write
+Describe the people you met today in three sentences.|今天我认识了三个新朋友。王浩和我住一个房间。陈雨欣是上海人，她的同学苏菲是法国人。
+## reading
+title: 请不要拿错东西|Please don't take the wrong things|dorm notice
+同学们好！|Hello, everyone!
+这里有一些东西，不知道是谁的：|We have some things here and don't know whose they are:
+一个手机，白色的，在三零五房间外边。|A phone, white, found outside room 305.
+两本书，一本是汉语书，一本是英语书。|Two books, one Chinese and one English.
+一件男同学的衣服，里边有一个名字：王浩。|A man's jacket with a name inside: Wang Hao.
+这些是你的东西吗？|Are any of these yours?
+请来一零一房间找李女士。谢谢！|Please come to room 101 and ask for Ms Li. Thank you!
+## readcheck
+? 王浩为什么要去一零一房间？|Why should Wang Hao go to room 101?
+- 他的手机在那儿|His phone is there
++ 他的衣服在那儿|His jacket is there
+- 他的汉语书在那儿|His Chinese book is there
+= The jacket has a name in it: 里边有一个名字：王浩.
+? 手机是在哪儿找到的？|Where was the phone found?
++ 三零五房间外边|Outside room 305
+- 一零一房间里|In room 101
+- 李女士家|At Ms Li's home
+= 一个手机，白色的，在三零五房间外边.

@@ -1,0 +1,106 @@
+## goals
+Explain a misunderstanding (听错了, 看错了, 我以为…)
+Give both sides of a story with 虽然…但是…
+Give rough numbers with 几 and 多
+## scene
+On Friday 李老师 gave the class some homework. On Monday everybody has brought a picture. Alex has brought something else.
+## words
+虽然|suīrán|conj|although|虽然外面很冷，但是他不想穿大衣。|Although it's freezing outside, he doesn't want to wear a coat.|虽然……但是……
+但是|dànshì|conj|but|我想去，但是我没有时间。|I'd like to go, but I don't have time.|虽然……但是……, 但是没关系
+但|dàn|conj|but (shorter, a little more written)|房间不大，但很干净。|The room isn't big, but it's clean.|虽然……但……, 但我不想去
+词|cí|n|word|这个词我学过，可是忘了。|I've learnt this word, but I've forgotten it.|生词, 一个词, 写词
+万|wàn|num|ten thousand|这个学校有三万多名学生。|This university has more than thirty thousand students.|一万块钱, 三万多
+懂|dǒng|v|to understand|老师说的话我都听懂了。|I understood everything the teacher said.|听懂, 看懂, 不懂
+记得|jìde|v|to remember|你还记得我的名字吗？|Do you still remember my name?|记得他, 不记得, 记得来
+忘|wàng|v|to forget|出门别忘了拿手机。|Don't forget your phone when you go out.|忘了, 别忘了
+意思|yìsi|n|meaning|“没事”和“没关系”，意思一样吗？|Do 没事 and 没关系 mean the same thing?|什么意思, 这个词的意思
+多|duō|num|more than, -odd (after a number); (as adv) how|她教汉语教了二十多年。|She has been teaching Chinese for more than twenty years.|十多个人, 二十多岁, 多大, 多长
+画|huà|v|to draw, to paint; (as a noun) a picture|孩子画了一只红色的猫。|The child drew a red cat.|画画儿, 一张画
+花1|huā|n|flower|桌子上的花是谁送的？|Who gave us the flowers on the table?|一朵花, 买花, 红花
+笑|xiào|v|to laugh; to smile|你笑什么？我说错了吗？|What are you laughing at? Did I say something wrong?|大笑, 笑了, 别笑我
+## story
+旁白: 星期一上午，同学们都坐在教室里。林安拿了十几朵花进来。|Monday morning. The class is sitting in the classroom. Alex comes in carrying a dozen or so flowers.
+苏菲: 哇，林安！这花是送我的吗？|Wow, Alex! Are those flowers for me?
+林安: 不是，这是作业啊！你的花呢？|No, this is the homework! Where are your flowers?
+苏菲: 什么花？|What flowers?
+李老师: 大家好！周五我让你们每个人准备一张画，都画好了吗？|Good morning! On Friday I asked each of you to prepare a picture. Have you all finished drawing?
+林安: 画？不是花吗？|A picture? Not flowers?
+旁白: 教室里的二十多个人都笑了。|All twenty-odd people in the room burst out laughing.
+李老师: 林安，你为什么买了这么多花？|Alex, why did you buy so many flowers?
+林安: 老师，我听错了……虽然我觉得有点儿奇怪，但是我想，这些花可能是送给您的。|I misheard… I did think it was a bit odd, but I thought maybe the flowers were a present for you.
+李老师: “花”是一朵一朵的，“画”是一张一张的。我说的是“一张”，你没听出来吗？|Flowers come in 朵 and pictures in 张. I said "一张". Didn't you notice?
+林安: 听出来了，但是我没问。|I did, but I didn't ask.
+李老师: 不懂就要问，记得吗？|If you don't understand, ask. Remember?
+林安: 记得，这次忘不了了。|I remember. I won't forget this time.
+苏菲: 花多少钱？|How much were the flowers?
+林安: 花了八十多块……|Eighty-something yuan…
+李老师: 这样吧，这些花很好看，放在前边，今天大家都来画林安的花！|Here's an idea. These flowers are beautiful. Put them at the front, and today everyone will draw Alex's flowers!
+## check
+? 周五李老师让大家准备什么？|What did Professor Li ask everyone to prepare on Friday?
+- 一朵花|A flower
++ 一张画|A picture
+- 一句话|A sentence
+= 周五我让你们每个人准备一张画. Alex mixed up 画 (huà) and 花 (huā).
+? 什么可以告诉林安他听错了？|What could have told Alex that he'd misheard?
+- 老师写的字|The teacher's handwriting
+- 苏菲的画|Sophie's picture
++ “一张”这两个字|The words 一张
+= Flat things like pictures take 张; flowers take 朵.
+? 林安觉得有点儿奇怪，他问老师了吗？|Alex thought it was odd. Did he ask?
++ 没问|No
+- 问了，但是没听懂|Yes, but he didn't understand the answer
+- 问了苏菲|He asked Sophie
+= 听出来了，但是我没问. That's why the teacher says 不懂就要问.
+? 最后大家做什么？|What does everyone do in the end?
+- 去买花|Go and buy flowers
++ 画林安的花|Draw Alex's flowers
+- 听林安说话|Listen to Alex talk
+= 今天大家都来画林安的花！
+## natural
+我不明白你说的话。|不好意思，我没听懂。|Sorry, I didn't get that.|没听懂 is about this one time. 听不懂 suggests the language itself is beyond you.
+这个词的意思是什么？|这个词什么意思？|What does this word mean?|In speech people often drop 是 here. Quick and perfectly polite.
+我误会了。|哦，我听错了，我以为是“花”呢！|Oh, I misheard. I thought you said "flowers"!|以为 is for something you believed and now know was wrong.
+## fix
+虽然我学了七年，我说得不好。|虽然我学了七年，但是我说得不好。/ 虽然我学了七年，但我说得不好。|English uses "although" or "but". Chinese normally wants both halves: 虽然…但是….
+他二十岁多了。|他二十多岁了。|With round numbers 多 goes right after the number and before the measure word: 二十多岁, 三十多个.
+我错听了老师的话。|我听错了老师的话。|错 is the result, so it follows the verb: 听错, 看错, 写错.
+## translate
+Although it's expensive, it's really comfortable.|虽然很贵，但是很舒服。/ 虽然有点儿贵，但是很舒服。/ 虽然贵，但是很舒服。/ 虽然很贵，但是非常舒服。/ 虽然很贵，但很舒服。
+I misheard, sorry.|对不起，我听错了。/ 不好意思，我听错了。/ 我听错了，对不起。/ 我听错了，不好意思。
+There are more than thirty people in our class.|我们班有三十多个人。/ 我们班有三十多个学生。/ 我们班有三十多名学生。/ 我们班有三十多人。
+What does this word mean?|这个词是什么意思？/ 这个词什么意思？
+Don't forget to bring your homework.|别忘了带作业。/ 不要忘了带作业。/ 你别忘了带作业。
+## culture
+One tone away|Homework that turns on 花 and 画 is every learner's story, and native speakers sometimes mishear each other too, especially across regional accents. They fix it by naming a word the sound belongs to: 画画儿的画 ("huà as in drawing pictures") or 花钱的花. Try this yourself when someone looks puzzled. Measure words are the other safety net, because they announce what kind of thing is coming. In a Chinese classroom, some students prefer to ask questions after class instead of in front of everyone, so teachers often stay behind for a few minutes.
+## speak
+Tell a short story about a time you misheard or misread something in Chinese. What did you hear, what was it really, and what happened?|有一次，我在饭馆点菜。我想点“水饺”，但是说错了，说了“睡觉”。服务员笑了，说：“我们这儿不能睡觉。”虽然我有点儿不好意思，但是现在我记得很清楚！
+## write
+Write to a classmate to check the homework because you're not sure you understood it.|苏菲，我想问问你，老师说的作业是什么？是写五十多个汉字，还是写五十多个词？虽然我听了两次，但是还没听懂。谢谢你！
+## reading
+title: 我的花|My flowers|diary
+十二月八日　　星期一　　晴|Monday 8 December. Sunny.
+今天我很不好意思，但是也很高兴。|I was very embarrassed today, but happy too.
+周五老师说作业的时候，我正在想晚饭吃什么，所以没听清楚。|When the teacher gave out the homework on Friday I was thinking about dinner, so I didn't hear it properly.
+“一张画”，我听到的是“花”。|She said "a picture". What I heard was "flower".
+虽然我觉得有点儿奇怪，但是没问同学，也没问老师。|I did think it was a bit strange, but I didn't ask my classmates or the teacher.
+昨天下午我去了三家花店，花了八十多块钱，买了十几朵花。|Yesterday afternoon I went to three flower shops, spent over eighty yuan and bought a dozen or so flowers.
+今天上午，教室里二十多个同学都笑了。我也笑了。|This morning all twenty-odd classmates laughed. So did I.
+后来大家一起画我的花。苏菲画得最好，王浩说我画的花像面条儿。|Afterwards everyone drew my flowers. Sophie's was the best. Wang Hao says mine look like noodles.
+现在那些花在李老师的桌子上，我的画在我的房间里。|Now the flowers are on Professor Li's desk and my picture is in my room.
+我学了六年汉语，会写一千多个字，但是今天才真的记住了两个字：花和画。|I've studied Chinese for six years and can write more than a thousand characters, but only today did two of them really stick: 花 and 画.
+## readcheck
+? 林安周五为什么没听清楚？|Why didn't Alex hear properly on Friday?
++ 他在想吃什么|He was thinking about food
+- 老师说得太快|The teacher spoke too fast
+- 教室里人太多|The classroom was too crowded
+= 我正在想晚饭吃什么，所以没听清楚.
+? 王浩觉得林安画得怎么样？|What does Wang Hao think of Alex's drawing?
+- 画得最好|It's the best
+- 比苏菲画得好|It's better than Sophie's
++ 像面条儿，不太像花|It looks more like noodles than flowers
+= 王浩说我画的花像面条儿.
+? 那些花现在在哪儿？|Where are the flowers now?
+- 在林安的房间里|In Alex's room
++ 在老师的桌子上|On the teacher's desk
+- 在花店里|In the flower shop
+= 花在李老师的桌子上. It's the picture that is in his room.

@@ -1,0 +1,43 @@
+## goals
+Read a medicine label safely
+Tell "three times a day" from "three tablets a time"
+## scene
+You've bought cold medicine. The pharmacist's gone home, and the leaflet is in Chinese. (This is an invented product. For a real medicine, always follow its own leaflet and ask a pharmacist.)
+## words
+说明书|shuōmíngshū|n|instruction leaflet|吃药以前先看说明书。|Read the leaflet before you take the medicine.|看说明书, 药品说明书
+用法用量|yòngfǎ yòngliàng|phr|directions and dosage|用法用量写在盒子的后面。|The dosage is on the back of the box.
+饭后|fànhòu|phr|after meals|这个药饭后吃，对胃比较好。|Take this after meals. It's better for your stomach.|饭后服用
+禁止|jìnzhǐ|v|to forbid|吃药以后禁止开车。|You mustn't drive after taking this medicine.|禁止喝酒
+过敏|guòmǐn|v|to be allergic|我对牛奶过敏。|I'm allergic to milk.|对花过敏, 药物过敏
+孕妇|yùnfù|n|pregnant woman|孕妇吃药要先问医生。|Pregnant women should ask a doctor before taking medicine.|孕妇不能吃
+有效期|yǒuxiàoqī|n|expiry date; period of validity|过了有效期的药不要吃。|Don't take medicine that's past its expiry date.|有效期两年
+## reading
+title: 安康感冒片说明书|Ankang Cold Tablets: leaflet|medicine label
+作用：用于普通感冒，可以让头疼、发烧、鼻子不舒服好一些。|Use: for the common cold. Relieves headache, fever and a blocked or runny nose.
+用法用量：饭后用热水送下。大人一次两片，一天三次。|Directions: take after meals with warm water. Adults: two tablets, three times a day.
+六到十二岁的孩子一次一片，一天两次。六岁以下的孩子请问医生。|Children aged six to twelve: one tablet, twice a day. For children under six, ask a doctor.
+两次吃药中间最少要等六个小时。|Wait at least six hours between doses.
+注意：|Warnings:
+一、吃药以后可能会想睡觉，请不要开车，也不要骑电动车。|1. This medicine may make you sleepy. Don't drive or ride an electric scooter.
+二、吃药的时候禁止喝酒。|2. Don't drink alcohol while taking this medicine.
+三、不要和别的感冒药一起吃，因为里面的东西可能是一样的。|3. Don't take it together with other cold medicines, as they may contain the same ingredients.
+四、对这种药过敏的人不能吃。孕妇应该先问医生。|4. Don't take it if you're allergic to it. Pregnant women should ask a doctor first.
+五、吃了三天还没有好，或者发烧超过三十九度，请马上去医院。|5. If you aren't better after three days, or your temperature is over 39 degrees, go to hospital straight away.
+请放在孩子拿不到的地方，不要放在太热的地方。|Keep out of reach of children and away from heat.
+一盒二十四片，有效期两年，日期请看盒子下面。|Twenty-four tablets per box. Valid for two years. See the bottom of the box for the date.
+## readcheck
+? 大人一天一共最多吃几片？|How many tablets can an adult take in one day?
+- 两片|Two
+- 三片|Three
++ 六片|Six
+= 一次两片，一天三次: two times three is six.
+? 吃了这种药，不能做什么？|What mustn't you do after taking this medicine?
++ 骑电动车|Ride an electric scooter
+- 喝热水|Drink warm water
+- 睡觉|Sleep
+= It can make you sleepy, so 不要开车，也不要骑电动车.
+? 为什么不能和别的感冒药一起吃？|Why shouldn't you combine it with other cold medicines?
+- 会太贵|It would be too expensive
++ 可能会吃进太多一样的东西|You might take too much of the same thing
+- 会睡不着觉|You won't be able to sleep
+= 因为里面的东西可能是一样的, so you could double the dose without knowing.

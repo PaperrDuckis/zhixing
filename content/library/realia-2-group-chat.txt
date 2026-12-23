@@ -1,0 +1,43 @@
+## goals
+Pick out a plan from a messy group chat
+## scene
+A class group chat, two hours before a birthday dinner. Eight people, nine opinions. You've been at the gym and need to find out what was decided.
+## words
+群|qún|n|group (chat)|我们班的群里有二十个人。|There are twenty people in our class group.|群里, 进群, 班群
+收到|shōudào|v|got it; received|老师在群里说明天不上课，大家都回答“收到”。|The teacher wrote in the group that there's no class tomorrow, and everyone answered "got it".|收到了, 没收到
+AA|AA|phr|to split the bill evenly|今天我们AA，一个人五十块。|We're splitting it today: fifty yuan each.
+加一|jiā yī|phr|me too; count me in (literally "plus one")|谁去唱歌？加一！|Who's going to karaoke? Count me in!
+到底|dàodǐ|adv|so (what) exactly|你们到底去哪儿？|So where exactly are you going?|到底去不去
+## reading
+title: 汉语二班群（8人）|Chinese Class 2 (8 people)|group chat
+苏菲：今天晚上小高生日！我们六点去吃火锅，好不好？|Sophie: It's Xiao Gao's birthday tonight! Shall we go for hotpot at six?
+小文：好！加一！|Xiao Wen: Yes! Count me in!
+大山：加一！|Dashan: Me too!
+美英：我不能吃辣的，有没有别的饭馆？|Miyoung: I can't eat spicy food. Is there somewhere else?
+小文：火锅也有不辣的，白色的那个，很好喝。|Xiao Wen: You can get hotpot that isn't spicy. The white soup's really good.
+美英：那可以！|Miyoung: That's fine, then!
+大山：六点我还没下课，六点半行吗？|Dashan: I'm still in class at six. Would half past be OK?
+苏菲：行，那就六点半。|Sophie: Sure, half past six then.
+小文：在哪家？学校里面的还是地铁站旁边的？|Xiao Wen: Which one? The one on campus or the one by the metro?
+苏菲：地铁站旁边的，学校里面的今天休息。|Sophie: The one by the metro. The campus one's closed today.
+大山：谁买蛋糕？|Dashan: Who's buying the cake?
+苏菲：我已经买了，在我房间。大家别告诉小高！|Sophie: I already have. It's in my room. Don't tell Xiao Gao, anyone!
+小高：……我也在这个群里。|Xiao Gao: …I'm in this group too.
+苏菲：啊！！！|Sophie: Aaah!!!
+小高：没关系，我什么都没看见。谢谢大家！|Xiao Gao: Don't worry, I didn't see a thing. Thank you, everyone!
+## readcheck
+? 他们最后几点吃饭？|What time are they eating in the end?
+- 六点|Six
++ 六点半|Half past six
+- 七点|Seven
+= 大山 is in class at six, so 苏菲 says 那就六点半.
+? 他们去哪家火锅店？|Which hotpot place are they going to?
+- 学校里面的|The one on campus
+- 小高家旁边的|The one near Xiao Gao's home
++ 地铁站旁边的|The one by the metro station
+= 学校里面的今天休息, so they choose the one by the metro.
+? 苏菲最后为什么说“啊”？|Why does Sophie write "Aaah" at the end?
++ 小高已经知道蛋糕的事了|Xiao Gao now knows about the cake
+- 蛋糕坏了|The cake is ruined
+- 小高不想去|Xiao Gao doesn't want to go
+= She asked people not to tell him, but he's in the group: 我也在这个群里.

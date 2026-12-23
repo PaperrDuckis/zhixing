@@ -1,0 +1,69 @@
+## goals
+Make, refuse and trade offers without breaking off the talks
+Recognise soft refusals and vague promises
+## scene
+A hotel group wants four thousand cups at a much lower price. 周经理 brings Alex along and gives him one instruction: "Count how many times they say 'difficult'."
+## words
+谈判|tánpàn|n|negotiation|这次谈判谈了四个小时，中间休息了三次。|The negotiation lasted four hours, with three breaks.|商务谈判, 参加谈判
+底线|dǐxiàn|n|bottom line|去谈以前，先想好自己的底线。|Decide on your bottom line before you go in.|价格底线, 说出底线
+让步|ràngbù|v|to make a concession|双方都让步了一点儿，合同就签了。|Both sides gave a little, and the contract was signed.|做出让步, 不肯让步
+折扣|zhékòu|n|discount|多买一千个，我们可以给更好的折扣。|If you buy a thousand more, we can give you a better discount.|打折扣, 百分之五的折扣
+条款|tiáokuǎn|n|clause; term (of a contract)|第六条条款说得不清楚，得改一下。|Clause six isn't clear. It needs changing.|合同条款, 付款条款
+双赢|shuāngyíng|n|win-win|他总说双赢，可是每次都是他赢两次。|He's always talking about a win-win, but it's always him who wins twice.|双赢的结果, 实现双赢
+独家|dújiā|adj|exclusive|他们想要独家合作，不让我们卖给别的酒店。|They want an exclusive deal and won't let us sell to other hotels.|独家合作, 独家销售
+违约金|wéiyuējīn|n|penalty for breach of contract|晚交货一天，违约金是百分之一。|The penalty is one per cent for each day the delivery's late.|付违约金, 违约金太高
+长期合作|chángqī hézuò|phr|long-term cooperation|如果是长期合作，价格可以再谈。|If it's a long-term relationship, we can talk about the price again.|希望长期合作, 长期合作的客户
+让利|rànglì|v|to give up part of one's profit|我们已经让利很多了，再低就亏本了。|We've already given up a lot of our margin. Any lower and we'd lose money.|给客户让利, 让利百分之三
+签约|qiānyuē|v|to sign a contract|双方决定下周五签约。|The two sides have agreed to sign next Friday.|正式签约, 签约时间
+僵局|jiāngjú|n|deadlock|谈到价格，双方就进入了僵局。|When it came to price, the two sides reached deadlock.|打破僵局, 出现僵局
+## story
+何总: 周经理，我就直说了，三十五块太高，三十块，今天就签。|Manager Zhou, I'll be direct. Thirty-five's too high. Thirty, and I'll sign today.
+周经理: 何总，三十块有点儿困难。您也看过样品，质量您清楚。|Mr He, thirty would be a bit difficult. You've seen the samples and you know the quality.
+何总: 质量没问题，不过别的工厂给我二十九。|The quality's fine. But another factory's offering me twenty-nine.
+周经理: 二十九的杯子，盖子是塑料的。客人用三个月，您就得换新的。|The lid on a twenty-nine yuan cup is plastic. Guests will use it for three months and you'll have to replace it.
+何总: 哈哈，您比我还了解我的客人！这位是……？|Ha, you know my guests better than I do! And this is…?
+林安: 何总好，我是实习生林安。我住过你们在虹口的酒店，早饭很好吃。|Hello, Mr He. I'm Alex, the intern. I've stayed at your hotel in Hongkou. The breakfast's very good.
+何总: 是吗？那杯子呢？|Really? And the cups?
+林安: 说实话……杯子有点儿小，我一早上倒了四次水。|To be honest… they were a bit small. I had to refill mine four times that morning.
+何总: 哈哈哈！好，那我们要大一号的。价格还是三十？|Ha! All right, we'll have the next size up. Still at thirty?
+周经理: 大一号，三十五。不过，如果您一次订六千个，三十三。|The next size up, thirty-five. But if you order six thousand at once, thirty-three.
+何总: 六千个我没地方放。|I've nowhere to put six thousand.
+林安: 能不能分三次送？钱也分三次付。|Could we deliver in three lots? And you'd pay in three lots too.
+何总: ……周经理，您这位实习生，毕业以后有工作了吗？|…Manager Zhou, this intern of yours, does he have a job for after graduation?
+周经理: 何总，我们先谈杯子。|Mr He, let's talk about cups first.
+## reading
+title: 会谈纪要|Summary of the talks|meeting minutes
+时间：11月6日下午两点到四点半。地点：何氏酒店集团会议室。|Time: 6 November, 2 to 4.30 p.m. Place: meeting room, Heshi Hotel Group.
+双方同意以下内容：|The two sides agreed on the following:
+一、数量六千个，500毫升，白色，盖子为不锈钢。|1. Quantity: six thousand. 500 ml, white, with stainless steel lids.
+二、价格每个三十三元，包括送货到上海市内三个仓库的费用。|2. Price: 33 yuan each, including delivery to three warehouses within Shanghai.
+三、分三次送货，每次两千个，时间分别是12月、3月和6月的第一个星期。|3. Delivery in three lots of two thousand each, in the first week of December, March and June.
+四、每次收到货并检查以后，十五天内付款。|4. Payment within fifteen days of receiving and checking each lot.
+五、每次抽查一百个，如果次品超过两个，全部退回，运费由新月家居承担。|5. A hundred cups will be spot-checked each time. If more than two are defective, the whole lot will be sent back at Xinyue Home's expense.
+还没有决定的问题：|Points still open:
+一、酒店集团希望独家合作。新月家居表示有困难，需要内部讨论。|1. The hotel group would like an exclusive deal. Xinyue Home said this would be difficult and needs to be discussed internally.
+二、晚交货的违约金。酒店集团提出每天百分之二，新月家居提出每天百分之零点五。|2. The penalty for late delivery. The hotel group proposed two per cent a day and Xinyue Home half a per cent.
+下一次见面：11月13日。请双方在11月11日以前用邮件回复意见。|Next meeting: 13 November. Both sides are asked to send their comments by email before 11 November.
+## readcheck
+? 关于独家合作，新月家居的“有困难”是什么意思？|What does Xinyue Home's "difficult" mean about the exclusive deal?
+- 他们已经同意了|They've already agreed
++ 他们现在不想答应|They don't want to agree at the moment
+- 他们没听懂这个问题|They didn't understand the question
+= It's listed under 还没有决定的问题. In talks, 有困难 is usually a polite "no, or not on these terms".
+? 每次送货以后，酒店什么时候付款？|When does the hotel pay for each delivery?
+- 送货以前|Before delivery
+- 六月以后一次付完|All at once after June
++ 检查以后十五天内|Within fifteen days of checking it
+= 每次收到货并检查以后，十五天内付款.
+? 抽查一百个，发现三个次品，会怎么样？|Three defective cups are found in a hundred. What happens?
++ 这次的货全部退回|The whole lot goes back
+- 只换三个新的|Just the three are replaced
+- 价格便宜百分之二|The price drops by two per cent
+= Three is 超过两个, so 全部退回.
+## natural
+很抱歉，我们不能接受这个价格。|这个价格我们真做不了。|We really can't do it at that price.|Firm but friendly, and very common in talks. 做不了 suggests it can't be done, so nobody loses face.
+您能不能再降低一点儿价格？|能不能再让一点儿？|Could you come down a bit more?|让 is "to give way". It sounds softer than 便宜一点儿 in a business meeting.
+## write
+Email Mr He: you can't agree to an exclusive deal, but you can offer something else. Stay warm.|何总，您好！谢谢您上次的时间。独家合作的事，我们内部讨论过了，目前确实有困难。不过，我们可以给贵公司做一个专门的颜色，不卖给别的酒店。您看这样行不行？期待您的回复。
+## culture
+"A bit difficult"|In Chinese business talks a refusal often arrives in soft packaging: 有点儿困难, 我们再研究研究, 这个恐怕不太方便. None of these is a promise, and most lean towards no. The reason is practical. A soft no lets both sides change their position later without embarrassment. Not everyone talks like this. Younger founders, tech companies and people who've worked abroad can be very direct. If you aren't sure, ask what would make it possible: 那什么情况下可以考虑？ A real "maybe" will come with conditions, and a real "no" will come with another soft phrase.

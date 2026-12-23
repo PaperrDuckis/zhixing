@@ -1,0 +1,71 @@
+## goals
+Follow a shipment from warehouse to customer
+Explain a delay and compare air and sea freight
+## scene
+Two thousand thermoses are on their way to Chicago. According to the tracking page, they've been in the same place for six days.
+## words
+供应链|gōngyìngliàn|n|supply chain|供应链上只要有一个地方出问题，后面就全慢了。|If one point in the supply chain goes wrong, everything after it slows down.|管理供应链, 供应链问题
+物流|wùliú|n|logistics|这家物流公司在全国有五十个仓库。|This logistics company has fifty warehouses across the country.|物流公司, 物流信息
+仓库|cāngkù|n|warehouse|仓库里还有八百个杯子没有发出去。|There are still eight hundred cups in the warehouse that haven't been sent.|放在仓库, 仓库满了
+集装箱|jízhuāngxiāng|n|shipping container|两千个杯子装不满一个集装箱。|Two thousand cups won't fill a container.|一个集装箱, 装集装箱
+海运|hǎiyùn|n|sea freight|海运便宜，不过从上海到芝加哥要一个多月。|Sea freight's cheap, but it takes over a month from Shanghai to Chicago.|走海运, 海运费
+空运|kōngyùn|n|air freight|客户等不及，只好改成空运。|The client couldn't wait, so we had to switch to air freight.|走空运, 空运太贵
+报关|bàoguān|v|to declare goods to customs|报关的时候少了一份文件，货就停在港口了。|One document was missing at customs, so the goods stayed in the port.|报关文件, 代理报关
+清关|qīngguān|v|to clear customs|货昨天已经清关了，明天可以送到仓库。|The goods cleared customs yesterday and can go to the warehouse tomorrow.|清关手续, 等清关
+港口|gǎngkǒu|n|port|台风来了，港口停了两天。|A typhoon came and the port closed for two days.|到达港口, 上海港口
+提单|tídān|n|bill of lading|没有提单，客户就取不了货。|Without the bill of lading, the client can't collect the goods.|寄提单, 提单号
+货代|huòdài|n|freight forwarder|货代会帮我们订船、报关。|The freight forwarder books the ship and handles customs for us.|找货代, 货代公司
+补货|bǔhuò|v|to restock|货架空了一半，得赶快补货。|The shelves are half empty. We need to restock quickly.|及时补货, 补货计划
+## story
+林安: 杰哥，芝加哥那批货六天没动了，一直写着“港口处理中”。|Jie, that shipment for Chicago hasn't moved for six days. It just says "processing at port".
+刘杰: 船到洛杉矶了吗？|Has the ship reached Los Angeles?
+林安: 到了。货代说在等清关，可是没说为什么。|Yes. The forwarder says it's waiting for customs clearance, but they didn't say why.
+刘杰: “在等”这两个字最没用。你打电话问，到底等什么。|"Waiting" is the most useless word there is. Ring them and ask what exactly they're waiting for.
+林安: 喂，您好，我想问一下提单尾号六六八的那批货……哦，少一份文件？哪一份？|Hello, I'd like to ask about the shipment with the bill of lading ending in 668… Oh, there's a document missing? Which one?
+刘杰: 怎么说？|What do they say?
+林安: 杯子要装喝的东西，所以还要一份材料安全证明。我们没有寄。|Because the cups are for drinks, they need a material safety certificate. We didn't send one.
+刘杰: 哎呀，这个是我忘了。上次那批是花瓶，不用这份证明。|Oh no, I forgot that. The last lot were vases, so we didn't need the certificate.
+林安: 工厂肯定有。我现在就请吴厂长发过来。那客户那边怎么说？|The factory must have it. I'll ask Mr Wu to send it over now. What shall we tell the client?
+刘杰: 直接说。告诉他哪里出了问题，我们做了什么，新的日期是哪天。|Tell him straight. What went wrong, what we've done, and what the new date is.
+林安: 他月底有活动，要是来不及呢？|He's got an event at the end of the month. What if it doesn't arrive in time?
+刘杰: 那就先空运两百个过去，活动够用了。贵是贵，总比让客户空着桌子好。|Then we'll send two hundred by air first. That's enough for the event. It's expensive all right, but better than leaving the client with empty tables.
+林安: 这个我得先问周经理。|I'll have to ask Manager Zhou about that first.
+刘杰: 对。问的时候，先说办法，再说我忘了什么。|Right. And when you ask, give the solution first and tell her what I forgot second.
+## reading
+title: 关于货物延误的说明|About the delay to your shipment|email
+收件人：Daniel Brooks。主题：订单XY-0418的最新情况|To: Daniel Brooks. Subject: Update on order XY-0418
+Daniel，您好！|Dear Daniel,
+首先，很抱歉地告诉您，您订的两千个保温杯会比原计划晚八天左右到达。|First, I'm sorry to tell you that your two thousand thermoses will arrive about eight days later than planned.
+货物已经在10月3日到达洛杉矶，但是清关时缺少一份材料安全证明。|The goods reached Los Angeles on 3 October, but a material safety certificate was missing at customs.
+这是我们的工作没有做好，不是您的责任。|This was our mistake and not your responsibility.
+今天上午我们已经把证明发给了货代。他们估计三天以内可以清关。|This morning we sent the certificate to the forwarder. They expect the goods to clear customs within three days.
+清关以后，货物会用火车运到芝加哥，大约需要五天，新的到达日期是10月20日前后。|After that they'll travel to Chicago by rail, which takes about five days. The new arrival date's around 20 October.
+我们知道您10月18日有一场活动。|We know you have an event on 18 October.
+为了不影响您的活动，我们会先从上海空运两百个杯子，最晚10月16日送到。|So that your event isn't affected, we'll send two hundred cups from Shanghai by air. They'll be with you by 16 October at the latest.
+空运的费用由我们承担，您不用另外付钱。|We'll cover the cost of the air freight. There's nothing extra for you to pay.
+提单号和空运单号都在附件里，您可以随时在网上查看。|The bill of lading and air waybill numbers are attached, so you can check them online at any time.
+再次向您道歉，也谢谢您的理解。|We apologise again, and thank you for your understanding.
+新月家居市场部 林安|Alex Lin, Marketing, Xinyue Home
+## readcheck
+? 货物为什么晚了？|Why are the goods late?
+- 船在路上遇到了台风|The ship ran into a typhoon
++ 清关的时候少了一份文件|A document was missing at customs
+- 客户写错了地址|The client gave the wrong address
+= 清关时缺少一份材料安全证明.
+? 客户10月18日的活动用什么杯子？|Which cups will the client use at the event on 18 October?
++ 空运过去的两百个|The two hundred sent by air
+- 从洛杉矶送来的两千个|The two thousand coming from Los Angeles
+- 客户自己另外买的|Cups the client buys himself
+= The main shipment arrives around the 20th, so the 200 sent by air, due by the 16th, are for the event.
+? 空运费谁付？|Who pays for the air freight?
+- 客户|The client
+- 货代|The freight forwarder
++ 新月家居|Xinyue Home
+= 空运的费用由我们承担，您不用另外付钱.
+## natural
+货物现在在什么位置？|货到哪儿了？|Where have the goods got to?|What everyone says on the phone. Use 货物目前的位置 in a formal email.
+由于文件不完整，货物延误了。|少了一份文件，货卡在海关了。|A document was missing, so it's stuck at customs.|卡 here is read qiǎ, "to be stuck", not kǎ as in "card". Many native speakers do say kǎ in casual speech.
+## write
+Tell your manager in three sentences: what's delayed, why, and what you suggest.|周经理，芝加哥的两千个杯子要晚八天左右到，因为清关时少了一份证明，我们今天已经补发了。客户十八号有活动，我建议先空运两百个过去。空运费我问好了，下午把价格发给您，请您决定。
+## culture
+Giving bad news to a client|Bad news travels best early. In many Chinese teams people hesitate to pass a problem up because they want to solve it first, so you may hear 正在处理 ("we're dealing with it") for days. It isn't always an excuse, but it isn't information either. Ask a narrower question: 现在缺什么？ or 卡在哪一步？ When you report a problem yourself, three facts keep people calm: what happened, what's already been done, and the new date. An honest date that's a little late does less harm than a hopeful one you have to change twice.

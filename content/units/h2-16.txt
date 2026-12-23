@@ -1,0 +1,107 @@
+## goals
+Look back on a period of time: what you've done and what has changed
+Balance good and bad with 虽然…但是…
+Fill in a simple form and talk about hopes for next term
+## scene
+The last evening before the new term. The dorm is quiet, 王浩 is on a train back from Harbin, and Alex opens his green notebook to write about his first months in Shanghai.
+## words
+开学|kāixué|v|(of school) to start a new term|明天开学，我的作业还没写完。|Term starts tomorrow and I haven't finished my homework.|开学第一天, 快要开学了
+有时（候）|yǒushíhou|adv|sometimes|他有时候坐地铁，有时候走路。|Sometimes he takes the metro and sometimes he walks.|有时候很忙, 有时下雨
+经常|jīngcháng|adv|often|我经常在这家饭馆吃午饭。|I often have lunch at this restaurant.|经常去, 经常打电话
+自己|zìjǐ|pron|oneself; by oneself|别帮他，让他自己做。|Don't help him. Let him do it himself.|我自己, 自己做饭
+累|lèi|adj|tired|今天走了两万步，累死了！|I walked twenty thousand steps today. I'm worn out!|太累了, 走累了
+高中|gāozhōng|n|high school|我是上高中的时候开始学汉语的。|I started learning Chinese when I was in high school.|高中同学, 上高中
+从小|cóngxiǎo|adv|since childhood|她从小就喜欢画画儿。|She's loved drawing ever since she was little.|从小学习, 从小认识
+外国|wàiguó|n|foreign country|他没去过外国，但是会说三种外语。|He's never been abroad, but he speaks three foreign languages.|外国人, 外国学生
+地|de|part|(turns a description into "-ly" before a verb)|孩子们高高兴兴地回家了。|The children went home happily.|慢慢地走, 高兴地说
+那样|nàyàng|pron|like that, that way|你别那样看着我，不是我吃的！|Don't look at me like that. It wasn't me who ate it!|那样做, 那样的人
+希望|xīwàng|v|to hope; (as a noun) hope|我希望明天别下雨。|I hope it doesn't rain tomorrow.|希望你快乐, 有希望
+姓名|xìngmíng|n|full name (on forms)|请在这儿写您的姓名和电话。|Please write your full name and phone number here.|写姓名, 您的姓名
+## story
+旁白: 三月的第一天，明天就要开学了。林安打开绿色的本子，慢慢地写着。|The first of March. Term starts tomorrow. Alex opens his green notebook and begins, slowly, to write.
+林安: 我是去年九月来上海的，已经快六个月了。|I came to Shanghai last September. It's been nearly six months.
+林安: 虽然我从高中就开始学汉语，但是刚来的时候，很多话我都听不懂。|Although I'd been learning Chinese since high school, there was a lot I couldn't understand when I first arrived.
+林安: 我经常说错。我说过“我要一个饺子”，张阿姨现在还笑我。|I often got things wrong. I once said "I'd like one dumpling", and Auntie Zhang still laughs at me for it.
+林安: 我也常常听错。老师让我们画画儿，我买了八十块钱的花。|I often misheard things, too. Our teacher asked us to draw a picture, and I bought eighty yuan's worth of flowers.
+林安: 我坐错了地铁，买错了茶，还差一点儿让苏菲没坐上飞机。|I've taken the wrong metro, bought the wrong tea, and nearly made Sophie miss her plane.
+林安: 有时候很累，有时候很想家，晚上自己在房间里，不想说汉语。|Sometimes I was tired, sometimes homesick. Some evenings I sat alone in my room and didn't want to speak Chinese.
+林安: 但是第二天一出门，张阿姨就叫我：“小林，吃饭了吗？”|But the next day, as soon as I stepped outside, Auntie Zhang would call, "Young Lin, have you eaten?"
+旁白: 林安正写着，门开了。王浩站在门口，拿着三个大包。|As Alex is writing, the door opens. Wang Hao is standing there with three big bags.
+王浩: 我回来了！累死我了，坐了十二个小时的火车！你写什么呢？|I'm back! I'm shattered. Twelve hours on the train! What are you writing?
+林安: 写我这几个月的事。王浩，你觉得我的汉语比去年好吗？|About these last few months. Wang Hao, do you think my Chinese is better than last year?
+王浩: 去年你说：“你好，请问，我可以进去吗？”这是你自己的房间啊！|Last year you used to say, "Hello, excuse me, may I come in?" And this is your own room!
+林安: 那现在呢？|And now?
+王浩: 现在你说：“王浩，你的衣服怎么又在我床上？”跟中国人那样说话，好多了！|Now you say, "Wang Hao, why are your clothes on my bed again?" You talk like a Chinese person. Much better!
+林安: ……王浩，你的衣服怎么又在我床上？|… Wang Hao, why are your clothes on my bed again?
+王浩: 你看，说得多好！来，吃我妈妈做的饺子！|See? Perfect! Come on, have some of my mum's dumplings!
+## check
+? 林安来上海多长时间了？|How long has Alex been in Shanghai?
+- 快要一年了|Nearly a year
++ 快六个月了|Nearly six months
+- 两个月|Two months
+= 我是去年九月来上海的，已经快六个月了.
+? 刚来的时候，林安的汉语怎么样？|What was Alex's Chinese like when he first arrived?
+- 他一个字都不会|He didn't know a single character
+- 他什么都听得懂|He understood everything
++ 他学过，但是很多话听不懂|He'd studied it, but couldn't understand a lot of what was said
+= 虽然我从高中就开始学汉语，但是……很多话我都听不懂.
+? 下面的事，哪件林安没做过？|Which of these has Alex NOT done?
++ 上错飞机|Taking the wrong plane
+- 坐错地铁|Taking the wrong metro
+- 买错茶|Buying the wrong tea
+= 我坐错了地铁，买错了茶. The plane was 苏菲's, and she caught it.
+? 王浩为什么觉得林安的汉语好多了？|Why does Wang Hao think Alex's Chinese is much better?
+- 他说话很客气|He speaks very politely
++ 他现在说话很自然，不那么客气了|He sounds natural now, not so formal
+- 他写了很多汉字|He has written lots of characters
+= Compare 请问，我可以进去吗？ with 你的衣服怎么又在我床上？
+## natural
+我的汉语进步了很多。|我汉语比以前好多了。|My Chinese is a lot better than before.|进步 is fine, but often sounds like a report. 比以前好多了 is how you'd tell a friend.
+时间过得非常快。|时间过得真快啊！|How time flies!|A favourite opening when people look back together. 啊 adds the sigh.
+我感到孤独。|我有时候有点儿想家。|Sometimes I get a bit homesick.|想家 is easy to say and easy to answer. People will often respond by inviting you to eat.
+## fix
+虽然很累，也我很高兴。|虽然很累，但是我很高兴。/ 虽然我很累，但是也很高兴。|虽然 pairs with 但是, and 也 always comes after the subject.
+我从来没去西安。我想去。|我没去过西安。我想去。/ 我从来没去过西安。我想去。|For life experience use 没 + verb + 过.
+他高兴得跟我们说再见。|他高兴地跟我们说再见。|Before the verb, "happily" takes 地.
+## translate
+I've been to Hangzhou, but I haven't been to Beijing.|我去过杭州，但是没去过北京。/ 我去过杭州，但没去过北京。/ 我去过杭州，但是我没去过北京。/ 杭州我去过，但是北京没去过。/ 我去过杭州，没去过北京。
+Although I'm often tired, I'm very happy.|虽然我经常很累，但是我很高兴。/ 虽然经常很累，但是我很高兴。/ 虽然我经常很累，但是很高兴。/ 虽然我经常累，但是我很快乐。/ 虽然我经常很累，但是我很快乐。/ 虽然我经常很累，但是很快乐。
+I hope you can come.|我希望你能来。/ 希望你能来。/ 我希望你可以来。/ 希望你可以来。/ 我希望你们能来。
+Did you make this yourself?|这是你自己做的吗？/ 这个是你自己做的吗？/ 是你自己做的吗？
+Sometimes I cook for myself, sometimes I eat at a restaurant.|我有时候自己做饭，有时候去饭馆吃。/ 我有时候自己做饭，有时候在饭馆吃。/ 有时候我自己做饭，有时候我去饭馆吃。/ 我有时候自己做饭，有时候去饭店吃。/ 我有时候自己做饭，有时候在饭馆吃饭。/ 我有时候自己做饭，有时候去饭馆吃饭。
+## culture
+吃饭了吗？|"Have you eaten?" puzzles many newcomers, who start describing their lunch. Among neighbours and older acquaintances it's a greeting, and 吃了，您呢？ is all it needs. It's heard more from older people and in smaller communities; students and office workers mostly say 早, 嗨 or 干嘛呢. If a close friend asks near mealtime, though, it may be a real invitation. The way to tell is what comes next: if they stop and wait for your answer, you're probably going to lunch. Either way, it's a small sign that you're no longer a stranger on the street.
+## speak
+Talk about your own Chinese so far: when you started, what was hard, a funny mistake, and what you hope for.|我是上高中的时候开始学汉语的，已经学了六年了。虽然我经常忘了怎么写汉字，但是我喜欢跟中国人说话。有一次我点菜点错了，来了三碗米饭！我希望今年在上海能自己跟房东打电话。
+## write
+Write a diary entry about the last few months: two things you've done for the first time, one bad day, one good day.|这几个月，我第一次自己坐了地铁，也第一次包了春卷。有一天我很累，什么都听不懂，回来就睡了。但是上个星期，有人问我路，我都告诉他了，他说：“谢谢你！你是上海人吗？”那天我高高兴兴地走回了家。
+## reading
+title: 开学了，我们来认识一下！|New term: let's get to know each other!|student form and interview
+姓名：林安|Full name: Alex Lin
+从哪儿来：美国芝加哥|From: Chicago, USA
+学了多长时间汉语：六年。从高中开始学的。|Time spent learning Chinese: six years, since high school.
+你为什么来上海？|Why did you come to Shanghai?
+我从小就喜欢看中国电影，所以一直想来看看。电影里的上海，晚上特别漂亮。|I've loved Chinese films since I was little, so I'd always wanted to come and see for myself. In films, Shanghai at night is especially beautiful.
+这几个月你去过哪些地方？|Where have you been in these past few months?
+我去过杭州，希望今年能去北京和西安。|I've been to Hangzhou. I hope to visit Beijing and Xi'an this year.
+你觉得什么最难？|What do you find hardest?
+听电话！看不见人，有时候就听不懂。写汉字也难，我自己写的字，有时候自己都不认识。|Phone calls! When I can't see the person, I sometimes can't follow. Characters are hard too. Sometimes I can't even read my own.
+有什么想告诉新来的外国同学吗？|Is there anything you'd like to tell new foreign students?
+别怕说错。虽然我每天都说错，但是大家会慢慢地听我说完。|Don't be afraid of mistakes. Although I make them every day, people always listen patiently until I've finished.
+还有，去老张面馆吃面，张阿姨会记得你。但是，请点一碗，别点一个！|Oh, and go to Lao Zhang's for noodles. Auntie Zhang will remember you. But order a bowl of dumplings, not one dumpling!
+## readcheck
+? 林安为什么想来中国？|Why did Alex want to come to China?
+- 他的高中老师让他来|His high-school teacher told him to
++ 他从小就喜欢看中国电影|He has loved Chinese films since he was little
+- 他想学做中国菜|He wanted to learn Chinese cooking
+= 我从小就喜欢看中国电影，所以一直想来看看.
+? 林安觉得听电话难，为什么？|Why does Alex find phone calls hard?
++ 他看不见说话的人|He can't see the person speaking
+- 电话里人说得太快|People talk too fast on the phone
+- 他的手机不好|His phone isn't good
+= 看不见人，有时候就听不懂.
+? 林安告诉新同学什么？|What does Alex tell new students?
+- 不要说错|Don't make mistakes
+- 要自己写汉字|Write characters by yourself
++ 说错了没关系|It's all right to make mistakes
+= 别怕说错. People will listen until you've finished.

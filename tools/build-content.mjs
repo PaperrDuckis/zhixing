@@ -23,6 +23,14 @@ const grammar = list('content/grammar').flatMap(f => parseGrammar(rd('content/gr
 const scenarios = list('content/scenarios').flatMap(f => parseScenarios(rd('content/scenarios/' + f), err))
 const library = list('content/library').map(f => parseUnit(f.slice(0, -4), rd('content/library/' + f), err))
 
+const examples = new Map() // "level:raw" → [{zh,en,file}]
+for (const f of list('content/examples')) for (const l of rd('content/examples/' + f).split('\n').map(s => s.trim()).filter(s => s && !s.startsWith('//'))) {
+  const [raw, zh, en, x] = l.split('|').map(s => s.trim()), lv = +f[1], at = `examples ${f.slice(0, -4)} ${raw}`
+  if (!sylKey.has(lv + ':' + raw)) { err(`${at}: not in syllabus/words-${lv}.txt`); continue }
+  if (!zh || !en || x) { err(`${at}: expected word|sentence|English: ${l}`); continue }
+  if (!variants(raw).some(v => zh.includes(v)) && !([...surface(raw)].length > 1 && [...surface(raw)].every(c => zh.includes(c)))) err(`${at}: sentence does not contain the word: ${zh}`)
+  examples.set(lv + ':' + raw, [...(examples.get(lv + ':' + raw) ?? []), { zh, en, at }])
+}
 const extra = {}
 for (const u of [...units, ...library]) for (const w of u.words) for (const v of variants(w.raw)) if (!(v in extra)) extra[v] = w.py
 const lang = new Lang(extra)
@@ -44,6 +52,7 @@ function zhLine(where, zh, { level = 4, unique = false, force } = {}) {
 const unknownIn = (toks, l) => toks.filter(t => t[1] && !isKnown(t[0], l)).map(t => t[0])
 const SIZES = { 1: [10, 60, 4, 2, 2, 3, 4], 2: [12, 150, 4, 3, 3, 3, 5], 3: [14, 300, 5, 3, 3, 4, 5], 4: [16, 450, 5, 4, 3, 4, 5] }
 
+const exTok = new Map([...examples].map(([k, xs]) => [k, xs.map(x => { const t = zhLine(x.at, x.zh, { unique: true }), u = unknownIn(t, +k[0]); if (u.length > 2) warn(`${x.at}: ${u.length} words above level (${u.join(' ')}): ${x.zh}`); return { zh: x.zh, en: x.en, t } })]))
 const cov = new Map(), outUnits = [], lexicon = []
 for (const u of units) {
   const p = planById.get(u.id); if (!p) { err(`${u.id}: not in plan`); continue }
@@ -73,7 +82,7 @@ for (const u of units) {
     const unk = unknownIn(t, lv); if (unk.length > 2) warn(`${at}: ${unk.length} words above level (${unk.join(' ')}): ${w.zh}`)
     w.col.forEach(c => { if (!HAN.test(c)) err(`${at}: bad collocation ${c}`) })
     const src = lang.byWord.get(text), f = forms.find(f => norm(f.transcriptions.pinyin) === mine) ?? forms[0]
-    lexicon.push({ id: `w${lv}-${w.raw}`, w: text, py: w.py, pos: w.pos, en: w.gloss, l: lv, u: u.id, tr: f?.traditional && [...f.traditional].length === [...text].length ? f.traditional : s2t(text), mw: f?.classifiers?.slice(0, 3) ?? [], old: +(src?.level.find(x => x.startsWith('old'))?.slice(4) ?? 0), col: w.col, zh: w.zh, tk: t, ex: w.en, dict: forms.flatMap(f => f.meanings).slice(0, 6) })
+    lexicon.push({ id: `w${lv}-${w.raw}`, w: text, py: w.py, pos: w.pos, en: w.gloss, l: lv, u: u.id, tr: f?.traditional && [...f.traditional].length === [...text].length ? f.traditional : s2t(text), mw: f?.classifiers?.slice(0, 3) ?? [], old: +(src?.level.find(x => x.startsWith('old'))?.slice(4) ?? 0), col: w.col, zh: w.zh, tk: t, ex: w.en, more: exTok.get(key) ?? [], dict: forms.flatMap(f => f.meanings).slice(0, 6) })
   }
   const tk = (where, o, opt) => ({ ...o, t: zhLine(`${u.id} ${where}`, o.zh, opt) })
   const q = (where, qs) => qs.map(q => ({ ...q, t: zhLine(`${u.id} ${where}`, q.zh), options: q.options.map(o => ({ ...o, t: zhLine(`${u.id} ${where}`, o.zh) })) }))
@@ -112,6 +121,7 @@ const hit = s => !only || s.startsWith(only)
 if (only) {
   const E = errors.filter(hit), W = warns.filter(hit)
   if (/^h\d/.test(only)) { const l = +only[1], m = missing.filter(w => w.level === l); console.log(`Level ${l}: ${cov.size ? [...cov.keys()].filter(k => k.startsWith(l + ':')).length : 0} words mapped, ${m.length} missing${m.length ? ': ' + m.map(w => w.raw).join(' ') : ''}`) }
+  if (only.startsWith('examples')) { const lv = +(only.match(/L(\d)/)?.[1] ?? 0); const lack = syl.filter(w => (!lv || w.level === lv) && (examples.get(w.level + ':' + w.raw)?.length ?? 0) < 2); console.log(`Words with fewer than 2 extra examples (${lack.length}): ` + lack.map(w => w.raw).join(' ')) }
   if (only === 'grammar') { console.log(`${grammar.length}/${gIndex.length} entries. Missing: ${missG.map(g => g.id).join(' ')}`); console.log(`Official items unmapped (${gMiss.length}): ` + gMiss.map(g => `${g.ref} ${g.x.类别名称}/${g.x.细目} ${g.x.语法内容}`).join(' ; ')) }
   console.log(E.length ? `\n${E.length} ERRORS\n` + E.join('\n') : 'No errors.'); console.log(W.length ? `\n${W.length} warnings\n` + W.slice(0, 60).join('\n') : 'No warnings.'); process.exit(E.length ? 1 : 0)
 }
@@ -143,10 +153,11 @@ ${[1, 2, 3, 4].map(l => { const all = syl.filter(w => w.level === l); return `| 
 | Syllabus characters with stroke data | ${pct(nChar.filter(c => chars[c]?.n).length, nChar.length)} |
 | Grammar entries authored | ${pct(outG.length, gIndex.length)} |
 | Official grammar items mapped to an entry | ${pct(gAll.length - gMiss.length, gAll.length)} |
+| Words with three or more example sentences | ${pct(syl.filter(w => cov.has(w.level + ':' + w.raw) && (examples.get(w.level + ':' + w.raw)?.length ?? 0) >= 2).length, syl.length)} |
 | Branching conversations | ${outS.length} |
 | Extra library pieces | ${outL.length} |
 | Individually authored exercise items | ${authored} |
-| Sentences usable for generated drills | ${lexicon.length + outG.reduce((a, g) => a + g.ex.length, 0) + outUnits.reduce((a, u) => a + u.story.length, 0)} |
+| Sentences usable for generated drills | ${lexicon.length + [...exTok.values()].flat().length + outG.reduce((a, g) => a + g.ex.length, 0) + outUnits.reduce((a, u) => a + u.story.length, 0)} |
 
 ## Missing units
 ${missU.map(u => `- ${u.id} ${u.en}`).join('\n') || 'None.'}

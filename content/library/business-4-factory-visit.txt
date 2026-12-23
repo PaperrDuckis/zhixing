@@ -1,0 +1,70 @@
+## goals
+Ask useful questions on a factory tour
+Talk about output, quality checks and defects
+## scene
+Alex and 周经理 take the early train to Ningbo to see the thermos factory. 吴厂长 is proud of his new machines, but 周经理 is more interested in the bin by the door.
+## words
+生产线|shēngchǎnxiàn|n|production line|这条生产线一个小时能做三百个杯子。|This production line can make three hundred cups an hour.|一条生产线, 新生产线
+车间|chējiān|n|workshop; factory floor|进车间以前，请戴好帽子和眼镜。|Before you enter the workshop, please put on a hat and glasses.|参观车间, 车间主任
+产量|chǎnliàng|n|output; production volume|加了两台机器以后，产量提高了一倍。|Output doubled after two machines were added.|提高产量, 每天的产量
+质检|zhìjiǎn|n|quality inspection|每个杯子都要经过三次质检。|Every cup goes through three quality checks.|做质检, 质检员
+次品|cìpǐn|n|defective product|次品不能卖，要放在红色的箱子里。|Defective items can't be sold. They go in the red box.|发现次品, 次品率
+原材料|yuáncáiliào|n|raw materials|原材料涨价了，所以成本也高了。|Raw materials have gone up, so costs are higher too.|买原材料, 原材料价格
+不锈钢|bùxiùgāng|n|stainless steel|杯子里面用的是食品级不锈钢。|The inside of the cup is food-grade stainless steel.|不锈钢杯子, 食品级不锈钢
+成本|chéngběn|n|cost (of production)|我们想降低成本，但是不想降低质量。|We want to lower costs without lowering quality.|降低成本, 成本太高
+打样|dǎyàng|v|to make a sample or prototype|先打样，客户满意了再大量生产。|Make a sample first, and only mass-produce once the client's happy.|打样费, 重新打样
+抽查|chōuchá|v|to check at random; spot check|我们从一千个里抽查了五十个。|We spot-checked fifty out of a thousand.|随便抽查, 抽查结果
+加班费|jiābānfèi|n|overtime pay|工厂按照规定给工人加班费。|The factory pays workers overtime according to the rules.|付加班费, 没有加班费
+订单|dìngdān|n|order (business)|八月的订单已经排满了。|August's orders are already fully booked.|接订单, 大订单
+## story
+吴厂长: 欢迎欢迎！一路辛苦了。先喝杯茶，还是先看车间？|Welcome, welcome! You must be tired from the journey. Tea first, or the workshop?
+周经理: 先看车间吧，茶回来再喝。|The workshop first. We'll have tea when we come back.
+吴厂长: 好！来，戴上帽子。这是新的生产线，一天能做五千个。|Good! Here, put on a hat. This is the new production line. It can make five thousand a day.
+林安: 比以前快多少？|How much faster is that than before?
+吴厂长: 快一倍。以前靠人，现在这几台机器自己就能干。|Twice as fast. We used to rely on people. Now these machines do it by themselves.
+周经理: 门口那个红箱子里是什么？|What's in that red box by the door?
+吴厂长: 哦，那个啊……是今天的次品，盖子有点儿问题。|Oh, that… Those are today's rejects. There's a slight problem with the lids.
+林安: 我数了一下，有六十多个。|I counted. There are more than sixty.
+吴厂长: 小伙子眼睛真快！新机器还在调，下周就好了。|You've got sharp eyes, young man! We're still adjusting the new machine. It'll be fine by next week.
+周经理: 五千个里有六十个，能找出来就好。我怕的是找不出来的。|Sixty out of five thousand is all right as long as you find them. I'm worried about the ones you don't find.
+吴厂长: 您放心，每个杯子都要装满热水，倒着放半个小时。|Don't worry. Every cup's filled with hot water and left upside down for half an hour.
+周经理: 那我们现在抽查二十个，可以吗？|Then may we spot-check twenty of them now?
+吴厂长: 当然可以！小李，拿二十个过来。二位，那茶……还喝吗？|Of course! Xiao Li, bring twenty over. And that tea… would you still like some?
+周经理: 喝。正好等半个小时。|We would. We've got half an hour to wait, after all.
+## reading
+title: 工厂参观记录|Notes from a factory visit|meeting note
+日期：9月12日。地点：宁波。参加人：周经理、林安、吴厂长。|Date: 12 September. Place: Ningbo. Present: Manager Zhou, Alex, Mr Wu.
+一、基本情况。工厂有工人一百二十名，生产线三条，其中一条是今年新买的。|1. Basics. The factory has a hundred and twenty workers and three production lines, one of them bought this year.
+现在每天的产量大约是八千个，新生产线占五千个。|Current output's about eight thousand a day, of which the new line makes five thousand.
+二、质量。当天新生产线有六十三个次品，都是盖子的问题。|2. Quality. The new line had sixty-three rejects that day, all because of the lids.
+厂长说机器还在调，下周能解决。我们需要再确认一次。|The factory manager says the machine's still being adjusted and it'll be solved next week. We need to check again.
+我们抽查了二十个杯子，十九个没问题，一个漏水。|We spot-checked twenty cups. Nineteen were fine and one leaked.
+这个漏水的杯子已经通过了工厂的质检，这一点要特别注意。|The one that leaked had already passed the factory's own inspection. This needs special attention.
+三、工人。车间干净，也不太吵。工人每周休息一天，有加班费。|3. Workers. The workshop's clean and not too noisy. Workers have one day off a week and are paid overtime.
+四、下一步。第一，请工厂十天以内把盖子的问题解决，并且写一份说明。|4. Next steps. First, the factory's to solve the lid problem within ten days and write an explanation.
+第二，下一批货发出以前，我们派人去再抽查一百个。|Second, before the next batch is shipped, we'll send someone to spot-check a hundred more.
+第三，问题解决以前，先不增加订单。|Third, we won't increase our orders until the problem's solved.
+记录人：林安|Notes by: Alex Lin
+## readcheck
+? 为什么那个漏水的杯子特别重要？|Why does the leaking cup matter so much?
+- 它是最贵的杯子|It was the most expensive cup
++ 工厂已经检查过，但是没发现问题|The factory had checked it and hadn't found the fault
+- 它是林安自己带来的|Alex had brought it himself
+= 这个漏水的杯子已经通过了工厂的质检. The inspection missed it.
+? 旧的两条生产线一共每天做多少个？|How many do the two older lines make per day altogether?
+- 五千个|Five thousand
+- 八千个|Eight thousand
++ 三千个|Three thousand
+= Total 八千 minus 五千 from the new line leaves three thousand.
+? 公司现在决定怎么做？|What has the company decided for now?
++ 问题解决以后再考虑增加订单|To consider bigger orders only after the problem's fixed
+- 马上换一家工厂|To change factories at once
+- 买更多的杯子，价格便宜一点儿|To buy more cups at a lower price
+= 问题解决以前，先不增加订单.
+## natural
+请问次品率是多少？|一百个里大概有几个不行的？|Roughly how many in a hundred are no good?|On the factory floor, plain words often get you a more honest answer than technical ones.
+这个问题什么时候可以解决？|这个哪天能弄好？|What day will this be sorted out?|Asking 哪天 instead of 什么时候 invites a date rather than 很快.
+## write
+Send 吴厂长 a polite WeChat message after the visit: thank him, mention the lid problem and ask for a date.|吴厂长，您好！谢谢您今天的热情招待，新生产线让我们印象很深。盖子的问题，请您帮忙尽快解决。您看二十二号以前能不能给我们一份说明？辛苦您了！
+## culture
+Tea first, or the workshop?|A factory visit usually comes with tea, fruit and often lunch. Hosts want to look after you, and in many places the meal is where trust gets built. You can still set your own order: saying 先看车间吧 and accepting the tea afterwards is friendly and businesslike. Ask before you take photos, because other clients' products may be on the line. If you find a problem, raise it calmly and preferably not in front of the workers. The manager will find it far easier to agree with you in his office than on the factory floor.

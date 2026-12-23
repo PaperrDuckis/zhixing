@@ -1,0 +1,48 @@
+## goals
+Decide whether a job advert suits you
+Read between the lines of common recruitment phrases
+## scene
+A job site, late at night. Three hundred people have already looked at this advert. Should you be number three hundred and one?
+## words
+招聘|zhāopìn|v|to recruit|这家公司正在招聘实习生。|This company's recruiting interns.|招聘网站, 招聘广告
+岗位|gǎngwèi|n|post; position|一个岗位有五十个人申请。|Fifty people are applying for one position.|实习岗位, 岗位要求
+职责|zhízé|n|duties; responsibilities|广告里把工作职责写得很清楚。|The advert sets out the duties very clearly.|工作职责
+优先|yōuxiān|v|to be given preference|有工作经验的人优先。|Preference will be given to people with work experience.|优先考虑
+双休|shuāngxiū|n|two days off a week|“双休”的意思是星期六和星期日都休息。|双休 means you're off on both Saturday and Sunday.|周末双休, 不是双休
+面议|miànyì|phr|to be discussed in person (of pay)|工资“面议”，就是见面再谈。|If the pay's 面议, you discuss it when you meet.|工资面议, 价格面议
+简历|jiǎnlì|n|CV; résumé|简历最好不要超过一页。|A CV should preferably be no longer than a page.|发简历, 写简历
+抗压能力|kàngyā nénglì|n|ability to work under pressure|要求“抗压能力强”，可能是因为经常加班。|If they want someone who's good under pressure, it may be because there's a lot of overtime.|抗压能力强
+## reading
+title: 招聘：海外市场实习生|Wanted: overseas marketing intern|job advert
+公司：晴天茶具有限公司。地点：上海，离地铁站五百米。|Company: Qingtian Tea Ware Co., Ltd. Location: Shanghai, 500 metres from the metro.
+岗位：海外市场实习生，两名。时间：最少四个月，每周至少三天。|Position: overseas marketing intern (two). Period: at least four months, at least three days a week.
+工作职责：|Duties:
+一、用英文回复国外客户的邮件和评价。|1. Answer emails and reviews from overseas customers in English.
+二、把产品介绍翻译成英文，让外国人看得懂，也觉得有意思。|2. Translate product descriptions into English so that foreign readers understand them and find them interesting.
+三、每周做一份简单的报告，告诉我们别的品牌在做什么。|3. Write a short weekly report on what other brands are doing.
+四、偶尔参加晚上的线上会议，因为有时差，大约一个月两次。|4. Occasionally join an online meeting in the evening because of the time difference, about twice a month.
+岗位要求：|Requirements:
+一、本科三年级以上或者研究生，专业不限。|1. Third-year undergraduate or above, or postgraduate. Any subject.
+二、英文好，中文能写工作邮件，不用写得漂亮，清楚就行。|2. Good English. Able to write work emails in Chinese. They needn't be elegant, just clear.
+三、喜欢喝茶的人优先。不喜欢也没关系，来了就会喜欢。|3. Preference given to tea drinkers. If you aren't one, never mind. You will be.
+四、外国学生需要学校同意，并且办好实习手续。|4. International students need their university's permission and the proper internship paperwork.
+我们提供：每天一百八十元，午饭，双休，不加班。加了班，第二天可以晚来。|We offer: 180 yuan a day, lunch, weekends off and no overtime. If you do work late, you can come in late the next day.
+我们不写“抗压能力强”。如果你觉得压力大，说明我们的工作安排得不好。|We don't write "must work well under pressure". If you're under a lot of pressure, we've planned the work badly.
+申请方式：把简历发到邮箱，再用中文写三句话，告诉我们你最近一次喝茶是什么时候。|To apply: email your CV, and write three sentences in Chinese about the last time you drank tea.
+截止日期：3月31日。收到以后，我们一周以内回复，不合适也会告诉你。|Closing date: 31 March. We'll reply within a week, even if the answer's no.
+## readcheck
+? 申请的时候，除了简历还要发什么？|Besides a CV, what do you need to send?
+- 学校的证明|A letter from your university
++ 三句中文，关于喝茶|Three sentences in Chinese about drinking tea
+- 一份英文报告|A report in English
+= 再用中文写三句话，告诉我们你最近一次喝茶是什么时候.
+? 为什么有时候晚上要开会？|Why are there sometimes evening meetings?
++ 国外的时间跟上海不一样|The time abroad is different from Shanghai's
+- 白天的工作做不完|The work can't be finished in the daytime
+- 晚上办公室比较安静|The office is quieter in the evening
+= 因为有时差，大约一个月两次.
+? 广告为什么说不写“抗压能力强”？|Why does the advert say it doesn't ask for people who "work well under pressure"?
+- 因为工作很简单|Because the work's very easy
+- 因为实习生不重要|Because interns aren't important
++ 因为压力大是公司没安排好|Because too much pressure means poor planning by the company
+= 如果你觉得压力大，说明我们的工作安排得不好.

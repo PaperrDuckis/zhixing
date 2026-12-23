@@ -1,0 +1,107 @@
+## goals
+Order and share a meal in a proper restaurant
+Say how well or how fast someone does something (做得好, 吃得快)
+Describe a person or place through one of its parts (这家饭馆菜很好)
+## scene
+Four friends, one new restaurant. Ordering is easy. The hard part comes at the end, when everybody wants to pay.
+## words
+饭馆|fànguǎn|n|restaurant (usually small, informal)|我家楼下新开了一家饭馆。|A new restaurant has opened downstairs from my flat.|小饭馆, 去饭馆吃饭
+不错|bùcuò|adj|not bad; pretty good|这个电影不错，你可以看看。|This film is pretty good. You should see it.|很不错, 唱得不错
+肉|ròu|n|meat|我妹妹不吃肉，也不吃鱼。|My younger sister doesn't eat meat or fish.|牛肉, 吃肉
+鱼|yú|n|fish|这条鱼是妈妈昨天在超市买的。|Mum bought this fish at the supermarket yesterday.|一条鱼, 做鱼
+红茶|hóngchá|n|black tea|天冷的时候我爱喝热红茶。|When it's cold I love a hot black tea.|一杯红茶, 喝红茶
+绿茶|lǜchá|n|green tea|晚上别喝绿茶，喝了睡不好觉。|Don't drink green tea at night or you won't sleep well.|杭州的绿茶, 喝绿茶
+得|de|part|(links a verb to how it is done)|你汉字写得真漂亮！|Your handwriting is really beautiful!|说得很好, 跑得快, 起得早
+位|wèi|mw|(polite measure word for people)|请问，这位老师姓什么？|Excuse me, what is this teacher's surname?|一位老师, 几位, 两位医生
+面1|miàn|n|noodles; wheat flour; (in 前面, 外面) side|他每天中午都去吃一碗面。|He goes for a bowl of noodles every lunchtime.|牛肉面, 一碗面, 做面
+慢|màn|adj|slow|请您说慢一点儿，好吗？|Could you speak a little more slowly, please?|很慢, 慢慢吃, 走得慢
+完|wán|v|to finish; to be used up|书我看完了，明天还给你。|I've finished the book. I'll give it back to you tomorrow.|吃完, 看完, 写完
+跟|gēn|prep|with|昨天晚上我跟家人吃饭了。|I had dinner with my family last night.|跟朋友去, 跟他说
+## story
+旁白: 星期五晚上，四个朋友去一家新饭馆吃饭。|Friday evening. Four friends go to a new restaurant.
+服务员: 你们好，几位？|Hello, how many of you?
+陈雨欣: 四位。我们坐那边吧，那边人少。|Four. Let's sit over there, it's quieter.
+林安: 这家饭馆怎么样？你来过吗？|What's this place like? Have you been here?
+陈雨欣: 来过。这儿菜很好，也不贵，鱼做得最好。|I have. The food's good and it's not expensive. The fish is what they do best.
+王浩: 那要一条鱼、一个牛肉、二十个饺子、四碗米饭，再来一碗面！|Then let's have a fish, a beef dish, twenty dumplings, four bowls of rice, and a bowl of noodles as well!
+苏菲: 王浩，你是不是没吃午饭？|Wang Hao, did you skip lunch?
+王浩: 吃了啊，吃了两碗面。|No, I had lunch. Two bowls of noodles.
+服务员: 喝点儿什么？我们有红茶，有绿茶。|What would you like to drink? We have black tea and green tea.
+陈雨欣: 绿茶吧，谢谢。|Green tea, please.
+旁白: 二十分钟以后，菜都吃完了。|Twenty minutes later all the food is gone.
+林安: 王浩，你吃得太快了！我还没吃鱼呢！|Wang Hao, you eat too fast! I haven't had any fish yet!
+王浩: 是你们说得太多，吃得太慢。|It's you lot. You talk too much and eat too slowly.
+陈雨欣: 好了好了。服务员，买单！今天我请客。|All right, all right. The bill, please! It's on me today.
+林安: 不不不，上次是你请的，这次我来！|No, no, no, you paid last time. My turn!
+王浩: 都别说了，我来！……我的手机呢？|Stop it, both of you, I'll get it! … Where's my phone?
+服务员: 不好意思，那位女士已经买单了。|Excuse me, that lady has already paid.
+苏菲: 你们说得真快，我就听懂了一半！下次你们请我，走吧！|You talk so fast, I only caught half of it! You can all treat me next time. Shall we go?
+## check
+? 陈雨欣觉得这家饭馆怎么样？|What does Chen Yuxin think of the restaurant?
+- 菜好，但是很贵|Good food, but expensive
++ 菜好，也不贵|Good food and not expensive
+- 菜不错，但是做得慢|Decent food, but slow
+= 这儿菜很好，也不贵. Place + 菜 + 很好 describes the restaurant through its food.
+? 王浩中午吃了什么？|What did Wang Hao have for lunch?
++ 两碗面|Two bowls of noodles
+- 一条鱼|A fish
+- 他没吃午饭|He had no lunch
+= 苏菲 guesses he skipped lunch, but he answers 吃了啊，吃了两碗面.
+? 林安为什么没吃鱼？|Why hasn't Alex had any fish?
+- 他不喜欢吃鱼|He doesn't like fish
+- 鱼做得不好吃|The fish wasn't tasty
++ 王浩吃得太快了|Wang Hao ate too fast
+= 你吃得太快了！我还没吃鱼呢！ By then the food was finished.
+? 最后是谁花的钱？|Who paid in the end?
+- 陈雨欣|Chen Yuxin
++ 苏菲|Sophie
+- 林安|Alex
+= The waiter says 那位女士已经买单了, and 苏菲 says 下次你们请我.
+## natural
+我来付钱。|我来吧，我来！|Let me get this!|我来 means "I'll do it". At the end of a meal nobody needs to mention money.
+我已经饱了，不能再吃了。|我吃好了，你们慢慢吃。|I'm done. You take your time.|What you say when you finish before the others. It's polite to say it and stay seated.
+王浩是吃得很快的人。|王浩吃饭特别快。|Wang Hao eats really fast.|Topic + comment: name the person, name the activity, then say what it's like.
+## fix
+他说汉语得很好。|他说汉语说得很好。/ 他汉语说得很好。|得 must follow a verb directly. Repeat the verb, or move the object to the front.
+王浩吃得快快。|王浩吃得很快。|After 得 a plain adjective needs 很, 太, 真 or 不.
+这家饭馆是菜很好。|这家饭馆菜很好。|Topic + comment needs no 是: 这家饭馆 (topic) 菜很好 (what about it).
+## translate
+You speak Chinese very well.|你汉语说得很好。/ 你说汉语说得很好。/ 你的汉语说得很好。/ 你中文说得很好。/ 你的中文说得很好。
+He eats too fast.|他吃得太快了。/ 他吃饭吃得太快了。/ 他吃得太快。
+This restaurant's fish is good. (Start with 这家饭馆)|这家饭馆鱼很好吃。/ 这家饭馆的鱼很好吃。/ 这家饭馆的鱼不错。/ 这家饭馆鱼做得很好。/ 这家饭馆的鱼做得很好。
+Last time you paid. This time it's on me.|上次你请的，这次我请。/ 上次是你请的，这次我请。/ 上次你请，这次我请。/ 上次是你请的，这次我来。
+Did you sleep well last night?|你昨天晚上睡得好吗？/ 昨天晚上你睡得好吗？/ 昨晚你睡得好吗？/ 昨天晚上睡得好不好？/ 昨晚睡得好吗？
+## culture
+Fighting over the bill|Among older family friends and business contacts, one person usually pays, and a short, loud argument over who gets the honour is part of the evening. The unspoken deal is that turns even out over time. Among students and young colleagues it's very common to split instead: people say AA, and one person pays and collects the rest by phone. Neither is rude. If someone says 我请客, thank them, offer once or twice, then let them pay and remember that next time is yours.
+## speak
+Recommend a restaurant you like: what it's called, what they cook well, whether it's expensive, and whether the food comes quickly.|我喜欢学校门口的老张面馆。那儿牛肉面做得很好，也不贵，一碗十八块。张阿姨做得很快，人也非常好。我们下次一起去吧！
+## write
+Write a short review of a meal: who you went with, what you ate, and what was good and bad.|昨天晚上我跟三个朋友去了一家新饭馆。鱼做得很好吃，肉也不错，但是菜上得有点儿慢。我们四个人花了两百块，不贵。
+## reading
+title: 我去过的饭馆：大鱼饭馆|Places I've eaten at: Big Fish|restaurant review
+昨天是星期五，我跟三个朋友去了大鱼饭馆。|Yesterday was Friday, and I went to Big Fish with three friends.
+饭馆在一个小商场的二楼，不大，但是坐着很舒服。|It's on the second floor of a small shopping centre. It isn't big, but it's comfortable.
+我们六点到的时候，门口有很多人在等，我们等了二十分钟。|When we got there at six a lot of people were waiting at the door. We waited twenty minutes.
+这家饭馆鱼最有名。鱼做得真不错，肉很多，也不太辣。|The place is best known for its fish, and it really is good: plenty of meat on it and not too spicy.
+牛肉一般，有点儿老。|The beef was so-so, a bit tough.
+面是自己做的，很好吃，我的朋友一个人吃了两碗。|The noodles are home-made and delicious. One friend ate two bowls by himself.
+茶不要钱，有红茶，也有绿茶。|Tea is free, black or green.
+服务员说话很客气，但是人太少，上菜上得有点儿慢。|The staff are polite, but there aren't enough of them, so the food is slow to arrive.
+我们四个人花了两百六十块，我觉得不贵。|The four of us spent 260 yuan, which I don't think is expensive.
+周末去的人，早点儿去，六点以后人很多！|If you go at the weekend, go early. It gets busy after six!
+## readcheck
+? 写的人觉得什么菜一般？|Which dish does the writer find only so-so?
+- 鱼|The fish
++ 牛肉|The beef
+- 面|The noodles
+= 牛肉一般，有点儿老. 老 is used for overcooked, tough meat.
+? 这家饭馆有什么不好？|What isn't so good about the restaurant?
+- 服务员不客气|The staff are rude
+- 鱼太辣了|The fish is too spicy
++ 上菜有点儿慢|The food is a bit slow to come
+= 上菜上得有点儿慢. The staff are polite, and the fish is 不太辣.
+? 写的人让大家周末怎么做？|What does the writer advise for weekends?
++ 早点儿去|Go early
+- 不要去|Don't go
+- 六点以后去|Go after six
+= 早点儿去，六点以后人很多.

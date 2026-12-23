@@ -1,0 +1,42 @@
+## goals
+Find your train, gate, carriage and seat
+Understand a delay announcement
+## scene
+You're at Hongqiao Station with an e-ticket for Suzhou. You've just found your gate when the board changes.
+## words
+车次|chēcì|n|train number|先看车次，再找检票口。|Look at the train number first, then find the gate.|车次和时间
+二等座|èrděngzuò|n|second-class seat|二等座一排五个人，一等座四个人。|There are five people to a row in second class and four in first.|买二等座, 一张二等座
+检票口|jiǎnpiàokǒu|n|ticket gate|检票口在二楼，A口在南边。|The gates are on the second floor. A gates are on the south side.|三号检票口
+车厢|chēxiāng|n|train carriage|我的座位在七号车厢。|My seat's in carriage seven.|几号车厢
+靠窗|kào chuāng|phr|by the window|我想要一个靠窗的座位。|I'd like a window seat.|靠窗的座位
+晚点|wǎndiǎn|v|to be running late (transport)|火车晚点了二十分钟。|The train's twenty minutes late.|飞机晚点, 晚点通知
+## reading
+title: 车票和晚点通知|Your ticket and a delay notice|ticket and notice
+电子客票信息|E-ticket information
+上海虹桥站到苏州站，车次：G7390|Shanghai Hongqiao to Suzhou. Train: G7390
+2026年10月17日，09:12开，09:40到|17 October 2026. Departs 09:12, arrives 09:40
+07车12F号，二等座，靠窗|Carriage 07, seat 12F, second class, window
+检票口：11A。票价：41元|Gate: 11A. Fare: 41 yuan
+请带好护照或者身份证，不用取纸票，刷证件就可以进站。|Please bring your passport or ID card. There's no need to collect a paper ticket: scan your ID to enter the station.
+检票在开车前十五分钟开始，开车前三分钟结束。|Ticket checks open fifteen minutes before departure and close three minutes before.
+车站通知：|Station announcement:
+各位旅客请注意，去苏州的G7390次列车，因为大雨，大约晚点二十五分钟。|Attention, passengers. Owing to heavy rain, train G7390 to Suzhou is running about twenty-five minutes late.
+检票口改到15B，新的开车时间请看大屏幕。|The gate has been changed to 15B. Please see the big screen for the new departure time.
+如果您不想等，可以在手机上改签今天别的车，不用另外付钱；也可以退票。|If you don't want to wait, you can change to another train today on your phone at no extra charge, or get a refund.
+请不要离检票口太远，注意听广播。谢谢！|Please don't go too far from the gate, and listen for announcements. Thank you!
+## readcheck
+? 现在应该去哪个检票口？|Which gate should you go to now?
+- 11A|11A
++ 15B|15B
+- 07|07
+= 检票口改到15B. 11A was the old gate and 07 is the carriage.
+? 这趟车大概几点开？|Roughly when will the train leave?
+- 九点十二分|9.12
+- 九点二十五分|9.25
++ 九点三十七分|9.37
+= 09:12 plus about 二十五分钟 makes about 9.37.
+? 你需要先取纸票吗？|Do you need to collect a paper ticket first?
++ 不需要，刷护照就行|No, just scan your passport
+- 需要，在11A取|Yes, at 11A
+- 需要，要另外付钱|Yes, and it costs extra
+= 不用取纸票，刷证件就可以进站.

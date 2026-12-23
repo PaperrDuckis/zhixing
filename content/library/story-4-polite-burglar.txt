@@ -1,0 +1,107 @@
+## scene
+Somebody is breaking into Luo Mei's noodle shop at night. He takes a little money, fixes something, and leaves a note. Then one night he takes nothing at all.
+## words
+小偷|xiǎotōu|n|thief, burglar|小偷从厨房的窗户进来，只拿走了一台电脑。|The burglar came in through the kitchen window and took nothing but a computer.|抓小偷, 一个小偷
+收银台|shōuyíntái|n|cash desk, till|请到收银台付钱。|Please pay at the cash desk.|收银台旁边, 在收银台
+纸条|zhǐtiáo|n|note, slip of paper|我在冰箱上给你留了一张纸条。|I left you a note on the fridge.|一张纸条, 写纸条
+水龙头|shuǐlóngtóu|n|tap, faucet|水龙头没关好，一晚上都在滴水。|The tap wasn't turned off properly and dripped all night.|关水龙头, 修水龙头
+报警|bàojǐng|v|to call the police|车不见了，你怎么还不报警？|Your car's gone. Why haven't you called the police yet?|马上报警, 打电话报警
+监控|jiānkòng|n|CCTV, security camera|小区门口有监控，可以看看是谁拿错了。|There's a camera at the gate; we can check who took it by mistake.|装监控, 看监控
+账本|zhàngběn|n|account book|爷爷的账本上连一根葱都记着。|Grandad's account book recorded every last spring onion.|一本账本, 看账本
+数目|shùmù|n|amount, figure|这个数目不对，少了三百。|This figure isn't right; it's three hundred short.|数目不对, 大数目
+外甥|wàisheng|n|nephew (sister's son)|我姐姐的儿子是我外甥。|My older sister's son is my nephew.|我外甥, 小外甥
+欠|qiàn|v|to owe|我还欠你一顿饭呢。|I still owe you a meal.|欠钱, 欠了很多
+会计|kuàijì|n|accountant; accounting|我们公司的会计每个月底都特别忙。|Our accountant is always extremely busy at the end of the month.|当会计, 找会计
+## reading
+title: 有礼貌的小偷|The Polite Burglar|story
+罗梅开了一家小面馆，十二张桌子，早上六点开门，晚上九点关门。|Luo Mei ran a small noodle shop: twelve tables, open at six in the morning, closed at nine at night.
+三月的一个早上，她发现收银台里少了二百六十块钱。里面原来有一千多。|One morning in March she found the till was two hundred and sixty yuan short. There had been more than a thousand in it.
+收银台上有一张纸条，字写得很整齐：|On the counter lay a note in very tidy handwriting:
+“对不起，拿了二百六十块。冰箱的门没关好，我帮您关上了。肉没坏，可以放心用。”|"Sorry, I took 260 yuan. The fridge door hadn't been closed properly, so I shut it. The meat is fine. You can safely use it."
+罗梅看了三遍。她先去看冰箱，再去看肉，最后才想起来应该生气。|Luo Mei read it three times. She checked the fridge, then she checked the meat, and only then did it occur to her that she ought to be angry.
+“报警啊！”外甥阿亮说。阿亮是她姐姐的儿子，二十三岁，在店里收钱。|"Call the police!" said Ah Liang. He was her nephew, her sister's son, twenty-three, and he took the money in the shop.
+罗梅想了想：“二百六，算了。警察来了，还得请他们吃面。”|Luo Mei thought about it. "Two hundred and sixty? Forget it. If the police come I'll have to give them noodles."
+她换了一把新锁。|She had a new lock put on.
+四月，小偷又来了。这次拿了三百，纸条上写着：|In April the burglar came back. This time he took three hundred, and the note said:
+“新锁不好，十秒钟就能打开，您被骗了。厨房的水龙头一直滴水，我修好了。水费很贵的。”|"Your new lock is no good. It opens in ten seconds. You've been cheated. The kitchen tap was dripping, so I fixed it. Water isn't cheap, you know."
+罗梅走进厨房。那个水龙头滴了两年，她找过三个师傅，都说要换新的。现在，一滴水都没有。|Luo Mei went into the kitchen. That tap had been dripping for two years. She'd had three plumbers in, and all of them said it needed replacing. Now there wasn't a drop.
+她站在那儿听了一会儿。厨房安静得让她有点儿不习惯。|She stood and listened for a while. The kitchen was so quiet it took some getting used to.
+那天晚上关门以前，她做了一件自己也觉得奇怪的事。她把一把坏了的椅子放在店中间，在上面贴了一张纸：“腿断了。”|Before closing that evening she did something that struck even her as strange. She stood a broken chair in the middle of the shop and stuck a piece of paper on it: "Leg's broken."
+她没有再换锁。换什么锁呢？反正都是十秒钟。|She didn't change the lock again. What would be the point? They'd all take him ten seconds.
+等了一个月，椅子好了。钱少了二百四。纸条上写：“修椅子应该收六十，已经减掉了。”|A month went by, and the chair was mended. Two hundred and forty was gone. The note said: "Mending the chair would normally be sixty. I've taken that off."
+后来她又拿出来一台不转的电风扇，一个走得太慢的钟，还有一个打不开的瓶子。|After that she put out an electric fan that wouldn't turn, a clock that ran slow, and a jar that wouldn't open.
+瓶子打开以后，纸条上写着：“这三样都不收钱。不过瓶子里的东西已经过期三年了，您别吃。”|When the jar had been opened, the note said: "No charge for these three. But what's in the jar went off three years ago. Please don't eat it."
+罗梅把这件事告诉了常来吃面的老警察，姓丁，快退休了。|Luo Mei told the whole story to an old policeman who often came in for noodles. His name was Ding and he was close to retiring.
+慢慢地，她知道了这个人的一些事。他不吃辣，因为有一次他用厨房剩下的面给自己做了一碗，辣椒一点儿都没动。他吃完以后把碗洗了，把筷子放回了原来的地方。|Little by little she learned a few things about him. He didn't eat spicy food: once he'd made himself a bowl of noodles from what was left in the kitchen, and the chilli hadn't been touched. Afterwards he'd washed the bowl and put the chopsticks back where they came from.
+那碗面，他在纸条上也写了：“素面一碗，九块。”|He'd put that on the note as well: "One bowl of plain noodles, 9 yuan."
+老丁一边吃一边听，听完把筷子放下，说：“我抓了三十年小偷，没见过收费这么合理的。”|Ding listened as he ate, and when she'd finished he put down his chopsticks. "Thirty years I've been catching thieves," he said, "and I've never come across one with such reasonable rates."
+他又说：“不过你还是装个监控吧。”|Then he added, "All the same, you should put in a camera."
+罗梅说好。监控买回来了，在盒子里放着，一直没装。|Luo Mei said she would. She bought the camera. It stayed in its box.
+阿亮很不高兴：“小姨，你这是在养小偷！”|Ah Liang wasn't pleased. "Auntie, you're practically keeping a pet thief!"
+“比养猫便宜。”罗梅说。|"Cheaper than a cat," said Luo Mei.
+八月的一个早上，收银台里的钱一分都没少。可是纸条还在，而且写得特别长。|One morning in August not a cent was missing from the till. But there was a note all the same, and an unusually long one.
+“老板，这次我没拿钱。我等水开的时候，看了看您放在下面的账本。对不起，看账本是我的习惯，我以前就是做这个的。”|"Boss, I didn't take any money this time. While I was waiting for the kettle, I had a look at the account book you keep under the counter. Forgive me, reading accounts is a habit. It used to be my job."
+“您的数目不对。从五月到现在，每个星期都少几百块，一共少了八千四百块左右。我只拿过八百。”|"Your figures don't add up. Since May there have been a few hundred missing every week, about 8,400 altogether. I have only ever taken 800."
+“还有一个小偷，他白天来。您应该认识他。”|"There is another thief. He comes in the daytime. I think you know him."
+罗梅坐下了。她看见纸条最后还有一行很小的字：“水我烧好了，您先喝点儿水再想。”|Luo Mei sat down. At the bottom of the note she noticed one more line, very small: "The water's boiled. Have something to drink before you think about it."
+白天碰收银台的人只有两个。一个是她自己。|Only two people touched the till in the daytime. One of them was herself.
+那天中午，店里坐满了人。罗梅在厨房煮面，从厨房的窗口看着外面的阿亮。|At noon that day the shop was full. Luo Mei cooked noodles in the kitchen and watched Ah Liang through the serving hatch.
+他笑着跟客人说话，他记得谁不吃香菜，谁要多放醋。他小时候，每个暑假都睡在她家的沙发上。|He was smiling and chatting with the customers. He remembered who didn't eat coriander and who wanted extra vinegar. When he was little he'd spent every summer sleeping on her sofa.
+晚上关门以后，她把账本放在桌子上，又放了两碗面，说：“坐。”|After closing she put the account book on the table, and two bowls of noodles beside it. "Sit," she said.
+阿亮看见账本，脸一下子白了。过了很久，他才说出来：他在网上借了钱，买了一辆摩托车，利息越来越多，他不敢告诉妈妈。|Ah Liang saw the book and went white. It was a long time before it came out: he'd borrowed money online to buy a motorbike, the interest kept growing, and he didn't dare tell his mother.
+“还欠多少？”|"How much do you still owe?"
+“一万二。”|"Twelve thousand."
+罗梅吃了一口面，说：“摩托车卖了。剩下的我先替你还，每个月从你工资里扣。这件事，你自己跟你妈说。”|Luo Mei took a mouthful of noodles. "Sell the bike. I'll pay off the rest for now, and it comes out of your wages every month. And you can tell your mother yourself."
+“小姨，你要报警吗？”|"Are you going to call the police, Auntie?"
+“我要是报警，”罗梅说，“得先说清楚我是怎么知道的。”|"If I called the police," said Luo Mei, "I'd have to explain how I found out."
+那天晚上，她没有放坏椅子，也没有放电风扇。她在收银台上留了一张纸，写了又改，改了又写，最后只有一句话：|That night she didn't put out a broken chair or an electric fan. She left a sheet of paper on the counter. She wrote it, changed it, and wrote it again, and in the end there was just one line:
+“本店找会计，每个星期两个下午，管饭。”|"This shop is looking for an accountant. Two afternoons a week, meals included."
+第二天早上，下面多了几个整齐的字：“白天我不敢来。”|The next morning there were a few tidy words underneath: "I don't dare come in the daytime."
+罗梅拿起笔，在下面写：“下午三点没有客人。”|Luo Mei picked up a pen and wrote below that: "At three in the afternoon there are no customers."
+九月过去了，没有人来。收银台里的钱没有再少过，水龙头也没有再坏过。罗梅有时候觉得，那个人可能已经离开这个城市了。|September passed, and nobody came. No more money went missing from the till, and the tap stayed mended. Sometimes Luo Mei thought he must have left the city.
+十月的一个下午，三点零五分，外面下着雨，进来了一个男人。|One rainy afternoon in October, at five past three, a man came in.
+他五十多岁，很瘦，衬衫是旧的，但是很干净。他在门口站了一会儿，先看了一眼冰箱的门，又听了听厨房。|He was in his fifties, very thin, in a shirt that was old but clean. He stood in the doorway for a moment. He glanced at the fridge door, and then he listened to the kitchen.
+罗梅正在擦桌子。她没有抬头，只问：“吃什么？”|Luo Mei was wiping tables. She didn't look up. "What'll you have?" she asked.
+“一碗牛肉面。”他说，“少放点儿盐，行吗？”|"Beef noodles," he said. "Easy on the salt, if that's all right."
+“行。先坐吧。”她把账本从收银台下面拿出来，放在他前面，像放一双筷子一样，“面要等十分钟，您没事的话，可以随便看看。”|"All right. Have a seat." She took the account book from under the counter and set it down in front of him as if it were a pair of chopsticks. "It'll be ten minutes. If you've nothing to do, feel free to have a look."
+男人的手在桌子上放了很久。然后他从口袋里拿出一支笔，还有八百块钱。|The man's hand lay on the table for a long time. Then from his pocket he took a pen, and eight hundred yuan.
+罗梅把钱数了一遍，抽出六十，还给他。|Luo Mei counted the money, took out sixty, and gave it back to him.
+“椅子修得不错。”她说。|"You made a good job of the chair," she said.
+## readcheck
+? 第一次被偷以后，罗梅为什么没有报警？|Why doesn't Luo Mei call the police the first time?
+- 她认识那个小偷|She knew the thief
++ 她觉得钱不多，太麻烦|She thought it was a small sum and too much bother
+- 阿亮让她别报警|Ah Liang told her not to
+= 二百六，算了。警察来了，还得请他们吃面. It was Ah Liang who told her to call them.
+? 罗梅为什么把坏椅子放在店中间？|Why does she put the broken chair in the middle of the shop?
++ 她想让小偷帮她修|She wants the burglar to mend it
+- 她想让小偷摔倒|She wants the burglar to trip over it
+- 她想把它扔掉|She wants to throw it out
+= He had already fixed the tap, so she leaves the chair out with a note saying what's wrong with it.
+? “比养猫便宜”这句话说明罗梅：|"Cheaper than a cat" shows that Luo Mei:
+- 不喜欢动物|dislikes animals
+- 觉得阿亮花钱太多|thinks Ah Liang spends too much
++ 已经不把小偷当坏人看了|no longer sees the burglar as a bad person
+= She has bought the camera but never puts it up. She jokes about him the way you'd talk about a useful animal around the house.
+? 小偷怎么发现还有另一个小偷？|How does the burglar find out about the other thief?
+- 他白天在店里看见的|He saw it in the shop during the day
+- 警察老丁告诉他的|Ding the policeman told him
++ 他看了账本，发现数目不对|He read the account book and saw the figures were wrong
+= 看账本是我的习惯，我以前就是做这个的…您的数目不对.
+? 罗梅从厨房窗口看阿亮的时候，心情怎么样？|How does Luo Mei feel as she watches Ah Liang through the hatch?
++ 很难过，因为她很疼这个孩子|Sad, because she's fond of the boy
+- 很放心，因为他工作认真|Relieved, because he works well
+- 很生气，想马上让他走|Furious, and ready to sack him
+= The text doesn't name a feeling. It shows her remembering him asleep on her sofa every summer, just after she has realised he is the thief.
+? 罗梅为什么说“下午三点没有客人”？|Why does she write "At three in the afternoon there are no customers"?
+- 她想告诉他店里生意不好|To tell him business is bad
++ 她想让他放心地来|So that he'll feel safe to come
+- 她想那个时候休息|Because she wants to rest then
+= He wrote 白天我不敢来, and she answers with a time when nobody will see him.
+? 最后罗梅为什么还给他六十块？|Why does she give him back sixty yuan at the end?
+- 她数错了|She counted wrong
+- 那是面的价钱|That's the price of the noodles
++ 那是修椅子的钱，她想公平|It's for mending the chair, and she wants to be fair
+= In May he had taken sixty off for the chair. She pays him in his own way, and it also tells him she knows exactly who he is.
+## speak
+Did Luo Mei do the right thing about her nephew and about the burglar? Give your opinion with reasons.|我觉得她对阿亮做得很好。她没有报警，可是也没有当作什么都没发生，他得自己还钱，还得自己告诉妈妈。对那个小偷，我就不太确定了。他很有礼貌，可是偷东西就是偷东西。不过，要是没有人给他机会，他可能永远只能晚上出来。

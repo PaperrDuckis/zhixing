@@ -13,6 +13,7 @@ export const NAMES = {
   上海: 'Shànghǎi', 北京: 'Běijīng', 杭州: 'Hángzhōu', 苏州: 'Sūzhōu', 宁波: 'Níngbō', 厦门: 'Xiàmén', 成都: 'Chéngdū', 哈尔滨: "Hā'ěrbīn",
   芝加哥: 'Zhījiāgē', 浦东: 'Pǔdōng', 虹口: 'Hóngkǒu', 外滩: 'Wàitān', 西湖: 'Xī Hú', 长城: 'Chángchéng', 故宫: 'Gùgōng', 南京: 'Nánjīng', 西安: "Xī'ān",
   广州: 'Guǎngzhōu', 深圳: 'Shēnzhèn', 美国: 'Měiguó', 法国: 'Fǎguó', 巴黎: 'Bālí', 英国: 'Yīngguó', 英语: 'Yīngyǔ', 同济大学: 'Tóngjì Dàxué', 旁白: 'pángbái', 春节: 'Chūnjié', 微信: 'Wēixìn', 支付宝: 'Zhīfùbǎo',
+  中国: 'Zhōngguó', 中文: 'Zhōngwén', 英文: 'Yīngwén', 汉语: 'Hànyǔ', 法语: 'Fǎyǔ', 日语: 'Rìyǔ', 日本: 'Rìběn', 韩国: 'Hánguó', 德国: 'Déguó', 亚洲: 'Yàzhōu', 欧洲: 'Ōuzhōu', 四川: 'Sìchuān', 云南: 'Yúnnán', 东京: 'Dōngjīng', 纽约: 'Niǔyuē', 广东: 'Guǎngdōng', 台湾: 'Táiwān', 香港: 'Xiānggǎng', 重庆: 'Chóngqìng', 长江: 'Chángjiāng', 黄河: 'Huánghé', 黄浦江: 'Huángpǔ Jiāng', 淮海路: 'Huáihǎi Lù', 南京路: 'Nánjīng Lù', 人民广场: 'Rénmín Guǎngchǎng', 陆家嘴: 'Lùjiāzuǐ', 端午节: 'Duānwǔjié', 中秋节: 'Zhōngqiūjié', 国庆节: 'Guóqìngjié',
 }
 
 /** strip the syllabus's sense digits and optional brackets: 会1→会, 有（一）点儿→有点儿, 没（有）→没有 */
@@ -55,6 +56,8 @@ export class Lang {
     this.ctx = fs.readdirSync(path.join(ROOT, 'content/readings')).flatMap(f => read('content/readings/' + f).split('\n')).map(l => l.split('|').map(s => s.trim())).filter(l => l.length === 3)
     this.py = new Map() // multi-char reading overrides
     for (const [k, v] of Object.entries(NAMES)) this.py.set(k, v)
+    for (const [k, v] of Object.entries({ 点儿: 'diǎnr', 好好儿: 'hǎohāor', 天天: 'tiāntiān', 哪个: 'nǎge', 这个: 'zhège', 那个: 'nàge', 女人: 'nǚrén' })) this.py.set(k, v)
+    this.words.set('点儿', 1); this.words.set('好好儿', 1); this.words.set('天天', 1)
     for (const [k, v] of Object.entries(extra)) if ([...k].length > 1) this.py.set(k, v)
     // words the greedy lexicon glues together wrongly in running text
     for (const w of ['多种', '个人', '上来', '天下', '中的', '还给', '有时', '开花', '上学', '好听']) if (!['上来', '有时', '开花', '上学', '好听'].includes(w)) this.words.delete(w)
@@ -90,7 +93,10 @@ export class Lang {
     for (const [frag, c, p] of this.ctx) if (text.includes(frag)) { if ([...c].length > 1 || !syl) force = { ...force, [c]: p }; else syl[[...text.slice(0, text.indexOf(frag) + frag.indexOf(c))].length] = p }
     const pinned = new Set(this.ctx.filter(([f, c]) => text.includes(f) && [...c].length === 1).map(([f, c]) => [...text.slice(0, text.indexOf(f) + f.indexOf(c))].length))
     let before = ''
-    return this.segment(text).map(w => { const r = one.call(this, w); before = w; return r })
+    const out = this.segment(text).map(w => { const r = one.call(this, w); before = w; return r })
+    // doubled verbs: the second syllable is light (看看 kànkan)
+    for (let k = 0; k < out.length; k++) { const [w, p] = out[k]; if (!DOUBLE.has([...w][0])) continue; if ([...w].length === 1 && out[k + 1]?.[0] === w) { out.splice(k, 2, [w + w, p + bare(p)]) } else if ([...w].length === 2 && w[0] === w[1]) { const h = p.replace(/[\s']/g, ''); out[k] = [w, h.slice(0, h.length / 2) + bare(h.slice(h.length / 2))] } }
+    return out
     function one(w) {
       const L = [...w].length, start = i; i += L
       if (!HAN.test(w)) return [w]
@@ -112,6 +118,8 @@ export class Lang {
     }
   }
 }
+const DOUBLE = new Set('看试听说想等走问找尝聊谈用写读坐玩学笑穿洗逛猜算查帮练讲转歇摸闻停数动量翻教')
+const bare = p => [...p].map(c => MARKS[c]?.[0] ?? c).join('')
 const FREE = /^([我你您他她它咱]们?|大家|谁|林安|陈雨欣|雨欣|王浩|苏菲|刘杰|李老师|张阿姨|周经理|陈叔叔|还|也|都|就|总|又|再|不|没|没有|要|想|会|能|可以|今天|明天|昨天|现在|以后|可能|正在|在|应该|需要|所以|但是|可是|那|一定)$/
 export function joinSyl(p) {
   let out = ''

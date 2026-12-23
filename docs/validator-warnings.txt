@@ -1,0 +1,9 @@
+f01 story: 14% above level: 马 妈 声 得
+f02 story: 15% above level: 地铁 兔子 饿 肚子
+f03 story: 16% above level: 陈 身 欣 心 意思
+f04 story: 20% above level: 护照 努 士 哦 绿
+f07 story: 11% above level: 汤 草 头 火 炒 烤 菜单
+f08 story: 16% above level: 页 懂 遍 慢 意思 先
+h1-04 reading: 17% above level: 牛 肉 面 碗 门
+h1-05 哪个: tone differs: nǎge vs nǎgè
+h4-08 袋子: tone differs: dàizi vs dàizǐ
