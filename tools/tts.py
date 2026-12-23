@@ -45,7 +45,7 @@ def lexicons(models):
 def voice(who):
     if not who: return VOICES['narrator']
     if who in VOICES['cast']: return VOICES['cast'][who]
-    male = who in VOICES['male'] or bool(re.search(r'大爷|大叔|叔|先生|师傅|小伙|男|总$|厂长|司机|保安|教练|房东|爸|哥|弟', who))
+    male = who in VOICES['male'] or who not in VOICES['female'] and bool(re.search(r'大爷|大叔|叔|先生|师傅|小伙|男|总$|厂长|司机|保安|教练|房东|爸|哥|弟', who))
     pool = VOICES['pool_m'] if male else VOICES['pool_f']
     return pool[int(hashlib.md5(who.encode()).hexdigest(), 16) % len(pool)]
 

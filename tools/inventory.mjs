@@ -50,7 +50,7 @@ Written one at a time:
 |---|---|
 ${E.map(row).join('\n')}
 
-Generated from ${words.toLocaleString('en-US')} words and their example sentences: recognition, listening, production, pinyin, tones, word order, gap filling, dictation, matching and handwriting. One item per word for each of the six flashcard skills would already be ${(words * 6).toLocaleString('en-US')}. These are templates over reviewed sentences, so they're counted separately and not claimed as written exercises.
+Generated from ${words.toLocaleString('en-US')} words and their example sentences: recognition, listening, production, pinyin, tones, word order, gap filling, dictation, matching and handwriting. One item per word for each of the four review skills would already be ${(words * 4).toLocaleString('en-US')}. These are templates over reviewed sentences, so they're counted separately and not claimed as written exercises.
 `)
 const names = ['Foundations', 'HSK 1', 'HSK 2', 'HSK 3', 'HSK 4'], gt = new Map(gr.map(g => [g.id, g.title ?? g.id]))
 fs.writeFileSync('docs/CURRICULUM_MAP.md', `# Curriculum map

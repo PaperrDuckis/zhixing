@@ -31,6 +31,6 @@ IndexedDB (Dexie)  ⇄  optional Supabase table `records`
 
 **Updates.** The service worker keeps the old version until the learner taps "Update". Study data is in IndexedDB, which updates don't touch. Schema changes go through Dexie versions.
 
-**Offline.** The first visit stores the app, lessons, dictionary and stroke order (about 16 MB, a third of that over the network). Audio is stored as it's played, or in packs from Settings.
+**Offline.** The first visit stores the app, lessons, dictionary and stroke order (about 19 MB, a third of that over the network). Audio is stored as it's played, or in packs from Settings.
 
 **Adding content** needs no code: write a text file as described in CONTENT_STANDARDS.md, run `npm run content`, fix what the validator reports, then `npm run audio`.

@@ -1,5 +1,5 @@
 # Putting it online
-The build is a folder of static files, about 16 MB plus roughly 350 MB of audio. An iPhone needs it on an `https` address to install it.
+The build is a folder of static files, about 19 MB plus roughly 350 MB of audio. An iPhone needs it on an `https` address to install it.
 
 ## GitHub Pages (recommended, free)
 1. Create a repository and push this folder to `main`. Then run `sh tools/push-audio.sh`, which puts the audio on a separate branch called `audio`. Without it the app works but speaks with the device's voice.
