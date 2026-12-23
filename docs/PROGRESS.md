@@ -24,4 +24,4 @@ Words used here: **tested** has an automated test or was checked in a browser. *
 | Sync between devices | Needs a service | Supabase project |
 | AI tutor | Needs a service | Anthropic key. Works without it as a prompt to copy |
 | Audio | See TEST_REPORT.md | Missing clips use the device's Mandarin voice |
-| Published on the web | Not done | Needs a repository or host |
+| Published on the web | GitHub Pages | https://paperrduckis.github.io/zhixing/ , rebuilt by every push to `main` |
