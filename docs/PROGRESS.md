@@ -7,7 +7,7 @@ Words used here: **tested** has an automated test or was checked in a browser. *
 | Word and grammar coverage | Tested | 2,026 of 2,026 words, 339 of 339 grammar items; COVERAGE_REPORT.md |
 | 250 conversations | Tested | Every turn reachable, every path ends. One played to its end in the browser test |
 | Stories, everyday texts, listening library | Tested | Format and questions by the validator |
-| Placement, up to eleven skills scored separately | Tested | Handwriting and speaking are optional; speaking is self-rated. A thin sample per skill: a starting point, not a certificate |
+| Placement, up to nine skills scored separately | Tested | Handwriting and speaking are optional; speaking is self-rated. A thin sample per skill: a starting point, not a certificate |
 | Daily plan, recovery / structured / immersion paths | Tested | |
 | Spaced review, four skills per word | Tested | FSRS |
 | Lessons, exercises, grading, mistake notebook | Tested | |
