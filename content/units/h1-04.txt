@@ -1,0 +1,98 @@
+## goals
+Order a meal and say what you want to drink
+Use measure words for bowls, cups and pieces
+Say what you want (要) and what you'd like to do (想)
+## scene
+It's Alex's first evening on campus. 王浩 takes him to 老张面馆, the noodle place by the gate, where 张阿姨 decides she likes him.
+## words
+吃|chī|v|to eat|你想吃什么？我请你。|What do you want to eat? It's on me.|吃饭, 吃面条儿, 好好吃
+喝|hē|v|to drink|我不喝咖啡，我喝水。|I don't drink coffee, I drink water.|喝水, 喝茶
+饭|fàn|n|meal; cooked rice|妈妈做的饭很好吃。|The food my mum makes is delicious.|吃饭, 做饭
+菜|cài|n|dish; vegetables|这个菜叫什么名字？|What's this dish called?|中国菜, 点菜, 做菜
+米饭|mǐfàn|n|cooked rice|我要一碗米饭和一个菜。|I'd like a bowl of rice and one dish.|一碗米饭, 吃米饭
+面条儿|miàntiáor|n|noodles|这家店的面条儿很有名。|This shop's noodles are well known.|一碗面条儿, 做面条儿
+饺子|jiǎozi|n|dumplings|王浩一个人吃了三十个饺子。|Wang Hao ate thirty dumplings by himself.|包饺子, 吃饺子
+包子|bāozi|n|steamed stuffed bun|早上我买了两个包子。|I bought two steamed buns this morning.|肉包子, 一个包子
+鸡蛋|jīdàn|n|egg|我每天早上吃一个鸡蛋。|I eat an egg every morning.|一个鸡蛋, 吃鸡蛋
+牛奶|niúnǎi|n|milk|孩子不爱喝牛奶。|The child doesn't like drinking milk.|一杯牛奶, 喝牛奶
+茶|chá|n|tea|请喝茶，小心，很热。|Have some tea. Careful, it's hot.|一杯茶, 中国茶
+水|shuǐ|n|water|请给我一杯水。|A glass of water, please.|一杯水, 热水
+好吃|hǎochī|adj|tasty|阿姨，您做的面太好吃了！|Auntie, your noodles are so good!|很好吃, 不好吃
+要|yào|v|to want; to need|您要大碗还是小碗？|Would you like a large bowl or a small one?|我要这个, 不要
+想|xiǎng|v|would like to; to think|我想去外面吃饭。|I'd like to go out to eat.|想吃, 想去
+饭店|fàndiàn|n|restaurant; hotel|学校外边有很多小饭店。|There are lots of little restaurants outside the campus.|小饭店, 去饭店
+## story
+张阿姨: 你们好！吃点儿什么？|Hello! What'll you have?
+王浩: 张阿姨好！我要一碗牛肉面。|Hi, Auntie Zhang! I'd like a bowl of beef noodles.
+张阿姨: 好。这个同学呢？|Right. And this young man?
+林安: 我……我想吃饺子。有饺子吗？|I… I'd like dumplings. Do you have dumplings?
+张阿姨: 有！你要多少？|We do! How many do you want?
+林安: 我要一个。|I'd like one.
+张阿姨: 一个？一个太少了！|One? One's far too few!
+王浩: 阿姨，他要一碗，不是一个。|Auntie, he wants a bowl, not one dumpling.
+林安: 对，对，一碗。谢谢。|Yes, yes, a bowl. Thank you.
+张阿姨: 你们喝什么？有茶，有水。|What will you drink? There's tea, there's water.
+林安: 我喝茶，他喝水。|I'll have tea and he'll have water.
+张阿姨: 你是哪国人？你的汉语很好！|What country are you from? Your Chinese is very good!
+林安: 我是美国人。我的汉语不太好。|I'm American. My Chinese isn't great.
+张阿姨: 没关系，多来吃饭，多说话！|Never mind. Come and eat more, and talk more!
+## check
+? 林安想吃什么？|What does Alex want to eat?
+- 牛肉面|Beef noodles
++ 饺子|Dumplings
+- 米饭|Rice
+= He says 我想吃饺子. The beef noodles are 王浩's order.
+? 张阿姨为什么说“太少了”？|Why does Auntie Zhang say "too few"?
++ 林安说他要一个饺子|Alex said he wanted one dumpling
+- 店里没有饺子了|The shop has run out of dumplings
+- 王浩不吃饭|Wang Hao isn't eating
+= Alex says 我要一个, literally "one (dumpling)". The measure word decides the meaning: 一碗 is a bowl.
+? 谁喝水？|Who has water?
+- 林安|Alex
+- 张阿姨|Auntie Zhang
++ 王浩|Wang Hao
+= 林安 says 我喝茶，他喝水. 他 is 王浩.
+? 林安说他的汉语怎么样？|What does Alex say about his Chinese?
+- 非常好|It's excellent
++ 不太好|It's not very good
+- 他不会说汉语|He can't speak Chinese
+= He answers the compliment with 我的汉语不太好, a normal modest reply.
+## natural
+你想吃什么？|吃点儿什么？|What would you like to eat?|What a restaurant owner actually says. 点儿 makes it light and friendly.
+我要买单。|阿姨，买单！|The bill, please!|At a small restaurant you simply call it out. At a formal one, catch a waiter's eye and say 你好，买单.
+## fix
+我想要一杯米饭。|我想要一碗米饭。|Rice comes in a bowl (碗), drinks in a cup (杯).
+我很想喝二杯茶。|我很想喝两杯茶。|Before a measure word, "two" is 两.
+你要不要茶吗？|你要不要茶？/ 你要茶吗？|要不要 already makes it a question, so drop 吗.
+## translate
+I'd like a bowl of noodles.|我想要一碗面条儿。/ 我要一碗面条儿。/ 我想要一碗面。/ 我要一碗面。
+What would you like to drink?|你想喝什么？/ 你要喝什么？/ 您想喝什么？
+Do you have milk?|有牛奶吗？/ 你们有牛奶吗？/ 有没有牛奶？
+This dish is delicious.|这个菜很好吃。/ 这个菜真好吃。/ 这个菜太好吃了。
+## culture
+Calling someone 阿姨|Students often call the woman who runs a small restaurant 阿姨, "auntie". It is warm, not familiar. The same goes for 叔叔 with a man of your parents' age. Judge by age and setting: a woman in her thirties may not thank you for 阿姨, and in shops or on apps many people now just say 你好 or 老板. In a formal restaurant, call staff with 你好 or 服务员.
+## speak
+You're at 老张面馆. Greet the owner, order something to eat and something to drink, and say thank you.|阿姨，您好！我想要一碗牛肉面，不要太多。我还要一杯茶。谢谢您！
+## write
+Text 王浩: say you're hungry-ish and ask if he wants to go out for dumplings tonight.|王浩，今天晚上你想吃什么？我想去外面吃饺子。你去吗？
+## reading
+title: 老张面馆的菜单|The menu at Lao Zhang's|menu
+老张面馆|Lao Zhang's Noodle House
+牛肉面，一碗十八块。|Beef noodles, 18 yuan a bowl.
+鸡蛋面，一碗十二块。|Egg noodles, 12 yuan a bowl.
+饺子，十五个二十块。|Dumplings, 20 yuan for fifteen.
+包子，一个两块。早上有，下午没有。|Steamed buns, 2 yuan each. Mornings only, none in the afternoon.
+米饭，一碗一块。|Rice, 1 yuan a bowl.
+茶，不要钱！|Tea: free!
+我们早上七点开门，星期天休息。|We open at seven in the morning. Closed Sundays.
+## readcheck
+? 一碗鸡蛋面和一碗米饭多少钱？|How much are egg noodles plus a bowl of rice?
+- 十二块|12 yuan
+- 十九块|19 yuan
++ 十三块|13 yuan
+= 十二块 for the noodles plus 一块 for the rice.
+? 什么时候不能吃包子？|When can't you get steamed buns?
++ 下午|In the afternoon
+- 早上八点|At eight in the morning
+- 早上九点|At nine in the morning
+= 早上有，下午没有.

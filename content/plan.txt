@@ -1,0 +1,81 @@
+# id | title zh | title en | story episode (what happens) | grammar ids
+f01|声调|The four tones|Alex practises names on the plane with a seatmate|
+f02|声母（一）|Initials I: b p m f d t n l g k h|Sounding out the airport signs|
+f03|声母（二）|Initials II: j q x / zh ch sh r / z c s|Saying 陈雨欣's name correctly|
+f04|韵母|Finals and ü|女 or 努? A mix-up at passport control|
+f05|变调|Tone changes: 3-3, 一, 不|你好 and why it isn't nǐ hǎo|
+f06|拼音规则|Reading and typing pinyin|Typing a first message to 王浩|
+f07|笔画和部首|Strokes, components, radicals|Reading a menu by its radicals|
+f08|课堂用语|Classroom and survival phrases|Asking 李老师 to slow down|
+h1-01|你好，上海|Hello, Shanghai|Alex lands at Pudong; 王浩 meets him at the airport|word-order shi ma-questions
+h1-02|这是我朋友|This is my friend|王浩 introduces Alex to 陈雨欣 and Sophie at the dorm|de-possession question-words
+h1-03|几点上课？|What time is class?|First day; Alex checks his timetable with 李老师|time-date time-place-order
+h1-04|吃点儿什么？|What would you like to eat?|First dinner at 张阿姨's restaurant|xiang-yao measure-words
+h1-05|多少钱？|How much is it?|Buying a desk lamp, cups and fruit near campus|numbers-money er-liang
+h1-06|在哪儿？|Where is it?|Alex gets lost looking for the library shop and asks for directions|zai-location you location-words
+h1-07|我家有四口人|There are four in my family|陈雨欣 and Alex swap family photos|ye-dou-hai hen-adj
+h1-08|你会开车吗？|Can you drive?|The friends compare what they can and can't do|hui-neng-keyi a-not-a
+h1-09|他在做什么？|What's he doing?|Alex phones 王浩 and everyone is busy|zai-progressive ne-ba
+h1-10|我不太舒服|I don't feel well|Alex catches a cold and stays home from class|bu-mei you-yidianr
+h1-11|昨天你去哪儿了？|Where did you go yesterday?|Recounting a trip to the cinema|le-completed double-object
+h1-12|周末见！|See you at the weekend!|A rainy day changes the weekend plan; new friends, new routine|le-change serial-verbs buyao
+h2-01|坐地铁|Taking the metro|Alex takes Line 10 alone and boards the wrong way|result-1 prep-2
+h2-02|外卖到了|The delivery is here|Ordering delivery; the rider can't find the building|direction-1 particles-2
+h2-03|试试这条裤子|Try these trousers|Shopping with Sophie|redup-verb redup-adj
+h2-04|这家饭馆不错|This place is good|Dinner out with friends; who pays?|de-manner topic-predicate
+h2-05|哪里疼？|Where does it hurt?|A trip to the clinic and the pharmacy|bie duration
+h2-06|我想请个假|I'd like to ask for leave|Arranging an appointment with 李老师|yinwei-suoyi de-three
+h2-07|你去过吗？|Have you been?|Planning the first trip to Hangzhou|guo haishi-huozhe
+h2-08|我最喜欢打篮球|Basketball is my favourite|Hobbies; Alex joins 王浩's team|bi jiang-le
+h2-09|我听错了|I misheard|Alex does the wrong homework|suiran-danshi approx-1
+h2-10|生日快乐|Happy birthday|A surprise party for 陈雨欣|shi-de causative-1
+h2-11|去朋友家做客|Visiting a friend's home|Alex meets 陈叔叔 and brings a gift|zhe haishi-ba
+h2-12|到了就告诉我|Tell me when you arrive|A day trip; everyone messages to coordinate|yi-jiu direction-1
+h2-13|考试以前|Before the exam|Study group in the classroom|meiyou-compare duration
+h2-14|路上小心|Take care on the road|Alex sees Sophie off at the airport for a short trip home|jiang-le prep-2
+h2-15|过年|Chinese New Year|Spring Festival with 陈雨欣's family|shi-de zhe
+h2-16|第一年|My first months|Alex looks back on his first term in a diary|suiran-danshi guo
+h3-01|找房子|Looking for a flat|Alex and 王浩 view apartments with an agent|existential-3 measure-3
+h3-02|搬家|Moving in|Moving day; what goes where|ba result-2
+h3-03|谁该打扫？|Whose turn is it?|A row over cleaning, and a chore list|modal-3 rhetorical-1
+h3-04|面试|The interview|Alex interviews with 周经理|xian-ranhou zhidao-renshi
+h3-05|开一张银行卡|Opening a bank account|Forms, passport, phone number|ba weile
+h3-06|没赶上高铁|Missing the high-speed train|Alex and 陈雨欣 miss a train to Suzhou|cai-jiu potential-1
+h3-07|我要退货|I want to return this|A faulty rice cooker|bei direction-2
+h3-08|请假和健康|Leave and health|Alex is in hospital overnight; friends visit|you-zai duration
+h3-09|锻炼身体|Getting fit|Signing up for badminton and a 5k|yuelaiyue verb-copy
+h3-10|四季|Four seasons|Weather, clothes, and homesickness|compare-2 you-you
+h3-11|留学计划|Study plans|Career talk with 李老师|ruguo-jiu juede-renwei
+h3-12|文化误会|A cultural misunderstanding|Alex takes a polite "maybe" literally|question-any adverbs-3
+h3-13|小组作业|The group project|Presentation on city wildlife; nobody has done their part|yibian budan-erqie
+h3-14|动物园|A day at the zoo|Pandas, and Sophie loses her phone|existential-3 degree-1
+h3-15|晚会|The gala|The class puts on a show|xiangdui-prep huozhe-huozhe
+h3-16|第一天上班|First day at work|Internship begins; 刘杰 shows Alex around|separable-verbs prep-3
+h3-17|邻居|The neighbours|Noise, a borrowed spoon, and a friendship|gang-gangcai yihou-houlai
+h3-18|北京旅行|A trip to Beijing|Museums, history and a lost suitcase|zhiyou-cai kan-kanjian
+h3-19|怎么了？|What's wrong?|陈雨欣 is unhappy; Alex learns to listen|zhiyao-jiu fixed-3
+h3-20|决定|The decision|Alex is offered a longer internship|compare-2 shi-de-2
+h4-01|第一次会议|The first meeting|Alex takes minutes and misunderstands an action item|shouxian-qici ba-2
+h4-02|市场调查|Market research|Surveying customers at a mall|fractions approx-4
+h4-03|广告方案|The ad campaign|Two teams, two ideas for selling a thermos|bushi-ershi bujin-erqie
+h4-04|做报告|Giving a presentation|Alex presents data and freezes|lian-dou adverbs-4
+h4-05|供应商|The supplier|A phone call with a factory in Ningbo|youyu-yinci passive-2
+h4-06|能不能再快一点儿？|Can it be any faster?|Negotiating a deadline|fouze yaoshi
+h4-07|不同意见|Differing opinions|Disagreeing with 周经理 without losing face|jinguan-raner buguo-3
+h4-08|客户投诉|A customer complaint|A broken shipment and an angry client|jiran nandao
+h4-09|加班|Overtime|Work–life balance, and 刘杰's burnout|x-jiu-x degree-2
+h4-10|同事聚餐|Team dinner|Toasts, seating and saying no to a drink|colloquial-4 freq-4
+h4-11|陈叔叔的店|Uncle Chen's shop|Rent goes up; should he move online?|buguan-wulun causative-shi
+h4-12|直播卖货|Selling by livestream|Alex and 陈雨欣 help the shop go online|shenzhi hao-purpose
+h4-13|环境保护|The environment|A volunteer day by the river|suizhe-prep yifangmian
+h4-14|中美文化比较|Comparing cultures|A talk at 陈雨欣's university|buru-xiangbi ji-you
+h4-15|手机和生活|Phones and life|A weekend without phones|bushi-jiushi x-shi-x
+h4-16|健康生活|Healthy living|王浩 quits smoking; 张阿姨 has advice|weile-er double-negation
+h4-17|职业规划|Career planning|A job fair, and too many options|jishi-ye zai-fangmian
+h4-18|租房纠纷|A dispute with the landlord|The deposit isn't returned|formal-4 potential-liao
+h4-19|旅行意外|Travel trouble|A typhoon strands the group in Xiamen|laideji yushi
+h4-20|爱情和婚姻|Love and marriage|王浩's cousin's wedding; everyone gets asked|bu-ye adverbs-4
+h4-21|艺术与历史|Art and history|A museum evening with 李老师|formal-4 weile-yinwei
+h4-22|最后的项目|The last project|The product launch|x-shi-x freq-4
+h4-23|告别|Goodbyes|Farewell dinner at 张阿姨's|colloquial-4 jishi-ye
+h4-24|再见，上海|Until next time, Shanghai|Pudong again, a year later|double-negation shenzhi

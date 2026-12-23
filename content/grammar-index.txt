@@ -1,0 +1,128 @@
+# id | level | title
+word-order|1|Basic word order: subject + verb + object
+shi|1|是 linking nouns
+hen-adj|1|很 + adjective (no 是)
+ma-questions|1|吗 yes/no questions
+question-words|1|Question words stay in place: 什么 谁 哪儿 几 怎么
+a-not-a|1|A-not-A questions
+bu-mei|1|不 vs 没(有)
+you|1|有: having and existing
+zai-location|1|在: being somewhere
+location-words|1|Location words: 上 下 里 外 前 后 左 右
+de-possession|1|的: possession and description
+measure-words|1|Measure words
+numbers-money|1|Numbers and money
+er-liang|1|二 vs 两
+time-date|1|Dates and clock time
+time-place-order|1|Where time and place go
+ye-dou-hai|1|也, 都, 还
+le-completed|1|了 after the verb: completed actions
+le-change|1|了 at the end: a new situation
+zai-progressive|1|在 / 正在 … 呢: in progress
+hui-neng-keyi|1|会 vs 能 vs 可以
+xiang-yao|1|想 vs 要
+ne-ba|1|呢 and 吧
+serial-verbs|1|Verbs in series: 去…做…
+double-object|1|Two objects: 给他书
+you-yidianr|1|有点儿 vs 一点儿
+buyao|1|不要: telling someone not to
+redup-verb|2|Verb reduplication: 看看, 试一试
+redup-adj|2|Adjective reduplication: 慢慢, 高高兴兴
+guo|2|过: experience (and 了 vs 过)
+zhe|2|着: ongoing state
+result-1|2|Result complements: 完 懂 错 好 会
+direction-1|2|Direction complements: 进来, 拿出去
+de-manner|2|得: how well something is done
+duration|2|Duration: how long
+bi|2|比 comparisons
+meiyou-compare|2|没有 comparisons: not as … as
+shi-de|2|是…的: when, where, how
+haishi-huozhe|2|还是 vs 或者
+yinwei-suoyi|2|因为…所以…
+suiran-danshi|2|虽然…但是…
+yi-jiu|2|一…就…: as soon as
+jiang-le|2|快要…了: about to
+causative-1|2|请 / 叫 / 让 someone do
+prep-2|2|从, 往, 给, 跟
+de-three|2|的 vs 地 vs 得
+approx-1|2|几, 多: approximate numbers
+topic-predicate|2|Topic + comment: 他身体很好
+particles-2|2|啊, 呢, 吧, 的: tone of voice
+bie|2|别: don't
+haishi-ba|2|还是…吧: suggestions
+ba|3|把: doing something to something
+bei|3|被: the passive
+potential-1|3|Potential complements: 看得懂 / 看不懂
+direction-2|3|Extended direction complements: 起来, 下去, 出来
+result-2|3|Result complements: 到 住 走 上
+degree-1|3|得很, 极了, 坏了
+compare-2|3|更, 跟…一样, 不比, 多/少/早/晚
+cai-jiu|3|才 vs 就
+you-zai|3|又 vs 再
+gang-gangcai|3|刚 vs 刚才
+yihou-houlai|3|以后 vs 后来, 以前 vs 之前
+xian-ranhou|3|先…再/然后…
+yibian|3|一边…一边… / 一会儿…一会儿…
+you-you|3|又…又…
+budan-erqie|3|不但…而且…
+ruguo-jiu|3|如果…就… / …的话
+zhiyou-cai|3|只有…才…
+zhiyao-jiu|3|只要…就…
+weile|3|为了 and 为
+huozhe-huozhe|3|或者…或者…
+existential-3|3|Appearing and disappearing: 来了一个人
+verb-copy|3|Verb copying: 说汉语说得很好
+question-any|3|Question words meaning any/some: 什么都…
+rhetorical-1|3|不是…吗?: rhetorical questions
+yuelaiyue|3|越来越… / 越…越…
+xiangdui-prep|3|向, 对: toward
+prep-3|3|关于, 根据
+modal-3|3|应该, 必须, 得, 需要, 不用
+separable-verbs|3|Separable verbs: 见面, 结婚, 帮忙
+adverbs-3|3|其实, 当然, 终于, 几乎, 好像
+juede-renwei|3|觉得 vs 认为 vs 以为
+zhidao-renshi|3|知道 vs 认识 vs 了解
+kan-kanjian|3|看 vs 看见, 听 vs 听见
+measure-3|3|More measure words, and doubling them
+shi-de-2|3|是…的 for opinions
+fixed-3|3|看来, 看起来, 在…看来, 一般来说
+ba-2|4|把 patterns II: 把…V了 / V一下 / V一遍
+passive-2|4|叫 / 让 as passives, 由
+degree-2|4|…死了, …得厉害
+potential-liao|4|…得了 / …不了
+nandao|4|难道…吗? and rhetorical question words
+double-negation|4|Double negation: 不得不, 没有…不
+buru-xiangbi|4|不如, 跟…相比
+bushi-ershi|4|不是…而是…
+bushi-jiushi|4|不是…就是…
+ji-you|4|既…又/也…
+yifangmian|4|一方面…另一方面…
+shouxian-qici|4|首先…其次/然后…
+yushi|4|于是
+shenzhi|4|甚至, 并且, 此外, 另外
+bujin-erqie|4|不仅/不光…还/而且…
+lian-dou|4|连…都/也…
+jinguan-raner|4|尽管…, 然而, 却
+buguo-3|4|不过, and …是…，就是/不过…
+fouze|4|否则
+yaoshi|4|要是…就…
+buguan-wulun|4|不管/无论…都…
+jiran|4|既然…就…
+youyu-yinci|4|由于…因此…
+jishi-ye|4|即使…也… / 就是…也…
+bu-ye|4|Compressed sentences: 不…也…, no-connector
+hao-purpose|4|…，好…: so that
+weile-er|4|为了…而…
+weile-yinwei|4|为了 vs 因为 (vs 由于)
+causative-shi|4|使, 让, and 选/收…做…
+formal-4|4|Written style: 将, 与, 于, 之, 者, 此, 自
+suizhe-prep|4|随着, 按照, 对于, 作为
+zai-fangmian|4|在…方面, 拿…来说
+adverbs-4|4|竟然, 究竟, 到底, 确实, 恐怕, 也许
+freq-4|4|从来, 往往, 偶尔, 重新, 再也不
+approx-4|4|左右, 大约, 来, 至少
+fractions|4|Fractions, percentages, decimals, multiples
+x-shi-x|4|X是X，(就是…); 一X是一X
+x-jiu-x|4|X就X吧, …就是了, 你X你的
+colloquial-4|4|怎么也不…, 说什么也得…, 有什么好…的, 还…呢
+laideji|4|来得及/来不及, 说不定, 有的是, 不怎么
