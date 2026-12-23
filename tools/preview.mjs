@@ -20,7 +20,7 @@ const shim = `<script>
   F('./audio/map.json').then(r => r.json()).then(async M => { for (const p in M) { const b = await (await F('./audio/' + p + '.mp3')).arrayBuffer(); for (const id in M[p]) got.set(id, [b, ...M[p][id]]) } }).catch(() => {}) }
 </script>`
 let h = fs.readFileSync(O + '/index.html', 'utf8').replace(/<link rel="manifest"[^>]*>/, '')
-h = h.replace('</title>', '</title>\n<meta name="claude:search" content="A Mandarin Chinese course as an app: 80 units from first sounds to HSK 4, with a placement test, lessons, spaced-repetition flashcards, handwriting, pronunciation, 250 branching conversations, graded stories and practice papers. Calm, minimal look in light and dark. Similar to Duolingo, Du Chinese or HelloChinese. Progress is kept in the browser.">').replace('<head>', '<head>\n' + shim)
+h = h.replace('</title>', '</title>\n<meta name="claude:search" content="A Mandarin Chinese course as an app: 80 units from first sounds to HSK 4, with a placement test, lessons, spaced-repetition flashcards, handwriting, pronunciation, 250 branching conversations, graded stories and practice papers. Calm, minimal look in light and dark. Similar to Duolingo, Du Chinese or HelloChinese. Progress is kept in the browser.">').replace('<script type="module"', () => shim + '\n<script type="module"')
 fs.writeFileSync(O + '/index.html', h)
 const list = d => fs.readdirSync(d, { withFileTypes: true }).flatMap(e => e.isDirectory() ? list(path.join(d, e.name)) : [path.join(d, e.name)])
 const fsz = list(O); console.log(fsz.length, 'files', Math.round(fsz.reduce((a, f) => a + fs.statSync(f).size, 0) / 1e6), 'MB, clips', Object.values(packs).map(x => x.length).join('+'))
