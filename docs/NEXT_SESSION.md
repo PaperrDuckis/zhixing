@@ -18,6 +18,7 @@ Only needed after changing Chinese text. Models: Matcha `zh-baker` with the Voco
 npm run content && npm run audio
 python tools/patch-narrator.py <models>      # once
 python tools/tts.py --models <models>        # makes only what's missing
+python tools/audio-report.py                 # updates TEST_REPORT.md
 ```
 
 ## Traps

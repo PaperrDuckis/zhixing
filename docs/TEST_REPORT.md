@@ -19,6 +19,26 @@ Review scheduling, what counts as known, grading of typed Chinese and pinyin, to
 Every clip is transcribed by a speech recognizer (SenseVoice) and compared with the intended syllables, ignoring tones. **A wrong tone would not be caught.**
 
 <!-- audio -->
+Still being made. Missing clips play in the device's own Mandarin voice.
+
+| Pack | Clips made | Needed |
+|---|---|---|
+| Foundations | 191 | 191 |
+| HSK 1 | 1,866 | 2,240 |
+| HSK 2 | 592 | 2,170 |
+| HSK 3 | 0 | 4,098 |
+| HSK 4 | 3 | 6,499 |
+| Conversations | 0 | 7,180 |
+| Library | 1 | 6,798 |
+| **All** | **2,653** | **29,176** |
+
+| Voice | Length | Clips checked | Syllables misheard |
+|---|---|---|---|
+| Narrator | 4 or more syllables | 1,778 | 0.1% |
+| Narrator | 1 to 3 | 566 | 3.5% |
+| Characters | 4 or more syllables | 269 | 1.3% |
+| Characters | 1 to 3 | 13 | 20.7% |
+
 **Choosing the engine.** On 40 lines the first narrator garbled, the character engine (Kokoro) misheard 0.3% of syllables and the narrator engine (Matcha) 14.1%. The cause was neutral-tone syllables the narrator had never learned. After estimating them (`tools/patch-narrator.py`), on 80 lines full of such syllables:
 
 | Narrator | Syllables misheard, of 658 |
