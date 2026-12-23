@@ -2,7 +2,7 @@
 The build is a folder of static files, about 19 MB plus roughly 350 MB of audio. An iPhone needs it on an `https` address to install it.
 
 ## GitHub Pages (recommended, free)
-1. Create a repository and push this folder to `main`. Then run `sh tools/push-audio.sh`, which puts the audio on a separate branch called `audio`. Without it the app works but speaks with the device's voice.
+1. Create a repository and push this folder to `main`. Then run `sh tools/push-audio.sh`, which puts the audio on a separate branch called `audio`. Without it the app works but speaks with the device's voice. After pushing audio again later, publish again: **Actions → Publish to GitHub Pages → Run workflow**.
 2. Repository **Settings → Pages → Source: GitHub Actions**.
 3. The included workflow builds, tests and publishes. The address appears under **Actions**.
 
