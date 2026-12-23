@@ -2,18 +2,17 @@ name: Publish to GitHub Pages
 on:
   push: { branches: [main] }
   workflow_dispatch:
-permissions: { contents: read, pages: write, id-token: write }
+permissions: { contents: read }
 concurrency: { group: pages, cancel-in-progress: true }
 jobs:
   build:
     runs-on: ubuntu-latest
-    environment: { name: github-pages, url: '${{ steps.out.outputs.page_url }}' }
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with: { ref: main }
       - name: Add the audio, if it has been pushed
         run: node tools/get-audio.mjs
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with: { node-version: 22, cache: npm }
       - run: npm ci
       - run: npm run build
@@ -22,7 +21,13 @@ jobs:
           VITE_SUPABASE_ANON_KEY: ${{ vars.VITE_SUPABASE_ANON_KEY }}
           VITE_TUTOR_URL: ${{ vars.VITE_TUTOR_URL }}
       - run: npm test
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with: { path: dist }
+  deploy: # a job of its own: in the same job the upload may not be visible yet
+    needs: build
+    runs-on: ubuntu-latest
+    permissions: { pages: write, id-token: write, actions: read }
+    environment: { name: github-pages, url: '${{ steps.out.outputs.page_url }}' }
+    steps:
       - id: out
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
