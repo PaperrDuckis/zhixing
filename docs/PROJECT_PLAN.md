@@ -12,6 +12,6 @@
 | 5. Personal | Placement, daily plan, countdown, statistics, backup, optional sync and AI tutor | Done; sync and tutor untested against live services |
 | 6. Audio | A voice per character, a clip per sentence | See PROGRESS.md |
 | 7. Quality | AI review of every piece, code review, automated tests | Done; no human review yet |
-| 8. Release | Publish, install on the real iPhone and iPad, fix what turns up there | Not started: needs a repository or host |
+| 8. Release | Publish, install on the real iPhone and iPad, fix what turns up there | Published on GitHub Pages; not yet tried on the real devices |
 
 **Out of scope:** native App Store app, live classes, accounts for other people, real payments or bookings, official HSK questions.

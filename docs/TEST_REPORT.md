@@ -9,6 +9,8 @@ Run on 23 December 2026 in a Linux container. Nothing here was run on a real iPh
 | Content validator | 0 errors, 14 warnings | `npm run content`. The warnings are texts slightly above their level and words whose neutral tone dictionaries disagree on; listed in `docs/validator-warnings.txt` |
 | Independent code review | 25 findings, all addressed | |
 
+**The live site** (https://paperrduckis.github.io/zhixing/) was opened in Chromium at iPhone size: it loads, plays a clip, and reopens with the network off, with no errors.
+
 ## What the browser tests do
 Take a whole lesson from first word to result and reload it. Take the placement test. Sit an exam and reload halfway. Play a conversation to its end. Write characters with a simulated pencil, including the same one twice in a row. Overrule the grader and check no mistake is left behind. Record and see a pitch curve (with a simulated microphone). Use the pledge and its way out. Look up words by keyboard. Back up and restore. Work with the network off. Open every page at six screen sizes, light and dark, and check nothing is cut off.
 
@@ -25,19 +27,19 @@ Still being made. Missing clips play in the device's own Mandarin voice.
 |---|---|---|
 | Foundations | 191 | 191 |
 | HSK 1 | 2,240 | 2,240 |
-| HSK 2 | 2,038 | 2,170 |
-| HSK 3 | 0 | 4,098 |
+| HSK 2 | 2,170 | 2,170 |
+| HSK 3 | 1,137 | 4,098 |
 | HSK 4 | 3 | 6,499 |
 | Conversations | 0 | 7,180 |
 | Library | 1 | 6,798 |
-| **All** | **4,473** | **29,176** |
+| **All** | **5,742** | **29,176** |
 
 | Voice | Length | Clips checked | Syllables misheard |
 |---|---|---|---|
-| Narrator | 4 or more syllables | 2,726 | 0.1% |
-| Narrator | 1 to 3 | 613 | 4.3% |
-| Characters | 4 or more syllables | 1,077 | 1.2% |
-| Characters | 1 to 3 | 26 | 21.0% |
+| Narrator | 4 or more syllables | 3,637 | 0.1% |
+| Narrator | 1 to 3 | 891 | 4.2% |
+| Characters | 4 or more syllables | 1,160 | 1.1% |
+| Characters | 1 to 3 | 30 | 18.3% |
 
 **Choosing the engine.** On 40 lines the first narrator garbled, the character engine (Kokoro) misheard 0.3% of syllables and the narrator engine (Matcha) 14.1%. The cause was neutral-tone syllables the narrator had never learned. After estimating them (`tools/patch-narrator.py`), on 80 lines full of such syllables:
 
@@ -54,5 +56,4 @@ Clips of one to three syllables are hard for the recognizer even when they're fi
 - Safari on a real iPhone or iPad: installing, sound with the screen locked, microphone, Apple Pencil, storage over weeks.
 - Sync against a live Supabase project. The tests use a simulated server.
 - The AI tutor with a real key.
-- The published site and the publishing workflow.
 - Whether a native-speaking teacher agrees with the content.

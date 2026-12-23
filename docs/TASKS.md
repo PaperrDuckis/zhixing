@@ -1,6 +1,6 @@
 # Tasks
 ## Needs you
-- [ ] Choose where to publish (DEPLOYMENT.md; GitHub Pages is the easy one).
+- [x] Published on GitHub Pages: https://paperrduckis.github.io/zhixing/
 - [ ] Install on the iPhone and iPad and go through the ten-minute check in NEXT_SESSION.md.
 - [ ] Ask a teacher or native speaker to answer the open questions in `docs/review/`. Start with HSK 1 and 2, since you'll repeat those most.
 - [ ] Optional: a Supabase project for sync, an Anthropic key for the tutor.
