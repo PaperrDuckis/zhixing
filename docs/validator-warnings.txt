@@ -8,5 +8,7 @@ f08 story: 16% above level: 页 懂 遍 慢 意思 先
 h1-04 reading: 17% above level: 牛 肉 面 碗 门
 h1-05 哪个: tone differs: nǎge vs nǎgè
 h4-08 袋子: tone differs: dàizi vs dàizǐ
+h4-13 叶子: 3 words above level (盆 黄 浇): 这盆花的叶子黄了，是水浇多了。
 h4-18 reading: 15% above level: 签 甲 方 杨 浦 套 乙 应 于 舍不得 如 损坏 因 墙 充电 黄 押金 退
+h4-21 艺术: 3 words above level (切 品 薄): 妈妈切水果像在做艺术品，每一片都一样薄。
 h4-23 月饼: tone differs: yuèbing vs yuèbǐng / yuèbǐng

@@ -1,5 +1,5 @@
 ## a
-scene: Pudong Airport, before Alex's plane lands. 王浩 is holding up a sign that says 林安, and a woman walks straight up to him.
+scene: Pudong Airport, before Alex's plane lands. 王浩 has a sign that says 林安 and a blurry photo on his phone, and a woman walks straight up to him.
 女士: 你好！我叫林安。|Hi! I'm Lin An.
 王浩: 您叫林安？您是美国人吗？|You're Lin An? Are you American?
 女士: 不是，我是中国人，上海人。|No, I'm Chinese. I'm from Shanghai.
@@ -7,7 +7,7 @@ scene: Pudong Airport, before Alex's plane lands. 王浩 is holding up a sign th
 女士: 他？他是中国人吗？|Him? Is he Chinese?
 王浩: 他不是中国人，他是美国人。|He's not Chinese. He's American.
 女士: 美国人叫林安？|An American named Lin An?
-王浩: 是！您……名字是，人不是！|Yes! With you… the name's right, but the person isn't!
+王浩: 是！名字对，人不对！|Yes! Right name, wrong person!
 ? 女士叫什么？|What is the woman's name?
 - 王浩|Wang Hao
 + 林安|Lin An

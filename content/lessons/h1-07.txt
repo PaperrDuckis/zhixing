@@ -5,7 +5,7 @@ scene: A quiet afternoon at 老张面馆. 张阿姨 has no other customers, so s
 张阿姨: 你有哥哥、姐姐吗？|Do you have an older brother or sister?
 林安: 我是哥哥！我妹妹叫林美。|I'm the older brother! My sister's name is Lin Mei.
 张阿姨: 林美，好名字！她爱吃饺子吗？|Lin Mei, what a nice name! Does she like dumplings?
-林安: 很爱吃！我家人爱吃中国菜。|She loves them! My family loves Chinese food.
+林安: 很爱吃！我家人都爱吃中国菜。|She loves them! My whole family loves Chinese food.
 张阿姨: 你妈妈想你吗？|Does your mom miss you?
 林安: 想！她说：“我儿子在中国吃什么？”|She does! She says, "What does my son eat in China?"
 张阿姨: 你和她说，她的孩子在张阿姨这儿，很好！|You tell her that her kid's at Auntie Zhang's, and he's doing fine!
@@ -22,13 +22,13 @@ scene: A quiet afternoon at 老张面馆. 张阿姨 has no other customers, so s
 ## c
 scene: 苏菲 keeps hearing Alex talk about somebody called 可乐, and she is getting the wrong idea. (他 and 它 sound exactly the same.)
 苏菲: 林安，可乐是谁？|Alex, who's Kele?
-林安: 它是我的家人，也在芝加哥。|He's family. He's in Chicago too.
+林安: 它是我的家人，也在芝加哥。|Kele's family. Also in Chicago.
 苏菲: 他也是学生吗？|Is he a student too?
-林安: 不是，它很小，今年两岁。|No, he's little. He's two.
+林安: 不是，它很小，今年两岁。|No, Kele's very little. Two years old.
 苏菲: 两岁！你还有一个弟弟！|Two! So you have a little brother too!
-林安: 不是弟弟！|He's not my brother!
+林安: 不是弟弟！|Not a brother!
 苏菲: 他爸爸在哪儿工作？|Where does his dad work?
-林安: 苏菲，它是狗，它爸爸也是狗！|Sophie, he's a dog. His dad's a dog too!
+林安: 苏菲，它是狗，它爸爸也是狗！|Sophie, it's a dog, and its dad's a dog too!
 苏菲: 狗？！它们……都不工作？|A dog?! So they… don't have jobs?
 林安: 都不工作，都爱吃！|No jobs, but they sure love to eat!
 ? 可乐是谁？|Who is Kele?

@@ -1,6 +1,6 @@
 ## a
 scene: The night before the move, dorm room 608. Alex finished packing hours ago. Wang Hao hasn't.
-林安: 明天就搬家了，你的箱子怎么还是空的？|We're moving tomorrow. Why are your boxes still empty?
+林安: 明天就搬家了，你的箱子怎么一半还是空的？|We're moving tomorrow. Why are half your boxes still empty?
 王浩: 别急，把东西放进去就行，十分钟。|Relax. I just have to put stuff in them. Ten minutes.
 林安: 你把碗放在哪儿了？|Where did you put the bowls?
 王浩: 那个箱子里，跟我的鞋在一块儿。|In that box, with my shoes.

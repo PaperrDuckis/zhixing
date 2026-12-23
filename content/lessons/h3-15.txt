@@ -33,10 +33,10 @@ scene: The Monday after the gala, crossing campus with Alex takes a lot longer t
 男生: 你就是那个“张阿姨”吧？能跟你照张相吗？|You're that "Auntie Zhang," right? Can I get a picture with you?
 林安: 我叫林安……行，照吧。|My name's Alex… Fine, go ahead.
 苏菲: 你看，你成了校园名人了！|See? You're famous on campus!
-林安: 刚才李老师见了我也说：“张阿姨，早。”|Mr. Li saw me just now and said, "Morning, Auntie Zhang."
+林安: 刚才李老师见了我也说：“张阿姨，早。”|Professor Li saw me just now and said, "Morning, Auntie Zhang."
 苏菲: 受到大家的喜爱，你不开心吗？|Everybody loves you. Aren't you happy?
 林安: 开心。可是有个女生向我要牛肉面，我没有啊！|I am. But a girl asked me for beef noodles, and I don't have any!
-旁白: 放学以后，他们去了老张面馆。桌子上放着一个大蛋糕。|After school they go to Auntie Zhang's. There's a big cake on the table.
+旁白: 下课以后，他们去了老张面馆。桌子上放着一个大蛋糕。|After class they go to Auntie Zhang's. There's a big cake on the table.
 张阿姨: 来来来，吃蛋糕！今天我特别高兴！|Come, come, have some cake! I'm so happy today!
 林安: 今天是什么节日？|What's the occasion?
 张阿姨: 不是节日。这个周末来了一百多个学生，都要吃“林阿姨牛肉面”！|No occasion. Over a hundred students came this weekend, and they all wanted "Auntie Lin's Beef Noodles"!

@@ -33,7 +33,7 @@ Weigh up advantages and disadvantages for a buyer
 刘杰: 你说得都对。可是我就是想要一辆车。|You're right about everything. But I just want a car.
 ## reading
 title: 开了一年电动车，我的真实感受|A year with an electric car: what it's really like|online review
-先说情况：我住上海，每天上下班来回四十公里，家里可以充电。|First, my situation: I live in Shanghai, my commute's forty kilometers there and back, and I can charge at home.
+先说情况：我住上海，上下班每天来回四十公里，家里可以充电。|First, my situation: I live in Shanghai, my commute is forty kilometers there and back, and I can charge at home.
 优点一，省钱。以前加油一个月八百块，现在电费一百块左右。|Pro number one: it saves money. I used to spend eight hundred a month on gas. Now electricity's about a hundred.
 优点二，安静。第一次开的时候，我以为车没有打开。|Pro number two: it's quiet. The first time I drove it, I thought it wasn't on.
 优点三，开起来很轻松，堵车的时候不那么累。|Pro number three: it's relaxing to drive and less tiring in traffic jams.

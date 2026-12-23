@@ -27,9 +27,9 @@ export const TABLES = ['cards', 'reviews', 'attempts', 'mistakes', 'progress', '
 export const LOCAL_KEYS = ['sync', 'packs', 'device']
 export async function getKv<T>(id: string, d: T): Promise<T> { return (await db.kv.get(id))?.value ?? d }
 export const setKv = (id: string, value: any) => db.kv.put({ id, value, updated: Date.now() })
-export interface Settings { ui: 'en' | 'zh'; theme: 'auto' | 'light' | 'dark'; size: number; aid: Aid; trad: boolean; serif: boolean; goal: number; path: 'recovery' | 'course' | 'immersion'; game: boolean; grid: 'tian' | 'mi' | 'blank'; rate: number; newPerDay: number; name: string; motion: boolean; contrast: boolean; hand: 'any' | 'pen' }
+export interface Settings { ui: 'en' | 'zh'; theme: 'auto' | 'light' | 'dark'; size: number; aid: Aid; trad: boolean; serif: boolean; goal: number; path: 'recovery' | 'course' | 'immersion'; game: boolean; grid: 'tian' | 'mi' | 'blank'; rate: number; newPerDay: number; name: string; motion: boolean; contrast: boolean; hand: 'any' | 'pen'; recog: boolean }
 export type Aid = 'chars' | 'pinyin' | 'smart' | 'english' | 'both'
-export const DEFAULTS: Settings = { ui: 'en', theme: 'auto', size: 1, aid: 'smart', trad: false, serif: false, goal: 30, path: 'recovery', game: true, grid: 'mi', rate: 1, newPerDay: 12, name: '', motion: true, contrast: false, hand: 'any' }
+export const DEFAULTS: Settings = { ui: 'en', theme: 'auto', size: 1, aid: 'smart', trad: false, serif: false, goal: 30, path: 'recovery', game: true, grid: 'mi', rate: 1, newPerDay: 12, name: '', motion: true, contrast: false, hand: 'any', recog: false }
 export async function addTime(seconds: number) { const id = today(); await db.transaction('rw', db.time, async () => { const r = await db.time.get(id); await db.time.put({ id, seconds: (r?.seconds ?? 0) + seconds, updated: Date.now() }) }) }
 export async function markProgress(id: string, score: number) { const r = await db.progress.get(id); await db.progress.put({ id, score, best: Math.max(score, r?.best ?? 0), times: (r?.times ?? 0) + 1, at: Date.now(), updated: Date.now() }) }
 export const newId = uid

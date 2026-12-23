@@ -5,7 +5,7 @@ scene: Friday evening in Shanghai. Alex and Sophie are checking in for their fli
 林安: 你的行李怎么这么重？我们只去三天！|Why is your luggage so heavy? We're only going for three days!
 苏菲: 里面有四瓶酒。放假了，得给北京的朋友带点儿礼物。|There are four bottles of wine in it. It's a holiday. I have to bring my friends in Beijing something.
 工作人员: 箱子上最好写个名字。今天飞北京的黑箱子特别多。|You'd better put your name on the suitcase. There are a lot of black ones flying to Beijing today.
-苏菲: 不用，我放了一块红布。没有别的箱子跟它一样。|That's OK, I tied a red cloth on it. No other suitcase looks like it.
+苏菲: 不用，我的箱子上有一块红布。没有别的箱子跟它一样。|That's OK, mine has a red cloth on it. No other suitcase looks like it.
 林安: 只有写上名字，才不会拿错。你听见了吗？|You have to write your name on it. That's the only way it won't get mixed up. Did you hear me?
 苏菲: 听见了，听见了。快走吧！往东还是往西？|I heard you, I heard you. Let's go! East or west?
 林安: 我看看地图……往东。|Let me check the map… East.
@@ -33,7 +33,7 @@ scene: Lunch with Mr. Fang at a small dumpling place. His suitcase, bottles and 
 林安: 方老师，我喝矿泉水就行。|Mr. Fang, mineral water's fine for me.
 老板: 方老师，您又来了！今天谁请客？|Mr. Fang, you're back! Who's paying today?
 林安: 我们。老板，你们店很有名吧？|We are. This place must be famous, right?
-老板: 以前没有名。后来方老师每个星期来一回，每回都带学生。|It didn't used to be. Then Mr. Fang started coming once a week, and he brings students every time.
+老板: 以前没人知道。后来方老师每个星期来一回，每回都带学生。|Nobody used to know about it. Then Mr. Fang started coming once a week, and he brings students every time.
 苏菲: 方老师，您为什么要买十四瓶醋？|Mr. Fang, why did you buy fourteen bottles of vinegar?
 方老师: 不是买的。这个假期，我去上海看了七个老同学。|I didn't buy them. I went to Shanghai this vacation to see seven old classmates.
 林安: 我知道了，一个人送您两瓶！|I get it. They each gave you two bottles!

@@ -3,9 +3,9 @@ scene: The day after the dinner out, Alex stops by 老张面馆 for lunch. 张�
 张阿姨: 小林，昨天你们去新饭馆吃饭了？|So, young Lin, you all ate at the new restaurant yesterday?
 林安: 阿姨，您怎么知道的？|Auntie, how did you know?
 张阿姨: 王浩说的。那家饭馆怎么样啊？|Wang Hao told me. So how is the place?
-林安: 还……还不错。鱼很好吃。|It's… it's not bad. The fish is really good.
-张阿姨: 哦，鱼很好吃。肉呢？|Oh, the fish is really good. And the meat?
-林安: 肉不太好吃。您的牛肉好吃！|The meat's not so great. YOUR beef is great!
+林安: 还……还不错。他们说鱼很好吃。|It's… it's not bad. They said the fish was really good.
+张阿姨: 哦，鱼很好吃。肉呢？|Oh, the fish was really good. And the meat?
+林安: 肉不太好吃。您的牛肉好吃！|The meat wasn't so great. YOUR beef is great!
 张阿姨: 茶呢？我这儿喝茶不要钱！|What about tea? Tea's free here!
 林安: 他们那儿的红茶、绿茶也不要钱……|Their black tea and green tea are free too…
 张阿姨: 那你今天来我这儿做什么？|Then what are you doing here today?
@@ -19,7 +19,7 @@ scene: The day after the dinner out, Alex stops by 老张面馆 for lunch. 张�
 - 鱼|The fish
 + 肉|The meat
 - 绿茶|The green tea
-= 鱼很好吃, but 肉不太好吃. The tea is free there too.
+= 肉不太好吃. The others liked the fish (Alex ate too slowly to get any), and the tea is free there too.
 ? 林安说张阿姨的饭馆什么好？|What does Alex say is good about Auntie Zhang's place?
 + 人好|The people
 - 鱼好|The fish
@@ -35,7 +35,7 @@ scene: Lunchtime at 老张面馆. 苏菲 has challenged 王浩 to a noodle race.
 王浩: 什么？我还没吃完呢！你怎么吃得这么快？|What? I'm not done yet! How did you eat so fast?
 张阿姨: 王浩，今天你吃得真慢啊！|Wang Hao, you're really slow today!
 王浩: 等等，阿姨，她的碗怎么那么小？|Hang on, Auntie, why is her bowl so small?
-张阿姨: 女孩儿一般吃小碗，你每次都要大碗啊。|She got a small. You always want a large.
+张阿姨: 她的是小碗，你每次都要大碗啊。|Hers is a small. You always want a large.
 苏菲: 我没说我也吃大碗啊！你慢慢吃！|I never said I was having a large! Take your time!
 ? 苏菲跟王浩比什么？|What is the contest between Sophie and Wang Hao?
 - 谁吃得多|Who eats more

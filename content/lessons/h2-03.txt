@@ -2,7 +2,7 @@
 scene: Before the trip to the mall, 苏菲 inspects Alex's closet.
 苏菲: 让我看看你的衣服。黑色，黑色，还是黑色！|Let me see your clothes. Black, black, and more black!
 林安: 这条裤子是绿色的。|These pants are green.
-苏菲: 那么大，是王浩的吧？|They're huge. Aren't those Wang Hao's?
+苏菲: 这么大，是王浩的吧？|They're huge. Aren't those Wang Hao's?
 林安: ……对，是他的。怎么在我这儿？|…Yeah, they're his. What are they doing in here?
 苏菲: 你想想，你最喜欢什么颜色？|Think about it. What's your favorite color?
 林安: 黑色。|Black.

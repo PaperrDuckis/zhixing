@@ -24,7 +24,7 @@ Show doubt, surprise and certainty: 究竟, 也许, 竟然, 确实, 恐怕
 性格|xìnggé|n|personality; character|他们俩性格完全相反，却做了二十年的朋友。|The two of them have completely opposite personalities, yet they've been friends for twenty years.|性格很好, 性格开朗
 活泼|huópō|adj|lively; outgoing|这孩子在家活泼得很，一见客人就不说话了。|This kid is so lively at home, but the moment guests come she goes quiet.|性格活泼, 活泼可爱
 帅|shuài|adj|handsome; cool|他剪了短头发以后，帅得我都没认出来。|He looked so handsome with his hair cut short that I didn't recognize him.|很帅, 长得帅, 帅哥
-约会|yuēhuì|v|to go on a date; (n) date; appointment|第一次约会，他紧张得把咖啡倒在了她包上。|On their first date he was so nervous that he spilled coffee on her bag.|有约会, 跟女朋友约会
+约会|yuēhuì|v|to go on a date; (n) date; appointment|第一次约会，他紧张得把咖啡洒在了她包上。|On their first date he was so nervous that he spilled coffee on her bag.|有约会, 跟女朋友约会
 浪漫|làngmàn|adj|romantic|他觉得最浪漫的事是下雨天去车站接她。|To him, the most romantic thing is meeting her at the station when it rains.|浪漫的故事, 很浪漫
 感情|gǎnqíng|n|feelings; affection; bond|这辆旧自行车我骑了八年，有感情了。|I've ridden this old bike for eight years. I'm attached to it.|感情很深, 感情问题, 有感情
 愉快|yúkuài|adj|pleasant; happy|祝您旅途愉快，欢迎下次再来。|Have a pleasant trip. We hope to see you again.|周末愉快, 心情愉快, 合作愉快
@@ -107,10 +107,10 @@ Show doubt, surprise and certainty: 究竟, 也许, 竟然, 确实, 恐怕
 我们两个人俩都是上海人。|我们俩都是上海人。/ 我们两个都是上海人。|俩 already contains 个. Don't add 两个人.
 ## translate
 If you're not in a hurry, neither am I.|你不急我也不急。/ 你不着急，我也不着急。/ 你不急，我也不急。/ 你不着急我也不着急。
-What exactly do you like about him?|你到底喜欢他什么？/ 你究竟喜欢他什么？/ 你到底喜欢他哪儿？/ 你到底喜欢他哪一点？
+What exactly do you like about him?|你到底喜欢他什么？/ 你究竟喜欢他什么？/ 你到底喜欢他哪儿？/ 你到底喜欢他哪一点？/ 你究竟喜欢他哪一点？/ 你到底喜欢他哪里？
 Maybe they've known each other for a long time.|也许他们早就认识了。/ 他们也许认识很久了。/ 也许他们认识很久了。/ 他们也许早就认识了。
-She was actually wearing a sweater in August!|她八月竟然穿毛衣！/ 八月她竟然穿着毛衣！/ 她八月份竟然穿着毛衣！/ 八月份她竟然还穿着毛衣！
-What a pity you couldn't come yesterday.|昨天你没能来，太可惜了。/ 你昨天没能来，真可惜。/ 可惜你昨天没能来。/ 昨天你没来，真可惜。
+She was actually wearing a sweater in August!|她八月竟然穿毛衣！/ 八月她竟然穿着毛衣！/ 她八月份竟然穿着毛衣！/ 八月份她竟然还穿着毛衣！/ 她竟然在八月穿毛衣！/ 她八月竟然还穿着毛衣！
+What a pity you couldn't come yesterday.|昨天你没能来，太可惜了。/ 你昨天没能来，真可惜。/ 可惜你昨天没能来。/ 昨天你没来，真可惜。/ 真可惜，你昨天没能来。/ 你昨天不能来，太可惜了。
 ## culture
 What to bring to a wedding|Guests usually give cash in a red envelope (红包) and sign their names at the door. How much depends on the city, the year and how close you are, so ask a friend from the same circle. Even amounts are standard, but not 四百, because 四 sounds like 死. Wear something neat, and skip white, which many families associate with mourning. The couple will come to your table to toast. A simple 祝你们幸福 is always right; 百年好合 is the classic line.
 ## speak
@@ -122,12 +122,12 @@ title: 新娘写在请帖背面的话|What the bride wrote on the back of the in
 亲爱的小文：|Dear Xiaowen,
 正面写的是时间、地点，那是给所有客人看的。背面这些话，是写给你一个人的。|The front has the time and place, and that's for all the guests. The words on the back are only for you.
 你问我，究竟为什么是他。也许你心里想的是：一个厨师，不浪漫，不会说话，约会的时候还总在看人家饭店的菜单。你说的都对。|You asked me why it had to be him. Maybe what you were really thinking was: a chef, not romantic, not good with words, and on dates he's always studying the restaurant's menu. You're right about all of it.
-我们第一次见面，是亲戚介绍的。我本来不想去，妈妈说：“不喜欢也吃顿饭，不吃亏。”结果他迟到了半个小时，跑得外套都湿了。我正要生气，他从怀里拿出一个饭盒，说：“听说你加班，没吃饭。”盒子里的饺子还是热的。|A relative set us up. I didn't want to go, but Mom said, "Even if you don't like him, you'll get a meal out of it. You've got nothing to lose." He turned up half an hour late, having run so hard that his jacket was soaked through. I was about to get angry when he took a lunch box out from inside his jacket and said, "I heard you worked late and hadn't eaten." The dumplings inside were still hot.
+我们第一次见面，是亲戚介绍的。我本来不想去，妈妈说：“不喜欢也没关系，就当去吃顿饭，不吃亏。”结果他迟到了半个小时，跑得外套都湿了。我正要生气，他从怀里拿出一个饭盒，说：“听说你加班，没吃饭。”盒子里的饺子还是热的。|A relative set us up. I didn't want to go, but Mom said, "Even if you don't like him, you'll get a meal out of it. You've got nothing to lose." He turned up half an hour late, having run so hard that his jacket was soaked through. I was about to get angry when he took a lunch box out from inside his jacket and said, "I heard you worked late and hadn't eaten." The dumplings inside were still hot.
 他老家的亲戚特别多。我第一次去的时候，二十几个人围着我问问题，我一个名字也没记住，急得直出汗。晚上，他给了我一张表，上面有每个人的名字和性格，还有“可以聊什么”。他表弟王浩那一行，只写了四个字：“聊吃就行。”|He has a huge number of relatives back home. The first time I went, twenty-some people stood around me asking questions. I didn't remember a single name, and I was sweating with nerves. That night he gave me a chart with everyone's name and personality, plus "what you can talk about." In the row for his cousin Wang Hao, there were just four characters: "Food will do."
 后来我们也吵过架。最厉害的一次，我三天没跟他说话。第四天早上，我发现冰箱上贴了一张纸，上面写着：“汤在锅里。我错了。不知道错在哪儿，但是一定错了。”我站在厨房里，笑着笑着就哭了。|We've had our fights, too. The worst time, I didn't speak to him for three days. On the fourth morning I found a note stuck to the fridge: "Soup's in the pot. I was wrong. I don't know what about, but I was definitely wrong." I stood there in the kitchen and laughed until I was crying.
 以前我以为，爱情应该像电影里那样，有花，有音乐，有人在雨里喊我的名字。现在我觉得，能陪你把每一个普通的晚上过好的人，才最难找。|I used to think love should be like in the movies, with flowers and music and someone shouting my name in the rain. Now I think the hardest person to find is one who can make every ordinary evening a good one with you.
 你别羡慕我，也别替自己着急。不想结婚就不结，想一个人过也很好。只有一件事你得答应我：二十八号早点儿来，陪我说说话。我有点儿紧张。|Don't envy me, and don't worry about yourself. If you don't want to get married, don't. Being on your own is good, too. There's just one thing you have to promise me: come early on the 28th and sit and talk with me. I'm a little nervous.
-永远是你姐妹的，小雪|Your sister always, Xiaoxue
+你永远的好姐妹，小雪|Always your sister, Xiaoxue
 ## readcheck
 ? 新娘为什么把这些话写在背面？|Why did the bride write this on the back?
 - 正面写不下了|There was no room on the front

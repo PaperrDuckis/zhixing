@@ -40,7 +40,7 @@ title: 新月家居报价单|Quotation from Xinyue Home|quotation
 芝加哥到岸价：每个4.95美元，共9,900美元。|CIF Chicago: US$4.95 each, US$9,900 in total.
 到岸价包括运费和保险，不包括美国的关税。|The CIF price includes freight and insurance. It doesn't include US customs duty.
 付款方式：电汇。签合同以后付30%定金，发货以前付清70%尾款。|Payment: bank wire. 30% deposit on signing the contract, 70% balance before shipping.
-交货期：收到定金以后三十五天内在上海港装船。|Delivery: loaded at the port of Shanghai within thirty-five days of receiving the deposit.
+交货期：收到定金以后三十五天以内，在上海港装船。|Delivery: loaded at the port of Shanghai within thirty-five days of receiving the deposit.
 海运时间另算，大约需要三十到四十天。|Sea transport is additional and takes about thirty to forty days.
 样品：可以免费提供两个，快递费由客户支付。|Samples: two can be supplied free of charge. The client pays for courier delivery.
 这份报价三十天内有效。如有问题，请随时联系我们。|This quotation is valid for thirty days. Please contact us at any time if you have questions.
@@ -54,7 +54,7 @@ title: 新月家居报价单|Quotation from Xinyue Home|quotation
 - 客户问价格的那一天|The day the client asks for a price
 - 货到芝加哥的那一天|The day the goods reach Chicago
 + 收到定金的那一天|The day the deposit arrives
-= 收到定金以后三十五天内. No deposit, no countdown.
+= 收到定金以后三十五天以内. No deposit, no countdown.
 ? 关于样品，下面哪句话是对的？|Which statement about the samples is true?
 + 样品免费，但是快递费要客户付|The samples are free, but the client pays the courier
 - 样品和快递都免费|Both samples and courier are free

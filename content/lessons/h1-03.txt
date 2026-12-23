@@ -6,7 +6,7 @@ scene: Monday, late afternoon, in 608. 王浩 wakes up from a nap and isn't sure
 林安: 今天你不上课。|You don't have class today.
 王浩: 今天不是星期三吗？|Isn't it Wednesday?
 林安: 不是，今天九月一号，星期一。|No, it's Monday, September first.
-王浩: 好，好……你的课是几点？|Phew, OK… What time's your class?
+王浩: 好，好……你几点上课？|Phew, OK… What time's YOUR class?
 林安: 八点上课，十点下课。|It starts at eight and gets out at ten.
 王浩: 八点？八点不好！你和老师说一下！|Eight? Eight's no good! Have a word with your professor!
 ? 今天星期几？|What day is it?
@@ -30,7 +30,7 @@ scene: 陈雨欣 and Alex are setting up their first language exchange. She gets
 陈雨欣: 八点半！|Eight thirty!
 林安: 八点五十！|Eight fifty!
 陈雨欣: 好，八点五十。你是学生，我是老师！|Fine, eight fifty. But you're the student and I'm the teacher!
-林安: 对，对，陈老师！|Yes, yes, Professor Chen!
+林安: 对，对，陈老师！|Yes, yes, Teacher Chen!
 ? 他们星期五几点说汉语？|What time will they practice Chinese on Friday?
 - 八点半|Eight thirty
 + 八点五十|Eight fifty

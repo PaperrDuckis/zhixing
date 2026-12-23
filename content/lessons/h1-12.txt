@@ -10,7 +10,7 @@ scene: Rain in Shanghai, snow in Chicago. It's Monday evening for Alex and early
 林安: 好，你来吧！我知道很多好吃的东西。|Sure, come! I know lots of good things to eat.
 林美: 太好了！我去玩雪了，再见！|Yay! I'm off to play in the snow. Bye!
 林安: 再见！不要穿太少！|Bye! Don't go out without enough clothes on!
-? 林美今天为什么不上学？|Why isn't Mei going to school today?
+? 林美今天怎么不上学？|Why isn't Mei going to school today?
 - 她生病了|She's sick
 - 今天星期日|It's Sunday
 + 雪太大了|There's too much snow
@@ -32,7 +32,7 @@ scene: The following Saturday at the Bund. The sky is blue, and one person is mi
 陈雨欣: ……他说对了。|…He's right, actually.
 苏菲: 我喜欢晚上的外滩！大家去吃饭吧，晚上再来！|I love the Bund at night! Let's all go eat and come back this evening!
 王浩: 吃饭？我来了，我来了！|Eat? I'm coming, I'm coming!
-? 王浩为什么没来？|Why isn't Wang Hao there?
+? 王浩怎么没来？|Why isn't Wang Hao there?
 - 他不喜欢外滩|He doesn't like the Bund
 + 他起床太晚了|He got up too late
 - 他去吃饭了|He went to eat

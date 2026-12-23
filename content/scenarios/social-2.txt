@@ -472,7 +472,7 @@ hint: Greet first, decline once, accept with both hands, and don't open it.
 > 谢谢，那我就喝一杯。|Thank him and say just the one cup.|1|end-one|Perfectly polite. 就喝一杯 shows you're watching the clock, so give a reason if you really have to leave.
 @end-good! 陈叔叔: 人来就行，别带东西！不过……苹果不错。|Just bring yourself, no presents! Although… apples are nice.|You've got a red envelope in your pocket, a cup of the good tea, and a reason to come back.
 @end-one! 陈叔叔: 一杯？喝茶哪有只喝一杯的！|One cup? Nobody drinks just one cup of tea!|You stay for five. Nobody in this shop has ever had just one.
-@end-even! 陈叔叔: 哎……行，那你先忙吧。|Ah… all right, I'll let you get on, then.|He puts the envelope back in his jacket. You were trying to be fair, but he was trying to be family.
+@end-even! 陈叔叔: 哎……行，那你先忙吧。|Ah… all right, I'll let you go, then.|He puts the envelope back in his jacket. You were trying to be fair, but he was trying to be family.
 @end-rush! 陈叔叔: 哦，那快去吧，别让人家等。|Oh, off you go, then. Don't keep them waiting.|He waves you off, smiling a little less. The tea gets cold on the table.
 
 # s-o2-ktv
@@ -687,7 +687,7 @@ hint: Say exactly what he did. Then offer something of about the same size, with
 @end-good! 刘杰: 哈哈，太靠谱了！我给你五星好评！|Haha, so reliable! Five stars from me!|He eats at his desk and finishes on time. You're even, and closer than you were yesterday.
 @end-even! 刘杰: 啊，原来是这样！你可帮了我大忙了。|Ah, so that's it! You've really saved me.|He rewrites his reply before it goes out. One table for one email: a very fair trade.
 @end-later! 刘杰: 行，不急不急。|Sure, no hurry.|He says it's fine and goes back to his crackers. Put it in your calendar now, or it won't happen.
-@end-owe! 刘杰: 嗯，没事，你忙吧。|Mm, it's fine, you get on.|Nothing's broken, but he'll think twice before staying late again.
+@end-owe! 刘杰: 嗯，没事，你忙吧。|Mm, it's fine, get back to work.|Nothing's broken, but he'll think twice before staying late again.
 @end-word! 刘杰: 看见？看见什么？……我去问问周经理吧。|See? See what? … I'll go ask the manager.|He's more confused than before. When you explain English, give the intention, not the dictionary.
 @end-pay! 刘杰: 哦……好，我转给你。|Oh… OK, I'll send it to you.|You bring the noodles, he pays, and last night's favor is still waiting to be returned.
 @end-alone! 刘杰: 行。|Fine.|He puts his headphones on. The next table you have to rebuild will be a long one.
@@ -898,7 +898,7 @@ title: 机场告别|A proper goodbye
 place: airport        cat: social
 level: 4
 npc: 王浩
-background: You're flying home to Chicago. 王浩 has insisted on coming all the way to Pudong with you. Now you're both standing at the security gate, looking at your shoes.
+background: You're flying home to Chicago. 陈雨欣 and 陈叔叔 have said their goodbyes and gone to find coffee, on purpose. That leaves you and 王浩 at the security gate, looking at your shoes.
 goal: Say what you really want to say before you go through.
 words: 托运|to check in luggage, 舍不得|hate to part with, 保重|take care of yourself, 说话算话|to keep one's word
 hint: One true, specific sentence is worth more than ten polite ones.

@@ -26,7 +26,7 @@ scene: 陈雨欣 has gone upstairs to help her mother, leaving Alex alone in the
 + 他不想再说妻子的事|He doesn't want to talk about wives anymore
 = She's asking about marriage and he changes the subject, but his face has already gone red.
 ## c
-scene: After lunch, 陈叔叔 asks Alex to get something from the shelf.
+scene: After lunch, 陈叔叔 asks Alex to fetch something for him.
 陈叔叔: 林安，你帮我拿个盒子，在桌子旁边。|Lin An, get me a box, would you? It's next to the table.
 林安: 上面的还是下面的？|The top one or the bottom one?
 陈叔叔: 上面那个白色的，你打开看看。|The white one on top. Open it up.

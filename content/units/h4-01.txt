@@ -39,9 +39,9 @@ A Monday in May. The internship that was supposed to end at New Year has been ex
 误会|wùhuì|n|misunderstanding; to misunderstand|这是个误会，他不是说你做的菜难吃。|It's a misunderstanding. He wasn't saying your cooking was bad.|一场误会, 别误会, 误会他了
 仔细|zǐxì|adj|careful; close|你再仔细找找，手机可能在沙发下面。|Have another careful look. Your phone may be under the sofa.|仔细看, 仔细听, 很仔细
 粗心|cūxīn|adj|careless|我太粗心了，把自己的名字都写错了。|I was so careless that I even got my own name wrong.|太粗心, 粗心的人
-点名|diǎnmíng|v|to call the roll|李老师每次上课都先点名。|Teacher Li always takes the register at the start of class.|上课点名, 开始点名
+点名|diǎnmíng|v|to call the roll|李老师每次上课都先点名。|Professor Li always takes attendance at the start of class.|上课点名, 开始点名
 通知|tōngzhī|v|to notify; a notice|时间变了，你怎么不早点通知我？|The time changed? Why didn't you let me know sooner?|发通知, 通知大家, 接到通知
-时间表|shíjiānbiǎo|n|timetable; schedule|我把考试的时间表贴在了冰箱上。|I stuck the exam timetable on the fridge.|学习时间表, 看时间表
+时间表|shíjiānbiǎo|n|schedule; timetable|我把考试的时间表贴在了冰箱上。|I stuck the exam schedule on the fridge.|学习时间表, 看时间表
 嗯|ǹg|intj|mm; uh-huh|嗯，你说得有道理，就这么办吧。|Mm, you have a point. Let's do that.|嗯，好的, 嗯，我知道了
 日期|rìqī|n|date|牛奶上面写着日期，买的时候看一下。|There's a date on the milk. Check it when you buy it.|出生日期, 考试日期, 日期不对
 及时|jíshí|adj|timely; without delay|还好你及时告诉我，要不我就白跑一趟了。|Luckily you told me in time, or I'd have gone all that way for nothing.|及时发现, 及时解决, 很及时
@@ -51,12 +51,12 @@ A Monday in May. The internship that was supposed to end at New Year has been ex
 ## story
 旁白: 星期一上午九点，新月家居的会议室里坐满了人。这是林安第一次做会议记录。|Nine o'clock on Monday, and the meeting room at Xinyue Home is full. It's Alex's first time taking the minutes.
 周经理: 人都到了吧？刘杰，你点一下名。|Is everyone here? Liu Jie, call the names, would you?
-刘杰: 就差市场部的一位同事。他路上车多，会迟十分钟。|We're only missing one colleague from marketing. The traffic's bad and he'll be ten minutes late.
+刘杰: 就差市场部的一位同事。他说路上车多，要迟到十分钟。|We're only missing one colleague from marketing. He says the traffic's bad and he'll be ten minutes late.
 周经理: 那就不等了。今天的重点是新的保温杯。首先，请各部门把自己的计划说一遍。|Then we won't wait. Today's focus is the new thermos. First, could each department run through its plan?
 旁白: 大家一个一个地说，林安低着头写，连水都没喝一口。|One by one they speak. Alex writes with his head down and doesn't even take a sip of water.
-周经理: 好，计划我都听到了。其次，我把任务安排一下。刘杰负责联系工厂，市场部负责问顾客的看法。|Good, I've heard all the plans. Next, let me assign the tasks. Liu Jie is in charge of contacting the factory; marketing will find out what customers think.
+周经理: 好，大家的计划我都清楚了。其次，我把任务安排一下。刘杰负责联系工厂，市场部负责了解顾客的看法。|Good, I'm clear on everyone's plans. Next, let me assign the tasks. Liu Jie is in charge of contacting the factory; marketing will find out what customers think.
 刘杰: 没问题，我今天就把工厂的名单整理出来。|No problem. I'll have the list of factories ready today.
-周经理: 最后，关于价格，我还有两点。林安，下午你把这两点通知一下各部门。|Finally, about the price, I have two more points. Alex, let the departments know these two points this afternoon.
+周经理: 最后，关于价格，还有两点，下午通知各部门。林安，这件事你负责。|Finally, there are two more points about the price. The departments need to be told this afternoon. Alex, you're in charge of that.
 林安: 嗯，两点，我记下来了！|Mm-hm, two, got it!
 旁白: 会议一结束，林安就把通知发了出去。下午两点，会议室里又坐满了人。|As soon as the meeting ends, Alex sends out the notice. At two in the afternoon the meeting room is full again.
 周经理: 你们怎么都在这儿？|What are you all doing here?
@@ -65,7 +65,7 @@ A Monday in May. The internship that was supposed to end at New Year has been ex
 林安: “关于价格，还有两点，下午通知各部门。”……啊！我把“两点意见”听成“下午两点”了！|"About the price, two more dian, notify departments this afternoon."… Oh! I heard "two points" as "two o'clock"!
 刘杰: 难怪你上午点头点得那么快。|No wonder you were nodding so fast this morning.
 林安: 对不起，是我太粗心了。我应该当时就问清楚。|I'm sorry, that was careless of me. I should have checked at the time.
-周经理: 人都来了，那我现在就说。第一，价格不能超过一百块。第二，星期五以前，把要问顾客的问题发给我。|Well, since you're all here, I'll say it now. One, the price can't go over a hundred yuan. Two, send me the questions for customers by Friday.
+周经理: 人都来了，那我现在就说。第一，价格不能超过一百块。第二，问顾客的问题里一定要有价格这一条，星期五以前发给我。|Well, since you're all here, I'll say it now. One, the price can't go over a hundred yuan. Two, the questions for customers have to include one about price. Send them to me by Friday.
 周经理: 林安，以后记任务，要记三件事：谁负责、做什么、什么时候做完。|Alex, from now on when you note down a task, note three things: who's responsible, what they're doing and when it's due.
 林安: 明白了。我现在就把这三条写在本子的第一页。|Understood. I'll write those three on the first page of my notebook right now.
 刘杰: 别难过。我第一次做记录，把经理的姓都写错了。|Don't feel bad. The first time I took the minutes, I got the manager's surname wrong.
@@ -74,12 +74,12 @@ A Monday in May. The internship that was supposed to end at New Year has been ex
 - 下午两点开会|A meeting at 2 p.m.
 + 关于价格的两个意见|Two points about the price
 - 两个新的保温杯|Two new thermoses
-= 点 is also the measure for points in an argument. She said 关于价格，我还有两点, then later spelled out 第一 and 第二.
+= 点 is also the measure for points in an argument. She said 关于价格，还有两点, then later spelled out 第一 and 第二.
 ? 谁负责联系工厂？|Who is responsible for contacting the factory?
 + 刘杰|Liu Jie
 - 林安|Alex
 - 市场部|The marketing department
-= 周经理 says 刘杰负责联系工厂，市场部负责问顾客的看法.
+= 周经理 says 刘杰负责联系工厂，市场部负责了解顾客的看法.
 ? 下午大家为什么又来会议室？|Why did everyone come back to the meeting room in the afternoon?
 - 上午的会没开完|The morning meeting hadn't finished
 - 周经理要请大家喝水|Manager Zhou was offering everyone drinks
@@ -101,15 +101,15 @@ A Monday in May. The internship that was supposed to end at New Year has been ex
 我同意你说的话。|嗯，我也是这么想的。|Yes, that's what I think too.|Sounds like a person agreeing, not a vote being recorded.
 ## fix
 请你把这份文件打印。|请你把这份文件打印一下。/ 请你把这份文件打印出来。|A bare verb can't end a 把 sentence. Add 一下, a result or a direction.
-首先我们看价格，第二我们看颜色。|首先我们看价格，其次我们看颜色。|首先 pairs with 其次 or 然后. 第二 pairs with 第一.
+首先我们看价格，我们其次看颜色。|首先我们看价格，其次我们看颜色。/ 首先我们看价格，其次看颜色。|其次 opens its part of the sentence: it goes before the subject, not after it.
 会议在明天下午进行开始。|会议明天下午开始。/ 会议明天下午举行。|Use one verb. A meeting 举行 (is held) or 开始 (starts).
 他负责任安排座位。|他负责安排座位。|"To be in charge of doing" is 负责 + verb. 负责任 is an adjective, "responsible".
 ## translate
-Please read this notice through once.|请把这个通知看一遍。/ 请把这份通知看一遍。/ 请把这个通知读一遍。
-First we'll discuss the price, then the date.|首先讨论价格，其次讨论日期。/ 我们首先讨论价格，其次讨论日期。/ 首先我们讨论价格，然后讨论日期。
-Who is in charge of this task?|这个任务谁负责？/ 谁负责这个任务？/ 这个任务由谁负责？
+Please read this notice through once.|请把这个通知看一遍。/ 请看一遍这个通知。/ 请把这份通知看一遍。/ 请把这个通知读一遍。
+First we'll discuss the price, then the date.|首先讨论价格，其次讨论日期。/ 我们首先讨论价格，其次讨论日期。/ 首先我们讨论价格，然后讨论日期。/ 我们先讨论价格，再讨论日期。/ 先讨论价格，再讨论日期。
+Who is in charge of this task?|这个任务谁负责？/ 谁负责这个任务？/ 这个任务由谁负责？/ 谁是这个任务的负责人？/ 这个任务的负责人是谁？
 It was a misunderstanding. I heard it wrong.|这是个误会，我听错了。/ 这是一个误会，我听错了。/ 是个误会，我听错了。
-Let me sum up today's meeting.|我把今天的会议总结一下。/ 我来总结一下今天的会议。/ 我总结一下今天的会议。
+Let me sum up today's meeting.|我把今天的会议总结一下。/ 我来总结一下今天的会议。/ 我总结一下今天的会议。/ 我来把今天的会议总结一下。
 ## culture
 Who sums up?|In many Chinese offices, as in plenty of others, the most senior person speaks last and pulls the threads together. Junior staff may hold back in the room and raise doubts afterward, in person or on 微信. That isn't true of every firm: start-ups and international companies in Shanghai can be very direct. If you're new, watch one meeting first. Then follow up in writing with what you think was agreed; nobody minds a clear 我确认一下.
 ## speak
@@ -125,8 +125,8 @@ title: 会议记录|Minutes of the meeting|meeting minutes
 记录：林安|Minutes: Alex Lin
 会议主要讨论了三个内容。|The meeting discussed three main items.
 首先，各部门介绍了自己的计划。市场部提出，现在很多年轻人觉得保温杯是老人用的，所以颜色和样子都要变。周经理表示同意。|First, each department presented its plan. Marketing pointed out that many young people now think of a thermos as something for old people, so the colors and the look need to change. Manager Zhou agreed.
-其次，周经理安排了任务。刘杰负责联系工厂，星期三以前把三家工厂的情况发给大家。市场部负责问顾客的看法，至少要问两百个人。林安负责把每次会议的内容整理出来，会后一天之内发给大家。|Next, Manager Zhou assigned the tasks. Liu Jie will contact factories and send everyone details of three of them by Wednesday. Marketing will ask customers what they think: at least two hundred people. Alex will write up each meeting and send it round within a day.
-最后，周经理提到了价格。她说了两点：第一，价格不能超过一百块；第二，要问顾客的问题，星期五下班以前必须发给她看。|Finally, Manager Zhou brought up the price. She made two points: one, the price can't go over a hundred yuan; two, the questions for customers must reach her before the end of Friday.
+其次，周经理安排了任务。刘杰负责联系工厂，星期三以前把三家工厂的情况发给大家。市场部负责了解顾客的看法，至少要问两百个人。林安负责把每次会议的内容整理出来，会后一天之内发给大家。|Next, Manager Zhou assigned the tasks. Liu Jie will contact factories and send everyone details of three of them by Wednesday. Marketing will ask customers what they think: at least two hundred people. Alex will write up each meeting and send it out within a day.
+最后，周经理提到了价格。她说了两点：第一，价格不能超过一百块；第二，问顾客的问题里一定要有价格这一条，星期五下班以前发给她看。|Finally, Manager Zhou brought up the price. She made two points: one, the price can't go over a hundred yuan; two, the questions for customers must include one about price and must reach her before the end of Friday.
 办公室的同事提出，部门之间常常等对方的文件，一等就是两三天。大家讨论以后决定：以后每份文件都写上负责人的名字和完成日期，谁有问题，就直接找负责人。|A colleague from the office pointed out that departments are always waiting for each other's documents, often for two or three days. After some discussion it was decided that every document will carry the name of the person in charge and a due date, and anyone with a question will go straight to that person.
 有同事问，新杯子什么时候开始卖。周经理说，目标是九月，不过要先看工厂能不能按时做完。|One colleague asked when the new thermos would go on sale. Manager Zhou said the target is September, but first we need to see whether the factory can finish on schedule.
 下次会议：下星期一上午九点，地点不变。请大家准时参加，不要迟到。|Next meeting: next Monday at 9 a.m., same place. Please be punctual.

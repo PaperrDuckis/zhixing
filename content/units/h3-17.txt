@@ -66,7 +66,7 @@ Half past ten on a July night. Something is bouncing on the floor above. Alex ha
 - 他不在家|He wasn't at home
 = 王浩戴着耳机，什么都没听见.
 ? 孩子的爸爸妈妈在哪儿？|Where are the children's parents?
-- 在外地旅游|Travelling
+- 在外地旅游|Traveling
 - 在睡觉|Asleep
 + 在医院上班|At work in a hospital
 = 我女儿和她爱人都是医生，今天上夜班.

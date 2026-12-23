@@ -13,7 +13,7 @@ Syllabus: 新版HSK考试大纲, November 2025, levels 1-4 (community transcript
 | Grammar entries authored | 127/127 (100.0%) |
 | Official grammar items mapped to an entry | 339/339 (100.0%) |
 | Words with three or more example sentences | 2026/2026 (100.0%) |
-| Branching conversations | 164 |
+| Branching conversations | 212 |
 | Extra library pieces | 76 |
 | Individually authored exercise items | 3149 |
 | Sentences usable for generated drills | 8245 |
@@ -27,4 +27,4 @@ None.
 ## Official grammar items not mapped
 None.
 ## Validator
-0 errors, 12 warnings.
+0 errors, 14 warnings.

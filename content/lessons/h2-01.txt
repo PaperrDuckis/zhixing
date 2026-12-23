@@ -7,7 +7,7 @@ scene: Saturday morning, just before Alex's first solo metro trip. 王浩 gives 
 林安: 王浩！地铁站在哪儿？|Wang Hao! Where's the metro station?
 王浩: 再走五分钟，过了那条大路就是。|Another five minutes. It's just across that big road.
 林安: 从这儿到南京东路，要坐几站？|How many stops is it from here to Nanjing East Road?
-王浩: 七八站吧，二十多分钟。|Seven or eight, I think. Twenty-something minutes.
+王浩: 六七站吧，十几分钟。|Six or seven, I think. Ten or fifteen minutes.
 林安: 往哪边坐呢？|And which direction do I take?
 王浩: 你上了车就知道了！|You'll find out once you're on the train!
 ? 王浩为什么说到面包店？|Why does Wang Hao bring up the bakery?
@@ -17,9 +17,9 @@ scene: Saturday morning, just before Alex's first solo metro trip. 王浩 gives 
 = The station isn't there at all. He says 你可以给我买个面包.
 ? 从学校到南京东路要多长时间？|How long does it take from campus to Nanjing East Road?
 - 五分钟|Five minutes
-- 七八分钟|Seven or eight minutes
-+ 二十多分钟|Twenty-something minutes
-= 七八站吧，二十多分钟. Seven or eight is the number of stops.
+- 六七分钟|Six or seven minutes
++ 十几分钟|Ten or fifteen minutes
+= 六七站吧，十几分钟. Six or seven is the number of stops, and five minutes is the walk to the station.
 ? 往哪边坐，王浩告诉林安了吗？|Did Wang Hao tell Alex which direction to take?
 + 没有|No
 - 告诉了，往前坐|Yes, straight ahead
@@ -40,7 +40,7 @@ scene: That evening, after a day out near Nanjing East Road, Alex wants to redee
 ? 林安写错了什么？|What did Alex write down wrong?
 - 车站的名字|The name of the stop
 + 坐几站|The number of stops
-- 坐哪个公交车|Which bus to take
+- 坐几路车|Which bus to take
 = He says 四站, checks his notebook, and it's really 十四站.
 ? 他们为什么下车？|Why do they get off?
 + 公交车坏了|The bus broke down

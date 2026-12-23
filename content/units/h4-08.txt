@@ -9,7 +9,7 @@ Forty sample cups reach a café owner in pieces. She phones 新月家居, and th
 难道|nándào|adv|surely it isn't that…?|都十二点了，难道你还不饿吗？|It's twelve already. Don't tell me you're not hungry yet?|难道不是吗, 难道你忘了
 抱歉|bàoqiàn|adj|sorry; apologetic|很抱歉，我们今天的票卖完了。|We're very sorry, today's tickets are sold out.|非常抱歉, 感到抱歉, 实在抱歉
 道歉|dàoqiàn|v|to apologize|弟弟，你把姐姐的画弄脏了，快去道歉。|You've got your sister's picture dirty. Go and say sorry.|向他道歉, 应该道歉, 接受道歉
-错误|cuòwù|n|mistake; error|同样的错误，我不会再出现第二次。|I won't make the same mistake twice.|改正错误, 严重的错误, 语法错误
+错误|cuòwù|n|mistake; error|同样的错误，我不会再犯第二次。|I won't make the same mistake twice.|改正错误, 严重的错误, 语法错误
 错过|cuòguò|v|to miss (a chance, a train)|我睡过了头，错过了早上的火车。|I overslept and missed the morning train.|错过机会, 错过车站, 别错过
 袋子|dàizi|n|bag|水果太重，袋子一下子就破了。|The fruit was so heavy that the bag suddenly split.|塑料袋子, 一个袋子, 纸袋子
 盒子|hézi|n|box; case|这个月饼盒子真漂亮，我想留着放照片。|This mooncake box is so pretty that I want to keep it for photos.|纸盒子, 打开盒子, 空盒子
@@ -18,7 +18,7 @@ Forty sample cups reach a café owner in pieces. She phones 新月家居, and th
 快递|kuàidì|n|express delivery; package|你的快递我帮你拿上来了，在门口。|I brought your package up for you. It's by the door.|收快递, 寄快递, 快递员
 麻烦|máfan|adj|troublesome; to trouble; trouble|去那儿要换三次车，太麻烦了。|You have to change three times to get there. It's too much bother.|麻烦你了, 有麻烦, 怕麻烦
 原谅|yuánliàng|v|to forgive|我忘了她的生日，她三天以后才原谅我。|I forgot her birthday, and it took her three days to forgive me.|请原谅, 原谅他, 不能原谅
-整个|zhěnggè|adj|whole; entire|昨晚停电，整个小区都是黑的。|The power went out last night and the whole estate was dark.|整个下午, 整个城市, 整个过程
+整个|zhěnggè|adj|whole; entire|昨晚停电，整个小区都是黑的。|The power went out last night and the whole complex was dark.|整个下午, 整个城市, 整个过程
 全部|quánbù|n|all; the whole lot|他把全部的钱都放在一张卡里。|He keeps all his money on one card.|全部时间, 全部完成, 不是全部
 全都|quándōu|adv|all; without exception|我一回家，三只猫全都跑过来了。|The moment I got home all three cats came running.|全都来了, 全都忘了, 全都是
 实际|shíjì|adj|actual; practical|房子的实际大小比照片上小得多。|The apartment's actual size is much smaller than it looks in the photo.|实际情况, 实际问题, 很实际
@@ -34,7 +34,7 @@ Forty sample cups reach a café owner in pieces. She phones 新月家居, and th
 缺少|quēshǎo|v|to lack; to be short of|这个汤好像缺少一点儿什么味道。|This soup seems to be missing some flavor or other.|缺少经验, 缺少时间, 缺少锻炼
 缺|quē|v|to be short of; to be missing|我们打篮球还缺一个人，你来吗？|We're one player short for basketball. Are you coming?|缺人, 缺钱, 什么都不缺
 失望|shīwàng|adj|disappointed|等了两年的电影这么难看，我太失望了。|I waited two years for that movie and it was awful. I'm so disappointed.|对……失望, 让人失望, 很失望
-烦|fán|adj|annoyed; fed up; annoying|楼上天天晚上搬桌子，烦死了。|Upstairs moves tables about every single night. It drives me mad.|心烦, 别烦我, 很烦
+烦|fán|adj|annoyed; fed up; annoying|楼上天天晚上搬桌子，烦死了。|The people upstairs move tables around every single night. It drives me crazy.|心烦, 别烦我, 很烦
 失去|shīqù|v|to lose (something that mattered)|因为一次谎话，他失去了一个朋友。|He lost a friend over a single lie.|失去机会, 失去信心, 失去联系
 弄|nòng|v|to do; to make; to get (in some state)|谁把我的电脑弄坏了？|Who broke my computer?|弄坏, 弄清楚, 弄丢
 剩|shèng|v|to be left over|菜点多了，剩了一半，打包吧。|We ordered too much and half is left. Let's have it boxed up.|剩下, 只剩一个, 剩菜
@@ -47,7 +47,7 @@ Forty sample cups reach a café owner in pieces. She phones 新月家居, and th
 情况|qíngkuàng|n|situation; circumstances|你把当时的情况再说一遍，慢慢说。|Tell me once more what happened. Take your time.|了解情况, 什么情况, 实际情况
 严重|yánzhòng|adj|serious; grave|医生说不严重，休息两天就好了。|The doctor said it isn't serious; two days' rest will do it.|严重的问题, 病得很严重, 严重影响
 故意|gùyì|adv|on purpose|对不起，踩到你的脚了，我不是故意的。|Sorry, I stepped on your foot. I didn't mean to.|故意迟到, 不是故意的, 故意不说
-气|qì|v|to anger; to be angry; air|他不是忘了，他就是故意气我。|He didn't forget. He's just trying to wind me up.|气死我了, 别气妈妈, 生气
+气|qì|v|to anger; to be angry; air|他不是忘了，他就是故意气我。|He didn't forget. He's just trying to make me mad.|气死我了, 别气妈妈, 生气
 ## story
 旁白: 中午十二点半，办公室里只剩下林安一个人。电话响了。|Twelve thirty. Alex is alone in the office. The phone rings.
 白女士: 是新月家居吗？你们送来的四十个杯子，全都是破的！|Is that Xinyue Home? You sent me forty cups and every single one is broken!
@@ -65,7 +65,7 @@ Forty sample cups reach a café owner in pieces. She phones 新月家居, and th
 林安: 对。剩下的二十个，明天上午送到。坏的杯子您别扔，我拍几张照片，弄清楚是哪儿的问题。|Yes. The other twenty will be there tomorrow morning. Please don't throw the broken ones away; I'll take some photos so we can find out what went wrong.
 旁白: 一点五十分，林安抱着两个大盒子，推开了咖啡馆的门。|At ten to two Alex pushes open the café door with two big boxes in his arms.
 白女士: 小伙子，你满头都是汗！快坐，我给你倒杯水。|Young man, you're dripping with sweat! Sit down, I'll get you some water.
-林安: 谢谢。您看，这个箱子上面有鞋印，可能是被重的东西压坏的。这是我们的错误，应该用厚一点儿的箱子。|Thank you. Look, there's a shoe print on top of this box. They were probably crushed under something heavy. That's our mistake: we should have used a thicker box.
+林安: 谢谢。您看，这个箱子的角都压坏了，杯子可能是被重的东西压破的。这是我们的错误，应该用厚一点儿的箱子。|Thank you. Look, the corners of this box are crushed. The cups were probably broken by something heavy on top of them. That's our mistake: we should have used a thicker box.
 白女士: 实际上，上午那个快递员就跟我道过歉了。我刚才没告诉你，对不起。|Actually, the courier already apologized to me this morning. I didn't tell you earlier. I'm sorry.
 林安: 没关系。既然我都来了，能不能请您给我做一杯咖啡？我给钱。|That's all right. Now that I'm here, could you make me a coffee? I'll pay.
 白女士: 给什么钱！你是我的第一个客人！|Pay? Don't be silly! You're my very first customer!
@@ -89,7 +89,7 @@ Forty sample cups reach a café owner in pieces. She phones 新月家居, and th
 - 盒子掉进水里了|The box fell into water
 - 白女士没拿好|Ms. Bai dropped them
 + 被重的东西压坏了|They were crushed by something heavy
-= There is a shoe print on the box: 可能是被重的东西压坏的.
+= The corners of the box are crushed: 杯子可能是被重的东西压破的.
 ? 白女士为什么最后向林安道歉？|Why does Ms. Bai apologize at the end?
 - 她不想付钱|She doesn't want to pay
 + 她没告诉林安快递员已经道过歉|She hadn't told him the courier had already apologized
@@ -101,30 +101,30 @@ Forty sample cups reach a café owner in pieces. She phones 新月家居, and th
 你应该知道这件事。|你难道不知道吗？|You mean you didn't know?|难道 can bite. Friends use it teasingly; to a customer or a boss it sounds like an accusation.
 ## fix
 既然你不舒服，所以别去了。|既然你不舒服，就别去了。|既然 pairs with 就 (or 那), not with 所以.
-难道他是医生。|难道他是医生吗？/ 难道他不是医生吗？|难道 always makes a question; finish it with 吗 and a question mark.
+难道他是医生。|难道他是医生吗？/ 难道他不是医生吗？|难道 always makes a question. It usually ends in 吗, and always in a question mark.
 我道歉他了。|我向他道歉了。/ 我跟他道歉了。|You apologize 向 or 跟 someone. 道歉 can't take an object.
-他对结果很失望了我。|他对我很失望。/ 结果让他很失望。|Be disappointed 对 someone or something, or let the thing 让 someone 失望.
+他很失望我。|他对我很失望。/ 我让他很失望。|失望 is an adjective and can't take an object. Be disappointed 对 someone, or let someone or something 让 him 失望.
 ## translate
-Since you're already here, stay for dinner.|既然你来了，就留下来吃晚饭吧。/ 既然你已经来了，就在这儿吃晚饭吧。/ 既然来了，就吃了晚饭再走吧。
-Don't tell me you've forgotten my name?|难道你忘了我的名字吗？/ 难道你忘了我叫什么吗？/ 你难道忘了我的名字吗？
-I'm very sorry. I didn't do it on purpose.|很抱歉，我不是故意的。/ 实在抱歉，我不是故意的。/ 非常抱歉，我不是故意的。/ 真对不起，我不是故意的。
-Please don't throw the box away.|请别把盒子扔了。/ 请不要把盒子扔掉。/ 请别把盒子扔掉。/ 盒子请别扔。
-He looks calm, but in fact he's very angry.|他看起来很冷静，实际上非常生气。/ 他看起来很冷静，实际上很生气。/ 他看上去很冷静，实际上很生气。
+Since you're already here, stay for dinner.|既然你来了，就留下来吃晚饭吧。/ 既然你已经来了，就在这儿吃晚饭吧。/ 既然来了，就吃了晚饭再走吧。/ 既然你已经来了，就留下来吃晚饭吧。/ 既然你都来了，就留下来吃晚饭吧。
+Don't tell me you've forgotten my name?|难道你忘了我的名字吗？/ 难道你忘了我叫什么吗？/ 你难道忘了我的名字吗？/ 难道你把我的名字忘了吗？/ 难道你忘了我的名字？
+I'm very sorry. I didn't do it on purpose.|很抱歉，我不是故意的。/ 实在抱歉，我不是故意的。/ 非常抱歉，我不是故意的。/ 真对不起，我不是故意的。/ 对不起，我不是故意的。
+Please don't throw the box away.|请别把盒子扔了。/ 请不要把盒子扔掉。/ 请别把盒子扔掉。/ 盒子请别扔。/ 请别扔盒子。/ 请不要扔掉盒子。
+He looks calm, but in fact he's very angry.|他看起来很冷静，实际上非常生气。/ 他看起来很冷静，实际上很生气。/ 他看上去很冷静，实际上很生气。/ 他看起来很冷静，其实很生气。
 ## culture
-Sorry in three sizes|不好意思 covers small bumps: squeezing past, asking a favour, arriving two minutes late. 对不起 admits you did something wrong. 抱歉 is more formal and fits service, business and written messages, often as 非常抱歉 or 实在抱歉. In customer service, an apology in China, as elsewhere, is expected to come with a time and a remedy. "Before two o'clock, I'll bring them myself" will do more than three more 对不起.
+Sorry in three sizes|不好意思 covers small bumps: squeezing past, asking a favor, arriving two minutes late. 对不起 admits you did something wrong. 抱歉 is more formal and fits service, business and written messages, often as 非常抱歉 or 实在抱歉. In customer service, an apology in China, as elsewhere, is expected to come with a time and a remedy. "Before two o'clock, I'll bring them myself" will do more than three more 对不起.
 ## speak
 A customer's new lamp arrived broken and she's upset. Apologize, show you understand, and offer a solution with a clear time.|真对不起，给您添麻烦了。刚买的灯就是坏的，换了我也会生气。既然您今天晚上就要用，我们现在就给您送一个新的，六点以前到。坏的您不用寄回来，放在门口就行。
 ## write
-Text a neighbor: their package came to you by mistake and you opened it without checking the name. Apologize and say how you'll return it.|您好，我是302的邻居。您的快递送错了，送到了我家。我没看名字就打开了，实在抱歉！东西我没有动，全都在盒子里。我今天晚上七点以后在家，给您送过去，方便吗？
+Text a neighbor: their package came to you by mistake and you opened it without checking the name. Apologize and say how you'll return it.|您好，我是住302的邻居。您的快递送错了，送到了我家。我没看名字就打开了，实在抱歉！东西我没有动，全都在盒子里。我今天晚上七点以后在家，给您送过去，方便吗？
 ## reading
 title: 一封没有白写的投诉信|A complaint that wasn't wasted|complaint letter and reply
-发件人：马小云|From: Ma Xiaoyun
+发件人：白小云|From: Bai Xiaoyun
 收件人：新月家居客户服务部|To: Customer Service, Xinyue Home
 您好！|Hello,
 我是一家咖啡馆的老板。五月二十八日，我收到你们寄来的四十个杯子。打开箱子以后，我整个人都傻了：杯子全都破了，没有一个能用。箱子里除了杯子什么都没有，连一张报纸都没放。难道你们不知道杯子会碎吗？|I run a café. On May 28 I received forty cups from you. When I opened the box I couldn't believe my eyes: every cup was broken, and not one was usable. There was nothing in the box but the cups, not even a sheet of newspaper. Did you really not know that cups break?
-我先给网上的客服发了三条短信，都没有人回复。后来我打电话到办公室，才有一位姓林的年轻人接了。说实话，如果不是他，这封信会难听得多。他当天下午自己把二十个新杯子送到了我店里，第二天又送来了剩下的。我的店准时开业了。|First I sent three messages to your online service and nobody answered. Then I called the office, and at last a young man called Lin picked up. To be honest, if it hadn't been for him, this letter would be a lot less polite. He brought twenty new cups to my café himself that very afternoon, and the rest the next day. My café opened on time.
+我先给网上的客服发了三条短信，都没有人回复。后来我打电话到办公室，才有一位姓林的年轻人接了。说实话，如果不是他，这封信会难听得多。他当天下午自己把二十个新杯子送到了我店里，第二天又送来了剩下的。我的店按时开业了。|First I sent three messages to your online service and nobody answered. Then I called the office, and at last a young man called Lin picked up. To be honest, if it hadn't been for him, this letter would be a lot less polite. He brought twenty new cups to my café himself that very afternoon, and the rest the next day. My café opened on time.
 既然问题解决了，我为什么还要写信？因为我不希望下一位顾客也这么着急。我有三个建议：第一，箱子要厚一点儿；第二，每个杯子用纸包好；第三，客服的短信要有人看。|Since the problem was solved, why am I still writing? Because I don't want the next customer to go through the same panic. I have three suggestions: one, use thicker boxes; two, wrap every cup in paper; three, have someone actually read the messages.
-马小云|Ma Xiaoyun
+白小云|Bai Xiaoyun
 回信|The reply
 白女士：|Dear Ms. Bai,
 您好！看了您的信，我们非常抱歉。您说的三个问题全部是实际情况，我们没有什么可以解释的。从今天开始，箱子换成厚的，每个杯子都单独包好；短信由两位同事负责，一个小时之内一定回复。|Having read your letter, we are very sorry. All three points are true, and we have no excuses to offer. From today, we'll use thick boxes and wrap every cup separately. Two colleagues will be in charge of messages, and you'll always get a reply within an hour.

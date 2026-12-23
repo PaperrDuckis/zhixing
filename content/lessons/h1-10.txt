@@ -1,10 +1,10 @@
 ## a
 scene: The next morning, Alex is better. Now it's 王浩 who won't come out from under the blanket.
 王浩: 林安，我觉得有点儿热。|Alex, I feel kind of hot.
-林安: 你怎么样？去医院看病吧。|How bad is it? Go see a doctor at the hospital.
+林安: 你病了？去医院看病吧。|Are you sick? Go see a doctor at the hospital.
 王浩: 不去！医院里有点儿冷。|No way! It's kind of cold in the hospital.
 林安: 你觉得热，也觉得冷？|You feel hot, and you also feel cold?
-王浩: 对，我生病……现在几点？|Yes, I'm sick… What time is it?
+王浩: 对，我生病了……现在几点了？|Yes, I'm sick… What time is it?
 林安: 七点半。你想吃早饭吗？|Seven thirty. Do you want breakfast?
 王浩: 想！包子、鸡蛋、面条儿，我都想吃！|Yes! Buns, eggs, noodles. I want all of it!
 林安: 你没病。你今天上午有什么课？|You're not sick. What class do you have this morning?
@@ -28,7 +28,7 @@ scene: Two days later, Alex is on his way out, and 王浩 now has strict rules a
 林安: 我穿两件，不冷。|I'm wearing two. I'm not cold.
 王浩: 两件太少！你穿我这件。|Two's not enough! Wear this one of mine.
 林安: 好……你的衣服真大！|OK… Your clothes are huge!
-王浩: 还有这些，你都穿！|And these too. Put them all on!
+王浩: 还有这些，都穿上！|And these too. Put them all on!
 林安: 三件，四件，五件……我有点儿热。|Three, four, five… I'm getting kind of hot.
 王浩: 真好看！现在去吧！|Looking good! Off you go!
 林安: 去超市十分钟，穿衣服半个小时！|Ten minutes to the supermarket, half an hour to get dressed!
@@ -37,7 +37,7 @@ scene: Two days later, Alex is on his way out, and 王浩 now has strict rules a
 - 买衣服|To buy clothes
 - 找王浩|To find Wang Hao
 = He says 去超市买一些水果.
-? 林安穿衣服，要多少时间？|How long does it take Alex to get dressed?
+? 林安穿衣服要多少时间？|How long does it take Alex to get dressed?
 - 十分钟|Ten minutes
 - 一个小时|An hour
 + 半个小时|Half an hour

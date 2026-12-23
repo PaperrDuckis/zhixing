@@ -3,7 +3,7 @@ Stop a stranger politely and ask a few survey questions
 Give approximate numbers with 左右, 大约, 来 and 至少
 Report results with fractions, percentages and multiples
 ## scene
-Saturday at a shopping mall in 徐家汇. Alex and 刘杰 have to get two hundred people to answer eight questions about thermoses. The first ten walk straight past.
+Saturday at a shopping mall in 徐家汇. Marketing is short of people, so Alex and 刘杰 are helping out. They have to get two hundred people to answer eight questions about thermoses. The first ten walk straight past.
 ## words
 调查|diàochá|v|to survey; to investigate|我们调查了两百个大学生，问他们一天喝几杯水。|We surveyed two hundred students about how many glasses of water they drink a day.|市场调查, 做调查, 调查清楚
 市场|shìchǎng|n|market|楼下的菜市场早上五点就开门了。|The food market downstairs opens at five in the morning.|菜市场, 市场部, 国际市场
@@ -15,7 +15,7 @@ Saturday at a shopping mall in 徐家汇. Alex and 刘杰 have to get two hundre
 至少|zhìshǎo|adv|at least|你一天至少要喝八杯水。|You should drink at least eight glasses of water a day.|至少两次, 至少要三天
 倍|bèi|mw|times; -fold|今年来上海的游客是前年的两倍。|Twice as many tourists have come to Shanghai this year as the year before last.|三倍, 多一倍, 几倍
 数量|shùliàng|n|quantity|质量比数量重要，买一个好的就够了。|Quality matters more than quantity. One good one is enough.|数量不多, 数量有限, 顾客数量
-数字|shùzì|n|number; figure|你把这个数字看错了，是六，不是零。|You misread this number: it's a six, not a zero.|电话数字, 数字很大, 记数字
+数字|shùzì|n|number; figure|你把这个数字看错了，是六，不是零。|You misread this number: it's a six, not a zero.|一组数字, 数字很大, 记数字
 数|shǔ|v|to count|你数一下，一共有几把椅子？|Count them, would you? How many chairs are there altogether?|数一数, 数钱, 从一数到十
 超过|chāoguò|v|to exceed; to overtake|行李不能超过二十三公斤，要不得加钱。|Your luggage can't be over 23 kilos, or you'll have to pay extra.|超过一半, 不超过, 超过时间
 高于|gāoyú|v|to be higher than|市中心的房价高于别的地方。|House prices in the city center are higher than elsewhere.|高于去年, 高于一般水平
@@ -32,7 +32,7 @@ Saturday at a shopping mall in 徐家汇. Alex and 刘杰 have to get two hundre
 男士|nánshì|n|gentleman; men (polite)|男士的衬衫在三楼，女士的在二楼。|Men's shirts are on the third floor, women's on the second.|这位男士, 男士衬衫, 男士皮鞋
 女性|nǚxìng|n|woman; female|我们公司百分之六十的经理是女性。|Sixty percent of the managers at our company are women.|职业女性, 女性顾客, 中年女性
 男性|nánxìng|n|man; male|来上瑜伽课的男性越来越多。|More and more men are coming to the yoga class.|男性顾客, 男性朋友
-青年|qīngnián|n|young person; youth|这条老街上有很多青年开的小店。|There are lots of little shops on this old street run by young people.|青年人, 大学青年, 青年时代
+青年|qīngnián|n|young person; youth|这条老街上有很多青年开的小店。|There are lots of little shops on this old street run by young people.|青年人, 青年学生, 青年时代
 中年|zhōngnián|n|middle age|人到中年，才知道睡个好觉多重要。|Only in middle age do you realize how much a good night's sleep matters.|中年人, 中年男人, 到了中年
 购买|gòumǎi|v|to purchase (formal)|门票可以在网上购买，不用排队。|Tickets can be purchased online, so there's no need to wait in line.|购买商品, 购买门票, 网上购买
 购物|gòuwù|v|to shop|她心情不好的时候就去购物。|She goes shopping when she's in a bad mood.|网上购物, 购物中心, 喜欢购物
@@ -50,25 +50,25 @@ Saturday at a shopping mall in 徐家汇. Alex and 刘杰 have to get two hundre
 小伙子|xiǎohuǒzi|n|young man; guy|小伙子，帮我把这个箱子搬上去，行吗？|Young man, could you help me carry this box up?|年轻小伙子, 东北小伙子
 拒绝|jùjué|v|to refuse; to turn down|我请他吃饭，他又拒绝了。|I invited him to dinner and he turned me down again.|拒绝回答, 被拒绝, 拒绝别人
 ## story
-旁白: 星期六上午十点，林安和刘杰站在商场门口。他们今天至少要调查两百个人。|Ten on Saturday morning. Alex and Liu Jie are standing at the entrance to the mall. They have to survey at least two hundred people today.
+旁白: 星期六上午十点，林安和刘杰站在商场门口。市场部人不够，请他们来帮忙，今天至少要调查两百个人。|Ten on Saturday morning. Alex and Liu Jie are standing at the entrance to the mall. Marketing is short of people and has asked them to help. They have to survey at least two hundred people today.
 林安: 您好，女士，我想问您八个问题。您今年多大年龄？|Hello, madam. I'd like to ask you eight questions. How old are you?
 女顾客: 啊？不好意思，我没时间。|What? Sorry, I don't have time.
-林安: 刘杰，已经是第十个了，都拒绝我。|Liu Jie, that's the tenth one. They've all turned me down.
+林安: 刘杰，这已经是第十个了，全都拒绝我。|Liu Jie, that's the tenth one. They've all turned me down.
 刘杰: 你一上来就问年龄，谁不跑啊？先说你是谁、要多长时间，再说有礼物。|You open by asking their age. Who wouldn't run? First say who you are and how long it takes. Then mention the gift.
 林安: 您好！我们是新月家居的，想了解一下大家怎么买杯子。大约三分钟，做完送您一双筷子。|Hello! We're from Xinyue Home and we'd like to find out how people buy cups. It takes about three minutes, and you'll get a pair of chopsticks.
 小伙子: 三分钟？行。……保温杯啊，我平时不用，我妈有四五个。|Three minutes? Sure. … A thermos? I don't use one myself. My mom has four or five.
 林安: 那您觉得一个好的保温杯多少钱合适？|And how much do you think is right for a good one?
 小伙子: 八十块左右吧。超过一百，我就不买了。|Around eighty, I suppose. Over a hundred and I wouldn't buy it.
 林安: 颜色呢？您喜欢什么颜色？|And the color? What colors do you like?
-小伙子: 颜色都行。主要是好洗！我妈的杯子，我的手都放不进去。|Any color. The main thing is that it's easy to wash. I can't even get my hand into my mom's.
+小伙子: 什么颜色都行，主要是要好洗！我妈的那些杯子，我的手都放不进去。|Any color. The main thing is that it's easy to wash. I can't even get my hand into my mom's cups.
 旁白: 到了下午五点左右，箱子里只剩下十来双筷子了。|By around five in the afternoon there are only ten or so pairs of chopsticks left in the box.
-刘杰: 数一下，今天一共多少张表格？|Count them up. How many forms have we got today?
+刘杰: 数一下，今天一共收了多少张表格？|Count them up. How many forms have we got today?
 林安: 二百零四张！女性一百三十六个，正好是三分之二。|Two hundred and four! A hundred and thirty-six women: exactly two thirds.
-刘杰: 女顾客是男顾客的两倍，跟我估计的差不多。价格呢？|Twice as many women as men, about what I reckoned. And the price?
+刘杰: 女顾客是男顾客的两倍，跟我估计的差不多。价格呢？|Twice as many women as men, about what I figured. And the price?
 林安: 百分之六十的人说一百块以内。不过最重要的是这个问题：“您买杯子的时候，最关心什么？”|Sixty percent said under a hundred. But this is the most important question: "What matters most to you when you buy a cup?"
 刘杰: 肯定是颜色好看。市场部开会的时候一直这么说。|Must be a nice color. That's what marketing kept saying in the meeting.
 林安: 不对，一半以上的人选了“好洗”，选颜色的还不到五分之一。|Wrong. More than half chose "easy to wash". Fewer than a fifth chose the color.
-刘杰: 真的？……这个数字，周经理一定喜欢。|Really? … Manager Zhou is going to love that number.
+刘杰: 真的？……这个数字，周经理一定会喜欢。|Really? … Manager Zhou is going to love that number.
 林安: 刘杰，我还有一个数字：今天拒绝我的有七十来个人。|Liu Jie, I've got one more number: seventy-odd people turned me down today.
 刘杰: 那也说明，愿意回答你的，差不多是拒绝你的三倍。走，我请你吃饭！|Which also means that nearly three times as many said yes. Come on, dinner's on me!
 ## check
@@ -89,7 +89,7 @@ Saturday at a shopping mall in 徐家汇. Alex and 刘杰 have to get two hundre
 = 女性正好是三分之二, and 女顾客是男顾客的两倍, so men make up one third.
 ? 顾客买杯子的时候，最关心什么？|What do customers care about most when buying a cup?
 - 颜色好不好看|Whether the color is nice
-+ 容易不容易洗|Whether it's easy to wash
++ 好不好洗|Whether it's easy to wash
 - 能不能保温很长时间|How long it keeps things warm
 = 一半以上的人选了“好洗”，选颜色的还不到五分之一.
 ? 刘杰最后那句话是什么意思？|What does Liu Jie mean by his last remark?
@@ -103,17 +103,17 @@ Saturday at a shopping mall in 徐家汇. Alex and 刘杰 have to get two hundre
 百分之五十的人喜欢蓝色。|一半人都喜欢蓝的。|Half of them like the blue one.|In conversation people reach for 一半, 一大半 or 三分之一 rather than exact percentages.
 ## fix
 这个杯子左右八十块。|这个杯子八十块左右。|左右 goes after the number. 大约 goes before it.
-我们问了二十来人。|我们问了二十来个人。|来 sits between the round number and the measure word.
+我们问了二十个来人。|我们问了二十来个人。|来 goes right after the round number, before the measure word.
 百分之六十人选了蓝色。|百分之六十的人选了蓝色。|Link the fraction to the noun with 的.
 女顾客比男顾客多两倍，男的一百，女的二百。|女顾客是男顾客的两倍。/ 女顾客比男顾客多一倍。|是……的两倍 is "twice as many". 多两倍 would mean three times as many.
 ## translate
-About a third of the customers are students.|大约三分之一的顾客是学生。/ 顾客里大约三分之一是学生。/ 三分之一左右的顾客是学生。
+About a third of the customers are students.|大约三分之一的顾客是学生。/ 顾客里大约三分之一是学生。/ 三分之一左右的顾客是学生。/ 大约有三分之一的顾客是学生。
 It costs around fifty yuan.|五十块左右。/ 大约五十块。/ 大约要五十块。/ 要五十块左右。
 You need to survey at least one hundred people.|你至少要调查一百个人。/ 你们至少要调查一百个人。/ 你至少得调查一百个人。
-Over 60% of people said it was too expensive.|超过百分之六十的人说太贵了。/ 百分之六十以上的人说太贵了。/ 百分之六十以上的人觉得太贵了。
+Over 60% of people said it was too expensive.|超过百分之六十的人说太贵了。/ 百分之六十以上的人说太贵了。/ 百分之六十以上的人觉得太贵了。/ 超过百分之六十的人觉得太贵了。/ 百分之六十多的人说太贵了。
 Please fill in this form. It takes about three minutes.|请填写这张表格，大约三分钟。/ 请填写一下这张表格，大约需要三分钟。/ 请填一下这张表格，三分钟左右。
 ## culture
-Asking someone's age|Asking age isn't automatically rude in China. Older neighbors may ask yours within a minute, partly to work out whether to call you 弟弟 or 小伙子. It depends on who is asking and why. A stranger with a clipboard is different, and many people, women in particular, will simply walk away. On a survey, give age ranges to tick (18–25岁, 26–35岁) and put the question at the end, once people have warmed up.
+Asking someone's age|Asking age isn't automatically rude in China. Older neighbors may ask yours within a minute, partly to work out what to call you. It depends on who is asking and why. A stranger with a clipboard is different, and many people, women in particular, will simply walk away. On a survey, give age ranges to check off (18–25岁, 26–35岁) and put the question at the end, once people have warmed up.
 ## speak
 You're at a mall with a survey. Introduce yourself, say how long it takes and what people get, and ask your first question.|您好，打扰一下！我是大学生，正在做一个关于早饭的调查，大约两分钟就够了，做完送您一瓶水。请问，您平时在家吃早饭，还是在外面吃？
 ## write
@@ -148,7 +148,7 @@ title: 二百零四个人和他们的杯子|204 people and their cups|survey rep
 - 很难洗干净|They're hard to clean
 + 她担心不安全|She worries they aren't safe
 = 低于三十块的，我不敢买，怕不安全.
-? 选“好洗”的大约是选“颜色”的多少倍？|"Easy to wash" was chosen about how many times as often as "color"?
+? 选“好洗”的大约是选“颜色”的几倍？|"Easy to wash" was chosen about how many times as often as "color"?
 - 两倍|Twice
 + 三倍|Three times
 - 五倍|Five times

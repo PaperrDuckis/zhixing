@@ -25,7 +25,7 @@ scene: A few days later, a new student stops Alex on campus to ask for direction
 女同学: 对不起，请问，书店在哪儿？|Sorry, excuse me, where's the bookstore?
 林安: 你找什么书？学校里有两个书店。|What book are you looking for? There are two bookstores on campus.
 女同学: 我找一本汉语书。|I'm looking for a Chinese textbook.
-林安: 在后边的书店！我和你去！|That's in the bookstore out back! I'll go with you!
+林安: 在后边那个书店！我和你去！|That's in the bookstore at the back! I'll go with you!
 女同学: 太好了，谢谢你！|Great, thank you!
 旁白: 现在，他们在学校外边。|Now they're standing outside the campus gates.
 女同学: 同学，这是学校外边，书店在里边……|Um, this is outside campus. The bookstore's inside…

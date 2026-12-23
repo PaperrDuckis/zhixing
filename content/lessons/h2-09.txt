@@ -27,9 +27,9 @@ scene: After class on Tuesday, Alex asks 李老师 the question every learner as
 = He says 画 twice, so 李老师 counts: 那是两个.
 ## c
 scene: Alex has one flower left over from Monday, and he brings it to 老张面馆.
-林安: 阿姨，这个花送给您。|Auntie, this flower's for you.
-张阿姨: 送我花？你是什么意思啊？|A flower for me? And what do you mean by that?
-林安: 没什么意思！我听错了作业，买了十几个。|Nothing! I misheard the homework and bought a dozen or so.
+林安: 阿姨，这朵花送给您。|Auntie, this flower's for you.
+张阿姨: 送我花？你这是什么意思啊？|A flower for me? And what do you mean by that?
+林安: 没什么意思！我听错了作业，买了十几朵。|Nothing! I misheard the homework and bought a dozen or so.
 张阿姨: 哦，是大家不要的花啊？|Oh, so it's the one nobody wanted?
 林安: 不是，不是，我不是那个意思！|No, no, that's not what I mean!
 张阿姨: 我笑你呢！花真漂亮。花了多少钱？|I'm just teasing! It's beautiful. How much did they cost you?
@@ -37,11 +37,11 @@ scene: Alex has one flower left over from Monday, and he brings it to 老张面�
 张阿姨: 八十多！能吃三四碗牛肉面了！|Eighty-something! That's three or four bowls of beef noodles!
 林安: 那下次我给您画一碗牛肉面吧，不花钱。|Then next time I'll draw you a bowl of beef noodles. It won't cost a thing.
 张阿姨: 好啊，别忘了多画点儿肉！|Good! And don't forget to draw plenty of meat!
-? 林安为什么有这个花？|Why does Alex have this flower?
+? 林安为什么有这朵花？|Why does Alex have this flower?
 - 他想送给陈雨欣|He wanted to give it to Yuxin
 - 今天是张阿姨的生日|It's Auntie Zhang's birthday
 + 他听错了作业|He misheard the homework
-= 我听错了作业，买了十几个. The homework was a picture (画), not flowers (花).
+= 我听错了作业，买了十几朵. The homework was a picture (画), not flowers (花).
 ? 买花的钱能吃几碗牛肉面？|How many bowls of beef noodles would the flower money buy?
 - 十几碗|A dozen or so
 + 三四碗|Three or four

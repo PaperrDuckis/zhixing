@@ -9,7 +9,7 @@ scene: The morning of the Hangzhou trip, 7:45, Shanghai Hongqiao Station. The tr
 苏菲: 走路过来？跑过来！|On foot? RUN!
 林安: 你一进门就往左走，我们在那儿等你！|As soon as you're through the doors, go left. We'll be waiting there!
 王浩: 好！你们吃早饭了吗？我买了包子！|OK! Have you had breakfast? I bought buns!
-陈雨欣: ……你还去买了包子？！|…You stopped to buy BUNS?!
+陈雨欣: ……你还去买包子了？！|…You stopped to buy BUNS?!
 ? 王浩为什么来晚了？|Why is Wang Hao late?
 - 他坐错车了|He took the wrong train
 + 他又睡着了|He fell asleep again
@@ -27,7 +27,7 @@ scene: The morning of the Hangzhou trip, 7:45, Shanghai Hongqiao Station. The tr
 = 你一进门就往左走.
 ## c
 scene: Together again by West Lake, the four of them want one group photo. A large bird wants something else.
-林安: 你们站好了，我来拍！王浩，往右一点儿。|Stand still, I'll take it! Wang Hao, a bit to the right.
+林安: 你们站好，我来拍！王浩，往右一点儿。|Stand still, I'll take it! Wang Hao, a bit to the right.
 王浩: 我的右边还是你的右边？|My right or your right?
 林安: 你的右边！苏菲，你站在雨欣左边。|Yours! Sophie, stand on Yuxin's left.
 苏菲: 你们看，后面有一只大鸟，它游过来了！|Look, there's a huge bird behind us. It's swimming this way!

@@ -39,7 +39,7 @@ Seven in the evening at the tea shop. One phone, one lamp, eleven viewers. 陈�
 免费|miǎnfèi|v|to be free of charge|一米二以下的孩子免费。|Children under 1.2 meters go free.|免费参观, 免费送货, 免费的午餐
 省1|shěng|v|to save (money, time)|坐地铁不光省钱，还省时间。|Taking the subway saves not only money but time.|省钱, 省时间, 省下来
 激动|jīdòng|adj|excited; moved; worked up|接到录取通知，她激动得哭了。|When the offer letter came, she was so overcome that she cried.|很激动, 激动的心情, 别激动
-兴奋|xīngfèn|adj|excited|明天去海边，孩子们兴奋得睡不着。|They're going to the seaside tomorrow, and the children are too excited to sleep.|非常兴奋, 兴奋得睡不着
+兴奋|xīngfèn|adj|excited|明天去海边，孩子们兴奋得睡不着。|They're going to the beach tomorrow, and the children are too excited to sleep.|非常兴奋, 兴奋得睡不着
 好好|hǎohǎo|adv|properly; to one's heart's content|考试结束了，我要好好玩儿两天。|The exams are over, and I'm going to have a proper couple of days off.|好好休息, 好好学习, 好好想想
 著名|zhùmíng|adj|famous|这位著名的作家以前是个医生。|This famous writer used to be a doctor.|著名的大学, 著名作家, 世界著名
 作者|zuòzhě|n|author|书看完了，我才注意到作者只有十九岁。|Only after I'd finished the book did I notice that the author was just nineteen.|文章的作者, 作者介绍
@@ -67,8 +67,8 @@ Seven in the evening at the tea shop. One phone, one lamp, eleven viewers. 陈�
 陈雨欣: 爸，你看这条信息：“我奶奶以前就住在你们那条街。她说，听您说话，像回家了一样。”|Dad, look at this message: "My grandma used to live on your street. She says listening to you is like coming home."
 旁白: 陈叔叔激动得说不出话来，低头给大家倒茶。|Uncle Chen is too moved to speak. He bends his head and pours tea for everyone.
 林安: 雨欣，你刚才一直在写什么？|Yuxin, what were you writing all that time?
-陈雨欣: 一篇文章，写我爸和这家店的。我已经发给杂志了……他们甚至给我回信了，说下个月就登。|An article about my dad and this shop. I've already sent it to a magazine… and they've even written back. They're printing it next month.
-林安: 真的假的？那我现在应该叫你陈记者了！|Seriously? Then I should be calling you Journalist Chen from now on!
+陈雨欣: 一篇文章，写我爸和这家店的。上个星期我给一家杂志写信，说了这个想法……他们甚至给我回信了，说写好了，下个月就登。|An article about my dad and this shop. Last week I wrote to a magazine with the idea… and they've even written back. If I get it done, they'll print it next month.
+林安: 真的假的？那我现在应该叫你陈记者了！|Seriously? Then I should be calling you Reporter Chen from now on!
 ## check
 ? 直播刚开始的时候怎么样？|How did the livestream start out?
 - 一下来了很多人|Lots of people came at once
@@ -94,34 +94,34 @@ Seven in the evening at the tea shop. One phone, one lamp, eleven viewers. 陈�
 - 她在杂志社找到了工作|She has got a job at a magazine
 + 她写的文章要登在杂志上|Her article will be printed in a magazine
 - 她的直播有三千个会员|Her stream has 3,000 members
-= 他们甚至给我回信了，说下个月就登. Over two hundred, not three thousand, became members.
+= 他们甚至给我回信了，说写好了，下个月就登. Over two hundred, not three thousand, became members.
 ## natural
 请把这个视频转发给我。|这个视频发我一下。|Send me that video, would you?|Among friends 发我 is enough. 转发 is what the button says.
 我很吃惊。|真的假的？！|Seriously?!|The standard reaction to surprising news. It doesn't mean you suspect a lie.
 此外，我还想告诉您一件事。|对了，还有个事儿。|Oh, and another thing.|此外 is for writing. In speech use 另外, 还有 or 对了.
 ## fix
-早点儿睡，好你明天起得来。|早点儿睡，你明天好起得来。/ 早点儿睡，明天好早起。|This 好 goes before the verb, after the subject.
+早点儿睡，好你明天早起。|早点儿睡，你明天好早起。/ 早点儿睡，明天好早起。|This 好 goes before the verb, after the subject.
 他甚至很忙，没吃饭。|他很忙，甚至没吃饭。/ 他忙得甚至没吃饭。|甚至 marks the extreme point, so put it right before that part.
-这部电影很值得。|这部电影很值得看。/ 这部电影很值得一看。|Say what it's worth doing: 值得 + verb.
+这部电影是值得的看。|这部电影值得看。/ 这部电影很值得一看。|值得 goes straight in front of the verb, with no 是 or 的.
 此外他很帅，会唱歌。|他很帅，此外还会唱歌。/ 他很帅，另外，他还会唱歌。|此外 and 另外 introduce the added point, not the first one.
 ## translate
-Turn on the light so that I can see clearly.|把灯打开，我好看清楚。/ 开一下灯，我好看清楚。/ 把灯开一下，好让我看清楚。/ 你把灯打开，我好看清楚。
+Turn on the light so that I can see clearly.|把灯打开，我好看清楚。/ 开一下灯，我好看清楚。/ 把灯开一下，好让我看清楚。/ 把灯打开，好让我看清楚。/ 你把灯打开，我好看清楚。
 He even forgot my name.|他甚至忘了我的名字。/ 他甚至忘记了我的名字。/ 他甚至把我的名字忘了。/ 他甚至连我的名字都忘了。
-This article is worth reading carefully.|这篇文章值得好好读。/ 这篇文章值得好好看看。/ 这篇文章值得仔细读。/ 这篇文章值得好好读一读。
+This article is worth reading carefully.|这篇文章值得好好读。/ 这篇文章值得好好看看。/ 这篇文章值得仔细读。/ 这篇文章值得好好读一读。/ 这篇文章值得认真读。/ 这篇文章值得仔细看。
 Is this bag real or fake?|这个包是真的还是假的？/ 这个包是真是假？/ 这个包真的假的？
 The room is big, and moreover it's cheap.|房间很大，并且很便宜。/ 这个房间很大，并且很便宜。/ 房间很大，而且很便宜。/ 这个房间很大，而且也便宜。
 ## culture
-Shopping as conversation|Livestream selling took off in China around 2019 and 2020 and is now everyday shopping for a lot of people, with everything from lipstick to live crabs. The biggest hosts work with teams and countdown timers. Small ones, like a farmer with a phone on a stick, sell mostly on trust: viewers ask questions and get an answer in seconds. Not everyone's a fan. Many people mute the lot, and complaints about exaggerated claims have led to stricter rules on what hosts may say.
+Shopping as conversation|Livestream selling took off in China around 2019 and 2020 and is now everyday shopping for a lot of people, with everything from lipstick to live crabs. The biggest hosts work with teams and countdown timers. Small ones, like a farmer with a phone on a stick, sell mostly on trust: viewers ask questions and get an answer in seconds. Not everyone's a fan. Many people mute them all, and complaints about exaggerated claims have led to stricter rules on what hosts may say.
 ## speak
 Film yourself recommending something you own. Say what it is, two good points using 并且 or 另外, and who it's worth buying for.|大家好，今天给大家看看我的背包。它很轻，并且特别能装，电脑、书、水杯都放得下。另外，下雨也不怕。我用了三年还没坏，一百多块，很值。如果你每天坐地铁上课，这个包真的值得买！
 ## write
-A friend's first video got only twenty views and she wants to quit. Send her an encouraging message.|二十个人看，已经不错了，你想想，教室里坐二十个人也不少啊！我好好看了一遍，讲得很清楚，甚至我奶奶都看懂了。下次早一点儿发，大家吃完饭好看。我已经转发给同学了，加油！
+A friend's first video got only twenty views and she wants to quit. Send her an encouraging message.|二十个人看，已经不错了，你想想，教室里坐二十个人也不少啊！我好好看了一遍，讲得很清楚，甚至连我奶奶都看懂了。下次早一点儿发，大家吃完饭好点开看看。我已经转发给同学了，加油！
 ## reading
 title: 二两红茶，一条老街|Two liang of black tea, one old street|magazine article
 作者：陈雨欣|By Chen Yuxin
-虹口的一条老街上，有一家三十平方米的茶叶店。店没有名字，街上的人都叫它“老陈那儿”。老陈是我父亲。|On an old street in Hongkou there's a tea shop of thirty square meters. It has no name. People on the street just call it "Lao Chen's". Lao Chen is my father.
+虹口的一条老街上，有一家三十平方米的茶叶店。店名是“陈家茶店”，可是街上的人都叫它“老陈那儿”。老陈是我父亲。|On an old street in Hongkou there's a tea shop of thirty square meters. The sign says "Chen Family Tea Shop", but people on the street just call it "Lao Chen's". Lao Chen is my father.
 我小时候不喜欢这家店。别人的爸爸周末带孩子去公园，我的爸爸周末最忙。我在茶叶的香味里写作业，在客人的说话声里睡着。我告诉自己，长大以后要当记者，去很远的地方，写很大的事。|I didn't like the shop as a child. Other people's dads took them to the park on weekends; weekends were when mine was busiest. I did my homework in the smell of tea and fell asleep to the sound of customers talking. I told myself that when I grew up I'd be a journalist, go to faraway places and write about big things.
-今年五月，房租涨了三分之一。父亲第一次对我说：“要不，关了吧。”他一边洗杯子一边说，说得很轻，像在说别人的事。那天晚上，我看见他一个人把店里的每张椅子都擦了一遍，擦到我小时候写作业的那张，他停了一会儿。|This May the rent went up by a third. For the first time my father said to me, "Maybe we should close." He was washing cups as he spoke, and he said it lightly, as if it were someone else's business. That evening I saw him, alone, wiping down every chair in the shop. When he came to the one where I used to do my homework, he paused.
+今年五月，房东说房租要涨三分之一。父亲第一次对我说：“要不，关了吧。”他一边洗杯子一边说，说得很轻，像在说别人的事。那天晚上，我看见他一个人把店里的每张椅子都擦了一遍，擦到我小时候写作业的那张，他停了一会儿。|This May the landlord said the rent was going up by a third. For the first time my father said to me, "Maybe we should close." He was washing cups as he spoke, and he said it lightly, as if it were someone else's business. That evening I saw him, alone, wiping down every chair in the shop. When he came to the one where I used to do my homework, he paused.
 后来的事，有些读者可能已经在网上看到了。一个五十三岁的人，对着一部手机，从第一天的九个观众，讲到今天的两万多人。有人说他“一下就火了”。这话对，也不对。其实不是一下，是二十年。这二十年，他记得每一位客人爱喝什么，此外，还记得谁的孩子哪年考大学，谁的腿一下雨就疼。互联网没有改变他，只是让更多人听见了他说的话。|Some readers may already have seen online what happened next. A man of fifty-three, talking to a phone, went from nine viewers on the first day to over twenty thousand today. People say he "blew up overnight". That's true, and it isn't. It wasn't overnight. It took twenty years. In those years he remembered what every customer liked to drink. He also remembered whose child was taking the college entrance exam in which year, and whose leg ached when it rained. The internet didn't change him. It just let more people hear him.
 上个星期，一位老先生坐了两个小时的地铁来店里，甚至没买茶，只是想看看父亲是不是真的。父亲给他倒了一杯，两个人下了一下午棋。走的时候，他说：“你比手机里瘦。下个星期三，我还来。”|Last week an old gentleman spent two hours on the subway to come to the shop. He didn't even buy tea. He just wanted to see whether my father was real. Father poured him a cup and they played chess all afternoon. As he left he said, "You're thinner than on the phone. I'll be back next Wednesday."
 我一直想去很远的地方找故事。原来，最值得写的那个，一直坐在我家店里，等着我把茶喝完。|I'd always wanted to go far away to find stories. It turns out the one most worth writing had been sitting in our shop all along, waiting for me to finish my tea.
@@ -134,7 +134,7 @@ title: 二两红茶，一条老街|Two liang of black tea, one old street|magazi
 ? “不是一下，是二十年”是什么意思？|What does 不是一下，是二十年 mean?
 - 父亲直播了二十年|Her father has livestreamed for twenty years
 - 父亲花了二十年学用手机|It took him twenty years to learn to use a phone
-+ 大家喜欢他，是因为他一直认真对人|People like him because he has always cared about people
++ 大家喜欢他，是因为他一直很关心客人|People like him because he has always cared about people
 = She lists what he has remembered about every customer over those years.
 ? 那位老先生为什么来店里？|Why did the old gentleman come to the shop?
 - 他要买很多茶叶|To buy a lot of tea

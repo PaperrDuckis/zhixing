@@ -4,7 +4,7 @@ Choose a suitable way to address people you meet
 Alex practices on everyone he meets on the way to lunch. He gets one of them slightly wrong.
 ## words
 师傅|shīfu|n|driver, repair worker, cook (polite address)|师傅，请在前面停一下。|Driver, please stop just up ahead.|出租车师傅
-老板|lǎobǎn|n|shop owner; boss|老板，这个多少钱？|How much is this, please?|水果店老板
+老板|lǎobǎn|n|shop owner; boss|老板，这个多少钱？|Hi, how much is this?|水果店老板
 阿姨|āyí|n|auntie (a woman around your parents' age)|阿姨好！我来找王浩。|Hello, Auntie! I'm looking for Wang Hao.|叫阿姨
 姐|jiě|n|older sister; friendly address for a slightly older woman|姐，请问书店在哪儿？|Excuse me, where's the bookstore?|王姐, 小姐姐
 ## story
@@ -22,7 +22,7 @@ Alex practices on everyone he meets on the way to lunch. He gets one of them sli
 + 师傅|师傅
 - 先生|先生
 = 师傅，您好！ It's polite for drivers, repair workers and cooks.
-? 店员为什么不高兴？|Why isn't the shop assistant pleased?
+? 店员为什么不高兴？|Why isn't the store clerk happy?
 - 林安没有钱|Alex has no money
 - 林安不买水|Alex doesn't buy water
 + 她二十八岁，林安叫她“阿姨”|She's twenty-eight and Alex calls her "Auntie"

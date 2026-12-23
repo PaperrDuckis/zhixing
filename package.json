@@ -5,6 +5,7 @@
   "scripts": {
     "dev": "vite",
     "content": "node tools/build-content.mjs",
+    "docs": "node tools/inventory.mjs",
     "typecheck": "tsc -p .",
     "build": "node tools/build-content.mjs && tsc -p . && vite build",
     "preview": "vite preview",

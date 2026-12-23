@@ -9,7 +9,7 @@ scene: Half past nine that night. Alex is downstairs with his green notebook, in
 林安: 只吃好的？您怎么知道？|Only the good stuff? How do you know?
 老人: 以前我放过鱼，也放过米饭。第二天，鱼没了，米饭还在。|I used to put out fish, and I'd put out rice, too. The next day the fish was gone and the rice was still there.
 林安: 您现在还放吗？|Do you still do it?
-老人: 不放了。报纸上讲，别给它们吃的，对它们不好。|Not anymore. The paper said not to feed them. It's bad for them.
+老人: 不放了。报纸上说，别给它们吃的，对它们不好。|Not anymore. The paper said not to feed them. It's bad for them.
 林安: 您等等，您讲得太快，我的笔记跟不上了。|Hold on, you're talking too fast. My notes can't keep up.
 老人: 别写了。走，我带你去看看它们的家。|Stop writing. Come on, I'll take you to see where they live.
 林安: 现在？十二点以前我得完成作业……|Now? I have to finish the assignment by midnight…
@@ -28,7 +28,7 @@ scene: Half past nine that night. Alex is downstairs with his green notebook, in
 - 它们不喜欢他的鱼|They didn't like his fish
 - 邻居们不高兴|The neighbors complained
 + 报纸上说对它们不好|The newspaper said it was bad for them
-= 报纸上讲，别给它们吃的，对它们不好.
+= 报纸上说，别给它们吃的，对它们不好.
 ## c
 scene: Ten minutes before the presentation, the classroom computer stops working.
 苏菲: 糟了，电脑打不开，照片出不来！|Oh no, the computer won't start. We can't get the photos up!

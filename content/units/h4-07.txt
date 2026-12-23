@@ -7,7 +7,7 @@ Tell a firm "no" from a polite one
 ## words
 意见|yìjiàn|n|opinion; complaint|大家对食堂有很多意见，尤其是价格。|Everyone has a lot of complaints about the cafeteria, especially the prices.|提意见, 有意见, 听听你的意见
 尽管|jǐnguǎn|conj|although; even though|尽管外面很冷，他还是每天出去跑步。|Although it's cold out, he still goes running every day.|尽管……还是……, 尽管很累
-然而|ránér|conj|however (written)|他准备了一年，然而考试那天却生病了。|He prepared for a year. However, on the day of the exam he fell ill.|然而事实上, 然而没有人知道
+然而|ránér|conj|however (written)|他准备了一年，然而考试那天却生病了。|He prepared for a year. However, on the day of the exam he got sick.|然而事实上, 然而没有人知道
 却|què|adv|but; yet (after the subject)|我叫他早点儿来，他却十点才到。|I told him to come early, yet he didn't show up till ten.|却没有, 却不知道, 却忘了
 不过|bùguò|conj|but; though (softer than 但是)|这家店有点儿远，不过味道是真好。|This place is a bit far, but the food really is good.|不过没关系, 不过还可以
 看法|kànfǎ|n|view; way of seeing something|你对大学生打工有什么看法？|What do you think about students having part-time jobs?|不同的看法, 说说看法, 看法一样
@@ -37,13 +37,13 @@ Tell a firm "no" from a polite one
 放弃|fàngqì|v|to give up|学游泳学了三次都没学会，我快放弃了。|I've tried three times to learn to swim and still can't. I'm about to give up.|放弃机会, 不要放弃, 放弃比赛
 耐心|nàixīn|adj|patient; patience|她教孩子写字很有耐心，从来不生气。|She's very patient when she teaches the children to write, and never gets mad.|有耐心, 耐心等一等, 耐心听完
 对|duì|prep|to; toward; about|经常喝酒对身体不好。|Drinking often is bad for your health.|对我很好, 对……感兴趣, 对工作认真
-不必|bùbì|adv|need not|只是一个小感冒，不必去医院。|It's only a slight cold. There's no need to go to hospital.|不必担心, 不必客气, 不必着急
+不必|bùbì|adv|need not|只是一个小感冒，不必去医院。|It's only a slight cold. There's no need to go to the hospital.|不必担心, 不必客气, 不必着急
 不满|bùmǎn|adj|dissatisfied|顾客等了一个小时，非常不满。|The customers had waited an hour and were very unhappy.|对……不满, 表示不满, 不满的样子
 真正|zhēnzhèng|adj|real; genuine|能在你困难的时候帮你的，才是真正的朋友。|Someone who helps you in hard times is a real friend.|真正的原因, 真正的朋友, 真正理解
 诚实|chéngshí|adj|honest|他很诚实，多找的钱都还给了老板。|He's honest: he gave the shopkeeper back the extra change.|诚实的人, 诚实地回答, 不诚实
 怕|pà|v|to worry that; can't stand (heat, cold)|我带了伞，怕一会儿下雨。|I've brought an umbrella in case it rains later.|怕迟到, 怕热, 怕他生气
 关键|guānjiàn|n|key; crux|减肥的关键不是少吃，是坚持运动。|The key to losing weight isn't eating less, it's keeping up the exercise.|关键问题, 关键时候, 关键是
-骄傲|jiāoào|adj|proud; arrogant|女儿考上了大学，他骄傲得逢人就说。|His daughter got into university, and he was so proud that he told everyone he met.|为你骄傲, 别骄傲, 骄傲的样子
+骄傲|jiāo'ào|adj|proud; arrogant|女儿考上了大学，他骄傲得逢人就说。|His daughter got into university, and he was so proud that he told everyone he met.|为你骄傲, 别骄傲, 骄傲的样子
 好处|hǎochù|n|benefit; advantage|早睡早起好处多，就是做起来难。|Going to bed early and getting up early has many benefits. It's just hard to do.|有好处, 好处很多, 对身体有好处
 坏处|huàichu|n|harm; disadvantage|一个人住有好处也有坏处。|Living alone has its good points and its bad points.|没有坏处, 坏处不少
 是否|shìfǒu|adv|whether or not (formal)|请告诉我们您是否参加明天的晚会。|Please let us know whether you'll be attending tomorrow's party.|是否同意, 是否需要, 是否正确
@@ -103,13 +103,13 @@ Tell a firm "no" from a polite one
 尽管很忙，却他每天运动。|尽管很忙，他却每天运动。|却 is an adverb: it goes after the subject, never before it.
 尽管他是经理，所以我尊重他。|尽管他很年轻，我却很尊重他。/ 因为他是经理，所以我尊重他。|尽管 sets up a contrast. For a reason, use 因为…所以….
 我对他的意见很同意。|我很同意他的意见。|同意 takes a direct object; no 对 needed.
-我反对他的计划不好。|我反对他的计划。/ 我觉得他的计划不好。|反对 takes a noun or a verb phrase, not a judgement. Say you oppose it, or say it's bad.
+我反对他的计划不好。|我反对他的计划。/ 我觉得他的计划不好。|反对 takes a noun or a verb phrase, not a judgment. Say you oppose it, or say it's bad.
 ## translate
-Although he's very young, he has a lot of experience.|尽管他很年轻，却很有经验。/ 尽管他很年轻，但是经验很丰富。/ 尽管他很年轻，经验却很丰富。/ 尽管他很年轻，可是很有经验。
-I told him the truth, yet he didn't believe me.|我告诉了他真话，他却不相信。/ 我跟他说了真话，他却不相信我。/ 我对他说了实话，他却不相信我。
-What's your view on this matter?|你对这件事有什么看法？/ 对这件事，你有什么看法？/ 你对这件事怎么看？
+Although he's very young, he has a lot of experience.|尽管他很年轻，却很有经验。/ 虽然他很年轻，但是很有经验。/ 虽然他很年轻，但是经验很丰富。/ 尽管他很年轻，但是经验很丰富。/ 尽管他很年轻，经验却很丰富。/ 尽管他很年轻，可是很有经验。
+I told him the truth, yet he didn't believe me.|我跟他说了实话，他却不相信我。/ 我跟他说了真话，他却不相信我。/ 我把实话告诉了他，他却不相信我。/ 我对他说了实话，他却不相信我。/ 我告诉了他真话，他却不相信我。
+What's your view on this matter?|你对这件事有什么看法？/ 对这件事，你有什么看法？/ 你对这件事怎么看？/ 你怎么看这件事？
 I suggest we consider it for two more days.|我建议我们再考虑两天。/ 我建议再考虑两天。
-Running is good for your health, but don't overdo it.|跑步对身体有好处，不过别跑太多。/ 跑步对身体好，不过不要跑太多。/ 跑步对身体有好处，不过不要太累。
+Running is good for your health, but don't overdo it.|跑步对身体有好处，不过别跑太多。/ 跑步对身体好，不过不要跑太多。/ 跑步对身体好，但是别跑太多。/ 跑步对身体有好处，不过不要太累。
 ## culture
 Losing face, and saving it|面子 isn't an exotic code. Nobody anywhere enjoys being contradicted in front of twenty people. What differs is how often it's treated as avoidable. In many Chinese workplaces it's normal to agree in the meeting, then raise doubts privately before or afterward. Younger teams and tech firms can be much blunter. A question often works better than a statement: 如果做绿色的，会不会有困难？ lets your manager reach the idea without having to retreat.
 ## speak

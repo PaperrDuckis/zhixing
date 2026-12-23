@@ -5,7 +5,7 @@ A listing on a housing app. The photos are sunny. The text is honest, if you kno
 ## words
 出租|chūzū|v|to rent out|这套房子不卖，只出租。|This apartment isn't for sale, only for rent.|房子出租, 出租房间
 室|shì|n|room (in listings: bedroom)|两室一厅就是两个房间、一个客厅。|两室一厅 means two bedrooms and a living room.|两室一厅
-押一付三|yā yī fù sān|phr|one month's deposit, three months' rent up front|押一付三，第一次要付四个月的钱。|With 押一付三 you pay four months' money the first time.
+押一付三|yā yī fù sān|phr|one month's deposit, three months' rent up front|押一付三，第一次一共付四个月的钱。|With 押一付三 you pay four months' money the first time.
 朝南|cháo nán|phr|facing south|房间朝南，冬天很暖和。|The room faces south, so it's warm in winter.|朝南的房间
 合租|hézū|v|to share a rented apartment|我跟两个同学合租。|I share an apartment with two classmates.|找人合租
 中介费|zhōngjièfèi|n|agency fee|找房东直接租，不用付中介费。|If you rent straight from the owner, there's no agency fee.|没有中介费
@@ -17,11 +17,11 @@ title: 地铁站旁边，两室一厅出租|Two-bedroom apartment for rent, next
 楼层：五楼，一共六层，没有电梯。每天爬楼，不用去健身房！|Floor: fifth of six, no elevator. Climb the stairs every day and you won't need the gym!
 位置：走路六分钟到地铁十号线，楼下有菜市场和两家早饭店。|Location: six minutes' walk from metro Line 10. There's a food market and two breakfast places downstairs.
 大房间朝南，有阳台。小房间朝北，夏天凉快，冬天有点儿冷。|The big room faces south and has a balcony. The small one faces north: cool in summer, a bit cold in winter.
-家电：空调两个、冰箱、洗衣机都有。洗衣机有点儿旧，但是还能用。|Appliances: two air conditioners, a fridge and a washing machine. The washing machine's rather old, but it still works.
+家电：空调两个、冰箱、洗衣机都有。洗衣机有点儿旧，但是还能用。|Appliances: two air conditioners, a fridge and a washing machine. The washing machine's pretty old, but it still works.
 水电费自己付，网费一个月一百块，也要自己付。|You pay for your own water and electricity, and for the internet, which is a hundred yuan a month.
-可以做饭，可以养猫，不可以养大狗，楼下奶奶怕狗。|Cooking's fine and cats are fine. No big dogs: the old lady downstairs is afraid of them.
+可以做饭，可以养猫，不可以养大狗，楼下奶奶怕狗。|Cooking is fine and cats are fine. No big dogs: the old lady downstairs is afraid of them.
 两个人合租可以，三个人不行，房子太小。|Two people sharing is OK. Three isn't, the apartment's too small.
-早上五点半，菜市场开始有声音，睡觉轻的朋友请考虑一下。|The market starts to get noisy at half past five in the morning. Light sleepers, please bear that in mind.
+早上五点半，菜市场开始有声音，睡觉轻的朋友请考虑一下。|The market starts to get noisy at five thirty in the morning. Light sleepers, please bear that in mind.
 一年起租，十月一号就可以入住。周末下午可以看房，请先发消息。|One-year minimum. Available from October 1. Viewings on weekend afternoons. Please message first.
 ## readcheck
 ? 第一次一共要付多少钱？|How much must you pay the first time?

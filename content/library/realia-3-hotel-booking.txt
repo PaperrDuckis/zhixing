@@ -7,7 +7,7 @@ You've booked a weekend in Hangzhou. The confirmation arrives, and you want to b
 入住|rùzhù|v|to check in|下午两点以后才能入住。|You can only check in after two.|入住时间, 办理入住
 退房|tuìfáng|v|to check out|退房以前看看有没有忘东西。|Before you check out, see if you've forgotten anything.|退房时间
 大床房|dàchuángfáng|n|room with a double bed|大床房只有一张床，双床房有两张。|A 大床房 has just one bed. A 双床房 has two.|一间大床房
-含早|hánzǎo|phr|breakfast included|这个房间含早，两个人都能吃。|Breakfast's included in this room, for two people.|不含早, 含双早
+含早|hánzǎo|phr|breakfast included|这个房间含早，两个人都能吃。|Breakfast is included with this room, for two people.|不含早, 含双早
 押金|yājīn|n|deposit|押金退房的时候还给您。|You'll get your deposit back when you check out.|付押金, 两百块押金
 前台|qiántái|n|front desk; reception|行李可以放在前台。|You can leave your luggage at reception.|酒店前台, 问前台
 ## reading

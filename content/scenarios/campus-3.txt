@@ -436,7 +436,7 @@ hint: 跟着 plus a person plus a verb means "do it along with them": 跟着我�
 > 这个有用吗？|Ask if this is useful.|0|end-doubt|You're curious, but after class it sounds like doubt. Try 太极对身体有什么好处？
 @end-good! 体育老师: 有，我发给你。每天十分钟，不用早起！|There is, I'll send it to you. Ten minutes a day, and no need to get up early!|You practice in the hallway of the dorm at night. By December, when everybody turns around, you know what to do.
 @end-food! 体育老师: 去吧，去晚了就没有包子了。明天别穿牛仔裤！|Go on, the buns'll be gone if you're late. And no jeans tomorrow!|You get the last two pork buns. Your legs hurt for three days, which surprises you.
-@end-doubt! 体育老师: 你看我，多大年纪？……我六十八了。|Look at me. How old do you think I am? … I'm sixty-eight.|You'd guessed fifty. You come every week after that, and you're never late again.
+@end-doubt! 体育老师: 你看我，多大年纪？……我五十八了。|Look at me. How old do you think I am? … I'm fifty-eight.|You'd guessed forty. You come every week after that, and you're never late again.
 
 # s-c3-english
 title: 他只跟我说英语|He only speaks English to me
@@ -563,3 +563,614 @@ hint: Compare and suggest: …的话, 比, 行不行. Numbers are easier to agre
 > 好，睡觉吧。|Say OK, let's go to sleep.|1|end-ok|It's half past three, so that's fair. Thank him in the morning.
 @end-good! 王浩: 冰淇淋？现在有吗？|Ice cream? Is there any now?|You sleep in one T-shirt until nine. He sleeps under nothing at all and dreams of snow.
 @end-ok! 王浩: 睡吧睡吧。把你的毛衣还给我，那件是我的。|Sleep, sleep. And give me back that sweater, it's mine.|Peace at twenty-four degrees. You find out that you've been wearing his sweater for four nights.
+
+# s-c3-quiz
+title: 我错过了小测验|The pop quiz you missed
+place: office        cat: university
+level: 3
+npc: 李老师
+background: On Monday you turned off your alarm "for five minutes" and slept through class. In that class there was a pop quiz worth five percent of the grade. It's Tuesday, and you're outside Professor Li's office.
+goal: Tell the truth, ask if anything can be done, and accept the answer well.
+words: 小测验|quiz, 错过|to miss, 补考|make-up exam, 公平|fair, 闹钟|alarm clock
+hint: Don't ask for points. Ask whether there's a way to make it up: 有没有补的机会？
+@start 李老师: 进来吧。昨天没看见你，身体不舒服？|Come in. I didn't see you yesterday. Not feeling well?
+> 对，我……有点儿发烧。|Say yes, you… had a bit of a fever.|0|fever|He handed you an excuse, and you took it. Now you have to be a sick person all week.
+> 不是，老师。我起晚了，错过了小测验，对不起。|Say no: you overslept and missed the quiz, and you're sorry.|2|honest|He opened an easy door and you didn't take it. That's worth more to him than five percent.
+> 老师，小测验我能补吗？|Ask if you can make up the quiz.|1|reason|Straight to business. He asked how you are, though, and he's still waiting to hear.
+@fever 李老师: 哦。多少度？去医院了吗？|I see. What was your temperature? Did you see a doctor?
+> 三十八度，没去医院，吃了药就好了。|Say thirty-eight, no doctor, you took some medicine and it was fine.|0|note|One lie needs two more to hold it up. He's writing something down.
+> 对不起，老师，我没发烧。我是起晚了，不好意思说。|Apologize: you had no fever, you overslept and were too embarrassed to say so.|2|honest|不好意思说 explains the lie without excusing it. That took courage, and he can see that.
+@note 李老师: 那请你把病假条带来，就可以补考。|Then bring me the doctor's note and you can take a make-up.
+> 我……没有病假条。对不起，其实我没生病。|Say you… don't have one. Apologize, and admit you weren't sick.|2|honest|A bit late, but it's the only way out that doesn't involve forging paper.
+> 我找找，可能丢了。|Say you'll look for it, it may be lost.|0|end-note|You're now looking for a thing that never existed. This is the hour to stop.
+@reason 李老师: 先告诉我，昨天为什么没来？|First tell me why you weren't here yesterday.
+> 我关了闹钟，又睡着了。是我的错。|Say you turned off the alarm and fell asleep again, and it was your fault.|2|honest|Specific and a little embarrassing, which is why it sounds true. 是我的错 closes the subject.
+> 闹钟坏了。|Say your alarm clock broke.|0|honest|Alarm clocks have been breaking on Mondays for a hundred years. He nods, and doesn't believe it.
+@honest 李老师: 起晚了。上个星期你也晚了十分钟。最近睡得很晚吗？|You overslept. You were ten minutes late last week too. Have you been going to bed late?
+> 最近每天写作业写到一点，早上就起不来了。|Say you've been doing homework until one every night, and can't get up in the morning.|2|rule|写到一点 and 起不来 are both exact, and they give him a real problem to help with.
+> 没有，就是运气不好。|Say no, it was just bad luck.|0|rule|Twice in two weeks isn't luck. He's asking because he noticed.
+> 我室友太吵了。|Say your roommate's too noisy.|1|rule|Partly true, but it moves the blame out of the room. Your alarm belongs to you.
+@rule 李老师: 我知道了。可是小测验不能补考，这个规定第一节课我就说过。|I see. But there are no make-ups for quizzes. I explained that rule in the very first class.
+> 可是苏菲上次就补了！|Say but Sophie got to do one last time!|0|sophie|She had a doctor's note, and now you've brought her into it. Comparing yourself with others rarely helps.
+> 我明白，这样对别人才公平。那我还能做点儿什么吗？|Say you understand, that's only fair to the others, and ask if there's anything you can still do.|2|chance|You accepted the rule, and then asked a different question. 还能…吗 leaves the door open an inch.
+> 五分也很多啊……|Say five points is a lot…|1|chance|True, and he can hear your disappointment. But it's a sigh, and he can't answer a sigh.
+@sophie 李老师: 苏菲有苏菲的情况。我们现在说的是你。|Sophie had her own circumstances. We're talking about you.
+> 您说得对，对不起。我还有别的机会吗？|Say he's right and you're sorry, and ask if there's another chance.|2|chance|You let the bad argument go quickly. That's a skill too.
+> 这不公平。|Say it isn't fair.|0|chance|不公平 is a big word, and it doesn't fit: the same rule goes for everyone who sleeps in.
+@chance 李老师: 一学期有六次小测验，最低的一次不算。你算算。|There are six quizzes in a semester, and the lowest one doesn't count. Work it out.
+> 所以，后面五次我都考好，这次就没有影响？|Work it out: so if you do well on the other five, this one won't matter?|2|review|He gave you a riddle, and you solved it aloud. The relief on your face is also good Chinese.
+> 太好了，那我可以再睡一次！|Say great, so you can sleep in one more time!|0|review|A joke, but the count is wrong as well: you've used up your one. No more early-morning accidents.
+> 对不起，我没听懂。什么不算？|Say sorry, you didn't get that, and ask what doesn't count.|1|review|Good that you asked. 不算 means "isn't counted". So this zero can disappear.
+@review 李老师: 对。但是昨天的内容，期中考试会考。你打算怎么办？|Right. But yesterday's material will be on the midterm. What are you going to do about it?
+> 您能再给我讲一遍吗？|Ask if he could teach it to you again.|1|end-ok|You asked nicely, but that's fifty minutes of his day. Try the notes first, then bring questions.
+> 我先借陈雨欣的笔记看，不懂的地方再来问您，行吗？|Say you'll borrow a classmate's notes first, then come to him with what you don't understand.|0|end-odd|A good plan, but Chen Yuxin is a journalism student. She's never been in this class, so he'll wonder.
+> 我先看苏菲的笔记，把题做一遍，不懂的再来问您。|Say you'll read Sophie's notes, do the exercises, and then ask him about what you don't understand.|2|end-good|You do your part first and bring him only what's left. Teachers love the word 再 in that sentence.
+@end-good! 李老师: 好。星期四下午我都在。还有，买两个闹钟。|Good. I'm here all Thursday afternoon. And buy two alarm clocks.|You get full marks on the next quiz. He never mentions Monday again, except once, with an alarm clock drawn on your paper.
+@end-ok! 李老师: 我可以回答三个问题。你先回去想好是哪三个。|I can answer three questions. Go home and decide which three.|You go home and find that the notes answer the first two. The third takes him ten minutes.
+@end-odd! 李老师: 陈雨欣？她学新闻，不上我的课。你真的还没睡醒。|Chen Yuxin? She studies journalism, she's not in my class. You really haven't woken up yet.|He laughs, which helps. Get Sophie's notes, and get to bed before midnight.
+@end-note! 李老师: 好，你慢慢找。找到了再来。|Fine. Take your time, and come back when you've found it.|You both know there's no note. The zero stays, and so does the look he gave you. Tell him tomorrow.
+
+# s-c3-essay
+title: 你帮我改改作文吧|Would you look at my essay?
+place: cafe        cat: university
+level: 3
+npc: 陈雨欣
+background: Your essay "My Roommate" is due tomorrow. Chen Yuxin edits articles for the student paper, and she isn't famous for being gentle.
+goal: Get useful corrections, understand them, and make sure it's still your own essay at the end.
+words: 改|to correct, 作文|essay, 感动|to be moved, 语法|grammar, 意思|meaning
+hint: Tell her what kind of help you want: mistakes, clarity or style. "Fix it" is too big.
+@start 陈雨欣: 你说有事找我？先说好，我只有半个小时。|You said you needed me for something? I've only got half an hour, just so you know.
+> 你帮我写一篇作文吧！|Ask her to write an essay for you!|0|write|You mean 改, "correct", but you said 写, "write". Those are two very different favors.
+> 我写了一篇作文，你能帮我看看哪儿不自然吗？|Say you've written an essay, and ask her to point out where it sounds unnatural.|2|read|You did the work and asked one clear question. 哪儿不自然 is what only a native speaker can tell you.
+> 我的作文不好，怎么办？|Say your essay's bad, and ask what to do.|1|what|She'll help, but first she has to find out how. Tell her what you'd like her to look at.
+@write 陈雨欣: 我替你写？那是谁的作业，我的还是你的？|You want me to write it for you? Whose homework is it, mine or yours?
+> 不是不是，我说错了！已经写好了，想请你改改。|Say no, no, you said it wrong! It's written, and you'd like her to correct it.|2|read|改改 is small and friendly, and 已经写好了 is what she needed to hear.
+> 你写得比我好嘛。|Say she writes better than you do.|0|what|True, and a compliment, but it's still a request for a ghostwriter.
+@what 陈雨欣: 你想让我看什么？语法，还是内容？|What do you want me to look at? The grammar or the content?
+> 先看语法吧。内容我还比较满意。|Say the grammar first, as you're fairly happy with the content.|2|read|You chose, and gave a reason. Half an hour goes a lot further that way.
+> 都看，越多越好。|Say both, the more the better.|1|read|Enthusiastic, but the time's limited. She'll start with whatever annoys her most.
+@read 陈雨欣: 好，我看看……“我被我的室友很感动。”你想说什么？|OK, let me see… "Wǒ bèi wǒ de shìyǒu hěn gǎndòng." What are you trying to say?
+> 我生病的时候，他给我买了粥，我很感动。|Explain: when you were sick, he bought you rice porridge, and you were touched.|2|fix|You told her the story, not the grammar. And listen: what you just said is better than what you wrote.
+> 我的意思是，我的室友感动。|Say you mean your roommate is touched.|0|fix|Now Wang Hao's the one with tears in his eyes. Who felt it? You did: 我很感动.
+> 这个句子哪儿不对？|Ask what's wrong with the sentence.|1|fix|A good question, but answer hers first. She can't fix a sentence until she knows what you mean.
+@fix 陈雨欣: 你刚才说得多好！就这么写。“被”和“很”不能这样一起用。|What you just said was great! Write that. You can't use "bèi" and "hěn" together like that.
+> 那“我被他感动了”，可以吗？|Try: is "wǒ bèi tā gǎndòng le" all right, then?|2|honest|You tested the rule with a new sentence. And yes: 被 needs a result, and 了 gives it one.
+> 好，我记下来。|Say OK, and write it down.|1|honest|Fine. Trying it once out loud would tell you if you've really understood.
+> 可是书上有“被”啊。|Say but 被 is in the textbook.|0|honest|It is, and so is the reason why this one doesn't work. She's got twenty-two minutes left.
+@honest 陈雨欣: 语法没什么大问题。可是说真的，前面这一段有点儿无聊。|There's nothing seriously wrong with the grammar. But honestly, this first paragraph's a bit boring.
+> 无聊？我写了两个小时！|Boring? Say you spent two hours on it!|0|upset|Readers can't see the two hours. They can only see the paragraph.
+> 是吗？哪儿无聊？你觉得应该怎么开始？|Say really? Ask where it's boring, and how she'd start.|2|begin|No defense, just two questions. This is why people enjoy helping you.
+> 那我把它去掉。|Say you'll cut it, then.|1|begin|Brave! But find out what's wrong before you throw it out. There may be one good line in it.
+@upset 陈雨欣: 你别生气啊。你是要听真话，还是要听好话？|Don't be mad. Do you want the truth, or do you want to hear something nice?
+> 真话。对不起，你接着说。|Say the truth, and sorry. Ask her to go on.|2|begin|接着说 gives her back the floor. She respects people who can hear a hard thing twice.
+> 今天先听好话，行吗？|Ask if you can have the nice things first today.|1|begin|Funny, and human. She says your handwriting is lovely, and carries on.
+@begin 陈雨欣: 你第一句是“我的室友叫王浩，他二十一岁”。谁想往下看？|Your first line is "My roommate's name is Wang Hao. He is twenty-one." Who'd want to read on?
+> 那“我的室友借了我的雨伞，到现在还没还”，怎么样？|Suggest: "My roommate borrowed my umbrella and still hasn't returned it."|2|own|One sentence and we know him. A small true detail beats a date of birth every time.
+> 老师啊，老师一定会看。|Say the professor will, he has to.|1|own|Good joke. But he has thirty essays called "My Roommate" to read tonight.
+> 他二十一岁是真的！|Say but he really is twenty-one!|0|own|Nobody doubts it. She's asking if it's interesting, and that's another matter.
+@own 陈雨欣: 哈哈，这个好！要不后面我也帮你改了吧，十分钟就好。|Haha, that's good! Shall I just fix the rest for you too? It'd take me ten minutes.
+> 太好了，都给你！|Say great, take it all!|0|end-hers|It'll be beautiful, and it won't be yours. Professor Li knows exactly how you write.
+> 谢谢，后面我想自己改。改完了，你能再看一眼吗？|Thank her, say you'd like to do the rest yourself, and ask if she'd take one more look at the end.|2|end-mine|You kept the pen and kept the helper. 再看一眼 is a tiny thing to ask for.
+> 你把错的地方画出来就行，我自己想怎么改。|Say she can just mark the mistakes, and you'll work out how to fix them.|2|end-mine|The best way to learn from an editor: she finds, you fix. 画出来 is "mark so that it shows".
+@end-mine! 陈雨欣: 行！最后写写你自己：没有他，你这一年会怎么样？|OK! And write about yourself at the end: what would this year have been like without him?|You get an A minus. Professor Li writes one line at the bottom: "Has he returned the umbrella?"
+@end-hers! 李老师: 写得真好。林安，“情同手足”是什么意思？你给我讲讲。|This is very well written. Lin An, what does "qíng tóng shǒu zú" mean? Explain it to me.|You don't know what it means: "as close as brothers". You write a new essay on the weekend, and this one's yours.
+
+# s-c3-interview
+title: 采访一位老上海|Interviewing an old Shanghai resident
+place: lane        cat: university
+level: 3
+npc: 老先生
+background: Homework: interview someone who has lived in the neighborhood for a long time. An elderly man is sitting outside his door in a lane, with a newspaper and a bird in a cage. You have five questions and a voice recorder.
+goal: Get permission, get him talking about how the lane has changed, and come away with a real story.
+words: 采访|to interview, 录音|to record sound, 弄堂|Shanghai lane, 邻居|neighbor, 变化|change
+hint: Questions with 怎么, 什么 and 为什么 bring stories. Questions with 吗 bring one word.
+@start 老先生: 小同学，你找谁啊？|Who are you looking for, young man?
+> 我不找谁。我想问您五个问题。|Say you're not looking for anyone, you want to ask him five questions.|1|police|Honest, but a stranger with five questions sounds like a survey, or the police. Say who you are first.
+> 爷爷您好，我是大学生，老师让我们采访老上海人。您现在方便吗？|Greet him, say you're a student with an assignment to interview long-time residents, and ask if now's a good time.|2|record|Greeting, who you are, why, and 方便吗. He can say yes or no without any embarrassment.
+> 您好，您是老人吗？|Say hello, and ask if he's an old person.|0|police|You meant 老上海人, someone from old Shanghai. 您是老人吗 needs no answer, and he may not like it.
+@police 老先生: 你是做什么的？卖东西的？我不买。|What do you do? Are you selling something? I'm not buying.
+> 不是不是，我是学生，这是我的学生证。我想听您讲讲这条弄堂。|Say no, no, you're a student, show him your card, and say you'd like to hear about this lane.|2|record|A card and a compliment to his lane. 听您讲讲 makes him the expert, and he is.
+> 很便宜的！|Say it's very cheap!|0|record|He laughs, luckily. With a stranger, save the jokes until he knows who you are.
+@record 老先生: 哦，作业啊。行，你坐。这是什么？手机对着我干什么？|Oh, homework. All right, sit down. What's this? Why are you pointing your phone at me?
+> 没什么，您说您的。|Say it's nothing, he should just talk.|0|secret|It is something: you're recording him. He has a right to know, and he's just asked.
+> 我想录音，因为我怕记不下来。可以吗？|Say you'd like to record, because you're afraid you can't write it all down, and ask if that's OK.|2|howlong|Permission with a reason. 记不下来 is honest, and most people say yes when they're asked.
+> 我录音，老师要听。|Say you're recording, the teacher wants to hear it.|1|howlong|He knows what's happening, but nobody asked him. 可以吗？ is only three syllables.
+@secret 老先生: 你在录音吧？我孙子也有这个。|You're recording, aren't you? My grandson has one of those.
+> 对不起，应该先问您。您要是不愿意，我就关掉。|Apologize, say you should have asked first, and that you'll turn it off if he'd rather not.|2|howlong|You gave him the choice, and he waves it away. Now he trusts you.
+> 您孙子多大？|Ask how old his grandson is.|0|howlong|A nice topic, but he can see you've changed the subject. Answer first, then ask about the grandson.
+@howlong 老先生: 录吧，录吧。你想问什么？|Go ahead, record it. What do you want to know?
+> 您在这儿住了多少年了？|Ask how many years he's lived here.|2|old|The easiest first question: he knows the answer and it opens a door. Notice the two 了: he still lives here.
+> 您喜欢这儿吗？|Ask if he likes it here.|1|short|A 吗 question gets a 吗 answer. Ask it later, with 为什么 behind it.
+> 您觉得中国的变化怎么样？|Ask what he thinks of the changes in China.|0|short|That's a question for a newspaper, or for a very long afternoon. Start with this door, this lane.
+@short 老先生: 挺好的。|It's nice.
+> 您是什么时候搬来的？那时候这儿是什么样子？|Ask when he moved here, and what it looked like then.|2|old|什么时候 and 什么样子: now he has to look back, and that's where the stories are.
+> 好，第二个问题。|Say good, and go to question two.|0|old|You've got two words on your recorder. Before you read out the next question, follow this one.
+@old 老先生: 我一九六二年出生，就出生在这个房子里。那时候一个厨房，七家人用！|I was born in 1962, right here in this house. In those days seven families shared one kitchen!
+> 七家人用一个厨房？那不吵架吗？|Seven families in one kitchen? Ask if they didn't fight.|2|fight|You repeated the surprising part and followed it. That's what a real interviewer does, and it wasn't on your list.
+> 您现在六十多岁了。|Work out that he's in his sixties now.|0|fight|Your arithmetic's right, and the story about the kitchen is getting cold.
+> 真有意思。那现在呢？|Say how interesting, and ask about now.|1|fight|A fine reaction, but you've jumped over sixty years. Stay in that kitchen a bit longer.
+@fight 老先生: 怎么不吵？天天吵！可是谁家做了红烧肉，每家都有一碗。现在……邻居叫什么我都不知道。|Of course they fought! Every day! But when someone made braised pork, every family got a bowl. Now… I don't even know what my neighbors are called.
+> 您觉得现在不好，对不对？|Say he thinks things are worse now, right?|0|now|You put the words in his mouth. He didn't say that, and an interview shouldn't say it for him.
+> 您最想那时候的什么？|Ask what he misses most about those days.|2|now|You heard the sad part and asked about it gently. 想 is "to miss" here.
+> 那您现在一个人吃饭吗？|Ask if he eats alone now.|1|now|You noticed something real, but it's very direct. With someone you met ten minutes ago, go a little more slowly.
+@now 老先生: 要说好，还是现在好，家里有厕所，有空调。可是夏天晚上，大家搬椅子坐在外面聊天，那个……没有了。|If you ask me what's better, now is better: we have a toilet indoors, and air conditioning. But on summer nights everybody used to bring out chairs and sit and talk, and that… is gone.
+> 今天晚上我可以来坐坐吗？我自己带椅子。|Ask if you can come and sit with him this evening, and say you'll bring your own chair.|2|end-chair|You answered his story with something better than a question. It's also a good way to improve your Chinese.
+> 我的问题问完了。谢谢您，再见！|Say you've finished your questions, thank him and say goodbye!|1|end-homework|Polite and quick, but he's just told you what he misses. Stay with it for one sentence.
+> 您能再说一遍吗？我没听清楚。|Ask him to say that again, you didn't hear it clearly.|1|end-homework|Asking is right, but the recorder caught it. Sometimes it's better to let a moment stay quiet.
+@end-chair! 老先生: 带什么椅子，我家有八把！七点来，我给你讲红烧肉怎么做。|What do you mean, bring a chair? I've got eight! Come at seven and I'll tell you how to make braised pork.|You come at seven with Wang Hao and a watermelon. By nine there are five neighbors outside, and three of them have learned each other's names.
+@end-homework! 老先生: 完了？哦，好。那你慢走。|Finished? Oh, all right. Mind how you go.|You have good material and a good grade. When you listen to the recording at home, you wish you'd stayed.
+
+# s-c3-textbook
+title: 二手课本|A second-hand textbook
+place: campus        cat: university
+level: 3
+npc: 学姐
+background: New, the textbook for your trade course costs 128 yuan. A student in her last year is selling hers on a blanket by the library for 50. Everything has to go before Friday.
+goal: Make sure it's the right book in usable condition, and agree on a fair price.
+words: 二手|second-hand, 课本|textbook, 第四版|fourth edition, 笔记|notes, 缺|to be missing
+hint: Check first, bargain second. A cheap wrong book is an expensive book.
+@start 学姐: 看看吧，都是我自己用过的，毕业了，便宜卖！|Have a look! They're all mine, I'm graduating, it's all going cheap!
+> 五十？太贵了，二十！|Fifty? Say that's too much. Twenty!|0|cheap|You haven't even opened it. Bargaining before looking tells her you only care about the number.
+> 学姐，这本《国际贸易》我能翻翻吗？|Ask if you can look through this copy of International Trade.|2|edition|学姐 is what you call an older female student. And 翻翻, flipping through, is what a careful buyer does.
+> 我要这本，给你五十。|Say you'll take this one, here's fifty.|1|hold|Fast and generous! But is it the right edition? Are all the pages there?
+@cheap 学姐: 二十？你还没打开看呢！里面的笔记我写了一个学期。|Twenty? You haven't even opened it! I spent a whole semester on the notes in there.
+> 对不起，我先看看。|Apologize, and say you'll look first.|2|edition|You took a step back, and now you know something important: there are notes in it.
+> 我不需要笔记，我要便宜的。|Say you don't need notes, you want it cheap.|0|edition|Those notes may be the best thing about it. Don't throw away the good part before you've seen it.
+@hold 学姐: 这么快？你先看看是不是你们用的那一版吧，别买错了。|That quick? Check first that it's the edition you're using, so you don't buy the wrong one.
+> 你说得对，谢谢学姐！我看看。|Say she's right, thank her, and take a look.|2|edition|She's an honest seller. Follow her advice.
+> 都一样吧？|Say they're all the same, aren't they?|0|edition|Different editions have different exercises, and your homework says "page 84, question 3".
+@edition 学姐: 你们现在用第几版？我这本是第三版。|Which edition are you using now? Mine's the third.
+> 我不知道，应该没关系吧。|Say you don't know, it probably doesn't matter.|0|diff|That's a fifty-yuan guess. The answer's in your phone, in the course outline.
+> 我看一下课程表……老师说要第四版。这两版差别大吗？|Check the course outline… it says the fourth. Ask if there's a big difference between the two.|2|diff|You checked, and then asked the person who knows. 差别大吗 is worth learning for every kind of shopping.
+> 第三版是不是便宜一点儿？|Ask if the third edition should be a bit cheaper.|1|diff|Good instinct, wrong moment. First find out if you can use it at all.
+@diff 学姐: 差别不大，就是最后两章不一样。前面的内容都一样，题的号码有点儿变。|Not a big one, only the last two chapters are different. Everything before that is the same, though some question numbers have changed.
+> 那最后两章，我去图书馆复印就行了。|Say you can photocopy the last two chapters at the library, then.|2|pages|You turned a problem into two yuan of photocopying. 就行了 says that solves it.
+> 那我不要了。|Say you don't want it, then.|1|keep|You're allowed to. But she's just told you that ninety percent is the same.
+> 你为什么卖旧的？|Ask why she's selling an old one.|0|pages|Because it was new when she was in your class! That's how second-hand works.
+@keep 学姐: 你想好啊，新的一百二十八。我这本还有笔记，去年考试考了什么，我都写了。|Think about it, a new one's 128. Mine has notes too, and I wrote down everything that was on last year's exam.
+> 去年考试考了什么？那我再看看！|What was on last year's exam? Say you'll have another look, then!|2|pages|Changing your mind for a good reason is nothing to be ashamed of. 再看看 leaves you free.
+> 考试的题都一样吗？|Ask if the exam questions are the same every year.|1|pages|If only. Notes show you what matters, and that's worth more than old questions.
+@pages 旁白: 你翻了翻课本。第六十页后面是第六十五页。|You flip through the book. After page 60 comes page 65.
+> 学姐，这里好像缺了四页，你看。|Tell her there seem to be four pages missing here, and show her.|2|price|好像 keeps it friendly, and 你看 shows her the proof. Pages 61 to 64: two sheets.
+> 你怎么卖坏的书？|Ask why she's selling a damaged book.|0|price|She looks shocked: she didn't know. Point it out first, and see what she says.
+> 没说什么，还是想买。|Say nothing about it, you still want to buy it.|1|price|You've noticed, but she can't know that. A missing page is a fair reason to talk about the price.
+@price 学姐: 啊，真的！可能是我借给同学的时候掉的。那……你说多少钱合适？|Oh, you're right! It must have happened when I lent it to a classmate. So… what do you think would be fair?
+> 十块。|Say ten.|0|deal|She was honest with you, and now you're squeezing her. 合适 asks what's fair, so answer that.
+> 三十五，行吗？那四页我去复印。|Ask if thirty-five would be OK, and say you'll photocopy those four pages.|2|deal|A number, a reason and a question. You both know where the fifteen yuan went.
+> 你说吧，你是卖东西的。|Tell her to say, she's the one selling.|1|deal|Polite in its way, but she's just handed you the first move. In bargaining, that's a present.
+@deal 学姐: 三十五就三十五吧！我星期五就走了，也带不走。|Thirty-five it is! I'm leaving on Friday, and I can't take it with me anyway.
+> 谢谢学姐！你去哪儿工作？|Thank her, and ask where she's going to work.|1|end-good|A friendly question, but not every graduate has an answer yet. 毕业以后有什么打算 is easier on people.
+> 谢谢学姐！笔记里有看不懂的，我能在微信上问你吗？|Thank her, and ask if you can message her about anything in the notes you can't understand.|2|end-good|You've bought a book and gained a tutor. People like it when their notes live on.
+> 三十，我现在就买。|Say thirty, and you'll buy it right now.|0|end-cold|You had a deal. Bargaining again after 三十五就三十五 breaks it, and people remember that.
+@end-good! 学姐: 好啊！第五章的笔记你一定要看，考试就靠它了！|Sure! You must read my notes on chapter five, the exam depends on it!|You save ninety-three yuan. In chapter five there's a small drawing of the professor, asleep, and it's very good.
+@end-cold! 学姐: 哎，说好了三十五的。算了，后面那个同学也想要。|Hey, we said thirty-five. Never mind, the guy behind you wants it too.|The book goes to someone else, for forty. You pay a hundred and twenty-eight for a new one, without any drawings.
+
+# s-c3-trip
+title: 三天去哪儿？|Three days, four opinions
+place: cafe        cat: university
+level: 3
+npc: 苏菲
+background: You have no class on Friday, so four of you are planning a long weekend. Sophie has a list of three cities. Wang Hao has a list of restaurants. Chen Yuxin has a budget. Someone has to turn this into a plan.
+goal: Get everyone to agree on one place, a budget, and who does what.
+words: 计划|plan, 预算|budget, 高铁|high-speed train, 民宿|guesthouse, 随便|whatever
+hint: 随便 is not an opinion. Say what you'd like and what you could live with.
+@start 苏菲: 我想好了！星期五南京，星期六黄山，星期天杭州！怎么样？|I've got it all figured out! Nanjing on Friday, Huangshan on Saturday, Hangzhou on Sunday! What do you think?
+> 随便，你们决定吧。|Say whatever, you all decide.|0|whatever|It sounds easygoing, but it makes someone else do the work. And the people who say 随便 complain on Saturday.
+> 不可能，太累了。|Say impossible, it's too tiring.|1|angry|You're probably right, but 不可能 shuts her down in one word. Give her a reason she can count.
+> 三个地方我都想去，可是三天坐三次火车，会不会太累？|Say you'd like to see all three, but ask if three trains in three days might be too tiring.|2|one|You liked her idea and counted the trains for her. 会不会 lets her reach the answer herself.
+@whatever 苏菲: 又是“随便”！王浩说随便，你也说随便，那我一个人去好了！|"Whatever" again! Wang Hao says whatever, you say whatever. I might as well go by myself!
+> 对不起。我最想去黄山，可是去南京也行。|Apologize, and say you'd most like Huangshan, but Nanjing would be fine too.|2|one|What you want and what you can live with. That's a real vote.
+> 你别生气嘛，我真的都可以。|Tell her not to be mad, you really are fine with anything.|1|one|You mean well, but she asked for an opinion and got 随便 in nicer clothes.
+@angry 苏菲: 那你说去哪儿？你有计划吗？|Where, then? Do you have a plan?
+> 没有。|Say no.|0|one|Now there are two people with crossed arms. If you turn an idea down, bring half of another one.
+> 我觉得一个地方就够了，可以慢慢玩。你最想去哪个？|Say you think one place is enough, so you can take your time, and ask which one she wants most.|2|one|You gave a reason and let her choose. It's still her trip, only smaller.
+@one 苏菲: 好吧，那就去一个地方。黄山！我想看日出。|All right, one place then. Huangshan! I want to see the sunrise.
+> 王浩和雨欣呢？我们先问问他们。|What about Wang Hao and Yuxin? Suggest asking them first.|2|others|Two people can't agree for four. Asking now takes a minute, and asking on the train would be too late.
+> 好！我现在就买票！|Say OK, you'll buy the tickets right now!|0|money|Lovely energy, but two people don't know yet that they're climbing a mountain.
+> 日出是几点？|Ask what time sunrise is.|1|others|Around five in the morning, on a mountain. A question that matters, and somebody should tell Wang Hao.
+@others 王浩: 爬山我没问题！可是山上有好吃的吗？|I'm fine with climbing! But is there anything good to eat up there?
+> 山上的东西又贵又少，我们自己带。下山以后再吃好的。|Say food on the mountain's expensive and there isn't much, so you'll bring your own and eat well once you're down.|2|money|又…又… gives the bad news, 以后再 gives him something to live for.
+> 你就知道吃！|Say all he ever thinks about is food!|1|money|He'd agree with you. Everybody laughs, but he still needs an answer.
+> 有，很多！|Say yes, lots!|0|money|There are instant noodles at three times the price. He'll remember who told him that.
+@money 陈雨欣: 等等，先说钱。每个人最多花多少？我最多八百。|Hold on, money first. What's the most each of us can spend? Eight hundred is my limit.
+> 八百不够，一千五吧。|Say eight hundred isn't enough, make it fifteen hundred.|0|quiet|She just said 最多. For some people that's a hard limit, and it isn't easy to say in front of friends.
+> 那我们就按八百算。高铁来回大概多少钱？|Say let's plan on eight hundred, then, and ask roughly what the train costs there and back.|2|hotel|You took the lowest limit as everyone's limit, with no discussion. She'll notice that. 按…算 is "calculate on the basis of".
+> 八百够吗？|Ask if eight hundred's enough.|1|hotel|A reasonable question. Add it up together, and don't make her defend it.
+@quiet 陈雨欣: 那你们去吧，我就不去了。|You all go, then. I'll skip it.
+> 别啊！是我没想好。就八百，我们找便宜的。|Say no, don't! You didn't think. Eight hundred it is, and you'll find cheap options.|2|hotel|别啊 is warm and quick, and you took the blame. The group's whole again.
+> 我可以借给你。|Offer to lend her the money.|0|hotel|Kind, but now her budget is a problem in front of everybody. Change the plan and leave her wallet alone.
+@hotel 苏菲: 高铁来回五百多。那住的地方每人只能花一百左右……|The train's over five hundred, both ways. So we can only spend about a hundred each on a place to stay…
+> 一百太少了，睡火车站吧。|Say a hundred's too little, you'll have to sleep in the station.|0|jobs|A joke at a bad moment: they may think you've given up. Four people sharing changes the numbers.
+> 四个人住一家民宿，每个人就便宜了。住山下，早上再上去。|Suggest a guesthouse for four at the foot of the mountain: cheaper each, and you go up in the morning.|2|jobs|You solved the money and the location in one go. It does mean no sunrise unless you get up at three.
+> 我们只住一个晚上，怎么样？|Suggest staying just one night.|2|jobs|Half the cost and one day less off. A sensible cut that nobody has to be ashamed of.
+@jobs 苏菲: 太好了！那谁买票，谁找民宿？|Great! So who's buying the tickets, and who's finding the guesthouse?
+> 我们一起做吧。|Say let's all do it together.|1|end-late|It sounds fair, but "all of us" often means nobody. Names and dates are what get tickets bought.
+> 我买票，今天晚上就买。苏菲找民宿，王浩带吃的，雨欣管钱，行吗？|Say you'll get the tickets tonight, Sophie finds the guesthouse, Wang Hao brings food, and Yuxin looks after the money. OK?|2|end-good|Everyone has a job they're good at, and yours has a deadline. 管钱 is "be in charge of the money".
+> 你买吧，是你想去的。|Say she can do it, she's the one who wants to go.|0|end-late|You all want to go. The one who plans everything alone won't plan the next one.
+@end-good! 苏菲: 行！王浩，十个面包够了，不要二十个！|OK! Wang Hao, ten bread rolls is enough, not twenty!|You're on top of Huangshan on Saturday morning. The sunrise is long over and there's nothing to see but fog, and it's one of the best weekends of the year.
+@end-late! 旁白: 星期三晚上，大家才发现，谁都没买票。|On Wednesday evening everybody discovers that nobody's bought the tickets.|The trains are sold out. You spend the long weekend in Shanghai and agree on one thing: next time, names and dates.
+
+# s-c3-proflunch
+title: 来我家吃个便饭|Lunch at the professor's
+place: office        cat: university
+level: 3
+npc: 李老师
+background: After class Professor Li says that a few students are coming to his place for a simple meal. You aren't sure if it's a real invitation, what to bring, or what a "simple meal" means.
+goal: Find out if he means it, accept properly, and be an easy guest.
+words: 便饭|a simple meal, 客气|to be polite, 空手|empty-handed, 忌口|foods you avoid, 手艺|cooking skill
+hint: 有空来玩 is a pleasantry. A day and a time make it a real invitation.
+@start 李老师: 林安，星期六有空吗？来我家吃个便饭吧。|Lin An, are you free on Saturday? Come and have a simple lunch at my place.
+> 不用了，太麻烦您了。|Say there's no need, it's too much trouble for him.|1|real|A modest first no is good old-fashioned manners. But he named a day, so he means it, and he'll have to ask again.
+> 好！几点？吃什么？|Say OK! What time? What are we eating?|1|time|He enjoys your enthusiasm. A 谢谢老师 in front, and leave the menu to the cook.
+> 有空！谢谢老师。会不会太麻烦您？|Say you're free, thank him, and ask if it isn't too much trouble.|2|time|You accepted, and you showed that you know it's work. That's the balance to aim for.
+@real 李老师: 不麻烦。我说“有空来玩”，那是客气。我说“星期六”，那是真的。|It's no trouble. When I say "come over sometime", I'm being polite. When I say "Saturday", I mean it.
+> 我懂了！那我星期六一定来，谢谢老师。|Say you get it, you'll definitely come on Saturday, and thank him.|2|time|He's just given you the key to half the invitations in China. You put it straight to use.
+> 那您上次说“有空来玩”，不是真的？|Ask if he didn't mean it, then, when he said "come over sometime" last time.|0|time|He raises one eyebrow. Some things are better understood than asked about.
+@time 李老师: 十二点。我还请了苏菲和两个大三的学生。你有没有忌口？|Twelve o'clock. I've asked Sophie and two third-year students as well. Is there anything you don't eat?
+> 没有，我什么都吃！|Say no, you eat everything!|1|bring|Very welcome news to a cook. If it's true. He makes a chili dish that has a reputation.
+> “忌口”是什么意思？|Ask what 忌口 means.|2|taboo|A new word in a question about you: always ask. It could be the difference between lunch and a hospital.
+> 我不太能吃辣，别的都行。|Say you can't handle much spice, but anything else is fine.|2|bring|One limit, and then 别的都行. He can plan the whole menu with that.
+@taboo 李老师: 就是不能吃的东西。有人不吃猪肉，有人不吃香菜。你呢？|Things you can't eat. Some people don't eat pork, some don't eat cilantro. And you?
+> 太辣的不行，别的都可以。谢谢您问我！|Say nothing too spicy, everything else is fine, and thank him for asking.|2|bring|You learned the word and answered the question in the same minute.
+> 我不吃香菜，不吃鱼，不吃豆腐，也不吃……|Say no cilantro, no fish, no tofu, and no…|0|bring|If you have an allergy, say so clearly. If it's only taste, pick the most important one. He's cooking for five.
+@bring 李老师: 好，记住了。地址我晚上发给你。|Good, I'll remember that. I'll send you the address this evening.
+> 老师，我带点儿什么好？|Ask what you should bring.|2|nothing|Asking shows you'd never come 空手. You know what he's going to say, of course.
+> 好的，老师，星期六见！|Say OK, see you Saturday!|1|day|Fine. You'll be standing in a fruit shop at half past eleven on Saturday, wondering.
+> 我能带王浩来吗？他很能吃。|Ask if you can bring Wang Hao, who's a big eater.|0|extra|He'd love it, but a host has counted his chairs. And "he eats a lot" isn't the best way to sell him.
+@extra 李老师: 我家只有五把椅子，也只有一个锅。下次吧。|I only have five chairs, and only one pot. Another time.
+> 对，对不起，我没想到。那我带点儿什么好？|Say of course, sorry, you didn't think, and ask what you should bring.|2|nothing|You let it go at once and moved to a better question.
+> 他可以站着吃。|Say he can eat standing up.|0|nothing|He would, too. But 下次吧 was a no, and a kind one.
+@nothing 李老师: 什么都不用带，人来就行。|You don't need to bring anything. Just bring yourself.
+> 好，那我什么都不带。|Say fine, you won't bring anything, then.|0|day|You took him at his word. He says it to everybody, and everybody brings fruit.
+> 那我就带点儿水果，您别客气。|Say you'll just bring a little fruit, then, and he mustn't stand on ceremony.|1|day|The fruit's perfect. But 别客气 is the host's line. For a guest: 一点儿水果，不是什么好东西.
+> 好的，谢谢老师。那天见！|Thank him, and say see you then. Quietly plan to bring some fruit.|2|day|You didn't argue, and you know what 什么都不用带 means. A bag of oranges says the rest.
+@day 旁白: 星期六中午，李老师开了门。桌子上有九个菜。“没什么菜，随便吃点儿。”|Saturday at noon, Professor Li opens the door. There are nine dishes on the table. "There's not much, just help yourselves."
+> 没什么菜？这儿有九个菜啊！|Not much? Say there are nine dishes here!|1|fish|Everyone laughs, because it's true. 没什么菜 is what a proud cook says about a full table.
+> 老师，这也叫便饭？您太客气了！看着就好吃。|Say, "You call this a simple meal?" He's gone to too much trouble, and it looks delicious.|2|fish|You answered his modesty with praise, and that's the game. 看着就好吃 is what every cook wants to hear.
+> 没关系，九个也够了。|Say that's OK, nine is enough.|0|fish|You've forgiven him for a feast. He'll be telling that one for years.
+@fish 李老师: 来，尝尝这条鱼，我自己做的。说实话，怎么样？|Here, try this fish. I made it myself. What do you honestly think?
+> 有点儿咸，不过很好吃。|Say it's a bit salty, but very good.|1|end-salt|He did say 说实话. With a teacher at his own table, start with the good part and make the salt a joke.
+> 太好吃了！您的手艺比张阿姨还好，您别告诉她啊。|Say it's delicious, he's a better cook than Auntie Zhang, and he mustn't tell her.|2|end-good|手艺 is the word for skill with your hands. A specific compliment with a small secret in it is hard to beat.
+> 您做的？真的吗？|Ask if he really made it himself.|0|end-salt|You're impressed, but it sounds like doubt. 没想到您做饭也这么好 would have saved it.
+@end-good! 李老师: 我不告诉她。不过你作文里要是写了，我就没办法了。|I won't tell her. But if you put it in your essay, there's nothing I can do.|You stay until three. You take home a box of fish for Wang Hao, who thinks you should be invited every week.
+@end-salt! 李老师: 嗯，那多吃点儿米饭。先吃，再吃对。|Hm. Have more rice with it, then. Eat first, then eat correctly.|Everybody laughs, you as well. You wash the dishes afterward without being asked, and that goes over better than any compliment.
+
+# s-c3-volunteer
+title: 林老师，你好！|Teaching for a day
+place: campus        cat: university
+level: 3
+npc: 小朋友
+background: You've volunteered to teach forty minutes of English at a community center. The other teacher is sick. There are twenty-two eight-year-olds in the room, and one of them, Lele (乐乐), is under a table.
+goal: Get their attention, teach them something, and be asked back.
+words: 志愿者|volunteer, 小朋友|kids, 安静|quiet, 举手|to raise one's hand, 猜|to guess
+hint: With children use short sentences, 我们来… and a game. Threats run out quickly.
+@start 小朋友: 老师，你是外国人吗？你会说中国话吗？|Teacher, are you a foreigner? Can you speak Chinese?
+> 我是美国人。现在开始上课。|Say you're American, and class starts now.|1|noisy|You answered, but they were just getting interested. With eight-year-olds, curiosity is the best tool you have.
+> 会啊！我叫林安。你们猜猜，我是从哪儿来的？|Say of course! Your name's Lin An. Let them guess where you're from.|2|game|猜猜 turns twenty-two questions into one game. Even the table has gone quiet.
+> 不会。|Say no, in Chinese.|1|game|Their faces! Then they all shout at once. A good joke, if you've got a plan for the noise.
+@noisy 旁白: 没有人听。乐乐在桌子下面，两个男孩儿在跑。|Nobody's listening. Lele's under the table, and two boys are running around.
+> 安静！都坐下！|Shout: Quiet! Everybody sit down!|0|cry|It worked, too well. You're very tall and they've known you for one minute.
+> 我小声说一个秘密，谁想听？|Say in a low voice that you're going to tell a secret, and ask who wants to hear it.|2|game|Going quieter is an old teachers' trick. 谁想听 brings them to you.
+> 小朋友，请你们安静一点儿，好吗？|Ask the children to be a bit quieter, please.|1|game|Polite and clear, and for about nine seconds it works. Then you'd better have something interesting.
+@cry 小朋友: 老师，你好凶……我想回家。|Teacher, you're so scary… I want to go home.
+> 对不起，老师声音太大了。我们玩一个游戏，好不好？|Say sorry, you were too loud, and suggest playing a game.|2|game|An adult who says 对不起 to a child wins the whole room. Then something fun, quickly.
+> 不能回家，还有三十五分钟。|Say you can't go home, there are thirty-five minutes left.|0|game|Accurate, and terrible news for everybody, you included.
+@game 小朋友: 老师，我们玩什么？|Teacher, what are we playing?
+> 我们学五十个单词。|Say you're going to learn fifty words.|0|bored|That's not a game, and they know it. Five words with jumping beat fifty words with sighing.
+> 我说一个动物，你们学它叫。叫得最像的，来当老师！|Say you'll name an animal and they make its sound. Whoever does it best gets to be the teacher!|2|elephant|来当老师 is the best prize you could offer. The rules fit in one breath.
+> 你们想玩什么？|Ask what they want to play.|1|bored|Generous, and you got twenty-two answers. Offer two choices: A 还是 B？
+@bored 乐乐: 老师，好无聊啊！我们能出去踢球吗？|Teacher, this is so boring! Can we go out and play soccer?
+> 学会五个动物，最后五分钟我们出去玩。|Say once they've learned five animals, you'll all go out for the last five minutes.|2|elephant|A small job, a clear reward and an end in sight. It works on college students too.
+> 不行，坐好。|Say no, and tell him to sit properly.|1|elephant|Sometimes you have to. Give the no together with something to look forward to.
+@elephant 乐乐: 老师，大象怎么叫？英语的大象和中国的大象叫得一样吗？|Teacher, what noise does an elephant make? Do English elephants sound the same as Chinese ones?
+> 这个问题没有意思。|Say that isn't an interesting question.|0|accent|It's the best question anyone's asked all week. He only came out from under the table to ask it.
+> 好问题！我也没想过。你先叫一个，我们听听！|Say good question, you've never thought about it, and ask him to do one so you can all listen!|2|accent|You praised the question, admitted you didn't know and gave him the stage. Lele will do anything for you now.
+> 一样。下一个动物！|Say they're the same, and go on to the next animal!|1|accent|Probably right. But the boy under the table has just joined in, so give him a second longer.
+@accent 小朋友: 老师，你说话怎么怪怪的？“大象”不是“大香”！|Teacher, why do you talk funny? It's "dàxiàng", not "dàxiāng"!
+> 不许笑老师！|Tell them they're not allowed to laugh at the teacher!|0|fight|They weren't being mean. Children correct each other all day long, and you're one of them now.
+> 谢谢你！大——象。对了吗？你教我汉语，我教你英语。|Thank her, try again, ask if it's right, and say: you teach me Chinese, I'll teach you English.|2|fight|You showed them what it looks like to be wrong and carry on. That may be the best thing you teach today.
+> 因为我是外国人。|Say it's because you're a foreigner.|1|fight|True, and they'd accept it. But why not let her teach you? She's dying to.
+@fight 小朋友: 老师！他抢我的笔！|Teacher! He took my pen!
+> 谁抢的？站起来！|Who took it? Tell him to stand up!|0|last|Now it's a trial, and there are eight witnesses. Fix it small, and keep the lesson moving.
+> 你们两个人说一说，怎么办？还是一个人写，一个人画？|Ask the two of them what to do about it: maybe one writes and one draws?|2|last|You gave them the problem and half of an answer. One pen, two jobs, no tears.
+> 没事，我再给他一支。|Say never mind, you'll give him another one.|1|last|Fast and peaceful. Be warned: in a minute twenty-two children will have lost their pens.
+@last 小朋友: 老师，下课了吗？你下个星期还来不来？|Teacher, is it over? Are you coming next week?
+> 来！我每个星期都来！|Say yes! You'll come every single week!|0|end-promise|Children count. If you've got exams in three weeks, don't say 每个星期. Promise what you can keep.
+> 你们希望我来吗？那我先问问中心的老师。|Ask if they'd like you to, and say you'll check with the center first.|2|end-good|You let them answer first, and you didn't promise what isn't yours to promise.
+> 可能吧。|Say maybe.|1|end-maybe|Honest, but to an eight-year-old 可能吧 means no. Tell them what it depends on.
+@end-good! 小朋友: 希望！林老师，下次你当大象！|Yes! Mr. Lin, next time you be the elephant!|The center asks you to come twice a month. Lele now sits in the first row, on top of the table.
+@end-maybe! 乐乐: 大人说“可能”，就是“不来”。|When grown-ups say "maybe", it means they're not coming.|He's right most of the time. You send the center a message that evening, and two weeks later you prove him wrong.
+@end-promise! 小朋友: 太好了！说话要算数啊！|Yay! You have to keep your word!|You come three times and then have to miss one. Lele asks about it for a month. 说话算数 means keeping your word.
+
+# s-c3-debate
+title: 大学生该不该打工？|The debate class
+place: campus        cat: university
+level: 4
+npc: 对方同学
+background: Debate day in Professor Li's class. The question: should college students work part-time while they're studying? You drew "yes". Your opponent is quick, polite, and has a folder.
+goal: Defend your side with reasons and evidence, answer her best point fairly, and stay on speaking terms.
+words: 辩论|debate, 打工|to work part-time, 观点|point of view, 反驳|to rebut, 承认|to admit, 比例|proportion
+hint: Admit the part that's true, then turn: 我承认…，但是…. It's stronger than denying everything.
+@start 李老师: 请正方先说。一分钟。林安，开始。|The side in favor goes first. One minute. Lin An, go ahead.
+> 大家好，我觉得打工很好，因为可以赚钱，还可以……还有很多好处。|Say hello, working's good because you can earn money, and also… it has lots of other benefits.|1|thin|One reason and then fog. Prepare two points and number them: 第一…，第二….
+> 我方认为应该。第一，打工能让学生了解社会；第二，能学会安排时间。下面我举个例子。|Say your side is in favor: first, it teaches students about society; second, it teaches them to manage time. Then announce an example.|2|attack|我方认为 is how debaters open. Numbered points help the audience follow, and help you when you're nervous.
+> 不打工的学生都很懒。|Say students who don't work are all lazy.|0|lazy|Half the class doesn't work, and they're the ones who'll vote. 都 is a dangerous word in a debate.
+@thin 李老师: 还有四十秒。“很多好处”，能不能说一个具体的？|You have forty seconds left. "Lots of benefits": could you name one in particular?
+> 比如，我在公司实习以后，学会了怎么跟客户说话，这在教室里学不到。|Give an example: since your internship you've learned how to talk to clients, which you can't learn in a classroom.|2|attack|Your own experience is evidence that nobody can take from you. 在教室里学不到 states the whole argument.
+> 好处太多了，说不完。|Say there are too many to list.|0|attack|He smiles and writes something down. When someone asks for one example, one is enough.
+@lazy 对方同学: 对方同学刚才说，不打工的学生“都很懒”。请问，图书馆里现在坐着的那些人，也很懒吗？|My opponent has just said that students who don't work are "all lazy". May I ask: are the people sitting in the library right now lazy as well?
+> 我收回这句话。我想说的是，打工能让人更会安排时间。|Take the sentence back, and say what you meant: that work makes people better at managing their time.|2|attack|我收回这句话 costs you one sentence and wins back the room. Then you replaced it with a real point.
+> 有的在睡觉。|Say some of them are asleep.|1|attack|You got a big laugh, and it's true. But your point's still lying on the floor.
+@attack 对方同学: 对方只说了好处。可是有调查说，每周打工超过二十个小时的学生，成绩明显下降。您怎么看？|You've only mentioned the benefits. But one survey shows that students who work more than twenty hours a week see a clear drop in their grades. What do you say to that?
+> 这个调查不对。|Say the survey's wrong.|0|proof|You haven't read it, and she knows that. If you doubt it, ask about it: 是谁做的？调查了多少人？
+> 我承认，打工时间太长会影响学习。但是二十个小时以下呢？调查是怎么说的？|Admit that working too long affects your studies, but ask about under twenty hours: what does the survey say about that?|2|under|You agreed with her fact and found its edge. The best answer is often in the other half of the survey.
+> 成绩不是最重要的。|Say grades aren't the most important thing.|1|value|A real position, but Professor Li is sitting right there, and it changes the subject. If you go this way, say what is more important.
+@proof 对方同学: 哪里不对？我这儿有原文，您要看看吗？|What's wrong with it? I have the original here. Would you like to see it?
+> 要，谢谢。……这里写着，十个小时以下的学生，成绩没有变化。|Say yes, thank you… and read out: for students working under ten hours, grades didn't change.|2|under|You took the gift. Nothing is stronger than your opponent's own page.
+> 不用了，我相信你。|Say no need, you believe her.|0|under|You've gone from "it's wrong" to "I believe you" in ten seconds. Look at the page!
+@value 对方同学: 那您认为什么比成绩更重要？|What do you consider more important than grades, then?
+> 解决问题的能力。成绩只能说明你会考试，工作才能说明你会做事。|Say the ability to solve problems: grades only show that you can take exams, and work shows that you can get things done.|2|under|只能…，才能… sets the two against each other. It's quotable, and the back row writes it down.
+> 快乐。|Say happiness.|1|under|Hard to disagree with, and hard to build on. In one more sentence, connect it to work.
+@under 对方同学: 就算是这样，学生的时间是有限的。用来打工，就不能用来读书。这一点您同意吗？|Even so, a student's time is limited. If it's spent working, it can't be spent studying. Do you agree with that?
+> 时间有限，这我同意。可是对方忘了一件事：很多同学打工，是因为不打工就交不起学费。|Agree that time's limited, but say she's forgotten something: many students work because otherwise they couldn't pay their tuition.|2|heat|You gave her the general point and brought in the people it leaves out. That changes what the debate is about.
+> 不同意！|Say you don't agree!|0|heat|You disagree that days have twenty-four hours? Pick the part you can really challenge.
+> 你每天玩手机的时间也很多。|Say she spends a lot of time on her phone as well.|0|personal|You've stopped talking about her argument and started talking about her. The room has noticed.
+@personal 李老师: 林安，我们讨论的是观点，不是手机。|Lin An, we're discussing ideas, not phones.
+> 对不起，这句话不该说。我想说的是，时间够不够，要看怎么安排。|Apologize to her for the remark, and say your point is that having enough time depends on how you plan it.|2|heat|Quick, sincere and back to the subject. The idea was fine once you took the person out of it.
+> 我开玩笑的。|Say you were joking.|1|heat|Maybe, but the one who gets to decide if it was funny is her.
+@heat 对方同学: 交不起学费，学校应该提供帮助，而不是让学生去端盘子。|If they can't afford tuition, the university should help them. It shouldn't be sending them off to wait tables.
+> 端盘子怎么了？我朋友就端过盘子！|Ask what's wrong with waiting tables. A friend of yours has done it!|1|close|怎么了 carries real feeling, and the audience is with you. But she also said something serious about the university's duty.
+> 学校当然应该帮助。但是端盘子也能学到东西：我认识一位阿姨，她记得每一个客人的口味。|Say of course the university should help, but you can learn from waiting tables too: you know a woman who remembers every customer's taste.|2|close|Agree, then a picture everyone can see. Auntie Zhang has just won you three votes without knowing it.
+> 你看不起服务员吗？|Ask if she looks down on waiters.|0|close|She didn't say that. Putting an ugly thought in your opponent's mouth makes people defend her.
+@close 李老师: 时间快到了。正方，最后三十秒，请总结。|Time's almost up. You have thirty seconds to sum up for your side.
+> 我把刚才说的再说一遍……|Start saying everything again from the beginning…|0|end-bell|A summary isn't a repeat. Three sentences: what we agree on, where we differ, what you'd like people to remember.
+> 双方都同意，打工不能太多。我方认为，问题不是“该不该”，而是“打多少”。谢谢大家。|Say both sides agree that too much work is bad, and in your view the question isn't "whether" but "how much". Thank everybody.|2|end-win|不是…而是… is the best closing tool in Chinese. You used what you'd both said, and stopped on time.
+> 所以打工很好，大家都去打工吧！|Say so work's great, everybody go and get a job!|1|end-tie|A cheerful ending. But you spent five minutes making careful points and left them all outside.
+@end-win! 对方同学: 说得真好。其实我周末也在咖啡店打工。|That was really good. I actually work in a coffee shop on weekends myself.|You win by four votes. You have coffee with your opponent, at her shop, and she gives you the staff discount.
+@end-tie! 李老师: 十五比十五。看来大家听完以后，比听以前更糊涂了。很好。|Fifteen to fifteen. It appears everybody's more confused after listening than before. Excellent.|A draw. Your reasons were good, but the last sentence is what people remember. Save your best one for it.
+@end-bell! 李老师: 时间到。林安，你的第一点我们听了两遍，第二点一遍也没听完。|Time's up. Lin An, we've heard your first point twice, and we never heard the end of your second.|You lose by three votes. Write your last thirty seconds first next time, and learn them by heart.
+
+# s-c3-groupchat
+title: 我只发了一个笑脸|I only sent a smiley
+place: campus        cat: university
+level: 4
+npc: 陈雨欣
+background: Last night your class group was arranging a dinner. You replied "呵呵" to a classmate's suggestion, and then added the little smiling face. Nobody has written anything since. Chen Yuxin is walking toward you with her phone in her hand.
+goal: Find out what your message sounded like, and put it right in the group and with the person you hurt.
+words: 群|chat group, 表情|emoji, 呵呵|heh (cold), 误会|misunderstanding, 语气|tone, 私信|private message
+hint: Many younger people in China read the plain 🙂 and 呵呵 as cold or sarcastic. Older people often mean them kindly.
+@start 陈雨欣: 林安，你昨天晚上在群里怎么了？小雪都不敢说话了。|Alex, what was the matter with you in the group last night? Xiaoxue's afraid to say anything now.
+> 小雪太敏感了吧。|Say Xiaoxue's being too sensitive, isn't she?|0|cold|You don't know what happened yet, and you've already found out whose fault it is. Ask first.
+> 我怎么了？我什么都没说啊。|Ask what's the matter with you. You didn't say anything.|1|what|True from where you're standing. But "nothing" was two characters and a face, and she's holding the evidence.
+> 啊？我说错什么了吗？你告诉我，我真的不知道。|Ask if you said something wrong. Ask her to tell you, because you honestly don't know.|2|what|You were ready to be wrong before you knew about what. That makes it easy for a friend to be honest.
+@cold 陈雨欣: 敏感？你先看看你自己发的是什么，再说这个话。|Sensitive? Have a look at what you sent before you say that.
+> 好，你给我看看。我可能真的没注意。|Say OK, ask her to show you, and admit you may really have missed something.|2|what|You backed down in time. 没注意 is honest: it's the truth about most messages sent at midnight.
+> 我就发了两个字！|Say you only sent two characters!|0|what|Two are enough. In Chinese, one can be enough.
+@what 陈雨欣: 她说：“我们去吃火锅吧，我知道一家特别好的！”你回了“呵呵”，还加了一个微笑。|She wrote, "Let's go for hot pot, I know a really great place!" You answered "hēhē", and added a smile.
+> 对啊，“呵呵”不就是笑吗？我很高兴啊！|Say right, isn't 呵呵 just laughing? You were happy about it!|2|hehe|You explained what you meant, and now she can see the gap. It's what the dictionary says, too.
+> 因为我不喜欢吃火锅。|Say it's because you don't like hot pot.|1|hotpot|Then 呵呵 was more honest than you knew. That's worth saying, but in other words.
+> 微笑不好吗？|Ask what's wrong with a smile.|1|hehe|Good question. On a phone screen the same face can mean very different things at twenty and at fifty.
+@hotpot 陈雨欣: 不喜欢可以说啊！你这样写，别人以为你看不起她的主意。|You can say if you don't like it! The way you wrote it, people think you're looking down on her idea.
+> 看不起？完全没有！是“呵呵”的意思不一样吗？|Look down on it? Say not at all, and ask if 呵呵 means something else.|2|hehe|You're close. You've understood that the word did something you didn't ask it to do.
+> 那我以后什么都不发了。|Say you won't post anything any more, then.|0|hehe|Silence isn't a cure for a misunderstanding. The group's been silent since last night, and nobody likes it.
+@hehe 陈雨欣: 我爸发“呵呵”，那是真的在笑。可是我们这个年纪的人发，意思差不多是“随便你，我懒得理你”。|When my dad sends "hēhē", he really is laughing. But from people our age it means something like "whatever, I can't be bothered with you".
+> 天哪！那微笑的表情呢？也有问题？|Say oh no, and ask about the smile: is that a problem as well?|2|face|You took it in and checked the second suspect. You're about to find out that it's worse than the first.
+> 这也太奇怪了，笑就是笑。|Say that's just weird, a laugh's a laugh.|1|face|Fair, but English does this too. Think of a text that just says "Fine." or "K."
+> 你爸爸多大年纪？|Ask how old her dad is.|0|face|Not the point she was making. The point is that the same word changes with who sends it.
+@face 陈雨欣: 你看它的眼睛，它没在笑。你想想，一个人嘴在笑，眼睛不笑，是什么感觉？|Look at its eyes, it isn't smiling. Imagine someone whose mouth is smiling and whose eyes aren't. How does that feel?
+> 有点儿可怕……所以小雪觉得我在讽刺她？|Say it's a bit scary… so Xiaoxue thinks you were being sarcastic?|2|plan|You followed it to the person at the end. 讽刺 is exactly the word for what she felt.
+> 我看不出来。|Say you can't see it.|1|plan|Look again at the eyelids. Even if you don't see it, it's enough to know that others do.
+@plan 陈雨欣: 对。她昨天问我，是不是得罪你了。你打算怎么办？|Right. She asked me yesterday if she'd done something to offend you. What are you going to do?
+> 我在群里说一声，再单独跟她解释一下。先跟她说，还是先在群里说？|Say you'll say something in the group and also explain to her personally, and ask which should come first.|2|first|Two audiences, two messages, and a good question about the order. 单独 means one to one.
+> 你帮我跟她说吧，你们比较熟。|Ask her to tell Xiaoxue for you, since they're closer.|1|self|Tempting, and friends do carry messages. But an apology that comes through someone else arrives half cold.
+> 过几天大家就忘了。|Say everybody will have forgotten in a few days.|0|self|You will. The person who got the 呵呵 won't.
+@self 陈雨欣: 我觉得还是你自己说比较好。她又不是生我的气。|I think it's better coming from you. It isn't me she's upset with.
+> 你说得对。那我先给她发私信。|Say she's right, and that you'll send Xiaoxue a private message first.|2|message|Private first: she was the one who was hurt, and she shouldn't read it along with thirty others.
+> 可是我怕又说错。|Say you're afraid of getting it wrong again.|1|first|That's a good reason to ask a friend to read it first. It isn't a reason to stay silent.
+@first 陈雨欣: 先跟她说，再在群里说。你想怎么写？念给我听听。|Her first, then the group. What will you write? Read it out to me.
+> “如果你生气了，那我道歉。”|"If you're angry, then I apologize."|0|if|The "if" makes it her problem for being angry. It's a famous non-apology in every language.
+> “小雪，昨天的‘呵呵’，我以为是‘哈哈’的意思，刚刚才知道不是。你的主意很好，真对不起！”|"Xiaoxue, I thought yesterday's hēhē meant haha, and I've only just found out it doesn't. Your idea was great. I'm really sorry!"|2|group|What happened, how it happened, what you really think, sorry. It's short and it's a little funny.
+> “对不起。”|"Sorry."|1|group|It's sincere, but she'll spend an hour wondering what for. One sentence of explanation would set her mind at rest.
+@message 陈雨欣: 好。写的时候别太正式，像平时说话那样就行。你念给我听听？|Good. Don't make it too formal, just the way you'd normally talk. Read it to me?
+> “尊敬的小雪同学：关于昨天的事情，我深表歉意。”|"Dear Miss Xiaoxue: Regarding yesterday's events, I express my profound regret."|0|group|She'd frame it. It sounds like an airline after a canceled flight. Write the way you talk.
+> “小雪，我昨天说错话了！我是真的想去吃火锅，不是在讽刺你。对不起啊！”|"Xiaoxue, I said the wrong thing yesterday! I really do want to go for hot pot, I wasn't being sarcastic. Sorry!"|2|group|Warm, clear and in your own voice. The 啊 at the end takes the stiffness out of it.
+@if 陈雨欣: “如果”？这样写，好像是她的问题。你再想想。|"If"? Put like that, it sounds as if she's the problem. Think again.
+> “是我没弄明白‘呵呵’的意思，让你不舒服了，对不起。”|"I hadn't understood what hēhē means, and it made you feel bad. I'm sorry."|2|group|You moved the mistake back to where it belongs. 是我… and 让你… make it a real apology.
+> “好吧，都是我的错，行了吧？”|"Fine, it's all my fault, happy now?"|0|group|行了吧 turns an apology into a slammed door. You're tired. Leave it for five minutes.
+@group 陈雨欣: 好多了。她回了，你看，三个“哈哈哈”！现在群里呢？|Much better. She's answered, look, three "hahaha"s! Now what about the group?
+> “我收回昨天的‘呵呵’！火锅我去，谁还去？”|"I take back yesterday's hēhē! I'm in for hot pot. Who else is coming?"|2|end-good|One joke at your own expense, and then you moved the plan along. Thirty people breathe out.
+> “请大家不要误会我。”|"Please don't misunderstand me, everyone."|1|end-stiff|Clear, but it tells thirty people that they were wrong. A light touch works better in a group.
+> 不用了吧，她已经没事了。|Say there's no need, she's fine now.|0|end-stiff|She is, but the others only saw the 呵呵. For them it's still the last thing you said.
+@end-good! 陈雨欣: 看，十二个人报名了！以后不会用表情，就用“哈哈哈”，三个，不多不少。|Look, twelve people have signed up! If you're not sure about an emoji, just use "hahaha". Three, no more, no less.|The hot pot is excellent. Xiaoxue saves you the seat next to hers, and the group has a new name: "Hehe Hot Pot".
+@end-stiff! 陈雨欣: 嗯……群里还是有点儿安静。你去吃火锅的时候，多笑笑吧，用真的脸。|Hm… The group's still a bit quiet. Smile a lot when you go for hot pot. With your real face.|You're forgiven, and it takes the whole dinner. Faces are easier to read when they have eyes.
+
+# s-c3-groupgrade
+title: 这个分数怎么分？|Who did what?
+place: library        cat: university
+level: 4
+npc: 小高
+background: Your group got 88 for its project. The teacher lets each group divide the credit: four people, a hundred percent. You thought twenty-five each was obvious. Xiao Gao (小高) asked to talk to you alone, and he's brought a list.
+goal: Hear him out, check the facts, and agree on a split that you'd both be willing to defend in front of the others.
+words: 分配|to divide up, 贡献|contribution, 百分之|percent, 凭什么|on what grounds, 修改|to revise, 记录|record
+hint: Ask what he did before you say what you did.
+@start 小高: 林安，我直接说了。我觉得四个人都是百分之二十五，不公平。|Alex, I'll get right to it. I don't think twenty-five percent for all four of us is fair.
+> 凭什么？我们都做了自己的部分！|Ask on what grounds. You all did your own part!|0|fight|凭什么 is a fighting word: "what gives you the right?" You haven't heard his reason yet.
+> 是吗？你说说看，你是怎么想的？|Say oh? Ask him to tell you how he sees it.|2|list|说说看 invites him to talk, and you've agreed to nothing. The facts come next.
+> 那你想要多少？|Ask how much he wants, then.|1|number|You jumped to the price. If you talk about the number before the reasons, this turns into a market.
+@fight 小高: 我就知道你会这么说。你先听我说完，行不行？|I knew you'd say that. Could you let me finish first?
+> 行，对不起。你说。|Say OK, sorry, go ahead.|2|list|Three short pieces, and the temperature drops. 你说 with nothing after it is a real gift.
+> 说吧，我听着呢。|Say go on, then, you're listening.|1|list|The words are fine, and your arms are crossed. He can see both.
+@number 小高: 百分之三十五。我不是随便说的，我有记录。|Thirty-five percent. I'm not making it up, I've kept a record.
+> 三十五？那我就只有二十了！|Thirty-five? Say you'd only get twenty, then!|0|list|Not even right: it depends on how the rest is shared. Look at the record before you defend your share.
+> 好，我们一起看看记录。|Say OK, let's look at the record together.|2|list|一起 puts you on the same side of the table. The list is now something to examine and not a weapon.
+@list 小高: 你看，这是修改记录。最后两天，你们都交了，是我把四个人的部分改成了一篇，改到早上四点，两次。|Look, this is the edit history. In the last two days you'd all handed your parts in, and I was the one who turned four pieces into one. Until four in the morning, twice.
+> 没人让你改啊。|Say nobody asked him to.|0|hurt|Technically true, and it's the sentence he was afraid of. Without those two nights, you'd have had four essays in one folder.
+> 我不知道这件事。你当时怎么没告诉我们？|Say you didn't know that, and ask why he didn't tell you all at the time.|1|why|The honest answer. But the question sounds as if it's his mistake. Start with 辛苦了.
+> 改到四点？我真的不知道。辛苦你了。能让我看看改了哪些地方吗？|Until four? Say you really didn't know, thank him for the hard work, and ask to see what was changed.|2|detail|Surprise, respect, then the details. Being thanked may be half of what he came for.
+@hurt 小高: 没人让我改？那你去看看改以前是什么样子！|Nobody asked me to? Go and look at what it was like before!
+> 对不起，这话不对。你给我看看，改以前是什么样？|Apologize, say that was the wrong thing to say, and ask him to show you what it looked like before.|2|detail|这话不对 takes back the sentence cleanly. And his "go and look" was good advice, so you took it.
+> 我的部分没有问题。|Say there was nothing wrong with your part.|0|detail|Are you sure? He's got it open on page three, and it's quite red.
+@why 小高: 说了有用吗？那天晚上我在群里问“谁有空”，没有一个人回。|Would it have helped? I asked in the group that night, "Is anyone free?" Nobody answered.
+> 那条我看见了，我以为别人会回。是我不好。|Admit you saw it and thought someone else would answer, and that it was wrong of you.|2|detail|Everybody thought that, and that's why nobody answered. You're the first one to say so.
+> 我睡着了。|Say you were asleep.|1|detail|Perhaps you were. The message was still there in the morning, though.
+@detail 旁白: 你看了修改记录。你的部分改了三十多个地方。结论也是他重新写的。|You look through the edit history. There are more than thirty changes in your part. He rewrote the conclusion as well.
+> 你改得真好。不过，数据和采访是我做的，用了两个星期，这个也应该算吧？|Say his edits are really good, but the data and the interviews were your work and took two weeks, so that should count too, shouldn't it?|2|weigh|You gave credit and then asked for yours. 也应该算吧 is firm and still a question.
+> 三十个地方，都是小地方。|Say thirty changes, all minor ones.|0|weigh|A conclusion isn't a minor place. If you make his work smaller, he'll do the same to yours.
+> 对，你应该拿三十五。|Say yes, he should get thirty-five.|1|weigh|Generous, but you've forgotten your two weeks, and the two people who aren't here. Fair includes you.
+@weigh 小高: 采访是你做的，我承认，没有采访，这个报告就没有意思了。那你说怎么分？|You did the interviews, I admit that. Without them the report would've been boring. So how would you divide it?
+> 你百分之三十，我二十六，他们两个人各二十二，怎么样？|Suggest thirty for him, twenty-six for you, and twenty-two each for the other two.|1|absent|It adds up, and it isn't unreasonable. But two of those four numbers belong to people who aren't in the room.
+> 先把每个人做了什么写下来，再叫他们俩一起来商量。|Suggest writing down what each person did first, and then getting the other two to discuss it together.|2|together|Facts first, then everyone. 先…再… keeps you from making a secret deal.
+> 我们俩多拿一点儿，别告诉他们。|Suggest the two of you take a bit more and don't tell the others.|0|absent|You'd be doing to them exactly what he felt you did to him. And the teacher publishes the list.
+@absent 小高: 可是他们俩不在，这样不太好吧？上次就是没人问我，我才生气的。|But the two of them aren't here. That isn't right, is it? The reason I got angry was that nobody asked me.
+> 你说得对。我现在就在群里约时间，这次大家都要回。|Say he's right, and that you'll set a time in the group right now, and this time everyone has to answer.|2|together|你说得对 to someone who was angry ten minutes ago is worth a lot. And you fixed the group chat as well.
+> 他们不会介意的。|Say they won't mind.|0|together|That's what everybody thought about him.
+@together 小高: 行。要是他们不同意呢？|All right. What if they don't agree?
+> 那就把修改记录给大家看，用事实说话。实在不行，再请老师帮忙。|Say you'll show everyone the edit history and let the facts speak, and if it really doesn't work, ask the teacher for help.|2|end-good|用事实说话, "speak with facts". And the teacher comes last, 实在不行, not first.
+> 那我们就投票，两票对两票。|Say then you'll vote, two against two.|1|end-stuck|Do the math: two against two decides nothing. Bring the record; it has a vote of its own.
+> 那就算了，还是一人二十五。|Say never mind then, twenty-five each after all.|0|end-stuck|After all this, you'd give up at the first no? He only asked what the next step would be.
+@end-good! 小高: 好。说实话，百分之几不重要，我就是想让你们知道我做了什么。|OK. To be honest, I don't care that much about the percentage. I just wanted you all to know what I did.|The four of you agree on thirty for him in ten minutes. Next time someone writes "Is anyone free?", four people answer.
+@end-stuck! 小高: 那我们等于什么都没说。我还是去找老师吧。|Then we might as well not have talked. I think I'll go to the teacher.|The teacher asks for the edit history, and gives him thirty and everybody a short talk about teamwork. You could have done it over coffee.
+
+# s-c3-topic
+title: 论文写什么好？|Choosing a paper topic
+place: office        cat: university
+level: 4
+npc: 李老师
+background: The final paper is three thousand characters long and due in five weeks. You've brought Professor Li your topic: "Food Delivery in China". He has put on his reading glasses, which is never a good sign.
+goal: Leave with one question that's small enough to answer and that you really want to answer.
+words: 题目|topic, 范围|scope, 外卖|food delivery, 骑手|delivery rider, 数据|data, 大纲|outline
+hint: A topic is a field, and a paper is a question. Get from one to the other by asking who, where and when.
+@start 李老师: “中国的外卖”。三千字。你打算写几年？|"Food Delivery in China". Three thousand characters. How many years do you plan to spend on it?
+> 五个星期，老师。|Say five weeks, Professor.|1|big|He was joking, and you answered with the date. That's his way of saying that the topic's enormous.
+> 您是说，这个题目太大了？|Ask if he means the topic's too big.|2|narrow|You heard the criticism inside the joke. 您是说… checks it politely.
+> 我可以写得很快。|Say you can write very fast.|0|big|Speed isn't the trouble. There are more than a billion people and ten million riders in that title.
+@big 李老师: 中国有多大，外卖就有多大。你想写哪一部分？|Food delivery's as big as China is. Which part of it do you want to write about?
+> 全部。|Say all of it.|0|why|Then he'll read three thousand characters that say a little about everything. Pick a corner.
+> 我还没想好。您能帮我缩小一点儿吗？|Say you haven't decided, and ask if he can help you narrow it down.|2|narrow|缩小 is the word you need, "make smaller". Asking for that is very different from asking for a topic.
+@narrow 李老师: 先告诉我，你为什么想写外卖？|First tell me why you want to write about delivery.
+> 因为资料很多，好写。|Say because there's a lot of material, so it's easy to write.|1|why|Practical, and he values honesty. But by week three you'll be bored, and so will he.
+> 因为我天天点外卖，可是从来没跟骑手说过一句完整的话。|Say you order delivery every day, and yet you've never exchanged one complete sentence with a rider.|2|person|A small true thing that bothers you. This is where good papers come from.
+> 您觉得什么题目分数高？|Ask which topic he thinks would get a high grade.|0|why|He takes his glasses off. The one you care about gets the grade; he's just asked you which that is.
+@why 李老师: 这些都不是理由。我换个问法：关于外卖，你有什么想不通的地方？|None of that is a reason. Let me put it differently: is there anything about delivery that puzzles you?
+> 我想不通，为什么送得那么快，大家还是不满意。|Say you can't understand why people still aren't satisfied when it comes so fast.|2|person|想不通 is "can't figure out", and it's the beginning of every research question.
+> 没有，我都明白。|Say no, you understand it all.|0|person|Then there's nothing left to write. A paper needs a gap.
+> 为什么外卖有时候比去店里吃还便宜？|Ask why delivery's sometimes cheaper than eating at the restaurant.|2|person|A real question with an answer that can be looked up. Economists have lost sleep over it, too.
+@person 李老师: 有意思。那你的研究对象是谁？骑手，客人，还是饭馆？|Interesting. So who are you going to study? The riders, the customers or the restaurants?
+> 都很重要。|Say they're all important.|1|three|True, and he offered you three doors. With three thousand characters you can go through one.
+> 饭馆。比如学校门口的张阿姨，她做不做外卖，差别应该很大。|Say the restaurants. Auntie Zhang by the campus gate, for example: it must make a big difference to her whether she does delivery.|2|method|From a whole country to one woman with a wok. Notice that you didn't lose the subject; you found a way into it.
+> 骑手。我想知道他们一天是怎么过的。|Say the riders, because you'd like to know what their day is like.|2|method|Clear and human. You'll have to find some who have ten minutes, and that's a finding in itself.
+@three 李老师: 三个都写，每个一千字。那跟看菜单差不多，什么都有，什么都没吃到。|All three, a thousand characters each. It'd be like reading a menu: everything's there, and you don't get to eat any of it.
+> 那我选饭馆，只写学校附近的三家。|Choose the restaurants, then: only three of them near campus.|2|method|只写 and a number. That's what 缩小范围 looks like in practice.
+> 我喜欢看菜单。|Say you like reading menus.|0|method|So does he, he laughs. But five weeks from now he'll be hungry.
+@method 李老师: 好。那你怎么知道你写的是对的？你的数据从哪儿来？|Good. How will you know that what you write is right? Where will your data come from?
+> 从网上找。|Say from the internet.|1|source|Some of it, yes. But which sites, what year, who counted? 网上 isn't a source, it's a place.
+> 我采访三位老板，再查一下公开的行业报告，看看他们说的是不是普遍情况。|Say you'll interview three owners, and then check published industry reports to see if what they say is typical.|2|title|Your own small data and somebody else's big data, checked against each other. That's a method.
+> 我问问王浩，他点得最多。|Say you'll ask Wang Hao, who orders the most.|0|source|One very hungry man is not a sample. He's a case study, though, and a delightful one.
+@source 李老师: 一个来源不够，两个来源要互相检查。你想想，谁最了解一家饭馆的账？|One source isn't enough, and two have to check each other. Think: who knows a restaurant's books best?
+> 老板自己。我可以先采访张阿姨，再跟行业报告比一比。|Say the owner. You could interview Auntie Zhang first and then compare it with industry reports.|2|title|You worked it out from his hint. 跟…比一比 is how small facts become an argument.
+> 您直接告诉我吧。|Ask him just to tell you.|0|title|He could. But then it'd be his paper, and he's already written his.
+@title 李老师: 现在把你的题目再说一遍，用一个问句。|Now tell me your topic again, as a question.
+> 外卖好不好？|Is food delivery good?|0|end-again|Good for whom, compared with what? You had the answer to both a minute ago. Put them back in.
+> 做外卖以后，大学附近的小饭馆真的多赚钱了吗？|Do small restaurants near a university really earn more once they start doing delivery?|2|end-good|Who, where, what changed, and a 真的 that shows you doubt it. You'd want to read that, wouldn't you?
+> 我想研究外卖对小饭馆的影响。|Say you'd like to study the effect of delivery on small restaurants.|1|end-near|A good academic sentence, but it isn't a question. He asked for one because a question tells you when you're done.
+@end-good! 李老师: 这个我想知道答案。下周三交大纲。还有，采访的时候别忘了吃饭。|Now that's something I'd like to know the answer to. Outline by next Wednesday. And don't forget to eat while you're interviewing.|Auntie Zhang opens her notebook for you: she earns less on every delivery bowl than on a table bowl, but sells twice as many. You get 92.
+@end-near! 李老师: 差一个问号。回去把问号找到，大纲下周三给我。|It's one question mark short. Go home and find it, and let me have an outline by next Wednesday.|You find the question mark in the shower on Sunday. It costs you four days out of thirty-five, which is about average.
+@end-again! 李老师: 我们又回到开始的地方了。没关系，我还有十分钟，再来一次。|We're back where we started. Never mind, I've got ten more minutes. Once more.|You go around again and it's quicker this time. A good question has a who, a where and a doubt in it.
+
+# s-c3-jobcenter
+title: 就业指导中心|At the career center
+place: office        cat: university
+level: 4
+npc: 就业中心老师
+background: You'd like a summer job in Shanghai next year. The university's career center gives everybody twenty minutes. The adviser has your résumé in front of her, and a red pen.
+goal: Find out how to improve your résumé, learn what a student visa allows, and leave with a next step.
+words: 简历|résumé, 岗位|position, 优势|strong point, 实习|internship, 签证|visa, 手续|formalities
+hint: On a résumé 负责 tells people what you did, and a number tells them how well.
+@start 就业中心老师: 请坐。你想找什么样的工作？|Have a seat. What sort of work are you looking for?
+> 什么工作都行，我什么都能做。|Say any job, you can do anything.|0|any|It's meant to sound flexible. To an adviser it means you haven't thought about it yet.
+> 我学商科，想找一份跟市场有关的暑期工作，最好能用到中英文。|Say you study business and would like a summer job in marketing, ideally one that uses both Chinese and English.|2|resume|Field, type, time and what you bring. She's already thinking of two companies.
+> 工资高的。|Say a well-paid one.|0|any|Everyone in the hallway wants that one. Tell her what you can do first, and the pay comes later.
+@any 就业中心老师: 这样我很难帮你。换个问题：上一份工作里，你最喜欢哪一部分？|That makes it hard for me to help. Let me ask you something else: which part of your last job did you like most?
+> 我在一家家居公司实习过，最喜欢了解客户需要什么。|Say you were an intern at a homeware company, and liked finding out what customers need the most.|2|resume|A place, a task and a preference. From here to 市场 is one short step.
+> 午饭。|Say lunch.|1|resume|She laughs and so do you. Then give her a second answer that she can write down.
+@resume 就业中心老师: 好。我看了你的简历。这里写着“帮助同事做很多工作”。什么工作？|All right. I've read your résumé. It says here, "helped colleagues with a lot of work". What work?
+> 很多，比如开会、打电话、发邮件……|Say a lot: meetings, phone calls, emails…|1|vague|More specific, but everyone in every office does those. What did you do that somebody would notice was missing?
+> 我负责整理客户的意见，每周写一份报告，经理用它来改产品。|Say you were responsible for collecting customer feedback and wrote a weekly report that the manager used to improve products.|2|number|What, how often, and what came of it. Take out 帮助 and 很多, and there's a person on the page.
+> 就是帮忙嘛，实习生都这样。|Say just helping out, all interns do that.|0|vague|Modesty is lovely at dinner. On a résumé, it leaves you out of your own story.
+@vague 就业中心老师: 你换个角度想：如果你那几个月不在，公司会少了什么？|Look at it another way: if you hadn't been there those months, what would the company have been missing?
+> 少一份英文的产品介绍。那是我一个人写的，现在他们还在用。|Say an English product brochure. You wrote it by yourself, and they still use it.|2|number|There it is. 现在他们还在用 is the best line on your résumé, and it wasn't on it.
+> 没什么，他们很忙。|Say nothing much, they're very busy.|0|number|刘杰 would disagree. Ask him: colleagues often remember what you've forgotten.
+@number 就业中心老师: 这就对了。能不能再加一个数字？|That's more like it. Can you add a number to it?
+> 我一共整理了三百多条客户意见。|Say you processed more than three hundred customer comments in all.|2|weak|A number people can picture, and you can prove it. 一共 and 多 keep it honest.
+> 写“销量提高了百分之五十”，行吗？|Ask if you could put "sales up by fifty percent".|0|fake|Did they? If you can't explain a number in an interview, it'll be the only one they ask about.
+> 我没算过。|Say you never counted.|1|weak|Honest. Go back and count: reports, customers, pages, weeks. There's always something.
+@fake 就业中心老师: 是你做到的，还是整个公司做到的？面试官一定会问。|Was that you, or the whole company? The interviewer's bound to ask.
+> 是公司做到的。那我还是写自己做的：三百多条客户意见。|Say it was the company, so you'll write what you did yourself: more than three hundred customer comments.|2|weak|A smaller number that belongs to you beats a big one that doesn't.
+> 没关系，他们查不出来。|Say it's fine, they can't check.|0|weak|They can: it takes one call to 周经理, and she's precise. She'd never recommend you again.
+@weak 就业中心老师: 好。那你觉得，跟中国学生比，你的优势是什么？|Good. Compared with Chinese students, what do you think your strong point is?
+> 我是外国人。|Say you're a foreigner.|1|visa|That's a fact, not a skill. What does it let you do for them?
+> 我能看出中文说明哪里会让外国客人看不懂，因为我自己就看不懂过。|Say you can tell where Chinese instructions will confuse foreign customers, because you were confused by them yourself.|2|visa|You turned a weakness into a skill, with a smile. No one else in the hallway can say that.
+> 我的汉语比中国人好。|Say your Chinese is better than Chinese people's.|0|visa|She checks to see if it's a joke. Say what your two languages can do together.
+@visa 就业中心老师: 这个写上去！还有一件事很重要：你是学生签证，对吧？|Put that in! One more thing, and it's important: you're on a student visa, right?
+> 对。那我可以工作吗？需要办什么手续？|Say yes, and ask if you're allowed to work and what formalities are needed.|2|rules|You asked before you signed anything. Many students find out about this afterward, and that's expensive.
+> 对，不过没人会查吧？|Say yes, but nobody will check, will they?|0|risk|They do, and it could cost you your visa. This isn't a corner to cut.
+> 对，我有签证，没问题。|Say yes, you have a visa, so there's no problem.|1|risk|A visa to study isn't a visa to work. She brought it up for a reason, so ask her.
+@risk 就业中心老师: 不行，这个千万不能随便。没有办手续就工作，是违法的，公司也有麻烦。|No, you really mustn't be casual about this. Working without the paperwork is illegal, and the company would be in trouble too.
+> 对不起，我不知道这么严重。那要怎么办手续？|Apologize, say you didn't know it was so serious, and ask how to do the paperwork.|2|rules|You took it in and asked for the steps. 办手续 is a phrase you'll need in every office in the country.
+> 那我不打工了。|Say you won't work, then.|0|rules|She didn't say no. She said do it properly. Ask what properly means.
+@rules 就业中心老师: 要先有学校的同意，再去出入境管理局申请。规定有时候会变，去以前先问留学生办公室。|You need the university's permission first, and then you apply at the immigration office. The rules change sometimes, so ask the International Students Office before you go.
+> 好麻烦啊。|Say what a hassle.|0|end-late|It is. She has another student in two minutes, though, and you haven't said what you'll do.
+> 明白了：先找学校，再去出入境。我改好简历以后，能再约一次吗？|Repeat: the university first, then immigration. Ask if you can book another appointment once you've revised your résumé.|2|end-good|You repeated the order and set up the next step yourself. She writes your name down with a small star.
+> 明白了，谢谢老师。|Say you understand, and thank her.|1|end-ok|Polite and correct. What happens tomorrow, though? Leave every office with a date.
+@end-good! 就业中心老师: 下周四下午三点。简历一页就够了，照片换一张，这张像学生证。|Next Thursday at three. One page is plenty. And change the photo, that one looks like a student card.|You come back with one page and a new photo. In April you have two interviews, and your papers are ready before the first.
+@end-ok! 就业中心老师: 不客气。下一位！|You're welcome. Next!|You have good notes and no plan. They sit on your desk for three weeks. Then you book another twenty minutes.
+@end-late! 就业中心老师: 是麻烦，所以要早点儿办。现在十二月，六月就来不及了。|It is a hassle, so start early. It's December now. In June it'd be too late.|You start in May, and it takes six weeks. You spend June in the library, reading about marketing.
+
+# s-c3-speech
+title: 三分钟的毕业发言|A three-minute farewell speech
+place: apartment        cat: university
+level: 4
+npc: 王浩
+background: You've been asked to speak for the international students at the farewell party tomorrow. Three minutes, two hundred people. It's ten at night, and your test audience is Wang Hao, who's eating noodles on the sofa.
+goal: Turn a list of thank-yous into a speech that people will remember.
+words: 发言|speech, 开头|opening, 结尾|ending, 感谢|to thank, 紧张|nervous, 背下来|to learn by heart
+hint: One true story does more than ten thank-yous. End on the line you want them to take home.
+@start 王浩: 来吧，我准备好了。你就当我是两百个人。|Go on, I'm ready. Just pretend I'm two hundred people.
+> 尊敬的各位领导、各位老师、亲爱的同学们，大家晚上好！|Begin: "Respected leaders, dear teachers, dear classmates, good evening!"|1|formal|Correct, and expected at official events. But if the next sentence sounds the same, you'll lose them before the first minute's over.
+> 你先别吃了，认真听。|Tell him to stop eating and listen properly.|0|eat|Tomorrow some people will be eating too. If a speech can beat a bowl of noodles, it can beat anything.
+> 大家好，我叫林安。一年以前，我来上海的第一天，就把“睡觉”说成了“水饺”。|Begin: "Hello, I'm Lin An. A year ago, on my first day in Shanghai, I said 'dumplings' when I meant 'sleep'."|2|story|水饺 and 睡觉, shuǐjiǎo and shuìjiào: everybody in the hall has heard that mistake, and everybody likes the person who admits it.
+@eat 王浩: 我边吃边听！要是你讲得好，我自然就不吃了。|I can listen and eat! If you're any good, I'll stop eating by myself.
+> 行。你什么时候放下筷子，就说明那句话好。|Say OK: whenever he puts his chopsticks down, that's a good line.|2|story|You turned a messy roommate into a measuring instrument. It's better than most speech classes.
+> 那我不练了。|Say you won't practice, then.|0|story|You're nervous, not angry. He puts the bowl down for one minute, because he's your friend.
+@formal 王浩: 等一下，我以为校长来了。你平时不这么说话啊。|Hang on, I thought the president of the university had walked in. You don't normally talk like that.
+> 正式场合都得这么说。|Say you have to talk like that on formal occasions.|1|story|One line of it, yes. Then they'd like to meet you.
+> 那我第一句正式一点儿，第二句就讲故事，行吗？|Suggest making the first line formal and going into a story in the second.|2|story|You keep the custom and lose the stiffness. 正式一点儿 is enough for one sentence.
+@story 王浩: 哈哈，这个我记得！然后呢？|Haha, I remember that! And then?
+> 然后我要感谢李老师，感谢张阿姨，感谢学校，感谢食堂，感谢……|Say then you'd like to thank Professor Li, Auntie Zhang, the university, the cafeteria, and…|0|bored|He's picked his chopsticks up again. A list of names means something only to the people on it.
+> 然后讲你。我借给你一把雨伞，你过了一年才还。|Say then you'll talk about him: you lent him an umbrella, and it took him a year to give it back.|2|umbrella|才 does all the work here. The chopsticks have stopped in the air.
+> 然后讲我学到了什么。|Say then you'll talk about what you learned.|1|bored|It's a good direction. But show it with something that happened, or it'll sound like a report.
+@bored 王浩: 说真的，听到第三个“感谢”，我就开始想明天早饭吃什么了。|Honestly, by the third "thank you" I was thinking about tomorrow's breakfast.
+> 那我只感谢一个人，讲一件小事。|Say you'll thank only one person, then, and tell one small story.|2|umbrella|One person, one thing. Everyone else will think of their own Wang Hao, and that's how a speech works.
+> 可是不感谢别人，他们会不高兴。|Say but people will be upset if you don't thank them.|1|umbrella|A real worry. One sentence covers it: 要感谢的人太多，我今天只讲一个. Nobody minds.
+@umbrella 王浩: 等等，你真的要在两百个人面前说我没还雨伞？|Hold on, are you really going to tell two hundred people that I didn't return your umbrella?
+> 你不愿意的话，我就换一个。可是我后面要说的是，那一年我淋了很多雨，可是从来没觉得孤单。|Say you'll change it if he minds, but what comes next is: "I got rained on a lot that year, but I never once felt alone."|2|quiet|You asked his permission and showed him where the joke was going. He's looking at his noodles very hard.
+> 对，这是事实！|Say yes, it's a fact!|0|sad|It is. But a joke about a friend in public needs his yes, or a warm ending. Give him one of the two.
+> 开玩笑的，大家会笑的。|Say it's a joke, people will laugh.|1|sad|They will. He'd just like to know if they'll be laughing with him or at him.
+@sad 王浩: 那……大家会不会觉得我这个人不好？|So… won't people think I'm a bad guy?
+> 不会。我接着就说：“没有伞的那一年，下雨的时候，他每次都来接我。”|Say no, because the next line is: "In the year without an umbrella, he came to meet me every time it rained."|2|quiet|Now the joke has a second half, and it's about his kindness. It's true as well: he came every time, holding your umbrella.
+> 你本来就没还嘛。|Say well, he didn't return it.|0|quiet|He knows. Tonight it isn't about being right about an umbrella.
+@quiet 旁白: 王浩没说话。他把碗放下了。|Wang Hao doesn't say anything. He's put down his bowl.
+> 你怎么不说话了？写得不好吗？|Ask why he's gone quiet, and if it's no good.|1|long|He's fine. Give him three seconds. Silence is the best review you'll get tonight.
+> 我也会想你的。|Say you'll miss him too.|2|long|He hadn't said anything, and you answered him anyway. A year ago you wouldn't have heard it.
+> 你吃饱了？|Ask if he's full.|1|long|You both know what's going on, and a joke's one way of getting through it. He laughs and wipes his nose.
+@long 王浩: 咳，辣的！这个面太辣了。……对了，你刚才讲了五分钟，不是说三分钟吗？|Ahem, it's the chili! These noodles are so spicy… By the way, you talked for five minutes. Wasn't it supposed to be three?
+> 没关系，多讲两分钟，大家不会走的。|Say it's fine, nobody will leave over two extra minutes.|0|end-long|They won't leave. They'll look at the food. Three minutes means three minutes.
+> 那我把中间介绍学校的那一段去掉，只留故事和结尾。|Say you'll cut the part in the middle about the university, and keep only the story and the ending.|2|ending|You cut the information and kept the people. That's nearly always the right way around.
+> 那我说快一点儿。|Say you'll talk faster, then.|1|ending|You'd fit it in, and nobody would catch it. In a second language, slower is stronger. Cut something.
+@ending 王浩: 行。那最后一句是什么？最后一句最重要，我教练说的。|Good. So what's the last line? The last line's the most important one, my coach says.
+> “我的发言完了，谢谢大家。”|"That's the end of my speech. Thank you."|1|end-plain|Safe and correct. But you've just told a good story, so let it have the last word before the thank-you.
+> “我来的时候带了一把伞，走的时候也带着一把伞。可是中间的这一年，我带不走，也忘不了。”|"I came with an umbrella, and I'm leaving with an umbrella. But the year in between I can't take with me, and I can't forget."|2|end-good|带不走 and 忘不了 are a pair, and the umbrella comes back to close the circle. Then stop. Don't add anything.
+> “祝大家身体健康，万事如意，生意兴隆！”|"I wish you all good health, every success, and a thriving business!"|0|end-plain|生意兴隆 is for the opening of a shop. Two hundred graduates would like a business first.
+@end-good! 王浩: ……你明天要是把我讲哭了，雨伞我再借一年。|… If you make me cry tomorrow, I'm borrowing that umbrella for another year.|You get a laugh in the first ten seconds and silence in the last ten. Professor Li takes off his glasses to clean them, for quite a long time.
+@end-plain! 王浩: 嗯，行是行，就是有点儿像天气预报。|Yeah, it's OK. It just sounds a bit like the weather forecast.|The story goes down well, and the ending's polite. On the way home you think of the perfect last line. Everybody does.
+@end-long! 王浩: 你讲第四分钟的时候，菜就上来了。你跟红烧肉比，谁赢？|In minute four they'll be bringing out the food. You against braised pork: who wins?|The pork wins. The first three minutes were lovely, people tell you. They mean it.

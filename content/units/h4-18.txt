@@ -3,7 +3,7 @@ Read a rental contract and quote it back
 Say what you can and can't manage with V得了 / V不了
 Recognize written forms: 将, 此, 于 and formal dates
 ## scene
-End of July. The lease is up, 王浩 is moving back to his dorm, and Alex has found a room near the tea shop. The landlord has found several reasons to keep their deposit.
+End of July. The lease is up, 王浩 is moving back to his dorm, and Alex has found a room behind 陈叔叔's tea shop. The landlord has found several reasons to keep their deposit.
 ## words
 房东|fángdōng|n|landlord; landlady|房东住在楼下，我们一开派对她就知道。|The landlady lives downstairs, so the moment we have a party, she knows.|跟房东联系, 房东太太
 出租|chūzū|v|to rent out|他把多出来的那间房出租给了学生。|He rented his spare room out to a student.|房屋出租, 出租自行车
@@ -15,7 +15,7 @@ End of July. The lease is up, 王浩 is moving back to his dorm, and Alex has fo
 规定|guīdìng|n|rule; regulation; to stipulate|公司规定，周五可以穿得随便一点儿。|Company rules say we can dress more casually on Fridays.|学校规定, 按规定, 新规定
 修|xiū|v|to fix; to build (roads)|他把一台扔掉的收音机修好了，还能听。|He fixed a radio somebody had thrown out, and it still works.|修车, 修路, 修好了
 修理|xiūlǐ|v|to repair|电梯正在修理，请走楼梯。|The elevator is being repaired. Please take the stairs.|修理工, 修理自行车, 修理费
-将|jiāng|prep|(written) = 把; (adv) will|请将手机关机，电影马上开始。|Please turn off your phones. The movie is about to begin.|将于明天, 将书放回
+将|jiāng|prep|(written) = 把; (adv) will|请将手机关闭，电影马上开始。|Please turn off your phones. The movie is about to begin.|将于明天, 将书放回
 此|cǐ|pron|(written) this|此门不开，请走旁边的门。|This door does not open. Please use the one next to it.|此时, 此地, 此事
 身份证|shēnfènzhèng|n|ID card|买高铁票要用身份证，外国人用护照。|You need an ID card to buy a high-speed train ticket. Foreigners use a passport.|带身份证, 身份证号码
 付|fù|v|to pay|今天我来付，上次是你请的。|I'll pay today. You treated me last time.|付钱, 付款, 付房租
@@ -107,22 +107,22 @@ End of July. The lease is up, 王浩 is moving back to his dorm, and Alex has fo
 I can't eat this much rice.|这么多米饭我吃不了。/ 我吃不了这么多米饭。/ 我吃不了这么多饭。/ 这么多饭我吃不了。
 Can you fix this door?|这个门你修得了吗？/ 你修得了这个门吗？/ 你能修好这个门吗？/ 这个门你能修吗？/ 你能修这个门吗？
 The contract expires at the end of July.|合同七月底到期。/ 合同七月末到期。/ 合同将于七月底到期。/ 这个合同七月底到期。
-Please clean up the kitchen before you leave.|离开以前请把厨房收拾干净。/ 走以前请收拾一下厨房。/ 请在离开以前把厨房收拾一下。/ 走之前请把厨房收拾好。
-Photos aren't allowed in here.|这里不允许拍照。/ 这儿不允许拍照。/ 这里禁止拍照。/ 这里面不允许拍照。
+Please clean up the kitchen before you leave.|离开以前请把厨房收拾干净。/ 走以前请收拾一下厨房。/ 请在离开以前把厨房收拾一下。/ 走之前请把厨房收拾好。/ 离开之前请把厨房收拾干净。/ 走之前请把厨房收拾干净。/ 离开前请把厨房打扫干净。
+Photos aren't allowed in here.|这里不允许拍照。/ 这儿不允许拍照。/ 这里禁止拍照。/ 这里面不允许拍照。/ 这里不能拍照。/ 这儿不能拍照。
 ## culture
 Renting without tears|A common arrangement in Shanghai is 押一付三: one month's deposit plus three months' rent up front. If you go through an agency, expect a fee on top. Before you hand over any money, check that the name on the owner's ID matches the property certificate. Then photograph everything, especially the ugly parts, and send the photos to the landlord the same day, so there's a dated record. If a dispute does come up, start by talking. The neighborhood committee (居委会) can sometimes mediate, and the city's 12345 hotline takes complaints.
 ## speak
-Call your landlord: the kitchen faucet has been dripping for three days. Explain, say you can't fix it yourself, and ask when someone can come.|房东您好，我是302的林安。厨房的水三天了一直关不上，我自己修了半天也修不了。您看这两天能不能找个师傅来修理一下？我每天晚上七点以后在家。谢谢！
+Call your landlord: the kitchen faucet has been dripping for three days. Explain, say you can't fix it yourself, and ask when someone can come.|房东您好，我是302的林安。厨房的水龙头一直在滴水，已经三天了，我自己修不了。您看这两天能不能找个师傅来修理一下？我每天晚上七点以后在家。谢谢！
 ## write
 Write a formal notice for an apartment complex: on August 5 the parking lot will be closed for repairs from 9 to 5, so cars and scooters must be moved the night before.|通知：本小区停车场将于八月五日上午九点至下午五点进行修理，在此期间不允许停车。请各位在八月四日晚上十点以前将汽车和电动车开走。谢谢大家的理解！
 ## reading
 title: 房屋出租合同（部分）|Rental agreement (extract)|contract with handwritten notes
 （林安去年签合同的时候，在旁边写了很多字。）|(When Alex signed this last year, he wrote all over the margins.)
-第一条　甲方将杨浦区一套两个房间的房屋出租给乙方使用。|Clause 1. Party A rents a two-bedroom apartment in Yangpu District to Party B.
+第一条　甲方将杨浦区一套两室的房屋出租给乙方使用。|Clause 1. Party A rents a two-bedroom apartment in Yangpu District to Party B.
 林安的笔记：甲方是房东，乙方是我们。“将”就是“把”。为什么不直接写“把”？王浩说，写“把”就不像合同了。|Alex's note: Party A is the landlord, Party B is us. 将 just means 把. Why not simply write 把? Wang Hao says then it wouldn't look like a contract.
 第三条　房租每三个月付一次。乙方应于每期第一个月的五日以前支付。|Clause 3. Rent is paid every three months. Party B shall pay before the fifth day of the first month of each period.
 笔记：于＝在。五号以前！千万别忘了！|Note: 于 = 在. Before the fifth! Do not forget!
-第五条　此房屋只能用来居住。没有得到甲方同意，乙方不得将房间再次出租给他人。|Clause 5. This property may only be used as a residence. Without Party A's consent, Party B may not sublet a room to anyone else.
+第五条　此房屋只能用于居住。没有得到甲方同意，乙方不得将房间再次出租给他人。|Clause 5. This property may only be used as a residence. Without Party A's consent, Party B may not sublet a room to anyone else.
 笔记：这里的“不得”就是“不可以”。跟“舍不得”没有关系。|Note: here 不得 means "not allowed." It has nothing to do with 舍不得.
 第六条　家具如自然损坏，由甲方负责修理；如因乙方使用不正确而损坏，修理费由乙方支付。|Clause 6. If furniture wears out naturally, Party A is responsible for repairs. If it is damaged because Party B used it incorrectly, Party B shall pay for the repairs.
 笔记：这条最重要。东西老了，自己坏的，房东修；我们弄坏的，我们付钱。明天入住，先别收拾行李，把每个房间都拍一遍，特别是厕所的门。|Note: this clause matters most. If something's old and breaks by itself, the landlord fixes it. If we break it, we pay. We move in tomorrow. Before unpacking, take photos of every room, especially the bathroom door.
@@ -130,7 +130,7 @@ title: 房屋出租合同（部分）|Rental agreement (extract)|contract with h
 笔记：我们没有电动车。可是邻居家的大黄猫天天自己进来，躺在沙发上不走，合同里没说这算谁的责任。|Note: we don't have a scooter. But the neighbor's big orange cat lets itself in every day, lies on the sofa and won't leave. The contract doesn't say whose responsibility that is.
 第八条　合同到期后，如无损坏，甲方应于七日内将押金全部退还乙方。|Clause 8. Upon expiration of this contract, provided there is no damage, Party A shall return the deposit to Party B in full within seven days.
 笔记：“如无”就是“如果没有”。看懂这一句话，我用了四十分钟。王浩看了一眼说：“放心吧，用不着。”|Note: 如无 is 如果没有. It took me forty minutes to understand this one sentence. Wang Hao glanced at it and said, "Relax, you'll never need it."
-第十条　此合同一共两份，甲、乙双方各留一份，自双方签字之日起有效。|Clause 10. There are two copies of this contract. Each party keeps one. It takes effect on the date both parties sign.
+第十条　此合同一共两份，甲、乙双方各留一份，自双方签字之日起生效。|Clause 10. There are two copies of this contract. Each party keeps one. It takes effect on the date both parties sign.
 笔记：“自……之日起”就是“从……那天开始”。好了，签字！我在中国的第一个家。|Note: 自…之日起 means "starting from the day…". Okay, signing! My first home in China.
 ## readcheck
 ? 按照林安的笔记，合同里的“将”是什么意思？|According to Alex's note, what does 将 mean in the contract?

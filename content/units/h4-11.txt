@@ -7,11 +7,11 @@ Say what makes someone feel or change with 使 and 让
 ## words
 不管|bùguǎn|conj|no matter; regardless of|不管多晚回家，桌上都有一杯热茶等着我。|No matter how late I get home, there's always a cup of hot tea waiting on the table.|不管……都……, 不管怎么样
 无论|wúlùn|conj|no matter; regardless of|无论谁来，奶奶都会请他坐下吃点儿东西。|No matter who drops by, Grandma sits them down and gives them something to eat.|无论……都……, 无论如何
-不论|bùlùn|conj|no matter; regardless of|不论刮风还是下雨，他都骑车上班。|Whether it's windy or raining, he cycles to work.|不论……都……, 不论大小
+不论|bùlùn|conj|no matter; regardless of|不论刮风还是下雨，他都骑车上班。|Whether it's windy or raining, he bikes to work.|不论……都……, 不论大小
 使|shǐ|v|to make; to cause (written)|一次小小的成功，使他有了信心。|One small success gave him confidence.|使人高兴, 使我明白, 使他感动
 茶叶|cháyè|n|tea leaves|这种茶叶第一次泡的水要倒掉。|With this kind of tea you pour away the first steeping.|买茶叶, 一盒茶叶, 茶叶店
 生意|shēngyi|n|business; trade|下雨天，卖伞的生意最好。|On rainy days it's umbrella sellers who do best.|做生意, 生意很好, 谈生意
-房租|fángzū|n|rent|我一半的工资都交了房租。|Half my salary goes on rent.|交房租, 房租很贵, 房租涨了
+房租|fángzū|n|rent|我一半的工资都交了房租。|Half my salary goes to rent.|交房租, 房租很贵, 房租涨了
 价钱|jiàqian|n|price (spoken)|菜市场的价钱，早上和晚上不一样。|Prices at the market aren't the same in the morning as in the evening.|讲价钱, 价钱合适, 什么价钱
 赚|zhuàn|v|to earn; to make a profit|这生意不赚钱，可是他喜欢。|This business doesn't make money, but he enjoys it.|赚钱, 赚了不少, 赚得不多
 父亲|fùqīn|n|father (formal)|父亲话不多，可是每次都送我到车站。|My father doesn't say much, but he always sees me to the station.|我的父亲, 父亲节
@@ -21,7 +21,7 @@ Say what makes someone feel or change with 使 and 让
 父母|fùmǔ|n|parents|她每个星期天晚上都跟父母视频。|She video-calls her parents every Sunday evening.|我的父母, 听父母的话, 离开父母
 父子|fùzǐ|n|father and son|父子俩为了看球赛，一夜没睡。|Father and son stayed up all night to watch the soccer game.|父子俩, 他们父子
 母子|mǔzǐ|n|mother and child; mother and son|医生出来说：“放心吧，母子平安。”|The doctor came out and said, "Don't worry, mother and baby are both fine."|母子俩, 母子平安
-现金|xiànjīn|n|cash|不好意思，我没带现金，能用手机吗？|Sorry, I haven't got cash on me. Can I pay by phone?|付现金, 取现金, 只收现金
+现金|xiànjīn|n|cash|不好意思，我没带现金，能用手机吗？|Sorry, I don't have any cash on me. Can I pay by phone?|付现金, 取现金, 只收现金
 扫码|sǎomǎ|v|to scan a QR code|坐下扫码就能点菜，不用叫服务员。|Just sit down and scan the code to order. No need to call a waiter.|扫码付钱, 扫码点菜, 请扫码
 线上|xiànshàng|n|online|这门课线上线下都有，你选哪个？|This course runs both online and in person. Which will you choose?|线上课, 线上买, 线上会议
 线下|xiànxià|n|offline; in person|我们在网上聊了一年，还没在线下见过面。|We've been chatting online for a year and still haven't met in person.|线下见面, 线下商店, 线下活动
@@ -35,7 +35,7 @@ Say what makes someone feel or change with 使 and 让
 今后|jīnhòu|n|from now on|今后有什么打算，跟我们说说。|Tell us what your plans are from here on.|今后的生活, 今后几年
 永远|yǒngyuǎn|adv|forever; always|不管你多大，在妈妈眼里你永远是孩子。|However old you are, in your mother's eyes you'll always be a child.|永远不会, 永远记得, 永远年轻
 经济|jīngjì|n|economy; finances|这个城市的经济主要靠旅游。|This city's economy depends mainly on tourism.|经济发展, 经济条件, 学经济
-上门|shàngmén|v|to call at someone's home|洗衣机坏了，可以叫师傅上门修。|If the washing machine's broken, you can have a repairman come to the house.|送货上门, 上门服务, 上门做客
+上门|shàngmén|v|to come to someone's home (to visit, deliver or repair)|洗衣机坏了，可以叫师傅上门修。|If the washing machine's broken, you can have a repairman come to the house.|送货上门, 上门服务, 上门做客
 熟悉|shúxī|adj|familiar; to know well|我对这一片很熟悉，闭着眼都能走。|I know this neighborhood so well that I could walk it with my eyes shut.|很熟悉, 熟悉的声音, 熟悉环境
 一生|yīshēng|n|all one's life; lifetime|他一生只做一件事：修表。|All his life he did just one thing: repair watches.|人的一生, 一生平安, 一生的朋友
 现有|xiànyǒu|adj|existing; currently available|用现有的材料，今晚能做三个菜。|With the ingredients we've got, we can make three dishes tonight.|现有条件, 现有人数, 现有的钱
@@ -54,7 +54,7 @@ Say what makes someone feel or change with 使 and 让
 陈叔叔: 来，坐，喝茶。吃饼干。|Come in, sit down, have some tea. Have a cookie.
 陈雨欣: 爸，你告诉他吧。……房东上个星期来了，下个月起，房租要涨三分之一。|Dad, tell him. … The landlord came last week. From next month the rent's going up by a third.
 林安: 三分之一？那您怎么办？|A third? What are you going to do?
-陈叔叔: 这条街道，我熟悉得很。二十年了，无论刮风下雨，我都是早上八点开门。要是交不起房租，就只能关了。|I know this street inside out. Twenty years, and come wind or rain I've opened at eight every morning. If I can't pay the rent, I'll just have to close.
+陈叔叔: 这条街，我熟悉得很。二十年了，无论刮风下雨，我都是早上八点开门。要是交不起房租，就只能关了。|I know this street inside out. Twenty years, and come wind or rain I've opened at eight every morning. If I can't pay the rent, I'll just have to close.
 陈雨欣: 关什么关！我早就说了，可以线上卖。现在不论卖什么的，网上都有店。|Close? No way! I've been telling you forever, you could sell online. These days no matter what people sell, they've got a shop online.
 陈叔叔: 茶叶这个东西，得闻，得尝。手机闻得到吗？|Tea has to be smelled. It has to be tasted. Can you smell it through a phone?
 林安: 叔叔，那您的老顾客是怎么成为老顾客的？|Uncle, how did your regulars become regulars?
@@ -66,7 +66,7 @@ Say what makes someone feel or change with 使 and 让
 旁白: 这时，门开了，一位白头发的老人慢慢走进来。|Just then the door opens and a white-haired old man walks slowly in.
 老顾客: 小陈啊，还是老样子，二两红茶。我听说你要关门？|Xiao Chen, the usual, two liang of black tea. I hear you're closing?
 陈叔叔: 还没定呢，房租实在太贵了。|It's not decided. The rent really is too much.
-老顾客: 你可不能关！我儿子在国外，每次打电话都问：“陈叔叔的茶还有没有？”邮局寄不了，他喝不到。|You mustn't close! My son's abroad, and every time he calls he asks, "Has Uncle Chen still got that tea?" I can't mail it, so he goes without.
+老顾客: 你可不能关！我儿子在国外，每次打电话都问：“陈叔叔的茶还有没有？”我不会往国外寄，他喝不到。|You mustn't close! My son's abroad, and every time he calls he asks, "Does Uncle Chen still have that tea?" I don't know how to ship it abroad, so he goes without.
 旁白: 陈叔叔看着墙上挂着的旧照片，半天没说话。照片里，年轻的他抱着小时候的雨欣，站在新开的店门口。|Uncle Chen looks at an old photo on the wall and says nothing for a long time. In it he's young, holding little Yuxin in front of the newly opened shop.
 陈叔叔: ……雨欣，你说的那个直播，手机要怎么放？|… Yuxin, that livestreaming you were talking about. Where do you put the phone?
 ## check
@@ -102,13 +102,13 @@ Say what makes someone feel or change with 使 and 让
 ## fix
 不管下雨，我都去。|不管下不下雨，我都去。/ 不管下不下雨，我也去。|不管 needs an open question after it: 下不下雨, 多晚, 谁, 什么.
 无论很贵，他都要买。|无论多贵，他都要买。|After 无论 use 多 + adjective, not 很.
-这个消息使他高兴了起来很。|这个消息使他很高兴。|使 + person + how they feel. Keep it simple.
+这个消息使高兴他。|这个消息使他很高兴。|The order is 使 + person + how they feel. The person comes right after 使.
 我本来是学生，现在也是学生。|我以前是学生，现在也是学生。/ 我本来是学生，现在是老师。|本来 suggests that something has changed since.
 ## translate
 No matter how busy he is, he calls his parents every day.|不管多忙，他每天都给父母打电话。/ 无论多忙，他每天都给父母打电话。/ 不管有多忙，他每天都给父母打电话。/ 他不管多忙，每天都给父母打电话。
 Whoever comes, they're welcome.|不管谁来，我们都欢迎。/ 无论谁来，我们都欢迎。/ 不论谁来，我们都欢迎。
-This experience made me grow up.|这次经历使我长大了。/ 这次经历让我长大了。/ 这个经历让我长大了。
-I originally wanted to pay cash.|我本来想付现金。/ 我本来想用现金付。/ 我本来想用现金。/ 我原来想付现金。
+This experience made me grow up.|这次经历使我长大了。/ 这次经历让我长大了。/ 这个经历让我长大了。/ 这段经历让我长大了。/ 这次经历让我成长了。
+I originally wanted to pay cash.|我本来想付现金。/ 我本来想用现金付。/ 我本来想用现金。/ 我原来想付现金。/ 我本来打算付现金。
 So it was you!|原来是你！/ 原来是你啊！
 ## culture
 The corner shop's long goodbye|Small family shops in Shanghai's older districts have been squeezed for years by rising rents, redevelopment and online shopping. Some have closed; others have found new customers through short videos and livestreams, often run by a son or daughter. You'll see the mix everywhere: a handwritten sign beside two QR codes. Older residents still like cash and small talk, so many owners keep a drawer of 零钱. If a shop has a stool by the counter, that's an invitation.
@@ -120,14 +120,14 @@ Write a short note to go on the door of a shop that's moving. Thank customers an
 title: 写给老顾客的一封信|A letter to my regular customers|letter on a shop door
 各位老邻居、老顾客：|Dear neighbors and regulars,
 你们好！我是老陈。这封信是我自己写的，写了三个晚上。女儿说太长了，我说不长，二十年的话，一张纸哪里写得下？|Hello! This is Lao Chen. I wrote this letter myself, over three evenings. My daughter says it's too long. I say it isn't. How could twenty years fit on one sheet of paper?
-最近许多人问我，是不是要关门了。我说实话：有过这个想法。下个月起，房租要涨三分之一，来店里的客人却比以前少了。我算了又算，不管怎么算，钱都不够。那几天，我晚上睡不着，就一个人坐在院子里喝茶。|Lately many of you have asked whether I'm closing. I'll be honest: I did think about it. From next month the rent goes up by a third, yet fewer people come in than before. I did the sums over and over, and however I did them, there wasn't enough money. In those days I couldn't sleep, so I sat alone in the courtyard drinking tea.
+最近许多人问我，是不是要关门了。我说实话：有过这个想法。下个月起，房租要涨三分之一，来店里的客人却比以前少了。我算了又算，不管怎么算，钱都不够。那几天，我晚上睡不着，就一个人坐在院子里喝茶。|Lately many of you have asked whether I'm closing. I'll be honest: I did think about it. From next month the rent goes up by a third, yet fewer people come in than before. I ran the numbers over and over, and however I ran them, there wasn't enough money. In those days I couldn't sleep, so I sat alone in the courtyard drinking tea.
 这二十年，我看着许多孩子从坐在妈妈怀里，到自己背着书包来买茶，再到带着男朋友来给我看。有一位老先生，每个星期三都来，去年冬天忽然不来了，后来他女儿来告诉我，他走的那天早上，喝的还是我的红茶。这样的店，我怎么能说关就关？|In these twenty years I've watched so many children go from sitting on their mother's lap, to coming in with a school bag to buy tea, to bringing a boyfriend for me to look over. One old gentleman came every Wednesday, until last winter, when he suddenly stopped. Later his daughter came to tell me that on the morning he passed away he was still drinking my black tea. How could I just close a shop like that?
 是两个年轻人使我改变了主意。一个是我女儿，另一个是她的美国朋友。他们说，店可以小，朋友不能丢。所以我决定了：|Two young people changed my mind. One is my daughter, the other is her American friend. A shop can be small, they said, but you mustn't lose your friends. So here's what I've decided:
 第一，店不关。我把左边那一半退给房东，只留右边这一半。小是小了，但是桌子还在，棋也还在，你们原来坐哪儿，今后还坐哪儿。|One: the shop stays open. I'm giving the left half back to the landlord and keeping the right. It'll be smaller, but the table's still here and so is the chess set. Where you used to sit, you can go on sitting.
 第二，从六月十号开始，每天晚上七点，我在网上直播半个小时，讲讲茶。无论你在上海还是在国外，都可以看，也可以买，我女儿负责寄。|Two: from June 10 I'll be livestreaming for half an hour at seven every evening, talking about tea. Whether you're in Shanghai or abroad, you can watch, and you can buy. My daughter will do the shipping.
 第三，不会用手机的老朋友，打个电话给我就行。两公里以内，我自己送上门，不另外收费。付现金也可以，零钱我都准备好了。|Three: old friends who can't use a smartphone need only call me. Within two kilometers I'll deliver to your door myself at no extra charge. Cash is fine too. I've got plenty of change ready.
 我父亲以前常说：“做生意，做的是人。”那时候我不懂，现在懂了。谢谢你们陪了我二十年。|My father used to say, "In business, what you're really dealing in is people." I didn't understand it then. I do now. Thank you for keeping me company these twenty years.
-茶还热着，有空来坐。|The tea's still hot. Come and sit when you've time.
+茶还热着，有空来坐。|The tea's still hot. Come and sit whenever you have time.
 老陈|Lao Chen
 ## readcheck
 ? 陈叔叔为什么想过关门？|Why had Uncle Chen thought of closing?

@@ -149,3 +149,8 @@ Inspect the result with `node tools/show.mjs h3-05` (prints every sentence with 
 
 ## Extra example sentences `content/examples/L<level>-<part>.txt`
 One per line: `word|sentence|English`. `word` exactly as in `syllabus/words-N.txt`. Two per word, on top of the one in its unit: one everyday-life sentence and one showing a different collocation, pattern or setting (study, travel, work). Same rules as unit example sentences. Every sentence in the whole project must be unique.
+
+## Library pieces
+`content/library/<kind>-<level>-<slug>.txt`, same section format as a unit. Kinds: `story` (extended stories), `realia` (everyday texts you read), `audio` (things you only hear), `business`, `culture`.
+Sections: `goals`, `scene` (one or two English sentences that put Alex or the learner in the situation), `words` (key terms, 7 fields as in units), `reading` (first line `title: 中文|English|type`, then `中文|English` per line), `readcheck` (3-4 questions).
+In `audio` pieces each reading line may start with a speaker, `陈雨欣: 你到哪儿了？|Where are you?`; the English side carries no speaker. `广播` is the announcer/recorded-system voice. No bracketed stage directions: every character on the line is spoken.

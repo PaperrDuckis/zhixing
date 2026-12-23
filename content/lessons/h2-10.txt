@@ -1,8 +1,8 @@
 ## a
 scene: The night before 陈雨欣's birthday. Alex, 王浩 and 苏菲 are dividing up the jobs for a surprise party.
 苏菲: 明天是雨欣的生日，我们下午四点开始，好吗？|Tomorrow's Yuxin's birthday. Let's start at four, OK?
-林安: 好。她爸爸让我三点去拿面。|OK. Her dad told me to come get the noodles at three.
-苏菲: 王浩，你给雨欣打电话，让她来我们楼。|Wang Hao, you call Yuxin and get her to come to our building.
+林安: 好。王浩，她爸爸让你三点去拿面。|OK. Wang Hao, her dad wants you to pick up the noodles at three.
+苏菲: 拿了面，你再给雨欣打电话，让她来我们楼。|Once you've got the noodles, call Yuxin and get her to come to our building.
 王浩: 我怎么说？“生日快乐，快来”？|What do I say? "Happy birthday, come over"?
 林安: 不能说生日！你就说，我们一起学习。|You can't mention her birthday! Just say we're all studying together.
 王浩: 我？学习？她会觉得我病了。|Me? Studying? She'll think I'm sick.
@@ -13,17 +13,17 @@ scene: The night before 陈雨欣's birthday. Alex, 王浩 and 苏菲 are dividi
 + 王浩|Wang Hao
 - 林安|Alex
 - 她爸爸|Her dad
-= 苏菲 says 王浩，你给雨欣打电话，让她来.
+= 苏菲 tells 王浩 你再给雨欣打电话，让她来我们楼.
 ? 王浩为什么不想说“一起学习”？|Why doesn't Wang Hao want to say they're studying together?
 - 雨欣不喜欢学习|Yuxin doesn't like studying
 + 他不爱学习，雨欣都知道|He doesn't like studying, and Yuxin knows it
 - 他真的病了|He really is sick
 = 她会觉得我病了: 王浩 studying would be the most suspicious thing of all.
-? 林安三点要做什么？|What does Alex have to do at three?
+? 王浩三点要做什么？|What does Wang Hao have to do at three?
 - 买蛋糕|Buy a cake
 - 学跳舞|Learn to dance
 + 去拿面|Pick up the noodles
-= 她爸爸让我三点去拿面. The party starts at four.
+= 她爸爸让你三点去拿面. The party starts at four.
 ## c
 scene: At the party, 苏菲 finds an old photo that 陈叔叔 has slipped into the bag with the noodles.
 苏菲: 雨欣，这个男孩儿是谁啊？|Yuxin, who's this little boy?

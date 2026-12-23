@@ -5,7 +5,7 @@ scene: The day after he gets his bank card, Alex goes to Auntie Zhang's to use i
 林安: 不是，是银行卡。为了办这张卡，我去了两次银行。|No, a bank card. I had to go to the bank twice to get it.
 张阿姨: 可是我这儿不收卡啊。|But I don't take cards here.
 林安: 啊？那我怎么办？|What? Then what do I do?
-张阿姨: 有办法。你把卡连到微信上，一扫不就行了？|There's a way. Link the card to WeChat, then just scan. Easy, right?
+张阿姨: 有办法。你把卡绑到微信上，扫一下不就行了？|There's a way. Link the card to WeChat, then just scan. Easy, right?
 林安: 我试试……它要手机号码，还要护照号码。|Let me try… It wants my phone number, and my passport number, too.
 张阿姨: 你慢慢办，我先给你做面。|You take your time with that. I'll get your noodles started.
 旁白: 五分钟以后，面来了。|Five minutes later, the noodles arrive.
@@ -19,10 +19,10 @@ scene: The day after he gets his bank card, Alex goes to Auntie Zhang's to use i
 - 一千八百块|1,800 yuan
 = 是十八！我多写了两个零！ The two extra zeros made it 1,800.
 ? 张阿姨让林安怎么付钱？|How does Auntie Zhang tell Alex to pay?
-+ 把卡连到微信上|Link the card to WeChat
++ 把卡绑到微信上|Link the card to WeChat
 - 用信用卡|Use a credit card
 - 去银行拿钱|Get cash from the bank
-= 你把卡连到微信上，一扫不就行了？ She doesn't take cards directly.
+= 你把卡绑到微信上，扫一下不就行了？ She doesn't take cards directly.
 ## c
 scene: Late that night, Alex is still working on an email to Manager Zhou. Wang Hao looks over his shoulder.
 王浩: 你还没睡？一封邮件写了一个小时？|You're still up? You've spent an hour on one email?
@@ -32,7 +32,7 @@ scene: Late that night, Alex is still working on an email to Manager Zhou. Wang 
 王浩: 我看看照片……左下角怎么有一只脚？|Let me see the photo… Why is there a foot in the bottom left corner?
 林安: 那是你的脚！|That's your foot!
 王浩: 我的脚你都认得？|You can recognize my foot?
-林安: 我认得那双鞋。那是我的鞋。|I recognize the shoe. That's my shoe.
+林安: 我认得那只鞋。那是我的鞋。|I recognize the shoe. That's my shoe.
 王浩: ……再照一张吧。|…Let's just take another one.
 林安: 好，这次没有脚。我再看一遍，发！|OK, no foot this time. One more read-through, and… send!
 王浩: 终于可以睡觉了。|Finally, we can go to bed.
@@ -47,7 +47,7 @@ scene: Late that night, Alex is still working on an email to Manager Zhou. Wang 
 + 他认得自己的鞋|He recognizes his own shoe
 - 王浩告诉他的|Wang Hao told him
 - 家里没有别人|Nobody else was home
-= 我认得那双鞋。那是我的鞋: 王浩 has borrowed something again.
+= 我认得那只鞋。那是我的鞋: 王浩 has borrowed something again.
 ? 林安为什么得再写一封邮件？|Why does Alex have to write another email?
 - 他把名字写错了|He got the name wrong
 + 他忘了放照片|He forgot the photo

@@ -5,7 +5,7 @@ Admit a point before you qualify it with X是X，就是…
 ## scene
 王浩 bets that nobody can last a weekend without a phone. Loser does the dishes for a month. Three phones go into a cookie tin at nine on Saturday morning.
 ## words
-就是|jiùshì|conj|(after 不是) or; only, it's just that|这个周末不是下雨就是刮风，哪儿也去不了。|This weekend it was either raining or blowing a gale. We couldn't go anywhere.|不是……就是……, 好是好，就是贵
+就是|jiùshì|conj|(after 不是) or; only, it's just that|这个周末不是下雨就是刮风，哪儿也去不了。|This weekend it was either raining or really windy. We couldn't go anywhere.|不是……就是……, 好是好，就是贵
 密码|mìmǎ|n|password; PIN|密码别用自己的生日，太容易猜了。|Don't use your birthday as a password; it's too easy to guess.|输入密码, 忘了密码, 手机密码
 日记|rìjì|n|diary|我用中文写日记，不怕室友看，怕老师看。|I keep my diary in Chinese. I don't mind my roommate reading it. My teacher, I do.|写日记, 一本日记
 小说|xiǎoshuō|n|novel; fiction|这本小说太好看了，我坐过了站都不知道。|This novel's so good that I missed my stop without noticing.|看小说, 写小说, 爱情小说
@@ -17,15 +17,15 @@ Admit a point before you qualify it with X是X，就是…
 钢琴|gāngqín|n|piano|她五岁开始学钢琴，手小得够不着琴键。|She started the piano at five, with hands too small to reach the keys.|弹钢琴, 学钢琴, 一台钢琴
 琴|qín|n|stringed or keyboard instrument|这把琴是我爷爷留下的，声音还是那么好。|My grandfather left me this instrument. It still sounds as lovely as ever.|弹琴, 一把琴, 练琴
 乒乓球|pīngpāngqiú|n|table tennis|公园里打乒乓球的老人，你可别小看他们。|The old people playing table tennis in the park? Don't underestimate them.|打乒乓球, 乒乓球比赛
-无|wú|v|to have no; without (written)|门上写着：“室内无人，请打电话。”|The sign on the door says, "No one inside. Please phone."|无糖, 无人, 无关系
+无|wú|v|to have no; without (written)|门上写着：“室内无人，请打电话。”|The sign on the door says, "No one inside. Please phone."|无糖, 无人, 无信号
 约|yuē|v|to arrange to meet; (adv) about|我约了医生明天上午十点。|I have an appointment with the doctor at ten tomorrow morning.|约时间, 约朋友, 约好了
 窗|chuāng|n|window|坐飞机我喜欢靠窗的座位。|On planes I like a window seat.|开窗, 窗外, 靠窗
 窗户|chuānghu|n|window|外面太吵了，把窗户关上吧。|It's too noisy outside. Close the window, would you?|打开窗户, 擦窗户, 窗户边
-阳光|yángguāng|n|sunlight|冬天的阳光照在身上，暖暖的，让人想睡觉。|Winter sunshine feels so warm on you that it makes you want to sleep.|阳光很好, 晒阳光, 阳光下
+阳光|yángguāng|n|sunlight|冬天的阳光照在身上，暖暖的，让人想睡觉。|Winter sunshine feels so warm on you that it makes you want to sleep.|阳光很好, 有阳光, 阳光下
 敲|qiāo|v|to knock|有人敲门，你去看看是不是外卖到了。|There's someone at the door. Go and see if it's the takeout.|敲门, 敲一下, 敲窗户
 每|měi|adv|every time; whenever|每到下雨天，他的腿就疼。|Every time it rains, his leg hurts.|每到周末, 每隔两天, 每过一年
 周围|zhōuwéi|n|surroundings; around|学校周围有很多便宜的小饭馆。|There are lots of cheap little restaurants around the school.|周围的人, 周围环境, 看看周围
-眼前|yǎnqián|n|before one's eyes; at present|找了半天眼镜，原来就在眼前。|I spent ages looking for my glasses, and they were right in front of me.|就在眼前, 眼前的问题, 走到眼前
+眼前|yǎnqián|n|before one's eyes; at present|找了半天眼镜，原来就在眼前。|I spent ages looking for my glasses, and they were right in front of me.|就在眼前, 眼前的问题, 出现在眼前
 抬头|táitóu|v|to look up; to raise one's head|一抬头，看见月亮已经出来了。|I looked up and saw the moon was already out.|抬头看, 抬起头, 不敢抬头
 半|bàn|adv|half; partly|他半躺在沙发上，看着看着就睡着了。|He was half lying on the sofa, watching TV, and drifted off.|半开着, 半睡半醒, 半开玩笑
 远离|yuǎnlí|v|to stay away from; to be far from|远离城市，晚上能听见虫子的叫声。|Away from the city, you can hear insects at night.|远离危险, 远离家乡, 远离手机
@@ -45,19 +45,19 @@ Admit a point before you qualify it with X是X，就是…
 袜子|wàzi|n|sock|洗衣机好像会吃袜子，每次都少一只。|The washing machine must eat socks. There's always one missing.|一双袜子, 穿袜子, 洗袜子
 星星|xīngxing|n|star|城市里灯太亮，看不见几颗星星。|The city lights are so bright that you can hardly see any stars.|看星星, 天上的星星
 等到|děngdào|v|to wait until; by the time|等到他想起来买票，票已经卖光了。|By the time he remembered to buy tickets, they'd sold out.|等到明天, 等到最后, 等到毕业
-吹|chuī|v|to blow; to play (a wind instrument)|别对着空调吹，会感冒的。|Don't sit right in front of the air conditioner. You'll catch cold.|吹风, 吹蜡烛, 吹头发
+吹|chuī|v|to blow; to play (a wind instrument)|别对着空调吹，会感冒的。|Don't sit right in front of the air conditioner. You'll catch a cold.|吹风, 吹蜡烛, 吹头发
 空|kòng|n|free time (kòng); (as kōng) empty|你这个周末有空吗？陪我去买双鞋。|Are you free this weekend? Come and help me buy some shoes.|有空, 没空, 抽空
 动作|dòngzuò|n|movement; action|教练让我把这个动作再做十遍。|The coach made me do this move ten more times.|动作很快, 做动作, 动作慢
 ## story
 旁白: 星期六早上九点，客厅。王浩把一个饼干盒子放在桌上。|Nine on Saturday morning, the living room. Wang Hao puts a cookie tin on the table.
 王浩: 规则很简单：手机放进去，星期天晚上九点再拿出来。谁先拿，谁洗一个月的碗。|The rules are simple: phones go in, and they come out at nine on Sunday evening. Whoever takes theirs first does the dishes for a month.
-陈雨欣: 我没问题。可是你行吗？你平常不是看手机，就是在找手机。|No problem for me. But can you do it? You're always either looking at your phone or looking for it.
+陈雨欣: 我没问题。可是你行吗？你平常不是在看手机，就是在找手机。|No problem for me. But can you do it? You're always either looking at your phone or looking for it.
 王浩: 我？我一天不看都行！|Me? I could go a whole day without it, easy!
 旁白: 十分钟以后，王浩站起来，走到窗户前，又走回来，坐下，又站起来。|Ten minutes later Wang Hao gets up, walks to the window, walks back, sits down and gets up again.
 王浩: 现在几点了？……没有手机，我连几点都不知道。好无聊啊！|What's the time? … Without my phone I don't even know what time it is. I'm so bored!
 林安: 无聊就出去走走。今天阳光多好啊。|If you're bored, let's go out for a walk. Look at that sunshine.
-旁白: 他们去公园散步。没有地图，他们走错了两次路，却发现了一家卖旧书的小店。|They go for a walk in the park. With no map they take two wrong turns, and discover a little second-hand bookshop.
-陈雨欣: 这本小说我找了三年！以前每次路过这儿，我都低着头看手机，从来没注意到有家书店。|I've been looking for this novel for three years! Every time I came past here I had my head in my phone. I never noticed there was a bookshop.
+旁白: 他们去公园散步。没有地图，他们走错了两次路，却发现了一家卖旧书的小店。|They go for a walk in the park. With no map they take two wrong turns, and discover a little used bookstore.
+陈雨欣: 这本小说我找了三年！以前每次路过这儿，我都低着头看手机，从来没注意到有家书店。|I've been looking for this novel for three years! Every time I came past here I had my head in my phone. I never noticed there was a bookstore.
 旁白: 下午，王浩跟公园里的老大爷打乒乓球，二十分钟就输了五局。|In the afternoon Wang Hao plays table tennis with an old man in the park and loses five games in twenty minutes.
 王浩: 大爷，您动作也太快了！明天还来吗？|Sir, you're way too fast! Will you be here tomorrow?
 大爷: 天天来。你抬头看球，别老看自己的脚。|I'm here every day. Look up at the ball. Stop looking at your feet.
@@ -72,11 +72,11 @@ Admit a point before you qualify it with X是X，就是…
 旁白: 王浩接了电话。那个月，他洗了三十天的碗，不过每个星期六下午，他都去公园打乒乓球。|Wang Hao answers. He does the dishes for thirty days that month. But every Saturday afternoon he goes to the park to play table tennis.
 ## check
 ? 陈雨欣怎么说王浩？|What does Yuxin say about Wang Hao?
-- 他从来找不到手机|He can never find his phone
+- 他从来都找不到手机|He can never find his phone
 + 他总是离不开手机|He's never away from his phone
 - 他不喜欢看手机|He dislikes looking at his phone
-= 不是看手机，就是在找手机: whichever it is at the moment, it's one of the two.
-? 他们是怎么发现那家书店的？|How did they find the bookshop?
+= 不是在看手机，就是在找手机: whichever it is at the moment, it's one of the two.
+? 他们是怎么发现那家书店的？|How did they find the bookstore?
 + 走错路的时候看见的|They saw it when they took a wrong turn
 - 陈雨欣在网上查到的|Yuxin found it online
 - 老大爷告诉他们的|The old man told them
@@ -107,10 +107,10 @@ Admit a point before you qualify it with X是X，就是…
 我在客厅半躺看书的时候，睡觉了。|我半躺在客厅看书的时候，睡着了。|To have fallen asleep is 睡着了. 睡觉 is just the activity.
 ## translate
 On weekends he's either sleeping or playing games.|他周末不是睡觉就是玩儿游戏。/ 他周末不是睡觉，就是玩游戏。/ 周末他不是睡觉就是玩儿游戏。/ 周末他不是在睡觉，就是在玩儿游戏。
-The apartment's nice enough, it's just too far away.|这个房子好是好，就是太远了。/ 房子好是好，就是太远了。/ 这个房子不错是不错，就是太远了。
-Are you free on Saturday afternoon?|你星期六下午有空吗？/ 星期六下午你有空吗？/ 你周六下午有空吗？
-I'd rather stay at home and read a novel.|我更想待在家里看小说。/ 我想待在家看小说。/ 我更想待在家看小说。/ 我还是待在家里看小说吧。
-By the time I looked up, he had already left.|等到我抬头的时候，他已经走了。/ 等我抬起头，他已经走了。/ 等我抬头的时候，他已经走了。/ 等到我抬起头，他已经走了。
+The apartment's nice enough, it's just too far away.|这个房子好是好，就是太远了。/ 房子好是好，就是太远了。/ 这套房子好是好，就是太远了。/ 这个公寓好是好，就是太远了。/ 这个房子不错是不错，就是太远了。
+Are you free on Saturday afternoon?|你星期六下午有空吗？/ 星期六下午你有空吗？/ 你周六下午有空吗？/ 周六下午你有空吗？/ 你星期六下午有时间吗？
+I'd rather stay at home and read a novel.|我更想待在家里看小说。/ 我想待在家看小说。/ 我更想待在家看小说。/ 我还是待在家里看小说吧。/ 我宁愿待在家里看小说。
+By the time I looked up, he had already left.|等到我抬头的时候，他已经走了。/ 等我抬起头，他已经走了。/ 等我抬头的时候，他已经走了。/ 等到我抬起头，他已经走了。/ 等我抬头的时候，他已经离开了。
 ## culture
 The park as a living room|Walk through a park in Shanghai at eight in the morning or seven in the evening and you'll find table tennis, card games, choirs, dancing to loudspeakers and, at 人民公园 on weekends, parents swapping details of their unmarried children. A lot of the regulars are retired, but not all. Newcomers are usually welcome at the ping-pong tables: ask 能一起打吗？ or simply wait by the net. Expect to lose. Expect advice, too, whether you asked for it or not.
 ## speak
@@ -121,13 +121,13 @@ Write a diary entry about a lazy Sunday. Use 不是…就是… once.|今天我�
 title: 没有手机的四十八小时|Forty-eight hours without a phone|diary
 星期六，晴|Saturday, sunny
 早上九点，手机进了盒子。我一共伸手摸了口袋十九次，每次都是空的。陈雨欣说，这不是我想用手机，而是我的手已经养成了习惯。|At nine this morning my phone went into the tin. I reached into my pocket nineteen times, and every time it was empty. Yuxin says it isn't that I wanted my phone. My hand has simply formed a habit.
-在地铁上，我第一次好好看了看周围的人。一节车厢里有四十多个人，不是在看视频，就是在打字，只有一个小女孩儿和我在看窗外。她对我笑了笑，好像我们两个人知道一个别人不知道的秘密。|On the subway I took a proper look at the people around me for the first time. There were over forty in the car, all either watching videos or typing. Only one little girl and I were looking out of the window. She smiled at me, as if the two of us knew a secret nobody else did.
+在地铁上，我第一次好好地看了看周围的人。一节车厢里有四十多个人，不是在看视频，就是在打字，只有一个小女孩儿和我在看窗外。她对我笑了笑，好像我们两个人知道一个别人不知道的秘密。|On the subway I took a proper look at the people around me for the first time. There were over forty in the car, all either watching videos or typing. Only one little girl and I were looking out of the window. She smiled at me, as if the two of us knew a secret nobody else did.
 晚上睡不着，我就找了一支笔写日记。平时打字，错了就改，很快；用手写，一个字想半天，写着写着，这一天的事情反而记得更清楚了。王浩在客厅问我：“现在几点？”这是他今天第三十次问。|I couldn't sleep, so I found a pen and wrote in my diary. When I type, I fix mistakes as I go and it's quick. By hand I puzzle over every character. Yet as I wrote, the day came back to me more clearly. From the living room Wang Hao called, "What time is it?" That was the thirtieth time today.
 星期天，多云|Sunday, cloudy
 早上被阳光叫醒，不是被闹钟。没有天气预报，我就打开窗户，把手伸出去：有点儿凉，带一件外套吧。|The sunlight woke me this morning, not an alarm. With no weather forecast I opened the window and put my hand out: a bit cool, better take a jacket.
 中午我约了李老师在食堂吃饭。约好十二点，他十二点十分还没来。平时我会马上发信息问“您到哪儿了”，今天只能等。我就看食堂的阿姨打菜，听后面两个同学讨论哪部电视剧好看。等到李老师来，我竟然觉得那十分钟挺有意思的。|I'd arranged to have lunch with Teacher Li in the cafeteria. We'd said twelve, and at ten past he still wasn't there. Normally I'd have messaged right away to ask where he was. Today I could only wait. So I watched the cafeteria ladies serving and listened to two students behind me discussing which series was worth watching. By the time Teacher Li came, I'd actually found those ten minutes rather interesting.
 晚上九点，拿回手机。一百二十七条消息，真正需要回答的只有五条。|At nine I got my phone back. A hundred and twenty-seven messages. Only five really needed an answer.
-我不会从此不用手机，那不实际。没有它，我查不了生词，也找不到路，更不能跟芝加哥的家人视频。手机是好东西，这一点我承认。不过我决定，以后每个星期天上午，让它在盒子里休息半天。它休息，我也休息。|I'm not going to give up my phone. That isn't realistic. Without it I can't look up words or find my way, let alone video-call my family in Chicago. A phone's a good thing, I admit that. But I've decided that from now on, every Sunday morning, it gets half a day's rest in the tin. It rests, and so do I.
+我不会从此不用手机，那不现实。没有它，我查不了生词，也找不到路，更不能跟芝加哥的家人视频。手机是好东西，这一点我承认。不过我决定，以后每个星期天上午，让它在盒子里休息半天。它休息，我也休息。|I'm not going to give up my phone. That isn't realistic. Without it I can't look up words or find my way, let alone video-call my family in Chicago. A phone's a good thing, I admit that. But I've decided that from now on, every Sunday morning, it gets half a day's rest in the tin. It rests, and so do I.
 ## readcheck
 ? 林安为什么摸了十九次口袋？|Why did Alex reach into his pocket nineteen times?
 - 他的手机丢了|He had lost his phone

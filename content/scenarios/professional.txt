@@ -6,7 +6,7 @@ place: office        cat: professional
 level: 3
 npc: 周经理
 background: It's your first day as an intern at 新月家居. 周经理 has called the marketing team together for five minutes to meet you.
-goal: Give a short, professional introduction and get on well with your new colleagues.
+goal: Give a short, professional introduction and get along with your new colleagues.
 words: 实习生|intern, 市场部|marketing department, 关照|to look after, 称呼|to address someone
 hint: Who you are, what you'll do, and a modest closing line. Thirty seconds is plenty.
 @start 周经理: 大家好，这位是新来的实习生。来，给大家介绍一下自己。|Hello everyone, this is our new intern. Go ahead, introduce yourself.

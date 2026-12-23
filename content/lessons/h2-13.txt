@@ -7,8 +7,8 @@ scene: Exam day, a quarter to nine, outside Room 203. 苏菲 opens her bag to ge
 苏菲: 那我怎么考啊？|But how do I take MY exam?
 林安: 给你！我准备了两支，我们一人一支。|Here! I brought two, so that's one each.
 苏菲: 太谢谢你了！准备得真好！|Thank you so much! You really came prepared!
-林安: 你准备了多长时间？准备好了吗？|How long did you study? Are you ready?
-苏菲: 两天。够不够，考了就知道了！来，包子也一人一个！|Two days. I'll find out if that's enough when I take it! Here, one bun each too!
+林安: 你就准备了两天吧？准备好了吗？|You only studied for two days, right? Are you ready?
+苏菲: 两天够不够，考了就知道了！来，包子也一人一个！|I'll find out if two days is enough when I take it! Here, one bun each too!
 ? 苏菲为什么没有笔？|Why doesn't Sophie have a pen?
 - 她忘了准备|She forgot to get any ready
 + 她拿了王浩的书包|She took Wang Hao's bag
@@ -23,19 +23,19 @@ scene: Exam day, a quarter to nine, outside Room 203. 苏菲 opens her bag to ge
 + 两天|Two days
 - 两个星期|Two weeks
 - 一个晚上|One night
-= Asked 你准备了多长时间？ she says 两天. Two weeks was Alex.
+= 你就准备了两天吧？ and she doesn't deny it. Two weeks was Alex.
 ## c
 scene: After the exam, 李老师 keeps his promise and serves tea in the classroom. Nobody is talking.
 李老师: 每个人都有茶了吗？教室里面怎么这么安静？|Does everyone have tea? Why is it so quiet in here?
-苏菲: 老师，最后那个题这么难！|Professor, that last question was so hard!
+苏菲: 老师，最后一题怎么这么难！|Professor, why was that last question so hard?
 李老师: 每年都有人这样说。|Somebody says that every year.
 林安: 老师，我们班考得怎么样？|How did our class do, Professor?
 李老师: 没有二班那么好。|Not as well as Class 2.
 林安: 啊？真的吗？您这么快就看完了？|What? Really? You've read them all already?
 李老师: 没有，还没看呢。我每年都这样说。|No, I haven't looked at them yet. I say that every year.
-苏菲: 老师！您这样不好！|Professor! That's not nice!
+苏菲: 老师！您怎么这样啊！|Professor! How could you!
 李老师: 你看，现在大家都说话了。来，喝茶！|See? Now everybody's talking. Come on, drink your tea!
-? 李老师说，一班考得怎么样？|What does Professor Li say about how Class 1 did?
+? 李老师说，他们班考得怎么样？|What does Professor Li say about how their class did?
 + 没有二班好|Not as well as Class 2
 - 比二班好|Better than Class 2
 - 跟二班一样|The same as Class 2
@@ -46,7 +46,7 @@ scene: After the exam, 李老师 keeps his promise and serves tea in the classro
 + 还没看|He hasn't started
 = He owns up: 还没看呢. 我每年都这样说.
 ? 他为什么这样说？|Why did he say it?
-- 他不喜欢一班|He doesn't like Class 1
+- 他不喜欢这个班|He doesn't like this class
 + 他想让大家说话|He wanted to get everyone talking
 - 二班的老师告诉他的|Class 2's teacher told him
 = The room was too quiet. 你看，现在大家都说话了.

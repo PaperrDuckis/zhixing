@@ -79,7 +79,7 @@ May I sit here?|我可以坐这儿吗？/ 我可以坐在这儿吗？/ 我能坐
 How do you say this in Chinese?|这个用汉语怎么说？/ 这个汉语怎么说？/ 这个中文怎么说？/ 这个用中文怎么说？
 Can you come tomorrow or not?|你明天能不能来？/ 你明天能来吗？/ 明天你能不能来？/ 明天你能来吗？
 ## culture
-Driving in China|A foreign license, even an international permit, isn't valid for driving in mainland China. Long-stay residents can convert their license, which usually means a theory test in English or another language and a health check. Most students never bother. Shanghai has one of the world's largest metro systems, buses are cheap, and shared bikes are everywhere. You can legally drive a car from eighteen, and many Chinese students spend the summer after the college entrance exam getting their license.
+Driving in China|A foreign license, even an international permit, isn't valid for driving in mainland China. Short-stay visitors can apply for a temporary permit, and long-stay residents can convert their license, which usually means a theory test in English or another language and a health check. Most students never bother. Shanghai has one of the world's largest metro systems, buses are cheap, and shared bikes are everywhere. You can legally drive a car from eighteen, and many Chinese students spend the summer after the college entrance exam getting their license.
 ## speak
 Tell a new friend two things you can do, one thing you can do a little, and one thing you can't do but want to learn.|我会开车，也会做饭。我会说一点儿汉语。我不会唱中文歌，可是我很想学。你可以教我吗？
 ## write

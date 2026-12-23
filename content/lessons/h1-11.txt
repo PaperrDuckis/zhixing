@@ -23,7 +23,7 @@ scene: Sunday, lunchtime. 陈雨欣 saw something last night and wants the whole
 ? 陈雨欣昨天和谁去看电影了？|Who did Yuxin see a movie with yesterday?
 - 和妈妈|With her mom
 - 和苏菲|With Sophie
-+ 她一个人去了|She went by herself
++ 她一个人去的|She went by herself
 = She says 我也去看电影了，一个人.
 ## c
 scene: 王浩 is showing Alex photos on his phone from his very first trip to Shanghai.
@@ -44,6 +44,6 @@ scene: 王浩 is showing Alex photos on his phone from his very first trip to Sh
 = 去年我坐火车到上海, and it took 十二个小时.
 ? 王浩吃了谁的东西？|Whose food did Wang Hao eat?
 - 林安的|Alex's
-- 他妈妈的|His mom's
+- 苏菲的|Sophie's
 + 火车上那些人的|The other passengers'
 = 他们的东西，我吃了一半: 他们 are the people he met on the train.

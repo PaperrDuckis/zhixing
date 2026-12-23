@@ -35,7 +35,7 @@ Mid-September, just before the Mid-Autumn Festival. Alex flies back to Chicago i
 流|liú|v|to flow; (of tears, blood) to run|他跑了十公里，汗流得像刚洗过澡。|He ran ten kilometers and was sweating as if he'd just stepped out of the shower.|流泪, 流血, 流汗, 河水流得很快
 鲜花|xiānhuā|n|fresh flowers|他每个星期五都给妻子带一束鲜花回家。|Every Friday he brings his wife home a bunch of fresh flowers.|一束鲜花, 送鲜花
 有着|yǒuzhe|v|to have (something abstract, written)|这座小城有着两千年的历史。|This little town has two thousand years of history.|有着不同的看法, 有着相同的爱好
-得意|déyì|adj|pleased with oneself; proud|他考了第一名，得意得走路都在唱歌。|He came first in the test and was so pleased with himself that he sang as he walked.|很得意, 别太得意
+得意|déyì|adj|pleased with oneself; proud|他考了第一名，得意得走路都在唱歌。|He got the top score on the test and was so pleased with himself that he sang as he walked.|很得意, 别太得意
 日子|rìzi|n|day; days; life|没有你的日子，家里安静得有点儿可怕。|The days without you were so quiet that it was a little scary.|过日子, 好日子, 这些日子
 各位|gèwèi|pron|everyone (polite address)|各位，请安静一下，导演有话要说。|Everyone, quiet please. The director has something to say.|各位朋友, 各位老师
 所有|suǒyǒu|adj|all; every one of|所有的窗户都关好了，可是还有风。|All the windows are shut, but there's still a draft.|所有的人, 所有问题
@@ -53,7 +53,7 @@ Mid-September, just before the Mid-Autumn Festival. Alex flies back to Chicago i
 王浩: 真的？！陈记者！以后写我的时候，把我写瘦一点儿。|Really?! Reporter Chen! When you write about me, make me a little thinner.
 李老师: 我也有一个礼物，不值钱。你们猜是什么。|I have a gift, too. It isn't worth anything. Guess what it is.
 旁白: 李老师从背包里拿出一张旧试卷，上面都是红色的字。|From his backpack Teacher Li takes out an old test paper covered in red ink.
-林安: 这是……我第一次的期中作文！您还留着呢？|That's… my first midterm essay! You still have it?
+林安: 这是……我第一次期中考试的作文！您还留着呢？|That's… my first midterm essay! You still have it?
 李老师: 题目是《我的中国朋友》。你写：“我有一个中国朋友，他很好吃。”|The title was "My Chinese Friend." You wrote: "I have a Chinese friend. He is delicious."
 旁白: 所有的人都笑得直不起腰，王浩笑得最厉害。|Everyone doubles over laughing, Wang Hao most of all.
 王浩: 我本来就好吃嘛！……林安，我也有东西要给你。|But I am a big eater! … Alex, I have something for you, too.
@@ -75,7 +75,7 @@ Mid-September, just before the Mid-Autumn Festival. Alex flies back to Chicago i
 - 一本作文书|A book of essays
 - 一支红笔|A red pen
 + 林安以前的一篇作文|An old essay of Alex's
-= 我第一次的期中作文. He had kept it for two years.
+= 我第一次期中考试的作文. He had kept it for two years.
 ? 作文里的“他很好吃”为什么好笑？|Why is 他很好吃 in the essay funny?
 + “很好吃”是说东西的味道好|很好吃 is said of tasty food
 - 王浩其实不爱吃东西|Wang Hao doesn't actually like eating
@@ -99,13 +99,13 @@ Mid-September, just before the Mid-Autumn Festival. Alex flies back to Chicago i
 即使下雨了，我们昨天没去。|因为下雨，我们昨天没去。/ 即使下雨，我们明天也去。|即使 is for something imagined, and 也 has to follow.
 我怎么也记得他的名字。|我怎么也记不起他的名字。/ 我怎么也想不起来他的名字。|怎么也 needs a negative, usually a 不 potential: 想不起来, 吃不完.
 我感谢你的帮助非常。|非常感谢你的帮助。|非常 goes before the verb 感谢.
-任何人都喜欢吃他做的菜，除了我不喜欢。|除了我，所有人都喜欢吃他做的菜。|State the exception first with 除了. 任何人 means "anybody at all" and leaves no room for one.
+任何人都喜欢吃他做的菜，除了我不喜欢。|除了我，所有人都喜欢吃他做的菜。|State the exception first with 除了, then say 所有人都…. After 除了我 there's no need to add 不喜欢.
 ## translate
-Even if you're busy, you still have to eat.|即使你很忙，也得吃饭。/ 即使很忙，也要吃饭。/ 就是再忙，也得吃饭。/ 即使再忙，也要吃饭。
+Even if you're busy, you still have to eat.|即使你很忙，也得吃饭。/ 即使很忙，也要吃饭。/ 就是再忙，也得吃饭。/ 即使再忙，也要吃饭。/ 即使你很忙，也要吃饭。/ 就算很忙，也得吃饭。/ 再忙也得吃饭。
 What's there to be nervous about?|有什么好紧张的？/ 这有什么好紧张的？/ 紧张什么？/ 有什么可紧张的？
-I just can't remember where I put the keys.|我怎么也想不起来钥匙放在哪儿了。/ 我怎么也想不起来把钥匙放哪儿了。/ 我怎么也记不起来钥匙放在哪儿了。/ 钥匙放哪儿了，我怎么也想不起来。
+I just can't remember where I put the keys.|我怎么也想不起来钥匙放在哪儿了。/ 我怎么也想不起来把钥匙放哪儿了。/ 我怎么也记不起来钥匙放在哪儿了。/ 钥匙放哪儿了，我怎么也想不起来。/ 我怎么也想不起来把钥匙放在哪儿了。/ 我怎么也想不起来钥匙放在哪里了。
 Guess who's coming to dinner tonight.|你猜今天晚上谁来吃饭。/ 你猜今晚谁来吃饭？/ 猜猜今天晚上谁来吃饭。/ 你猜谁今天晚上来吃饭。
-Thank you, everyone, for these two years.|感谢各位这两年的帮助。/ 谢谢大家这两年的帮助。/ 这两年谢谢大家了。/ 谢谢各位这两年的照顾。
+Thank you, everyone, for these two years.|感谢各位这两年的帮助。/ 谢谢大家这两年的帮助。/ 这两年谢谢大家了。/ 谢谢各位这两年的照顾。/ 感谢大家这两年的照顾。/ 谢谢大家这两年的照顾。
 ## culture
 Giving and taking gifts|When you leave a job or a city, small gifts go a long way: something from your hometown, or a card with one real memory in it. Some presents carry unlucky echoes. A clock (送钟) sounds like 送终, attending somebody's deathbed, and an umbrella (伞) sounds like 散, "to part", which makes 王浩's decision to keep Alex's rather fitting. Not everyone cares, and younger people often laugh about it. In many families a gift isn't opened in front of the giver unless they urge you to.
 ## speak
@@ -121,7 +121,7 @@ title: 李老师的一封信|A letter from Teacher Li|letter
 我教书二十多年了，发现一件事：语言从来不是在考试里学会的。期中考试能告诉你哪儿不会，期末考试能告诉你忘了什么，可是没有任何一张试卷，能告诉你怎么安慰一个朋友，怎么跟一个生气的客人说对不起，怎么在一张桌子旁边坐下来。这些，你都是自学的。|In more than twenty years of teaching I've found one thing: nobody ever learned a language in an exam. A midterm can tell you what you don't know, and a final can tell you what you've forgotten. But no test paper can tell you how to comfort a friend, how to apologize to an angry customer, or how to take a seat at a table. You taught yourself all of that.
 你总担心回国以后会忘。会的。即使你每天练习，也会忘掉一些。不用怕。忘了的词像借出去的雨伞，你以为丢了，过一段日子，它自己又回来了。|You're always worrying that you'll forget it all once you go home. You will. Even if you practice every day, you'll lose some of it. Don't be afraid. Forgotten words are like umbrellas you've lent out. You think they're gone, and then one day they come back on their own.
 最后，我要改一改我自己的规定。以前我说：“先说，再说对。”现在你说对了，那么下一步是：说你自己的话。|Finally, I want to change my own rule. I used to say, "Speak first, then speak correctly." Now you can speak correctly. So the next step is: say things that are your own.
-下次见面，还是我请你喝茶。你别先看说明。|Next time we meet, the tea's still on me. Just don't read the label first.
+下次见面，我请你喝茶。不过，还是别先看说明。|Next time we meet, the tea's on me. But the rule still stands: no reading the label first.
 李老师|Teacher Li
 九月十三日|September 13
 ## readcheck

@@ -14,7 +14,7 @@ Alex's classmate has an internship at a small drug company in Zhangjiang, Shangh
 处方药|chǔfāngyào|n|prescription medicine|这是处方药，没有医生的处方买不到。|This is a prescription medicine. You can't buy it without a doctor's prescription.|买处方药, 开处方药
 仿制药|fǎngzhìyào|n|generic drug|仿制药便宜得多，成分是一样的。|Generic drugs are much cheaper, and the active ingredient is the same.|生产仿制药, 选择仿制药
 专利|zhuānlì|n|patent|专利到期以后，别的公司也可以生产。|Once the patent runs out, other companies can make it too.|申请专利, 专利到期
-医保|yībǎo|n|public medical insurance|这种药进了医保，病人可以少付很多钱。|This drug's covered by public medical insurance now, so patients pay far less.|进医保, 用医保
+医保|yībǎo|n|public medical insurance|这种药进了医保，病人可以少付很多钱。|This drug is covered by public medical insurance now, so patients pay far less.|进医保, 用医保
 剂量|jìliàng|n|dose|孩子的剂量是大人的一半。|The dose for children is half that for adults.|加大剂量, 每天的剂量
 ## story
 高月: 欢迎参观！进实验室以前，手机先放在这儿。|Welcome! Before we go into the lab, please leave your phones here.
@@ -27,7 +27,7 @@ Alex's classmate has an internship at a small drug company in Zhangjiang, Shangh
 林安: 要是三期失败了呢？|And if phase three fails?
 高月: 那八年就变成了一篇文章。很多药都是这样。|Then eight years turn into one journal article. That's how it goes for a lot of drugs.
 林安: 听起来压力很大。你为什么选这一行？|It sounds stressful. Why did you choose this field?
-高月: 我爷爷有关节炎，每天早上手都打不开。他总问我：“你们那个药，好了没有？”|My grandfather has arthritis. Every morning he can't open his hands. He always asks me, "That medicine of yours, is it ready yet?"
+高月: 我爷爷得关节炎好几年了，每天早上手都打不开。他总问我：“你们那个药，好了没有？”|My grandfather has had arthritis for years. Every morning he can't open his hands. He always asks me, "That medicine of yours, is it ready yet?"
 林安: 那你怎么回答？|What do you tell him?
 高月: 我说，还不能保证，但是我们没停。|I tell him we can't promise anything yet, but we haven't stopped.
 ## reading
@@ -40,7 +40,7 @@ title: 招募志愿者|Volunteers wanted|recruitment notice
 您和医生都不会提前知道您吃的是哪一种。|Neither you nor your doctor will know in advance which one you're taking.
 已知的副作用包括头晕和胃不舒服，大多比较轻。也可能出现我们还不知道的副作用。|Known side effects include dizziness and an upset stomach, usually mild. There may also be side effects we don't know about yet.
 检查和药品全部免费，每次来医院都有一百五十元交通补贴。|All tests and medicines are free, and you'll receive 150 yuan for travel each time you come.
-您可以随时退出，不需要说明原因，也不会影响您以后看病。|You can leave at any time without giving a reason, and it won't affect your medical care in future.
+您可以随时退出，不需要说明原因，也不会影响您以后看病。|You can leave at any time without giving a reason, and it won't affect your medical care in the future.
 参加以前，医生会跟您详细谈一次。请把问题都问清楚，再决定要不要签字。|Before you take part, a doctor will talk it through with you in detail. Please ask all your questions before you decide whether to sign.
 ## readcheck
 ? 谁可以参加这个试验？|Who could take part in this trial?
@@ -51,7 +51,7 @@ title: 招募志愿者|Volunteers wanted|recruitment notice
 ? 志愿者知道自己吃的是新药吗？|Do volunteers know whether they're taking the new drug?
 - 知道，医生会告诉他们|Yes, the doctor tells them
 - 知道，药片的颜色不同|Yes, the tablets are different colors
-+ 不知道，医生也不知道|No, and nor do the doctors
++ 不知道，医生也不知道|No, and neither do the doctors
 = 您和医生都不会提前知道您吃的是哪一种. That keeps the comparison fair.
 ? 如果志愿者想退出，应该怎么办？|What if a volunteer wants to leave?
 + 随时可以退出，不用说原因|They can leave at any time without a reason

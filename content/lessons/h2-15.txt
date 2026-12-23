@@ -34,7 +34,7 @@ scene: New Year's Day, ten in the morning. 陈雨欣 calls Alex, who is still in
 陈雨欣: 还有好多呢！王浩还没回来，你不来，谁吃啊？|There's still so much! Wang Hao isn't back yet, so if you don't come, who's going to eat it?
 林安: 那好吧。我先出去给奶奶买点儿水果。|All right, then. I'll go out first and get your grandma some fruit.
 陈雨欣: 今天很多店都不开，你来就好。|A lot of stores are closed today. Just bring yourself.
-林安: 那我拿着昨天的红包来，给奶奶。|Then I'll bring yesterday's red envelope and give it back to her.
+林安: 那我拿着昨天的红包去，还给奶奶。|Then I'll bring yesterday's red envelope and give it back to her.
 陈雨欣: 别！那你回去的时候，衣服里就有两个红包了！|Don't! You'll go home with two of them in your coat!
 ? 林安为什么不想起来？|Why doesn't Alex want to get up?
 - 外面太冷|It's too cold out

@@ -5,7 +5,7 @@ scene: The basketball team is still short of players, so 王浩 tries 苏菲.
 王浩: 看球不是运动！你会打篮球吗？|Watching isn't a sport! Can you play basketball?
 苏菲: 不会，但是我踢过八年足球。|No, but I played soccer for eight years.
 王浩: 踢足球也要跑，打篮球也要跑，都是球！|You run in soccer, you run in basketball, and there's a ball in both!
-苏菲: 好吧，你看我的！|OK, watch this!
+苏菲: 好吧，看我的！|OK, watch this!
 旁白: 苏菲跑过去，踢了一下篮球。球进了！|Sophie runs up and kicks the basketball. It goes in!
 王浩: 啊？！苏菲，篮球不能踢！|Whoa?! Sophie, you can't kick a basketball!
 苏菲: 但是进了啊！|But it went in!
@@ -33,7 +33,7 @@ scene: Half past seven on a freezing morning. Alex thought he'd have the campus 
 李老师: 好，那我们比一比，看谁先跑到门口。|Good. Then let's race to the gate.
 旁白: 三分钟以后。|Three minutes later.
 林安: 老师，等等我！您怎么比我快那么多？|Professor, wait up! How are you so much faster than me?
-李老师: 我快要五十岁了，跑得很慢了。|I'm almost fifty. I've gotten slow.
+李老师: 我都四十多岁了，跑得很慢了。|I'm in my forties. I've gotten slow.
 林安: 您是我们学校跑得最快的老师吧？|You must be the fastest professor at the university!
 李老师: 不是，张老师比我快，他六十岁了。|No, Professor Zhang is faster. He's sixty.
 李老师: 快要八点了，去教室吧。上课别比我慢。|It's almost eight. Off to the classroom. Try not to be slower than me at that too.
@@ -43,10 +43,10 @@ scene: Half past seven on a freezing morning. Alex thought he'd have the campus 
 + 张老师|Professor Zhang
 = 李老师 beats Alex, but he says 张老师比我快.
 ? 李老师多大了？|How old is Professor Li?
-+ 快五十岁了|Almost fifty
-- 五十多岁了|Over fifty
-- 六十岁了|Sixty
-= 我快要五十岁了: about to be, not there yet. Sixty is 张老师.
++ 四十多岁|In his forties
+- 五十多岁|In his fifties
+- 六十岁|Sixty
+= 我都四十多岁了: 四十多 is forty-something. Sixty is 张老师.
 ? 现在几点了？|What time is it at the end?
 - 七点|Seven
 + 快八点了|Almost eight

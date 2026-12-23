@@ -5,7 +5,7 @@ Weigh two sides with 一方面…另一方面…
 ## scene
 A volunteer day on the 黄浦江 waterfront. 苏菲 signed everyone up without asking. 王浩 thought there'd be a free lunch.
 ## words
-环保|huánbǎo|adj|environmentally friendly; (n) environmental protection|自己带杯子买咖啡，又环保又便宜三块钱。|Bringing your own cup for coffee is green, and three yuan cheaper.|环保活动, 很环保, 环保袋
+环保|huánbǎo|adj|environmentally friendly; (n) environmental protection|自己带杯子买咖啡，很环保，还能便宜三块钱。|Bringing your own cup for coffee is green, and it saves you three yuan.|环保活动, 很环保, 环保袋
 保护|bǎohù|v|to protect|太阳这么大，戴上帽子保护一下皮肤吧。|The sun's fierce. Put a hat on to protect your skin.|保护环境, 保护动物, 保护眼睛
 污染|wūrǎn|v|to pollute; pollution|那条河以前污染得很厉害，现在又有鱼了。|That river used to be badly polluted. Now there are fish in it again.|空气污染, 污染环境, 减少污染
 垃圾|lājī|n|trash|出门的时候顺手把垃圾带下去。|Take the trash down with you when you go out.|扔垃圾, 垃圾桶, 垃圾分类
@@ -17,14 +17,14 @@ A volunteer day on the 黄浦江 waterfront. 苏菲 signed everyone up without a
 地球|dìqiú|n|the Earth|从飞机上往下看，才觉得地球真大。|Only when you look down from a plane do you feel how big the Earth is.|保护地球, 地球上, 地球日
 江|jiāng|n|(large) river|我们吃完饭去江边走走吧。|Let's go for a walk by the river after dinner.|长江, 江边, 过江
 海洋|hǎiyáng|n|ocean|海洋里还有很多我们没见过的鱼。|There are still many fish in the ocean that we've never seen.|海洋动物, 保护海洋, 海洋公园
-植物|zhíwù|n|plant|这种植物一个月浇一次水就行。|This plant only needs watering once a month.|种植物, 植物园, 绿色植物
+植物|zhíwù|n|plant|这种植物一个月浇一次水就行。|This plant only needs watering once a month.|室内植物, 植物园, 绿色植物
 森林|sēnlín|n|forest|森林里手机没有信号，千万别走远。|There's no phone signal in the forest. Whatever you do, don't wander off.|大森林, 保护森林, 森林公园
 树林|shùlín|n|woods; grove|学校后面的小树林里，早上有很多鸟叫。|In the little wood behind the school, lots of birds sing in the morning.|小树林, 一片树林
-叶子|yèzi|n|leaf|这棵花的叶子黄了，是水浇多了。|The leaves on this plant have gone yellow. It's been overwatered.|一片叶子, 绿叶子, 叶子黄了
+叶子|yèzi|n|leaf|这盆花的叶子黄了，是水浇多了。|The leaves on this plant have gone yellow. It's been overwatered.|一片叶子, 绿叶子, 叶子黄了
 棵|kē|mw|for trees and plants|爷爷在门口种了两棵苹果树。|Grandpa planted two apple trees by the door.|一棵树, 几棵白菜
 种|zhòng|v|to plant; to grow|妈妈在阳台上种了一点儿葱。|Mom's growing a few scallions on the balcony.|种树, 种花, 种菜
 空气|kōngqì|n|air|山上空气好，晚上能看见星星。|The air's good up in the mountains, and you can see the stars at night.|新鲜空气, 空气很好, 空气污染
-绿色|lǜsè|adj|green; eco-friendly|骑自行车上班是一种绿色的生活方式。|Cycling to work is an environmentally friendly way of living.|绿色出行, 绿色食品, 绿色生活
+绿色|lǜsè|adj|green; eco-friendly|骑自行车上班是一种绿色的生活方式。|Biking to work is an eco-friendly way to live.|绿色出行, 绿色食品, 绿色生活
 大自然|dàzìrán|n|nature|城里的孩子接近大自然的机会不多。|City children don't get many chances to be close to nature.|走进大自然, 热爱大自然
 自然|zìrán|adj|natural; (n) nature|拍照的时候别想太多，自然一点儿。|Don't think too much when I take the photo. Just be natural.|自然环境, 很自然, 自然公园
 节约|jiéyuē|v|to save; to economize|洗菜的水可以用来浇花，节约一点儿是一点儿。|Use the water from washing vegetables on the flowers. Every bit saved helps.|节约用水, 节约时间, 节约用电
@@ -54,13 +54,13 @@ A volunteer day on the 黄浦江 waterfront. 苏菲 signed everyone up without a
 苏菲: 我说的是“先活动，后野餐”。你只听见了后半句。|I said "first the clean-up, then the picnic". You only heard the second half.
 旁白: 他们开始干活儿。塑料瓶、烟头、快餐盒子，什么都有。|They get to work. Plastic bottles, cigarette butts, takeout boxes: there's everything.
 陈雨欣: 你们看，这里有一只鸟，脚上缠着塑料绳！|Look, there's a bird here with plastic string around its foot!
-旁白: 林安轻轻抱住鸟，苏菲一点儿一点儿地把绳子剪开。鸟飞走了，大家都松了一口气。|Alex holds the bird gently while Sophie cuts the string away bit by bit. The bird flies off and everyone breathes again.
-王浩: 以前我觉得一个塑料袋没什么。对于这只鸟来说，差点儿就没命了。|I used to think one plastic bag was nothing. For that bird it was very nearly the end.
+旁白: 林安轻轻抓住小鸟，苏菲一点儿一点儿地把绳子剪开。小鸟飞走了，大家都松了一口气。|Alex holds the bird gently while Sophie cuts the string away bit by bit. The bird flies off and everyone breathes again.
+王浩: 以前我觉得一个塑料袋没什么。可是对于这只鸟来说，一根塑料绳差点儿就要了它的命。|I used to think one plastic bag was nothing. But for that bird, one piece of plastic string was very nearly the end.
 林安: 随着外卖越来越多，垃圾也越来越多。我自己一个星期也要点四次。|With more and more takeout, there's more and more trash. I order four times a week myself.
 陈雨欣: 一方面，外卖确实方便；另一方面，一顿饭十五分钟吃完，盒子却要几百年才能消失。|On the one hand, takeout really is convenient. On the other hand, you eat the meal in fifteen minutes and the box takes hundreds of years to disappear.
 王浩: 那怎么办？总不能不吃饭吧？|So what do we do? We can't just not eat, can we?
 苏菲: 从小事做起呗。点外卖的时候选“不要餐具”，出门自己带杯子。|Start small. Choose "no cutlery" when you order, and take your own cup when you go out.
-林安: 说到杯子，我可以作为新月家居的员工，给大家介绍一款保温杯……|Speaking of cups, as an employee of Xinyue Home, allow me to introduce a thermos…
+林安: 说到杯子，作为新月家居的员工，我可以给大家介绍一款保温杯……|Speaking of cups, as an employee of Xinyue Home, allow me to introduce a thermos…
 王浩: 停！今天是环保活动，不是广告活动！|Stop! Today's a clean-up, not an advertising campaign!
 旁白: 十一点，他们把袋子放在一起数了数：第三组，十四袋垃圾，还有一只鞋。|At eleven they put the bags together and count: group three, fourteen bags of trash and one shoe.
 王浩: 等等……这只鞋，怎么这么眼熟？|Wait a minute… why does this shoe look so familiar?
@@ -103,13 +103,13 @@ A volunteer day on the 黄浦江 waterfront. 苏菲 signed everyone up without a
 作为我是学生，我应该努力。|作为学生，我应该努力。/ 作为一个学生，我应该努力。|作为 is followed directly by the role, without 是.
 一方面外卖很方便，还有太贵。|外卖一方面很方便，另一方面太贵。/ 一方面，外卖很方便；另一方面，也比较贵。|Finish the pair: 一方面…另一方面….
 ## translate
-As the economy develops, life gets better and better.|随着经济的发展，生活越来越好了。/ 随着经济发展，生活越来越好。/ 随着经济的发展，人们的生活越来越好。
+As the economy develops, life gets better and better.|随着经济的发展，生活越来越好了。/ 随着经济发展，生活越来越好。/ 随着经济的发展，生活越来越好。/ 随着经济发展，生活越来越好了。/ 随着经济的发展，人们的生活越来越好。
 According to the plan, we leave at eight.|按照计划，我们八点出发。/ 按计划，我们八点出发。/ 按照计划，我们八点走。
-As a student, I don't have much money.|作为学生，我没有很多钱。/ 作为一个学生，我没有多少钱。/ 作为学生，我的钱不多。/ 作为一个学生，我钱不多。
-On the one hand it's cheap; on the other, it's not very good quality.|一方面很便宜，另一方面质量不太好。/ 它一方面很便宜，另一方面质量不太好。/ 一方面它便宜，另一方面质量不太好。
-Don't waste water.|别浪费水。/ 不要浪费水。/ 请节约用水。
+As a student, I don't have much money.|作为学生，我没什么钱。/ 作为一个学生，我没什么钱。/ 作为学生，我没有很多钱。/ 作为一个学生，我没有很多钱。/ 作为一个学生，我没有多少钱。/ 作为学生，我的钱不多。/ 作为一个学生，我钱不多。
+On the one hand it's cheap; on the other, it's not very good quality.|一方面很便宜，另一方面质量不太好。/ 一方面便宜，另一方面质量不太好。/ 它一方面很便宜，另一方面质量不太好。/ 一方面它便宜，另一方面质量不太好。
+Don't waste water.|别浪费水。/ 不要浪费水。/ 请节约用水。/ 请不要浪费水。
 ## culture
-Four bins and a schedule|In July 2019 Shanghai made household waste sorting compulsory, with four categories: 可回收物 (recyclable), 有害垃圾 (hazardous), 湿垃圾 (wet, meaning food waste) and 干垃圾 (dry, everything else). Many estates have fixed hours and, at first, a volunteer who watched what you dropped where. Other cities use different names for the bins. New arrivals still get it wrong. A popular rule of thumb online: if a pig could eat it, it's 湿垃圾. A milk tea has to be taken apart: drink down the drain, pearls in wet, cup in dry.
+Four bins and a schedule|In July 2019 Shanghai made household waste sorting compulsory, with four categories: 可回收物 (recyclable), 有害垃圾 (hazardous), 湿垃圾 (wet, meaning food waste) and 干垃圾 (dry, everything else). Many residential compounds have fixed drop-off hours and, at first, a volunteer who watched what you dropped where. Other cities use different names for the bins. New arrivals still get it wrong. A popular rule of thumb online: if a pig could eat it, it's 湿垃圾. A milk tea has to be taken apart: drink down the drain, pearls in wet, cup in dry.
 ## speak
 Your city wants to charge for every plastic bag. Say what you think, looking at both sides.|我支持这个做法。一方面，塑料袋太便宜，大家用完就扔，很浪费；另一方面，如果要花钱，很多人就会养成自己带袋子的习惯。不过，对于一些老人来说，可能有点儿不方便。
 ## write
@@ -121,8 +121,8 @@ title: 一个塑料瓶的旅行|The journey of a plastic bottle|environmental fe
 第十天，我到了海里。一条鱼看了我半天，以为我能吃。幸好它咬了一口就走了。对于海洋里的动物来说，我们是很危险的。|Day ten: I reached the sea. A fish looked me over for the longest time and thought I might be food. Luckily it took one bite and left. We're very dangerous to the animals in the ocean.
 第三十天，我跟着海水到了另一个国家。那里的海边，也有许多跟我一样的瓶子，来自世界各地，身上写着各种文字。原来，我的旅行一点儿也不特别。|Day thirty: the sea carried me to another country. On the beach there were lots of bottles just like me, from all over the world, with all kinds of writing on them. So there was nothing special about my journey at all.
 第一百年，太阳和海水把我变成了很小很小的塑料，小得你看不见。可是我还在：在水里，在鱼的肚子里，最后，可能又回到你的饭桌上。|Year one hundred: sun and seawater have turned me into tiny, tiny pieces, too small for you to see. But I'm still here: in the water, in the bellies of fish, and in the end perhaps back on your dinner table.
-第四百五十年，科学家估计，这时候我才能真正消失。随着时间过去，扔我的那个人，早就没有人记得了。|Year 450: scientists estimate that only now will I truly disappear. As time has passed, the man who threw me away has long been forgotten.
-当然，我的故事也可以有另外一种写法。早上八点，一个学生把我捡起来，按照上面的标志，放进了“可回收物”的桶。两个月以后，我变成了一件运动衣的一部分，每天早上跟着新的主人在公园里跑步，看看树，看看花，空气也不错。|Of course, my story could be written another way. At eight in the morning a student picks me up and, following the symbol on my side, puts me in the recycling bin. Two months later I'm part of a running top. Every morning I go jogging in the park with my new owner, looking at the trees and the flowers. The air's not bad either.
+第四百五十年，科学家估计，这时候我才能真正消失。随着时间一年一年地过去，早就没有人记得扔我的那个人了。|Year 450: scientists estimate that only now will I truly disappear. As time has passed, the man who threw me away has long been forgotten.
+当然，我的故事也可以有另外一种写法。早上八点，一个学生把我捡起来，按照我身上的标志，把我放进了“可回收物”的桶。两个月以后，我变成了一件运动衣的一部分，每天早上跟着新的主人在公园里跑步，看看树，看看花，空气也不错。|Of course, my story could be written another way. At eight in the morning a student picks me up and, following the symbol on my side, puts me in the recycling bin. Two months later I'm part of a running top. Every morning I go jogging in the park with my new owner, looking at the trees and the flowers. The air's not bad either.
 两个故事的开头完全相同，不同的只是那一秒：有人往地上扔，有人往前多走了十步。|Both stories start in exactly the same way. The only difference is that one second: one person drops it on the ground, another walks ten steps further.
 现在，请看看你手里的那个瓶子，它今天会去哪儿旅行呢？|Now take a look at the bottle in your hand. Where will it be traveling today?
 ## readcheck
@@ -137,10 +137,10 @@ title: 一个塑料瓶的旅行|The journey of a plastic bottle|environmental fe
 + 变成了看不见的小塑料|It has become invisible bits of plastic
 = 变成了很小很小的塑料，小得你看不见。可是我还在.
 ? 第二个故事里，学生做了什么？|What does the student do in the second story?
-+ 把瓶子放进可回收的桶|Puts the bottle in the recycling bin
++ 把瓶子放进“可回收物”的桶|Puts the bottle in the recycling bin
 - 用瓶子喝水|Drinks from it
 - 自己做了一件运动衣|Makes a sports top himself
-= 按照上面的标志，放进了“可回收物”的桶.
+= 按照我身上的标志，把我放进了“可回收物”的桶.
 ? 作者想说明什么？|What is the writer's point?
 - 买水太贵了|Bottled water is too expensive
 - 塑料瓶喜欢旅行|Plastic bottles like traveling

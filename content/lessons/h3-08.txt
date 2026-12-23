@@ -1,13 +1,13 @@
 ## a
 scene: Night on the ward. The older man in the next bed can't sleep either.
 大爷: 小伙子，你怎么住院了？|What are you in the hospital for, young man?
-林安: 吃了坏了的包子，发烧了。您呢？|I ate some buns that had gone bad, and I got a fever. How about you?
+林安: 吃了放坏了的包子，发烧了。您呢？|I ate some buns that had gone bad, and I got a fever. How about you?
 大爷: 我的腿，踢足球踢的。|My leg. I hurt it playing soccer.
 林安: 您还踢足球？您多大了？|You still play soccer? How old are you?
 大爷: 七十二。医生说我很健康，就是不听话。|Seventy-two. The doctor says I'm healthy. I just don't listen.
 林安: 有人照顾您吗？|Is someone looking after you?
 大爷: 我女儿。她今天请假来的，我让她回家睡觉了。|My daughter. She took the day off to come. I sent her home to sleep.
-林安: 我朋友也是。他昨天一夜没睡，脸都白了。|Same with my friend. He was up all last night. His face was white as a sheet.
+林安: 我朋友也一直在照顾我。他昨天一夜没睡，脸都白了。|My friend's been looking after me, too. He was up all last night. His face was white as a sheet.
 护士: 两位病人，几点了？怎么又在聊天儿？|Gentlemen, do you know what time it is? Why are you chatting again?
 大爷: 护士，我明天能出院吗？|Nurse, can I go home tomorrow?
 护士: 您昨天问过了，今天又问。不能。|You asked yesterday, and now you're asking again. No.
@@ -22,7 +22,7 @@ scene: Night on the ward. The older man in the next bed can't sleep either.
 + 林安的朋友|Alex's friend
 - 大爷的女儿|The man's daughter
 - 护士|The nurse
-= 我朋友也是。他昨天一夜没睡. The daughter took the day off and has gone home to sleep.
+= Alex says of his friend: 他昨天一夜没睡. The daughter took the day off and has gone home to sleep.
 ? 大爷明天会做什么？|What will the older man do tomorrow?
 - 出院回家|Leave the hospital
 + 再问一次能不能出院|Ask again whether he can leave
@@ -38,7 +38,7 @@ scene: Alex is home from the hospital. Auntie Zhang has climbed five flights of 
 林安: 啊——|Ahh—
 张阿姨: 嗯，没事了。喝汤！|Mm, you're fine. Drink your soup!
 林安: 谢谢您这么关心我。今天面馆不开门？|Thank you for caring so much. Is the restaurant closed today?
-张阿姨: 我休假半天。你们家怎么这么多香蕉？|I'm taking half a day off. Why are there so many bananas in here?
+张阿姨: 我休半天假。你们家怎么这么多香蕉？|I'm taking half a day off. Why are there so many bananas in here?
 林安: 雨欣送的。她每天来，每天都带。|They're from Yuxin. She comes every day, and she brings some every day.
 张阿姨: 每天都来啊……那我放心了。|Every day, huh… Then I don't have to worry.
 林安: 您笑什么？|What are you smiling about?
@@ -52,7 +52,7 @@ scene: Alex is home from the hospital. Auntie Zhang has climbed five flights of 
 + 关半天门|It's closed for half a day
 - 王浩在帮忙|Wang Hao is helping out
 - 跟平时一样开门|It's open as usual
-= 我休假半天: she gave herself half a day off.
+= 我休半天假: she gave herself half a day off.
 ? 张阿姨听说什么以后笑了？|What makes Auntie Zhang smile?
 - 林安已经出院了|Alex is out of the hospital
 - 香蕉买多了|They bought too many bananas

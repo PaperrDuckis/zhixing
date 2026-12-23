@@ -4,15 +4,15 @@ Read the results of a sales campaign
 ## scene
 It's the morning after the Double Eleven (November 11) sale. 新月家居 has sold more than ever online, and 周经理 still looks unhappy.
 ## words
-网店|wǎngdiàn|n|online store|我们的网店开了三年，客户大多是年轻人。|Our online store's been open for three years, and most of the customers are young.|开网店, 网店客服
-流量|liúliàng|n|traffic (visitors to a page)|昨天网店的流量是平时的五倍。|Yesterday the shop had five times its usual traffic.|流量很大, 带来流量
-转化率|zhuǎnhuàlǜ|n|conversion rate|来看的人很多，买的人很少，说明转化率太低。|Lots of people look and few buy, which means the conversion rate's too low.|提高转化率, 转化率很低
+网店|wǎngdiàn|n|online store|我们的网店开了三年，客户大多是年轻人。|Our online store has been open for three years, and most of the customers are young.|开网店, 网店客服
+流量|liúliàng|n|traffic (visitors to a page)|昨天网店的流量是平时的五倍。|Yesterday the store had five times its usual traffic.|流量很大, 带来流量
+转化率|zhuǎnhuàlǜ|n|conversion rate|来看的人很多，买的人很少，说明转化率太低。|Lots of people look and few buy, which means the conversion rate is too low.|提高转化率, 转化率很低
 下单|xiàdān|v|to place an order|很多顾客晚上十点以后才下单。|A lot of customers don't order until after ten at night.|马上下单, 下单时间
-优惠券|yōuhuìquàn|n|discount coupon|领了优惠券，这个锅可以便宜三十块。|With a coupon this pan's thirty yuan cheaper.|领优惠券, 发优惠券
+优惠券|yōuhuìquàn|n|discount coupon|领了优惠券，这个锅可以便宜三十块。|With a coupon this pan is thirty yuan cheaper.|领优惠券, 发优惠券
 库存|kùcún|n|stock; inventory|白色的库存只剩五十个了，赶快补货。|There are only fifty white ones left in stock. Order more, quickly.|查库存, 库存不足
 客服|kèfú|n|customer service|客服每天要回答几百个问题。|Customer service answers hundreds of questions a day.|找客服, 客服电话
 差评|chàpíng|n|bad review|一个差评可能会让很多人不敢买。|One bad review can scare a lot of people away from buying.|给差评, 收到差评
-退货率|tuìhuòlǜ|n|return rate|这款杯子的退货率不到百分之二。|The return rate for this cup's under two percent.|降低退货率, 退货率太高
+退货率|tuìhuòlǜ|n|return rate|这款杯子的退货率不到百分之二。|The return rate for this cup is under two percent.|降低退货率, 退货率太高
 直播|zhíbō|n|livestream; to stream live|晚上八点有一场直播，专门介绍厨房用品。|There's a livestream at eight tonight just about kitchenware.|看直播, 直播卖货
 包邮|bāoyóu|phr|free shipping|满九十九块包邮，不够的话再加一双筷子吧。|Shipping's free over ninety-nine yuan. If it's not enough, add a pair of chopsticks.|全国包邮, 满一百包邮
 回头客|huítóukè|n|returning customer|他是我们的回头客，每年都来买杯子。|He's a returning customer. He buys cups from us every year.|老回头客, 吸引回头客
@@ -61,7 +61,7 @@ title: 双十一活动总结|Double Eleven campaign summary|report
 - 多准备白色的杯子|Prepare more white cups
 = The report mentions the number of questions, but suggests simpler coupons, more stock and a message to past customers.
 ## natural
-这件商品现在有存货吗？|亲，这个有货吗？|Is this in stock?|亲 is how online store assistants and customers have long addressed each other in chat. It's cheerful shop talk, so don't use it in a business email.
+这件商品现在有存货吗？|亲，这个有货吗？|Is this in stock?|亲 ("dear") is how online sellers and customers have long addressed each other in chat. It's cheerful shop talk, so don't use it in a business email.
 请问什么时候可以发货？|今天能发吗？|Can you send it today?|Short and normal in a shop chat. Sellers often answer with 您好，今天下单今天发.
 ## write
 Reply to a customer who left a bad review because delivery took nine days. Apologize, explain briefly and offer something.|您好，真对不起，让您等了这么久！活动那几天订单太多，所以送得慢了。我们给您发了一张二十块的优惠券，希望您愿意再给我们一次机会。

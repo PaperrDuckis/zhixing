@@ -12,7 +12,7 @@ It's Alex's first industry event. He has fifty business cards in his pocket, and
 嘉宾|jiābīn|n|guest speaker; honored guest|今天的嘉宾是一位有名的设计师。|Today's guest speaker is a well-known designer.|邀请嘉宾, 特别嘉宾
 久仰|jiǔyǎng|phr|I've heard so much about you (formal)|久仰！我读过您的书。|I've heard so much about you! I've read your book.|久仰大名
 幸会|xìnghuì|phr|a pleasure to meet you (formal)|幸会，幸会！请问您在哪家公司？|A pleasure! May I ask which company you're with?|幸会幸会
-附件|fùjiàn|n|attachment|合同在附件里，请您查收。|The contract's in the attachment. Please check you've received it.|打开附件, 看附件
+附件|fùjiàn|n|attachment|合同在附件里，请您查收。|The contract is attached. Please confirm that you've received it.|打开附件, 看附件
 抄送|chāosòng|v|to cc; to copy|这封邮件请抄送给周经理。|Please cc Manager Zhou on this email.|抄送给同事, 忘了抄送
 跟进|gēnjìn|v|to follow up|见面以后三天内要跟进，不然对方就忘了你。|Follow up within three days of meeting, or they'll have forgotten you.|及时跟进, 跟进客户
 贵公司|guì gōngsī|phr|your company (respectful)|我对贵公司的产品很感兴趣。|I'm very interested in your company's products.|了解贵公司, 与贵公司合作
@@ -63,7 +63,7 @@ title: 展会后的邮件|An email after the fair|email
 = 营业时间是早上十点到晚上八点，星期一休息.
 ## natural
 很高兴认识您，请多多关照。|您好您好！您是做什么的？|Hello! What line of work are you in?|At a casual event people skip the formal line and ask 您是做什么的？ right away. It means "what's your field?" and isn't considered nosy.
-请查看附件中的文件。|资料在附件里，您看一下。|The information's attached. Have a look when you can.|Friendlier for someone you've already met. 请查收 is the standard formal closing for attachments.
+请查看附件中的文件。|资料在附件里，您看一下。|The information is attached. Take a look when you can.|Friendlier for someone you've already met. 请查收 is the standard formal closing for attachments.
 ## write
 You met a designer at a fair yesterday. Write a short follow-up: where you met, one thing you remember and one small next step.|王女士，您好！我是昨天在展会上跟您聊过的林安。您说好的杯子应该“拿起来就不想放下”，这句话我记住了。附件里是我们新产品的照片，很想听听您的意见。您下周哪天方便，我请您喝杯咖啡？
 ## culture

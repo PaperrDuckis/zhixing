@@ -1,9 +1,9 @@
 ## a
-scene: In 608, 苏菲 is looking at an old class photo on 王浩's wall.
+scene: In 608, 苏菲 is looking at an old group photo on 王浩's wall.
 苏菲: 王浩，他们是谁？|Wang Hao, who are these people?
 王浩: 他们是我同学。这是我！|They're my classmates. This one's me!
 苏菲: 这是你？不是你！|That's you? No way!
-王浩: 是我！那是什么？那是我的名字！|It is! What's that there? That's my name!
+王浩: 是我！那是我的名字！|It is! That's my name right there!
 林安: 她们是谁？你的朋友吗？|Who are those girls? Friends of yours?
 王浩: 不是，她们是我朋友的朋友。|No, they're friends of a friend.
 苏菲: 你认识她们吗？|Do you know them?
@@ -24,7 +24,7 @@ scene: At the dorm's front desk, 李女士 is checking who lives where. 苏菲 h
 李女士: 你好！你叫什么？是哪国人？|Hello! What's your name? What country are you from?
 林安: 您好！我叫林安，是美国人。|Hello! I'm Lin An. I'm American.
 李女士: 好，林先生。你和谁住？|All right, Mr. Lin. Who do you live with?
-林安: 我和王浩住，那是我们的房间。|I live with Wang Hao. That's our room.
+林安: 我和王浩住，我们的房间是六零八。|I live with Wang Hao. Our room is 608.
 李女士: 她是谁？你女朋友吗？|Who's this? Your girlfriend?
 林安: 不是，不是！她是我朋友，苏菲。|No, no! She's my friend, Sophie.
 李女士: 苏菲，他是你男朋友吗？|Sophie, is he your boyfriend?

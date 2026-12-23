@@ -10,23 +10,23 @@ The graduate job fair at a Shanghai university. Two hundred companies, four floo
 职业|zhíyè|n|occupation; profession|表格上“职业”这一项，我写的是“学生”。|Under "occupation" on the form I put "student".|职业规划, 选择职业, 职业球员
 招聘|zhāopìn|v|to recruit|楼下的咖啡馆在招聘周末服务员。|The café downstairs is hiring weekend staff.|招聘会, 招聘广告, 招聘老师
 应聘|yìngpìn|v|to apply for a job|来应聘的人很多，可是会说法语的只有两个。|Lots of people applied, but only two of them spoke French.|应聘工作, 来应聘的人, 去公司应聘
-面试|miànshì|v|to interview (for a job); interview|面试的时候，他把“加班”听成了“下班”，回答得特别高兴。|In the interview he heard "overtime" as "going home" and answered very cheerfully.|参加面试, 通过面试, 准备面试
-笔试|bǐshì|n|written test|笔试他考了第一，面试却没通过。|He came top in the written test but failed the interview.|参加笔试, 笔试成绩, 通过笔试
+面试|miànshì|v|to interview (for a job); interview|面试的时候，他把“加班”听成了“下班”，回答得特别高兴。|In the interview he heard "overtime" as "getting off work" and answered very cheerfully.|参加面试, 通过面试, 准备面试
+笔试|bǐshì|n|written test|笔试他考了第一，面试却没通过。|He got the top score on the written test but didn't pass the interview.|参加笔试, 笔试成绩, 通过笔试
 专业|zhuānyè|n|major; specialized field; (adj) professional|我换过两次专业，最后还是选了历史。|I changed my major twice and ended up choosing history.|学什么专业, 专业知识, 很专业
 专门|zhuānmén|adv|specially; expressly|这道菜是妈妈专门为你做的，多吃点儿。|Mom made this dish specially for you. Have plenty.|专门去, 专门为你, 专门负责
 毕业|bìyè|v|to graduate|她毕业那天，奶奶从农村坐了一夜火车来看她。|On the day she graduated, her grandmother came from the countryside on an overnight train to see her.|大学毕业, 毕业以后, 快毕业了
 毕业生|bìyèshēng|n|graduate|今年的毕业生比去年多，找工作更不容易。|There are more graduates this year than last, so finding a job is even harder.|大学毕业生, 优秀毕业生
 博士|bóshì|n|PhD; doctor (academic)|他读了六年博士，头发少了一半。|He spent six years on his PhD and lost half his hair.|读博士, 博士毕业, 一位博士
 硕士|shuòshì|n|master's degree|她一边工作，一边读硕士，周末都在上课。|She's doing a master's while working, so she has classes every weekend.|读硕士, 硕士研究生
-研究生|yánjiūshēng|n|praduate student|研究生宿舍两个人一间，比我们的大多了。|Grad students share a room between two, and it's far bigger than ours.|考研究生, 研究生课程
-高考|gāokǎo|n|college entrance exam (China)|高考那两天，出租车免费送考生。|During the two days of the college entrance exam, taxis give candidates free rides.|参加高考, 高考成绩, 准备高考
+研究生|yánjiūshēng|n|graduate student|研究生宿舍两个人一间，比我们的大多了。|Grad students share a room between two, and it's far bigger than ours.|考研究生, 研究生课程
+高考|gāokǎo|n|college entrance exam (China)|高考那几天，有些出租车免费送考生。|During the college entrance exam, some taxis give students free rides.|参加高考, 高考成绩, 准备高考
 报考|bàokǎo|v|to register to take an exam for|他从小就想当医生，所以报考了医学院。|He'd wanted to be a doctor since he was little, so he applied to medical school.|报考大学, 报考研究生
 报名|bàomíng|v|to sign up|参加比赛的同学，请在星期五以前报名。|Those entering the competition, please sign up by Friday.|网上报名, 报名参加, 报名表
 考生|kǎoshēng|n|exam candidate|考生们一个一个走出来，有的笑，有的不说话。|The candidates came out one by one, some smiling, some silent.|高考考生, 考生人数
-入学|rùxué|v|to start school; to enroll|孩子九月入学，书包已经买好了。|The child starts school in September, and we've already bought the bag.|入学考试, 新生入学, 入学通知书
-学费|xuéfèi|n|tuition fees|他暑假打两份工，自己付学费。|He has two jobs in the summer vacation and pays his own fees.|交学费, 学费很贵, 付学费
+入学|rùxué|v|to start school; to enroll|孩子九月入学，书包已经买好了。|The child starts school in September, and we've already bought the backpack.|入学考试, 新生入学, 入学通知书
+学费|xuéfèi|n|tuition fees|他暑假打两份工，自己付学费。|He has two jobs in the summer vacation and pays his own tuition.|交学费, 学费很贵, 付学费
 奖学金|jiǎngxuéjīn|n|scholarship|我拿到了奖学金，第一件事就是请室友吃饭。|When I got my scholarship, the first thing I did was take my roommates out for dinner.|申请奖学金, 拿奖学金
-打工|dǎgōng|v|to do casual or part-time work|她在面包店打工，每天能带回来几个剩下的面包。|She works part-time in a bakery and brings home a few leftover loaves every day.|暑假打工, 去外地打工, 边学习边打工
+打工|dǎgōng|v|to work part-time; to do a temporary or manual job|她在面包店打工，每天能带回来几个剩下的面包。|She works part-time in a bakery and brings home a few leftover rolls every day.|暑假打工, 去外地打工, 边学习边打工
 申请|shēnqǐng|v|to apply for|我申请了三个学校，现在就等消息了。|I've applied to three schools. Now I'm just waiting to hear.|申请签证, 申请工作, 写申请
 优秀|yōuxiù|adj|outstanding|优秀的老师能让学生喜欢上最难的课。|An outstanding teacher can make students love the hardest subject.|优秀学生, 非常优秀, 优秀作品
 能力|nénglì|n|ability; capability|他解决问题的能力比考试的能力强。|He's better at solving problems than at passing exams.|工作能力, 语言能力, 有能力
@@ -40,7 +40,7 @@ The graduate job fair at a Shanghai university. Two hundred companies, four floo
 律师|lǜshī|n|lawyer|我爸妈都希望我当律师，可我更想做电影。|My parents both want me to be a lawyer, but I'd rather make movies.|当律师, 请律师, 女律师
 翻译|fānyì|v|to translate; translator|这个笑话翻译成英语就不好笑了。|This joke isn't funny any more once it's translated into English.|翻译文章, 当翻译, 翻译成中文
 责任|zérèn|n|responsibility; duty|车是我借给他的，出了事我也有责任。|I lent him the car, so I'm partly responsible for the accident.|有责任, 负责任, 责任很大
-竞争|jìngzhēng|v|to compete; competition|三百个人竞争五个位子，太难了。|Three hundred people competing for five places: that's tough.|竞争很大, 跟他竞争, 竞争工作
+竞争|jìngzhēng|v|to compete; competition|三百个人竞争五个工作机会，太难了。|Three hundred people competing for five jobs: that's tough.|竞争很大, 跟他竞争, 竞争工作
 国际|guójì|adj|international|这条路上有好几所国际学校。|There are several international schools on this road.|国际新闻, 国际机场, 国际公司
 准|zhǔn|adj|accurate; sure|我奶奶看人特别准，第一次见面就知道合不合适。|My grandma's a very good judge of people. She knows at the first meeting whether someone's right.|很准, 说不准, 时间不准
 分数|fēnshù|n|score; grade|分数不能说明一切，可是没有分数也不行。|Grades aren't everything, but you can't do without them either.|考试分数, 分数很高, 看分数
@@ -59,7 +59,7 @@ The graduate job fair at a Shanghai university. Two hundred companies, four floo
 周经理: 我不能替你决定。不过我问你：即使头两年工资很低，天天跑来跑去，你也愿意做吗？|I can't decide for you. But let me ask you something: even if the pay's low for the first two years and you're running around every day, would you still want to do it?
 旁白: 陈雨欣没有马上回答。她想起了父亲的店，想起了那条老街。|Yuxin doesn't answer at once. She thinks of her father's shop, and of that old street.
 陈雨欣: 愿意。就是没有工资，我也会写。|Yes. Even with no pay at all, I'd still write.
-周经理: 那你就知道答案了。在写作方面，你有能力。有能力的人去卖保险，几年以后会后悔的。|Then you know your answer. As far as writing goes, you've got the ability. Someone with that ability who goes to sell insurance will regret it in a few years.
+周经理: 那你就知道答案了。在写作方面，你有能力。你要是去卖保险，几年以后会后悔的。|Then you know your answer. As far as writing goes, you've got the ability. If you go and sell insurance, you'll regret it in a few years.
 林安: 经理，那我呢？我适合干什么？|What about me, Manager Zhou? What am I suited to?
 周经理: 你？你适合先把下周的报告写完。|You? You're suited to finishing next week's report.
 旁白: 三个人都笑了。陈雨欣拿着最后一份简历，走到了晚报的桌子前。|All three laugh. Yuxin takes her last résumé over to the evening paper's table.
@@ -102,17 +102,17 @@ The graduate job fair at a Shanghai university. Two hundred companies, four floo
 在学习，他是最优秀的方面。|在学习方面，他是最优秀的。|The topic goes inside the frame: 在 + topic + 方面.
 拿我说来，早起最难。|拿我来说，早起最难。|The order is fixed: 拿 + example + 来说.
 ## translate
-Even if it's difficult, I won't give up.|即使很难，我也不会放弃。/ 即使很困难，我也不会放弃。/ 就是很难，我也不会放弃。/ 即使再难，我也不会放弃。
+Even if it's difficult, I won't give up.|即使很难，我也不会放弃。/ 即使很困难，我也不会放弃。/ 就是很难，我也不会放弃。/ 即使再难，我也不会放弃。/ 即使困难，我也不会放弃。/ 就算很难，我也不会放弃。
 Take me, for example: I've changed my major twice.|拿我来说，我换了两次专业。/ 拿我来说，我换过两次专业。/ 拿我来说，我就换过两次专业。
-She has a lot of experience in marketing.|她在市场方面很有经验。/ 在市场方面，她很有经验。/ 她在市场方面有很多经验。/ 在市场方面她经验很丰富。
+She has a lot of experience in marketing.|她在市场方面很有经验。/ 在市场方面，她很有经验。/ 她在市场方面有很多经验。/ 在市场方面她经验很丰富。/ 她在市场营销方面很有经验。/ 在市场营销方面，她很有经验。/ 她在营销方面很有经验。
 What do you want to do after you graduate?|你毕业以后想做什么？/ 毕业以后你想干什么？/ 你毕业后想做什么工作？/ 你毕业以后想干什么？
 I don't regret this decision.|我不后悔这个决定。/ 我不后悔做这个决定。/ 对这个决定，我不后悔。
 ## culture
-The exam everyone remembers|The 高考 takes place in early June, over two to four days depending on the province. During it, some cities ban car horns and building work near schools, and drivers offer candidates free rides. For many families it is a huge event, and adults can recite their score decades later. It isn't the only route any more: there are vocational colleges, overseas study and praduate exams. If a friend's younger brother is a senior in high school, "good luck" (高考加油) is welcome. "How did you do?" can wait.
+The exam everyone remembers|The 高考 takes place in early June, over three or four days depending on the province. During it, some cities restrict honking and construction noise near schools, and volunteer drivers offer candidates free rides. For many families it is a huge event, and adults can recite their score decades later. It isn't the only route any more: there are vocational colleges, overseas study and graduate school later on. If a friend's younger brother is a senior in high school, "good luck" (高考加油) is welcome. "How did you do?" can wait.
 ## speak
-Introduce yourself in a job interview: what you study, one strength with an example, and why you want this job.|您好，我叫林安，学的是国际商务。在交流方面，我比较有经验。拿上个月来说，有一位顾客很生气，是我把问题解决的。我想来贵公司，是因为我喜欢把好东西介绍给更多的人。即使工作很忙，我也愿意从基础做起。
+Introduce yourself in a job interview: what you study, one strength with an example, and why you want this job.|您好，我叫林安，学的是国际商务。在交流方面，我比较有经验。拿上个月来说，有一位顾客很生气，是我把问题解决的。我想来贵公司，是因为我喜欢把好东西介绍给更多的人。即使工作很忙，我也愿意从最基础的工作做起。
 ## write
-Email a company to ask about a summer job. Introduce yourself, say why you're suitable, and ask politely whether you can have an interview.|您好！我在网上看到贵公司正在招聘暑假的翻译。我是大学三年级的学生，英语是我的母语，汉语通过了四级考试。去年我在一家公司打过工，对翻译工作很熟悉。不知能否给我一次面试的机会？谢谢！
+Email a company to ask about a summer job. Introduce yourself, say why you're suitable, and ask politely whether you can have an interview.|您好！我在网上看到贵公司正在招聘暑期翻译。我是大学三年级的学生，英语是我的母语，汉语通过了四级考试。去年我在一家公司打过工，对翻译工作很熟悉。不知能否给我一次面试的机会？谢谢！
 ## reading
 title: 李老师的二十个毕业生|Teacher Li's twenty graduates|newspaper column
 每年六月，都有学生来问我：“老师，我应该选什么工作？”我不会算命，所以只能讲讲以前的学生。|Every June students come and ask me, "Sir, what job should I choose?" I can't tell fortunes, so all I can do is tell them about former students.
@@ -134,7 +134,7 @@ title: 李老师的二十个毕业生|Teacher Li's twenty graduates|newspaper co
 - 她没有通过考试|She failed her exams
 + 她发现自己更关心吃的|She found that food was what she cared about
 = 每天都在想中午吃什么……那才是我真正关心的问题.
-? 李老师为什么喜欢换了五次工作的学生说的话？|Why does Teacher Li like what the fifth-job student said?
+? 李老师为什么喜欢换了五次工作的学生说的话？|Why does Teacher Li like what the student who changed jobs five times said?
 + 他没有把失败看成坏事|He doesn't treat failure as a bad thing
 - 他最后很成功|He became very successful
 - 他现在也是老师|He's a teacher now too

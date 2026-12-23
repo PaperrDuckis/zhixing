@@ -4,8 +4,8 @@ Find a deadline and the documents you need
 An email from the international students' office. It's long, it's polite, and somewhere in it is a date that really matters.
 ## words
 办理|bànlǐ|v|to handle; to go through (a procedure)|请在这个月办理居留许可。|Please apply for your residence permit this month.|办理手续, 办理时间
-居留许可|jūliú xǔkě|n|residence permit|居留许可下个月就到期了。|My residence permit runs out next month.|办居留许可
-到期|dàoqī|v|to expire|护照快到期了，要早点儿换。|Your passport's about to expire. Renew it in good time.|什么时候到期
+居留许可|jūliú xǔkě|n|residence permit|居留许可下个月就到期了。|My residence permit expires next month.|办居留许可
+到期|dàoqī|v|to expire|护照快到期了，要早点儿换。|Your passport is about to expire. Renew it early.|什么时候到期
 材料|cáiliào|n|documents; materials|材料不够，今天办不了。|Some documents are missing, so it can't be done today.|准备材料, 交材料
 复印件|fùyìnjiàn|n|photocopy|请带护照和一张复印件。|Please bring your passport and one photocopy.|护照复印件
 截止|jiézhǐ|v|to close (of applications); deadline|报名十二号截止。|Applications close on the twelfth.|截止日期, 截止时间

@@ -1,5 +1,5 @@
 # id | title zh | title en | story episode (what happens) | grammar ids
-f01|声调|The four tones|Alex practises names on the plane with a seatmate|
+f01|声调|The four tones|Alex practices names on the plane with a seatmate|
 f02|声母（一）|Initials I: b p m f d t n l g k h|Sounding out the airport signs|
 f03|声母（二）|Initials II: j q x / zh ch sh r / z c s|Saying 陈雨欣's name correctly|
 f04|韵母|Finals and ü|女 or 努? A mix-up at passport control|
@@ -17,16 +17,16 @@ h1-07|我家有四口人|There are four in my family|陈雨欣 and Alex swap fam
 h1-08|你会开车吗？|Can you drive?|The friends compare what they can and can't do|hui-neng-keyi a-not-a
 h1-09|他在做什么？|What's he doing?|Alex phones 王浩 and everyone is busy|zai-progressive ne-ba
 h1-10|我不太舒服|I don't feel well|Alex catches a cold and stays home from class|bu-mei you-yidianr
-h1-11|昨天你去哪儿了？|Where did you go yesterday?|Recounting a trip to the cinema|le-completed double-object
-h1-12|周末见！|See you at the weekend!|A rainy day changes the weekend plan; new friends, new routine|le-change serial-verbs buyao
+h1-11|昨天你去哪儿了？|Where did you go yesterday?|Recounting a trip to the movies|le-completed double-object
+h1-12|周末见！|See you this weekend!|A rainy day changes the weekend plan; new friends, new routine|le-change serial-verbs buyao
 h2-01|坐地铁|Taking the metro|Alex takes Line 10 alone and boards the wrong way|result-1 prep-2
 h2-02|外卖到了|The delivery is here|Ordering delivery; the rider can't find the building|direction-1 particles-2
-h2-03|试试这条裤子|Try these trousers|Shopping with Sophie|redup-verb redup-adj
+h2-03|试试这条裤子|Try on these pants|Shopping with Sophie|redup-verb redup-adj
 h2-04|这家饭馆不错|This place is good|Dinner out with friends; who pays?|de-manner topic-predicate
 h2-05|哪里疼？|Where does it hurt?|A trip to the clinic and the pharmacy|bie duration
 h2-06|我想请个假|I'd like to ask for leave|Arranging an appointment with 李老师|yinwei-suoyi de-three
 h2-07|你去过吗？|Have you been?|Planning the first trip to Hangzhou|guo haishi-huozhe
-h2-08|我最喜欢打篮球|Basketball is my favourite|Hobbies; Alex joins 王浩's team|bi jiang-le
+h2-08|我最喜欢打篮球|Basketball is my favorite|Hobbies; Alex joins 王浩's team|bi jiang-le
 h2-09|我听错了|I misheard|Alex does the wrong homework|suiran-danshi approx-1
 h2-10|生日快乐|Happy birthday|A surprise party for 陈雨欣|shi-de causative-1
 h2-11|去朋友家做客|Visiting a friend's home|Alex meets 陈叔叔 and brings a gift|zhe haishi-ba
@@ -51,7 +51,7 @@ h3-13|小组作业|The group project|Presentation on city wildlife; nobody has d
 h3-14|动物园|A day at the zoo|Pandas, and Sophie loses her phone|existential-3 degree-1
 h3-15|晚会|The gala|The class puts on a show|xiangdui-prep huozhe-huozhe
 h3-16|第一天上班|First day at work|Internship begins; 刘杰 shows Alex around|separable-verbs prep-3
-h3-17|邻居|The neighbours|Noise, a borrowed spoon, and a friendship|gang-gangcai yihou-houlai
+h3-17|邻居|The neighbors|Noise, a borrowed spoon, and a friendship|gang-gangcai yihou-houlai
 h3-18|北京旅行|A trip to Beijing|Museums, history and a lost suitcase|zhiyou-cai kan-kanjian
 h3-19|怎么了？|What's wrong?|陈雨欣 is unhappy; Alex learns to listen|zhiyao-jiu fixed-3
 h3-20|决定|The decision|Alex is offered a longer internship|compare-2 shi-de-2

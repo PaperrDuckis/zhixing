@@ -1,7 +1,7 @@
 ## a
-scene: The Monday after the dumpling dinner, Mr. Li stops Alex after class. Alex is sure he knows how to read between the lines now.
+scene: The Monday after the dumpling dinner, Professor Li stops Alex after class. Alex is sure he knows how to read between the lines now.
 李老师: 林安，星期六来我家吃饭吧。|Alex, come over for dinner on Saturday.
-林安: 哈哈，谢谢老师。我明白！|Haha, thank you, Mr. Li. I understand!
+林安: 哈哈，谢谢老师。我明白！|Haha, thank you, Professor Li. I understand!
 李老师: 你明白什么？|What do you understand?
 林安: 其实您不是真的请我，对不对？这是中国文化。|You're not actually inviting me, right? It's Chinese culture.
 李老师: ……谁告诉你的？|…Who told you that?
@@ -10,34 +10,34 @@ scene: The Monday after the dumpling dinner, Mr. Li stops Alex after class. Alex
 林安: 嗯……好像是真的？|Um… it seems like you mean it?
 李老师: 当然是真的！有时间，有菜，谁都听得懂。|Of course I mean it! There's a time and there's a dish. Anybody could understand that.
 林安: 我以为我已经懂了……|I thought I'd finally figured it out…
-李老师: 所以，你同意来，还是不同意？|So, do you agree to come, or not?
+李老师: 所以，你来还是不来？|So, are you coming or not?
 林安: 我……我看看吧。|I… I'll have to see.
 李老师: 林安。|Alex.
 林安: 来！五点！我什么都吃！|I'll be there! Five o'clock! I eat anything!
-? 林安以为李老师是什么意思？|What does Alex think Mr. Li means at first?
+? 林安以为李老师是什么意思？|What does Alex think Professor Li means at first?
 - 他想让林安做饭|He wants Alex to cook
 + 他只是说说，不是真的请|He's just saying it and isn't really inviting him
 - 他星期六很忙|He's busy on Saturday
 = 其实您不是真的请我，对不对？ Alex has learned his lesson a little too well.
-? 李老师为什么说谁都听得懂？|Why does Mr. Li say anybody could understand?
+? 李老师为什么说谁都听得懂？|Why does Professor Li say anybody could understand?
 + 他说了时间，也说了吃什么|He gave a time and said what they'd eat
 - 他说得很慢|He spoke slowly
 - 他说了两遍|He said it twice
 = 有时间，有菜，谁都听得懂. A set time and a dish mean the invitation is real.
 ? 星期六林安会做什么？|What will Alex do on Saturday?
-- 请李老师吃饭|Take Mr. Li out to dinner
+- 请李老师吃饭|Take Professor Li out to dinner
 - 在家包饺子|Make dumplings at home
-+ 去李老师家吃饭|Have dinner at Mr. Li's
++ 去李老师家吃饭|Have dinner at Professor Li's
 = 来！五点！ His 我看看吧 only lasted one line.
 ## c
 scene: Chen Yuxin gives Alex some homework: turn Wang Hao down politely, without using the word 不.
 陈雨欣: 一般来说，有三句话最常用。第一句是“我看看吧”。|Generally speaking, there are three really common lines. The first is "I'll see."
-林安: 第二句是“再说吧”，第三句是“今天有点儿难”。|The second is "we'll talk about it later," and the third is "today's a little tough."
+林安: 第二句是“再说吧”，第三句是“这个有点儿难”。|The second is "we'll talk about it later," and the third is "that's a little tough."
 陈雨欣: 对。来，你跟王浩练习一个对话。|Right. OK, practice a conversation with Wang Hao.
 王浩: 林安，借我三百块钱，我一定还！|Alex, lend me three hundred yuan. I'll pay you back, I promise!
 林安: 嗯……我看看吧。|Hmm… I'll see.
 王浩: 好，你看。钱包就在桌子上。|OK, go ahead and see. Your wallet's right there on the table.
-林安: 今天……有点儿难。|Today's… a little tough.
+林安: 这个……有点儿难。|That's… a little tough.
 王浩: 一点儿也不难！比如，你先把钱包打开，然后……|It's not tough at all! For example, you start by opening your wallet, and then…
 林安: 雨欣，他听不懂这种句子！|Yuxin, he doesn't understand sentences like that!
 陈雨欣: 相信我，他什么都听得懂。|Trust me, he understands everything.
@@ -49,13 +49,13 @@ scene: Chen Yuxin gives Alex some homework: turn Wang Hao down politely, without
 - 两百|200 yuan
 + 三百|300 yuan
 = 借我三百块钱. He comes down to 一百 later, and 两百 is what he already owes.
-? 林安说“今天有点儿难”是什么意思？|What does Alex mean by 今天有点儿难?
-- 今天的练习很难|Today's exercise is hard
+? 林安说“这个有点儿难”是什么意思？|What does Alex mean by 这个有点儿难?
+- 这个练习很难|The exercise is hard
 + 他不想借钱|He doesn't want to lend the money
 - 他今天没带钱包|He doesn't have his wallet today
 = It's the third polite "no" on their list. 王浩 pretends to take it literally.
 ? 陈雨欣最后觉得怎么说最好？|What does Chen Yuxin decide works best in the end?
 + 直接说“不”|Just saying no
-- 说“再说吧”|Saying "we'll see"
+- 说“再说吧”|Saying "we'll talk about it later"
 - 什么都别说|Not saying anything
 = 有时候，一个“不”字最清楚.

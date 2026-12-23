@@ -16,9 +16,9 @@ Describe something with two sides: 既…又/也…
 教育|jiàoyù|n|education; to educate|父母的话是孩子最早的教育。|What parents say is a child's earliest education.|教育孩子, 大学教育, 受教育
 教师|jiàoshī|n|teacher (formal)|九月十号是教师节，学生们送来了很多花。|September 10 is Teachers' Day, and the students brought lots of flowers.|小学教师, 教师节, 外语教师
 教授|jiàoshòu|n|professor|这位教授上课从来不带书，全在脑子里。|This professor never brings a book to class. It's all in his head.|大学教授, 李教授, 当教授
-师生|shīshēng|n|teachers and students|全校师生都来看这场比赛了。|All the teachers and students in the school came to watch the match.|师生关系, 全体师生
+师生|shīshēng|n|teachers and students|全校师生都来看这场比赛了。|All the teachers and students in the school came to watch the game.|师生关系, 全体师生
 学院|xuéyuàn|n|college; school (of a university)|音乐学院门口，总能听见有人唱歌。|Outside the music college you can always hear somebody singing.|医学院, 商学院, 学院门口
-本科|běnkē|n|undergraduate course|他本科学的是数学，后来却成了厨师。|He did his degree in math, but ended up as a chef.|本科生, 读本科, 本科四年
+本科|běnkē|n|undergraduate course|他本科学的是数学，后来却成了厨师。|He majored in math in college but ended up as a chef.|本科生, 读本科, 本科四年
 课程|kèchéng|n|course; curriculum|这学期的课程不多，周五没有课。|There aren't many courses this semester, and none on Fridays.|课程表, 新课程, 选课程
 课堂|kètáng|n|classroom (as a setting)|他在课堂上很少说话，下了课却说个不停。|He rarely speaks in class, but after class he never stops.|课堂上, 课堂活动, 课堂讨论
 功课|gōngkè|n|schoolwork; homework|弟弟说功课做完了，可是我一看，一个字都没写。|My brother said he'd done his homework, but when I looked he hadn't written a word.|做功课, 功课很多, 提前做功课
@@ -31,16 +31,16 @@ Describe something with two sides: 既…又/也…
 科学|kēxué|n|science; scientific|不吃早饭减肥，一点儿也不科学。|Skipping breakfast to lose weight isn't scientific at all.|科学家, 学科学, 科学的方法
 共同|gòngtóng|adj|common; joint|我们俩的共同爱好是睡懒觉。|The hobby the two of us share is sleeping in.|共同点, 共同努力, 共同的朋友
 基础|jīchǔ|n|foundation; basics|你有英语基础，学法语会快一些。|You already have a grounding in English, so French will go a bit faster.|打基础, 基础知识, 基础很好
-知识|zhīshi|n|knowledge|他历史知识很丰富，问什么都知道。|He has a wealth of historical knowledge. Ask him anything and he knows it.|学习知识, 知识很多, 专业知识
+知识|zhīshi|n|knowledge|他历史知识很丰富，问什么都知道。|He has a wealth of historical knowledge. Ask him anything and he knows it.|学习知识, 知识丰富, 专业知识
 严格|yángé|adj|strict|教练对我们很严格，迟到一分钟也不行。|Our coach is strict with us. Even one minute late isn't allowed.|严格要求, 严格的老师, 对自己严格
 教学|jiàoxué|n|teaching|这位老师的教学方法很特别，学生都爱听。|This teacher has an unusual way of teaching, and the students love it.|教学楼, 汉语教学, 教学方法
 多么|duōme|adv|how (in exclamations)|多么安静的早晨啊，只有鸟叫的声音。|What a quiet morning! Nothing but birdsong.|多么高兴, 多么重要, 多么漂亮
 感觉|gǎnjué|n|feeling; to feel|我感觉他今天不太高兴，你去问问吧。|I get the feeling he isn't very happy today. Go and ask him.|感觉不错, 什么感觉, 有感觉
-十分|shífēn|adv|very; fully|谢谢您的帮助，我十分感谢。|Thank you for your help. I'm very grateful.|十分重要, 十分高兴, 十分满意
+十分|shífēn|adv|very; fully|对您的帮助，我们十分感谢。|We're very grateful for your help.|十分重要, 十分高兴, 十分满意
 积极|jījí|adj|active; positive|有问题他总是积极地想办法。|When there's a problem he always sets about finding a way around it.|积极参加, 态度积极, 积极的作用
 研究|yánjiū|v|to study; to research|她研究了三天菜谱，做出来还是咸了。|She studied the recipe for three days and it still came out too salty.|研究历史, 做研究, 研究问题
 食堂|shítáng|n|cafeteria|食堂十二点人最多，咱们晚点儿去。|The cafeteria's busiest at twelve. Let's go a bit later.|学生食堂, 去食堂, 食堂的饭菜
-举办|jǔbàn|v|to hold; to put on (an event)|社区每个月举办一次旧书市场。|The neighborhood holds a second-hand book market once a month.|举办晚会, 举办比赛, 成功举办
+举办|jǔbàn|v|to hold; to put on (an event)|社区每个月举办一次旧书市场。|The neighborhood holds a used-book market once a month.|举办晚会, 举办比赛, 成功举办
 家长|jiāzhǎng|n|parent (of a pupil)|放学的时候，学校门口站满了家长。|When school finishes, the gate is packed with parents.|学生家长, 家长会, 跟家长联系
 节|jié|mw|for class periods, sections, batteries|这个手电筒要两节电池。|This flashlight takes two batteries.|一节课, 第三节课, 两节电池
 预习|yùxí|v|to prepare (a lesson) in advance|课文没预习，老师一问我就傻了。|I hadn't prepared the text, so when the teacher asked me I just froze.|预习课文, 预习生词, 提前预习
@@ -49,25 +49,25 @@ Describe something with two sides: 既…又/也…
 院长|yuànzhǎng|n|head of a college or hospital|院长亲自给新同学介绍了学院的历史。|The dean told the new students about the school's history in person.|学院院长, 医院院长, 副院长
 ## story
 院长: 欢迎大家！今天学院举办这个活动，请三位不同国籍的同学，谈谈各自国家的师生关系。第一位，林安。|Welcome, everyone! At today's event three students of different nationalities will talk about how teachers and students get on in their countries. First, Alex Lin.
-林安: 大家好。我先说一句：我只能说我自己上过的学校。美国那么大，我不是美国的代表。|Hello, everyone. Let me say one thing first: I can only talk about the schools I've been to. America's a big place, and I'm not its representative.
+林安: 大家好。我先说一句：我只能说我自己上过的学校。美国那么大，我可代表不了美国。|Hello, everyone. Let me say one thing first: I can only talk about the schools I've been to. America's a big place, and I can't speak for all of it.
 旁白: 下面有人笑了，气氛一下轻松了。|A few people laugh, and the mood lightens at once.
-林安: 我刚来上海的时候，最吃惊的是课堂上很安静。老师问“有没有问题”，没有人说话；可是一下课，十个人围着老师问。|When I first came to Shanghai, what surprised me most was how quiet class was. The teacher would ask, "Any questions?" and nobody spoke. But the moment class ended, ten people would crowd around with questions.
-林安: 跟中国的课堂相比，我以前的课堂更热闹。可是热闹不一定更好。很多人说了很多话，其实没有预习。|Compared with classrooms here, the ones I was used to were livelier. But lively isn't necessarily better. A lot of people did a lot of talking without having done the reading.
+林安: 我刚来上海的时候，最让我吃惊的是课堂上特别安静。老师问“有没有问题”，没有人说话；可是一下课，十个人围着老师问。|When I first came to Shanghai, what surprised me most was how quiet class was. The teacher would ask, "Any questions?" and nobody spoke. But the moment class ended, ten people would crowd around with questions.
+林安: 跟中国的课堂相比，我以前的课堂更热闹。可是热闹不一定就好。很多人说了很多话，其实根本没预习。|Compared with classrooms here, the ones I was used to were livelier. But lively isn't necessarily better. A lot of people did a lot of talking without having done the reading.
 男同学: 那你觉得哪一种更好？|So which do you think is better?
 林安: 两种都有好处。我的李老师既严格，又幽默。他常说：“先说，再说对。”我觉得这句话在哪个国家都有用。|There's something to be said for both. My teacher, Mr. Li, is both strict and funny. He always says, "Speak first, then speak correctly." I think that's useful in any country.
 女同学: 在美国，学生真的可以叫老师的名字吗？|Can students in America really call teachers by their first name?
 林安: 有的可以，有的不行。我有个教授让我们叫他Bob，可是我妈听了很不习惯。她说，叫教授的名字，不如不打招呼。|With some you can, with some you can't. One professor told us to call him Bob, but my mom couldn't get used to it. She said you'd be better off not greeting him at all.
 苏菲: 我来说说法国！我们的教授很少跟学生聊天儿。来中国以后，李老师请我们去他家包饺子，我十分感动。|Let me tell you about France! Our professors hardly ever chat with students. When I came to China, Teacher Li invited us to his home to make dumplings, and I was really touched.
 院长: 我也想问一个问题。大家觉得，师生间最重要的是什么？|I'd like to ask a question too. What do you all think matters most between teachers and students?
-陈雨欣: 我觉得是互相尊重。怎么称呼只是方式，不是区别的关键。|I think it's mutual respect. What you call each other is just a form. It isn't what really makes the difference.
-林安: 我同意。来以前，我研究了很多“中美文化十大区别”那样的文章。来了以后才发现，我跟我爸的区别，比我跟王浩的区别还大。|I agree. Before I came I read a lot of articles like "Ten Differences between Chinese and American Culture". Once I was here I found I have more differences with my dad than with Wang Hao.
+陈雨欣: 我觉得是互相尊重。怎么称呼只是一种习惯，不是最重要的。|I think it's mutual respect. What you call each other is just a custom. It isn't what matters most.
+林安: 我同意。来以前，我研究过很多“中美文化十大区别”这样的文章。来了以后才发现，我跟我爸的区别，比我跟王浩的区别还大。|I agree. Before I came I read a lot of articles like "Ten Differences between Chinese and American Culture". Once I was here I found I have more differences with my dad than with Wang Hao.
 旁白: 大家都笑了，坐在最后一排的王浩站起来挥了挥手。|Everyone laughs. In the back row Wang Hao stands up and waves.
 院长: 说得好！我本来准备了一段总结，听完你们的话，感觉不用说了。|Well said! I'd prepared a few closing words, but after listening to you I don't think I need them.
 王浩: 院长，那是不是可以提前去食堂了？|Then can we go to the cafeteria early, sir?
 旁白: 院长看了看表：“走吧，今天我请。”|The dean looks at his watch. "Come on, then. It's on me today."
 ## check
-? 林安为什么说“我不是美国的代表”？|Why does Alex say he isn't America's representative?
-- 他还不是美国国籍|He isn't yet a US citizen
+? 林安为什么说“我可代表不了美国”？|Why does Alex say he can't speak for America?
+- 他没有美国国籍|He isn't a US citizen
 + 他只能说自己经历过的事|He can only speak from his own experience
 - 他忘了准备报告|He forgot to prepare
 = 我只能说我自己上过的学校。美国那么大.
@@ -85,7 +85,7 @@ Describe something with two sides: 既…又/也…
 - 怎么称呼老师|What you call the teacher
 - 课堂要热闹|A lively classroom
 + 师生互相尊重|Mutual respect
-= 我觉得是互相尊重。怎么称呼只是方式.
+= 我觉得是互相尊重。怎么称呼只是一种习惯.
 ? 林安说他跟爸爸的区别比跟王浩的还大，是什么意思？|What is Alex's point about his dad and Wang Hao?
 - 他跟爸爸关系不好|He doesn't get along with his dad
 + 人和人的区别不只是因为国家|Differences between people aren't only about nationality
@@ -99,13 +99,13 @@ Describe something with two sides: 既…又/也…
 这家店比那家店不如。|这家店不如那家店。/ 这家店没有那家店好。|不如 already compares, so don't add 比.
 跟北京相比，上海很多热。|跟北京相比，上海热得多。/ 跟北京相比，上海热多了。|A big difference is adjective + 得多 or 多了.
 他既会英语，又法语。|他既会英语，又会法语。|既 and 又 each need their own verb or adjective.
-我和他见面互相。|我和他互相见了一面。/ 我和他见了面。|互相 comes before the verb, and 见面 is already mutual, so you rarely need both.
+同学之间应该帮助互相。|同学之间应该互相帮助。|互相 is an adverb, so it goes before the verb, not after it like "each other".
 ## translate
-My cooking isn't as good as my mom's.|我做的菜不如我妈妈做的好吃。/ 我做菜不如我妈妈。/ 我做的饭不如妈妈做的好吃。/ 我做的菜不如妈妈做的。
-Compared with last year, there are more foreign students this year.|跟去年相比，今年的留学生更多。/ 跟去年相比，今年留学生更多了。/ 跟去年相比，今年的留学生多了。
+My cooking isn't as good as my mom's.|我做的菜不如我妈妈做的好吃。/ 我做菜不如我妈妈。/ 我做的饭不如妈妈做的好吃。/ 我做的菜不如妈妈做的。/ 我做的菜不如我妈妈做的。/ 我做的菜没有我妈妈做的好吃。
+Compared with last year, there are more foreign students this year.|跟去年相比，今年的留学生更多。/ 跟去年相比，今年留学生更多了。/ 跟去年相比，今年的留学生多了。/ 跟去年相比，今年留学生更多。/ 和去年相比，今年的留学生更多。
 This course is both interesting and useful.|这门课既有意思又有用。/ 这个课程既有趣又有用。/ 这门课程既有意思，又有用。/ 这门课既有趣又有用。
-What's the difference between these two words?|这两个词有什么区别？/ 这两个词的区别是什么？/ 这两个词语有什么区别？
-Rather than wait here, we'd better walk.|在这儿等，不如走路去。/ 在这儿等不如走着去。/ 与其在这儿等，不如走路去。
+What's the difference between these two words?|这两个词有什么区别？/ 这两个词的区别是什么？/ 这两个词语有什么区别？/ 这两个词有什么不同？/ 这两个词有什么不一样？
+Rather than wait here, we'd be better off walking.|在这儿等，不如走路去。/ 在这儿等不如走着去。/ 与其在这儿等，不如走路去。
 ## culture
 Beware the list of ten differences|"Chinese people are indirect", "Americans are direct": you'll meet both claims within a week, usually from someone who has met six Americans. Region, age, class, job and personality often matter more than nationality. When you want to compare, give a place and a time (在我上过的学校…, 我认识的几位老师…), and ask before you conclude: 你们学校也这样吗？ It's more accurate, and it starts a better conversation than a verdict does.
 ## speak
@@ -118,7 +118,7 @@ title: 三个人的“第一节课”|Three people's first class|student magazin
 阿里，二十四岁，学医|Ali, 24, medicine
 第一节课，教授走进来，全体同学一起站起来说“老师好”。我吓了一跳，也赶紧站起来，结果把桌子上的水弄倒了。后来同学告诉我，中学里常常这样，大学里已经不多了，那位教授今年六十八，他的课才有这个习惯。我现在很喜欢这个开头，感觉大家真的准备好了。|In my first class the professor walked in and everyone stood up and said, "Good morning, sir." I got such a fright that I jumped up too and knocked over the water on my desk. Later my classmates told me that this is common in high school but rare in college now. That professor is sixty-eight, and only his class still does it. I've come to like starting that way. It feels as if everyone really is ready.
 玛丽亚，二十岁，学汉语|Maria, 20, Chinese
-我来以前听说中国老师十分严格，紧张得一夜没睡。没想到，我们的语法老师第一节课讲了四十分钟的笑话，每个笑话里都有一个语法点。下课的时候，我竟然全都记住了。所以，我现在不太相信“某国的老师都怎么样”这种话。|Before I came I'd heard that Chinese teachers were extremely strict, and I was so nervous that I didn't sleep all night. To my surprise, our grammar teacher told jokes for forty minutes in the first class, and every joke had a grammar point in it. By the end I'd actually remembered them all. So these days I don't put much faith in statements like "teachers from such-and-such a country are all…".
+我来以前听说中国老师十分严格，紧张得一夜没睡。没想到，我们的语法老师第一节课讲了四十分钟的笑话，每个笑话里都有一个语法点。下课的时候，我竟然全都记住了。所以，我现在不太相信“某某国家的老师都怎么怎么样”这种话。|Before I came I'd heard that Chinese teachers were extremely strict, and I was so nervous that I didn't sleep all night. To my surprise, our grammar teacher told jokes for forty minutes in the first class, and every joke had a grammar point in it. By the end I'd actually remembered them all. So these days I don't put much faith in statements like "teachers from such-and-such a country are all…".
 金敏，二十二岁，学经济|Kim Min, 22, economics
 跟前面两位同学相比，我的第一节课很平常。老师讲课，我听不懂，旁边的同学看我一直皱着眉，就把她的笔记推到了我这边。她什么也没说。第二天，我给她带了一杯咖啡，也什么都没说。我们就这样成了朋友。知识，我是从课堂上学到的；怎么在这里生活，多半是她教我的。|Compared with the other two, my first class was ordinary. The teacher lectured and I didn't understand. The girl next to me saw me frowning and pushed her notes over to my side. She didn't say a word. The next day I brought her a coffee and didn't say a word either. That's how we became friends. Knowledge I got from class. How to live here I mostly learned from her.
 编辑的话|A word from the editor
@@ -133,14 +133,14 @@ title: 三个人的“第一节课”|Three people's first class|student magazin
 - 中国老师都很幽默|All Chinese teachers are funny
 - 语法很难记住|Grammar is hard to remember
 + 不要用一句话说一个国家的老师|Don't sum up a country's teachers in a sentence
-= 我现在不太相信“某国的老师都怎么样”这种话.
+= 我现在不太相信“某某国家的老师都怎么怎么样”这种话.
 ? 金敏和那个同学是怎么成为朋友的？|How did Kim Min and her classmate become friends?
 + 同学给她看笔记，她送了咖啡|The classmate shared her notes and she brought coffee
-- 她们一起去看电影|They went to the movie theater together
+- 她们一起去看电影|They went to a movie together
 - 老师让她们坐在一起|The teacher sat them together
 = 把她的笔记推到了我这边……第二天，我给她带了一杯咖啡.
 ? 三个人的经历有什么共同点？|What do the three experiences have in common?
 - 都遇到了严格的老师|They all had strict teachers
-+ 都跟来以前想的不太一样，或者有意外|Each held something unexpected
++ 都发生了没想到的事|Something unexpected happened to each of them
 - 都很快听懂了老师的话|They all understood the teacher quickly
 = Standing up, forty minutes of jokes, and silent help from a stranger: none of them had planned for it.

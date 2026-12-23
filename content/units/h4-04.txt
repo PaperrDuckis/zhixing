@@ -12,7 +12,7 @@ Alex presents the survey results to the whole company. He has practiced eight ti
 紧张|jǐnzhāng|adj|nervous; tense|第一次见女朋友的父母，他紧张得一句话都不会说了。|Meeting his girlfriend's parents for the first time, he was so nervous he couldn't get a sentence out.|很紧张, 别紧张, 紧张得睡不着
 听众|tīngzhòng|n|audience; listeners|这个节目的听众大多是开车上班的人。|Most of this program's listeners are people driving to work.|听众很多, 年轻听众
 材料|cáiliào|n|material(s); documents|办银行卡要带什么材料？|What documents do I need to bring to get a bank card?|准备材料, 材料不够, 申请材料
-查看|chákàn|v|to check; to view|老师让我们在学校网站上查看自己的成绩。|The teacher told us to check our results on the school website.|查看邮件, 查看地图, 查看成绩
+查看|chákàn|v|to check; to view|老师让我们在学校网站上查看自己的成绩。|The teacher told us to check our grades on the school website.|查看邮件, 查看地图, 查看成绩
 查找|cházhǎo|v|to look up; to search for|图书馆的电脑可以查找你要的书。|You can look up the book you want on the library computer.|查找资料, 查找问题
 资料|zīliào|n|data; reference material|为了写这篇文章，她查了一个月的资料。|She spent a month on research to write this article.|查资料, 学习资料, 整理资料
 准确|zhǔnquè|adj|accurate|天气预报说三点下雨，真准确，现在正好三点。|The forecast said rain at three. How accurate: it's exactly three now.|不准确, 准确的数字, 发音准确
@@ -20,12 +20,12 @@ Alex presents the survey results to the whole company. He has practiced eight ti
 说明|shuōmíng|v|to explain; to show (that)|他每天都来得最早，说明他很喜欢这份工作。|He's always the first in, which shows he really likes the job.|说明问题, 说明情况, 这说明
 解释|jiěshì|v|to explain|你不用解释了，我知道你不是故意的。|You don't have to explain. I know you didn't mean to.|解释清楚, 解释一下, 听我解释
 举例|jǔlì|v|to give an example|“有意思”有几个意思，老师举例说明了一下。|有意思 has several meanings, and the teacher explained with examples.|举例说明, 举例来说
-例如|lìrú|v|for example|上海有很多老建筑，例如外滩的那些大楼。|Shanghai has many old buildings, such as the ones along the Bund.|例如这个, 例如上海
-例子|lìzi|n|example|这个词怎么用？你给我一个例子吧。|How do you use this word? Give me an example.|举个例子, 好例子, 一个例子
+例如|lìrú|v|for example|上海有很多老建筑，例如外滩的那些大楼。|Shanghai has many old buildings, such as the ones along the Bund.|例如北京, 例如上海
+例子|lìzi|n|example|这个词怎么用？你给我举个例子吧。|How do you use this word? Give me an example.|举个例子, 好例子, 一个例子
 举|jǔ|v|to raise; to cite|会的同学请举手。|Those who know the answer, please put your hands up.|举手, 举个例子, 举起来
-表|biǎo|n|table; chart; form|这张表是按年龄排的，最小的在最上面。|This table is arranged by age, with the youngest at the top.|一张表, 看表, 课程表
+表|biǎo|n|table; chart; form|这张表是按年龄排的，最小的在最上面。|This table is arranged by age, with the youngest at the top.|一张表, 填表, 课程表
 分为|fēnwéi|v|to be divided into|这个考试分为听力、阅读和写作三个部分。|The exam is divided into three parts: listening, reading and writing.|分为两种, 分为三组
-项|xiàng|mw|item (of tasks, rules, statistics)|游泳是我唯一会的一项运动。|Swimming is the only sport I can do.|一项任务, 第一项, 这项工作
+项|xiàng|mw|item (of tasks, rules, statistics)|我会的运动只有一项，就是游泳。|Swimming is the only sport I can do.|一项任务, 第一项, 这项工作
 增加|zēngjiā|v|to increase; to add|学习汉语的人数每年都在增加。|The number of people studying Chinese goes up every year.|增加人数, 增加到, 增加了两倍
 增长|zēngzhǎng|v|to grow; to rise|旅行让我增长了不少见识。|Traveling has broadened my horizons a good deal.|快速增长, 人口增长, 增长得很快
 减少|jiǎnshǎo|v|to reduce; to decrease|医生让他减少喝咖啡的次数。|The doctor told him to cut down on coffee.|减少一半, 减少错误, 人数减少
@@ -44,7 +44,7 @@ Alex presents the survey results to the whole company. He has practiced eight ti
 笑话|xiàohua|n|joke; to laugh at|他讲的笑话只有他自己笑。|The only person who laughs at his jokes is him.|讲笑话, 听笑话, 别笑话我
 汗|hàn|n|sweat|跑完五公里，我全身都是汗。|After running five kilometers I was covered in sweat.|出汗, 一身汗, 擦汗
 口语|kǒuyǔ|n|spoken language|想提高口语，就得多和人聊天儿。|If you want to improve your spoken language, you have to chat with people more.|练口语, 口语考试, 口语很好
-出现|chūxiàn|v|to appear; to arise|他说六点来，可是八点才出现。|He said he'd come at six, but he didn't turn up till eight.|出现问题, 忽然出现, 出现在门口
+出现|chūxiàn|v|to appear; to arise|他说六点来，可是八点才出现。|He said he'd come at six, but he didn't show up till eight.|出现问题, 忽然出现, 出现在门口
 内心|nèixīn|n|heart; inner self|她没说话，可是内心非常高兴。|She said nothing, but inside she was delighted.|内心的想法, 内心紧张
 害羞|hàixiū|adj|shy|小女孩儿很害羞，一直站在妈妈后面。|The little girl was shy and stayed behind her mother the whole time.|别害羞, 有点儿害羞, 害羞地笑
 顺序|shùnxù|n|order; sequence|这几张照片的顺序不对，应该先吃饭后唱歌。|These photos are in the wrong order. Dinner should come before the singing.|按顺序, 顺序不对, 时间顺序
@@ -56,18 +56,18 @@ Alex presents the survey results to the whole company. He has practiced eight ti
 林安: 大家好，我今天要介绍的是……是……|Hello, everyone. What I'd like to present today is… is…
 旁白: 他忽然什么都想不起来了，竟然连第一句话都忘了。手里全是汗。|Suddenly he can't remember a thing. He has actually forgotten even his first sentence. His palms are wet.
 刘杰: 第一页……说第一页！|Page one… Do page one!
-旁白: 这时候，林安想起了李老师的话：“先说，再说对。”|At that moment Alex remembers what Teacher Li always says: "Speak first, then speak correctly."
-林安: 我先讲个笑话吧。我第一次做会议记录的时候，把“两点意见”听成了“下午两点”，让十个人白跑了一趟。|Let me start with a joke. The first time I took the minutes, I heard "two points" as "two o'clock" and got ten people to turn up for nothing.
+旁白: 这时候，林安想起了李老师的话：“先说，再说对。”|At that moment Alex remembers what Professor Li always says: "Speak first, then speak correctly."
+林安: 我先讲个笑话吧。我第一次做会议记录的时候，把“两点意见”听成了“下午两点”，让大家白跑了一趟。|Let me start with a joke. The first time I took the minutes, I heard "two points" as "two o'clock" and got everybody to show up for nothing.
 旁白: 大家都笑了，连周经理也笑了。|Everybody laughs. Even Manager Zhou.
 林安: 所以今天，我对数字特别小心。请看这张表，买保温杯的人分为三种……|So today I'm being especially careful with numbers. Please look at this table. People who buy thermoses fall into three groups…
 林安: 最有意思的是年轻人。去年他们只占百分之十，今年增加到了百分之二十五。|The most interesting group is young people. Last year they made up only ten percent; this year it's up to twenty-five.
 女听众: 你能举个例子吗？年轻人为什么忽然喜欢保温杯了？|Could you give an example? Why do young people suddenly like thermoses?
-林安: 例如我的室友。他是学体育的，以前连水都忘了喝。现在他天天带着保温杯，因为队里的人都带。|My roommate, for example. He's a sports student, and he used to forget even to drink water. Now he carries a thermos every day, because everyone on his team does.
+林安: 例如我的室友。他是学体育的，以前常常连水都忘了喝。现在他天天带着保温杯，因为队里的人都带。|My roommate, for example. He's a sports student, and he often used to forget even to drink water. Now he carries a thermos every day, because everyone on his team does.
 女听众: 确实，我女儿也是这样。谢谢，你解释得很清楚。|That's true, my daughter's the same. Thank you, you explained that very clearly.
 旁白: 报告结束以后，林安低着头走到周经理面前。|After the presentation Alex walks up to Manager Zhou with his head down.
 林安: 经理，对不起，我停了那么长时间，恐怕有一分钟。|Manager Zhou, I'm sorry I stopped for so long. It must have been a minute.
-刘杰: 哪有一分钟？我看了手表，八秒。|A minute? I was looking at my watch. Eight seconds.
-周经理: 八秒，听众以为你在想问题。你的口语不是最流利的，但是资料准确，例子也好。|After eight seconds the audience just thinks you're considering something. Your spoken Chinese isn't the most fluent, but your data is accurate and your examples are good.
+刘杰: 哪有一分钟？我一直看着手表呢，八秒。|A minute? I was looking at my watch. Eight seconds.
+周经理: 才八秒，听众只会以为你在想问题。你的口语不是最流利的，但是资料准确，例子也好。|Only eight seconds? The audience just thinks you're considering something. Your spoken Chinese isn't the most fluent, but your data is accurate and your examples are good.
 林安: 真的？那我下次应该注意什么？|Really? What should I watch out for next time?
 周经理: 忘了词，就停一下，喝口水，别说“对不起”。还有，笑话留着，下次还可以用。|If you forget your words, pause and take a sip of water. Don't say sorry. And keep the joke. You can use it again.
 ## check
@@ -76,7 +76,7 @@ Alex presents the survey results to the whole company. He has practiced eight ti
 - 他说错了一个重要的数字|He got an important figure wrong
 + 他把要说的话忘了|He forgot what he was going to say
 = 他忽然什么都想不起来了，竟然连第一句话都忘了.
-? 林安怎么让自己放松下来？|How does Alex get himself going again?
+? 林安怎么让自己放松下来？|How does Alex get himself to relax?
 + 讲了一个自己的笑话|He tells a joke about himself
 - 请刘杰替他讲|He asks Liu Jie to take over
 - 出去喝了一杯水|He goes out for a glass of water
@@ -103,42 +103,42 @@ Alex presents the survey results to the whole company. He has practiced eight ti
 ## fix
 他忙得连吃饭没有时间。|他忙得连吃饭的时间都没有。|连 needs 都 or 也 before the verb: 连…都没有.
 人数从十个增加了二十个，现在有二十个。|人数从十个增加到了二十个，现在有二十个。|增加到 gives the new total. 增加了 gives the amount added.
-我竟然每天八点上班。|我每天八点上班。/ 我竟然八点就上班了！|竟然 marks something you didn't expect. A daily routine isn't a surprise.
+竟然他忘了自己的生日。|他竟然忘了自己的生日。|竟然 is an adverb: it goes after the subject, right before the verb.
 老师解释我这个词。|老师给我解释了这个词。/ 老师给我解释这个词。|You explain something 给 someone. 解释 can't take the person as its object.
 ## translate
-He didn't even say goodbye.|他连再见都没说。/ 他连再见也没说。/ 他连“再见”都没说。
-I'm afraid we don't have enough time.|恐怕我们的时间不够。/ 我们的时间恐怕不够。/ 恐怕时间不够了。/ 恐怕我们没有足够的时间。
+He didn't even say goodbye.|他连再见都没说。/ 他连再见也没说。/ 他连“再见”都没说。/ 他甚至没说再见。
+I'm afraid we don't have enough time.|恐怕我们的时间不够。/ 我们的时间恐怕不够。/ 恐怕时间不够了。/ 恐怕我们没有足够的时间。/ 我们恐怕没有足够的时间。/ 恐怕我们时间不够。
 Can you give me an example?|你能给我举个例子吗？/ 你能举个例子吗？/ 可以举个例子吗？/ 能不能举个例子？
-The number of customers has increased to three hundred.|顾客增加到了三百个。/ 顾客的人数增加到了三百。/ 顾客人数增加到了三百人。/ 顾客增加到三百人了。
+The number of customers has increased to three hundred.|顾客增加到了三百个。/ 顾客的人数增加到了三百。/ 顾客人数增加到了三百人。/ 顾客增加到三百人了。/ 顾客数量增加到了三百。/ 顾客数量增加到了三百人。
 This hotel really is very convenient.|这家宾馆确实很方便。/ 这个宾馆确实很方便。/ 这家酒店确实很方便。
 ## culture
-Being modest about it|You'll often hear a Chinese presenter open with 讲得不好的地方，请大家多多指教, roughly "do put me right where I go wrong". It is a courtesy, not a confession, and nobody will take it as proof that you're unprepared. Younger presenters and people in start-ups may skip it. What tends to go down badly is apologizing again and again in the middle. One polite line at the start and a clear 谢谢大家 at the end are enough.
+Being modest about it|You'll often hear a Chinese presenter open with 讲得不好的地方，请大家多多指教, roughly "please correct me wherever I go wrong". It is a courtesy, not a confession, and nobody will take it as proof that you're unprepared. Younger presenters and people in start-ups may skip it. What tends to go down badly is apologizing again and again in the middle. One polite line at the start and a clear 谢谢大家 at the end are enough.
 ## speak
-Open a two-minute presentation on how students at your university use their phones. Greet the audience, say how many parts there are, and give one figure and one example.|大家好，今天我想介绍一下大学生用手机的情况。我的报告分为两个部分：什么时候用，用来做什么。调查说明，百分之八十的学生起床以后第一件事就是看手机。举个例子，我的室友连刷牙的时候都在看视频。
+Open a two-minute presentation on how students at your university use their phones. Greet the audience, say how many parts there are, and give one figure and one example.|大家好，今天我想介绍一下大学生用手机的情况。我的报告分为两个部分：什么时候用，用来做什么。根据一项调查，百分之八十的学生起床以后第一件事就是看手机。举个例子，我的室友连刷牙的时候都在看视频。
 ## write
-A friend is terrified about a speech tomorrow. Write a short message of encouragement with one concrete tip.|别紧张！你准备得那么详细，肯定没问题。上去以后先深吸一口气，慢慢说。要是忘了词，就停一下，喝口水，听众根本看不出来。我对你有信心，明天等你的好消息！
+A friend is terrified about a speech tomorrow. Write a short message of encouragement with one concrete tip.|别紧张！你准备得那么详细，肯定没问题。上台以后先深吸一口气，慢慢说。要是忘了词，就停一下，喝口水，听众根本看不出来。我对你有信心，明天等你的好消息！
 ## reading
 title: 一上台就忘词，怎么办？|I forget everything on stage. What can I do?|advice column
-李老师：|Dear Teacher Li,
+李老师：|Dear Professor Li,
 您好！我是大学二年级的学生。平时聊天儿，我的口语还可以，可是一做报告就出问题。上个星期，我准备了整整三天，连开玩笑的地方都写好了。没想到一上台，我看见下面那么多人，竟然连题目都忘了。我站在那儿，脸红得像西红柿，最后只好拿着纸念。下个月我还要参加演讲比赛，我现在一点儿信心都没有，恐怕又会失败。我是不是太害羞了，不适合做这种事？|I'm a second-year student. My spoken language is fine when I'm chatting, but presentations always go wrong. Last week I prepared for three whole days; I'd even written in where to make a joke. Then I got up there, saw all those people, and actually forgot the title. I stood there with a face as red as a tomato, and in the end I had to read from my notes. Next month I'm in a speech contest. I have no confidence at all and I'm afraid I'll fail again. Am I just too shy for this sort of thing?
 一个紧张的学生|A nervous student
 紧张的同学：|Dear Nervous,
 你好！先告诉你一件事：我教了二十年书，每年第一节课以前，手心还是会出汗。所以，紧张不说明你不行，只说明你很重视这件事。|First, let me tell you something: I've been teaching for twenty years, and before the first class of every year my palms still sweat. So being nervous doesn't mean you're no good. It only means that this matters to you.
 我给你三个办法。|Here are three things to try.
 第一，别把每个字都写下来。你背的是文章，一个字忘了，后面就全忘了。你应该只记顺序：先说什么，再说什么，每个部分举什么例子。|One: don't write out every word. If you memorize an essay and lose one word, you lose everything after it. Just remember the order: what comes first, what comes next, and which example goes with each part.
-第二，第一句话说慢一点儿。最紧张的时候就是开始的三十秒，过了这三十秒，你的声音会自己稳下来。|Two: say your first sentence slowly. The worst part is the first thirty seconds. Once you're past them, your voice will settle by itself.
+第二，第一句话说慢一点儿。最紧张的时候就是刚开始的三十秒，过了这三十秒，你的声音会自己稳下来。|Two: say your first sentence slowly. The worst part is the first thirty seconds. Once you're past them, your voice will settle by itself.
 第三，在听众里找一个常常点头的人，看着他说。你会觉得不是在做报告，而是在跟一个朋友聊天儿。|Three: find someone in the audience who nods a lot and talk to them. It'll feel less like giving a speech and more like chatting with a friend.
 做到这三点还不够，最重要的是多练。先对着镜子练，再讲给一两个朋友听，最后在空教室里大声讲一遍。每多讲一次，你的自信就会增加一点儿。|Those three things aren't enough by themselves. What matters most is practice. Start in front of a mirror, then try it on a friend or two, and finally do it out loud in an empty classroom. Every time you do it, your confidence will grow a little.
 忘了词怎么办？停下来，喝口水。你觉得过了很久，其实听众恐怕连水杯都没看见。|What if you do forget your words? Stop and take a sip of water. It'll feel like forever to you, but the audience probably won't even notice the glass.
 至于害羞，我认识的好老师里，至少有一半小时候都很害羞。比赛加油，别忘了告诉我结果！|As for being shy, at least half the good teachers I know were shy as children. Good luck in the contest, and don't forget to tell me how it goes!
-李老师|Teacher Li
+李老师|Professor Li
 ## readcheck
 ? 这个学生的主要问题是什么？|What is the student's main problem?
 - 他的口语不好|His spoken language is poor
 + 他一上台就紧张，会忘词|He gets nervous on stage and forgets his words
 - 他没有时间准备|He has no time to prepare
 = 平时聊天儿，我的口语还可以，可是一做报告就出问题. He prepared for three days.
-? 李老师为什么说自己手心出汗的事？|Why does Teacher Li mention his own sweaty palms?
+? 李老师为什么说自己手心出汗的事？|Why does Professor Li mention his own sweaty palms?
 + 他想说明紧张很正常|To show that nerves are normal
 - 他身体不太舒服|He isn't well
 - 他不想再当老师了|He doesn't want to teach any more
@@ -148,7 +148,7 @@ title: 一上台就忘词，怎么办？|I forget everything on stage. What can 
 - 听众看得见你的纸|The audience can see your notes
 + 忘了一个字，后面就都忘了|Forget one word and the rest goes too
 = 你背的是文章，一个字忘了，后面就全忘了.
-? 李老师让他看着谁说？|Who does Teacher Li tell him to look at while speaking?
+? 李老师让他看着谁说？|Who does Professor Li tell him to look at while speaking?
 - 第一排的老师|The teachers in the front row
 + 一个常常点头的听众|A listener who nods a lot
 - 他最好的朋友|His best friend

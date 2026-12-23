@@ -3,7 +3,7 @@ scene: March 1, lunchtime. Alex stops by 老张面馆 for the first time since t
 张阿姨: 小林！好长时间没见了！快要开学了吧？|Young Lin! It's been ages! School's about to start, isn't it?
 林安: 明天就开学。阿姨，您累不累？|Tomorrow. Are you tired, Auntie?
 张阿姨: 不累！在家休息，有时候没意思，还是开店好。|Not at all! Sitting around at home gets boring sometimes. I'd rather have the place open.
-林安: 我经常想您的面，所以自己做了一次。|I kept thinking about your noodles, so I made some myself.
+林安: 我经常想吃您的面，所以自己做了一次。|I kept craving your noodles, so I made some myself.
 张阿姨: 你自己做的？怎么样？|You made them yourself? How were they?
 林安: 虽然不好看，但是……也不好吃。|They didn't look good, but… they didn't taste good either.
 张阿姨: 你高中的时候没学过做饭吗？|Didn't you learn to cook in high school?
@@ -33,7 +33,7 @@ scene: Registration day for new international students. A nervous newcomer turns
 林安: 我不是老师，我也是外国学生。|I'm not a professor. I'm an international student too.
 新同学: 真的？你从小就说汉语吧？|Really? You must have grown up speaking Chinese.
 林安: 不是，我是中学的时候开始学的。|No, I started in middle school.
-新同学: 我希望以后也能那样说汉语。|I hope I can speak it like that someday.
+新同学: 我希望以后也能像你那样说汉语。|I hope I can speak it like you someday.
 林安: 能！去年九月，我去饭馆点了一个饺子。|You will! Last September I went to a restaurant and ordered one dumpling.
 新同学: 一个？为什么就点一个？|One? Why only one?
 林安: 我说错了。没关系，先说，再说对！|I said it wrong. That's OK. Speak first, then get it right!

@@ -15,7 +15,7 @@ Pudong Airport, a September morning, two years after Alex landed here with a sui
 降落|jiàngluò|v|to land|飞机安全降落以后，孩子们都鼓起掌来。|When the plane landed safely, all the children started clapping.|飞机降落, 准备降落
 使馆|shǐguǎn|n|embassy|护照丢了要先报警，再去使馆补办。|If you lose your passport, report it to the police first, then go to the embassy for a new one.|美国大使馆, 去使馆办签证
 公共|gōnggòng|adj|public|公共场所请不要抽烟。|Please don't smoke in public places.|公共交通, 公共汽车, 公共厕所
-距离|jùlí|n|distance; (v) to be … away from|从这里到医院的距离，走路只要五分钟。|The hospital is only five minutes' walk from here.|保持距离, 距离很近
+距离|jùlí|n|distance; (v) to be … away from|从这里到医院的距离不到五百米，走路就行。|It's less than five hundred meters from here to the hospital. You can just walk.|保持距离, 距离很近
 入|rù|v|(formal) to enter; to join|非工作人员请勿入内。|No entry except for staff.|入口, 入学, 进入, 入睡
 将要|jiāngyào|adv|(written) will; be about to|这座老桥将要在年底重新开放。|This old bridge is due to reopen at the end of the year.|将要开始, 将要离开
 前后|qiánhòu|n|around (a time); before and after|春节前后，机票往往贵一倍。|Plane tickets tend to be twice as expensive around Spring Festival.|国庆前后, 前后一共
@@ -29,7 +29,7 @@ Pudong Airport, a September morning, two years after Alex landed here with a sui
 郊区|jiāoqū|n|suburbs; outskirts|他们搬到郊区以后，每天多睡一个小时，也多坐一个小时地铁。|Since moving to the suburbs, they've slept an hour more a day and spent an hour more on the subway.|住在郊区, 郊区的房子
 交警|jiāojǐng|n|traffic police officer|下大雨那天，十字路口的交警站了整整六个小时。|On the day of the downpour, the traffic officer stood at the intersection for a full six hours.|一位交警, 女交警
 办理|bànlǐ|v|to handle; to go through (procedures)|退房请到一楼办理，十二点以前。|Please check out on the first floor before noon.|办理登机, 办理手续
-城|chéng|n|city; city wall; (苏州城, 城里)|城里的房子虽然小，可是楼下什么都有。|Apartments in the city are small, but there's everything right downstairs.|城市, 城外, 进城
+城|chéng|n|city; city wall (苏州城, 城里)|城里的房子虽然小，可是楼下什么都有。|Apartments in the city are small, but there's everything right downstairs.|城市, 城外, 进城
 拉|lā|v|to pull|门上写着“拉”，可是他每次都推。|The sign on the door says "Pull," but he pushes every time.|拉行李箱, 拉开门, 拉着手
 另|lìng|pron|another; the other|一只袜子找到了，另一只还在洗衣机里。|One sock's turned up. The other one's still in the washing machine.|另一个, 另一边, 另有安排
 片|piàn|mw|for thin pieces; for stretches (of land, sky)|飞机下面是一片绿色的田。|Below the plane was a stretch of green fields.|一片面包, 两片药, 一片云
@@ -55,17 +55,17 @@ Pudong Airport, a September morning, two years after Alex landed here with a sui
 陈雨欣: 护照、登机牌、手机充电器，都带了吗？我提醒你三遍了。|Passport, boarding pass, charger. Got them all? I've reminded you three times.
 林安: 都带了。你呢，陈记者，今天不上班吗？|I've got everything. What about you, Reporter Chen? Aren't you working today?
 陈雨欣: 上班。我跟主编说，今天要去机场采访一位外国人。|I am. I told my editor I was going to the airport to interview a foreigner.
-广播: 乘坐ZX803航班前往芝加哥的乘客，请到七号门登机。|Passengers on flight ZX803 to Chicago, please proceed to Gate 7 for boarding.
-王浩: 行了，快进去吧！我最讨厌机场了，每次来都不得不哭。|Okay, get going! I hate airports. Every time I come I end up having no choice but to cry.
+广播: 乘坐ZX803航班前往芝加哥的乘客，请尽快通过安检，到七号登机口准备登机。|Passengers on flight ZX803 to Chicago, please go through security as soon as possible and proceed to Gate 7.
+王浩: 行了，快进去吧！我最讨厌机场了，每次来，没有一次不哭的。|Okay, get going! I hate airports. There hasn't been one time I came here and didn't cry.
 旁白: 就在这时，后面忽然传来一个声音。一个刚到上海的美国女孩儿，正举着手机，跟工作人员说话。|Just then, a voice comes from behind them. An American girl who's just arrived in Shanghai is holding up her phone and talking to a staff member.
 女孩儿: 你好，我想……我想吻你！|Hello, I'd like… I'd like to kiss you!
 工作人员: ……什么？|… What?
-林安: 她想说的是“我想问你”。问，第四声。没关系，两年前，我跟人家说我有一只兔子，在我肚子里。|She means "I want to ask you." 问, fourth tone. Don't worry about it. Two years ago I told somebody I had a rabbit in my stomach.
+林安: 她想说的是“我想问你”。问，第四声。没关系，两年前，我想说“肚子饿了”，结果说成了“兔子饿了”。|She means "I want to ask you." 问, fourth tone. Don't worry about it. Two years ago I meant to say my stomach was hungry, and I said my rabbit was hungry.
 女孩儿: 你的中文太好了！你在这儿学了多久？|Your Chinese is amazing! How long have you been learning here?
 林安: 两年。前后加起来，说错的话可能有一万句。没有一个字不是说错以后才学会的。|Two years. All told, I've probably said ten thousand things wrong. There isn't a single word I didn't learn by getting it wrong first.
 女孩儿: 那……我应该先做什么？|So… what should I do first?
 林安: 先去学校门口那家老张面馆。千万别说“少辣”。然后，先说，再说对。|Go to Lao Zhang's Noodles, by the campus gate. And whatever you do, don't say "not too spicy." After that, speak first, then speak correctly.
-旁白: 林安转过身，往安检口走去。走了几步，他又回头，看见王浩正撑着那把黑色的伞，在大厅里向他挥手。|Alex turns and heads for security. A few steps on, he looks back. In the middle of the hall, Wang Hao has opened the black umbrella and is waving it at him.
+旁白: 林安转过身，往安检口走去。走了几步，他又回头，看见王浩正撑着那把黑色的伞，在大厅里向他挥手。|Alex turns and heads for security. A few steps on, he looks back. In the middle of the hall, Wang Hao has opened the black umbrella and is waving to him.
 王浩: 林安！外面又没下雨！你别哭了！|Alex! It isn't even raining! Stop crying!
 林安: 我没哭！……明年秋天见！|I'm not crying! … See you next fall!
 ## check
@@ -104,25 +104,25 @@ Pudong Airport, a September morning, two years after Alex landed here with a sui
 他会说汉语，并且他不会写汉字。|他会说汉语，但是不会写汉字。/ 他会说汉语，并且会写汉字。|并且 adds something in the same direction. For a contrast, use 但是.
 等你到了，再我给你打电话。|等你到了，我再给你打电话。|再 is an adverb: it follows the subject 我.
 ## translate
-I had no choice but to take the subway.|我不得不坐地铁。/ 我只好坐地铁。/ 我不得不坐地铁了。/ 我不得不乘地铁。
+I had no choice but to take the subway.|我不得不坐地铁。/ 我只好坐地铁。/ 我不得不坐地铁了。/ 我不得不乘地铁。/ 我没办法，只好坐地铁。
 There's no one here who doesn't know her.|这儿没有人不认识她。/ 这里没有人不认识她。/ 这儿没有一个人不认识她。/ 这儿谁都认识她。
 Whatever you do, don't forget your passport.|千万别忘了带护照。/ 千万别忘了护照。/ 你千万别忘了带护照。/ 千万不要忘了带护照。
 Let's talk once you've gotten used to it.|等你适应了，我们再聊。/ 等你习惯了我们再谈。/ 等你适应了我们再说。/ 等你适应以后，我们再谈。
-She even remembered the name of my dog.|她甚至记得我的狗叫什么名字。/ 她甚至还记得我家狗的名字。/ 她甚至连我的狗叫什么都记得。/ 她甚至记得我的狗的名字。
+She even remembered the name of my dog.|她甚至记得我的狗叫什么名字。/ 她甚至还记得我家狗的名字。/ 她甚至连我的狗叫什么都记得。/ 她甚至记得我的狗的名字。/ 她甚至还记得我的狗的名字。/ 她甚至记得我家狗的名字。/ 她甚至连我的狗的名字都记得。
 ## culture
 The airport goodbye|Seeing someone off (送别) is a serious business. Family or friends may ride an hour each way just to stand at security with you, and there's often one last bag of food you didn't ask for. People don't always hug, and few say "I'll miss you" out loud. Listen instead for 到了发个信息, 路上小心, and 多吃点儿: that's where the feeling goes. Reply when you land. It's the part everyone's waiting for.
 ## speak
 You're the experienced one now. A new international student at your school asks for three pieces of advice about living in a Chinese-speaking city. Give them in under a minute, at least one with 千万.|欢迎你！第一，千万别等到自己说得好才开口，那就永远开不了口。第二，找一家小店，每个星期都去，老板会成为你最好的老师。第三，要是说错了，先笑，别人也就笑了。另外，出门一定要带伞，千万别借给王浩。
 ## write
-Write a message to send when your plane lands: you've arrived safely, one thing you already miss, and when you'll see them again.|我到了，一切顺利。转机的时候差点儿没赶上，跑得一身汗。刚才我在机场跟人说“不好意思”，说完才想起来，这里没有人听得懂。已经开始想你们了，也想那碗多辣的面。等春天前后有时间，我就回来看你们。
+Write a message to send when your plane lands: you've arrived safely, one thing you already miss, and when you'll see them again.|我到了，一切顺利。转机的时候差点儿没赶上，跑得一身汗。刚才我在机场跟人说“不好意思”，说完才想起来，这里没有人听得懂。已经开始想你们了，也想那碗多辣的面。春节前后要是有时间，我就回去看你们。
 ## reading
 title: 飞机上的座位12A|Seat 12A|journal
 这是我第三本绿色笔记本的第一页。飞机刚刚起飞，窗外全是云，一片一片的，像陈叔叔倒茶时的热气。|This is the first page of my third green notebook. The plane's just taken off, and outside the window it's all clouds, drift after drift of them, like the steam when Uncle Chen pours tea.
-过安检的时候，工作人员指着我的箱子问：“这里面是什么？”我说：“三罐茶叶，八个馒头，半瓶辣椒酱，还有一袋花生糖。”他看了我一眼，笑了：“你家里人给装的吧？”我本来想说不是，不知道为什么，说出来的却是：“对，家里人。”|At security the officer pointed at my suitcase and asked, "What's in here?" "Three tins of tea," I said, "eight steamed buns, half a jar of chili sauce, and a bag of peanut candy." He glanced at me and smiled. "Your family packed that for you, didn't they?" I meant to say no. I don't know why, but what came out was, "Yes, my family."
+过安检的时候，工作人员指着我的箱子问：“这里面是什么？”我说：“三罐茶叶，八个馒头，一包干辣椒，还有一袋花生糖。”他看了我一眼，笑了：“你家里人给装的吧？”我本来想说不是，不知道为什么，说出来的却是：“对，家里人。”|At security the officer pointed at my suitcase and asked, "What's in here?" "Three tins of tea," I said, "eight steamed buns, a pack of dried chilies, and a bag of peanut candy." He glanced at me and smiled. "Your family packed that for you, didn't they?" I meant to say no. I don't know why, but what came out was, "Yes, my family."
 两年前，我也坐在靠窗的座位上，城市的灯光一点儿一点儿变大。那时候我最怕的是说错。现在我想了想，这两年里最好的事，没有一件不是从说错开始的：叫错了马女士，认识了一位朋友；听错了“两点”，学会了开会；甚至那碗太辣的面，也是因为我没说清楚。|Two years ago I had a window seat, too, and I watched the city's lights grow little by little. What I was most afraid of then was getting something wrong. Thinking about it now, there isn't one good thing in these two years that didn't start with a mistake. I got Ms. Ma's name wrong and made a friend. I misheard 两点 and learned how to run a meeting. Even that bowl of noodles that was too spicy came from my not being clear.
 背包里有三样东西，我不知道回国以后怎么跟人解释：一把上海老街上的钥匙，一篇说朋友“很好吃”的作文，还有一张面馆的菜单，背面写满了大家的名字。张阿姨写的是：“多辣，已记住。”爸爸大概会问，这些东西有什么用。我得好好想一想，应该从哪儿讲起。|There are three things in my backpack that I don't know how I'll explain back home: a key from an old street in Shanghai, an essay that says my friend is "delicious," and a menu from the noodle place with everyone's names all over the back. Auntie Zhang wrote: "Extra spicy. Noted." Dad will probably ask what any of this is good for. I'll have to think about where to begin.
 我还没适应这个安静的座位。没有王浩的歌声，没有楼上孩子的脚步声，也没有人喊“小林，吃饭了”。|I'm not used to this quiet seat yet. There's no Wang Hao singing, no kids' footsteps upstairs, nobody shouting, "Alex, dinner!"
-“小伙子，借过一下，我坐里面……哎，你是不是那个，兔子？”|"Excuse me, young man, I'm in the… Wait, aren't you the one with the rabbit?"
+“小伙子，你旁边没人吧？我那边太吵了，想换过来坐……哎，你是不是那个，兔子？”|"Young man, nobody's sitting next to you, right? It's so noisy where I am that I'd like to move over here… Wait, aren't you the one with the rabbit?"
 我抬起头，差一点儿把笔掉在地上。是马女士。|I looked up and nearly dropped my pen. It was Ms. Ma.
 “马女士！”这一次，第三声，一点儿也没错。|"Ms. Ma!" Third tone this time, and not a hair off.
 她坐下来，从包里拿出两个苹果，递给我一个，说：“飞机还得飞十四个小时呢。来，慢慢说，这两年，你都去哪儿了？”|She sat down, took two apples from her bag, handed me one and said, "We've got another fourteen hours to go. Come on, take your time. Where have you been these two years?"

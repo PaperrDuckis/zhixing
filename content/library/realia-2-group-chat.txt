@@ -16,8 +16,8 @@ title: 汉语二班群（8人）|Chinese Class 2 (8 people)|group chat
 美英：我不能吃辣的，有没有别的饭馆？|Miyoung: I can't eat spicy food. Is there somewhere else?
 小文：火锅也有不辣的，白色的汤，很好喝。|Xiao Wen: Hot pot doesn't have to be spicy. There's a white broth that's really good.
 美英：那行！|Miyoung: That's fine, then!
-大山：六点我还没下课，六点半行吗？|Dashan: I'm still in class at six. Would half past be OK?
-苏菲：行，那就六点半。|Sophie: Sure, half past six then.
+大山：六点我还没下课，六点半行吗？|Dashan: I'm still in class at six. Would six thirty be OK?
+苏菲：行，那就六点半。|Sophie: Sure, six thirty then.
 小文：在哪家？学校里面的还是地铁站旁边的？|Xiao Wen: Which one? The one on campus or the one by the metro?
 苏菲：地铁站旁边的，学校里面的今天休息。|Sophie: The one by the metro. The campus one's closed today.
 大山：谁买蛋糕？|Dashan: Who's buying the cake?
@@ -28,7 +28,7 @@ title: 汉语二班群（8人）|Chinese Class 2 (8 people)|group chat
 ## readcheck
 ? 他们最后几点吃饭？|What time are they eating in the end?
 - 六点|Six
-+ 六点半|Half past six
++ 六点半|Six thirty
 - 七点|Seven
 = 大山 is in class at six, so 苏菲 says 那就六点半.
 ? 他们去哪家火锅店？|Which hot pot place are they going to?

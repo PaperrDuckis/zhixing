@@ -22,22 +22,22 @@ Stack up advantages with 不仅/不光…还/而且…
 作用|zuòyòng|n|function; effect|这个按钮有什么作用？我一直没敢按。|What does this button do? I've never dared press it.|有作用, 起作用, 重要作用
 图片|túpiàn|n|picture; image|孩子还不认字，光看图片就能讲出一个故事。|The child can't read yet, but he can tell a whole story just from the pictures.|一张图片, 发图片, 广告图片
 幅|fú|mw|for paintings and pictures|客厅里挂着一幅画，是他女儿画的。|There's a painting on the living-room wall that his daughter did.|一幅画, 这幅图, 两幅地图
-演员|yǎnyuán|n|actor; actress|这个演员我见过，可是想不起来他叫什么。|I've seen this actor before, but I can't think what he's called.|电影演员, 有名的演员, 当演员
+演员|yǎnyuán|n|actor; actress|这个演员我见过，可是想不起来他叫什么。|I've seen this actor before, but I can't remember his name.|电影演员, 有名的演员, 当演员
 幽默|yōumò|adj|humorous|老师很幽默，上她的课从来不想睡觉。|The teacher is funny; nobody ever feels sleepy in her class.|幽默的人, 说话幽默, 很幽默
 棒|bàng|adj|great; excellent|你这个蛋糕做得太棒了，能教教我吗？|This cake you made is amazing. Could you teach me?|太棒了, 真棒, 身体很棒
 词语|cíyǔ|n|word; expression|这篇课文里有十五个新词语。|There are fifteen new words in this text.|新词语, 写词语, 词语练习
 文字|wénzì|n|written words; script|图片下面有一行文字，你念给我听。|There's a line of text under the picture. Read it to me.|文字说明, 一段文字, 中国文字
 普遍|pǔbiàn|adj|widespread; common|在上海，用手机付钱已经非常普遍了。|Paying by phone is already extremely common in Shanghai.|很普遍, 普遍认为, 普遍的问题
-多样|duōyàng|adj|diverse; varied|这家食堂的早饭很多样，中式西式都有。|Breakfast at this cafeteria is varied, with both Chinese and Western food.|多种多样, 内容多样
+多样|duōyàng|adj|diverse; varied|食堂的早饭多种多样，包子、面条儿、面包都有。|Breakfast at the cafeteria is varied: there are steamed buns, noodles and bread.|多种多样, 内容多样
 推出|tuīchū|v|to launch; to bring out|这家奶茶店每个月都推出一种新口味。|This milk tea shop brings out a new flavor every month.|推出新商品, 刚推出, 推出活动
 牌子|páizi|n|brand; sign|你这双鞋是什么牌子的？穿着舒服吗？|What brand are those shoes? Are they comfortable?|有名的牌子, 什么牌子, 老牌子
 牌|pái|n|sign; plate; playing cards|过年的时候，一家人坐在一起打牌。|At New Year the whole family sits down to play cards.|打牌, 门牌, 车牌
 丰富|fēngfù|adj|rich; abundant|他经验丰富，问他准没错。|He's very experienced. You can't go wrong asking him.|内容丰富, 经验丰富, 丰富的菜
-难忘|nánwàng|adj|unforgettable|第一次看见大海，是我最难忘的一天。|The day I first saw the sea is one I'll never forget.|难忘的一天, 非常难忘, 难忘的旅行
+难忘|nánwàng|adj|unforgettable|第一次看见大海的那天，是我最难忘的一天。|The day I first saw the sea is one I'll never forget.|难忘的一天, 非常难忘, 难忘的旅行
 有效|yǒuxiào|adj|effective; valid|记生词最有效的办法是多用。|The most effective way to learn new words is to use them a lot.|有效的办法, 很有效, 有效日期
 有趣|yǒuqù|adj|interesting; fun|他把很普通的事情也能讲得很有趣。|He can make even quite ordinary things sound interesting.|有趣的人, 有趣的故事, 很有趣
 好笑|hǎoxiào|adj|funny; ridiculous|我摔了一跤，有什么好笑的？|I fell over. What's so funny about that?|很好笑, 不好笑, 好笑的事
-笨|bèn|adj|stupid; clumsy|我手很笨，包的饺子一煮就开。|I'm clumsy with my hands. My dumplings come apart as soon as they're boiled.|太笨了, 不笨, 笨办法
+笨|bèn|adj|stupid; clumsy|我手很笨，包的饺子一煮就破。|I'm clumsy with my hands. My dumplings come apart as soon as they're boiled.|太笨了, 不笨, 笨办法
 强|qiáng|adj|strong|他学习能力很强，一个月就会说简单的日语了。|He's a quick learner; in a month he could speak basic Japanese.|能力强, 很强, 比我强
 用来|yònglái|v|to be used for|这个小盒子是用来放茶叶的。|This little box is for keeping tea in.|用来做菜, 用来学习
 用于|yòngyú|v|to be used in/for (formal)|这些钱将用于帮助山里的学生。|This money will be used to help students in the mountains.|主要用于, 用于教学
@@ -49,7 +49,7 @@ Stack up advantages with 不仅/不光…还/而且…
 样子|yàngzi|n|look; appearance|她笑起来的样子跟她妈妈一模一样。|She looks exactly like her mother when she smiles.|好看的样子, 看样子, 老样子
 ## story
 周经理: 今天两个小组介绍自己的广告。市场部先来。|Today two teams present their ads. Marketing first.
-市场部同事: 我们想请一位有名的演员，拍一幅漂亮的图片，文字是“美丽的一天，从一杯水开始”。|We'd like to hire a well-known actor and shoot one beautiful picture, with the words "A beautiful day begins with a cup of water".
+市场部同事: 我们想请一位有名的演员，拍一张漂亮的照片，上面写着“美丽的一天，从一杯水开始”。|We'd like to hire a well-known actor and shoot one beautiful picture, with the words "A beautiful day begins with a cup of water".
 刘杰: 请他要多少钱？|How much would he cost?
 市场部同事: 不便宜。可是他不仅有名，而且年轻人都喜欢他。|He isn't cheap. But he's not only famous, young people love him.
 周经理: 嗯。林安，你们呢？|Mm. Alex, what about you two?
@@ -57,7 +57,7 @@ Stack up advantages with 不仅/不光…还/而且…
 市场部同事: 哈哈！这不是刘杰的手吗？|Ha! Isn't that Liu Jie's hand?
 刘杰: 是我。真的卡住了，半个小时才拿出来。|It is. It really was stuck. It took me half an hour to get it out.
 林安: 文字只有六个字：“你的手还好吗？”我们想说的不是杯子多漂亮，而是它有多好洗。|There are only five words: "Is your hand all right?" What we want to say isn't how pretty the cup is but how easy it is to wash.
-市场部同事: 有趣是有趣，可是我怕大家觉得这个牌子的人有点儿笨。|It's funny, I'll give you that. But I'm afraid people will think this brand's customers are a bit dumb.
+市场部同事: 有趣是有趣，可是我怕大家觉得用这个牌子的人有点儿笨。|It's funny, I'll give you that. But I'm afraid people will think this brand's customers are a bit dumb.
 林安: 我觉得幽默是优点。大家笑了，不光会记住，还会发给朋友看。|I think humor is a strength. If people laugh, they won't just remember it, they'll send it to their friends.
 周经理: 你们都说自己的好。我们比的不是谁的主意好看，而是谁的有效。这样吧，两个都放到网上，试三天。|You each say yours is better. We're not comparing which idea looks better but which one works. Let's do this: put both online for three days.
 旁白: 三天以后。|Three days later.
@@ -87,7 +87,7 @@ Stack up advantages with 不仅/不光…还/而且…
 = Only 百分之九 remembered the brand, against 百分之四十 for the other ad.
 ? 周经理最后怎么决定？|What does Manager Zhou decide in the end?
 - 只用市场部的广告|Use only marketing's ad
-- 请那位演员来拍手的照片|Hire the actor to pose with his hand
+- 请那位演员把手放进杯子里拍照|Hire the actor to pose with his hand in the cup
 + 用刘杰的手，把牌子写大|Use Liu Jie's hand and make the brand bigger
 = 不用请演员了，就用刘杰的手。牌子写大一点儿.
 ? 从这个故事看，周经理是一个什么样的人？|What does the story show about Manager Zhou?
@@ -107,19 +107,19 @@ Stack up advantages with 不仅/不光…还/而且…
 ## translate
 It's not that I don't like it, it's just too expensive.|我不是不喜欢，而是觉得太贵了。/ 不是我不喜欢，而是太贵了。/ 我不是不喜欢，而是太贵了。
 This ad is not only funny but also easy to remember.|这个广告不仅幽默，而且好记。/ 这个广告不光好笑，还很好记。/ 这个广告不仅有趣，而且很容易记住。/ 这个广告不仅好笑，还容易记住。
-What does this button do?|这个按钮有什么作用？/ 这个按钮是用来做什么的？/ 这个按钮有什么用？
-I like fruit, especially grapes.|我喜欢吃水果，尤其是葡萄。/ 我喜欢水果，尤其是葡萄。/ 我爱吃水果，尤其是葡萄。
+What does this button do?|这个按钮有什么作用？/ 这个按钮是用来做什么的？/ 这个按钮有什么用？/ 这个按钮是干什么用的？/ 这个按钮是做什么用的？
+I like fruit, especially grapes.|我喜欢吃水果，尤其是葡萄。/ 我喜欢水果，尤其是葡萄。/ 我爱吃水果，尤其是葡萄。/ 我喜欢吃水果，特别是葡萄。
 What was your first impression of Shanghai?|你对上海的第一印象是什么？/ 你对上海的第一印象怎么样？/ 上海给你的第一印象是什么？
 ## culture
 Why ads love four characters|Chinese slogans often lean on balance: two halves of equal length, or a four-character phrase that sounds complete. English ads tend to translate badly for the same reason, so many foreign brands in China write new lines from scratch rather than translate. Humor travels unevenly too. Wordplay on sounds is popular online, while jokes that make the customer look foolish can go wrong. Test your line on a few people before you print it.
 ## speak
 Two friends' ideas for a class party: dinner out or a picnic in the park. Say which you prefer, using 不是…而是… and one advantage and one drawback.|我觉得去公园更好。我不是不喜欢去饭店，而是饭店太贵了，也太吵。去公园不仅便宜，还能一起玩儿游戏。缺点是可能会下雨，所以我们得先看看天气。
 ## write
-Write three or four lines of advertising for something in your room.|你是不是每天早上都找不到钥匙？这个小盒子不仅好看，而且就放在门口，一回家就能看见。它不是用来放钱的，而是用来放钥匙的。二十九块，让你每天早五分钟出门！
+Write three or four lines of advertising for something in your room.|你是不是每天早上都找不到钥匙？这个小盒子不仅好看，而且方便，放在门口，一进门就能看见。它不是用来放钱的，而是用来放钥匙的。二十九块，让你每天早五分钟出门！
 ## reading
 title: 广告小组的群聊|The ad team's group chat|chat log
 群名：新月杯广告小组（5人）|Group: Moon cup ad team (5)
-林安：大家好，改过的广告图片发在上面了。请大家说说想法，尤其是缺点。|Alex: Hi all, the revised picture is above. Please tell me what you think, especially what's wrong with it.
+林安：大家好，改好的广告图片发在上面了。请大家说说想法，尤其是缺点。|Alex: Hi all, the revised picture is above. Please tell me what you think, especially what's wrong with it.
 刘杰：我的手看起来好大……|Liu Jie: My hand looks huge…
 市场部小组长：手大没关系，便于看清楚。现在“新月”两个字很清楚，一眼就能看见，这是最大的优点。|Marketing lead: That's fine, it makes it easy to see. The word 新月 is very clear now and jumps out at once. That's its biggest strength.
 市场部同事：我有个问题。下面的文字太多了：“不仅好洗，而且保温时间长，颜色多样，价格合适，老人孩子都适合。”谁看得完啊？|Marketing colleague: One problem. There's too much text underneath: "Not only easy to wash, but keeps warm for hours, in a range of colors, at the right price, for young and old alike." Who's going to read all that?
@@ -133,7 +133,7 @@ title: 广告小组的群聊|The ad team's group chat|chat log
 刘杰：那你妈妈对我的手印象怎么样？|Liu Jie: And what was your mom's impression of my hand?
 市场部同事：她说，这个小伙子该剪指甲了。|Marketing colleague: She said that young man needs to cut his nails.
 刘杰：……|Liu Jie: …
-市场部小组长：说正事。广告下个星期一推出，先放在地铁站和网上，仅两个星期，看看效果。如果有效，九月再放大。|Marketing lead: Back to business. The ad comes out next Monday, in subway stations and online first, for two weeks only, to see how it does. If it works, we'll go bigger in September.
+市场部小组长：说正事。广告下个星期一推出，先在地铁站和网上放两个星期，看看效果。如果有效，九月再多放几个地方。|Marketing lead: Back to business. The ad comes out next Monday, in subway stations and online, for two weeks at first, to see how it does. If it works, we'll put it in more places in September.
 周经理：改得不错。记住，好广告不是让人觉得广告有意思，而是让人觉得杯子有意思。|Manager Zhou: Good changes. Remember: a good ad doesn't make people think the ad is interesting, it makes them think the cup is.
 林安：明白！我把这句话写在本子上了，就写在“两点”的下面。|Alex: Got it! I've written that down in my notebook, right under "two points".
 刘杰：经理，我现在就去剪指甲。|Liu Jie: Manager Zhou, I'm off to cut my nails.
@@ -157,4 +157,4 @@ title: 广告小组的群聊|The ad team's group chat|chat log
 - 九月才开始|It won't start until September
 - 只放在网上|It will be online only
 + 先放两个星期，看效果再决定|It runs for two weeks, then they decide
-= 仅两个星期，看看效果。如果有效，九月再放大.
+= 先在地铁站和网上放两个星期，看看效果。如果有效，九月再多放几个地方.

@@ -86,18 +86,22 @@ hint: The same number runs both ways. Ask before the doors close behind you.
 > 我不想买水果。|Say you don't want to buy fruit.|0|which|He was giving you a landmark, not a shopping tip.
 @which 司机: 也是二十路，和我这个车一样。不过，是去那边的。|It's also a number 20, same as mine. Only it's going that way.
 > 一样？那我坐您的车。|Say, the same? Then you'll ride with him.|0|end-off|Same number, other direction. That was the part after 不过.
-> 二十路，在对面坐。几站到外滩？|Repeat it: number 20, across the street. Then ask how many stops to the Bund.|2|money|You checked the facts and asked 几站, so you'll know when to stand up.
+> 二十路，在对面坐。到外滩要坐几站？|Repeat it: number 20, across the street. Then ask how many stops to the Bund.|2|money|You checked the facts and asked 几站, so you'll know when to stand up.
 > 知道了，二十路。|Say got it, number 20.|1|money|Fine. Asking how many stops would save you from staring at every sign.
 @money 司机: 坐六站。你有两块钱吗？没有的话，手机也可以。|It's six stops. Do you have two kuai? If not, your phone works too.
 > 我有一百块。|Say you have a hundred.|1|change|True, but city buses usually don't give change. That would be a very expensive ride.
-> 我用手机，谢谢师傅！|Say you'll use your phone, and thank him.|2|end-bund|谢谢师傅 on the way out is a small thing that plenty of passengers do. He'll wave.
+> 我用手机，谢谢师傅！|Say you'll use your phone, and thank him.|2|light|谢谢师傅 on the way out is a small thing that plenty of passengers do.
 @change 司机: 一百？公交车不找钱的。你用手机吧。|A hundred? Buses don't give change. Use your phone.
-> 好，我用手机。谢谢您！|Say OK, you'll use your phone, and thank him.|2|end-bund|不找钱 means "no change given". Now you know it for next time.
+> 好，我用手机。谢谢您！|Say OK, you'll use your phone, and thank him.|2|light|不找钱 means "no change given". Now you know it for next time.
 > 那我走路去。|Say then you'll walk.|0|end-walk|You have a phone in your hand and a bus stop thirty meters away.
-@end-bund! 司机: 不客气！看着点儿车，慢慢走！|You're welcome! Watch the traffic, take your time!|You cross at the light, catch the next 20 and count six stops. The river's right there.
+@light 司机: 不客气！你看，那边的二十路来了！|You're welcome! Look, there's a 20 coming on the other side now!
+> 我现在就去！|Say you'll run for it right now!|0|end-horn|Between you and that bus there are four lanes of traffic. There'll be another one in ten minutes.
+> 没关系，我坐后边那个。|Say that's OK, you'll take the next one.|2|end-bund|后边那个 is "the one behind it". Calm, correct and still alive.
+@end-horn! 司机: 哎！看车！看车！|Hey! Watch the traffic! Watch the traffic!|He leans on his horn until you step back. The 20 leaves without you, and your knees shake for three stops.
+@end-bund! 司机: 对，不要跑，慢慢走！再见！|That's right, don't run, take your time! Bye!|You cross at the light, catch the next 20 and count six stops. The river's right there.
 @end-station! 司机: 好吧，那你坐。火车站，最后一站！|All right then, have a seat. Railway station, last stop!|You see a very big clock and a lot of suitcases. Then you ride all the way back.
 @end-off! 司机: 小伙子，快下车吧，我要走了！|Off you get, young man, I have to go!|The doors close behind you and you ask the lady at the fruit shop instead. She walks you to the stop.
-@end-walk! 司机: 走路？要走一个多小时呢！|Walk? That'll take more than an hour!|It takes an hour and twenty minutes. You do find a good bakery on the way.
+@end-walk! 司机: 走路去？要走一个多小时呢！|Walk? That'll take more than an hour!|It takes an hour and twenty minutes. You do find a good bakery on the way.
 
 # s-t3-seat
 title: 这是我的座位吗？|Somebody's in my seat
@@ -187,9 +191,9 @@ hint: 看 in the first tone, kān, means to watch over something. In the fourth 
 > 没事，您是好人。|Say it's fine, she's a good person.|0|cat|Sweet, but you've known her for four minutes. She pulls out your wallet and hands it to you.
 @cat 女士: 好，你去吧。你回来以后，也帮我看一下它，好吗？我想去买水。|All right, off you go. When you're back, will you watch this one for me too? I'd like to go buy some water.
 > 它？它是谁？|Ask who "it" is.|2|where|It's 它, the pronoun for animals and things, and you noticed something odd. Look at those little holes.
-> 好，没问题！|Say sure, no problem.|2|end-cat|One favor for another, straight away. You'll find out what "it" is in a moment.
-> 对不起，我很忙。|Say sorry, you're very busy.|0|end-hm|Your train's at four and she just watched your bag. This one will be remembered all the way to Hangzhou.
-@where 女士: 在这个包里，在睡觉呢。它叫米饭。|In this bag, asleep. His name's Rice.
+> 好，没问题！|Say sure, no problem.|2|where|One favor for another, straight away. Though you might wonder what "it" is.
+> 对不起，我很忙。|Say sorry, you're very busy.|0|end-hm|Your train's at four and she just watched your bag. She'll remember this one all the way to Hangzhou.
+@where 女士: 你看，它在这个包里睡觉呢。它叫米饭。|Look, he's asleep in this bag. His name's Rice.
 > 猫！真好看！我五分钟后回来。|Say it's a cat, how pretty, and you'll be back in five minutes.|2|end-cat|You admired the cat and repeated your promise. You now have a friend for life.
 > 它吃人吗？|Ask if it eats people.|2|end-cat|A silly question that everybody with a cat enjoys.
 @end-cat! 女士: 它喜欢你！我去买水，也给你买一个面包。|He likes you! I'll go get water, and I'll get you a bun too.|Your bag's safe, your hands are clean, and there's a fat white cat asleep on your knees until 2:55.
@@ -221,18 +225,18 @@ hint: There are big sightseeing boats and small ferries. Say where you want to g
 > 我有一百块。|Say you have a hundred.|0|hundred|零钱 is small money. A hundred for a two-yuan ticket makes nobody happy.
 > “零钱”是什么？|Ask what 零钱 is.|2|hundred|Good question. It's short, and you'll hear it at every fruit stand.
 > 没有。用手机可以吗？|Say no, and ask if you can use your phone.|2|back|Straight answer, then another way. It's what most people here do.
-@hundred 工作人员: 零钱就是一块、五块、十块。一百块的，我没有钱找你。用手机吧。|Change means ones, fives and tens. I can't break a hundred. Use your phone.
+@hundred 工作人员: 零钱就是一块、五块、十块。一百块太大了，你用手机吧。|Change means ones, fives and tens. A hundred's too big. Use your phone.
 > 好，用手机。|Say OK, your phone, then.|2|back|Short is fine. You're holding a phone and he's holding a scanner.
 > 那我不给钱，可以吗？|Ask if you can just not pay, then.|0|back|He laughs, and points at the code. It's two yuan.
 @back 工作人员: 好了。你今天还回来吗？|Done. Are you coming back today?
 > 不知道。|Say you don't know.|1|last|Fair enough. He's about to tell you why he asked.
 > 回来。几点没有船？|Say yes, and ask what time the boats stop.|2|last|You guessed what was behind the question. 几点没有船 is simple, and it does the job.
 > 你为什么问我？|Ask why he's asking.|0|last|It comes out suspicious. He's only trying to make sure you don't get stuck in Pudong.
-@last 工作人员: 我们这儿晚上九点是最后一个船。九点以后，你坐地铁吧。|The last boat from here is at nine this evening. After nine, take the metro.
+@last 工作人员: 我们这儿晚上九点是最后一班船。九点以后，你坐地铁吧。|The last boat from here is at nine this evening. After nine, take the metro.
 > 九点的船，对吗？我八点半来。|Check: the nine o'clock boat, right? You'll come at half past eight.|2|gate|Checking the time and leaving a margin. Last boats don't wait for anyone.
 > 好，九点以后我坐船回来。|Say OK, you'll take the boat back after nine.|0|night|以后 is "after". You've just planned to take a boat that isn't there.
 @night 工作人员: 不是！九点以后没有船了！|No! There are no boats after nine!
-> 啊，我听错了。九点前回来！|Say oh, you misheard: back before nine!|2|gate|听错 is look-alike cousin 看错 for the ears. 前 fixes the whole plan.
+> 啊，我听错了。九点前回来！|Say oh, you misheard: back before nine!|2|gate|听错 is to mishear, just as 看错 is to misread. Changing 后 to 前 fixes the whole plan.
 > 那我在浦东睡觉。|Say you'll sleep in Pudong, then.|1|gate|He laughs. There's a metro line under the river, too.
 @gate 工作人员: 船来了。你看，他们还没下来呢。|Here's the boat. Look, they haven't got off yet.
 > 好，请他们先下。|Say OK, let them off first.|2|side|先 = first. 先下后上, off before on, is written on every metro platform too.
@@ -255,9 +259,9 @@ words: 小朋友|kid, 广播|loudspeaker announcement, 哭|cry, 红的|the red o
 hint: Small sentences, a quiet voice, and stay where people can see you. His mother is looking for him too.
 @start 小朋友: 妈妈……妈妈……|Mommy… Mommy…
 > 你好！你怎么了？|Say hi and ask what's wrong.|2|cry|怎么了 is the right question for anyone who looks upset, whether they're five or fifty.
-> 来，和我走。|Tell him to come with you.|0|no|You mean well. But a stranger leading a crying child away is exactly what people worry about.
+> 来，跟我走。|Tell him to come with you.|0|no|You mean well. But a stranger leading a crying child away is exactly what people worry about.
 > 你妈妈在哪儿？|Ask where his mom is.|1|cry|If he knew that, he wouldn't be crying. Start with him: 你怎么了?
-@no 小朋友: 我不去！妈妈说，不认识的人，我不能和他走！|I'm not going! Mommy says I can't go with people I don't know!
+@no 小朋友: 我不去！妈妈说，不能跟不认识的人走！|I'm not going! Mommy says I can't go with people I don't know!
 > 我是好人！|Say you're a good person!|0|name|That's what everybody says. He's five, and he isn't fooled.
 > 你妈妈说得对！我们不走，就在这儿。|Say his mom's right: you're not going anywhere, you're staying right here.|2|name|You took his mother's side, so now you're a little less of a stranger.
 @cry 小朋友: 我看不见妈妈了……|I can't see Mommy anymore…
@@ -291,3 +295,325 @@ hint: Small sentences, a quiet voice, and stay where people can see you. His mot
 @end-mom! 小朋友: 妈妈！妈妈！这个哥哥说话很好玩儿！|Mommy! Mommy! This guy talks funny!|His mother arrives in a red coat, out of breath, and thanks you nine times. You're given half a bun.
 @end-alone! 小朋友: 哥哥再见……|Bye…|His mom comes three minutes later. You read about it in his face from the top of the escalator, and wish you'd stayed.
 @end-out! 小朋友: 妈妈！那是我妈妈！|Mommy! That's my mommy!|She sees a stranger walking her son to the exit. It takes ten minutes and a security guard to calm her down.
+
+# s-t3-homestay
+title: 民宿的门打不开|The homestay door won't open
+place: lane        cat: living
+level: 2
+npc: 房东
+background: It's half past ten at night in the old town of Suzhou. You've booked a room in a small homestay. The host isn't there, only a keypad on a wooden door, and it has just beeped at you for the third time. You call her.
+goal: Get into the right house, get registered, and find out when you have to leave.
+words: 民宿|homestay, 密码|door code, 登记|register, 奶奶|grandma, 退房|check out
+hint: When something doesn't open, say exactly where you are and what you've tried. The code may be fine.
+@start 房东: 喂，你好！你到了吗？|Hello! Have you arrived?
+> 你家的门坏了！|Tell her that her door is broken!|0|code|You don't know that yet. If it turns out to be you, that sentence will be hard to take back.
+> 到了。|Say you've arrived.|1|code|She's glad to hear it. She still doesn't know you're standing in the dark.
+> 到了，可是我打不开门。|Say you have, but you can't open the door.|2|code|打不开: you try, but it doesn't open. You describe the problem without blaming anybody.
+@code 房东: 打不开吗？密码是六个数字，我下午发给你了。|It won't open? The code's six digits. I sent it to you this afternoon.
+> 我试了三次，还是不行。|Say you've tried three times and it still doesn't work.|2|which|How often, and with what result. Now she knows it isn't a typing mistake.
+> 密码不对，你再发一个吧。|Say the code's wrong and she should send another.|1|which|You may be right, but you're guessing. "I tried it and it didn't work" is a fact.
+@which 房东: 奇怪，别的客人都没问题。你现在站在几号门口？|That's odd, nobody else has had a problem. What number is the door you're standing at?
+> 就是你家门口啊。|Say you're at her door, of course.|0|cat|That's what you believe. She asked for a number because she's starting to have her doubts.
+> 门口有一只猫。|Say there's a cat by the door.|0|cat|A charming detail, and no use at all on this street.
+> 我看看……十六号。不对吗？|Have a look, say it's Number 16, and ask if that's wrong.|2|wrong|You checked, and left room for being mistaken. 不对吗 was a very good instinct.
+@cat 房东: 我们这条街，家家门口都有猫。你看看门上边，写着几号？|On our street there's a cat at every door. Look above the door. What number does it say?
+> 写着十六号。|Say it says 16.|2|wrong|写着 describes what's there in writing. Use it for signs, menus and notes.
+> 太黑了，看不见。……啊，十六号。|Say it's too dark to see. Oh, it's 16.|2|wrong|看不见 is the partner of 打不开: you try, but you can't. Your phone has a flashlight, by the way.
+@wrong 房东: 我家是十八号！十六号是王奶奶家，她已经睡了！|Mine's Number 18! Number 16 is Grandma Wang's, and she's already in bed!
+> 没关系，她没听见。|Say it's fine, she didn't hear.|0|granny|Three rounds of beeping, at night, at an old lady's front door. She heard.
+> 天啊，我走错门了！真不好意思。|Say oh no, you're at the wrong door, you're so sorry.|2|granny|走错门 = go + wrong + door. 真不好意思 comes before she has to ask for it.
+@granny 房东: 她刚才给我打电话了，说有个外国人想进她家。|She's just called me. She said a foreigner was trying to get into her house.
+> 请你告诉她，我走错了，对不起！|Ask her to tell the lady that you had the wrong door and you're sorry.|2|id|请你告诉她 lets the person she knows do the explaining. That's better than knocking at this hour.
+> 那我现在去敲门，跟她说对不起。|Say you'll knock right now and apologize.|1|id|A good heart, and bad timing. Tomorrow, with some fruit, would be lovely.
+> 我不是坏人！她怎么能这么说？|Say you're not a bad person! How could she say that?|0|id|She only said what she saw. From behind her door, it looked exactly like that.
+@id 房东: 哈哈，我来跟她说。对了，客人入住都要登记，你能把护照的照片发给我吗？|Haha, I'll talk to her. By the way, all guests have to be registered. Could you send me a photo of your passport?
+> 为什么？我不发。|Ask why, and say you won't send it.|0|reg|It's fair to be careful with your passport. But ask first and refuse later.
+> 好的。是给警察登记用的吗？|Say OK, and ask if it's for registering with the police.|2|room|You agreed and checked what it's for. Places to stay do have to register foreign guests.
+> 发了。|Say it's sent.|1|room|Quick and cooperative. With passport photos, it's a good habit to ask what they're for.
+@reg 房东: 每个客人都要登记，酒店也一样。不登记的话，你就不能住。|Every guest has to be registered, it's the same in hotels. If you don't, you can't stay.
+> 明白了，不好意思，我现在就发。|Say you see, apologize, and say you'll send it right now.|2|room|You asked, she explained, you said yes. Nothing wrong with that order.
+> 那我不住了。|Say then you won't stay.|0|end-bench|It's quarter to eleven at night, in the rain, in a town where you know one person. And she's on the phone.
+@room 房东: 收到了。你的房间在二楼，走路轻一点儿，别的客人都睡了。还有问题吗？|Got it. Your room's on the second floor. Walk quietly, the other guests are asleep. Any other questions?
+> 没有了，晚安！|Say no, good night!|1|end-in|You're tired, fine. But you don't know when you have to be out tomorrow.
+> 我朋友也来，可以一起住吗？|Ask if a friend can stay as well.|0|friend|At this hour, that's a surprise. The number of guests is something to say when you book.
+> 请问，明天几点退房？|Ask what time check-out is tomorrow.|2|out|One short question tonight, and no knock on your door at eleven tomorrow.
+@friend 房东: 你订的是一个人的房间。两个人住，要登记两个人，还要加钱。|You booked a room for one. For two people I have to register both, and it costs extra.
+> 知道了，那我一个人住。明天几点退房？|Say you see, then it's just you, and ask when check-out is.|2|out|You took the no well and asked something useful.
+> 他睡在地上，不用加钱吧？|Say he'll sleep on the floor, so there's no need to pay extra, right?|0|end-in|It isn't about the bed. She has to answer for everyone who's in the house.
+@out 房东: 十二点以前就行。早饭有面，你想几点吃？|Any time before twelve. There are noodles for breakfast. What time would you like them?
+> 九点，可以吗？谢谢你，这么晚还帮我。|Ask if nine's OK, and thank her for helping you so late.|2|end-noodles|这么晚还帮我: you noticed that it cost her something. That's what makes a thank-you warm.
+> 我不吃早饭。|Say you don't eat breakfast.|1|end-in|Your choice. But Suzhou is a noodle town, and hers are the reason people come back.
+@end-noodles! 房东: 好！十八号啊，别再走错了！|OK! Number 18, mind. Don't get it wrong again!|The door opens at the first try. At nine you eat noodles next to Grandma Wang, who has told everyone about you.
+@end-in! 房东: 好，早点儿休息吧。是十八号啊！|OK, get some rest. Number 18, remember!|The door opens at the first try and the bed's soft. At noon somebody has to wake you up to check out.
+@end-bench! 房东: 啊？这么晚了，你去哪儿啊？|What? It's so late, where will you go?|You sit under a roof for twenty minutes with the cat. Then you call her back and send the photo.
+
+# s-t3-bike
+title: 租两辆自行车|Two bikes for the day
+place: store        cat: daily
+level: 2
+npc: 老板
+background: You and 苏菲 are spending Saturday on Chongming, the big flat island in the Yangtze, north of the city. The bike rental place by the bus stop has every kind of bike there is.
+goal: Ride off on two bikes that work, and know the price, the deposit and when to be back.
+words: 租|rent, 自行车|bicycle, 押金|deposit, 刹车|brake, 还|give back, 骑|ride
+hint: Try before you pay. And ask what happens if something breaks.
+@start 老板: 你好，租自行车吗？一个小时十块，一天四十。|Hi, looking to rent bikes? Ten an hour or forty for the day.
+> 租车。|Say you want to rent.|1|type|He knows. How many people, and for how long? He'll have to drag it out of you.
+> 我们两个人，想骑一天。|Say there are two of you and you'd like to ride all day.|2|type|How many and how long: he can already see which bikes to bring out.
+> 太贵了，便宜一点儿吧！|Say it's too expensive, go lower!|0|type|Forty for a whole day is an ordinary price. Bargain once you've seen what you're bargaining for.
+@type 老板: 两个人啊？我有一辆两个人一起骑的，很浪漫！|Two of you? I've got one that two people ride together. Very romantic!
+> 好啊，那我坐后面，她骑！|Say great, then you'll sit in the back and she can pedal!|1|two|苏菲 is standing right behind you. She has heard that.
+> 不是，她不是我女朋友！|Say no, she's not your girlfriend!|1|try|True, but the louder you say it, the less he believes you. 不用了 is enough.
+> 哈哈，不用了，我们要两辆。|Laugh, say no thanks, you'd like two bikes.|2|try|不用了 turns it down without explaining your private life. 两辆, not 二辆.
+@two 老板: 哈哈，这种车，两个人都要骑。而且你女朋友好像不太高兴。|Haha, on that kind, both of you have to pedal. And your girlfriend doesn't look too happy.
+> 她不是我女朋友。那还是要两辆吧。|Say she's not your girlfriend, and you'd better have two bikes.|2|try|还是……吧 is made for this: you've thought again and picked the safer option.
+> 没事，她经常不高兴。|Say it's fine, she's often unhappy.|0|try|She takes the good bike, and doesn't wait for you at the first hill. There's only one hill.
+@try 老板: 那这两辆吧，一辆蓝的，一辆红的。|How about these two, then? One blue, one red.
+> 好，就这两辆！|Say great, these two!|0|sure|They're a nice color. You can't see the brakes from here.
+> 我们能先骑一下吗？|Ask if you can ride them a little first.|2|brake|先……一下 is all you need. Any honest rental shop will say yes.
+@sure 老板: 不先试一下吗？今天要骑很远啊。|Don't you want to try them first? You've got a long way to ride today.
+> 不用，我从小就会骑自行车。|Say no need, you've been riding since you were a kid.|0|end-push|He wasn't asking about you. He was asking about the bike.
+> 您说得对，那我试一下。|Say he's right, you'll give it a try.|2|brake|If the man who owns the bikes tells you to test them, test them.
+@brake 老板: 怎么样？哎，你怎么不停啊？|How is it? Hey, why aren't you stopping?
+> 停不下来！刹车有问题！|Shout that you can't stop! There's something wrong with the brakes!|2|change|停不下来 is the potential form you'll never forget again. And you named the part.
+> 没事，我骑慢一点儿就好了。|Say it's fine, you'll just ride a bit slower.|0|end-push|You've just rolled through his flower bed. This bike isn't a bike, it's a decision.
+@change 老板: 对不起，对不起！那换这辆绿的。押金一辆两百，你还车的时候，我再还给你。|Sorry, sorry! Take this green one instead. The deposit's two hundred per bike. I'll give it back when you return them.
+> 两百？你刚才说四十！|Say two hundred? He just said forty!|0|explain|You've missed a word. 押金 isn't the price. If a number jumps, ask what it's for.
+> 对不起，“押金”是什么意思？|Ask what 押金 means.|2|explain|A word to know before you hand over four hundred yuan. You'll meet it again when you rent a home.
+> 好。您能给我写一下吗？|Say OK, and ask if he can write it down for you.|2|time|You know the word and you want it on paper. Polite, and very sensible.
+@explain 老板: 就是我先拿着。车没坏，也没丢，晚上我就都还给你。|It means I hold on to it for now. If the bike isn't broken or lost, you get it all back tonight.
+> 明白了，那请您给我写一下。|Say you see, then please write that down.|2|time|Trust plus a piece of paper is the best kind of trust.
+> 哦，好吧，给您。|Say oh, OK, here you go.|1|time|He looks honest, and he is. With a different shop you'd want something in writing.
+@time 老板: 写好了。六点以前要还车，晚了要多给钱。|There you go. Bring them back before six. If you're late, it costs more.
+> 六点十分行吗？|Ask if ten past six is OK.|1|break|You haven't left yet and you're already late. He laughs and says "six".
+> 知道了。车在路上坏了怎么办？|Say got it, and ask what to do if a bike breaks down on the way.|2|break|怎么办 about something that hasn't happened yet. That's the question of an experienced traveler.
+@break 老板: 六点啊！车坏了就给我打电话，我开车去接你们。对了，下午风很大，回来的时候会很慢。|Six! If a bike breaks down, call me and I'll come get you in the van. Oh, and it's very windy in the afternoon. The way back will be slow.
+> 没关系，我们身体好！|Say no problem, you're both in good shape!|0|end-wind|The wind on Chongming has beaten people in better shape than you.
+> 谢谢，那我们四点就往回骑。|Thank him and say you'll start back at four, then.|2|end-good|You turned his warning into a plan. 四点就 shows it's early, and on purpose.
+@end-good! 老板: 好，这样最好。骑车小心，玩儿得开心！|Good, that's best. Ride carefully and have fun!|Rice fields, white birds, and back at 5:40 with four hundred yuan and very tired legs.
+@end-wind! 老板: 哈哈，好，晚上见！|Haha, OK, see you tonight!|At six you're still four miles away, riding into a wall. 苏菲 says nothing for the last hour. It costs you twenty extra.
+@end-push! 老板: 那……好吧，你们小心啊！|Well… all right. Be careful, you two!|After an hour the brakes give out completely. You push that bike four miles along a very beautiful river.
+
+# s-t3-wrongday
+title: 你的票是明天的|Today isn't tomorrow
+place: station        cat: living
+level: 2
+npc: 工作人员
+background: You're off to Nanjing for the weekend with five classmates. They're already through the ticket gate, waving at you. You put your passport on the reader. It beeps, and the gate stays shut.
+goal: Find out what's wrong with your ticket and still travel today.
+words: 检票|check tickets, 改签|change a ticket, 窗口|ticket window, 补|pay the difference, 趟|a run of a train
+hint: A ticket for a later day can usually still be changed. Read the date out loud and ask what's possible.
+@start 工作人员: 同学，门没开吗？给我看一下你的票。|Didn't the gate open? Let me have a look at your ticket.
+> 你们的机器坏了。|Tell her that their machine's broken.|0|date|Five of your friends have just walked through it. Let her look before you decide whose fault it is.
+> 好的，在手机上，您看。|Say sure, it's on your phone, and show her.|2|date|You hand over the facts and keep your theories to yourself. Quick and pleasant.
+> 我朋友都进去了，让我进去吧。|Say your friends are all in, so let you in.|1|date|You're worried, and she can see that. But the gate didn't ask about your friends.
+@date 工作人员: 你看，今天是六号，你的票是七号的。你来早了。|Look, today's the sixth, and your ticket's for the seventh. You're early.
+> 不可能！|Say that's impossible!|0|show|It's possible. It's on your own phone, in your own hand.
+> 啊？……真的是七号！我买错了。|Say what? It really is the seventh! You bought the wrong one.|2|how|买错 = buy + wrong. You checked, you admitted it, and now she can help.
+> 那我明天再来。|Say you'll come back tomorrow, then.|1|friends|Practical, and free. But five people are waving at you, and the hotel's booked for tonight.
+@show 工作人员: 你自己看，这儿写着“六月七号，星期六”。今天星期几？|See for yourself. It says "June 7, Saturday". What day is it today?
+> 星期五……对不起，是我买错了。|Say Friday… and apologize, you bought the wrong one.|2|how|Said quietly, but you said it. She has seen this three times today.
+> 星期六吧？|Say it's Saturday, isn't it?|0|how|Your phone says Friday. So does hers, and so does the big board behind her.
+@friends 工作人员: 明天再来也行。不过，你的朋友们都在等你呢，今天的票也可以改啊。|You could come back tomorrow. But your friends are all waiting for you, and it can still be changed to today.
+> 可以改？太好了，怎么改？|Say it can be changed? Great, how?|2|how|You picked up 改 straight away. Listening to the end of the sentence has just saved your weekend.
+> 他们不用等我。|Say they don't have to wait for you.|0|end-alone|They'd rather you came. And she'd just told you how.
+@how 工作人员: 车还没开，可以改签。改签就是换一张别的时间的票。你想坐几点的？|The train on your ticket hasn't left yet, so you can change it. That means swapping it for a ticket at another time. Which train do you want?
+> 今天的都行。|Say any one today.|1|same|Flexible, but there's a train every fifteen minutes or so, and your friends are on just one of them.
+> 我想坐我朋友他们那趟，九点半的。|Say you want the same one as your friends, the 9:30.|2|same|那趟 + the time: now she knows exactly what to look for.
+@same 工作人员: 九点半的？还有二十分钟。你去窗口改，或者用手机改。窗口那边人很多。|The 9:30? That's in twenty minutes. You can change it at the ticket window or on your phone. There are a lot of people at the window.
+> 我去窗口，我想跟人说话。|Say you'll go to the window, you'd rather talk to a person.|0|end-late|Good for your Chinese, bad for your weekend. She told you about the line for a reason.
+> 我用手机改。请您帮我看一下，按哪儿？|Say you'll use your phone, and ask her to show you what to tap.|2|seat|按哪儿 is wonderfully useful for any app in Chinese. People like being asked something so easy.
+@seat 工作人员: 按这儿，“改签”。你看，还有两张，不过跟你朋友不在一个车厢。|Tap here, "change". See, there are two left, but they're not in the same car as your friends.
+> 那不行，我想跟他们坐在一起。|Say that's no good, you want to sit with them.|0|gone|It's an hour and a bit. While you're thinking about it, two tickets become one.
+> 没关系，能上车就行！|Say never mind, as long as you can get on!|2|pay|……就行 says "that's all I need". You know what matters, and what doesn't.
+@gone 工作人员: 快一点儿吧，现在只有一张了。|You'd better hurry, there's only one left now.
+> 好，好，我要了！|Say OK, OK, you'll take it!|2|pay|我要了 is the quickest way to say "sold". It works in shops, too.
+> 我先问问我朋友。|Say you'll ask your friends first.|0|end-late|You're asking them whether you should catch the train they're about to get on.
+@pay 工作人员: 新的票贵二十块，要补二十块钱。付了吗？|The new ticket's twenty kuai more, so you have to pay the difference. Have you paid?
+> 为什么贵？都是去南京的。|Ask why it's more, they all go to Nanjing.|1|gate|A fair question for a day with more time. Prices can differ from train to train.
+> 付好了！您看，对吗？|Say it's paid, and ask her to check it's right.|2|gate|付好了: paid, and done. After this morning, having someone check the date is a good idea.
+@gate 工作人员: 我看看，六号，九点半，对了。再刷一次护照吧。|Let me see. The sixth, 9:30, that's right. Put your passport on the reader again.
+> 开了！太谢谢您了！|Say it's open, and thank her very much!|2|end-in|太……了 with a full heart. She saved your weekend in eight minutes.
+> 开了！再见！|Say it's open, bye!|1|end-in|You're in a hurry, all right. A 谢谢 takes less than a second, though.
+@end-in! 工作人员: 快去吧，在四号站台。下次买票，先看日期！|Quick, platform 4. And next time you buy a ticket, look at the date first!|You run, you make it, and your friends call you 七号 for the whole weekend.
+@end-late! 工作人员: 九点半的已经没有票了，十点一刻的可以吗？|The 9:30's sold out now. Would 10:15 do?|You travel alone, forty-five minutes behind the others, and find them halfway through lunch. They saved you some duck.
+@end-alone! 工作人员: 那好吧，明天别再来早了。|All right, then. Don't be early again tomorrow.|You go home, unpack your toothbrush and look at five people's photos of Nanjing. Your train tomorrow is on time.
+
+# s-t3-museum
+title: 没有预约|No booking, no entry
+place: mall        cat: daily
+level: 2
+npc: 保安
+background: 林美, your little sister, has asked you for photos of the ancient cats at a famous museum in Shanghai. You've come all the way across the city. At the entrance everyone is holding up a phone with a code on it. You don't have one.
+goal: Get into the museum today, honestly and without paying anybody at the door.
+words: 预约|book ahead, 博物馆|museum, 展览|exhibition, 免费|free of charge, 存包|check a bag, 排队|stand in line
+hint: Many big museums are free, but want a booking in the name on your passport. Ask what's still possible today.
+@start 保安: 你好，请给我看一下你的预约。|Hello. May I see your booking, please?
+> 预约？对不起，我没有。现在还可以约吗？|Say sorry, you don't have one, and ask if you can still book now.|2|full|You admitted it and asked about the next step. He doesn't have to say no, he can just answer.
+> 我是美国人。|Say you're American.|0|need|He's seen your face. The rule's the same for everyone at this door.
+> 给您，这是我的护照。|Give him your passport.|1|need|You'll need it in a minute, so it's good that you have it with you. It isn't a booking, though.
+@need 保安: 我们这儿免费，不过每个人都要先在手机上预约。|It's free here, but everyone has to book on their phone first.
+> 免费的，为什么还要预约？|Ask why you need to book if it's free.|1|full|A reasonable question. Because it's free, everybody comes, and there's only so much room.
+> 明白了。今天还能约吗？|Say you see, and ask if you can still book for today.|2|full|明白了 closes the subject, and 还能……吗 opens the next one.
+@full 保安: 上午的没有了。下午可能还有，你看看手机。|There's nothing left for this morning. There might be something this afternoon. Check your phone.
+> 我从很远的地方来的，让我进去吧。|Say you've come a long way, and ask him to let you in.|0|cannot|So has everyone in this line. If he lets you through, he'll have two hundred arguments by lunchtime.
+> 那边有个人说，五十块就能进去。是真的吗？|Say a man over there says you can get in for fifty kuai. Is that true?|2|tout|Asking the guard before paying the stranger: perfect order.
+> 好，我用什么约？|Say OK, and ask what to use to book.|2|app|You don't lose a word on being disappointed. 用什么 gets you straight to the right app.
+@cannot 保安: 大家都是从很远的地方来的，对不起。你看下午的吧。|Everybody's come a long way. I'm sorry. Look for something this afternoon.
+> 好吧，不好意思。怎么约？|Say all right, apologize, and ask how to book.|2|app|You tried, he said no, and you're still on good terms. That's worth something at a door.
+> 我只看十分钟！|Say you'll only look for ten minutes!|0|end-out|Now he has to say no a second time, and people behind you are listening.
+@tout 保安: 别给他钱！我们的票是免费的。你给了钱，也进不来。|Don't give him any money! Our tickets are free. Even if you pay, you won't get in.
+> 可是他说他认识你。|Say but he says he knows him.|1|app|The guard looks over at the man. The man is suddenly very interested in a tree.
+> 谢谢您告诉我！那我自己约。|Thank him for telling you, and say you'll book it yourself.|2|app|自己 is the key word: by yourself, for free. You've just saved fifty yuan.
+@app 保安: 打开微信，找我们博物馆的名字，按“预约”。外国人用护照号码。|Open WeChat, look for the museum's name and tap "book". Foreigners use their passport number.
+> 名字写中文的，还是英文的？|Ask whether to write your name in Chinese or English.|2|name|The most important question on the whole form. 还是 for a real choice, exactly right.
+> 好，我写“林安”。|Say OK, you'll put 林安.|0|wrong|It's your name, but it's not what's in your passport. The machine doesn't know you like we do.
+@wrong 保安: 护照上写的是“林安”吗？|Does it say 林安 in your passport?
+> 不是，写的是英文名字。那我写英文的。|Say no, it's your English name, so you'll write that.|2|time|You got it from his question alone. In China the name on the document is the name.
+> 是我的中文老师给我的名字。|Say it's the name your Chinese teacher gave you.|1|time|A nice story. He smiles and points at the passport: that one, please.
+@name 保安: 写护照上的，一个字母都不能错。你们几个人？|What's in the passport, and not one letter wrong. How many of you are there?
+> 就我一个人。|Say it's just you.|2|time|就我一个人 is the natural answer, in museums, restaurants and elevators.
+> 我和我妹妹。她在美国，她想看照片。|Say you and your sister. She's in America, she wants to see photos.|1|time|Sweet, but he only counts people with feet. One ticket, please.
+@time 保安: 约好了吗？几点的？|Have you booked? What time is it for?
+> 约好了，三点到四点。那我早一点儿进去，行吗？|Say yes, three to four, and ask if you can go in a bit early.|1|bag|You can ask, but the time is the time. He points at a noodle shop across the street.
+> 约好了，三点到四点。包可以带进去吗？|Say yes, three to four, and ask if you can take your bag in.|2|bag|You used the wait to find out the next rule. Nobody likes learning it at the front of the line.
+> 约好了！我现在进去了！|Say yes! You're going in now!|0|end-out|Your booking's for three. It's now half past twelve.
+@bag 保安: 小包可以，水不行，大包要存。里面可以拍照，不过不能开闪光灯。三点再来吧。|Small bags are fine, water isn't, and big bags have to be checked. You can take photos, but no flash. Come back at three.
+> 好的，不开闪光灯。三点见！|Repeat it: OK, no flash. See you at three!|2|end-cats|You repeated the rule that matters most for what you came to do. He waves you off like an old friend.
+> 不开闪光灯，照片不好看啊。|Say photos don't look good without the flash.|0|end-flash|Strong light can harm old things, and those cats are three thousand years old.
+@end-cats! 保安: 三点见！猫在二楼，左边！|See you at three! The cats are on the second floor, on the left!|You're in at 3:01. 林美 gets forty-one photos of bronze cats and answers with forty-one hearts.
+@end-flash! 保安: 不好看也不行。三点见吧。|They'll have to look bad, then. See you at three.|You forget, of course. A small, very serious lady in white gloves follows you around for the rest of the visit.
+@end-out! 保安: 不行，请你先到旁边等一下。|No. Please wait over there for now.|He's right and you know it. You eat noodles until three, then stand in line like everyone else.
+
+# s-t3-survey
+title: 就三分钟！|The three-minute survey
+place: mall        cat: daily
+level: 2
+npc: 小伙子
+background: A young man with a clipboard and a very red face steps in front of you outside a shopping mall. He's been out in the sun since morning.
+goal: Help him if you feel like it, but keep your phone number and your passport number to yourself.
+words: 调查|survey, 奶茶|milk tea, 号码|number, 糖|sugar, 打工|work part-time, 杯|cup
+hint: Saying no is fine if you're friendly. Saying yes to the questions doesn't mean yes to every box on the form.
+@start 小伙子: 你好！能帮我一个忙吗？就三分钟！|Hi! Could you do me a favor? It'll only take three minutes!
+> 不要，不要！|Say no, no!|0|pass|不要 with a wave of the hand is for pushy salesmen. He asked nicely. Try 不好意思.
+> 什么忙？你先说一下。|Ask what kind of favor, and tell him to explain first.|2|what|You're open to it, but you want to know first. A fine habit on any street.
+> 不好意思，我有点儿忙。|Say sorry, you're a bit busy.|2|pass|Soft, short and complete. You don't owe anybody a longer reason.
+@pass 小伙子: 求你了！我站了一上午，只有两个人跟我说话。一个是问路的。|Please! I've been standing here all morning, and only two people have talked to me. One of them wanted directions.
+> 那是你的事。|Say that's his problem.|0|end-cold|True, and unkind. 不好意思 and a smile would have taken exactly as long.
+> 好吧，就三分钟啊。|Say all right, but only three minutes.|2|what|啊 makes it friendly, and 就 sets the limit. He practically hugs his clipboard.
+> 真不好意思，我要去上课。加油！|Say you're really sorry, you have a class, and wish him luck.|2|end-go|加油 is free, and you may be the first person to say it to him today.
+@what 小伙子: 太好了！是一个关于奶茶的调查。你喜欢喝奶茶吗？|Great! It's a survey about milk tea. Do you like milk tea?
+> 喜欢。你是学生吗？|Say yes, and ask if he's a student.|2|who|You answered and asked in one breath. Now you'll find out who wants to know.
+> 喜欢，非常喜欢！|Say yes, very much!|1|cups|He's happy. You still don't know who he's asking for.
+@who 小伙子: 对，我周末在一家奶茶公司打工，问一个人五块钱。|Yes, I work for a milk tea company on weekends. I get five kuai for each person I ask.
+> 五块钱？太少了！那你快问吧。|Say five kuai? That's so little! Then ask away.|2|cups|You're on his side, and the clock's running. He laughs for the first time today.
+> 那你也给我五块钱。|Tell him to give you five kuai too, then.|1|cups|With a grin, it's a joke. With a straight face, he'll start looking for his wallet.
+@cups 小伙子: 好！第一个问题，你一个星期喝几杯奶茶？|Right! First question: how many cups of milk tea do you drink a week?
+> 很多。|Say a lot.|1|sugar|There's no box for 很多 on his form. 几杯 wants a number.
+> 说真话吗？九杯。|Ask if he wants the truth, then say nine.|2|sugar|A number, and a confession. He writes it down with great respect.
+> 两三杯吧。|Say two or three.|2|sugar|两三杯: two numbers side by side make a natural "two or three". 吧 adds the "roughly".
+@sugar 小伙子: 要多少糖？为什么？|How much sugar? And why?
+> 一半的糖。太甜的话，我喝不完。|Say half sugar, because if it's too sweet you can't finish it.|2|good|An answer and a reason, as he asked. 喝不完 is just right: you try, but you don't get to the bottom.
+> 不要糖，糖对身体不好，你也不要喝了。|Say none, sugar's bad for you, and he shouldn't drink it either.|0|good|He works for a milk tea company, in the sun, for five kuai a head. He knows.
+@good 小伙子: 你的中文真好！最后一个问题，写一下你的姓名、手机号和护照号码，就送你一杯奶茶！|Your Chinese is really good! Last question: write down your name, cell phone number and passport number, and you get a free milk tea!
+> 奶茶要护照号码做什么？|Ask what a milk tea needs a passport number for.|2|pp|Light, funny and exactly the right question. A compliment just before a request is worth noticing, too.
+> 好，我写。|Say OK, and start writing.|0|pp|For a drink that costs fifteen yuan. Your passport number is worth more than that.
+> 我不写！你是骗子！|Say you won't, he's a swindler!|0|pp|He's a tired student with a form that somebody else wrote. Refuse the box, not the boy.
+@pp 小伙子: 啊，等一下，我也觉得有点儿奇怪……那护照号码不用写，写手机号就行。|Oh, hang on. I think that's a bit strange too… Then leave out the passport number. Just the cell phone number will do.
+> 写我朋友的，可以吗？他也喜欢奶茶。|Ask if you can put your friend's. He likes milk tea too.|0|end-wang|王浩 does like milk tea. He doesn't like forty text messages.
+> 好，是一三八……|Say OK, it's 138…|1|end-calls|It's your number, so it's up to you. Just know what you're paying for that cup.
+> 手机号可以不写吗？|Ask if you can leave out the phone number.|2|phone|可以不……吗 asks for permission not to do something. One of the most useful patterns you own.
+@phone 小伙子: 可以是可以，不过那就没有奶茶了。|You can, but then there's no milk tea.
+> 那算了，奶茶我自己买。你的调查做完了吧？|Say forget it, you'll buy your own. That's his survey done, right?|2|end-good|算了 here is relaxed, not angry. He gets his five kuai, and you keep your number.
+> 三分钟都到了，你还不给我奶茶？|Say the three minutes are up, and he still won't give you a milk tea?|0|end-good|You wanted to help. Don't let a paper cup turn it into a deal.
+@end-good! 小伙子: 做完了！谢谢你！你是今天第一个写完的！|All done! Thank you! You're the first person today who's finished it!|It took six minutes. You buy two milk teas and give him one, half sugar.
+@end-go! 小伙子: 谢谢！你也加油！|Thanks! Good luck to you too!|You're twenty meters away when you hear him start again: "Hi! It'll only take three minutes!"
+@end-calls! 小伙子: 谢谢！这是你的奶茶！|Thanks! Here's your milk tea!|It's very good. In the next week you get eleven calls about apartments, English classes and one about a swimming pool.
+@end-wang! 小伙子: 好啊！他叫什么？|Sure! What's his name?|王浩 gets calls for a month. He's very polite to all of them, and very curious about who gave them his number.
+@end-cold! 小伙子: ……好吧，再见。|…OK. Bye.|He steps aside. You think about his red face all the way to the metro.
+
+# s-t3-hike
+title: 还有多远？|Are we nearly there?
+place: lane        cat: daily
+level: 2
+npc: 王浩
+background: You and 王浩 are climbing a mountain a few hours from Shanghai. The sign at the bottom said two hours to the top. That was three hours ago. It's half past three on a November afternoon, and there are clouds coming in.
+goal: Get both of you down safely before dark, and still be friends at the bottom.
+words: 爬山|climb a mountain, 山上|up on the mountain, 下山|go down the mountain, 天黑|get dark, 走不动|can't walk any farther
+hint: Your legs, the light and the food: ask about all three before you decide anything.
+@start 王浩: 等等我！我走不动了。还有多远？|Wait for me! I can't walk any farther. How much farther is it?
+> 快到了，快到了！|Say you're nearly there, nearly there!|0|again|Every hiker in the world says this. You've said it twice already today.
+> 我也不知道。我们休息一下吧。|Say you don't know either, and suggest a rest.|2|rest|Honest, and kind to his knees. 吧 makes it something you do together.
+> 你不是体育生吗？|Ask, isn't he a sports student?|0|again|Funny for one of you. He plays basketball, on a floor that's flat.
+@again 王浩: 我真的走不动了！一个小时以前，你也说“快到了”。|I really can't go on! You said "nearly there" an hour ago, too.
+> 对不起。来，坐下喝点儿水。|Apologize, and tell him to sit down and drink some water.|2|rest|You stopped arguing with his legs. 来 is warm: "come on, over here".
+> 那你坐在这儿，我一个人上去。|Say he can sit here and you'll go up alone.|0|alone|It sounds practical. It's also how two people with one map end up in two places.
+@alone 王浩: 你一个人去？手机没有信号，我怎么找你？|On your own? There's no signal. How would I find you?
+> 你说得对，我们别分开。|Say he's right, let's not split up.|2|rest|别分开 is rule number one on a mountain. Good that he was the one thinking.
+> 你叫我的名字，我就听见了。|Say if he calls your name, you'll hear him.|0|end-dark|Up here, the wind is louder than both of you.
+@rest 王浩: 好舒服啊……对了，还有吃的吗？|That feels so good… By the way, is there anything left to eat?
+> 没有了，你早上都吃完了！|Say no, he finished it all this morning!|1|food|True, and he knows it. The bag was meant to last until dinner.
+> 还有一个苹果，我们一人一半。|Say there's one apple, half each.|2|food|一人一半 is short, fair and friendly. It's also the best apple either of you has ever had.
+> 还有一个苹果，我的。|Say there's one apple, and it's yours.|0|food|He says nothing. He just looks at you, and at the apple, and at you.
+@food 王浩: 早知道，我就多带几个包子了。现在几点了？|If I'd known, I'd have brought more buns. What time is it now?
+> 三点四十。天几点黑？|Say 3:40, and ask what time it gets dark.|2|time|You went from the clock to the light. That's the question that counts in November.
+> 还早呢，三点四十。|Say it's still early, 3:40.|0|time|In June, yes. In November the sun has other plans.
+@time 王浩: 五点多就黑了。我们上来用了三个小时！|It gets dark a bit after five. It took us three hours to get up here!
+> 下山快，别担心。|Say going down is quick, don't worry.|1|man|Quicker, yes, but harder on the knees, and wet stones are slippery. Do the sums first.
+> 那我们最好现在就下山。|Say then you'd better start down right now.|2|man|最好 gives advice without an order. Turning around is a skill.
+> 都走了三个小时了，一定要到山上！|Say after three hours, you have to get to the top!|0|man|The three hours are gone either way. What matters is the hour and a half of light that's left.
+@man 王浩: 哎，前面有个大爷下来了。你去问问他吧。|Hey, there's an old guy coming down. Go and ask him.
+> 你去问，我走不动。|Say he should ask, you can't walk.|0|cable|You're the one who planned this trip. He goes, on one leg, and comes back grinning.
+> 大爷，请问到山上还要多长时间？|Ask the old man how long it is to the top.|2|cable|大爷 is right for an old man you don't know. 还要多长时间 gets you more than 远不远.
+> 大爷，有没有快一点儿的路下山？|Ask the old man if there's a quicker way down.|2|cable|You asked about what you need now, not what you wanted this morning. People who live here know the shortcuts.
+@cable 王浩: 他说到山上还要一个小时！可是往左走十分钟有缆车，五点停，一个人六十块。|He says it's another hour to the top! But ten minutes to the left there's a cable car. It stops at five. Sixty kuai each.
+> 六十块？太贵了，我们走下去。|Say sixty? Too expensive, you'll walk down.|0|end-dark|One hundred and twenty yuan for two pairs of knees and a dry pair of socks. It was a bargain.
+> 坐缆车吧！我请你，今天是我没看好路。|Say take the cable car! It's on you: you didn't check the route properly.|2|pic|You decided, you paid, and you took the blame. He'll tell this story in your favor.
+> 我们先上去，再坐缆车下来。|Say go to the top first, then take the cable car down.|0|end-stopped|An hour up from here is twenty to five or later. Then back to the cable car. It's going to be close.
+@pic 王浩: 太好了！你看，云开了！那边是不是山上？|Awesome! Look, the clouds are opening! Is that the top over there?
+> 真漂亮！来，我们拍张照片。|Say it's beautiful, and let's take a photo.|2|end-car|You didn't get to the top, but you got this. Say yes to it.
+> 别看了，快走！|Tell him to stop looking and get moving!|1|end-car|You have more than an hour. Ten seconds for a sea of clouds wouldn't hurt.
+@end-car! 王浩: 下次我们还来！不过，先坐缆车上去！|Let's come again! But next time we take the cable car up!|You're down by half past four, eating noodles with extra meat. Neither of you ever saw the top. The photo is great.
+@end-stopped! 王浩: 缆车停了！怎么办？|The cable car's stopped! What do we do?|You did see the top, for four minutes, in fog. Then you walk down by the light of two phones, one at nine percent.
+@end-dark! 王浩: 什么都看不见！你在哪儿？|I can't see a thing! Where are you?|It takes until eight, with one phone light and a lot of shouting. 王浩 brings his own map to everything after that.
+
+# s-t3-powercut
+title: 怎么没电了？|The lights go out
+place: apartment        cat: living
+level: 2
+npc: 邻居阿姨
+background: It's a hot August evening. You've just put rice on, 王浩's still at basketball, and suddenly the lights, the air conditioner and the rice cooker all go off. You open the door. The woman from across the hall is standing there with a flashlight.
+goal: Find out why the power's off, when it's coming back, and how to get through the evening.
+words: 没电|no power, 停电|power outage, 通知|notice, 电梯|elevator, 冰箱|fridge, 手电筒|flashlight
+hint: First question: is it only your apartment? Then ask how long it's going to last.
+@start 邻居阿姨: 小林，你家也没电了吗？|Xiao Lin, is your power off too?
+> 不是我！我只是做饭！|Say it wasn't you! You were only cooking!|0|building|Nobody has accused you. Now she's wondering what you were cooking.
+> 对，刚刚没电的。您家也没有吗？|Say yes, just now, and ask if hers is off too.|2|building|You compared notes straight away. If both homes are dark, it's not your rice cooker.
+> 没有电，怎么办啊？|Say there's no power, what are you going to do?|1|building|Understandable. First find out how far it goes, then you'll know what to do.
+@building 邻居阿姨: 我家也没有。你看外面，别的楼都有电，就我们楼没有。|Mine's off too. Look outside: the other buildings have power, it's only ours.
+> 那给电力公司打个电话吧。|Suggest calling the power company.|1|notice|A good idea. She remembers something first, though.
+> 那是我们楼的问题。楼下有通知吗？|Say then it's our building, and ask if there's a notice downstairs.|2|notice|You drew the right conclusion and asked about a notice. In many buildings that's where the answer hangs.
+> 真倒霉！别的楼为什么有电？|Say what bad luck! Why do the other buildings have power?|0|notice|Envy won't cook your rice. But she nods: it's not fair.
+@notice 邻居阿姨: 啊，我想起来了！电梯旁边有一张通知，上星期就有了。你没看见吗？|Oh, I remember now! There's a notice by the elevator. It's been there since last week. Didn't you see it?
+> 我看见了，可是没看懂。上面写了什么？|Say you saw it but didn't understand, and ask what it said.|2|what|没看懂 is honest and not embarrassing at all. Everybody has signs they walk past.
+> 没人告诉我！|Say nobody told you!|0|what|The notice told you, every day for a week, at eye level.
+> 没看见，我去楼下看看。|Say no, you'll go downstairs and have a look.|2|lift|Good: read it yourself. You're on the ninth floor, by the way.
+@lift 邻居阿姨: 哎，没有电，电梯也不能坐！九楼呢，天这么黑，走楼梯小心一点儿。|Hey, no power means no elevator either! It's nine floors, and it's so dark. Careful on the stairs.
+> 对啊！那您还记得上面写了什么吗？|Say of course! Then does she remember what it said?|2|what|Eighteen flights saved with one question. 还记得……吗 is perfect here.
+> 没事，我跑下去！|Say it's fine, you'll run down!|0|end-knee|Nine floors, no light, flip-flops. It isn't a race.
+@what 邻居阿姨: 上面写着，换新的电表，今天晚上六点到十点停电。|It said they're putting in new electricity meters. The power's off from six to ten this evening.
+> 六点到十点？现在才六点二十！|Say from six to ten? It's only twenty past six!|2|fridge|才 says it all: it's still so early. She laughs because she thought the same.
+> 四个小时，没关系，我睡觉。|Say four hours, no problem, you'll go to sleep.|1|fridge|At twenty past six, at ninety-five degrees, without air conditioning. Good luck.
+> 那十点以后，我去问问。|Say you'll go and ask after ten, then.|1|fridge|If it's still dark then, yes. For now, you have four hours to fill.
+@fridge 邻居阿姨: 对啊。你家冰箱里有什么？现在别开冰箱，里面的东西就没事。|Right. What have you got in your fridge? Leave it shut for now, and everything inside will be fine.
+> 我打开看看。|Say you'll open it and have a look.|0|ice|She's just asked you not to. Every time you open it, the cold falls out onto your feet.
+> 好，不开。不过有两盒冰激凌……|Say OK, you won't. But there are two tubs of ice cream…|2|ice|You took her advice and mentioned the emergency. The three dots do a lot of work.
+@ice 邻居阿姨: 我家也有冰激凌！我孙子最爱吃。不吃就坏了！你吃饭了吗？|I've got ice cream too! My grandson loves it. If we don't eat it, it'll be ruined! Have you had dinner?
+> 吃了，吃了。|Say yes, yes.|1|rice|The polite reflex. Your rice is sitting in the cooker, half raw, and she can probably smell it.
+> 没有，我的米饭刚做了一半。|Say no, your rice is only half cooked.|2|rice|做了一半: half done. She was hoping you'd tell her the truth.
+@rice 邻居阿姨: 我家做饭用的是煤气，不用电！把米饭拿过来，我给你做炒饭。|I cook with gas, I don't need power! Bring your rice over and I'll make you fried rice.
+> 不用，不用，太麻烦您了。|Say no, no, that's too much trouble for her.|1|end-dark|Well-mannered, but one 不用 is enough. After two or three she'll believe you.
+> 太好了，谢谢阿姨！我把冰激凌也拿来。|Say great, thank her, and say you'll bring the ice cream too.|2|end-party|You said yes gladly and you're not coming empty-handed. That's how neighbors are made.
+> 谢谢阿姨。王浩也没吃，他能来吗？|Thank her, and ask if 王浩 can come, he hasn't eaten either.|2|end-party|A bit bold, but you asked. She has watched him carry his groceries home, and she's curious.
+@end-party! 邻居阿姨: 来来来，都来！小心，这儿有个椅子！|Come on, come on, everyone! Watch out, there's a chair here!|Fried rice by flashlight, five kinds of ice cream, and three families in one kitchen. At ten the lights come on, and everyone says "aww".
+@end-dark! 邻居阿姨: 那好吧，有事就来找我。|All right, then. Come over if you need anything.|You eat melted ice cream alone in the dark until ten. Through the wall, you can hear people laughing.
+@end-knee! 邻居阿姨: 小林！小林？你没事吧？|Xiao Lin! Xiao Lin? Are you OK?|You miss the last step on the sixth floor. She comes down with a flashlight, an ice pack and a tub of ice cream.

@@ -35,15 +35,15 @@ Alex and 周经理 take the early train to Ningbo to see the thermos factory. �
 title: 工厂参观记录|Notes from a factory visit|meeting note
 日期：9月12日。地点：宁波。参加人：周经理、林安、吴厂长。|Date: September 12. Place: Ningbo. Attendees: Manager Zhou, Alex, Mr. Wu.
 一、基本情况。工厂有工人一百二十名，生产线三条，其中一条是今年新买的。|1. Basics. The factory has a hundred and twenty workers and three production lines, one of them bought this year.
-现在每天的产量大约是八千个，新生产线占五千个。|Current output's about eight thousand a day, of which the new line makes five thousand.
+现在每天的产量大约是八千个，新生产线占五千个。|Current output is about eight thousand a day, of which the new line makes five thousand.
 二、质量。当天新生产线有六十三个次品，都是盖子的问题。|2. Quality. The new line had sixty-three rejects that day, all because of the lids.
-厂长说机器还在调，下周能解决。我们需要再确认一次。|The factory manager says the machine's still being adjusted and it'll be solved next week. We need to check again.
+厂长说机器还在调，下周能解决。我们需要再确认一次。|The factory manager says the machine is still being adjusted and it'll be solved next week. We need to check again.
 我们抽查了二十个杯子，十九个没问题，一个漏水。|We spot-checked twenty cups. Nineteen were fine and one leaked.
 这个漏水的杯子已经通过了工厂的质检，这一点要特别注意。|The one that leaked had already passed the factory's own inspection. This needs special attention.
 三、工人。车间干净，也不太吵。工人每周休息一天，有加班费。|3. Workers. The workshop's clean and not too noisy. Workers have one day off a week and are paid overtime.
-四、下一步。第一，请工厂十天以内把盖子的问题解决，并且写一份说明。|4. Next steps. First, the factory's to solve the lid problem within ten days and write an explanation.
+四、下一步。第一，请工厂十天以内把盖子的问题解决，并且写一份说明。|4. Next steps. First, the factory is to solve the lid problem within ten days and send a written explanation.
 第二，下一批货发出以前，我们派人去再抽查一百个。|Second, before the next batch is shipped, we'll send someone to spot-check a hundred more.
-第三，问题解决以前，先不增加订单。|Third, we won't increase our orders until the problem's solved.
+第三，问题解决以前，先不增加订单。|Third, we won't increase our orders until the problem is solved.
 记录人：林安|Notes by: Alex Lin
 ## readcheck
 ? 为什么那个漏水的杯子特别重要？|Why does the leaking cup matter so much?
@@ -63,7 +63,7 @@ title: 工厂参观记录|Notes from a factory visit|meeting note
 = 问题解决以前，先不增加订单.
 ## natural
 请问次品率是多少？|一百个里大概有几个不行的？|Roughly how many in a hundred are no good?|On the factory floor, plain words often get you a more honest answer than technical ones.
-这个问题什么时候可以解决？|这个哪天能弄好？|What day will this be sorted out?|Asking 哪天 instead of 什么时候 invites a date rather than 很快.
+这个问题什么时候可以解决？|这个哪天能弄好？|What day will this be fixed?|Asking 哪天 instead of 什么时候 invites a date rather than 很快.
 ## write
 Send 吴厂长 a polite WeChat message after the visit: thank him, mention the lid problem and ask for a date.|吴厂长，您好！谢谢您今天的热情招待，新生产线让我们印象很深。盖子的问题，请您帮忙尽快解决。您看二十二号以前能不能给我们一份说明？辛苦您了！
 ## culture

@@ -27,7 +27,7 @@ Two thousand thermoses are on their way to Chicago. According to the tracking pa
 刘杰: 哎呀，这个是我忘了。上次那批是花瓶，不用这份证明。|Oh no, I forgot that. The last shipment was vases, so we didn't need the certificate.
 林安: 工厂肯定有。我现在就请吴厂长发过来。那客户那边怎么说？|The factory must have it. I'll ask Mr. Wu to send it over now. What do we tell the client?
 刘杰: 直接说。告诉他哪里出了问题，我们做了什么，新的日期是哪天。|Just tell him. What went wrong, what we've done, and what the new date is.
-林安: 他月底有活动，要是来不及呢？|He's got an event at the end of the month. What if it doesn't arrive in time?
+林安: 他十八号有活动，要是来不及呢？|He's got an event on the eighteenth. What if it doesn't arrive in time?
 刘杰: 那就先空运两百个过去，活动够用了。贵是贵，总比让客户空着桌子好。|Then we'll send two hundred by air first. That's enough for the event. Sure, it's expensive, but better than leaving the client with empty tables.
 林安: 这个我得先问周经理。|I'll have to ask Manager Zhou about that first.
 刘杰: 对。问的时候，先说办法，再说我忘了什么。|Right. And when you ask, give the solution first and tell her what I forgot second.
@@ -39,7 +39,7 @@ Daniel，您好！|Dear Daniel,
 货物已经在10月3日到达洛杉矶，但是清关时缺少一份材料安全证明。|The goods reached Los Angeles on October 3, but a material safety certificate was missing at customs.
 这是我们的工作没有做好，不是您的责任。|This was our mistake and not your responsibility.
 今天上午我们已经把证明发给了货代。他们估计三天以内可以清关。|This morning we sent the certificate to the forwarder. They expect the goods to clear customs within three days.
-清关以后，货物会用火车运到芝加哥，大约需要五天，新的到达日期是10月20日前后。|After that they'll travel to Chicago by rail, which takes about five days. The new arrival date's around October 20.
+清关以后，货物会用火车运到芝加哥，大约需要五天，新的到达日期是10月20日前后。|After that they'll travel to Chicago by rail, which takes about five days. The new arrival date is around October 20.
 我们知道您10月18日有一场活动。|We know you have an event on October 18.
 为了不影响您的活动，我们会先从上海空运两百个杯子，最晚10月16日送到。|So that your event isn't affected, we'll send two hundred cups from Shanghai by air. They'll be with you by October 16 at the latest.
 空运的费用由我们承担，您不用另外付钱。|We'll cover the cost of the air freight. There's nothing extra for you to pay.
@@ -63,7 +63,7 @@ Daniel，您好！|Dear Daniel,
 + 新月家居|Xinyue Home
 = 空运的费用由我们承担，您不用另外付钱.
 ## natural
-货物现在在什么位置？|货到哪儿了？|Where have the goods got to?|What everyone says on the phone. Use 货物目前的位置 in a formal email.
+货物现在在什么位置？|货到哪儿了？|Where's the shipment now?|What everyone says on the phone. Use 货物目前的位置 in a formal email.
 由于文件不完整，货物延误了。|少了一份文件，货卡在海关了。|A document was missing, so it's stuck at customs.|卡 here is read qiǎ, "to be stuck", not kǎ as in "card". Many native speakers do say kǎ in casual speech.
 ## write
 Tell your manager in three sentences: what's delayed, why, and what you suggest.|周经理，芝加哥的两千个杯子要晚八天左右到，因为清关时少了一份证明，我们今天已经补发了。客户十八号有活动，我建议先空运两百个过去。空运费我问好了，下午把价格发给您，请您决定。

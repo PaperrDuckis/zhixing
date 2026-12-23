@@ -26,7 +26,7 @@ scene: Sunday morning at the dorm. 王浩 is carrying 苏菲's suitcase down fro
 + 面包店|A bakery
 = 一出门就是面包店！ To 王浩 that's not quite the same.
 ## c
-scene: Pudong Airport, one minute after 苏菲 ran in. Alex is standing at the entrance with her bag, and a staff member is standing in front of Alex.
+scene: Pudong Airport, one minute after 苏菲 ran in. Alex is standing at the entrance to security with her bag, and a staff member is standing in front of Alex.
 工作人员: 先生，您没有机票，不能进去。|Sir, you can't go in without a ticket.
 林安: 这是我朋友的包！她的机票在里面！|This is my friend's bag! Her ticket's in it!
 工作人员: 别急。您给她打个电话，让她出来拿。|Take it easy. Call her and have her come out and get it.
@@ -36,7 +36,7 @@ scene: Pudong Airport, one minute after 苏菲 ran in. Alex is standing at the e
 工作人员: 是那个女孩儿吧？她正往回跑呢。|Is that her? She's running back this way.
 旁白: 苏菲拿了包，又跑进去了。|Sophie grabs the bag and runs back in.
 工作人员: 好了，她进去了，您可以回去了。|There, she's in. You can go home now.
-林安: 谢谢您！早上还阴着，现在天都晴了！|Thank you! It was cloudy this morning, and now the sun's out!
+林安: 谢谢您！天还阴着呢，希望下午能晴。|Thank you! It's still cloudy. I hope it clears up this afternoon.
 ? 林安为什么不能进去？|Why can't Alex go in?
 + 他没有机票|He doesn't have a ticket
 - 他的包太大|His bag is too big
@@ -48,7 +48,7 @@ scene: Pudong Airport, one minute after 苏菲 ran in. Alex is standing at the e
 + 苏菲的手机在包里|Her phone is in the bag
 = 她的手机也在包里, and the bag is in his hand.
 ? 现在天气怎么样？|What's the weather like now?
-- 阴天|Cloudy
-+ 晴天|Sunny
+- 晴天|Sunny
++ 阴天|Cloudy
 - 下雨|Rainy
-= 早上还阴着，现在天都晴了.
+= 天还阴着呢. The sun is only what he hopes for this afternoon.

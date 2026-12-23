@@ -20,7 +20,7 @@ The first sample lids from the factory in Ningbo don't fit. Alex has to phone �
 厚|hòu|adj|thick|这本词典太厚了，放不进书包。|This dictionary is so thick that it won't fit in my school bag.|很厚, 厚衣服, 厚厚的
 粗|cū|adj|thick (round things); coarse; rough|这根面条儿真粗，一碗也就十几根。|These noodles are so thick that there are only a dozen or so in a bowl.|太粗, 粗面条儿, 声音很粗
 细|xì|adj|thin; fine; careful|她的字又细又小，我得戴眼镜才看得清。|Her handwriting is so thin and small that I need my glasses to read it.|细面, 又细又长, 分得很细
-塑料|sùliào|n|plastic|超市的塑料袋两毛钱一个。|Supermarket plastic bags are twenty cents each.|塑料袋, 塑料瓶, 塑料杯子
+塑料|sùliào|n|plastic|这种塑料杯子只能喝凉水，不能放热水。|This kind of plastic cup is only for cold water. You can't put hot water in it.|塑料袋, 塑料瓶, 塑料杯子
 技术|jìshù|n|technology; skill|他理发的技术很好，很多人都找他。|He's a skilled barber, so lots of people go to him.|新技术, 技术人员, 开车技术
 联系|liánxì|v|to contact; connection|到了上海记得联系我，我去接你。|Remember to get in touch when you reach Shanghai and I'll come and pick you up.|联系方式, 保持联系, 联系客户
 信号|xìnhào|n|signal|电梯里没有信号，我出去再给你打。|There's no signal in the elevator. I'll call you when I get out.|手机信号, 没有信号, 信号不好
@@ -31,10 +31,10 @@ The first sample lids from the factory in Ningbo don't fit. Alex has to phone �
 北部|běibù|n|northern part|公园的北部有一个小湖，可以钓鱼。|There's a little lake in the northern part of the park where you can fish.|城市北部, 北部地区
 东部|dōngbù|n|eastern part|东部的城市人多，工作机会也多。|Cities in the east have more people and more jobs too.|东部地区, 美国东部
 西部|xībù|n|western part|他开车去西部旅行，一天看不到几个人。|He went on a driving trip in the west and saw hardly anyone all day.|西部电影, 西部大学
-地址|dìzhǐ|n|address|外卖送到楼下了？我的地址写错了吗？|The takeout's downstairs at the wrong building? Did I get my address wrong?|写地址, 公司地址, 详细地址
+地址|dìzhǐ|n|address|外卖怎么送到旁边的楼去了？我的地址写错了吗？|How did my takeout end up at the building next door? Did I get my address wrong?|写地址, 公司地址, 详细地址
 寄|jì|v|to mail; to send|妈妈给我寄了一箱家乡的苹果。|Mom mailed me a box of apples from home.|寄信, 寄快递, 寄回家
 货|huò|n|goods; stock|这个颜色没货了，下周三才到。|This color's out of stock. It won't be in until next Wednesday.|送货, 到货, 没货了
-台|tái|mw|for machines and appliances; stage|他用三个月的钱买了一台新电脑。|He spent three months' money on a new computer.|一台电脑, 两台机器, 上台
+台|tái|mw|for machines and appliances; stage|他用三个月的工资买了一台新电脑。|He spent three months' pay on a new computer.|一台电脑, 两台机器, 上台
 工资|gōngzī|n|wages; salary|我们公司每个月十号发工资。|Our company pays wages on the tenth of every month.|发工资, 工资高, 一个月的工资
 千克|qiānkè|mw|kilogram|一千克就是两斤，别算错了。|One kilogram is two jin. Don't get it wrong.|三千克, 多少千克
 克|kè|mw|gram|这块巧克力五十克，热量可不少。|This chocolate bar is only fifty grams, but it's high in calories.|五百克, 每一百克
@@ -42,7 +42,7 @@ The first sample lids from the factory in Ningbo don't fit. Alex has to phone �
 轻|qīng|adj|light; soft (of movement)|新电脑很轻，天天背着也不累。|The new laptop is so light that I don't mind carrying it every day.|很轻, 轻一点儿, 年纪轻
 量|liáng|v|to measure|买沙发以前，先量一下客厅有多大。|Before you buy a sofa, measure the living room.|量体温, 量身高, 量一量
 听力|tīnglì|n|listening; hearing|多看中文电影，听力提高得很快。|Watch plenty of Chinese movies and your listening improves fast.|听力考试, 练听力, 听力不好
-经验|jīngyàn|n|experience|我没有带孩子的经验，他一哭我就着急。|I've no experience of looking after children. The moment he cries, I panic.|有经验, 工作经验, 经验丰富
+经验|jīngyàn|n|experience|我没有带孩子的经验，他一哭我就着急。|I have no experience looking after children. The moment he cries, I panic.|有经验, 工作经验, 经验丰富
 师傅|shīfu|n|skilled worker; (to a driver, repairman) sir|师傅，麻烦在前面的路口停一下。|Driver, could you stop at the intersection up ahead, please?|老师傅, 出租车师傅, 跟师傅学
 原因|yuányīn|n|reason; cause|他突然不来了，谁都不知道原因。|He suddenly stopped coming, and nobody knows why.|什么原因, 主要原因, 找原因
 农村|nóngcūn|n|countryside; rural area|她在农村长大，认识很多种菜。|She grew up in the countryside and knows many kinds of vegetable.|住在农村, 农村生活, 农村孩子
@@ -95,8 +95,8 @@ The first sample lids from the factory in Ningbo don't fit. Alex has to phone �
 - 问赵师傅的地址|He asks for Master Zhao's address
 = 我把您说的记一下……对吗？ Checking details aloud is what earns him 你做事真仔细.
 ## natural
-我听不清楚你的话。|喂？您那边信号不太好。|Hello? The line's not great at your end.|Blame the signal, not the speaker. It gives both of you a reason to start again.
-由于我生病了，因此我没来。|我病了，就没来。|I was ill, so I didn't come.|由于…因此… belongs in emails, notices and reports. In conversation it sounds like a statement to the press.
+我听不清楚你的话。|喂？您那边信号不太好。|Hello? The connection's not great on your end.|Blame the signal, not the speaker. It gives both of you a reason to start again.
+由于我生病了，因此我没来。|我病了，就没来。|I was sick, so I didn't come.|由于…因此… belongs in emails, notices and reports. In conversation it sounds like a statement to the press.
 我的手机被人拿走了。|我手机让人拿走了。|Someone's taken my phone.|In speech, 让 and 叫 often replace 被. Unlike 被, they need someone named after them, even if it's only 人.
 ## fix
 我的伞叫拿走了。|我的伞叫人拿走了。/ 我的伞被拿走了。|叫 and 让 must be followed by a doer. Only 被 can stand straight before the verb.
@@ -104,30 +104,30 @@ The first sample lids from the factory in Ningbo don't fit. Alex has to phone �
 因此机器坏了，由于货迟到了。|由于机器坏了，因此货晚到了。|由于 introduces the cause, 因此 the result.
 这个盖子很粗，三毫米不够。|这个盖子很厚，三毫米不够。|Flat things are 厚 / 薄. Round, long things such as rope and noodles are 粗 / 细.
 ## translate
-Owing to the bad weather, the goods will arrive two days late.|由于天气不好，货会晚到两天。/ 由于天气不好，货要晚两天到。/ 由于天气不好，因此货会晚到两天。
-Who is responsible for checking the quality?|由谁检查质量？/ 质量由谁负责检查？/ 谁负责检查质量？
+Owing to the bad weather, the goods will arrive two days late.|由于天气不好，货会晚到两天。/ 由于天气不好，货会晚两天到。/ 由于天气不好，货要晚两天到。/ 由于天气不好，货将晚到两天。/ 由于天气不好，因此货会晚到两天。
+Who is responsible for checking the quality?|由谁检查质量？/ 质量由谁负责检查？/ 谁负责检查质量？/ 检查质量由谁负责？
 My umbrella got taken by someone.|我的伞让人拿走了。/ 我的伞叫人拿走了。/ 我的伞被人拿走了。
 Could you say that again? The signal is bad.|您能再说一遍吗？信号不好。/ 信号不好，您能再说一遍吗？/ 不好意思，信号不好，请您再说一遍。
 What's the reason?|什么原因？/ 原因是什么？/ 是什么原因？
 ## culture
 师傅 and other working titles|师傅 is the safe, respectful way to address someone with a practical skill: a taxi driver, plumber, chef or factory hand. Men get it more often than women, though a woman who drives a cab may well answer to it too. In factories, surname plus 师傅 shows you value experience over rank. For managers use surname plus title (王厂长). On the phone with a supplier you've never met, start with 您好, give your company's name, then ask 怎么称呼您？
 ## speak
-Phone a supplier: the thirty chairs you ordered arrived, but five are broken. Explain, suggest a cause politely and say what you'd like.|您好，我是新月家居的林安。昨天的三十把椅子收到了，可是有五把坏了，可能是由于路上没有放好。您能不能再寄五把过来？质量没有问题的话，我们下个月还会再买。谢谢您！
+Phone a supplier: the thirty chairs you ordered arrived, but five are broken. Explain, suggest a cause politely and say what you'd like.|您好，我是新月家居的林安。我们订的三十把椅子昨天收到了，可是有五把坏了，可能是由于路上没放好。您能不能再寄五把过来？质量没有问题的话，我们下个月还会再买。谢谢您！
 ## write
-Write a formal two-sentence notice: the elevator is broken because it's old; repairs will be done by the property office by Friday.|由于电梯使用时间太长，出现了问题，因此今天不能使用。修理工作由小区办公室负责，星期五以前完成，请大家走楼梯，谢谢理解。
+Write a formal two-sentence notice: the elevator is broken because it's old; repairs will be done by the property office by Friday.|由于电梯使用时间太长，出现了问题，因此暂时不能使用。修理工作由物业负责，星期五以前完成，请大家走楼梯，谢谢理解。
 ## reading
 title: 给赵师傅的邮件|An email to Master Zhao|business email
 收件人：宁波长江塑料厂 赵师傅|To: Master Zhao, Changjiang Plastics, Ningbo
 发件人：新月家居 林安|From: Alex Lin, Xinyue Home
 主题：关于保温杯盖子的问题|Subject: Problem with the thermos lids
 赵师傅：|Dear Master Zhao,
-您好！今天上午在电话里谢谢您的帮助。由于信号不太好，我怕自己听错，因此把说过的内容再写一遍，请您看看对不对。|Hello! Thank you for your help on the phone this morning. As the signal wasn't very good and I was afraid I'd misheard, I'm writing down what we said. Please check whether it's right.
+您好！谢谢您今天上午在电话里的帮助。由于信号不太好，我怕自己听错，因此把说过的内容再写一遍，请您看看对不对。|Hello! Thank you for your help on the phone this morning. As the signal wasn't very good and I was afraid I'd misheard, I'm writing down what we said. Please check whether it's right.
 一、问题|1. The problem
 我们收到的五十个杯子里，有三十八个质量合格，十二个盖不上。我们量过，标准应该是三毫米，这十二个是三点五毫米。您说，这是由于有一台机器调错了，现在已经修好。|Of the fifty cups we received, thirty-eight were up to standard and twelve wouldn't close. We measured them: the standard should be three millimeters, and these twelve are 3.5. You said this was because one machine had been set wrong, and that it has now been fixed.
 二、新的盖子|2. The new lids
 数量五十个，由您自己做，自己检查。塑料换成轻的那种，每个从六十克减到四十五克。颜色还是白色。|Fifty of them, made and checked by you personally. The plastic will be changed to the lighter kind, bringing each one down from sixty grams to forty-five. The color stays white.
 三、时间和地址|3. Dates and address
-您后天，也就是星期四寄出，我们星期五能收到。上次的货叫快递送到了旁边的楼，找了半天才找到。这次请写详细一点儿：上海市静安区新月路18号十二层，林安收。|You'll ship them the day after tomorrow, Thursday, and we should get them on Friday. Last time the courier took the package to the building next door and it took us forever to find it. This time please write the address in full: Alex Lin, 12th floor, 18 Xinyue Road, Jing'an District, Shanghai.
+您后天，也就是星期四寄出，我们星期五能收到。上次的货被快递送到了旁边的楼，我们找了半天才找到。这次请写详细一点儿：上海市静安区新月路18号十二层，林安收。|You'll ship them the day after tomorrow, Thursday, and we should get them on Friday. Last time the courier took the package to the building next door and it took us forever to find it. This time please write the address in full: Alex Lin, 12th floor, 18 Xinyue Road, Jing'an District, Shanghai.
 收到以后，我们会把每个盖子再量一遍，然后请二十位顾客试用一个星期。如果都合格，周经理打算先做五千个。数量比较大，因此她希望厂里每天都有一个人专门检查盖子，由您来选这个人最好，因为您最有经验。|When they arrive we'll measure every lid again, then ask twenty customers to try the cups for a week. If they all pass, Manager Zhou plans to order five thousand to begin with. As that's a large number, she hopes there'll be someone at the factory checking the lids every day. It would be best if you chose the person, since you have the most experience.
 另外，周经理想六月去您那儿参观一下，看看工人怎么做杯子。如果方便，请告诉我哪天合适。坐高铁大约两个小时，当天去，当天回，不用您安排住的地方。|Also, Manager Zhou would like to visit you in June to see how the workers make the cups. If that's convenient, please let me know which day suits you. It's about two hours by high-speed train, so we'd come and go the same day; no need to arrange anywhere for us to stay.
 如果有写错的地方，请您直接改，或者给我打电话。我的听力还不够好，不过我会努力的！|If I've written anything wrong, please just correct it, or give me a call. My listening isn't good enough yet, but I'm working on it!
@@ -148,7 +148,7 @@ title: 给赵师傅的邮件|An email to Master Zhao|business email
 + 送到了旁边的楼|It was taken to the building next door
 - 星期五没有寄出|It wasn't shipped on Friday
 - 地址写成了宁波|It was addressed to Ningbo
-= 上次的货叫快递送到了旁边的楼. 叫 marks who did it.
+= 上次的货被快递送到了旁边的楼. In an email he writes 被. On the phone it could just as well be 叫 or 让.
 ? 关于六月的参观，哪句话是对的？|Which is true about the June visit?
 - 赵师傅要来上海|Master Zhao is coming to Shanghai
 - 他们要在宁波住一天|They'll stay a night in Ningbo

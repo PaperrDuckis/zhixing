@@ -5,11 +5,11 @@ Know the main public holidays and what to say on them
 ## words
 春节|Chūnjié|n|Spring Festival; Chinese New Year|春节我们都回家。|We all go home for Spring Festival.|过春节
 中秋节|Zhōngqiūjié|n|Mid-Autumn Festival|中秋节晚上，大家一起看月亮。|On the evening of Mid-Autumn Festival everyone looks at the moon together.|中秋节快乐
-国庆节|Guóqìngjié|n|National Day (October 1)|国庆节人太多了。|It's far too crowded at National Day.|国庆节放假
-放假|fàngjià|v|to have a holiday|明天放假，不上课。|Tomorrow's a holiday. No classes.|放假七天
+国庆节|Guóqìngjié|n|National Day (October 1)|国庆节人太多了。|It's way too crowded over National Day.|国庆节放假
+放假|fàngjià|v|to have time off|明天放假，不上课。|Tomorrow's a holiday. No classes.|放假七天
 ## story
 苏菲: 雨欣，十月一号没有课！我想去北京，人少，很好玩儿吧？|Yuxin, there's no class on October 1! I'm going to Beijing. It'll be quiet and fun, won't it?
-陈雨欣: 人少？苏菲，那是国庆节！全中国的人都放假！|Quiet? Sophie, that's National Day! The whole of China's on holiday!
+陈雨欣: 人少？苏菲，那是国庆节！全中国的人都放假！|Quiet? Sophie, that's National Day! All of China is on vacation!
 苏菲: 啊？那火车票呢？|What? What about train tickets, then?
 陈雨欣: 你看，没有了，没有了，也没有了。|Look: sold out, sold out, sold out too.
 苏菲: 那你去哪儿？|So where are you going?

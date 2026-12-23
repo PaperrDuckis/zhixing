@@ -30,7 +30,7 @@ scene: The night before the viewing, Alex and Wang Hao scroll through rental lis
 - 一层的那套|The one on the first floor
 = Alex asks about 学校附近的那套 and then says 明天就去看那套.
 ## c
-scene: The evening they get the keys, Alex shows Chen Yuxin around the almost empty apartment.
+scene: A few days before the move, Alex shows Chen Yuxin around the almost empty apartment.
 林安: 五零二室，就是这儿。来，我带你看看。|Apartment 502, this is it. Come on, I'll show you around.
 陈雨欣: 等等，灯怎么不亮？|Hang on. Why isn't the light working?
 林安: 要按两次……好，亮了。|You have to press it twice… There, it's on.

@@ -16,7 +16,7 @@ wrong: 我在看看书。|我在看书。|在 shows an action in progress; doubl
 wrong: 我们休休息息吧。|我们休息休息吧。|Two-syllable verbs go ABAB. AABB is for adjectives.
 wrong: 你帮忙帮忙我吧。|你帮帮我吧。/ 你帮帮忙吧。|帮忙 is verb + object, so only 帮 doubles.
 compare: 看一下 and 看看 both soften a request and often swap. 一下 suits a one-off quick action (来一下); doubling suits relaxed or repeated activity (周末看看书), where 一下 sounds wrong.
-drill: Have a look at this ticket.|你看看这张票。/ 看看这张票。/ 你看一看这张票。/ 你看一下这张票。 / 看一看这张票。 / 看一下这张票。 / 请看看这张票。
+drill: Have a look at this ticket.|你看看这张票。/ 看看这张票。/ 你看一看这张票。/ 你看一下这张票。/ 看一看这张票。/ 看一下这张票。/ 请看看这张票。
 drill: You're tired. Get some rest.|你累了，休息休息吧。/ 你累了，休息一下吧。/ 你累了，休息休息。
 drill: Can I try it?|我可以试试吗？/ 我能试试吗？/ 我可以试一试吗？/ 可以试试吗？/ 能试试吗？/ 我能试一试吗？/ 我可以试一下吗？
 cloze: 他___我，没说话。|看了看|看看了,看了看完|For a finished action, 了 goes between the two verbs.
@@ -44,7 +44,7 @@ wrong: 他们高兴高兴地回家了。|他们高高兴兴地回家了。|Adjec
 wrong: 她有长长头发。|她有长长的头发。|A doubled adjective needs 的 before a noun.
 compare: 慢走 is a set phrase for seeing off a guest or a customer: "take care". 慢慢走 really is about walking: "take your time, there's no rush".
 drill: Take your time (eating).|慢慢吃。/ 你慢慢吃。/ 您慢慢吃。/ 你慢慢吃吧。
-drill: The children went home happily.|孩子们高高兴兴地回家了。 / 孩子们高高兴兴地回家去了。
+drill: The children went home happily.|孩子们高高兴兴地回家了。/ 孩子们高高兴兴地回家去了。
 drill: She has long hair. (vivid)|她的头发长长的。/ 她有长长的头发。
 cloze: 他有一双___的眼睛。|大大|很大大,大大很|No 很 with a doubled adjective.
 cloze: 他们___地去旅游了。|高高兴兴|高兴高兴,很高高兴兴|AABB, and nothing in front.
@@ -66,11 +66,11 @@ ex: 这个电影我看过两次。|I've seen this movie twice.
 ex: 他已经去机场了，他去了北京。|He's already left for the airport. He's gone to Beijing.
 ex: 我还没吃过张阿姨做的饺子。|I haven't tried Auntie Zhang's dumplings yet.
 ex: 你见过我姐姐，你忘了吗？|You've met my older sister. Have you forgotten?
-wrong: 我没去了北京。|我没去过北京。 / 我没去北京。|For "I've never been", use 没…过. For "I didn't go", 没去 is enough. Either way, no 了.
-wrong: 昨天我去过超市，买过水果。|昨天我去超市买了水果。 / 昨天我去了超市，买了水果。 / 我昨天去超市买了水果。 / 我昨天去了超市，买了水果。|You're telling what happened on one particular day, so use 了. 过 is for "ever".
-wrong: 我学习过汉语三年了。|我学汉语学了三年了。/ 我学了三年汉语了。 / 我学汉语三年了。 / 我学习汉语三年了。 / 我学习了三年汉语了。 / 我学汉语已经三年了。|Still studying? Then it isn't a past experience. Use 了.
+wrong: 我没去了北京。|我没去过北京。/ 我没去北京。|For "I've never been", use 没…过. For "I didn't go", 没去 is enough. Either way, no 了.
+wrong: 昨天我去过超市，买过水果。|昨天我去超市买了水果。/ 昨天我去了超市，买了水果。/ 我昨天去超市买了水果。/ 我昨天去了超市，买了水果。|You're telling what happened on one particular day, so use 了. 过 is for "ever".
+wrong: 我学习过汉语三年了。|我学汉语学了三年了。/ 我学了三年汉语了。/ 我学汉语三年了。/ 我学习汉语三年了。/ 我学习了三年汉语了。/ 我学汉语已经三年了。|Still studying? Then it isn't a past experience. Use 了.
 compare: 我去年去了杭州 tells the story of last year. 我去过杭州，去年去的 first says you've had the experience, and then adds when. A question with 过 asks "ever"; one with 了 asks "did you (this time)".
-drill: I've never seen snow.|我没见过雪。/ 我没看过雪。/ 我没看见过雪。/ 我还没见过雪。/ 我没有见过雪。 / 我从来没见过雪。 / 我从来没有见过雪。
+drill: I've never seen snow.|我没见过雪。/ 我没看过雪。/ 我没看见过雪。/ 我还没见过雪。/ 我没有见过雪。/ 我从来没见过雪。/ 我从来没有见过雪。
 drill: Have you ever had Shanghai food?|你吃过上海菜吗？/ 你吃过上海菜没有？/ 你有没有吃过上海菜？
 drill: I've been to Beijing three times.|我去过三次北京。/ 我去过北京三次。/ 北京我去过三次。
 cloze: 我没去___北京，我很想去。|过|了,着|Never had the experience.
@@ -131,7 +131,7 @@ cloze: 老师说得太快了，我没听___。|懂|会,错|Listening, but no und
 cloze: 对不起，我打___电话了，我找李老师。|错|懂,会|Wrong number.
 cloze: 你们都准备___了吗？我们走吧！|好|懂,错|Done and ready.
 cloze: 我___做完，等我一会儿。|还没|还不,不|A result not reached yet takes 没.
-order: 我 / 还没 / 做完 / 这些题|I haven't finished these questions yet.
+order: 对不起， / 我 / 还没 / 准备 / 好|Sorry, I'm not ready yet.
 order: 妹妹 / 学会 / 游泳 / 了|My little sister has learned to swim.
 related: result-2, potential-1, bu-mei
 syllabus: 2-34 2-48
@@ -155,7 +155,7 @@ wrong: 他进去教室了。|他进教室去了。/ 他进教室了。|A place n
 compare: 来 and 去 as main verbs simply mean "come" and "go". After another verb they lose weight (often unstressed) and only give the direction, so 他跑过来了 describes one movement, not two.
 drill: Come in, please! (you're inside)|请进来！/ 请进！/ 请进来。/ 快进来吧！
 drill: He's gone home (away from here).|他回家去了。/ 他回家了。/ 他回去了。
-drill: Bring those books over here. |你拿那些书来吧。/ 拿那些书过来。/ 你拿那些书过来吧。/ 请拿那些书过来。/ 把那些书拿过来。/ 把那些书拿来。 / 你把那些书拿过来吧。 / 请把那些书拿过来。 / 你把那些书拿来吧。 / 拿那些书来。
+drill: Bring those books over here. |你拿那些书来吧。/ 拿那些书过来。/ 你拿那些书过来吧。/ 请拿那些书过来。/ 把那些书拿过来。/ 把那些书拿来。/ 你把那些书拿过来吧。/ 请把那些书拿过来。/ 你把那些书拿来吧。/ 拿那些书来。
 cloze: 我在楼上，你上___吧。|来|去,起|Toward the speaker.
 cloze: 我们都在学校，他一个人回家___了。|去|来,出|Away from where the speakers are.
 cloze: 他跑___了。|进教室来|进来教室,来教室进|The place goes before 来.
@@ -203,13 +203,13 @@ ex: 我来上海三个月了。|I've been in Shanghai for three months.
 ex: 你等了多长时间？|How long did you wait?
 ex: 他每天游一个小时泳。|He swims for an hour every day.
 ex: 我经常走路去学校，要走二十分钟。|I often walk to school. It takes twenty minutes.
-wrong: 我三年学了汉语。|我学了三年汉语。 / 我学汉语学了三年。 / 我学了三年的汉语。|A length of time comes after the verb.
-wrong: 我游泳了一个小时。|我游了一个小时泳。/ 我游泳游了一个小时。 / 我游了一个小时的泳。 / 我游了一个小时。|游泳 splits; put the time in the middle or repeat the verb.
+wrong: 我三年学了汉语。|我学了三年汉语。/ 我学汉语学了三年。/ 我学了三年的汉语。|A length of time comes after the verb.
+wrong: 我游泳了一个小时。|我游了一个小时泳。/ 我游泳游了一个小时。/ 我游了一个小时的泳。/ 我游了一个小时。|游泳 splits; put the time in the middle or repeat the verb.
 wrong: 我三个月来上海了。|我来上海三个月了。|"It's been three months since I came": the length comes last.
 compare: 我学了三年汉语 (I studied for three years, may have stopped) and 我学了三年汉语了 (three years so far). One extra 了 at the end makes the difference. When: 下午三点睡觉. How long: 睡三个小时.
 drill: I waited for an hour.|我等了一个小时。/ 我等了一小时。/ 我等了一个小时了。
-drill: How long have you been in Shanghai?|你来上海多长时间了？/ 你来上海多久了？/ 你在上海多长时间了？/ 你在上海住了多长时间了？ / 你在上海住了多久了？ / 你到上海多长时间了？ / 你来上海有多长时间了？
-drill: She watched TV for two hours.|她看了两个小时电视。/ 她看了两个小时的电视。/ 她看电视看了两个小时。/ 她看了两小时电视。 / 她看电视看了两小时。 / 她看了两小时的电视。
+drill: How long have you been in Shanghai?|你来上海多长时间了？/ 你来上海多久了？/ 你在上海多长时间了？/ 你在上海住了多长时间了？/ 你在上海住了多久了？/ 你到上海多长时间了？/ 你来上海有多长时间了？
+drill: She watched TV for two hours.|她看了两个小时电视。/ 她看了两个小时的电视。/ 她看电视看了两个小时。/ 她看了两小时电视。/ 她看电视看了两小时。/ 她看了两小时的电视。
 cloze: 我昨天___。|看了三个小时书|三个小时看了书,看书了三个小时|The length sits between verb and object.
 cloze: 他来中国___了。|两年|两点,第二年|Time since he came.
 cloze: 我___八个小时。|睡了|在睡了,八点睡|A completed action, then how long.
@@ -236,7 +236,7 @@ wrong: 我比他三岁大。|我比他大三岁。|The size of the gap follows t
 compare: 有点儿 can't be used here. 有点儿贵 means "a bit (too) expensive" on its own; "a bit more expensive than" is 比…贵一点儿.
 drill: I'm taller than him.|我比他高。
 drill: The bus is slower than the metro.|公交车比地铁慢。/ 坐公交车比坐地铁慢。
-drill: Your Chinese is much better than mine.|你的汉语比我好得多。/ 你的汉语比我的好得多。/ 你的汉语比我好多了。/ 你汉语比我好得多。/ 你的汉语比我的好多了。 / 你的中文比我好得多。 / 你的中文比我好多了。 / 你的中文比我的好得多。 / 你汉语比我好多了。
+drill: Your Chinese is much better than mine.|你的汉语比我好得多。/ 你的汉语比我的好得多。/ 你的汉语比我好多了。/ 你汉语比我好得多。/ 你的汉语比我的好多了。/ 你的中文比我好得多。/ 你的中文比我好多了。/ 你的中文比我的好得多。/ 你汉语比我好多了。
 drill: He's two years older than me.|他比我大两岁。
 cloze: 今天比昨天___。|冷一点儿|很冷,有点儿冷|The gap comes after the adjective, and no 很.
 cloze: 我姐姐比我大___。|三岁|很,有点儿|How big is the difference?
@@ -307,12 +307,12 @@ explain: 还是 makes the sentence a question on its own, so no 吗. When a choi
 explain: "Sometimes… sometimes…" is 有时候…，有时候…: 有时候坐地铁，有时候走路. That's a pattern over time, not a choice.
 seg: 你=subject 喝茶=object 还是=connector 喝咖啡=object
 ex: 你想喝茶还是喝咖啡？|Would you like tea or coffee?
-ex: 我们坐地铁去还是打车去？|Shall we go by metro or take a taxi?
+ex: 我们坐地铁去还是打车去？|Should we take the metro or a taxi?
 ex: 周末我一般在家看书或者看电影。|On weekends I usually read or watch a movie at home.
 ex: 我不知道他是老师还是学生。|I don't know whether he's a teacher or a student.
 ex: 你可以给我打电话或者发微信。|You can call me or send me a WeChat message.
 ex: 我有时候走路去学校，有时候坐公交车。|Sometimes I walk to school, sometimes I take the bus.
-wrong: 你喝茶或者咖啡？|你喝茶还是咖啡？ / 你喝茶还是喝咖啡？|You're asking them to choose, so 还是.
+wrong: 你喝茶或者咖啡？|你喝茶还是咖啡？/ 你喝茶还是喝咖啡？|You're asking them to choose, so 还是.
 wrong: 你喝茶还是喝咖啡吗？|你喝茶还是喝咖啡？|还是 already makes it a question.
 wrong: 明天还是后天我去看你。|明天或者后天我去看你。|A statement of possibilities takes 或者.
 compare: 你喝茶或者咖啡吗？ asks "would you like a tea or a coffee, or anything like that?", yes or no. 你喝茶还是咖啡？ asks "which one?" 还是 also means "still" (see suiran-danshi) and "had better" (see haishi-ba).
@@ -341,15 +341,15 @@ ex: 因为你，我们都来晚了！|Because of you, we're all late!
 ex: 地铁上人太多，我就走路来了。|The metro was packed, so I walked.
 wrong: 我没去所以下雨了。|我没去，因为下雨了。/ 因为下雨了，所以我没去。|所以 comes before the result, not the reason.
 wrong: 为什么你没来吗？|你为什么没来？/ 为什么你没来？|为什么 already asks. No 吗.
-wrong: 我生病因为，没去上课。|我因为生病，没去上课。/ 因为生病，我没去上课。 / 我生病了，没去上课。 / 因为我生病了，没去上课。 / 我没去上课，因为生病了。|因为 comes before the reason, not after it.
+wrong: 我生病因为，没去上课。|我因为生病，没去上课。/ 因为生病，我没去上课。/ 我生病了，没去上课。/ 因为我生病了，没去上课。/ 我没去上课，因为生病了。|因为 comes before the reason, not after it.
 compare: 为什么 asks for a reason. 怎么 before a verb usually asks "how", but 你怎么没来？ means "how come you didn't come?" and sounds surprised, sometimes annoyed. In a formal setting, choose 为什么.
-drill: I'm tired, so I'm not going.|我很累，所以不去。/ 我累了，所以不去了。/ 因为我很累，所以不去。/ 我很累，所以我不去了。/ 因为我累了，所以我不去了。 / 我很累，所以我不去。 / 因为我很累，所以我不去。 / 我累了，所以我不去了。 / 我很累，所以不去了。 / 因为我很累，所以我不去了。
-drill: Why are you laughing?|你为什么笑？/ 你笑什么？/ 你为什么在笑？ / 你在笑什么？ / 你怎么笑了？
-drill: I didn't call you because my phone was dead. (use 没电)|因为我的手机没电了，所以没给你打电话。/ 我的手机没电了，所以没给你打电话。/ 我没给你打电话，因为我的手机没电了。/ 因为手机没电了，所以我没给你打电话。 / 我没给你打电话，因为手机没电了。 / 手机没电了，所以我没给你打电话。 / 因为我的手机没电了，所以我没给你打电话。
+drill: I'm tired, so I'm not going.|我很累，所以不去。/ 我累了，所以不去了。/ 因为我很累，所以不去。/ 我很累，所以我不去了。/ 因为我累了，所以我不去了。/ 我很累，所以我不去。/ 因为我很累，所以我不去。/ 我累了，所以我不去了。/ 我很累，所以不去了。/ 因为我很累，所以我不去了。
+drill: Why are you laughing?|你为什么笑？/ 你笑什么？/ 你为什么在笑？/ 你在笑什么？/ 你怎么笑了？
+drill: I didn't call you because my phone was dead. (use 没电)|因为我的手机没电了，所以没给你打电话。/ 我的手机没电了，所以没给你打电话。/ 我没给你打电话，因为我的手机没电了。/ 因为手机没电了，所以我没给你打电话。/ 我没给你打电话，因为手机没电了。/ 手机没电了，所以我没给你打电话。/ 因为我的手机没电了，所以我没给你打电话。
 cloze: ___他生病了，所以没来上课。|因为|虽然,但是|The first half gives the reason.
 cloze: 你___没来上课？|为什么|因为,所以|Asking for the reason.
 cloze: 路上车太多了，___我来晚了。|所以|因为,但是|The second half gives the result.
-order: 因为 / 太累了， / 所以 / 我 / 没去跑步|I was too tired, so I didn't go running.
+order: 因为 / 太累了， / 所以我 / 没去 / 跑步|I was too tired, so I didn't go running.
 order: 她 / 为什么 / 不 / 高兴|Why is she unhappy?
 related: suiran-danshi, youyu-yinci, weile-yinwei
 syllabus: 2-6 2-27 2-29 2-70
@@ -367,12 +367,12 @@ ex: 他虽然学了三年汉语，但说得不太好。|Although he studied Chin
 ex: 虽然这条裤子很贵，可是苏菲很喜欢。|These pants are expensive, but Sophie loves them.
 ex: 我知道路很远，但是我想走路去。|I know it's a long way, but I'd like to walk.
 wrong: 虽然他很忙，所以他来了。|虽然他很忙，但是他来了。|Being busy isn't the cause of coming. The partner of 虽然 is 但是.
-wrong: 虽然我喜欢他，他不喜欢我。|虽然我喜欢他，但是他不喜欢我。 / 虽然我喜欢他，可是他不喜欢我。 / 虽然我喜欢他，但他不喜欢我。 / 我喜欢他，但是他不喜欢我。 / 我虽然喜欢他，但是他不喜欢我。|In careful speech, don't leave 虽然 without its partner.
-wrong: 虽然明天下雨，但是我去跑步。|明天下雨我也去跑步。 / 明天下雨，我也要去跑步。 / 即使明天下雨，我也去跑步。 / 就是明天下雨，我也去跑步。|虽然 is for known facts. The rain tomorrow is only a possibility.
+wrong: 虽然我喜欢他，他不喜欢我。|虽然我喜欢他，但是他不喜欢我。/ 虽然我喜欢他，可是他不喜欢我。/ 虽然我喜欢他，但他不喜欢我。/ 我喜欢他，但是他不喜欢我。/ 我虽然喜欢他，但是他不喜欢我。|In careful speech, don't leave 虽然 without its partner.
+wrong: 虽然明天下雨，但是我去跑步。|明天下雨我也去跑步。/ 明天下雨，我也要去跑步。/ 即使明天下雨，我也去跑步。/ 就是明天下雨，我也去跑步。|虽然 is for known facts. The rain tomorrow is only a possibility.
 compare: 因为…所以… says the second half follows naturally. 虽然…但是… says it's a surprise. The same two facts can take either, and your choice tells the listener what you expected: 因为他是上海人，所以他喜欢吃甜的 / 虽然他是上海人，但是他不喜欢….
 drill: Although it's cold, I want to go out.|虽然很冷，但是我想出去。/ 虽然很冷，但我想出去。/ 虽然天气很冷，但是我想出去。/ 虽然冷，但是我想出去。/ 虽然很冷，可是我想出去。/ 虽然今天很冷，但是我想出去。
 drill: This phone is good, but it's too expensive.|这个手机很好，但是太贵了。/ 这个手机不错，但是太贵了。/ 虽然这个手机很好，但是太贵了。/ 这个手机很好，可是太贵了。
-drill: Although he was sick, he still came to class.|虽然他生病了，但是他还是来上课了。/ 他虽然生病了，但是还是来上课了。/ 虽然他生病了，他还是来上课了。/ 虽然他生病了，但他还是来上课了。 / 虽然他病了，但是他还是来上课了。 / 虽然他生病了，但是他来上课了。 / 虽然他生病了，但是还是来上课了。
+drill: Although he was sick, he still came to class.|虽然他生病了，但是他还是来上课了。/ 他虽然生病了，但是还是来上课了。/ 虽然他生病了，他还是来上课了。/ 虽然他生病了，但他还是来上课了。/ 虽然他病了，但是他还是来上课了。/ 虽然他生病了，但是他来上课了。/ 虽然他生病了，但是还是来上课了。
 cloze: 他___很忙，但是每天都运动。|虽然|因为,所以|The pair is 虽然…但是….
 cloze: 我和他是同学，___我不知道他姓什么。|但是|所以,因为|A surprising contrast.
 cloze: 虽然很晚了，他___在看书。|还是|所以,或者|"Still", despite the first half.
@@ -426,7 +426,7 @@ wrong: 都十点，快起床！|都十点了，快起床！|都 meaning "already
 compare: 快十点了 means it's not ten yet. 都十点了 means it's ten, and that's later than it should be. 了 is the same, but 快 looks forward and 都 looks back.
 drill: The train is about to leave.|火车快要开了。/ 火车要开了。/ 火车就要开了。/ 火车快开了。
 drill: It's almost twelve o'clock.|快十二点了。/ 快要十二点了。
-drill: It's already eleven! Go to sleep!|都十一点了，快睡觉吧！/ 都十一点了，睡觉吧！/ 都十一点了，快睡觉！/ 都十一点了，去睡觉吧！ / 已经十一点了，快睡觉吧！ / 都十一点了，快去睡觉吧！ / 都十一点了，快睡吧！
+drill: It's already eleven! Go to sleep!|都十一点了，快睡觉吧！/ 都十一点了，睡觉吧！/ 都十一点了，快睡觉！/ 都十一点了，去睡觉吧！/ 已经十一点了，快睡觉吧！/ 都十一点了，快去睡觉吧！/ 都十一点了，快睡吧！
 cloze: 快下雨___，你快回家吧。|了|过,着|了 completes the pattern.
 cloze: 我们明天___考试了。|就要|快要,已经|With an exact time, not 快要.
 cloze: ___十二点了，你怎么还没睡？|都|还,再|Later than it should be.
@@ -449,7 +449,7 @@ ex: 爸爸不让弟弟玩儿手机。|Dad won't let my little brother play on hi
 ex: 请你帮我看一下这个字，好吗？|Could you look at this character for me, please?
 ex: 让我想想……|Let me think…
 wrong: 妈妈让我去到睡觉。|妈妈让我去睡觉。|No "to" between B and the second verb.
-wrong: 爸爸让我不去。|爸爸不让我去。/ 爸爸叫我别去。 / 爸爸让我别去。|To forbid, put 不 before 让, or use 别 after 叫/让.
+wrong: 爸爸让我不去。|爸爸不让我去。/ 爸爸叫我别去。/ 爸爸让我别去。|To forbid, put 不 before 让, or use 别 after 叫/让.
 wrong: 我请他，他来吃饭。|我请他来吃饭。|Don't repeat B; it already does the second action.
 compare: 叫 also means "be called" (我叫林安) and, much later, a passive marker. 让 also means "let", so 让我去 can be "tell me to go" or "let me go". Context decides, and usually clearly.
 drill: The teacher told us to read this book.|老师让我们看这本书。/ 老师叫我们看这本书。/ 老师要我们看这本书。
@@ -509,7 +509,7 @@ wrong: 她很高兴的唱歌。|她很高兴地唱歌。|Before a verb, write �
 wrong: 他说的很好。|他说得很好。|After the verb, before a comment, write 得.
 compare: 他说的很好 isn't always a mistake. It can mean "what he said is good", with 说的 as a noun ("what was said"). 他说得很好 means "he speaks well". Written differently, they mean different things.
 drill: The food my mom makes is delicious.|我妈妈做的饭很好吃。/ 妈妈做的饭很好吃。/ 我妈妈做的菜很好吃。/ 妈妈做的菜很好吃。
-drill: He slowly drank his coffee.|他慢慢地喝咖啡。/ 他慢慢地喝了咖啡。/ 他慢慢喝咖啡。 / 他慢慢地喝着咖啡。 / 他慢慢喝了咖啡。 / 他慢慢地喝完了咖啡。
+drill: He slowly drank his coffee.|他慢慢地喝咖啡。/ 他慢慢地喝了咖啡。/ 他慢慢喝咖啡。/ 他慢慢地喝着咖啡。/ 他慢慢喝了咖啡。/ 他慢慢地喝完了咖啡。
 drill: This is the café I often go to.|这是我常去的咖啡店。/ 这是我经常去的咖啡店。/ 这是我常常去的咖啡店。/ 这是我常去的咖啡馆。
 cloze: 他高兴___走了。|地|的,得|In what manner he left.
 cloze: 他写汉字写___很慢。|得|的,地|A comment after the verb.
@@ -554,7 +554,7 @@ explain: Chinese likes to put the thing you're talking about first and then say 
 explain: This is how to say "I have a headache": 我头疼 (I, head hurts). It's how you describe people: 他个子很高, 她眼睛很大. A noun phrase can also do the describing by itself: 他高高的个子. For what kind something is, 是 + …的 works: 这条裤子是红色的.
 explain: The topic can also be what the action is done to: 饭做好了 "the food's ready", 作业写完了. The passive marker 被 isn't needed when it's obvious: food doesn't cook itself.
 seg: 他=topic 个子=subject 很=adverb 高=adjective
-ex: 他身体不太好，经常生病。|His health isn't great; he's often ill.
+ex: 他身体不太好，经常生病。|His health isn't great; he's often sick.
 ex: 我头疼，今天不去上课了。|I have a headache. I'm not going to class today.
 ex: 上海车很多，人也很多。|Shanghai has a lot of cars and a lot of people.
 ex: 票买好了，我们明天走。|The tickets have been bought. We leave tomorrow.
@@ -564,8 +564,8 @@ wrong: 我有头疼。|我头疼。|Pain is what happens to your head, not a thi
 wrong: 他的身体是好。|他身体很好。|No 是 before an adjective, and the topic doesn't need 的.
 wrong: 饭被做好了，来吃吧！|饭做好了，来吃吧！|It's obvious the food didn't cook itself, so no passive marker.
 compare: 我头疼 is how you tell a doctor. 我的头疼 is possible, but it turns the head into the subject and sounds less natural by itself. Leave 的 out when the topic is a person and the comment is about their body or feelings.
-drill: I have a stomachache. (use 肚子)|我肚子疼。 / 我肚子很疼。 / 我的肚子疼。
-drill: She has long hair.|她头发很长。/ 她的头发很长。 / 她有很长的头发。 / 她的头发长长的。
+drill: I have a stomachache. (use 肚子)|我肚子疼。/ 我肚子很疼。/ 我的肚子疼。
+drill: She has long hair.|她头发很长。/ 她的头发很长。/ 她有很长的头发。/ 她的头发长长的。
 drill: The tickets have been bought.|票买好了。/ 票买了。/ 票已经买好了。/ 票已经买了。
 cloze: 他___，今天没来上课。|头疼|疼头,有头疼|Topic, then what hurts.
 cloze: 饭___了，快来吃。|做好|好做,被做|The food is the topic; no passive needed.
@@ -615,7 +615,7 @@ ex: 别忘了明天早上八点见！|Don't forget: tomorrow morning at eight!
 ex: 妈，你别来机场了，我自己能回去。|Mom, don't come to the airport. I can get back by myself.
 ex: 上课的时候别看手机。|Don't look at your phone in class.
 ex: 别哭了，没事的。|Don't cry. It's OK.
-wrong: 不忘了打电话给我！|别忘了给我打电话！ / 别忘了打电话给我！ / 不要忘了打电话给我！ / 不要忘了给我打电话！|A "don't" needs 别 or 不要.
+wrong: 不忘了打电话给我！|别忘了给我打电话！/ 别忘了打电话给我！/ 不要忘了打电话给我！/ 不要忘了给我打电话！|A "don't" needs 别 or 不要.
 wrong: 你没说话了，孩子在睡觉。|你别说话了，孩子在睡觉。|没 reports on the past. To tell someone to stop, use 别…了.
 wrong: 我昨天别去学校。|我昨天没去学校。|别 only addresses the listener about now or later. For the past, use 没.
 compare: 别客气 and 不客气 are both replies to 谢谢. 不客气 is a set phrase for "you're welcome"; 别客气 also means "make yourself at home, help yourself".
@@ -646,9 +646,9 @@ wrong: 太冷了，还是我们在家吧。|太冷了，我们还是在家吧。
 wrong: 太远了，我们或者打车吧。|太远了，我们还是打车吧。|或者 only lists options. To recommend one, use 还是…吧.
 wrong: 太冷了，我们还是在家吗。|太冷了，我们还是在家吧。|吗 only asks a question. A recommendation ends in 吧.
 compare: 我们在家吧 is a plain suggestion. 我们还是在家吧 shows you've compared it with another option, usually one someone just suggested. Use it to disagree gently.
-drill: It's too far. We'd better take the metro. (use 还是)|太远了，我们还是坐地铁吧。/ 太远了，还是坐地铁吧。/ 路太远了，我们还是坐地铁吧。 / 太远了，我们还是坐地铁去吧。 / 太远了，还是坐地铁去吧。
-drill: You'd better go see a doctor. (use 还是)|你还是去看医生吧。/ 你还是去医院吧。/ 你还是去看病吧。/ 你还是去医院看看吧。 / 你还是去看看医生吧。 / 你还是去医院看病吧。
-drill: In that case, let's go tomorrow instead.|那我们还是明天去吧。/ 那还是明天去吧。/ 那我们明天去吧。 / 那我们就明天去吧。 / 那就明天去吧。
+drill: It's too far. We'd better take the metro. (use 还是)|太远了，我们还是坐地铁吧。/ 太远了，还是坐地铁吧。/ 路太远了，我们还是坐地铁吧。/ 太远了，我们还是坐地铁去吧。/ 太远了，还是坐地铁去吧。
+drill: You'd better go see a doctor. (use 还是)|你还是去看医生吧。/ 你还是去医院吧。/ 你还是去看病吧。/ 你还是去医院看看吧。/ 你还是去看看医生吧。/ 你还是去医院看病吧。
+drill: In that case, let's go tomorrow instead.|那我们还是明天去吧。/ 那还是明天去吧。/ 那我们明天去吧。/ 那我们就明天去吧。/ 那就明天去吧。
 cloze: 外面下雨呢，我们___坐地铁去吧。|还是|或者,虽然|Recommending after weighing it up.
 cloze: 你生病了，还是休息___。|吧|吗,呢|吧 closes the recommendation.
 cloze: “明天可能下雨。”“___我们下个星期去吧。”|那|还,但|"In that case".

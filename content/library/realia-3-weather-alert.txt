@@ -8,7 +8,7 @@ A Monday afternoon in mid-September. Every phone in the library buzzes at once. 
 预警|yùjǐng|n|advance warning; alert|手机收到了橙色预警。|My phone got an orange alert.|台风预警, 发布预警
 停课|tíngkè|v|to cancel classes|因为台风，明天全市停课。|All classes in the city are canceled tomorrow because of the typhoon.|停课通知, 停课一天
 阵风|zhènfēng|n|gust of wind|最大阵风能把人吹倒。|The strongest gusts can knock a person over.|十级阵风
-积水|jīshuǐ|n|standing water; flooding|有积水的地方不要走。|Don't walk where the water's standing.|路面积水, 有积水
+积水|jīshuǐ|n|standing water; flooding|有积水的地方不要走。|Don't walk where there's standing water.|路面积水, 有积水
 取消|qǔxiāo|v|to cancel|下午的火车都取消了。|This afternoon's trains have all been canceled.|取消航班, 取消活动
 ## reading
 title: 台风橙色预警|Orange typhoon alert|weather alert

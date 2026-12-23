@@ -35,7 +35,7 @@ scene: The following Tuesday, the receptionist at Xinyue Home calls Alex. He's o
 林安: 这是个难题……汉语也是外语吗？|That's a tough one… Does Chinese count as a foreign language?
 小吴: 对您来说，是啊。|For you? Yes.
 林安: 那就一门。我对法语也感兴趣，可是只会说“你好”。|Then just one. I'm interested in French, too, but all I can say is "hello."
-小吴: 好，我都写下来了。三个工作日以后告诉您。|OK, I've got it all down. We'll let you know in three business days.
+小吴: 好，我都记下来了。三个工作日以后告诉您。|OK, I've got it all down. We'll let you know in three business days.
 林安: 三个工作日……那是星期五？|Three business days… So, Friday?
 小吴: 对。还有，刚才广播说“同济大学到了”，您不下车吗？|Right. Also, the announcement just said "Tongji University." Aren't you getting off?
 ? 小吴说“成绩”，林安听成了什么？|Xiao Wu says 成绩. What does Alex hear instead?

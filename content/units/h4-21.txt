@@ -5,13 +5,13 @@ Say what you see in a painting, and what you think of it
 ## scene
 李老师 has two extra tickets for the museum's evening opening. 苏菲 comes for the paintings, Alex comes for the air conditioning, and 李老师 has one rule: no reading the labels first.
 ## words
-艺术|yìshù|n|art|妈妈切水果像在做艺术，每一片都一样薄。|The way Mom cuts fruit is an art. Every slice is equally thin.|艺术家, 艺术作品, 学艺术
+艺术|yìshù|n|art|妈妈切水果像在做艺术品，每一片都一样薄。|The way Mom cuts fruit is an art. Every slice is equally thin.|艺术家, 艺术作品, 学艺术
 与|yǔ|conj|(written) and; with|这本书讲的是人与动物的故事。|This book tells stories about people and animals.|老师与学生, 与人交流, 与此同时
 之1|zhī|part|(literary) = 的; it|失败是成功之母，再试一次吧。|Failure is the mother of success. Try again.|三分之一, 成功之路, 总之
-者|zhě|suf|person who …; -er (written)|这位老人是公园里最早的运动者，五点就到。|This old man is the park's earliest exerciser. He's there at five.|作者, 读者, 记者
+者|zhě|suf|person who …; -er (written)|这次比赛的参加者中，年龄最大的八十二岁。|The oldest of the participants in this competition is eighty-two.|作者, 读者, 记者
 自|zì|prep|(written) from; since|自上个月起，图书馆每天晚开两个小时。|Since last month the library has been staying open two hours later.|来自, 自古以来, 自今天起
 作品|zuòpǐn|n|work (of art or literature)|孩子的第一幅作品画在了客厅的墙上。|The child's first work of art was on the living-room wall.|艺术作品, 文学作品, 代表作品
-参观|cānguān|v|to visit (a museum, factory)|我们参观了一家做筷子的工厂，每人送了一双。|We toured a chopstick factory, and everyone was given a pair.|参观博物馆, 免费参观
+参观|cānguān|v|to visit (a museum, factory)|我们参观了一家做筷子的工厂，每个人都收到了一双。|We toured a chopstick factory, and everyone was given a pair.|参观博物馆, 免费参观
 京剧|jīngjù|n|Beijing opera|爷爷听京剧的时候，手会跟着音乐动。|When Grandpa listens to Beijing opera, his hand moves with the music.|听京剧, 唱京剧, 京剧演员
 话剧|huàjù|n|play; stage drama|那部话剧演了三个小时，中间没有一个人离开。|The play ran three hours, and nobody left partway through.|看话剧, 演话剧, 一部话剧
 剧院|jùyuàn|n|theater|剧院门口有人在卖今晚的票，比网上便宜。|There's someone outside the theater selling tickets for tonight, cheaper than online.|大剧院, 去剧院看戏
@@ -20,12 +20,12 @@ Say what you see in a painting, and what you think of it
 演出|yǎnchū|n|performance; show; to perform|演出七点半开始，迟到的人只能站在后面。|The show starts at seven thirty. Latecomers have to stand in the back.|看演出, 参加演出, 一场演出
 歌声|gēshēng|n|singing; sound of singing|隔壁幼儿园的歌声，是我每天早上的闹钟。|The singing from the preschool next door is my alarm clock every morning.|美丽的歌声, 听见歌声
 歌手|gēshǒu|n|singer|那位歌手唱到一半，忘了歌词，观众帮他唱完了。|Halfway through, the singer forgot the words, and the audience finished the song for him.|流行歌手, 女歌手, 当歌手
-美|měi|adj|beautiful|雪后的早上美得没有人舍得走上去。|The morning after the snow was so beautiful that nobody could bring themselves to walk on it.|很美, 美景, 美得很
+美|měi|adj|beautiful|雪后的操场真美，谁都舍不得第一个踩上去。|The athletic field was so beautiful after the snow that nobody could bear to be the first to step on it.|很美, 美景, 美得很
 美好|měihǎo|adj|lovely; wonderful (time, wish, life)|那个夏天是我大学里最美好的一段时间。|That summer was the most wonderful time of my college years.|美好的生活, 美好的回忆
 美丽|měilì|adj|beautiful (written)|从飞机上看，这座城市的夜晚更加美丽。|From the plane, the city is even more beautiful at night.|美丽的城市, 美丽的花
 世纪|shìjì|n|century|这座桥是上个世纪修的，比我爷爷还大。|This bridge was built last century. It's older than my grandfather.|二十一世纪, 上个世纪
 存|cún|v|to save; to store; to keep|照片我都存在电脑里了，手机里只剩几张。|I've saved all the photos on my computer. There are only a few left on my phone.|存钱, 存行李, 存照片
-精彩|jīngcǎi|adj|brilliant; exciting|最精彩的是最后一分钟，他从中间把球扔进去了。|The best part was the last minute, when he sank the ball from half court.|精彩的演出, 比赛很精彩
+精彩|jīngcǎi|adj|brilliant; exciting|最精彩的是最后一分钟，他从中场把球投进去了。|The best part was the last minute, when he sank the ball from half court.|精彩的演出, 比赛很精彩
 获奖|huòjiǎng|v|to win a prize|她获奖以后第一个电话打给了小学老师。|After she won the award, the first person she called was her elementary school teacher.|获奖作品, 获奖者, 多次获奖
 奖|jiǎng|n|prize; award|我买了十年彩票，最大的奖是一包纸巾。|I've bought lottery tickets for ten years, and the biggest prize I've won is a pack of tissues.|得奖, 大奖, 一等奖
 图|tú|n|picture; drawing; map|别看文字，按图装就行，很简单。|Don't bother with the text. Just follow the pictures. It's easy.|地图, 看图说话, 画图
@@ -41,10 +41,10 @@ Say what you see in a painting, and what you think of it
 刀|dāo|n|knife|这把刀该磨了，连西红柿都切不动。|This knife needs sharpening. It won't even cut a tomato.|一把刀, 水果刀, 刀叉
 老虎|lǎohǔ|n|tiger|动物园的老虎热得躺在水里不想动。|It was so hot that the zoo's tiger lay in the water and wouldn't move.|一只老虎, 小老虎
 熊|xióng|n|bear|孩子指着大熊说：“它跟爸爸一样，吃完就睡！”|Pointing at the big bear, the child said, "It's just like Daddy. It eats and goes straight to sleep!"|大熊, 熊猫, 小熊
-日|rì|n|day; sun (written)|护照上写着“出生日期”，我填成了今天的日子。|My passport form said "date of birth," and I filled in today's date.|生日, 日出, 节日
+日|rì|n|day; sun (written)|表格上写着“出生日期”，我填成了今天的日期。|The form said "date of birth," and I filled in today's date.|生日, 日出, 节日
 巧|qiǎo|adj|(of timing) coincidental; skillful|真巧！我们俩同一天生日，还是同一家医院。|What a coincidence! We have the same birthday, and we were even born in the same hospital.|太巧了, 手巧, 不巧
 少见|shǎojiàn|adj|rare; uncommon|上海下这么大的雪很少见，大家都跑出来拍照。|It's rare for Shanghai to get this much snow. Everyone ran outside to take pictures.|很少见, 少见的颜色
-从中|cóngzhōng|adv|from it; from among them|每次旅行都会出问题，可是我从中学到了不少。|Something goes wrong on every trip, but I've learned a lot from it.|从中学到, 从中选一个
+从中|cóngzhōng|adv|from it; from among them|每次旅行都会出问题，不过我也从中得到了不少经验。|Something goes wrong on every trip, but I've gained a lot of experience from it.|从中得到, 从中选一个
 仍|réng|adv|(written) still|奶奶今年八十，仍每天自己买菜做饭。|Grandma is eighty this year and still shops and cooks for herself every day.|仍在, 仍有, 仍需努力
 少年|shàonián|n|boy; teenager; youth|照片里的少年，就是现在白头发的爷爷。|The boy in the photo is my grandfather, who's white-haired now.|少年时代, 青少年
 ## story
@@ -55,18 +55,18 @@ Say what you see in a painting, and what you think of it
 旁白: 他们走到一幅很长的画前面。画上有一条河、一座桥，还有几百个小人儿。|They come to a very long painting. In it are a river, a bridge, and hundreds of tiny people.
 苏菲: 真美！你们看，桥上那么多人，都在往下看。|It's beautiful! Look at all those people on the bridge. They're all looking down.
 林安: 因为那条船快撞到桥了！这个人在喊，那个人在扔绳子……哎，这个人什么也不管，坐在那儿吃面！|Because that boat's about to hit the bridge! This man's shouting, that one's throwing a rope… Hey, this guy doesn't care at all. He's just sitting there eating noodles!
-李老师: 你看，没看说明，你已经看了五分钟了。这是新画的，原来的那幅在首都，叫作《清明上河图》。|You see? Without reading any label, you've been looking for five minutes. This is a modern copy. The original's in the capital. It's called "Along the River During the Qingming Festival."
+李老师: 你看，没看说明，你已经看了五分钟了。这幅是现代人照着画的，原来的那幅在首都，叫作《清明上河图》。|You see? Without reading any label, you've been looking for five minutes. This is a modern copy. The original's in the capital. It's called "Along the River During the Qingming Festival."
 苏菲: 当时的人为什么要画这么多普通人？画皇帝不是更重要吗？|Why did people back then paint so many ordinary people? Wouldn't it be more important to paint emperors?
-李老师: 这就是它的精彩之处。九百年过去了，皇帝的名字你们不一定知道，可是那个吃面的，你一眼就认识。|That's what's so brilliant about it. Nine hundred years have gone by. You may not know the emperor's name, but the man eating noodles you recognize at a glance.
+李老师: 这就是它的精彩之处。九百年过去了，皇帝的名字你们不一定知道，可是那个吃面的，你一眼就认出来了。|That's what's so brilliant about it. Nine hundred years have gone by. You may not know the emperor's name, but the man eating noodles you recognize at a glance.
 旁白: 林安又往前走，在一个小杯子前面停了下来。杯子不大，白色，边上破了一块。|Alex walks on and stops in front of a small cup. It isn't big. It's white, with a chip in the rim.
-林安: 我不看说明，猜一猜……做它的人手很巧，用它的人很小心。破了还留着，说明他很喜欢它。|I'm not going to read it, I'm going to guess… Whoever made it had skilled hands, and whoever used it was careful. It got chipped and they kept it anyway, so they must have really loved it.
+林安: 我不看说明，猜一猜……做它的人，手很巧；用它的人，很小心。破了还留着，说明他很喜欢它。|I'm not going to read it, I'm going to guess… Whoever made it had skilled hands, and whoever used it was careful. It got chipped and they kept it anyway, so they must have really loved it.
 李老师: 现在可以看了。|Now you can read it.
 旁白: 说明上写着：“杯，十二世纪。作者不详。”|The label says: "Cup, 12th century. Maker unknown."
 苏菲: “不详”是什么意思？|What does 不详 mean?
 林安: 就是不知道是谁做的。……我们公司的杯子，八百年以后，会不会也放在这儿？|It means nobody knows who made it. … Do you think our company's cup will be here in eight hundred years?
-李老师: 会的。说明上写：“杯，二十一世纪。盖子关不上。”|Absolutely. And the label will say: "Cup, 21st century. Lid won't close."
+李老师: 会的。说明上写：“杯，二十一世纪。盖子盖不上。”|Absolutely. And the label will say: "Cup, 21st century. Lid won't close."
 林安: 李老师！那个问题已经解决了！|Teacher Li! We fixed that problem!
-李老师: 我知道。我买了一个，很好用。走吧，苏菲请喝茶，她刚才看了三个说明。|I know. I bought one, and it works beautifully. Come on, Sophie's buying the tea. She's already read three labels.
+李老师: 我知道。你送我的那个，很好用。走吧，苏菲请喝茶，她刚才看了三个说明。|I know. The one you gave me works beautifully. Come on, Sophie's buying the tea. She's already read three labels.
 苏菲: 我是为了学汉字才看的！|I only read them to learn characters!
 ## check
 ? 李老师的规定是什么？|What is Teacher Li's rule?
@@ -83,7 +83,7 @@ Say what you see in a painting, and what you think of it
 - 它画了很多皇帝|It shows a lot of emperors
 - 它是新画的|It's a new painting
 + 它让我们看见普通人的生活|It lets us see ordinary people's lives
-= 皇帝的名字你们不一定知道，可是那个吃面的，你一眼就认识.
+= 皇帝的名字你们不一定知道，可是那个吃面的，你一眼就认出来了.
 ? 林安从破了的杯子上猜到了什么？|What does Alex guess from the chipped cup?
 - 做杯子的人很有名|The maker was famous
 + 用杯子的人很喜欢它|The person who used it loved it
@@ -106,15 +106,15 @@ Say what you see in a painting, and what you think of it
 ## translate
 In order to see that painting, we lined up for two hours.|为了看那幅画，我们排了两个小时的队。/ 为了看那幅画，我们排了两个小时队。/ 为了看那张画，我们排了两个小时的队。/ 为了看那幅画，我们排队排了两个小时。
 We didn't go in because there were too many people.|因为人太多，我们没进去。/ 由于人太多，我们没进去。/ 因为人太多了，所以我们没进去。/ 我们没进去，因为人太多了。
-This song is about his hometown.|这首歌讲的是他的家乡。/ 这首歌唱的是他的家乡。/ 这首歌是关于他家乡的。/ 这首歌说的是他的老家。
+This song is about his hometown.|这首歌讲的是他的家乡。/ 这首歌唱的是他的家乡。/ 这首歌是关于他家乡的。/ 这首歌说的是他的老家。/ 这首歌写的是他的家乡。/ 这首歌是关于他的家乡的。
 What a coincidence! I like this painter too.|真巧！我也喜欢这位画家。/ 太巧了！我也喜欢这个画家。/ 真巧！我也喜欢这个画家。/ 这么巧！我也喜欢这位画家。
-The most brilliant part of the show was the ending.|演出最精彩的是最后。/ 演出最精彩的地方是最后。/ 这场演出最精彩的部分是最后。/ 演出最精彩的是最后一部分。
+The most brilliant part of the show was the ending.|演出最精彩的是最后。/ 演出最精彩的地方是最后。/ 这场演出最精彩的部分是最后。/ 演出最精彩的是最后一部分。/ 演出最精彩的部分是结尾。/ 这场演出最精彩的地方是结尾。
 ## culture
-A river full of people|《清明上河图》 is a handscroll more than five meters long, attributed to 张择端 of the Northern Song dynasty (960–1127). It shows a river city going about its day: boats, shops, camels, a crowd on a bridge. The original belongs to the Palace Museum in Beijing and is so fragile that it's shown only rarely; when it was, in 2015, visitors stood in line for hours. Later artists made many versions, and you'll see copies, animations and even noodle-shop walls based on it all over China.
+A river full of people|《清明上河图》 is a handscroll more than five meters long, attributed to 张择端 of the Northern Song dynasty (960–1127). It shows a river city going about its day: boats, shops, camels, a crowd on a bridge. The original belongs to the Palace Museum in Beijing and is so fragile that it's shown only rarely. When it went on display in 2015, visitors stood in line for hours; it then stayed out of sight for ten years, until the fall of 2025. Later artists made many versions, and you'll see copies, animations and even noodle-shop walls based on it all over China.
 ## speak
-Stand in front of a picture you like, at home or online. Without reading anything about it, say what you see, what you guess about the person who made it, and how it makes you feel.|这张照片里有一位老人，坐在一条很窄的街上修自行车。旁边有一只猫，好像在等他。我猜拍照的人跟他很熟，因为他一点儿也不紧张。看着这张照片，我觉得很安静，也有点儿想我爷爷。
+Stand in front of a picture you like, at home or online. Without reading anything about it, say what you see, what you guess about the person who made it, and how it makes you feel.|这张照片里有一位老人，坐在一条很窄的街上修自行车。旁边有一只猫，好像在等他。我猜拍照的人跟他很熟，因为他一点儿也不紧张。看着这张照片，我心里很平静，也有点儿想我爷爷。
 ## write
-Write a four-sentence museum label for an ordinary object you own, for visitors in the year 2800.|手机，二十一世纪初。当时的人一天也离不开它，吃饭、走路、睡觉之前都要看。边上破了一点儿，说明它至少掉下来过一次。使用者不详，但是从照片来看，他养了一只很胖的猫。
+Write a four-sentence museum label for an ordinary object you own, for visitors in the year 2800.|手机，二十一世纪初。当时的人一天也离不开它，吃饭、走路、睡觉之前都要看。边上破了一点儿，说明它至少掉在地上过一次。使用者不详，但是从照片来看，他养了一只很胖的猫。
 ## reading
 title: 夜场语音讲解：一把刀、一首歌、一只老虎|Evening audio guide: a knife, a song, a tiger|audio guide script
 各位晚上好，欢迎来到博物馆夜场。今晚的讲解一共三站，大约十分钟。请把手机的声音调小，跟我一起慢慢走。|Good evening, everyone, and welcome to the museum's evening opening. Tonight's tour has three stops and takes about ten minutes. Please turn your phone volume down and walk slowly with me.

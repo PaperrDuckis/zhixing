@@ -2,7 +2,7 @@
 scene: Lunch on the first day. Liu Jie takes Alex to the Sichuan place near the office.
 刘杰: 这是菜单。咱们先点饮料，一会儿你一定用得上。|Here's the menu. Let's order drinks first. You're going to need yours.
 林安: 没事儿，我能吃辣。|It's OK, I can handle spicy food.
-刘杰: 关于“辣”，你们和我们成都人的看法不太一样。|On the subject of "spicy," you and we Chengdu people don't quite see eye to eye.
+刘杰: 关于“辣”，我们成都人的看法跟别人不太一样。|On the subject of "spicy," we Chengdu people see things a little differently.
 林安: 你在公司几年了？|How many years have you been at the company?
 刘杰: 四年，开了大概八百次会。|Four. I've been to about eight hundred meetings.
 林安: 八百次！都有用吗？|Eight hundred! Were they all useful?

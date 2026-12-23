@@ -7,8 +7,8 @@ scene: Half an hour later, at Auntie Zhang's. Chen Yuxin's eyes are still red, a
 陈雨欣: 张阿姨，我现在是不是很难看？|Auntie Zhang, do I look awful right now?
 张阿姨: 有一点儿。吃完面就好看了。|A little. You'll look fine after some noodles.
 林安: 张阿姨！|Auntie Zhang!
-陈雨欣: 哈哈，没关系，我喜欢听真的。|Haha, it's OK. I like hearing the truth.
-张阿姨: 我开店不久的时候，一天只来三个客人。我嘴上不说，心里天天哭。|When I'd just opened this place, I got three customers a day. I didn't say so, but inside I was crying every day.
+陈雨欣: 哈哈，没关系，我喜欢听真话。|Haha, it's OK. I like hearing the truth.
+张阿姨: 我刚开店不久的时候，一天只来三个客人。我嘴上不说，心里天天哭。|When I'd just opened this place, I got three customers a day. I didn't say so, but inside I was crying every day.
 林安: 后来您用了什么方法？|So what method did you use?
 张阿姨: 没有方法。只要第二天还有人来，我就开门。|No method. As long as somebody was still coming the next day, I opened up.
 陈雨欣: 那三个客人后来呢？|What happened to those three customers?
@@ -31,7 +31,7 @@ scene: Half an hour later, at Auntie Zhang's. Chen Yuxin's eyes are still red, a
 ## c
 scene: A few days later in the library, Chen Yuxin has a new plan, and Alex is part of it.
 陈雨欣: 从今天起，我每天找一个人练习问问题。今天是你。|Starting today, I'm going to find one person a day to practice asking questions on. Today it's you.
-林安: 在图书馆？小声点儿，别的人在复习呢。|In the library? Keep your voice down. Other people are studying.
+林安: 在图书馆？小声点儿，别的同学在复习呢。|In the library? Keep your voice down. Other people are studying.
 陈雨欣: 第一个问题：听说你在家养花？|First question: I hear you're growing a plant at home?
 林安: 养了一个月了，可它就是不开花。|I've had it for a month, but it just won't bloom.
 陈雨欣: 你多长时间浇一次水？|How often do you water it?

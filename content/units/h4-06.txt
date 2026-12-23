@@ -7,9 +7,9 @@ The factory says August 20. The launch needs the cups by the 10th. 周经理 dri
 ## words
 否则|fǒuzé|conj|otherwise; or else|快点儿走吧，否则赶不上最后一班地铁了。|Hurry up, or we'll miss the last subway.|否则就晚了, 否则会后悔
 要是|yàoshi|conj|if (spoken)|要是明天不下雨，我们就去爬山。|If it doesn't rain tomorrow, we'll go hiking.|要是……就……, 要是不行
-推迟|tuīchí|v|to postpone|经理生病了，会议推迟到下周。|The manager's ill, so the meeting's been postponed to next week.|推迟两天, 推迟到明天, 一再推迟
+推迟|tuīchí|v|to postpone|经理生病了，会议推迟到下周。|The manager's sick, so the meeting's been postponed to next week.|推迟两天, 推迟到明天, 一再推迟
 提前|tíqián|v|to bring forward; in advance|去热门饭店吃饭，最好提前三天订位子。|For popular restaurants, it's best to book three days ahead.|提前十分钟, 提前告诉我, 提前完成
-加快|jiākuài|v|to speed up|看到最后一百米，他加快了脚步。|Seeing the last hundred meters, he picked up his pace.|加快速度, 加快脚步
+加快|jiākuài|v|to speed up|跑到最后一百米，他加快了脚步。|With a hundred meters to go, he picked up his pace.|加快速度, 加快脚步
 速度|sùdù|n|speed|他打字的速度比我说话还快。|He types faster than I talk.|速度很快, 提高速度, 上网速度
 快速|kuàisù|adj|fast; rapid|这家店可以快速洗照片，十分钟就好。|This shop does express photo printing: ready in ten minutes.|快速发展, 快速回答, 快速通道
 赶|gǎn|v|to rush; to hurry (for)|我还要赶火车，先走一步。|I've got a train to catch, so I'll be off.|赶时间, 赶火车, 赶作业
@@ -44,25 +44,25 @@ The factory says August 20. The launch needs the cups by the 10th. 周经理 dri
 公路|gōnglù|n|road; highway|这条公路一直通到海边。|This road goes all the way to the sea.|高速公路, 一条公路, 公路两边
 公里|gōnglǐ|mw|kilometer|我每天早上跑五公里再去上班。|I run five kilometers every morning before work.|三公里, 多少公里, 每小时八十公里
 车速|chēsù|n|speed of a vehicle|下雪天路滑，车速要慢一点儿。|The road's slippery when it snows, so drive a bit slower.|车速太快, 降低车速
-交通|jiāotōng|n|traffic; transport|这个小区交通很方便，楼下就有三条公交线。|Transport is easy from this estate: there are three bus routes right outside.|交通方便, 交通卡, 城市交通
+交通|jiāotōng|n|traffic; transport|这个小区交通很方便，楼下就有三条公交线。|Getting around is easy from this complex: there are three bus routes right outside.|交通方便, 交通卡, 城市交通
 接受|jiēshòu|v|to accept|你的道歉我接受了，这事就过去了。|I accept your apology. Let's leave it at that.|接受礼物, 不能接受, 接受意见
-月份|yuèfèn|n|month (as a period)|这几个月份来海南的人最多。|These are the busiest months for visitors to Hainan.|几月份, 八月份, 哪个月份
+月份|yuèfèn|n|month (as a period)|一月和二月这两个月份，去海南的人最多。|January and February are the busiest months for visitors to Hainan.|几月份, 八月份, 哪个月份
 ## story
 旁白: 去宁波的高速公路上堵车了。周经理看了一眼手表，没说话。|There's a jam on the highway to Ningbo. Manager Zhou glances at her watch and says nothing.
 林安: 经理，要是迟到了怎么办？|Manager Zhou, what if we're late?
 周经理: 提前打个电话就行。到了之后，你少说话，多听。|We phone ahead, that's all. When we get there, talk less and listen more.
 旁白: 一个小时之后，他们坐在了工厂的会议室里。对面是王厂长和赵师傅。|An hour later they're sitting in the factory's meeting room, opposite Director Wang and Master Zhao.
 王厂长: 五千个杯子，八月二十号交货。这已经是最快的速度了。|Five thousand cups, delivered on August 20. That's already as fast as we can go.
-周经理: 我们九月一号就要开始卖，之前还要检查、送到各个店。最晚八月十号，否则就来不及了。|We start selling on September 1. Before that we need to check them and get them to the shops. August 10 at the latest, or we won't make it.
+周经理: 我们九月一号就要开始卖，之前还要检查、送到各个店。最晚八月十号，否则就来不及了。|We start selling on September 1. Before that we need to check them and get them to the stores. August 10 at the latest, or we won't make it.
 王厂长: 提前十天？实在有困难。八月份工人要休假。|Ten days earlier? That really is difficult. The workers take leave in August.
 林安: 那……要是我们多付一点儿钱呢？|Then… what if we paid a bit more?
 旁白: 周经理看了林安一眼。林安赶紧低头喝茶。|Manager Zhou gives Alex a look. Alex quickly lowers his head and drinks his tea.
 周经理: 王厂长，费用我们不能增加。不过，要是这次顺利，十月份我们还要一万个。|Director Wang, we can't raise the budget. But if this goes well, we'll want another ten thousand in October.
-旁白: 会议室里很安静。十秒，二十秒，谁都不说话。林安觉得过了一年。|The room is quiet. Ten seconds, twenty, and no one speaks. To Alex it feels like a year.
+旁白: 会议室里很安静。十秒，二十秒，谁都不说话。林安觉得像过了一年。|The room is quiet. Ten seconds, twenty, and no one speaks. To Alex it feels like a year.
 王厂长: ……一万个？您能保证吗？|… Ten thousand? Can you guarantee that?
 周经理: 只要质量合格、按时交货，我就能保证。这句话可以写下来。|As long as the quality's right and the delivery's on time, I can. You can put that in writing.
 王厂长: 老赵，你看呢？|Lao Zhao, what do you think?
-赵师傅: 可以分两步走。八月十号先交三千，剩下的两千十八号之前交。这样不用加快机器的速度，质量也不会降低。|We could do it in two steps. Three thousand on the 10th, and the other two thousand before the 18th. Then we don't have to run the machines faster and the quality won't drop.
+赵师傅: 可以分两步走。八月十号先交三千，剩下的两千，十八号之前交。这样不用加快机器的速度，质量也不会降低。|We could do it in two steps. Three thousand on the 10th, and the other two thousand before the 18th. Then we don't have to run the machines faster and the quality won't drop.
 周经理: 三千个，第一个星期够卖了。我接受。那价格呢？能不能打九折？|Three thousand will cover the first week. I accept. And the price? Can you do ten percent off?
 王厂长: 周经理，您又要快，又要便宜……这样吧，一个减两块，不能再降了。|Manager Zhou, you want it fast and you want it cheap… All right, two yuan off each. That's as low as I can go.
 周经理: 行，就这么定了。|Fine. It's a deal.
@@ -89,7 +89,7 @@ The factory says August 20. The launch needs the cups by the 10th. 周经理 dri
 - 让机器开得更快|Run the machines faster
 + 分两次交货|Deliver in two batches
 - 八月份不休假|Cancel the August vacation
-= 可以分两步走：八月十号先交三千，剩下的两千十八号之前交.
+= 可以分两步走。八月十号先交三千，剩下的两千，十八号之前交.
 ? 周经理为什么有意不说话？|Why did Manager Zhou deliberately keep quiet?
 - 她生林安的气了|She was angry with Alex
 - 她忘了下一个问题|She'd forgotten her next question
@@ -105,11 +105,11 @@ The factory says August 20. The launch needs the cups by the 10th. 周经理 dri
 这件衣服打二折，便宜了百分之二十。|这件衣服打八折，便宜了百分之二十。|折 counts what you still pay: 八折 is 80% of the price, so 20% off.
 我想和你见面商量这件事情一下。|我想和你见面商量一下这件事。|一下 follows the verb directly, before the object.
 ## translate
-If you have time, let's talk it over tomorrow.|要是你有时间，我们明天就商量一下。/ 要是你有时间，我们就明天商量一下吧。/ 要是你有空，我们明天商量一下吧。/ 你要是有时间，我们明天商量一下。
-We must leave now, otherwise we'll be late.|我们必须现在走，否则就要迟到了。/ 我们得现在走，否则会迟到。/ 我们现在就得走，否则就迟到了。
+If you have time, let's talk it over tomorrow.|要是你有时间，我们明天就商量一下。/ 要是你有时间，我们就明天商量一下吧。/ 要是你有空，我们明天商量一下吧。/ 你要是有时间，我们明天商量一下。/ 如果你有时间，我们明天商量一下吧。/ 有时间的话，我们明天商量一下吧。
+We must leave now, otherwise we'll be late.|我们必须现在走，否则就要迟到了。/ 我们得现在走，否则会迟到。/ 我们现在就得走，否则就迟到了。/ 我们必须马上走，否则会迟到。/ 我们现在必须走，否则会迟到。
 Can you give a 20% discount?|能打八折吗？/ 可以打八折吗？/ 能不能打八折？/ 可不可以打八折？
-The meeting has been brought forward to nine o'clock.|会议提前到九点了。/ 会议提前到九点。/ 会提前到九点了。
-I really can't accept this condition.|我实在不能接受这个条件。/ 这个条件我实在不能接受。/ 这个条件我实在接受不了。
+The meeting has been brought forward to nine o'clock.|会议提前到九点了。/ 会议提前到九点。/ 会提前到九点了。/ 会议提前到了九点。/ 会议改到九点了，提前了。
+I really can't accept this condition.|我实在不能接受这个条件。/ 这个条件我实在不能接受。/ 这个条件我实在接受不了。/ 我实在接受不了这个条件。
 ## culture
 The pause in the room|Silence in a negotiation isn't necessarily a no. A Chinese counterpart may be working out what can be agreed without checking upstairs, or waiting to see whether you'll improve your own offer. People from talkative business cultures often fill the gap and lose money doing it. You'll also hear 我们再考虑考虑 or 有点儿困难. Tone and follow-up matter: with a new date attached, it's a real maybe; with nothing attached, it's usually a polite no.
 ## speak
@@ -121,7 +121,7 @@ title: 五百套餐具的生意|An order for 500 sets of tableware|email exchang
 第一封|First email
 陈经理：|Dear Mr. Chen,
 您好！我们饭店九月要开第二家店，想向贵公司订五百套碗和盘子。我们在网上看了您的商品，最喜欢那套蓝色的，既简单又好看。请问每套多少钱？要是现在订，什么时候能送到？|Hello! Our restaurant is opening a second branch in September and we'd like to order five hundred sets of bowls and plates from you. We've looked at your products online and like the blue set best: simple and good-looking. How much is each set? And if we order now, when could they be delivered?
-南风饭店 张小姐|Ms. Zhang, South Wind Restaurant
+南风饭店 张红|Zhang Hong, South Wind Restaurant
 第二封|Second email
 张小姐：|Dear Ms. Zhang,
 谢谢您的邮件！蓝色那套确实是我们卖得最好的。每套六十元，要是现在订，八月二十五日之前可以送到。由于从我们厂到上海有三百公里，送货费要另外支付，大约八百元。|Thank you for your email! The blue set is indeed our best seller. Each set is 60 yuan, and if you order now we can deliver before August 25. As our factory is 300 kilometers from Shanghai, delivery is charged separately, about 800 yuan.
@@ -132,11 +132,11 @@ title: 五百套餐具的生意|An order for 500 sets of tableware|email exchang
 张|Zhang
 第四封|Fourth email
 张小姐：|Dear Ms. Zhang,
-您的情况我完全理解。我和厂里商量了一下，打九折没有问题，条件是先付一半。时间上，十五日实在有困难，因为七月份我们正在赶另外一家的货。我可以保证八月十八日送到，这已经是最快的速度了。要是路上顺利，中午之前就能到您的饭店。为了表示感谢，送货费就不用您付了。|I completely understand your situation. I've talked it over with the factory. Ten percent off is no problem, on condition that you pay half first. As for the date, the 15th really is difficult, because in July we're rushing to finish another customer's order. I can guarantee delivery on August 18, and that's the fastest we can manage. If the roads are clear, the plates will reach your restaurant before noon. To say thank you, we won't charge you for delivery.
+您的情况我完全理解。我和厂里商量了一下，打九折没有问题，条件是先付一半。时间上，十五日实在有困难，因为七月份我们要赶另外一家的货。我可以保证八月十八日送到，这已经是最快的速度了。要是路上顺利，中午之前就能到您的饭店。为了表示感谢，送货费就不用您付了。|I completely understand your situation. I've talked it over with the factory. Ten percent off is no problem, on condition that you pay half first. As for the date, the 15th really is difficult, because in July we have to finish another customer's order. I can guarantee delivery on August 18, and that's the fastest we can manage. If the roads are clear, the plates will reach your restaurant before noon. To say thank you, we won't charge you for delivery.
 陈|Chen
 第五封|Fifth email
 陈经理：|Dear Mr. Chen,
-太好了，就按您说的办！钱今天下午付。否则我还真不知道该怎么跟我们经理解释，他每天都问我三遍。请您路上小心，千万别堵车！九月来上海，我请您吃饭，就用您的盘子。|Wonderful, let's do as you say! The money will be paid this afternoon. Otherwise I really wouldn't have known what to tell my manager, who asks me three times a day. Safe journey, and let's hope there's no traffic! When you come to Shanghai in September, dinner's on me, served on your own plates.
+太好了，就按您说的办！钱今天下午付。还好您能提前，否则我还真不知道该怎么跟我们经理解释，他每天都问我三遍。路上请小心，希望别堵车！九月来上海，我请您吃饭，就用您的盘子。|Wonderful, let's do as you say! The money will be paid this afternoon. Thank goodness you can bring the date forward, otherwise I really wouldn't have known what to tell my manager, who asks me three times a day. Safe journey, and let's hope there's no traffic! When you come to Shanghai in September, dinner's on me, served on your own plates.
 张|Zhang
 ## readcheck
 ? 打折以后，一套餐具多少钱？|How much is one set after the discount?
