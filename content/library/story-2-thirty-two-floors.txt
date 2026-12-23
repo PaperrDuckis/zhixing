@@ -1,64 +1,64 @@
 ## scene
-The lift in this building takes less than a minute to reach the 32nd floor. Today a little girl has pressed every single button, and the man beside her isn't as annoyed as he should be.
+The elevator in this building takes less than a minute to reach the 32nd floor. Today a little girl has pressed every single button, and the man beside her isn't as annoyed as he should be.
 ## words
-电梯|diàntī|n|lift, elevator|电梯坏了，我们走上去吧。|The lift's broken. Let's walk up.|坐电梯, 等电梯
-层|céng|mw|floor, storey|我们学校的图书馆有五层。|Our school library has five floors.|三层楼, 每一层
+电梯|diàntī|n|elevator|电梯坏了，我们走上去吧。|The elevator's broken. Let's walk up.|坐电梯, 等电梯
+层|céng|mw|floor, story|我们学校的图书馆有五层。|Our school library has five floors.|三层楼, 每一层
 按|àn|v|to press|你按一下这里，灯就开了。|Press here and the light comes on.|按一下, 按几楼
 数字|shùzì|n|number, figure|这个数字不对吧？|This number can't be right, can it?|写数字, 几个数字
-邻居|línjū|n|neighbour|我的邻居每天早上唱歌。|My neighbour sings every morning.|好邻居, 新邻居
-搬家|bānjiā|v|to move house|他们下个月要搬家。|They're moving house next month.|想搬家, 帮我搬家
+邻居|línjū|n|neighbor|我的邻居每天早上唱歌。|My neighbor sings every morning.|好邻居, 新邻居
+搬家|bānjiā|v|to move (to a new home)|他们下个月要搬家。|They're moving next month.|想搬家, 帮我搬家
 箱子|xiāngzi|n|suitcase, box|这么多箱子，车里放得下吗？|So many boxes. Will they fit in the car?|三个箱子, 大箱子
 叔叔|shūshu|n|uncle (what children call a grown man)|叔叔，您的东西忘了拿。|Excuse me, sir, you've forgotten your things.|叔叔好, 那位叔叔
 ## reading
 title: 三十二楼|The Thirty-Second Floor|story
-我家在三十二楼。电梯很快，从一楼到三十二楼，不到一分钟。|I live on the thirty-second floor. The lift is fast: less than a minute from the first floor to the thirty-second.
-我在这里住了六年，没跟电梯里的人说过话。不到一分钟，说什么呢？大家都看手机。|In six years of living here I'd never spoken to anyone in the lift. What can you say in less than a minute? Everyone looks at their phone.
-那天是星期五，我下班比平时早。经理告诉我，下个星期我不用来了。|That Friday I was off work earlier than usual. My manager had told me that from next week I needn't come in.
+我家在三十二楼。电梯很快，从一楼到三十二楼，不到一分钟。|I live on the thirty-second floor. The elevator is fast: less than a minute from the first floor to the thirty-second.
+我在这里住了六年，没跟电梯里的人说过话。不到一分钟，说什么呢？大家都看手机。|In six years of living here I'd never spoken to anyone in the elevator. What can you say in less than a minute? Everyone looks at their phone.
+那天是星期五，我下班比平时早。经理告诉我，下个星期我不用来了。|That Friday I got off work earlier than usual. My manager had told me not to come in anymore, starting next week.
 我在楼下坐了一个小时，看了一个小时的车。我没想好怎么跟妻子说。|I sat downstairs for an hour and watched an hour's worth of cars. I hadn't worked out how to tell my wife.
-后来天有点儿冷了，我就走进了电梯。|Then it got a bit cold, so I walked into the lift.
-里面有一个小女孩儿，七八岁，拿着一个很大的红书包。|There was a little girl inside, seven or eight years old, holding a very big red school bag.
+后来天有点儿冷了，我就走进了电梯。|Then it got a bit cold, so I walked into the elevator.
+里面有一个小女孩儿，七八岁，拿着一个很大的红书包。|There was a little girl inside, seven or eight years old, holding a very big red schoolbag.
 “叔叔，您去三十二楼，对吧？”她说。|"You're going to thirty-two, aren't you?" she said.
 “你怎么知道？”|"How did you know?"
 “我家在您家旁边啊。您每天早上出门，然后回去拿手机，再出门。”|"I live next door to you. Every morning you go out, then you go back for your phone, then you go out again."
-六年了，我不知道我有这么一个邻居。|Six years, and I hadn't known I had a neighbour like this.
+六年了，我都不知道自己有这么一个邻居。|Six years, and I hadn't known I had a neighbor like this.
 “那你按吧。”我说。|"Go on, then, you press it," I said.
 她的手很小，也很快。二、三、四、五、六……每一个数字她都按了。|Her hand was very small and very quick. Two, three, four, five, six… She pressed every single number.
 “你做什么？”|"What are you doing?"
 “对不起。”她说。但是她一点儿也没有不好意思。|"Sorry," she said. But she didn't look the least bit sorry.
 门关了。不到一分钟的路，现在有三十一站。|The doors closed. A trip of less than a minute now had thirty-one stops.
 二楼，门开了。没有人。门关了。|Second floor. The doors opened. Nobody there. The doors closed.
-三楼，一个男人在门口打电话：“我已经在路上了，快到了，快到了！”他穿着睡衣。|Third floor. A man was standing at his door on the phone: "I'm already on my way, nearly there, nearly there!" He was in his pyjamas.
+三楼，一个男人在门口打电话：“我已经在路上了，快到了，快到了！”他穿着睡衣。|Third floor. A man was standing at his door on the phone: "I'm already on my way, nearly there, nearly there!" He was in his pajamas.
 门关了。女孩儿笑了，我也笑了。|The doors closed. The girl laughed, and so did I.
 六楼，有人在做鱼。我们都不说话了，等着门慢慢地关上。|Sixth floor. Someone was cooking fish. We both stopped talking and waited for the doors to close, slowly.
-“我妈妈也会做鱼，”她说，“但是她做的不好吃。”|"My mum cooks fish too," she said. "But hers isn't nice."
+“我妈妈也会做鱼，”她说，“但是她做的不好吃。”|"My mom cooks fish too," she said. "But hers isn't very good."
 七楼，一个小男孩儿站在门口看了看我们，说：“我不上去。我在等我的奶茶。”|Seventh floor. A small boy stood there and looked us over. "I'm not going up," he said. "I'm waiting for my bubble tea."
-九楼，一只白色的狗坐在电梯门口。它看着我们，我们看着它。|Ninth floor. A white dog was sitting right in front of the lift. It looked at us and we looked at it.
+九楼，一只白色的狗坐在电梯门口。它看着我们，我们看着它。|Ninth floor. A white dog was sitting right in front of the elevator. It looked at us and we looked at it.
 “它在等谁？”我问。|"Who's it waiting for?" I asked.
 “等它爸爸下班。”她说，“它四点就开始等了，他六点才到家。”|"Its dad, to come home from work," she said. "It starts waiting at four, and he doesn't get home till six."
 十二楼，有人在听歌。一位老奶奶和一位老爷爷在门口跳舞，跳得很慢。他们没看我们。|Twelfth floor. Music was playing. An old woman and an old man were dancing outside their door, very slowly. They didn't look at us.
 “他们每个星期五都跳。”女孩儿说。|"They dance every Friday," said the girl.
 “你怎么什么都知道？”|"How do you know everything?"
-“我常常坐电梯，”她说，“电梯比电视有意思。”|"I ride the lift a lot," she said. "It's better than television."
+“我常常坐电梯，”她说，“电梯比电视有意思。”|"I ride the elevator a lot," she said. "It's better than television."
 十八楼，进来一个男的。他看了看那些数字，又看了看我。|Eighteenth floor. A man got in. He looked at all those numbers, then he looked at me.
 “都是我按的。”我说。我也不知道为什么这么说。|"I pressed them all," I said. I don't know why I said it.
 他想了想，说：“那我走上去吧。”|He thought about it. "I'll walk up, then," he said.
-门又关了。电梯里很安静。二十楼，没有人。二十一楼，也没有人。|The doors closed again. It was quiet in the lift. Twentieth floor, nobody. Twenty-first, nobody either.
+门又关了。电梯里很安静。二十楼，没有人。二十一楼，也没有人。|The doors closed again. It was quiet in the elevator. Twentieth floor, nobody. Twenty-first, nobody either.
 “你为什么不想回家？”我问她。|"Why don't you want to go home?" I asked her.
 她看着数字，没看我。|She looked at the numbers, not at me.
-“我们今天搬家，”她说，“妈妈说，等我到家，我们就走。去很远的地方，要坐飞机。”|"We're moving today," she said. "Mum says we'll leave as soon as I get home. It's a long way away. You have to take a plane."
+“我们今天搬家，”她说，“妈妈说，等我到家，我们就走。去很远的地方，要坐飞机。”|"We're moving today," she said. "Mom says we'll leave as soon as I get home. It's a long way away. You have to take a plane."
 二十四楼。二十五楼。门开了，又关了。|Twenty-fourth floor. Twenty-fifth. The doors opened and closed again.
 “那里的楼高吗？”我问。|"Are the buildings tall there?" I asked.
-“妈妈说只有两层，没有电梯。”|"Mum says there are only two floors, and no lift."
+“妈妈说只有两层，没有电梯。”|"Mom says there are only two floors, and no elevator."
 我想说点儿什么，但是没想出来。|I wanted to say something but couldn't think what.
-“我今天也不想回家，”后来我说，“我没有工作了。我还没告诉我妻子。”|"I don't want to go home today either," I said in the end. "I haven't got a job any more. I haven't told my wife yet."
+“我今天也不想回家，”后来我说，“我没有工作了。我还没告诉我妻子。”|"I don't want to go home today either," I said in the end. "I don't have a job anymore. I haven't told my wife yet."
 她看了看我，好像第一次看见我。|She looked at me as if she were seeing me for the first time.
 “那您应该坐两次。”她说。|"Then you should ride it twice," she said.
 三十楼。三十一楼。三十二楼。门开了。|Thirtieth floor. Thirty-first. Thirty-second. The doors opened.
 她妈妈站在门口，旁边有三个大箱子。我妻子也在，手里还拿着一个。|Her mother was standing there with three big suitcases beside her. My wife was there too, holding a fourth.
-“你去哪儿了？车在楼下等我们二十分钟了！”她妈妈说。|"Where have you been? The car's been waiting downstairs for twenty minutes!" said her mother.
+“你去哪儿了？车在楼下等了我们二十分钟了！”她妈妈说。|"Where have you been? The car's been waiting downstairs for twenty minutes!" said her mother.
 “你今天怎么这么早？”我妻子说。|"How come you're so early today?" said my wife.
 “我帮她们拿下去，”我说，“回来跟你说。”|"I'll help them take these down," I said. "I'll tell you when I get back."
-箱子进来了，她妈妈进来了，女孩儿最后一个进来。|The cases came in, her mother came in, and the girl came in last of all.
+箱子进来了，她妈妈进来了，女孩儿最后一个进来。|The suitcases came in, her mother came in, and the girl came in last of all.
 没有人说话。她站在那些数字前面，手没动。|Nobody spoke. She stood in front of all those numbers and didn't move her hand.
 我看了看她，又看了看她妈妈。|I looked at her, and then I looked at her mother.
 然后我开始按。三十一、三十、二十九、二十八……|Then I started pressing. Thirty-one, thirty, twenty-nine, twenty-eight…
@@ -66,13 +66,13 @@ title: 三十二楼|The Thirty-Second Floor|story
 “对不起。”我说。|"Sorry," I said.
 门关了。三十一楼，门开了。|The doors closed. Thirty-first floor. The doors opened.
 ## readcheck
-? 那天“我”为什么下班比平时早？|Why was the narrator off work early that day?
+? 那天“我”为什么下班比平时早？|Why did the narrator get off work early that day?
 - 他身体不舒服|He wasn't feeling well
 + 他没有工作了|He had lost his job
-- 他要帮邻居搬家|He was going to help the neighbours move
+- 他要帮邻居搬家|He was going to help the neighbors move
 = The manager said 下个星期我不用来了, and later he says it outright: 我没有工作了.
 ? 女孩儿怎么认识“我”？|How does the girl know the narrator?
-- 他们在电梯里说过话|They've talked in the lift before
+- 他们在电梯里说过话|They've talked in the elevator before
 - 她认识他的妻子|She knows his wife
 + 她住在他家旁边|She lives next door to him
 = 我家在您家旁边啊: she has watched him forget his phone every morning.
@@ -85,11 +85,11 @@ title: 三十二楼|The Thirty-Second Floor|story
 + 她不想那么快到家|She didn't want to get home so soon
 - 她觉得这样很好玩儿|She thought it was fun
 - 她忘了自己住几楼|She'd forgotten which floor she lived on
-= Her mother said they would leave 等我到家, so a slower lift means a later goodbye.
+= Her mother said they would leave 等我到家, so a slower elevator means a later goodbye.
 ? “我”为什么对十八楼的人说“都是我按的”？|Why does he tell the man on 18 "I pressed them all"?
 - 他真的按了几个数字|He really had pressed some of them
 - 他想让那个人走上去|He wanted the man to walk up
-+ 他不想让那个人说女孩儿|He didn't want the man to be cross with the girl
++ 他不想让那个人说女孩儿|He didn't want the man to scold the girl
 = The text never says it, but he takes the blame for something she did. By now he's on her side.
 ? 最后“我”为什么也按了那么多数字？|Why does he press all those numbers at the end?
 - 他按错了|He pressed them by mistake
@@ -97,4 +97,4 @@ title: 三十二楼|The Thirty-Second Floor|story
 - 他想看看那只狗|He wants to see the dog again
 = She stands there and can't do it herself, so he does it for her, and even says 对不起 exactly as she did.
 ## speak
-The narrator comes back up to his flat. What does he say to his wife? Continue the scene.|我回到家，妻子问我：“你怎么下去了那么久？”我说：“电梯今天很慢。”然后我坐下来，告诉她：“我没有工作了。”她想了想，说：“那明天早上你不用回来拿手机了。”我们都笑了。
+The narrator comes back up to his apartment. What does he say to his wife? Continue the scene.|我回到家，妻子问我：“你怎么下去了那么久？”我说：“电梯今天很慢。”然后我坐下来，告诉她：“我没有工作了。”她想了想，说：“那星期一早上，你不用回来拿手机了。”我们都笑了。

@@ -1,7 +1,7 @@
 ## a
 scene: The next morning, Alex is better. Now it's 王浩 who won't come out from under the blanket.
 王浩: 林安，我觉得有点儿热。|Alex, I feel kind of hot.
-林安: 怎么样？去医院看病吧。|How bad is it? Go see a doctor at the hospital.
+林安: 你怎么样？去医院看病吧。|How bad is it? Go see a doctor at the hospital.
 王浩: 不去！医院里有点儿冷。|No way! It's kind of cold in the hospital.
 林安: 你觉得热，也觉得冷？|You feel hot, and you also feel cold?
 王浩: 对，我生病……现在几点？|Yes, I'm sick… What time is it?
@@ -9,7 +9,7 @@ scene: The next morning, Alex is better. Now it's 王浩 who won't come out from
 王浩: 想！包子、鸡蛋、面条儿，我都想吃！|Yes! Buns, eggs, noodles. I want all of it!
 林安: 你没病。你今天上午有什么课？|You're not sick. What class do you have this morning?
 王浩: ……英语课。|…English.
-林安: 你去上课吧，医生不在学校！|Go to class. You don't need a doctor!
+林安: 去上课吧！你要找英语老师，不要找医生！|Go to class! You need an English teacher, not a doctor!
 ? 王浩想吃早饭吗？|Does Wang Hao want breakfast?
 - 不想，他觉得冷|No, he feels cold
 + 想，他都想吃|Yes, he wants all of it
@@ -30,7 +30,7 @@ scene: Two days later, Alex is on his way out, and 王浩 now has strict rules a
 林安: 好……你的衣服真大！|OK… Your clothes are huge!
 王浩: 还有这些，你都穿！|And these too. Put them all on!
 林安: 三件，四件，五件……我有点儿热。|Three, four, five… I'm getting kind of hot.
-王浩: 真好看！现在你可以去了！|Looking good! Now you can go!
+王浩: 真好看！现在去吧！|Looking good! Off you go!
 林安: 去超市十分钟，穿衣服半个小时！|Ten minutes to the supermarket, half an hour to get dressed!
 ? 林安去超市做什么？|Why is Alex going to the supermarket?
 + 买水果|To buy fruit

@@ -4,7 +4,7 @@ Read short notes and messages inside a story
 ## scene
 A red umbrella stands by the door of a small café. It has a card tied to it, and it's hardly ever at home.
 ## words
-伞|sǎn|n|umbrella|外面下雨了，你带伞了吗？|It's raining. Have you got an umbrella?|一把伞, 带伞
+伞|sǎn|n|umbrella|外面下雨了，你带伞了吗？|It's raining. Do you have an umbrella?|一把伞, 带伞
 卡片|kǎpiàn|n|card|生日的时候，她送我一张卡片。|She gave me a card on my birthday.|小卡片, 写卡片
 还|huán|v|to give back|这本书下个星期要还。|This book has to go back next week.|还书, 还钱
 借|jiè|v|to borrow; to lend|我可以借一下你的笔吗？|May I borrow your pen?|借书, 借给你
@@ -17,32 +17,32 @@ title: 红色的伞|The Red Umbrella|story
 “真的可以拿吗？”小林问店里的奶奶。|"Can I really take it?" Xiaolin asked the old lady in the café.
 “可以啊，”奶奶笑着说，“上面不是写了吗？”|"Of course," she said with a smile. "That's what it says, isn't it?"
 小林拿着伞走了。在路上，他看了看卡片的后面。|Xiaolin set off with the umbrella. On the way he looked at the back of the card.
-后面有很多名字：“五月三号，王小姐，谢谢！”“五月十号，送外卖的小李，谢谢！”|There were lots of names on it: "3 May, Miss Wang, thank you!" "10 May, Xiao Li, delivery rider, thank you!"
+后面有很多名字：“五月三号，王小姐，谢谢！”“五月十号，送外卖的小李，谢谢！”|There were lots of names on it: "May 3, Miss Wang, thank you!" "May 10, Xiao Li, delivery driver, thank you!"
 一共有二十多个人。小林也写了自己的名字。|There were over twenty people in all. Xiaolin wrote his name as well.
 第二天是晴天，他忘了还伞。第三天也是晴天，他又忘了。|The next day was sunny, and he forgot to take the umbrella back. The day after was sunny too, and he forgot again.
 星期五，又下雨了。小林下班的时候，看见一个女孩儿站在楼下，非常着急。|On Friday it rained again. When Xiaolin left work, he saw a girl standing by the entrance, looking desperate.
-“我有考试，还有二十分钟！”她说，“可是雨这么大……”|"I've got an exam in twenty minutes!" she said. "And it's raining so hard…"
+“我有考试，还有二十分钟！”她说，“可是雨这么大……”|"I have an exam in twenty minutes!" she said. "And it's raining so hard…"
 小林看了看她，又看了看手里的伞。|Xiaolin looked at her, then at the umbrella in his hand.
 “你拿去吧。天晴的时候，还给学校路的咖啡店。”|"Take it. When it's sunny, give it back to the café on School Road."
-女孩儿说了三次“谢谢”，拿着伞跑了。小林也跑，跑回家，第二天就生病了。|The girl said thank you three times and ran off with the umbrella. Xiaolin ran too, all the way home, and the next day he was ill.
+女孩儿说了三次“谢谢”，拿着伞跑了。小林也跑，跑回家，第二天就生病了。|The girl said thank you three times and ran off with the umbrella. Xiaolin ran too, all the way home, and the next day he was sick.
 两个星期以后，小林又去了咖啡店。门旁边没有伞。|Two weeks later Xiaolin went back to the café. There was no umbrella by the door.
 “奶奶，对不起，”他说，“我把您的伞借给别人了。我给您买了一把新的。”|"I'm sorry," he told the old lady. "I lent your umbrella to someone else. I've bought you a new one."
 奶奶看了看他。“你是小林吧？”|She looked at him. "You're Xiaolin, aren't you?"
 “您怎么知道？”|"How do you know?"
-“那个女孩儿昨天来过。她考得很好，让我谢谢你。”|"That girl came in yesterday. She did very well in her exam, and she asked me to thank you."
+“那个女孩儿昨天来过。她考得很好，让我谢谢你。”|"That girl came in yesterday. She did very well on her exam, and she asked me to thank you."
 “太好了！那伞呢？”|"That's great! And the umbrella?"
 “她也借给别人了，”奶奶说，“一个爸爸，带着两个孩子。”|"She lent it to someone else as well," said the old lady. "A father with two children."
 小林不知道说什么。“那它现在在哪儿？”|Xiaolin didn't know what to say. "So where is it now?"
-“不知道。”奶奶看着外面，“可能在火车站，可能在医院门口。下雨的时候，它就在外面上班。”|"No idea." She looked out of the window. "Perhaps at the railway station, perhaps outside the hospital. When it rains, it's out at work."
+“不知道。”奶奶看着外面，“可能在火车站，可能在医院门口。下雨的时候，它就在外面上班。”|"No idea." She looked outside. "Maybe at the train station, maybe outside the hospital. When it rains, it's out at work."
 “您不生气吗？”|"Aren't you angry?"
 “为什么生气？那是我丈夫的伞。”奶奶说，“以前一下雨，他就去车站等我，手里就拿着那把伞。”|"Why should I be? It was my husband's umbrella," she said. "Whenever it rained, he used to go to the station and wait for me with that umbrella in his hand."
 “现在他不在了。下雨的时候，我就想，车站那儿还有没有人在等伞呢？”|"He's gone now. When it rains, I think: is there still somebody at the station waiting for an umbrella?"
 小林把新伞放在门旁边。“对不起，红色的卖完了，我买了蓝色的。”|Xiaolin put the new umbrella by the door. "I'm sorry, they'd sold out of red. I got a blue one."
 “蓝色的也很好。”奶奶拿出一张新卡片，开始写字。|"Blue's very nice too." The old lady took out a new card and began to write.
-十月的一个下午，小林从地铁站出来，外面下着大雨。他又没带伞。|One afternoon in October, Xiaolin came out of the metro into pouring rain. Once again he had no umbrella.
+十月的一个下午，小林从地铁站出来，外面下着大雨。他又没带伞。|One afternoon in October, Xiaolin came out of the subway into pouring rain. Once again he had no umbrella.
 “叔叔，给你。”一个小男孩儿站在他前面，手里拿着一把红色的伞。|"Here you are, mister." A little boy was standing in front of him, holding a red umbrella.
 卡片已经换过了，新的那张也写了很多名字。最后写的是：|The card had been changed, and the new one was full of names too. The last entry said:
-“十月九号，小明，七岁。妈妈说可以。”|"9 October, Xiaoming, aged seven. Mum says it's OK."
+“十月九号，小明，七岁。妈妈说可以。”|"October 9, Xiaoming, age seven. Mom says it's OK."
 小林打着那把伞，走到了咖啡店。奶奶正在门口看雨。|Xiaolin walked to the café under the umbrella. The old lady was in the doorway, watching the rain.
 “奶奶，您看，它回来了！”|"Look, it's come back!"
 奶奶拿着伞，看了很长时间，没有说话。|She held the umbrella and looked at it for a long time without speaking.
@@ -68,7 +68,7 @@ title: 红色的伞|The Red Umbrella|story
 ? 这把红色的伞以前是谁的？|Whose was the red umbrella originally?
 + 奶奶的丈夫的|The old lady's husband's
 - 小明的妈妈的|Xiaoming's mother's
-- 送外卖的小李的|Xiao Li the delivery rider's
+- 送外卖的小李的|Xiao Li the delivery driver's
 = 那是我丈夫的伞.
 ? 最后，奶奶让小林做什么？|What does the old lady ask Xiaolin to do at the end?
 - 把伞放在家里|Keep the umbrella at home

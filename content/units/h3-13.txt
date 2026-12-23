@@ -3,7 +3,7 @@ Divide up a group task and check who has done what
 Say two things happen at the same time (一边…一边…)
 Build up a point with 不但…而且…
 ## scene
-Eight in the evening, flat 502. The presentation is at two tomorrow. The topic is "animals in the city", and each member of the group is sure somebody else has done the work.
+Eight in the evening, Apartment 502. The presentation is at two tomorrow. The topic is "animals in the city," and each member of the group is sure somebody else has done the work.
 ## words
 作业|zuòyè|n|homework, assignment|先把作业写完，再出去玩儿。|Finish your homework first, then go out.|写作业, 小组作业, 交作业
 动物|dòngwù|n|animal|你小时候养过什么动物？|Did you have any animals when you were little?|小动物, 喜欢动物, 动物的名字
@@ -13,31 +13,31 @@ Eight in the evening, flat 502. The presentation is at two tomorrow. The topic i
 城市|chéngshì|n|city|上海这个城市，我越住越喜欢。|The longer I live in Shanghai, the more I like it.|大城市, 城市生活
 笔记|bǐjì|n|notes|我昨天没去上课，能看看你的笔记吗？|I missed class yesterday. Can I look at your notes?|写笔记, 上课的笔记
 笔记本|bǐjìběn|n|notebook; laptop|林安有个绿色的笔记本，听到新词就写下来。|Alex has a green notebook. Whenever he hears a new word he writes it down.|一个笔记本, 笔记本电脑
-讲|jiǎng|v|to tell, to explain, to talk about|这个题我讲了三遍，你听懂了吗？|I've explained this question three times. Do you get it?|讲故事, 讲课, 讲清楚
+讲|jiǎng|v|to tell, to explain, to talk about|这道题我讲了三遍，你听懂了吗？|I've explained this question three times. Do you get it?|讲故事, 讲课, 讲清楚
 完成|wánchéng|v|to complete|经理说，这个工作星期五以前必须完成。|The manager says this job has to be completed by Friday.|完成作业, 没完成, 按时完成
 新闻|xīnwén|n|news; journalism|我每天坐地铁的时候看新闻。|I read the news on the metro every day.|看新闻, 新闻系, 一条新闻
 报纸|bàozhǐ|n|newspaper|现在买报纸的人越来越少了。|Fewer and fewer people buy newspapers these days.|看报纸, 一张报纸
 名单|míngdān|n|list of names|参加晚会的名单上怎么没有我？|Why am I not on the list for the party?|学生名单, 写名单
 电子书|diànzǐshū|n|e-book|地铁上人多，看电子书比较方便。|The metro's crowded, so an e-book is handier.|看电子书, 买电子书
-段|duàn|mw|section, stretch; paragraph|这段路不好走，你慢点儿骑。|This stretch of road isn't great. Cycle slowly.|一段话, 第一段, 一段时间
+段|duàn|mw|section, stretch; paragraph|这段路不好走，你慢点儿骑。|This stretch of road isn't great. Ride slowly.|一段话, 第一段, 一段时间
 分开|fēnkāi|v|to separate, to part|白衣服和黑衣服要分开洗。|Whites and darks have to be washed separately.|分开放, 分开住, 分不开
 课本|kèběn|n|textbook|我把课本忘在教室里了，咱俩看一本吧。|I left my textbook in the classroom. Let's share yours.|汉语课本, 打开课本
 课文|kèwén|n|text (in a textbook)|今天的课文里有五个词我不认识。|There are five words in today's text I don't know.|读课文, 第三课的课文
 黑板|hēibǎn|n|blackboard|黑板上的字太小，坐在后面看不清楚。|The writing on the board's too small. You can't read it from the back.|看黑板, 写在黑板上
 关注|guānzhù|v|to follow, to pay attention to|你关注她了吗？她每天都发小猫的照片。|Do you follow her? She posts photos of kittens every day.|关注新闻, 关注我们
-加|jiā|v|to add|你的咖啡里要不要加点儿牛奶？|Would you like a drop of milk in your coffee?|加水, 加冰, 二加三
+加|jiā|v|to add|你的咖啡里要不要加点儿牛奶？|Would you like a little milk in your coffee?|加水, 加冰, 二加三
 主要|zhǔyào|adj, adv|main; mainly|我来上海主要是学汉语，也想多认识一些朋友。|I came to Shanghai mainly to study Chinese, but I'd like to make more friends too.|主要问题, 主要的工作
-草|cǎo|n|grass|这几天下雨，楼下的草长得特别快。|It's been raining these past few days, and the grass downstairs is shooting up.|一棵小草, 吃草, 绿草
+草|cǎo|n|grass|这几天下雨，楼下的草长得特别快。|It's been raining these past few days, and the grass downstairs is growing like crazy.|一棵小草, 吃草, 绿草
 除了|chúle|prep|apart from, besides|除了星期一，我每天都有课。|I've got class every day except Monday.|除了…以外, 除了他，都…
 男生|nánshēng|n|boy, male student|我们班男生少，一共只有六个。|There aren't many boys in our class, only six altogether.|几个男生, 男生宿舍
 女生|nǚshēng|n|girl, female student|前面那个长头发的女生，好像是苏菲。|That girl with long hair up ahead looks like Sophie.|女生宿舍, 一个女生
 ## story
-旁白: 星期四晚上八点，四个人坐在五零二室的沙发上。|Thursday, eight in the evening. Four people are sitting on the sofa in Flat 502.
+旁白: 星期三晚上八点，四个人坐在五零二室的沙发上。|Wednesday, eight in the evening. Four people are sitting on the sofa in Apartment 502.
 陈雨欣: 明天下午两点讲。来，把大家的东西放在一起吧。谁先来？|We present at two tomorrow. Come on, let's put everything together. Who's first?
-旁白: 谁都没说话。王浩一边吃香蕉一边看外面。|Nobody speaks. Wang Hao eats a banana while gazing out of the window.
+旁白: 谁都没说话。王浩一边吃香蕉一边看外面。|Nobody speaks. Wang Hao eats a banana while gazing out the window.
 陈雨欣: 王浩，你的那一段呢？|Wang Hao, where's your section?
-王浩: 我以为林安写。他的字好看。|I thought Alex was writing it. He's got nice handwriting.
-林安: 我以为苏菲写！她不但汉语好，而且最喜欢动物。|I thought Sophie was! Not only is her Chinese good, she likes animals the most.
+王浩: 我以为是林安写呢。他的字好看。|I thought Alex was writing it. He's got nice handwriting.
+林安: 我以为是苏菲写呢！她不但汉语好，而且最喜欢动物。|I thought Sophie was! Not only is her Chinese good, she likes animals the most.
 苏菲: 我？名单上写的是“林安、王浩：找新闻；苏菲：最后加照片”。没有新闻，我怎么加？|Me? The list says "Alex and Wang Hao: find news stories. Sophie: add photos at the end." With no stories, what do I add photos to?
 林安: 名单在哪儿？我怎么没看见？|What list? How come I never saw it?
 陈雨欣: 在群里！我上个星期三就发了。你们都没看？|In the group chat! I sent it last Wednesday. Didn't any of you read it?
@@ -47,9 +47,9 @@ Eight in the evening, flat 502. The presentation is at two tomorrow. The topic i
 旁白: 这时候，楼下传来了几个孩子的叫声。王浩跑到窗户旁边。|Just then, children's shouts come from downstairs. Wang Hao runs to the window.
 王浩: 快来看！草地上跑出来一只……这是什么？狗吗？|Come and look! There's a… something's run out onto the grass. What is it? A dog?
 陈雨欣: 那是貉！上海很多小区里都有。快，苏菲，拍照！|That's a raccoon dog! Lots of compounds in Shanghai have them. Quick, Sophie, take a photo!
-苏菲: 有了！除了大的，后面还有三只小的。|Got it! Besides the big one, there are three little ones behind.
+苏菲: 拍到了！除了大的，后面还有三只小的。|Got it! Besides the big one, there are three little ones behind.
 林安: 我们的作业自己来了！|Our homework's come to us!
-陈雨欣: 好，现在分开做。林安，下楼问邻居；王浩，查新闻；苏菲，照片；我来写。十二点以前必须完成。|Right, let's split up. Alex, go down and ask the neighbours. Wang Hao, look up news stories. Sophie, photos. I'll write. We must be done by midnight.
+陈雨欣: 好，现在分开做。林安，下楼问邻居；王浩，查新闻；苏菲，照片；我来写。十二点以前必须完成。|Right, let's split up. Alex, go down and ask the neighbors. Wang Hao, look up news stories. Sophie, photos. I'll write. We must be done by midnight.
 王浩: 我能一边查一边吃方便面吗？|Can I eat instant noodles while I'm looking things up?
 ## check
 ? 他们的作业讲什么？|What's their presentation about?
@@ -74,11 +74,11 @@ Eight in the evening, flat 502. The presentation is at two tomorrow. The topic i
 = 除了大的，后面还有三只小的: one big plus three small.
 ? 林安现在要做什么？|What does Alex have to do now?
 - 上网查新闻|Look up news online
-+ 下楼问邻居|Go down and ask the neighbours
++ 下楼问邻居|Go down and ask the neighbors
 - 给动物拍照|Photograph the animals
 = 林安，下楼问邻居. 王浩 does the news and Sophie the photos.
 ## natural
-你完成你的部分了吗？|你那段写完了没有？|Have you finished your bit?|…了没有 is a common spoken way to check progress. A little sharper than 了吗.
+你完成你的部分了吗？|你那段写完了没有？|Have you finished your part?|…了没有 is a common spoken way to check progress. A little sharper than 了吗.
 他会说汉语，而且他也会说法语。|他不但会说汉语，法语也不错。|He speaks Chinese, and his French is good too.|In speech the second half often uses 也 or 还 instead of 而且.
 请大家集中注意力。|来来来，先别聊了。|OK, OK, stop chatting for a moment.|How a friend gets a group started. The first sentence is for a teacher or a meeting.
 ## fix
@@ -87,25 +87,25 @@ Eight in the evening, flat 502. The presentation is at two tomorrow. The topic i
 除了王浩，都我们写完了。|除了王浩，我们都写完了。|都 comes after the subject it sums up.
 他一边是学生，一边是老师。|他是学生，也是老师。|一边 needs actions, not 是. Use 也 to say someone is two things.
 ## translate
-She listens to music while doing her homework.|她一边写作业一边听音乐。/ 她一边听音乐一边写作业。/ 她一边做作业一边听音乐。
-This café is not only quiet but also cheap.|这家咖啡店不但安静，而且便宜。/ 这家咖啡店不但很安静，而且很便宜。/ 这家咖啡店不但安静，而且不贵。
-Apart from Alex, everyone came.|除了林安，大家都来了。/ 除了林安以外，大家都来了。/ 除了林安，别人都来了。
+She listens to music while doing her homework.|她一边写作业一边听音乐。/ 她一边听音乐一边写作业。/ 她一边做作业一边听音乐。/ 她一边听音乐一边做作业。/ 她做作业的时候听音乐。
+This café is not only quiet but also cheap.|这家咖啡店不但安静，而且便宜。/ 这家咖啡店不但很安静，而且很便宜。/ 这家咖啡店不但安静，而且不贵。/ 这家咖啡店不但安静，还很便宜。/ 这家咖啡馆不但安静，而且便宜。/ 这家咖啡馆不但很安静，而且很便宜。
+Apart from Alex, everyone came.|除了林安，大家都来了。/ 除了林安以外，大家都来了。/ 除了林安，别人都来了。/ 除了林安，所有人都来了。/ 除了林安，其他人都来了。
 We have to finish this assignment by tomorrow.|这个作业明天以前必须完成。/ 我们明天以前必须完成这个作业。/ 我们必须在明天以前完成这个作业。/ 明天以前我们得完成这个作业。
-Do you want sugar in your tea?|茶里要加糖吗？/ 你的茶要加糖吗？/ 茶里要不要加糖？
+Do you want sugar in your tea?|茶里要加糖吗？/ 你的茶要加糖吗？/ 茶里要不要加糖？/ 你喝茶要加糖吗？/ 你喝茶加糖吗？
 ## culture
-Group work and the group chat|Almost any shared task in China, from a class presentation to a family dinner, gets its own WeChat group (群). Files, lists and decisions go there, and people expect you to have read them. Replying 收到 ("received") tells everyone you've seen a message, and silence may be taken as not having read it. It's also polite to thank whoever organises things: 辛苦了. The 貉, or raccoon dog, in this story is real: in recent years residents in quite a few Shanghai compounds have got used to seeing families of them at night.
+Group work and the group chat|Almost any shared task in China, from a class presentation to a family dinner, gets its own WeChat group (群). Files, lists and decisions go there, and people expect you to have read them. Replying 收到 ("received") tells everyone you've seen a message, and silence may be taken as not having read it. It's also polite to thank whoever organizes things: 辛苦了. The 貉, or raccoon dog, in this story is real: in recent years residents in quite a few Shanghai compounds have got used to seeing families of them at night.
 ## speak
 Your group meets tonight. Say what's been done, what hasn't, and share out the rest.|咱们明天就要讲了，可是现在只完成了一半。这样吧，咱们分开做：苏菲找照片，我查新闻，雨欣写最后一段。除了照片，别的东西九点以前必须发到群里。
 ## write
-Write a message to the group list who does what, and by when.|大家好！作业名单我写好了：林安写第一段，王浩找新闻，苏菲加照片，我最后检查一遍。请大家星期三以前完成，然后发到群里。看到的话，请回答“收到”。谢谢！
+Write a message to the group list who does what, and by when.|大家好！作业名单我写好了：林安写第一段，王浩找新闻，苏菲加照片，我最后检查一遍。请大家星期三以前完成，然后发到群里。看到的话，请回复“收到”。谢谢！
 ## reading
-title: 我们的新邻居|Our new neighbours|presentation script
+title: 我们的新邻居|Our new neighbors|presentation script
 老师好，同学们好！今天我们四个人要讲的是城市里的动物。|Good afternoon. Today the four of us are going to talk about animals in the city.
 说到城市里的动物，大家可能会想到猫、狗，还有鸟。可是昨天晚上，我们在楼下的草地上看见了一种不一样的动物。请看照片，它叫“貉”。|When people think of animals in the city, they probably think of cats, dogs and birds. But last night, on the grass downstairs, we saw a different kind. Look at this photo. It's called a raccoon dog.
 它像狗，又有点儿像猫，个子不高，毛很长，眼睛旁边是黑色的。|It looks like a dog, and a bit like a cat. It isn't tall, it has long fur, and it's black around the eyes.
 貉以前住在河边和草地里。后来城市越来越大，它们的家越来越小，它们就搬进了小区。|Raccoon dogs used to live by rivers and in grassland. Then the city got bigger and their home got smaller, so they moved into our compounds.
 小区里不但有水和草，而且到处都有吃的，比如水果和猫吃的东西。|There's not only water and grass there but food everywhere, such as fruit and what people put out for cats.
-昨天林安问了六位邻居。四位觉得它们很可爱，一位说晚上看见了会害怕，还有一位老人说：“我住在这儿三十年了，它们可能比我来得更早。所以啊，它们才是老邻居，咱们是新来的。”|Yesterday Alex asked six neighbours. Four think they're cute, one said it's frightening to see them at night, and one elderly man said, "I've lived here for thirty years. They may have been here before me. So they're the old neighbours, and we're the new ones."
+昨天林安问了六位邻居。四位觉得它们很可爱，一位说晚上看见了会害怕，还有一位老人说：“我住在这儿三十年了，它们可能比我来得更早。所以啊，它们才是老邻居，咱们是新来的。”|Yesterday Alex asked six neighbors. Four think they're cute, one said it's frightening to see them at night, and one elderly man said, "I've lived here for thirty years. They may have been here before me. So they're the old neighbors, and we're the new ones."
 如果你遇到貉，应该怎么办？第一，别害怕，它们更怕你。第二，别给它们吃的。第三，可以拍照，但是不要跟着它们跑。|What should you do if you meet one? First, don't be afraid: they're more afraid of you. Second, don't feed them. Third, you can take photos, but don't run after them.
 城市不只是人的家。我们讲完了，欢迎大家问问题，谢谢！|The city isn't only home to people. That's the end of our talk. We're happy to take questions. Thank you!
 ## readcheck
@@ -114,7 +114,7 @@ title: 我们的新邻居|Our new neighbours|presentation script
 - 它们喜欢跟猫玩儿|They like playing with cats
 - 有人把它们带来了|People brought them
 = 城市越来越大，它们的家越来越小.
-? 几位邻居喜欢貉？|How many of the neighbours like them?
+? 几位邻居喜欢貉？|How many of the neighbors like them?
 - 六位|Six
 + 四位|Four
 - 一位|One

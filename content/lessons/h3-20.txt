@@ -1,0 +1,61 @@
+## a
+scene: Friday morning. Alex goes to Manager Zhou's office with his answer and a speech he has been practicing.
+周经理: 你比平时早来了二十分钟。|You're twenty minutes earlier than usual.
+林安: 周经理，让您等久了。我决定了，我愿意再干几个月！|Manager Zhou, sorry to have kept you waiting. I've decided. I'd like to stay on for a few more months!
+周经理: 好。|Good.
+旁白: 林安等了等，可是周经理没有再说话。|Alex waits, but Manager Zhou doesn't say anything else.
+林安: 我还准备了三分钟的话，您想听吗？|I also prepared a three-minute speech. Would you like to hear it?
+周经理: 说最后一句吧。|Just give me the last line.
+林安: “我是不会迟到的。”|"I will never be late."
+周经理: 这句最好。|That's the best one.
+林安: 您笑了！我终于看见您笑了！|You smiled! I finally saw you smile!
+周经理: 你看错了。|You're mistaken.
+林安: 那……跟刚来的时候比，我有什么变化吗？|Then… compared with when I first got here, have I changed at all?
+周经理: 有。以前你一天问二十三个问题，现在问五个，都很聪明。|Yes. You used to ask twenty-three questions a day. Now you ask five, and they're all smart ones.
+林安: 谢谢经理！我去告诉刘杰！|Thank you! I'll go tell Liu Jie!
+周经理: 他比你早知道。他已经把一半的工作放在你桌子上了。|He knew before you did. He's already put half his work on your desk.
+? 周经理想听林安准备的话吗？|Does Manager Zhou want to hear Alex's speech?
+- 想，她都听了|Yes, she listens to all of it
++ 她只想听最后一句|She only wants the last line
+- 不想，她要去开会|No, she has a meeting
+= 说最后一句吧. And she likes that line: she can't stand lateness.
+? 林安问的问题有什么变化？|How have Alex's questions changed?
+- 比以前多，也更难|There are more of them, and they're harder
+- 跟以前一样多|There are as many as before
++ 比以前少，可是更聪明|There are fewer, but they're smarter
+= 以前二十三个问题，现在问五个，都很聪明.
+? 刘杰做了什么？|What has Liu Jie done?
++ 分给林安很多工作|Given Alex a lot of his work
+- 请林安吃饭|Bought Alex lunch
+- 帮林安写了那些话|Written Alex's speech for him
+= 他已经把一半的工作放在你桌子上了.
+## c
+scene: Monday, the last day of August. Alex stops by Mr. Li's office to tell him the news. The same books are on the same chair.
+李老师: 坐吧。书放地上就行。|Have a seat. Just put the books on the floor.
+林安: 李老师，我决定了，在上海再生活一年。|Mr. Li, I've decided. I'm going to live in Shanghai for another year.
+李老师: 嗯。跟牛肉面有没有关系？|Hm. Does it have anything to do with beef noodles?
+林安: ……有一点儿影响。|…They had some influence.
+李老师: 你爸爸妈妈呢？|What about your parents?
+林安: 我给他们写了一封信。直到昨天晚上，妈妈才回。|I wrote them a letter. My mom didn't answer until last night.
+李老师: 她怎么说？|What did she say?
+林安: 她说：“世界很大，你去看吧。可是一个星期得打两次电话。”|She said, "It's a big world. Go see it. But you have to call twice a week."
+李老师: 你妈妈比我会说话。|Your mother puts things better than I do.
+林安: 老师，您觉得我选对了吗？|Mr. Li, do you think I made the right choice?
+李老师: 我一直觉得，来问这句话的人，心里已经有答案了。|I've always thought that people who come here to ask that already have the answer in their hearts.
+林安: 是有了。谢谢老师！|I do. Thank you, Mr. Li!
+李老师: 不客气。后天八点上课，作业是不会比过去少的。|You're welcome. Class is at eight the day after tomorrow, and there won't be any less homework than in the past.
+? 林安的妈妈有什么要求？|What does Alex's mother ask for?
+- 每个星期写一封信|A letter every week
+- 明年一定要回家|That he come home next year
++ 一个星期打两次电话|Two phone calls a week
+= 可是一个星期得打两次电话.
+? 妈妈是什么时候回信的？|When did his mother reply?
++ 昨天晚上|Last night
+- 今天早上|This morning
+- 后天|The day after tomorrow
+= 直到昨天晚上，妈妈才回: 直到…才 shows it felt like a long wait.
+? 李老师认为林安心里怎么样？|What does Mr. Li think is going on in Alex's mind?
+- 他还不知道怎么选|He still doesn't know what to choose
++ 他已经有答案了|He already has his answer
+- 他有点儿想家|He's a little homesick
+= 来问这句话的人，心里已经有答案了.

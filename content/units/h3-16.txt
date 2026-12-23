@@ -3,7 +3,7 @@ Get through a first day at work: names, places, times, who to ask
 Handle verbs that split, such as 见面, 帮忙, 聊天 and 开会
 Say what something is about (关于) or based on (根据)
 ## scene
-1 July, nine o'clock. Alex starts at 新月家居. 刘杰, who has been told to look after him, hasn't slept much and has a meeting in ten minutes.
+July 1, nine o'clock. Alex starts at 新月家居. 刘杰, who has been told to look after him, hasn't slept much and has a meeting in ten minutes.
 ## words
 同事|tóngshì|n|colleague|中午我一般跟同事一块儿吃饭。|I usually have lunch with my colleagues.|新同事, 女同事, 我的同事
 会议|huìyì|n|meeting, conference (formal)|这个会议很重要，请大家不要迟到。|This meeting is important. Please don't be late.|参加会议, 会议室, 会议时间
@@ -12,32 +12,32 @@ Say what something is about (关于) or based on (根据)
 见面|jiànmiàn|v|to meet (face to face)|我跟他只见过一次面，是在朋友家。|I've only met him once, at a friend's.|跟朋友见面, 见个面, 第一次见面
 帮助|bāngzhù|v, n|to help; help|谢谢你的帮助，没有你我一定做不完。|Thank you for your help. I'd never have finished without you.|帮助别人, 对我帮助很大
 根据|gēnjù|prep, n|according to, based on; basis|根据大家的时间，咱们星期三开会吧。|Going by everyone's schedule, let's meet on Wednesday.|根据天气, 根据新闻, 有什么根据
-关于|guānyú|prep|about, concerning|关于住院的事，他一句也没跟妈妈说。|He hasn't said a word to his mum about being in hospital.|关于这个问题, 关于中国的书
+关于|guānyú|prep|about, concerning|关于住院的事，他一句也没跟妈妈说。|He hasn't said a word to his mom about being in the hospital.|关于这个问题, 关于中国的书
 聊天儿|liáotiānr|v|to chat|楼下的老人每天坐在树下聊天儿。|The old people downstairs sit under the tree and chat every day.|跟朋友聊天儿, 聊了一会儿天儿
 咱们|zánmen|pron|we, us (you and me)|咱们快走吧，再不走就迟到了。|Let's hurry up. If we don't go now we'll be late.|咱们俩, 咱们班, 咱们家
 有关|yǒuguān|v|to be related to, to concern|我想找几本跟茶有关的书。|I'm looking for some books about tea.|跟工作有关, 有关的问题
-饮料|yǐnliào|n|(soft) drink|你喝什么饮料？有果汁，也有茶。|What would you like to drink? There's juice, and there's tea.|冷饮料, 一瓶饮料
+饮料|yǐnliào|n|(soft) drink|你喝什么饮料？有果汁，也有茶。|What would you like to drink? There's juice, and there's tea.|喝饮料, 一瓶饮料
 菜单|càidān|n|menu|菜单上没有照片，我不知道该点什么。|There are no photos on the menu. I don't know what to order.|看菜单, 英文菜单
 有用|yǒuyòng|adj|useful|这几句话很有用，我每天都用得上。|These few sentences are useful. I get to use them every day.|很有用, 对我有用, 没有用
-员|yuán|suf|(person doing a job) -er, member of staff|服务员，我们这儿少一双筷子。|Excuse me, we're one pair of chopsticks short.|服务员, 运动员, 售货员
-记|jì|v|to remember; to note down|他的名字，我记了三遍才记住。|It took me three goes to remember his name.|记笔记, 记下来, 记住
-地点|dìdiǎn|n|place, venue|开会的地点换了，在三层。|The meeting venue's changed. It's on the third floor.|见面地点, 时间和地点
-市|shì|n|city, municipality|从机场坐地铁到市中心要一个小时。|It takes an hour by metro from the airport to the city centre.|上海市, 市中心, 全市
-面前|miànqián|n|in front of (someone)|她走到我面前，我才认出她来。|I didn't recognise her until she was right in front of me.|在别人面前, 站在我面前
+员|yuán|suf|(person doing a job) -er, staff member|服务员，我们这儿少一双筷子。|Excuse me, we're one pair of chopsticks short.|服务员, 运动员, 售货员
+记|jì|v|to remember; to note down|他的名字，我记了三遍才记住。|It took me three tries to remember his name.|记笔记, 记下来, 记住
+地点|dìdiǎn|n|place, venue|开会的地点换了，在三层。|The meeting place has changed. It's on the third floor.|见面地点, 时间和地点
+市|shì|n|city, municipality|从机场坐地铁到市中心要一个小时。|It takes an hour by metro from the airport to downtown.|上海市, 市中心, 全市
+面前|miànqián|n|in front of (someone)|她走到我面前，我才认出她来。|I didn't recognize her until she was right in front of me.|在别人面前, 站在我面前
 中|zhōng|n|in, within, among|这些照片中，我最喜欢这一张。|Of all these photos I like this one best.|家中, 雨中, 三个人中
-注意|zhùyì|v|to pay attention to, to watch out|下车的时候请注意安全。|Mind your step when you get off.|注意身体, 没注意, 请注意
-用|yòng|v|to use|这个词我认得，可是不会用。|I recognise this word, but I don't know how to use it.|用手机, 用完, 用汉语说
+注意|zhùyì|v|to pay attention to, to watch out|下车的时候请注意安全。|Watch your step when you get off.|注意身体, 没注意, 请注意
+用|yòng|v|to use|这个词我认得，可是不会用。|I recognize this word, but I don't know how to use it.|用手机, 用完, 用汉语说
 饱|bǎo|adj|full (after eating)|我已经吃饱了，真的吃不下了。|I'm full. I really can't eat any more.|吃饱了, 没吃饱
 常常|chángcháng|adv|often|刚来上海的时候，我常常坐错车。|When I first came to Shanghai I often got on the wrong train.|常常迟到, 常常想家
-常|cháng|adv|often|这家店我常来，老板都认得我了。|I come to this shop a lot. The owner knows me by now.|常来, 不常见面, 常去
+常|cháng|adv|often|这家店我常来，老板都认得我了。|I come to this place a lot. The owner knows me by now.|常来, 不常见面, 常去
 干|gàn|v|to do; to work (read gān, it means "dry")|你在楼上干什么呢？声音怎么这么大？|What are you doing up there? Why's it so noisy?|干什么, 干工作, 干得很好
 ## story
-旁白: 七月一日上午九点，新月家居的办公室。|1 July, 9 a.m., the office at Xinyue Home.
+旁白: 七月一日上午九点，新月家居的办公室。|July 1, 9 a.m., the office at Xinyue Home.
 周经理: 大家注意一下，这位是新同事林安，在咱们这儿干两个月。刘杰，你带带他。|Can I have your attention? This is our new colleague, Alex Lin. He'll be with us for two months. Liu Jie, show him the ropes.
-刘杰: 好的，经理。林安，我是刘杰，成都人。走，我先带你看看。|Sure. Alex, I'm Liu Jie, from Chengdu. Come on, I'll show you round first.
+刘杰: 好的，经理。林安，我是刘杰，成都人。走，我先带你看看。|Sure. Alex, I'm Liu Jie, from Chengdu. Come on, I'll show you around first.
 林安: 刘经理，您好！请多关照。|Hello, Manager Liu! I'm grateful for your help.
 刘杰: 别别别，我不是经理，叫我刘杰就行。|No, no, no, I'm not a manager. Just call me Liu Jie.
-刘杰: 这是会议室，每个星期一开会。那边是洗手间，饮料在这儿，随便喝。|This is the meeting room. We meet every Monday. Toilets over there, drinks here, help yourself.
+刘杰: 这是会议室，每个星期一开会。那边是洗手间，饮料在这儿，随便喝。|This is the meeting room. We meet every Monday. Restrooms over there, drinks here, help yourself.
 旁白: 林安拿出绿色的笔记本，一句一句地记。|Alex takes out his green notebook and writes it all down, line by line.
 林安: “饮料，随便喝。”这个很有用。|"Drinks: help yourself." That's useful.
 刘杰: 你什么都记啊？对了，咱们十点有个会，关于新勺子的。|You write everything down? Oh, by the way, we've got a meeting at ten about the new spoons.
@@ -50,7 +50,7 @@ Say what something is about (关于) or based on (根据)
 旁白: 会议室里安静了三秒。|For three seconds the meeting room is silent.
 周经理: 刘杰，你试过吗？|Liu Jie, have you ever tried it?
 刘杰: 没……没试过。|No… I haven't.
-周经理: 林安，这个星期你去店里跟客人聊聊天儿，把他们的话都记下来。|Alex, go to the shop this week, chat to the customers, and write down everything they say.
+周经理: 林安，这个星期你去店里跟客人聊聊天儿，把他们的话都记下来。|Alex, go to the store this week, chat with the customers, and write down everything they say.
 刘杰: 我说“多听，少说”，你怎么一开口就说到点上了？走，中午我请你吃饭！|I told you to listen a lot and say little. How come the first thing you said hit the nail on the head? Come on, lunch is on me!
 ## check
 ? 刘杰是什么人？|Who is Liu Jie?
@@ -69,17 +69,17 @@ Say what something is about (关于) or based on (根据)
 + 多听，少说|Listen a lot and say little
 = 第一次开会，多听，少说.
 ? 第二把勺子为什么卖得差？|Why does the second spoon sell badly?
-- 颜色不好看|It's an ugly colour
+- 颜色不好看|It's an ugly color
 + 太大了|It's too big
 - 太贵了|It's too expensive
 = 它很好看，可是太大，放不进嘴里.
 ? 周经理让林安做什么？|What does Manager Zhou ask Alex to do?
-+ 去店里跟客人聊天儿|Go to the shop and chat to customers
++ 去店里跟客人聊天儿|Go to the store and chat with customers
 - 做一把新勺子|Make a new spoon
 - 每个星期一开会|Hold a meeting every Monday
 = 这个星期你去店里跟客人聊聊天儿，把他们的话都记下来.
 ## natural
-你可以帮助我吗？|能帮我个忙吗？|Could you do me a favour?|For a small everyday request, 帮个忙. 帮助 is bigger and more formal.
+你可以帮助我吗？|能帮我个忙吗？|Could you do me a favor?|For a small everyday request, 帮个忙. 帮助 is bigger and more formal.
 我与他进行了会面。|我跟他见了个面。|I met up with him.|见个面 is light and spoken. 会面 is for the news.
 关于这个问题，我没有意见。|这个我没意见。|I'm fine with that.|关于 introduces a topic in writing or a meeting. In conversation, just name the topic.
 ## fix
@@ -88,25 +88,25 @@ Say what something is about (关于) or based on (根据)
 我们聊天儿了一个小时。|我们聊了一个小时天儿。/ 我们聊天儿聊了一个小时。/ 我们聊了一个小时。|The length of time goes after 聊, not after 天儿.
 我想买一本书关于中国。|我想买一本关于中国的书。|关于… describes the book, so it goes in front with 的.
 ## translate
-I've met her twice.|我跟她见过两次面。/ 我和她见过两次面。/ 我见过她两次。
+I've met her twice.|我跟她见过两次面。/ 我和她见过两次面。/ 我见过她两次。/ 我跟她见过两次。/ 我和她见过两次。
 This is a book about Shanghai.|这是一本关于上海的书。/ 这本书是关于上海的。
 The manager's in a meeting. Please wait a moment.|经理在开会，请等一下。/ 经理正在开会，请等一会儿。/ 经理在开会，请等一会儿。/ 经理正在开会，请等一下。
-Can you do me a favour?|你能帮我个忙吗？/ 能帮我一个忙吗？/ 你能帮我一个忙吗？/ 可以帮我个忙吗？
+Can you do me a favor?|你能帮我个忙吗？/ 能帮我一个忙吗？/ 你能帮我一个忙吗？/ 可以帮我个忙吗？/ 能帮我个忙吗？/ 你可以帮我一个忙吗？
 According to the menu, dumplings are twenty yuan.|根据菜单，饺子二十块。/ 根据菜单，饺子是二十块钱。/ 根据菜单，饺子二十块钱。
 ## culture
-What to call people at work|In many Chinese offices, managers are addressed by surname plus title: 周经理, 王总 (for a senior boss). Colleagues your own age use full names, nicknames or, in tech and international firms, English names. An older or more experienced colleague may be 刘哥 or 王姐. Newcomers often say 请多关照, "please look after me", though younger people find it a bit formal. If you're unsure, ask 我怎么称呼您？ You'll also notice colleagues eating lunch together; joining in is one of the quickest ways to be accepted.
+What to call people at work|In many Chinese offices, managers are addressed by surname plus title: 周经理, 王总 (for a senior boss). Colleagues your own age use full names, nicknames or, in tech and international firms, English names. An older or more experienced colleague may be 刘哥 or 王姐. Newcomers often say 请多关照, "please look after me," though younger people find it a bit formal. If you're unsure, ask 我怎么称呼您？ You'll also notice colleagues eating lunch together; joining in is one of the quickest ways to be accepted.
 ## speak
 It's your first day. Introduce yourself to a colleague, ask what the ten o'clock meeting is about, and ask where it is.|您好，我是新来的林安，在这儿干两个月。听说十点有个会，是关于什么的？我需要准备什么吗？还有，会议室在几层？
 ## write
-Write to 陈雨欣 about your first day at work.|今天是我第一天上班！同事们都很热情，有个叫刘杰的常常帮我忙。上午开了一个关于勺子的会，我只说了一句话，经理就让我去店里跟客人聊天儿。中午吃得太饱，下午差点儿睡着了。
+Write to 陈雨欣 about your first day at work.|今天是我第一天上班！同事们都很热情，有个叫刘杰的同事帮了我很多忙。上午开了一个关于勺子的会，我只说了一句话，经理就让我去店里跟客人聊天儿。中午吃得太饱，下午差点儿睡着了。
 ## reading
 title: 刘杰写给新同事的几句话|A few words from Liu Jie to new colleagues|colleague's tips
 林安，今天你问了我二十三个问题。我怕你明天还要问，就都写下来了。|Alex, you asked me twenty-three questions today. I was afraid you'd ask more tomorrow, so I've written it all down.
-一、关于时间。上班九点，可是周经理八点四十就到。你八点五十到最好。|1. About time. Work starts at nine, but Manager Zhou gets here at 8:40. Ten to nine is best for you.
-二、关于开会。地点常常会换，开会以前再看一遍邮件。经理不喜欢人说“我觉得”，他喜欢听“根据什么”。|2. About meetings. The venue often changes, so check your email again beforehand. The manager doesn't like people saying "I feel". He likes to hear what it's based on.
+一、关于时间。上班九点，可是周经理八点四十就到。你八点五十到最好。|1. About time. Work starts at nine, but Manager Zhou gets here at 8:40. For you, ten to nine is best.
+二、关于开会。地点常常会换，开会以前再看一遍邮件。经理不喜欢别人说“我觉得”，她喜欢听“根据什么”。|2. About meetings. The location often changes, so check your email again beforehand. The manager doesn't like people saying "I feel." She likes to hear what it's based on.
 比如，别说“我觉得客人喜欢蓝色”，要说“十个客人中，有七个选了蓝色”。|For example, don't say, "I feel customers like blue." Say, "Seven customers out of ten chose blue."
 三、关于吃饭。中午十二点大家一起下楼。第一家面馆便宜，可是吃不饱；第二家菜单上有四川菜，我常去，你就别点了，太辣。|3. About food. At twelve we all go downstairs together. The first noodle place is cheap, but you won't get full. The second has Sichuan dishes on the menu. I go there a lot, but don't order them. They're too spicy.
-四、关于聊天儿。同事之间可以聊天气、电影、吃的。别问别人一个月拿多少钱。|4. About chatting. With colleagues you can talk about the weather, films and food. Don't ask anyone how much they earn.
+四、关于聊天儿。同事之间可以聊天气、电影、吃的。别问别人一个月拿多少钱。|4. About chatting. With colleagues you can talk about the weather, movies and food. Don't ask anyone how much they earn.
 五、关于我。我下午三点最累，有事请上午找我，或者带一杯咖啡来找我，不加糖，不加牛奶。晚上我常常加班，所以早上别太大声跟我说话。|5. About me. I'm at my most tired at three in the afternoon. If you need something, come in the morning, or bring me a coffee, no sugar, no milk. I often work late, so don't talk to me too loudly in the morning.
 最后一点最重要：不明白就问，别自己想一个下午。这句话不是我说的，是周经理在我第一天上班的时候说的。|The last point matters most: if you don't understand, ask. Don't spend a whole afternoon working it out alone. I'm not the one who said that. It's what Manager Zhou told me on my first day.
 刘杰|Liu Jie
@@ -115,14 +115,14 @@ title: 刘杰写给新同事的几句话|A few words from Liu Jie to new colleag
 - 我觉得这个灯很好看|I feel this lamp looks nice
 - 客人可能喜欢大碗|Customers might like big bowls
 + 二十个客人中，十五个选了小碗|Fifteen customers out of twenty chose the small bowl
-= He wants 根据什么: numbers, not feelings.
+= She wants 根据什么: numbers, not feelings.
 ? 林安下午三点有问题，应该怎么做？|Alex has a question at 3 p.m. What should he do?
 + 带咖啡去找刘杰|Take Liu Jie a coffee
-- 马上给周经理打电话|Phone Manager Zhou at once
+- 马上给周经理打电话|Call Manager Zhou right away
 - 自己想一个下午|Think about it alone all afternoon
 = 有事请上午找我，或者带一杯咖啡来找我.
-? 刘杰说，同事中不应该问什么？|What does Liu Jie say you shouldn't ask colleagues?
-- 喜欢看什么电影|What films they like
-+ 一个月多少钱|What they earn
+? 刘杰说，不应该问同事什么？|What does Liu Jie say you shouldn't ask colleagues?
+- 喜欢看什么电影|What movies they like
++ 一个月拿多少钱|What they earn
 - 中午吃什么|What they're having for lunch
 = 别问别人一个月拿多少钱.

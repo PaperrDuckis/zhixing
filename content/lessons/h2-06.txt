@@ -1,0 +1,54 @@
+## a
+scene: Wednesday night in 608. Alex wants to get out of Friday's class, and 王浩 considers himself an expert.
+林安: 王浩，这周五我不想去上课。|Wang Hao, I don't want to go to class this Friday.
+王浩: 为什么？|Why not?
+林安: 因为每个人都要说五分钟汉语，我怕说错。|Because everybody has to speak Chinese for five minutes, and I'm scared I'll mess up.
+王浩: 这个事情很容易，我教你！你告诉老师，你头疼。|That's easy. Let me teach you! Tell your professor you have a headache.
+林安: 我上个月已经头疼过了。|I already had a headache last month.
+王浩: 那你说，妈妈的朋友来上海，所以你要去机场。|Then say your mom's friend is coming to Shanghai, so you have to go to the airport.
+林安: 但是她没有朋友来上海啊。|But she doesn't have a friend coming to Shanghai.
+王浩: 所以我说“教你”啊！|That's why I said "let me TEACH you"!
+林安: 老师问我她几点到，我怎么说？|What do I say if he asks what time she gets in?
+王浩: 你就说……下午五点吧！|Just say… five in the afternoon!
+? 林安为什么不想去上课？|Why doesn't Alex want to go to class?
+- 他头疼|He has a headache
++ 他怕说错|He's afraid of making mistakes
+- 他要去机场|He has to go to the airport
+= The real reason comes first: 因为每个人都要说五分钟汉语，我怕说错.
+? 为什么他不能说“我头疼”？|Why can't he say "I have a headache"?
+- 李老师是医生|Professor Li is a doctor
+- 王浩也头疼|Wang Hao has one too
++ 他已经说过了|He's already used that one
+= 上个月已经头疼过了. He's used up that excuse.
+? 林安的妈妈真的有朋友要来吗？|Is a friend of Alex's mom really coming?
++ 没有|No
+- 有，周五到|Yes, on Friday
+- 有，上个月来过|Yes, she came last month
+= He says 她没有朋友来上海啊. It's 王浩's invention, and so is 下午五点.
+## c
+scene: Thursday, three o'clock, in 李老师's office. Before they start practicing, the professor has a small problem of his own.
+林安: 李老师好！您正忙着吗？|Hello, Professor Li! Are you in the middle of something?
+李老师: 没有，我正等你呢。你先帮我一个忙。|No, I was just waiting for you. First, do me a favor.
+林安: 我？我能帮您什么？|Me? What can I help you with?
+李老师: 一名美国老师给我写了信，有一个词我看不懂。|An American professor wrote to me, and there's one word I can't make out.
+林安: 我看看……他说，听您的课时，他非常高兴。|Let me see… He says he really enjoyed sitting in on your class.
+李老师: 可能是客气吧。|He's probably just being polite.
+林安: 不是！他还想再来听一次。|No, he's not! He wants to come and sit in again.
+李老师: 好，让他明天来。明天有一名学生要说五分钟汉语。|Good. He can come tomorrow. One of my students is going to speak Chinese for five minutes.
+林安: 老师……他明天可能很忙吧？|Professor… he might be really busy tomorrow?
+李老师: 可能。来，我们慢慢地说，从“大家好”开始。|He might. Come on, we'll take it slowly. Start from "Hello, everyone."
+? 李老师请林安帮什么忙？|What does Professor Li want Alex's help with?
+- 写一封英语信|Writing a letter in English
++ 看信里的一个词|Reading a word in a letter
+- 去机场接一名老师|Picking up a professor at the airport
+= 有一个词我看不懂. For once it's the teacher who doesn't know a word.
+? 那名美国老师觉得李老师的课怎么样？|What does the American professor think of Professor Li's class?
+- 他听不懂|He couldn't follow it
+- 他觉得太慢|He thought it was too slow
++ 他很喜欢|He really liked it
+= 听您的课时，他非常高兴, and he wants to come back.
+? 明天谁要说五分钟汉语？|Who is going to speak Chinese for five minutes tomorrow?
++ 林安|Alex
+- 李老师|Professor Li
+- 美国老师|The American professor
+= 李老师 says 一名学生 without a name, but Alex knows exactly who that is.

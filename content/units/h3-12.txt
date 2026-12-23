@@ -1,21 +1,21 @@
 ## goals
-Recognise a polite "no" and decline politely yourself
-Use question words to mean "anything", "nobody", "whenever" (谁都…, 什么都…, 哪天都…)
+Recognize a polite "no" and decline politely yourself
+Use question words to mean "anything," "nobody," "whenever" (谁都…, 什么都…, 哪天都…)
 Add your attitude with 其实, 当然, 好像, 几乎 and 终于
 ## scene
-Friday evening. Alex invited eight classmates to dinner. He counted eight yeses and made a hundred and fifty dumplings. It's now half past seven.
+Friday evening. Alex invited eight classmates to dinner. He counted seven yeses and made a hundred and fifty dumplings. It's now half past seven.
 ## words
 文化|wénhuà|n|culture|喝茶也是一种文化，陈叔叔能说一个下午。|Drinking tea is a culture too. Uncle Chen can talk about it all afternoon.|中国文化, 不同的文化, 文化课
 其实|qíshí|adv|actually, in fact|他看起来不高兴，其实他只是累了。|He looks unhappy, but actually he's just tired.|其实不难, 其实我知道
 当然|dāngrán|adv|of course|今天你请客？那我当然要去！|It's on you today? Then of course I'm going!|当然可以, 当然不行
 好像|hǎoxiàng|adv|it seems, as if|你听，外面好像有人在叫你。|Listen, it sounds like someone's calling you outside.|好像要下雨, 好像不对
 明白|míngbai|v, adj|to understand; clear|我明白你的意思，可是今天真的没时间。|I see what you mean, but I really don't have time today.|听明白了, 不明白
-以为|yǐwéi|v|to think (wrongly)|我以为今天是星期五，到了学校才发现是星期六。|I thought it was Friday. It wasn't till I got to school that I realised it was Saturday.|我还以为, 别以为
+以为|yǐwéi|v|to think (wrongly)|我以为今天是星期五，到了学校才发现是星期六。|I thought it was Friday. It wasn't until I got to school that I realized it was Saturday.|我还以为, 别以为
 同意|tóngyì|v|to agree|我不同意，这样做太花时间了。|I don't agree. It takes too much time that way.|同意你说的, 不同意, 都同意
 不同|bùtóng|adj, n|different; difference|这两本词典有什么不同？为什么这本这么贵？|What's the difference between these two dictionaries? Why is this one so expensive?|不同的国家, 有什么不同
 懂得|dǒngde|v|to understand, to know how to|他很会聊天儿，因为他懂得听别人说。|He's good at conversation because he knows how to listen.|懂得照顾别人, 不懂得
 国家|guójiā|n|country, state|不同国家的人，过生日的习惯也不同。|People from different countries have different birthday customs, too.|不同国家, 自己的国家
-词典|cídiǎn|n|dictionary (of words)|那时候没有手机，学外语都得带一本大词典。|There were no mobiles then. To learn a language you had to carry a big dictionary.|汉语词典, 查词典, 一本词典
+词典|cídiǎn|n|dictionary (of words)|那时候没有手机，学外语都得带一本大词典。|There were no cell phones then. To learn a language you had to carry a big dictionary.|汉语词典, 查词典, 一本词典
 字典|zìdiǎn|n|dictionary (of characters)|这个字在字典里查不到，你是不是写错了？|This character isn't in the dictionary. Did you write it wrong?|查字典, 小字典
 难听|nántīng|adj|unpleasant to hear|王浩唱歌真难听，可是他自己很高兴。|Wang Hao's singing is awful, but it makes him happy.|唱得很难听, 说话难听
 句|jù|mw|(for sentences and lines of speech)|第一句话我听懂了，后面那句没听懂。|I understood the first sentence but not the one after it.|一句话, 说几句, 哪一句
@@ -29,20 +29,20 @@ Friday evening. Alex invited eight classmates to dinner. He counted eight yeses 
 难|nán|adj|difficult|这个字不难写，难的是什么时候用。|This character isn't hard to write. The hard part is when to use it.|很难, 难学, 太难了
 点1|diǎn|mw, n|point (in what someone says)|他说了三点，我只同意第一点。|He made three points, and I only agree with the first.|这一点, 有几点
 比如|bǐrú|v|for example|有些词很难翻译，比如“意思”。|Some words are hard to translate, 意思 for example.|比如说, 比如这个
-外地|wàidì|n|other parts of the country|他在外地上班，过年才回家。|He works in another part of the country and only comes home at New Year.|外地人, 去外地, 外地工作
+外地|wàidì|n|other parts of the country|他在外地上班，过年才回家。|He works in another part of the country and only comes home for New Year's.|外地人, 去外地, 外地工作
 对话|duìhuà|n|dialogue, conversation|请先听对话，然后回答问题。|First listen to the dialogue, then answer the questions.|听对话, 一段对话
 ## story
 旁白: 星期五晚上七点半，桌子上放着一百五十个饺子。|Half past seven on Friday evening. There are a hundred and fifty dumplings on the table.
 王浩: 林安，客人呢？我快饿死了。|Alex, where are the guests? I'm starving.
-林安: 奇怪，我请了八个同学，他们都说来啊。怎么谁都没来？|It's odd. I invited eight classmates and they all said they were coming. How come nobody's here?
+林安: 奇怪，我请了八个同学，七个都说来啊。怎么谁都没来？|That's odd. I invited eight classmates, and seven of them said they were coming. How come nobody's here?
 苏菲: 谁都没来？我不是人吗？|Nobody? Don't I count?
 林安: 对不起，苏菲。除了你，一个人也没有。|Sorry, Sophie. Apart from you, not a single one.
 旁白: 有人敲门。林安高兴地跑过去，是陈雨欣。|There's a knock. Alex runs happily to the door. It's Chen Yuxin.
 陈雨欣: 不好意思，来晚了。哇，你们三个人吃得了这么多饺子吗？|Sorry I'm late. Wow, can the three of you eat this many dumplings?
-林安: 我以为有十个人。你看，他们都同意了，我手机里写着呢。|I thought there'd be ten of us. Look, they all agreed. It's here on my phone.
+林安: 我以为会有九个人。你看，他们都同意了，我手机里写着呢。|I thought there'd be nine of us. Look, they all agreed. It's here on my phone.
 陈雨欣: 我看看……“这个星期好像有点儿忙，我看看吧。”这叫同意吗？|Let me see… "I seem to be a bit busy this week. I'll see." You call that agreeing?
 林安: 他说他会看看啊。|He said he'd see.
-陈雨欣: “我看看吧”一般就是“不来”。这个呢，“有时间的话我一定去”。|"I'll see" usually means "I'm not coming". And this one: "If I have time I'll definitely come."
+陈雨欣: “我看看吧”一般就是“不来”。这个呢，“有时间的话我一定去”。|"I'll see" usually means "I'm not coming." And this one: "If I have time I'll definitely come."
 林安: “一定”！字典上说，“一定”就是肯定会来！|"Definitely"! The dictionary says 一定 means they're certain to come!
 陈雨欣: 你得听整个句子。“有时间的话”，其实他没有时间。|You have to listen to the whole sentence. "If I have time": in fact, he doesn't.
 林安: 那他为什么不说“我不去”？|Then why doesn't he say "I'm not going"?
@@ -55,8 +55,8 @@ Friday evening. Alex invited eight classmates to dinner. He counted eight yeses 
 ? 林安为什么包了那么多饺子？|Why did Alex make so many dumplings?
 + 他以为会来很多人|He thought lots of people were coming
 - 王浩吃得太多|Wang Hao eats too much
-- 他想送给邻居|He wanted to give some to the neighbours
-= 我以为有十个人. 以为 tells you he was wrong.
+- 他想送给邻居|He wanted to give some to the neighbors
+= 我以为会有九个人. 以为 tells you he was wrong.
 ? 谁跟林安说清楚了大家的意思？|Who explains to Alex what people really meant?
 - 苏菲|Sophie
 - 王浩|Wang Hao
@@ -83,17 +83,17 @@ Friday evening. Alex invited eight classmates to dinner. He counted eight yeses 
 我不同意你的看法。|其实我觉得不一定。|Actually, I'm not so sure.|其实 and 不一定 soften disagreement. The first sentence is fine in a debate.
 ## fix
 我什么不想吃。|我什么都不想吃。|"Not anything" needs both the question word and 都 (or 也).
-谁都他认识。|他谁都认识。/ 谁他都认识。|For "he knows everyone", 谁 is the object, moved before the verb: 他谁都认识. 都 stays right before the verb.
+谁都他认识。|他谁都认识。/ 谁他都认识。|For "he knows everyone," 谁 is the object, moved before the verb: 他谁都认识. 都 stays right before the verb.
 我以为他会来，他真的来了。|我觉得他会来，他真的来了。|以为 is only for beliefs that turned out wrong.
-我跑得很快，可是终于迟到了。|我跑得很快，可是还是迟到了。/ 我跑得很快，可是最后还是迟到了。|终于 is for something you've been waiting for or working towards. For a bad result, use 还是.
+我跑得很快，可是终于迟到了。|我跑得很快，可是还是迟到了。/ 我跑得很快，可是最后还是迟到了。|终于 is for something you've been waiting for or working toward. For a bad result, use 还是.
 ## translate
 Nobody told me.|谁都没告诉我。/ 谁也没告诉我。/ 没有人告诉我。
 I can eat anything.|我什么都能吃。/ 我什么都吃。/ 什么我都能吃。
 Of course I believe you.|我当然相信你。/ 当然，我相信你。
-It seems he didn't understand.|他好像没明白。/ 他好像没听懂。/ 他好像不明白。
+It seems he didn't understand.|他好像没明白。/ 他好像没听明白。/ 他好像没懂。/ 他好像没听懂。/ 他好像不明白。
 Actually, this sentence isn't hard.|其实这个句子不难。/ 其实，这个句子不难。/ 这个句子其实不难。
 ## culture
-Polite no's|When an invitation can't be accepted, many people in China avoid a flat 不. Phrases such as 我看看吧, 再说吧, 尽量 ("I'll try") and 下次吧 often mean no, especially with someone they don't know well. Close friends are usually much more direct, and younger people vary. The surest signal is detail: someone who's really coming asks what time, where, or what to bring. If you need a real answer, make it easy to refuse: 没时间也没关系，我就是想知道做多少菜.
+Polite no's|When an invitation can't be accepted, many people in China avoid a blunt 不. Phrases such as 我看看吧, 再说吧, 尽量 ("I'll try") and 下次吧 often mean no, especially with someone they don't know well. Close friends are usually much more direct, and younger people vary. The surest signal is detail: someone who's really coming asks what time, where, or what to bring. If you need a real answer, make it easy to refuse: 没时间也没关系，我就是想知道做多少菜.
 ## speak
 A colleague invites you out on Friday, but you can't go. Decline politely and suggest another time.|谢谢你请我！我很想去，可是星期五晚上好像有点儿事。下个星期我哪天都有时间，咱们下个星期一块儿吃饭，怎么样？
 ## write
@@ -101,30 +101,30 @@ Invite classmates to dinner so clearly that you'll get a real answer.|大家好�
 ## reading
 title: “谁来吃饺子？”|"Who's coming for dumplings?"|group chat
 林安：同学们！星期五晚上七点，我在家包饺子，谁想来？谁都可以来！|Alex: Everyone! I'm making dumplings at home on Friday at seven. Who wants to come? Anyone's welcome!
-小吴：哇，你会包饺子？真不错！|Wu: Wow, you can make dumplings? Impressive!
+小黄：哇，你会包饺子？真不错！|Xiao Huang: Wow, you can make dumplings? Impressive!
 林安：会！你来吗？|Alex: I can! Are you coming?
-小吴：这个星期好像有点儿忙，我看看吧。|Wu: I seem to be a bit busy this week. I'll see.
+小黄：这个星期好像有点儿忙，我看看吧。|Xiao Huang: I seem to be a bit busy this week. I'll see.
 林安：太好了！一个人了！|Alex: Great! That's one!
 大卫：我星期五在外地，去不了。谢谢你！|David: I'm out of town on Friday, so I can't. Thanks, though!
-小丽：有时间的话我一定去。|Li: If I have time I'll definitely come.
+小丽：有时间的话我一定去。|Xiaoli: If I have time I'll definitely come.
 林安：太好了！两个人了！你什么菜不吃？|Alex: Great! That's two! Is there anything you don't eat?
-小丽：我什么都吃，你别太累了。|Li: I eat anything. Don't wear yourself out.
-小吴：林安真热情！|Wu: Alex is so friendly!
+小丽：我什么都吃，你别太累了。|Xiaoli: I eat anything. Don't wear yourself out.
+小黄：林安真热情！|Xiao Huang: Alex is so friendly!
 苏菲：我来。几点？要带什么？我可以坐你们的旧沙发吗，还是坐地上？|Sophie: I'm coming. What time? What should I bring? Can I sit on that old sofa of yours, or is it the floor?
 林安：七点。什么都不用带。沙发上可以坐三个人。|Alex: Seven. No need to bring anything. The sofa seats three.
-大明：听起来很有意思，到时候再说吧。|Ming: Sounds fun. Let's talk about it nearer the time.
+大明：听起来很有意思，到时候再说吧。|Daming: Sounds fun. Let's see when the time comes.
 林安：太好了！我们现在有四个人了！|Alex: Great! That's four of us now!
 王浩：我也去！|Wang Hao: I'm coming too!
 林安：王浩，你住在这儿。|Alex: Wang Hao, you live here.
 （星期五晚上九点）|(Friday, 9 p.m.)
 林安：同学们，今天只来了苏菲和雨欣。没关系，我学到了一点儿新东西，饺子够我们吃三天。|Alex: Everyone, only Sophie and Yuxin came today. That's OK. I've learned something new, and we've got dumplings for three days.
 下次我请客，我会问：“你几点到？”回答我几点的人，我才给他包饺子。|Next time I invite people I'll ask, "What time will you get here?" Only those who tell me a time get dumplings.
-小吴：哈哈，对不起！下次我六点半到，真的！|Wu: Haha, sorry! Next time I'll be there at half past six. Really!
+小黄：哈哈，对不起！下次我六点半到，真的！|Xiao Huang: Haha, sorry! Next time I'll be there at half past six. Really!
 ## readcheck
 ? 谁清楚地说了自己不能来？|Who says clearly that he can't come?
-- 小吴|Wu
+- 小黄|Xiao Huang
 + 大卫|David
-- 大明|Ming
+- 大明|Daming
 = 我星期五在外地，去不了. The other two leave it vague.
 ? 从哪儿能看出来苏菲真的会来？|How can you tell Sophie really means to come?
 + 她问了时间，也问了带什么|She asks the time and what to bring

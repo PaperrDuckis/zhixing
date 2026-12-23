@@ -30,7 +30,7 @@ scene: A few days later, a new student stops Alex on campus to ask for direction
 旁白: 现在，他们在学校外边。|Now they're standing outside the campus gates.
 女同学: 同学，这是学校外边，书店在里边……|Um, this is outside campus. The bookstore's inside…
 林安: 对不起，对不起！|I'm so sorry!
-女同学: 没关系。前边那个饭店好吗？我们去吃饭！|That's OK. Is that restaurant up ahead any good? Let's go eat!
+女同学: 没关系。前边那个饭店好吃吗？我们去吃饭！|That's OK. Is the food any good at that restaurant up ahead? Let's go eat!
 ? 她在找什么？|What is she looking for?
 + 书店|The bookstore
 - 饭店|A restaurant

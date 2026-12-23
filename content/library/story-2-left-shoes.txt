@@ -7,7 +7,7 @@ He has prepared for two weeks to meet his girlfriend's parents: good tea, good w
 鞋|xié|n|shoe|你的鞋在门口。|Your shoes are by the door.|一只鞋, 买鞋
 脚|jiǎo|n|foot|我走了一天，脚很疼。|I've been walking all day and my feet hurt.|左脚, 脚疼
 叔叔|shūshu|n|uncle (also a polite name for a man of your parents' age)|叔叔，您请坐。|Please have a seat, sir.|王叔叔, 叔叔好
-经理|jīnglǐ|n|manager|我们经理今天很高兴。|Our manager is in a good mood today.|见经理, 大经理
+经理|jīnglǐ|n|manager|我们经理今天很高兴。|Our manager is in a good mood today.|见经理, 商场经理
 双|shuāng|mw|a pair (shoes, chopsticks)|我只有一双黑色的鞋。|I only have one pair of black shoes.|一双鞋, 两双
 ## reading
 title: 八只鞋|Eight Shoes|story
@@ -15,16 +15,17 @@ title: 八只鞋|Eight Shoes|story
 我坐了四个小时的火车。我的箱子里有好茶、好酒，还有一个很贵的蛋糕。|I spent four hours on the train. In my suitcase I had good tea, good wine and a very expensive cake.
 这些礼物，我准备了两个星期。|I'd spent two weeks getting those presents ready.
 火车上人很多，我的箱子在门口，和很多箱子在一起。它们都是黑色的。那个时候，我没觉得这是一个问题。|The train was crowded, and my suitcase stood by the door together with a lot of other suitcases. They were all black. At the time, this did not strike me as a problem.
-路上我给小文打了三次电话。第一次问她爸爸喜欢什么，第二次问她妈妈喜欢什么，第三次问我的衣服好不好看。|On the way I rang Xiaowen three times. The first time to ask what her father liked, the second to ask what her mother liked, and the third to ask whether my clothes looked all right.
-进门以前，小文告诉我：“我妈妈很好说话。我爸爸……你少说话，多吃饭。”|Before we went in, Xiaowen told me, "My mum's easy to talk to. My dad… just say little and eat a lot."
-她爸爸比我高，比我大，也比我不爱说话。|Her father was taller than me, bigger than me, and even less of a talker.
+路上我给小文打了三次电话。第一次问她爸爸喜欢什么，第二次问她妈妈喜欢什么，第三次问我的衣服好不好看。|On the way I called Xiaowen three times. The first time to ask what her father liked, the second to ask what her mother liked, and the third to ask whether my clothes looked all right.
+我到得太早了，不好意思上楼，就在小文家楼下走了两个小时。|I got there much too early and was too embarrassed to go up, so I walked around downstairs for two hours.
+进门以前，小文告诉我：“我妈妈很好说话。我爸爸……你少说话，多吃饭。”|Before we went in, Xiaowen told me, "My mom's easy to talk to. My dad… just say little and eat a lot."
+她爸爸比我高，比我胖，也比我更不爱说话。|Her father was taller than me, heavier than me, and even less of a talker.
 他坐在椅子上，看着我。我坐在椅子上，看着茶。|He sat in a chair looking at me. I sat in a chair looking at my tea.
 十分钟以后，我站了起来。|Ten minutes later I stood up.
 “叔叔，阿姨，我准备了一点儿小礼物。”|"Sir, ma'am, I've brought a few small presents."
 我打开了箱子。|I opened the suitcase.
 没有人说话。|No one said a word.
 箱子里是鞋。黑色的，红色的，白色的，一共八只。|It was full of shoes. Black ones, red ones, white ones: eight in all.
-小文的妈妈拿起来一只，看了看，又拿起来一只，看了看。|Xiaowen's mother picked one up and looked at it, then picked up another and looked at that.
+小文的妈妈拿起一只，看了看，又拿起一只，看了看。|Xiaowen's mother picked one up and looked at it, then picked up another and looked at that.
 “都是左边的。”她说。|"They're all lefts," she said.
 是真的。八只鞋，都是左脚的。|It was true. Eight shoes, every one for the left foot.
 “这是……给我的？”她爸爸问。这是他跟我说的第一句话。|"Are these… for me?" asked her father. They were the first words he'd ever said to me.
@@ -33,8 +34,8 @@ title: 八只鞋|Eight Shoes|story
 “我不知道。”我说，“可能是一个只有左脚的人。”|"I don't know," I said. "Maybe someone who only has a left foot."
 小文看着我，眼睛在说：不是告诉你少说话吗？|Xiaowen looked at me, and her eyes said: didn't I tell you to say little?
 这个时候，我的手机响了。|At that moment my phone rang.
-“喂，您好！”一个男人说，“您是不是找不到箱子了？黑色的。”|"Hello!" said a man. "Have you by any chance lost a suitcase? A black one?"
-“是！我的箱子在您那里？”|"Yes! You've got my suitcase?"
+“喂，您好！”一个男人说，“您是不是拿错箱子了？黑色的。”|"Hello!" said a man. "Did you pick up the wrong suitcase, by any chance? A black one?"
+“是！我的箱子在您那里？”|"Yes! Do you have my suitcase?"
 “在，在。箱子上有您的电话。”他说，“我有一件好事要告诉您，还有一件不太好的事。”|"I do, I do. Your phone number's on it," he said. "I have one good thing to tell you, and one not so good."
 “先说不太好的吧。”|"The not so good one first."
 “您的蛋糕没有了。”|"Your cake is gone."
@@ -46,7 +47,7 @@ title: 八只鞋|Eight Shoes|story
 “您怎么说的？”|"What did you say?"
 “我什么也没说！经理先说了。他说，这么多人来卖东西，只有我知道今天是他的生日！”|"I didn't say anything! The manager spoke first. He said that of all the people who come to sell him things, I was the only one who knew it was his birthday!"
 “今天真的是他的生日？”|"And was it really his birthday?"
-“是啊！我也是第一次听说！”马先生笑了，“我们就一起吃蛋糕，喝酒。吃完了，他问我，你是卖什么的？我说，卖鞋的。他说，好，先来五百双。鞋，他都没看！”|"It was! It was news to me too!" Mr Ma laughed. "So we ate the cake together and drank the wine. When we'd finished he asked me what I sold. I said shoes. He said, fine, five hundred pairs to start with. He never even looked at a shoe!"
+“是啊！我也是第一次听说！”马先生笑了，“我们就一起吃蛋糕，喝酒。吃完了，他问我，你是卖什么的？我说，卖鞋的。他说，好，先来五百双。鞋，他都没看！”|"It was! It was news to me too!" Mr. Ma laughed. "So we ate the cake together and drank the wine. When we'd finished he asked me what I sold. I said shoes. He said, fine, five hundred pairs to start with. He never even looked at a shoe!"
 我站在那里，说不出话来。|I stood there, unable to speak.
 “我现在就过来，”他说，“给您送箱子，再给您买一个蛋糕，买最大的！”|"I'm coming over right now," he said. "I'll bring your suitcase, and I'll buy you another cake, the biggest there is!"
 我告诉了他们这件事。小文的妈妈笑了，小文也笑了。|I told them the whole story. Xiaowen's mother laughed, and so did Xiaowen.
@@ -58,10 +59,10 @@ title: 八只鞋|Eight Shoes|story
 “很舒服，”他说，“右边的有没有？”|"Very comfortable," he said. "Is there a right one?"
 “有，爸爸。”我说。|"Yes, Dad," I said.
 说完，我就知道我说错了。|The moment it was out, I knew what I'd said.
-又没有人说话了。小文看着地，她妈妈看着她爸爸，她爸爸看着我。|Once again no one spoke. Xiaowen looked at the floor, her mother looked at her father, and her father looked at me.
+又没有人说话了。小文看着自己的脚，她妈妈看着她爸爸，她爸爸看着我。|Once again no one spoke. Xiaowen looked at her feet, her mother looked at her father, and her father looked at me.
 “让他快一点儿来，”他说，“你，坐下吃饭。”|"Tell him to hurry up," he said. "You. Sit down and eat."
-晚上九点，马先生到了，一只手拿着我的箱子，一只手拿着一个很大的蛋糕。|At nine that evening Mr Ma arrived, with my suitcase in one hand and an enormous cake in the other.
-他的后面还有一个箱子。|Behind him there was one more suitcase.
+晚上九点，马先生到了，一只手拿着我的箱子，一只手拿着一个很大的蛋糕。|At nine that evening Mr. Ma arrived, with my suitcase in one hand and an enormous cake in the other.
+他后面还有一个箱子。|Behind him there was one more suitcase.
 小文的爸爸已经站在门口了，左脚穿着鞋，右脚没有。|Xiaowen's father was already standing at the door, a shoe on his left foot and none on his right.
 ## readcheck
 ? “我”的箱子里本来有什么？|What was originally in the narrator's suitcase?
@@ -69,30 +70,30 @@ title: 八只鞋|Eight Shoes|story
 - 衣服和书|Clothes and books
 + 茶、酒和蛋糕|Tea, wine and a cake
 = He says so at the start: 好茶、好酒，还有一个很贵的蛋糕.
-? 马先生为什么只拿左边的鞋？|Why does Mr Ma only carry left shoes?
+? 马先生为什么只拿左边的鞋？|Why does Mr. Ma only carry left shoes?
 + 两只都拿太重了|Carrying both would be too heavy
 - 右边的鞋都卖完了|The right ones have all been sold
 - 他只有左脚|He only has a left foot
 = “看一只就可以了……两只都拿，太重了。”
 ? 经理为什么那么高兴？|Why was the manager so pleased?
-- 他很喜欢马先生的鞋|He loved Mr Ma's shoes
-+ 他觉得马先生知道他的生日|He thought Mr Ma knew it was his birthday
-- 他以前认识马先生|He already knew Mr Ma
+- 他很喜欢马先生的鞋|He loved Mr. Ma's shoes
++ 他觉得马先生知道他的生日|He thought Mr. Ma knew it was his birthday
+- 他以前认识马先生|He already knew Mr. Ma
 = He never saw a shoe. He took the cake for a birthday cake.
 ? 小文为什么看着“我”，好像不太高兴？|Why does Xiaowen give the narrator that look?
 - 他忘了买礼物|He forgot to buy presents
 - 他吃得太多|He ate too much
-+ 她让他少说话，他说错话了|She'd told him to say little, and he said something silly
++ 她让他少说话，他说错话了|She'd told him to say little, and he said the wrong thing
 = Her eyes say 不是告诉你少说话吗？ right after the joke about a one-footed man.
 ? “你，坐下吃饭”是什么意思？|What does "You. Sit down and eat" really tell us?
 + 小文的爸爸开始喜欢“我”了|Xiaowen's father is starting to like him
 - 小文的爸爸很饿|Xiaowen's father is very hungry
 - 小文的爸爸让“我”回家|Xiaowen's father wants him to leave
 = He has just been called 爸爸 by mistake and doesn't correct it. From a man this quiet, that's a welcome.
-? 马先生最后还有一个箱子，里面可能是什么？|What is probably in Mr Ma's last suitcase?
+? 马先生最后还有一个箱子，里面可能是什么？|What is probably in Mr. Ma's last suitcase?
 - 八个蛋糕|Eight cakes
 + 右脚的鞋|The right shoes
 - 经理的礼物|A present from the manager
 = The father asked for the right one, and he's waiting at the door with one shoe on.
 ## speak
-You are Mr Ma. That evening you ring your wife and tell her about your day.|你知道吗？今天我拿错箱子了！我打开箱子，里面没有鞋，只有茶、酒和一个大蛋糕。今天是经理的生日，他高兴得不得了，买了五百双鞋。现在我要去给那个男孩儿送箱子，还要给他买一个最大的蛋糕。
+You are Mr. Ma. That evening you call your wife and tell her about your day.|你知道吗？今天我拿错箱子了！我打开箱子，里面没有鞋，只有茶、酒和一个大蛋糕。今天是经理的生日，他高兴得不得了，买了五百双鞋。现在我要去给那个年轻人送箱子，还要给他买一个最大的蛋糕。

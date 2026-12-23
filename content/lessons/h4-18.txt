@@ -1,0 +1,58 @@
+## a
+scene: Alex is looking at a room near the tea shop. The landlady, a retired teacher, has written the contract herself.
+房东: 这间房家具都有，厨房和厕所你跟我一起用。东西坏了，我负责修。|The room's furnished. You'd share the kitchen and bathroom with me. If anything breaks, I'll get it fixed.
+林安: 挺好的。厕所的门，关得上吗？|It's nice. Does the bathroom door close?
+房东: 当然关得上！你怎么问这个？|Of course it does! Why would you ask that?
+林安: 没什么，我有经验。|No reason. I have experience.
+房东: 这是合同，我自己写的，你看得懂吗？|Here's the contract. I wrote it myself. Can you read it?
+林安: “此房间租给林安使用，房租应于每月五日以前付。”您写得真正式！|"This room is rented to Alex Lin. Rent shall be paid by the fifth of each month." It's so official!
+房东: 往下看。|Keep reading.
+林安: “第四条：晚上十点以后，不能大声唱歌。”没问题，爱唱歌的那个不住这儿。|"Clause 4: No loud singing after ten p.m." No problem. The one who likes to sing isn't moving in.
+房东: 还有第五条呢。|There's a Clause 5, too.
+林安: “第五条：每个星期天下午，陪房东下一次棋。”……这也是法律规定的？|"Clause 5: Every Sunday afternoon the tenant shall play one game of chess with the landlady." … Is that required by law too?
+房东: 是我规定的。最终租不租给你，就看这一条。|It's required by me. In the end, whether you get the room comes down to that one.
+林安: 我会下，可是下得不太好，恐怕赢不了您。|I can play, but I'm not very good. I'm afraid I can't beat you.
+房东: 太好了！你哪天入住？|Perfect! When are you moving in?
+? 林安为什么问厕所的门？|Why does Alex ask about the bathroom door?
+- 他看见门坏了|He saw that it was broken
++ 以前的房子，门关不上|At his last place, the door wouldn't close
+- 房东说门要修|The landlady said it needed fixing
+= 我有经验: he has just been through a fight over exactly that.
+? 合同第五条要林安做什么？|What does Clause 5 require?
++ 每个星期天陪房东下棋|Playing chess with the landlady every Sunday
+- 每月五号付房租|Paying the rent on the fifth
+- 十点以后不唱歌|No singing after ten
+= The rent and the singing come in earlier clauses.
+? 房东听说林安下得不好，为什么高兴？|Why is the landlady pleased that Alex isn't a good player?
+- 她想教他下棋赚钱|She wants to charge him for lessons
+- 她也不会下棋|She can't play either
++ 这样她就能常常赢|She'll get to win a lot
+= 恐怕赢不了您 — 太好了！
+## c
+scene: Moving day. Wang Hao has tied everything he owns onto a borrowed electric scooter, and the guard at the gate stops him.
+保安: 小伙子，停一下！小区内不允许在这儿停电动车。|Hold it, young man! You're not allowed to park an e-bike here in the complex.
+王浩: 我马上就走，再搬一个箱子就收拾完了！|I'm just leaving. One more box and we're all packed!
+保安: 车位在三号楼底下。再说，你这个放法也不正确啊。|The parking spaces are under Building 3. Besides, that's no way to load it.
+林安: 两个箱子、一把椅子，还有一个鱼缸……是有点儿多。|Two suitcases, a chair, and a fish tank… It is kind of a lot.
+保安: 你一出门，警察第一个管你！|The second you're out the gate, you'll be the first person the police stop!
+王浩: 那怎么办？今天叫不到车，我也不能不搬啊。|Then what do I do? I can't get a van today, and I can't not move.
+保安: 东西先放我这儿，你分三次送，一个下午送得了。|Leave your things with me and make three trips. You can get it done in an afternoon.
+王浩: 师傅，您太好了！|You're the best, sir!
+保安: 没事儿，这一年你的快递不都在我这儿放着吗？对了，桌子底下还有一个，上个月到的。|It's nothing. Haven't I been keeping your packages here all year? Oh, and there's one more under the desk. It came last month.
+王浩: 上个月？……想起来了！是林安那把椅子的说明书，我让他们又寄了一份！|Last month? … Now I remember! It's the instructions for Alex's chair. I asked them to send another copy!
+林安: 谢谢你啊。那把椅子，我昨天刚扔了。|Thanks a lot. I threw that chair out yesterday.
+? 保安为什么让王浩停下来？|Why does the guard stop Wang Hao?
++ 那儿不能停电动车|E-bikes can't be parked there
+- 他没有带证件|He doesn't have his ID with him
+- 他拿了别人的东西|He took someone else's things
+= 小区内不允许在这儿停电动车.
+? 保安给他出了什么主意？|What does the guard suggest?
+- 明天再搬|Move tomorrow instead
+- 叫警察帮忙|Get the police to help
++ 分三次送|Make three trips
+= 东西先放我这儿，你分三次送，一个下午送得了.
+? 说明书为什么没有用了？|Why are the instructions no use now?
+- 是别的椅子的|They're for a different chair
++ 椅子已经扔了|The chair is already gone
+- 王浩已经会修了|Wang Hao already knows how to fix it
+= 那把椅子，我昨天刚扔了. The instructions sat in the guard's office for a month.

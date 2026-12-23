@@ -1,0 +1,49 @@
+## a
+scene: Before the trip to the mall, 苏菲 inspects Alex's closet.
+苏菲: 让我看看你的衣服。黑色，黑色，还是黑色！|Let me see your clothes. Black, black, and more black!
+林安: 这条裤子是绿色的。|These pants are green.
+苏菲: 那么大，是王浩的吧？|They're huge. Aren't those Wang Hao's?
+林安: ……对，是他的。怎么在我这儿？|…Yeah, they're his. What are they doing in here?
+苏菲: 你想想，你最喜欢什么颜色？|Think about it. What's your favorite color?
+林安: 黑色。|Black.
+苏菲: 红色的呢？白色的呢？|What about red? What about white?
+林安: 红色太红，白色太白。|Red's too red, and white's too white.
+苏菲: 但是你这条黑裤子坏了，你看看后面！|But this black pair is ripped. Take a look at the back!
+林安: 我知道。所以我们去买一条新的，黑色的。|I know. That's why we're going to buy a new pair. In black.
+? 绿色的裤子是谁的？|Whose green pants are they?
+- 林安的|Alex's
++ 王浩的|Wang Hao's
+- 苏菲的|Sophie's
+= 苏菲 guesses from the size, and Alex admits 对，是他的.
+? 林安想买什么颜色的裤子？|What color pants does Alex want to buy?
+- 红色的|Red
+- 白色的|White
++ 黑色的|Black
+= 买一条新的，黑色的. Nothing 苏菲 said made any difference.
+## c
+scene: A few days after the shopping trip. Alex has washed his new black pants, and something is wrong.
+林安: 王浩，你看看我的新裤子。|Wang Hao, take a look at my new pants.
+王浩: 你在商场买的那条？不是长长的吗？|The ones from the mall? Weren't they nice and long?
+林安: 昨天还长长的，今天洗了洗，就不长了！|They were long yesterday. I washed them today, and now they're not!
+王浩: 你是用热水洗的吧？|You used hot water, didn't you?
+林安: 对啊，天这么冷，热水舒服。|Well, yeah. It's freezing. Hot water feels nice.
+王浩: 你舒服，裤子不舒服啊！|Nice for you. Not so nice for the pants!
+林安: 我花了一百块呢！去商场问问，可以吗？|I spent a hundred yuan on them! Could I go ask at the mall?
+王浩: 你好意思去吗？来，给我试试。|Wouldn't you be embarrassed? Here, let me try them.
+旁白: 王浩试了试，不长也不短。|Wang Hao tries them on. Not too long, not too short.
+王浩: 真舒服！不好意思，这条是我的了！|So comfy! Sorry, these are mine now!
+? 裤子怎么了？|What happened to the pants?
++ 洗了以后不长了|They got shorter in the wash
+- 颜色不黑了|They're not black anymore
+- 王浩穿坏了|Wang Hao ripped them
+= 今天洗了洗，就不长了. Hot water did it.
+? 林安为什么用热水洗？|Why did Alex use hot water?
+- 裤子太长了|The pants were too long
+- 王浩让他用热水|Wang Hao told him to
++ 天冷，热水舒服|It's cold out, and hot water feels nice
+= He says 天这么冷，热水舒服, meaning comfortable for his hands.
+? 现在谁穿这条裤子？|Who's wearing the pants now?
+- 林安|Alex
++ 王浩|Wang Hao
+- 商场的人|Someone at the mall
+= They fit him perfectly: 不好意思，这条是我的了！

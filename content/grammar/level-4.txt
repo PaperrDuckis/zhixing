@@ -250,7 +250,7 @@ syllabus: 4-76
 pattern: 既 + A，又 / 也 + B
 explain: 既…又… is "both… and…". It's the more careful version of 又…又…: 这种茶既好喝又便宜. With 也, the two halves are longer or both negative: 他既不抽烟，也不喝酒.
 explain: One subject for both, before 既. Match the halves in type and length: adjective + adjective, verb + verb. If you want to put one above the other, use 不仅…而且… instead.
-explain: Chinese also builds pairs out of four characters. 有说有笑 "talking and laughing", 有大有小 "some big, some small"; 一问一答 "question and answer", 一心一意 "wholeheartedly"; 无时无刻 or 无边无际 ("boundless") in more formal writing. Learn each as a unit.
+explain: Chinese also builds pairs out of four characters. 有说有笑 "talking and laughing", 有大有小 "some big, some small"; 一问一答 "question and answer", 一心一意 "wholeheartedly"; 无边无际 "boundless" and 无声无息 "without a sound" in more formal writing. Learn each as a unit.
 seg: 这种茶=subject 既=connector 好喝=adjective 又=connector 便宜=adjective
 ex: 这种茶既好喝又便宜，年轻人很喜欢。|This tea's both delicious and cheap, and young people love it.
 ex: 他既是我的同事，也是我的邻居。|He's both my colleague and my neighbour.

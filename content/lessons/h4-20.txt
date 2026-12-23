@@ -1,0 +1,60 @@
+## a
+scene: The evening before the wedding. Wang Hao's grandpa has just arrived from Harbin, and Alex has come along to help with the bags.
+爷爷: 你就是林安吧？王浩老说，你们俩像亲兄弟一样。|You must be Alex. Wang Hao's always saying you two are like brothers.
+林安: 爷爷好！从老家到这儿，坐了多长时间的车？|Hello, sir! How long was the train ride from home?
+爷爷: 十二个小时。外孙结婚，再远也得来！|Twelve hours. When your grandson gets married, no distance is too far!
+王浩: 爷爷，您跟奶奶那时候是怎么约会的？讲一个浪漫的。|Grandpa, what did you and Grandma do on dates back then? Tell us something romantic.
+爷爷: 哪儿有什么约会？亲戚介绍的，见了一面，就定了。|What dates? A relative introduced us, we met once, and that was that.
+林安: 就一面？那您究竟喜欢奶奶什么？|Just once? So what exactly did you like about Grandma?
+爷爷: 她性格活泼，爱笑。我不爱说话，家里有一个会说的就够了。|She was lively, and she loved to laugh. I'm not much of a talker. One is enough in a family.
+王浩: 那奶奶到底喜欢您什么？|Then what on earth did Grandma like about you?
+爷爷: 她说我帅。|She said I was handsome.
+王浩: ……爷爷，也许那天晚上太黑了。|… Maybe it was really dark that night, Grandpa.
+爷爷: 你这孩子！大家都说，你长得最像我！|You rascal! Everyone says you're the one who looks most like me!
+林安: 王浩，现在我问你，你爷爷到底帅不帅？|So let me ask you now, Wang Hao: is your grandpa handsome or not?
+王浩: 帅！特别帅！|He is! Extremely!
+? 爷爷和奶奶是怎么认识的？|How did Grandpa and Grandma meet?
++ 亲戚介绍的|Through a relative
+- 在火车上认识的|On a train
+- 他们从小就认识|They'd known each other since childhood
+= 亲戚介绍的，见了一面，就定了.
+? 爷爷喜欢奶奶什么？|What did Grandpa like about Grandma?
+- 她做饭好吃|She was a good cook
++ 她活泼，爱说爱笑|She was lively, talkative and full of laughter
+- 她也不爱说话|She was quiet too
+= 她性格活泼，爱笑. He's the quiet one.
+? 王浩为什么忽然说爷爷很帅？|Why does Wang Hao suddenly agree that Grandpa is handsome?
+- 他看见了一张旧照片|He saw an old photo
+- 爷爷生气了|Grandpa got angry
++ 因为他长得像爷爷|Because he looks like him
+= 你长得最像我: to insult Grandpa's looks is to insult his own.
+## c
+scene: After the banquet, Wang Hao, Alex and Chen Yuxin walk to the metro. Very slowly.
+王浩: 不行了，我得把这双皮鞋脱了。|I can't take it. I have to get these dress shoes off.
+陈雨欣: 在大街上脱？|In the middle of the street?
+王浩: 不脱，我也走不到地铁站了。|If I don't, I won't make it to the metro.
+林安: 给，酒店送的拖鞋，我帮你拿了一双。|Here, hotel slippers. I grabbed you a pair.
+王浩: 林安，你对我真好，我又要哭了。|You're so good to me, Alex, I'm going to cry again.
+陈雨欣: 说到哭，你表哥结婚，你伤心什么？|Speaking of crying, it was your cousin's wedding. What were you so sad about?
+王浩: 我不是伤心。我童年的时候，天天跟着他，他做什么我吃什么。|I wasn't sad. When I was a kid I followed him around every day. Whatever he cooked, I ate.
+林安: 哦，所以你哭的不是表哥，是你的厨师。|Oh, so it's not your cousin you were crying over. It's your chef.
+王浩: 你们不懂，这叫感情！……可惜今天那条鱼，我光哭了，没吃几口。|You don't get it, that's called love! … Shame about that fish today, though. I was so busy crying that I barely had any.
+陈雨欣: 走，我们陪你再吃一顿，庆祝庆祝。|Come on, we'll keep you company for another meal. Let's celebrate.
+王浩: 刚从酒店出来，你们还吃得下？|We just left a banquet. You can still eat?
+林安: 怎么？你吃不下了？|Why? Can't you?
+王浩: 皮鞋一脱，什么都吃得下！|Now that the shoes are off, I can eat anything!
+? 王浩为什么要在街上脱鞋？|Why does Wang Hao want to take his shoes off in the street?
+- 鞋里进了水|There's water in them
+- 天气太热了|It's too hot
++ 鞋太小，脚疼|They're too small and his feet hurt
+= 不脱，我也走不到地铁站了. He was already limping at the wedding.
+? 王浩为什么哭？|Why did Wang Hao cry?
++ 他跟表哥感情很深|He's very close to his cousin
+- 他也想结婚|He wants to get married too
+- 他没吃到鱼|He didn't get any fish
+= 我童年的时候，天天跟着他……这叫感情！ The fish is a separate regret.
+? 他们现在要去做什么？|What are they going to do now?
+- 回酒店拿东西|Go back to the hotel for something
++ 再去吃一顿|Go and eat again
+- 去买一双新皮鞋|Buy new dress shoes
+= 我们陪你再吃一顿, and Wang Hao has suddenly recovered his appetite.

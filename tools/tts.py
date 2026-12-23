@@ -131,7 +131,7 @@ def one(j):
         base = .82 if k == 'narrator' else .94
         # short words are said after a lead-in and cut out; every clip is listened back to and retried if it was misheard
         A1 = T['zhe4'] + T['ge5'] + T['ci2'] + T['shi4'] + '，'; A2 = T['qing3'] + T['ting1'] + '，'; A3 = T['wo3'] + T['shuo1'] + '，'
-        tries = [(A1, base), (A2, base), (A3, base * .9), (A1, base * .85), ('', base * .85), (A2, base * 1.1)] if n <= 3 else [('', base), ('', base * .93), ('', base * 1.05)]
+        tries = [(A1, base), (A2, base), (A3, base * .9), ('', base * .85)] if n <= 3 else [('', base), ('', base * .93), ('', base * 1.05)]
         best = None
         for lead, sp in tries:
             g = engine(k).generate(lead + t, sid=sid, speed=sp); x = np.array(g.samples, dtype=np.float32)

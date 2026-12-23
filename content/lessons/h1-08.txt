@@ -9,7 +9,7 @@ scene: 王浩 has left Alex a note on the desk. Alex can read Chinese, but he ca
 陈雨欣: 会。“包子在桌子上，你可以吃。”|Yes. "The buns are on the table. You can eat them."
 林安: 桌子上？桌子上有书，有杯子……|On the table? There are books on the table, there's a cup…
 王浩: 对不起！我会写，也会吃！|Sorry! I can write, and I can eat too!
-? 谁会读这些字？|Who can read the note?
+? 谁会读王浩的字？|Who can read the note?
 - 林安|Alex
 - 王浩|Wang Hao
 + 陈雨欣|Chen Yuxin

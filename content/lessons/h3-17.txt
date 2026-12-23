@@ -1,0 +1,61 @@
+## a
+scene: The Saturday after the mung bean soup. Auntie Wang from upstairs knocks, and this time it's Wang Hao who opens the door.
+王阿姨: 你好，我是楼上的邻居。小林在吗？|Hello, I'm your neighbor from upstairs. Is Alex in?
+王浩: 他刚出去。阿姨，您有事吗？|He just went out. Can I help you with something?
+王阿姨: 我想借点儿糖。刚才做汤，发现家里没有了。|I'd like to borrow some sugar. I was making soup just now and found we're out.
+王浩: 有有有，您等一下……给您！|We've got some. Just a second… Here you go!
+王阿姨: 谢谢啊，我明天就还你。|Thank you. I'll pay you back tomorrow.
+王浩: 不用还，不用还！|No need, no need!
+旁白: 半个小时以后，王阿姨又来了，手里拿着一碗汤。|Half an hour later Auntie Wang is back, with a bowl of soup in her hands.
+王浩: 给我的？太好了！我以前天天吃外卖，好久没喝汤了。|For me? Awesome! I used to live on takeout. I haven't had soup in ages.
+王阿姨: 你先尝一口。|Taste it first.
+王浩: 嗯……阿姨，这个汤怎么一点儿也不甜？|Mm… Ma'am, why isn't this soup sweet at all?
+王阿姨: 你刚才给我的是盐。|What you gave me just now was salt.
+王浩: 啊？！对不起！我平时不做饭，分不清楚！|What?! I'm so sorry! I never cook. I can't tell them apart!
+旁白: 这时候，林安回来了。|Just then, Alex comes home.
+王浩: 林安，你回来得正好！来，尝尝王阿姨的新菜！|Alex, perfect timing! Come and try Auntie Wang's new dish!
+? 王阿姨第一次来做什么？|Why does Auntie Wang come the first time?
+- 送汤|To bring soup
+- 还勺子|To return the spoons
++ 借糖|To borrow sugar
+= 我想借点儿糖。刚才做汤，发现家里没有了.
+? 汤为什么不甜？|Why isn't the soup sweet?
++ 王浩给错了东西|Wang Hao gave her the wrong thing
+- 王阿姨忘了放糖|Auntie Wang forgot the sugar
+- 王阿姨不喜欢甜的|Auntie Wang doesn't like sweet things
+= 你刚才给我的是盐: he handed her salt.
+? 王浩最后想做什么？|What is Wang Hao up to at the end?
+- 向王阿姨学做菜|Learn to cook from Auntie Wang
++ 让林安也喝这个汤|Get Alex to drink the soup, too
+- 请王阿姨吃饭|Take Auntie Wang out to dinner
+= He calls it 王阿姨的新菜 and doesn't mention the salt.
+## c
+scene: Sunday evening. Alex and Wang Hao go upstairs for dinner, and Xiaoyu has questions.
+小雨妈妈: 快进来！来做客还带什么礼物啊！|Come in, come in! You're our guests. You didn't have to bring anything!
+王浩: 一点儿水果，很新鲜的。|It's just some fruit. It's really fresh.
+小雨: 叔叔，你结婚了吗？|Mister, are you married?
+林安: 没有。|No.
+小雨: 那你以后想跟谁结婚？|Then who do you want to marry someday?
+林安: 你……你怎么跟张阿姨一样？|You… Why are you just like Auntie Zhang?
+小雨妈妈: 小雨，大人的事，小孩子别问。|Xiaoyu, that's grown-up business. Children shouldn't ask.
+小雨: 那我问猫的事。它今天去你们家了吗？|Then I'll ask about the cat. Did he go to your place today?
+王浩: 来了，后来我的鱼就不见了。|He did. And after that, my fish was gone.
+小雨妈妈: 真对不起！这只猫太老了，我们养了十二年，谁的话都不听。|I'm so sorry! He's really old. We've had him for twelve years, and he doesn't listen to anyone.
+小雨: 它听我妹妹的话。|He listens to my little sister.
+林安: 是吗？她怎么说的？|Oh yeah? What does she say to him?
+小雨: 她说：“快去，楼下有鱼！”|She says, "Go on, there's fish downstairs!"
+? 林安为什么说小雨跟张阿姨一样？|Why does Alex say Xiaoyu is like Auntie Zhang?
+- 她们都姓张|They share the surname Zhang
++ 她们都爱问别人结婚的事|They both like asking about marriage
+- 她们做的菜一样|They cook the same dishes
+= She's just asked 你以后想跟谁结婚？ which is Auntie Zhang's kind of question.
+? 王浩的鱼怎么了？|What happened to Wang Hao's fish?
+- 他忘在楼下了|He left it downstairs
+- 他送给小雨了|He gave it to Xiaoyu
++ 被猫吃了|The cat ate it
+= The cat came by, and 后来我的鱼就不见了. 后来 tells what happened next.
+? 猫为什么去楼下？|Why does the cat go downstairs?
++ 小雨的妹妹让它去的|Xiaoyu's little sister sends it
+- 它听见了王浩的声音|It hears Wang Hao's voice
+- 楼上太热了|It's too hot upstairs
+= 她说：“快去，楼下有鱼！”

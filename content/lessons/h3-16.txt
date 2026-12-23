@@ -1,0 +1,61 @@
+## a
+scene: Lunch on the first day. Liu Jie takes Alex to the Sichuan place near the office.
+刘杰: 这是菜单。咱们先点饮料，一会儿你一定用得上。|Here's the menu. Let's order drinks first. You're going to need yours.
+林安: 没事儿，我能吃辣。|It's OK, I can handle spicy food.
+刘杰: 关于“辣”，你们和我们成都人的看法不太一样。|On the subject of "spicy," you and we Chengdu people don't quite see eye to eye.
+林安: 你在公司几年了？|How many years have you been at the company?
+刘杰: 四年，开了大概八百次会。|Four. I've been to about eight hundred meetings.
+林安: 八百次！都有用吗？|Eight hundred! Were they all useful?
+刘杰: 有用的有二十次吧。今天上午的会是一次。|Maybe twenty of them. This morning's was one.
+林安: 周经理平时跟同事聊天儿吗？|Does Manager Zhou ever chat with her coworkers?
+刘杰: 聊啊，关于勺子。|Sure. About spoons.
+林安: 有没有别的？|Anything else?
+刘杰: 有，关于碗。|Yeah. About bowls.
+旁白: 菜来了。林安吃了一口，脸马上红了。|The food arrives. Alex takes one bite, and his face turns bright red.
+刘杰: 根据你的脸，我觉得你需要帮助。|Based on your face, I'd say you need help.
+林安: 饮料……还有吗？|Is there… any more to drink?
+? 刘杰为什么先点饮料？|Why does Liu Jie order drinks first?
++ 他知道菜很辣|He knows the food is spicy
+- 天气太热了|The weather is too hot
+- 饮料不要钱|The drinks are free
+= 一会儿你一定用得上: and one bite later, Alex does.
+? 刘杰觉得今天上午的会怎么样？|What does Liu Jie think of this morning's meeting?
+- 时间太长|It was too long
+- 没有意思|It was boring
++ 很有用|It was useful
+= 有用的有二十次吧。今天上午的会是一次.
+? 刘杰说周经理喜欢聊什么？|What does Liu Jie say Manager Zhou likes to chat about?
+- 天气和电影|The weather and movies
++ 勺子和碗|Spoons and bowls
+- 四川菜|Sichuan food
+= 关于勺子……关于碗: in other words, work.
+## c
+scene: Friday. Alex is at a Xinyue Home store in the center of the city, trying to get customers to talk about spoons.
+店员: 你站在门口干什么？客人都不进来了。|What are you doing standing in the doorway? The customers have stopped coming in.
+林安: 我在等机会，想跟他们聊聊天儿。|I'm waiting for a chance to chat with them.
+店员: 注意，你面前就有一位。|Heads up. There's one right in front of you.
+林安: 阿姨您好！您常常用勺子吗？|Hello, ma'am! Do you often use a spoon?
+客人: ……谁不用勺子？|…Who doesn't?
+林安: 对对对。我是说，这三把中，您最喜欢哪一把？|Right, right. I mean, of these three, which one do you like best?
+客人: 这把小的，我儿子用正好。|This small one. It's just right for my son.
+林安: 这个很有用，我记一下。他几岁？|That's really useful. Let me write it down. How old is he?
+客人: 五岁。不过，他吃饭一般用手。|Five. But he usually eats with his hands.
+林安: 那这把勺子是买给谁的？|Then who are you buying the spoon for?
+客人: 给我自己。等他吃饱了，我才有时间吃。|For me. I only get time to eat once he's full.
+店员: 都记下来了吗？|Did you get all that?
+林安: 记下来了：“妈妈也需要一把小勺子，最好是能吃得快的。”|I did: "Moms need a small spoon, too. Preferably a fast one."
+? 林安第一句话问得怎么样？|How does Alex's first question go over?
+- 客人觉得很有用|The customer finds it useful
++ 客人觉得有点儿奇怪|The customer finds it a little odd
+- 客人没听见|The customer doesn't hear it
+= She answers with a question of her own: 谁不用勺子？ meaning everybody does.
+? 客人喜欢哪把勺子？|Which spoon does the customer like?
++ 小的那把|The small one
+- 大的那把|The big one
+- 三把都喜欢|All three
+= 这把小的，我儿子用正好.
+? 勺子是买给谁的？|Who is the spoon for?
+- 她儿子|Her son
+- 她爱人|Her husband
++ 她自己|Herself
+= 给我自己。 Her son eats with his hands, so she's the one who needs it.

@@ -1,0 +1,60 @@
+## a
+scene: That same rainy Sunday, above the tea shop in Hongkou. The green rice cakes (青团) are out, and Uncle Chen is pouring tea.
+陈叔叔: 来，喝茶。春天要喝今年的新茶。|Here, have some tea. In spring you should drink this year's new tea.
+林安: 陈叔叔，每个季节喝的茶都不一样吗？|Uncle Chen, do you drink a different tea every season?
+陈叔叔: 当然。夏天喝绿茶，比较凉快。冬天喝红茶，心里热。|Of course. Green tea in summer, because it's cooling. Black tea in winter, to warm you up inside.
+王浩: 我们家跟您家不一样，四季都喝一种。|My family's not like yours. We drink the same thing all year.
+陈叔叔: 哦？喝什么茶？|Oh? What kind of tea?
+王浩: 啤酒。|Beer.
+陈雨欣: 王浩！|Wang Hao!
+陈叔叔: 哈哈，没关系。那秋天刮大风的时候呢？|Ha, that's all right. And in the fall, when the wind's howling?
+王浩: 刮风就在家里喝，喝得更多。|If it's windy, we drink at home. We drink even more.
+林安: 陈叔叔，这个茶跟上次的一样吗？我觉得更香。|Uncle Chen, is this the same tea as last time? I think this one smells even better.
+陈叔叔: 你喝出来了？上次的没有这个这么新。|You can taste it? Last time's wasn't as fresh as this.
+王浩: 叔叔，青团还有吗？我觉得，春天青团比茶更重要。|Sir, are there any more rice cakes? If you ask me, rice cakes matter more than tea in spring.
+陈雨欣: 你已经吃了七个了！|You've already had seven!
+? 陈叔叔冬天喝什么？|What does Uncle Chen drink in winter?
+- 绿茶|Green tea
+- 啤酒|Beer
++ 红茶|Black tea
+= 冬天喝红茶，心里热. What English calls black tea is 红茶, "red tea".
+? 林安觉得今天的茶怎么样？|What does Alex think of today's tea?
++ 比上次的香|It smells better than last time's
+- 跟上次的一样|It's the same as last time's
+- 没有上次的好喝|It's not as good as last time's
+= 我觉得更香, and 陈叔叔 agrees: 上次的没有这个这么新.
+? 王浩觉得春天什么最重要？|What does Wang Hao think matters most in spring?
+- 新茶|New tea
++ 青团|Green rice cakes
+- 好天气|Good weather
+= 春天青团比茶更重要, says the man who's had seven.
+## c
+scene: Monday noon. After five days of rain the sun is suddenly out, and Sophie finds Alex dressed for the wrong day.
+苏菲: 林安，出太阳了！你怎么穿着大衣，还拿着伞？|Alex, the sun's out! Why are you in a coat, and carrying an umbrella?
+林安: 我早上六点出门的时候，还在下雨呢。|When I left at six this morning, it was still raining.
+苏菲: 现在二十八度！你看我，穿裙子。你看王浩，穿短裤。|It's twenty-eight degrees now! Look at me, I'm in a skirt. Look at Wang Hao, he's in shorts.
+王浩: 我跟昨天穿得一样，没换。|I'm wearing the same thing as yesterday. I didn't change.
+苏菲: ……没换？|…You didn't change?
+王浩: 在我们东北，夏天很短，得早一点儿穿短裤。|Back in the Northeast, summer's short. You have to get into your shorts early.
+苏菲: 走，那边有卖西瓜的，又大又甜！|Come on, someone's selling watermelon over there. It's big, and it's sweet!
+林安: 老板，有冰的吗？|Sir, do you have any cold ones?
+老板: 有！这么热的天，冰的卖得最快。|Sure do! On a hot day like this, the cold ones sell the fastest.
+王浩: 北方的西瓜比这个大多了，我一个人能吃一个。|Watermelons up north are way bigger than these. I can eat a whole one by myself.
+林安: 王浩，帮我拿一下大衣，太热了。|Wang Hao, hold my coat for me. It's too hot.
+王浩: 怎么这么重？……里面还有一件雨衣？！|Why is it so heavy? …There's a raincoat in here, too?!
+林安: 南方的天气，你不懂。|You don't understand the weather in the south.
+? 现在天气怎么样？|What's the weather like now?
+- 还在下雨|It's still raining
++ 出太阳了，很热|It's sunny and hot
+- 风很大|It's very windy
+= 出太阳了 and 现在二十八度. The rain was at six in the morning.
+? 谁今天没换衣服？|Who didn't change clothes today?
+- 林安|Alex
+- 苏菲|Sophie
++ 王浩|Wang Hao
+= 我跟昨天穿得一样，没换.
+? 林安的大衣里有什么？|What's inside Alex's coat?
++ 一件雨衣|A raincoat
+- 一把伞|An umbrella
+- 一条短裤|A pair of shorts
+= 里面还有一件雨衣？！ The umbrella is in his hand.

@@ -36,7 +36,7 @@ scene: The day the magazine comes out, Chen Yuxin and Alex stop at a newsstand o
 老板: 哟，是记者啊！那你给我签个名，我给你省五块钱。|Oh, a journalist! Then sign one for me and I'll save you five yuan.
 陈雨欣: 我又不著名，签了也不值钱啊。|I'm not famous. My autograph isn't worth anything.
 林安: 所以现在免费，以后就贵了。|That's why it's free now. Later it'll be expensive.
-陈雨欣: 快走，先给我爸送一本，我好看看他吃惊的样子。|Come on, let's take one to my dad first so I can see how surprised he looks.
+陈雨欣: 快走，先给我爸送一本，我好拍下他吃惊的样子。|Come on, let's take one to my dad first so I can get a picture of him looking surprised.
 旁白: 他们推开茶叶店的门，桌子上放着二十本一样的杂志。|They push open the tea shop door. On the table are twenty copies of the same magazine.
 陈雨欣: 爸！你什么时候订的？|Dad! When did you order these?
 陈叔叔: 上个月。我……我是给会员准备的。文章嘛，我还没看呢。|Last month. They're… they're for the members. As for the article, I haven't read it yet.
@@ -47,11 +47,11 @@ scene: The day the magazine comes out, Chen Yuxin and Alex stop at a newsstand o
 + 她要给他签名|She'll sign a copy for him
 - 杂志不流行了|The magazine isn't popular anymore
 = 你给我签个名，我给你省五块钱.
-? 陈雨欣想看什么？|What does Chen Yuxin want to see?
+? 陈雨欣想拍什么？|What does Chen Yuxin want a picture of?
 + 爸爸吃惊的样子|Her dad's surprised face
-- 杂志卖了多少本|How many copies have sold
-- 会员喜不喜欢文章|Whether the members like the article
-= 我好看看他吃惊的样子. In the end she's the one who is surprised.
+- 杂志上她的名字|Her name in the magazine
+- 茶叶店里的会员|The members in the tea shop
+= 我好拍下他吃惊的样子. In the end she's the one who is surprised.
 ? 陈叔叔的眼睛为什么红了？|Why are Uncle Chen's eyes really red?
 - 茶太热了|The tea was too hot
 - 他昨天没睡好|He didn't sleep well

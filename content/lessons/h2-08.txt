@@ -1,0 +1,54 @@
+## a
+scene: The basketball team is still short of players, so 王浩 tries 苏菲.
+王浩: 苏菲，你的爱好是什么？喜欢运动吗？|Sophie, what are your hobbies? Do you like sports?
+苏菲: 喜欢啊，我最喜欢看你们打球。|Sure. My favorite is watching you guys play.
+王浩: 看球不是运动！你会打篮球吗？|Watching isn't a sport! Can you play basketball?
+苏菲: 不会，但是我踢过八年足球。|No, but I played soccer for eight years.
+王浩: 踢足球也要跑，打篮球也要跑，都是球！|You run in soccer, you run in basketball, and there's a ball in both!
+苏菲: 好吧，你看我的！|OK, watch this!
+旁白: 苏菲跑过去，踢了一下篮球。球进了！|Sophie runs up and kicks the basketball. It goes in!
+王浩: 啊？！苏菲，篮球不能踢！|Whoa?! Sophie, you can't kick a basketball!
+苏菲: 但是进了啊！|But it went in!
+王浩: ……你周四有时间吗？|…Are you free Thursday?
+? 苏菲会什么运动？|What sport can Sophie play?
+- 篮球|Basketball
++ 足球|Soccer
+- 游泳|Swimming
+= 我踢过八年足球. Asked about basketball, she says 不会.
+? 篮球是怎么进的？|How did the basketball go in?
+- 王浩打进的|Wang Hao shot it
+- 苏菲用手打进的|Sophie threw it in
++ 苏菲踢进的|Sophie kicked it in
+= 苏菲跑过去，踢了一下篮球. That's 踢 (foot), not 打 (hand).
+? 王浩为什么问她周四有没有时间？|Why does Wang Hao ask if she's free Thursday?
++ 他想让她来打球|He wants her to play
+- 他想请她吃饭|He wants to take her to dinner
+- 他想学踢足球|He wants to learn soccer
+= The team is short of players, and against all the rules he's impressed.
+## c
+scene: Half past seven on a freezing morning. Alex thought he'd have the campus track to himself.
+林安: 李老师，早！您也来跑步？|Morning, Professor Li! You run too?
+李老师: 早。你个子这么高，跑得比我快吧？|Morning. As tall as you are, I bet you're faster than me.
+林安: 可能吧。跑步和游泳，我最喜欢了！|Maybe. Running and swimming are my favorites!
+李老师: 好，那我们比一比，看谁先跑到门口。|Good. Then let's race to the gate.
+旁白: 三分钟以后。|Three minutes later.
+林安: 老师，等等我！您怎么比我快那么多？|Professor, wait up! How are you so much faster than me?
+李老师: 我快要五十岁了，跑得很慢了。|I'm almost fifty. I've gotten slow.
+林安: 您是我们学校跑得最快的老师吧？|You must be the fastest professor at the university!
+李老师: 不是，张老师比我快，他七十岁。|No, Professor Zhang is faster. He's seventy.
+李老师: 快要八点了，去教室吧。上课别比我慢。|It's almost eight. Off to the classroom. Try not to be slower than me at that too.
+? 谁跑得最快？|Who is the fastest runner?
+- 林安|Alex
+- 李老师|Professor Li
++ 张老师|Professor Zhang
+= 李老师 beats Alex, but he says 张老师比我快.
+? 李老师多大了？|How old is Professor Li?
++ 快五十岁了|Almost fifty
+- 五十多岁了|Over fifty
+- 七十岁了|Seventy
+= 我快要五十岁了: about to be, not there yet. Seventy is 张老师.
+? 现在大概几点？|About what time is it at the end?
+- 七点|Seven
++ 快八点了|Almost eight
+- 八点多了|After eight
+= 快要八点了，去教室吧.

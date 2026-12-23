@@ -1,0 +1,60 @@
+## a
+scene: The night before the job fair, at the Chens' dinner table. Yuxin's mother has a plan of her own.
+妈妈: 雨欣，要不你读研究生吧？硕士毕业，找工作容易一点儿。|Yuxin, how about going to grad school? It's easier to find a job with a master's.
+陈雨欣: 妈，我高考那年你也是这么说的：“考上大学就容易了。”|Mom, that's what you said the year I took the college entrance exam: "Once you get into college, it's easy."
+妈妈: 那几年确实容易一点儿嘛。|Well, it was a little easier back then.
+陈叔叔: 学费贵不贵？|Is the tuition expensive?
+妈妈: 她可以拿奖学金。即使拿不到，咱们家也付得起。|She can get a scholarship. And even if she can't, we can afford it.
+陈叔叔: 付得起，付得起。……要不，我每天再多直播一个小时？|We can, we can. … How about I livestream for one more hour a day?
+陈雨欣: 爸！你别听她的，我现在不想读。|Dad! Don't listen to her. I don't want to go right now.
+妈妈: 那你想干什么？|Then what do you want to do?
+陈雨欣: 在写作方面，我想先干几年看看。明天的招聘会，我一家一家地去应聘。|I want to try working as a writer for a few years. At the job fair tomorrow I'll apply to one company after another.
+妈妈: 行吧。那你明天面试穿什么？|All right. So what are you wearing to the interviews tomorrow?
+陈雨欣: ……妈，你刚才不是还反对吗？|… Mom, weren't you against it a minute ago?
+妈妈: 反对是反对。面试的衣服，我上个星期就给你买好了。|I am against it. But I bought your interview outfit last week.
+? 妈妈一开始希望雨欣做什么？|What does her mother want Yuxin to do at first?
+- 去店里帮忙|Help out in the shop
++ 读研究生|Go to graduate school
+- 当老师|Become a teacher
+= 要不你读研究生吧？硕士毕业，找工作容易一点儿.
+? 陈叔叔为什么说要多直播一个小时？|Why does Uncle Chen offer to livestream an extra hour?
+- 他想让更多人看见他|He wants more viewers
+- 他不想听她们说话|He's tired of listening to them
++ 他想多赚点儿学费|He wants to earn money for tuition
+= He says 付得起, but he's clearly doing the math.
+? 妈妈早就买好了衣服，说明什么？|What does it show that she had already bought the clothes?
++ 她反对，可是也支持女儿|She disagrees, but she's behind her daughter anyway
+- 她觉得女儿穿得不好看|She thinks her daughter dresses badly
+- 她以为女儿会同意读书|She assumed her daughter would agree to study
+= 反对是反对, but the interview outfit was ready a week ago.
+## c
+scene: Yuxin is waiting to hear from the newspaper, so Sophie tries to distract everyone with a career quiz on her phone.
+苏菲: 来，做个职业测试，听说特别准！王浩，你的人生理想是什么？|Come on, let's do a career quiz. I hear it's super accurate! Wang Hao, what's your ideal in life?
+王浩: 吃饱。|A full stomach.
+苏菲: 朋友的面比你的多，你怎么办？|Your friend has more noodles than you. What do you do?
+王浩: 帮他吃。|Help him eat them.
+苏菲: 结果出来了：“您能力优秀，责任心强，最适合当律师。”|Here's your result: "You are highly capable, with a strong sense of responsibility. You'd make an excellent lawyer."
+林安: 律师？！|A lawyer?!
+王浩: 太准了！|So accurate!
+陈雨欣: 你就是当了律师，也会把自己的律师证弄丢。|Even if you became a lawyer, you'd lose your own license.
+苏菲: 雨欣，该你了。你现在最后悔的事是什么？|Yuxin, your turn. What do you regret most right now?
+陈雨欣: 做这个测试。……等等，我的电话！喂？对，我是。谢谢您，不过，我还有别的安排。|Taking this quiz. … Wait, my phone! Hello? Yes, speaking. Thank you, but I have other plans.
+林安: 是报社吗？|Was that the newspaper?
+陈雨欣: 不是，保险公司。他们问我能否下周上班，工资还挺高。|No, the insurance company. They asked if I could start next week. The pay's pretty good, too.
+王浩: 你就这么拒绝了？竞争这么大！|And you just turned them down? With all this competition?
+陈雨欣: 对。奇怪，我一点儿也不后悔。|Yes. It's strange. I don't regret it one bit.
+? 测试说王浩适合做什么？|What job does the quiz recommend for Wang Hao?
+- 厨师|Chef
+- 教练|Coach
++ 律师|Lawyer
+= 最适合当律师, on the strength of two answers about food.
+? 是谁给陈雨欣打的电话？|Who called Chen Yuxin?
+- 报社|The newspaper
++ 保险公司|The insurance company
+- 她妈妈|Her mother
+= 不是，保险公司.
+? 这个电话让陈雨欣明白了什么？|What does the call help Chen Yuxin see?
++ 她还是想当记者|She really does want to be a journalist
+- 这个测试很准|The quiz is accurate
+- 工资高最重要|Good pay matters most
+= She turns down a well-paid job and 一点儿也不后悔.

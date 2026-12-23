@@ -3,7 +3,7 @@ Explain a decision, what changed your mind, and how things compare with before
 State a firm opinion with 是…的 (我是不会忘的)
 Say that someone did something earlier, later, more or less than someone else
 ## scene
-The last Wednesday in August. 周经理 calls Alex in. He's sure it's about the coffee he spilled on the yellow spoons.
+The last Wednesday in August. 周经理 calls Alex in. Alex is sure it's about the coffee he spilled on the yellow spoons.
 ## words
 决定|juédìng|v, n|to decide; decision|我决定不了，你帮我选吧。|I can't decide. You choose for me.|做决定, 决定去, 最后的决定
 愿意|yuànyì|v|to be willing, to want to|你愿意跟我们一块儿去吗？|Would you like to come along with us?|不愿意, 愿意帮忙
@@ -14,33 +14,33 @@ The last Wednesday in August. 周经理 calls Alex in. He's sure it's about the 
 好久|hǎojiǔ|n|a long time|好久不见，你一点儿也没变！|Long time no see! You haven't changed a bit!|好久不见, 等了好久
 新年|xīnnián|n|New Year|新年那天，我们几个朋友一起吃了饺子。|On New Year's Day a few of us friends had dumplings together.|新年快乐, 过新年
 久|jiǔ|adj|long (in time)|不好意思，路上车多，让你等久了。|Sorry to have kept you waiting so long. The traffic was bad.|多久, 不太久, 很久以前
-得到|dédào|v|to get, to obtain|他最想得到的礼物，是一双新球鞋。|The present he wants most is a new pair of trainers.|得到机会, 得到帮助
+得到|dédào|v|to get, to obtain|他最想得到的礼物，是一双新球鞋。|The present he wants most is a new pair of basketball shoes.|得到机会, 得到帮助
 身边|shēnbiān|n|at one's side, around one|他身边总带着一本小词典。|He always has a little dictionary on him.|在我身边, 身边的人
-聪明|cōngming|adj|clever, bright|这只狗聪明极了，会自己开门。|This dog's incredibly clever. It can open the door by itself.|很聪明, 聪明的办法
+聪明|cōngming|adj|smart, bright|这只狗聪明极了，会自己开门。|This dog's incredibly smart. It can open the door by itself.|很聪明, 聪明的办法
 发展|fāzhǎn|v, n|to develop; development|这几年，这个小城市发展得很快。|This little city has developed fast over the past few years.|发展很快, 公司的发展
 世界|shìjiè|n|world|世界这么大，我想去看看。|The world's so big. I want to go and see it.|全世界, 世界地图, 世界上
-生活|shēnghuó|n, v|life; to live|我已经习惯了这儿的生活。|I've got used to life here.|大学生活, 在上海生活
+生活|shēnghuó|n, v|life; to live|我已经习惯了这儿的生活。|I've gotten used to life here.|大学生活, 在上海生活
 过去2|guòqù|n|the past|过去买火车票得去车站，现在用手机就行。|In the past you had to go to the station for a train ticket. Now you just use your phone.|过去的事, 过去和现在
 一直|yīzhí|adv|all along, continuously; straight on|雨一直下到晚上才变小。|It kept raining until the evening, when it finally eased off.|一直走, 一直在等, 一直想去
 关系|guānxi|n|relationship; connection|别难过，这件事跟你没关系。|Don't be upset. This has nothing to do with you.|朋友关系, 有关系, 关系很好
-后天|hòutiān|n|the day after tomorrow|后天就是周末了，咱们去哪儿玩儿？|The day after tomorrow's the weekend. Where shall we go?|后天上午, 后天见
+后天|hòutiān|n|the day after tomorrow|后天就是周末了，咱们去哪儿玩儿？|The day after tomorrow's the weekend. Where should we go?|后天上午, 后天见
 直到|zhídào|v|until, right up to|他睡得真久，直到中午才起床。|He slept so long that he didn't get up until noon.|直到现在, 直到最后
-信|xìn|n, v|letter; to believe|奶奶不用手机，我每个月给她写一封信。|Grandma doesn't use a mobile, so I write her a letter every month.|写信, 一封信, 我不信
+信|xìn|n, v|letter; to believe|奶奶不用手机，我每个月给她写一封信。|Grandma doesn't use a cell phone, so I write her a letter every month.|写信, 一封信, 我不信
 影响|yǐngxiǎng|v, n|to affect, to influence; influence|昨天没睡好，影响了今天的考试。|I slept badly, and it affected my exam today.|影响学习, 有影响, 受到影响
 酒|jiǔ|n|alcoholic drink|他今天是开车来的，不能喝酒。|He came by car today, so he can't drink.|喝酒, 白酒, 一瓶酒
 ## story
-旁白: 八月最后一个星期三，周经理让林安去他的办公室。|The last Wednesday in August. Manager Zhou asks Alex to come to his office.
+旁白: 八月最后一个星期三，周经理让林安去她的办公室。|The last Wednesday in August. Manager Zhou asks Alex to come to her office.
 林安: 周经理，勺子上的咖啡，我已经洗干净了……|Manager Zhou, about the coffee on the spoons, I've already washed it off…
-周经理: 什么咖啡？坐。这两个月，你比别人多跑了三家店，写了四十六页笔记。|What coffee? Sit down. In these two months you've visited three more shops than anyone else and written forty-six pages of notes.
+周经理: 什么咖啡？坐。这两个月，你比别人多跑了三家店，写了四十六页笔记。|What coffee? Sit down. In these two months you've visited three more stores than anyone else and written forty-six pages of notes.
 林安: 我写得太多了吗？|Did I write too much?
 周经理: 不多。黄色的小勺子，这个星期卖得最好。小雨是谁？|No. The little yellow spoon was this week's best seller. Who's Xiaoyu?
 林安: 是我们楼上的邻居，今年八岁。|She lives upstairs from us. She's eight.
-周经理: 她比我们都聪明。林安，你愿意在这儿再干几个月吗？一个星期来三天，到新年结束。|She's cleverer than the lot of us. Alex, would you be willing to stay on for a few more months? Three days a week, until New Year.
-旁白: 林安一直想得到这句话，可是听到的时候，他不知道怎么回答了。|Alex has been hoping to hear this all along, but now that he does, he doesn't know what to say.
+周经理: 她比我们都聪明。林安，你愿意在这儿再干几个月吗？一个星期来三天，干到新年。|She's smarter than all of us. Alex, would you be willing to stay on for a few more months? Three days a week, until New Year.
+旁白: 林安一直想得到这个机会，可是真的听到的时候，他不知道怎么回答了。|Alex has been hoping for this chance all along, but now that he actually hears it, he doesn't know what to say.
 周经理: 不用现在决定。后天告诉我。|You don't have to decide now. Tell me the day after tomorrow.
 旁白: 晚上，老张面馆。|That evening, at Lao Zhang's.
 陈雨欣: 你爸爸妈妈怎么说？|What do your parents say?
-林安: 爸爸说，晚一年毕业，影响不大。妈妈问我，在上海生活得开不开心。|Dad says graduating a year late won't matter much. Mum asked if I'm happy living in Shanghai.
+林安: 爸爸说，晚一年毕业，影响不大。妈妈问我，在上海生活得开不开心。|Dad says graduating a year late won't matter much. Mom asked if I'm happy living in Shanghai.
 王浩: 你走了，谁洗碗啊？你是不能走的！|If you go, who's going to do the dishes? You can't possibly leave!
 林安: 去年九月，我一个人都不认识，点一碗面都会说错。现在……|Last September I didn't know a soul, and I couldn't even order noodles without getting it wrong. Now…
 张阿姨: 现在你还是说错。可是比过去错得少，也错得快。|Now you still get it wrong. But you get it wrong less than you used to, and faster.
@@ -54,7 +54,7 @@ The last Wednesday in August. 周经理 calls Alex in. He's sure it's about the 
 - 咖啡弄脏了勺子|Coffee was spilled on the spoons
 + 他想请林安再干几个月|He wants Alex to stay a few more months
 - 林安的笔记写得太多|Alex wrote too many notes
-= 你愿意在这儿再干几个月吗？ He knows nothing about the coffee.
+= 你愿意在这儿再干几个月吗？ She knows nothing about the coffee.
 ? 什么东西这个星期卖得最好？|What sold best this week?
 - 蓝色的杯子|Blue cups
 - 大碗|Large bowls
@@ -68,7 +68,7 @@ The last Wednesday in August. 周经理 calls Alex in. He's sure it's about the 
 ? 张阿姨觉得林安的汉语怎么样？|What does Auntie Zhang say about Alex's Chinese?
 - 跟去年一样差|As bad as last year
 + 还会说错，可是比以前好|He still makes mistakes, but he's improved
-- 已经不会说错了|He doesn't make mistakes any more
+- 已经不会说错了|He doesn't make mistakes anymore
 = 现在你还是说错。可是比过去错得少.
 ? 林安最后怎么决定的？|What does Alex decide in the end?
 - 新年以前回美国|To go back to the US before New Year
@@ -85,27 +85,27 @@ The last Wednesday in August. 周经理 calls Alex in. He's sure it's about the 
 我是不会忘。|我是不会忘的。|The pattern has two halves: 是 before, 的 at the end.
 这儿的生活跟美国不比。|这儿的生活跟美国不一样。/ 这儿的生活不比美国差。|跟 goes with 一样. 不比 stands between the two things and needs an adjective after it.
 ## translate
-Would you be willing to stay until New Year?|你愿意干到新年吗？/ 你愿意一直工作到新年吗？/ 你愿意在这儿工作到新年吗？/ 你愿意工作到新年吗？
-I've finally decided.|我终于决定了。/ 我终于想好了。
+Would you be willing to stay until New Year?|你愿意干到新年吗？/ 你愿意一直工作到新年吗？/ 你愿意在这儿工作到新年吗？/ 你愿意工作到新年吗？/ 你愿意待到新年吗？/ 你愿意留到新年吗？/ 你愿意在这儿干到新年吗？
+I've finally decided.|我终于决定了。/ 我终于想好了。/ 我终于做决定了。/ 我终于做了决定。
 He got here half an hour later than me.|他比我晚来了半个小时。/ 他比我晚到了半个小时。/ 他比我晚到半个小时。/ 他比我晚来半个小时。
 I will never forget this summer. (firm)|这个夏天，我是不会忘的。/ 这个夏天我是不会忘记的。/ 我是不会忘记这个夏天的。
 Long time no see! You haven't changed at all.|好久不见！你一点儿也没变。/ 好久不见！你一点儿都没变。/ 好久不见，你一点儿也没变！
 ## culture
 Deciding with other people|When young people in China face a big choice about jobs, study or moving, many talk it through with their parents, and some families expect a real say. Others inform their parents once they've decided. It depends on the family, the generation and who's paying. If you're offered something at work, asking for a day or two is quite acceptable: 我想跟家里人商量一下. Give your answer when you said you would, thank the person first, and be clear. If the answer's no, a brief reason and thanks keep the relationship warm; it's a small world.
 ## speak
-Accept an offer at work. Say what you've decided, why, and thank your manager.|周经理，我想好了，我愿意再干几个月。这两个月我学到的东西，比在学校一年学到的还多。过去我只在书上看客人，现在我认识他们了。谢谢您给我这个机会！
+Accept an offer at work. Say what you've decided, why, and thank your manager.|周经理，我想好了，我愿意再干几个月。这两个月我学到的东西，比在学校一年学到的还多。过去我只在书上了解客人，现在我真的认识他们了。谢谢您给我这个机会！
 ## write
 Write to your parents about a big decision and how you've changed.|爸爸妈妈：我决定在上海再学一年，一个星期工作三天。这一年我变了很多：过去我什么都想自己做，现在懂得请别人帮忙了。身边的朋友对我很好，你们放心吧。新年的时候我一定给你们打电话！
 ## reading
 title: 走，还是不走？|To go or not to go?|notebook page
-八月二十六日晚上，写在绿色笔记本的最后一页|Evening of 26 August, written on the last page of the green notebook
+八月二十六日晚上，写在绿色笔记本的最后一页|Evening of August 26, written on the last page of the green notebook
 回美国的好处：|Good things about going back:
 一、能跟家人在一起。妹妹长高了，我好久没见到她了。|1. I'd be with my family. My sister's grown taller, and I haven't seen her for so long.
-二、可以早一年读完大学，早一年工作。|2. I could finish university, and start work, a year earlier.
+二、可以早一年读完大学，早一年工作。|2. I could finish college, and start work, a year earlier.
 三、有好吃的比萨。（王浩写的：这也算？）|3. Good pizza. (In Wang Hao's writing: does that count?)
 不走的好处：|Good things about staying:
 一、汉语。过去我一直觉得汉语是一门课，现在它是我的生活。如果走了，我怕它会慢慢离开我。|1. Chinese. I used to think of Chinese as a subject. Now it's my life. If I left, I'm afraid it would slowly leave me.
-二、工作。周经理很少笑，可是跟着他，我学得比在课上快。公司正在发展，明年要开五家新店。|2. Work. Manager Zhou rarely smiles, but I learn faster from him than in class. The company's growing, and they're opening five new shops next year.
+二、工作。周经理很少笑，可是跟着她，我学得比在课上快。公司正在发展，明年要开五家新店。|2. Work. Manager Zhou rarely smiles, but I learn faster from her than in class. The company's growing, and they're opening five new stores next year.
 三、身边的人。李老师、张阿姨、苏菲、雨欣，还有……（王浩写的：还有我！）|3. The people around me: Professor Li, Auntie Zhang, Sophie, Yuxin, and… (In Wang Hao's writing: and me!)
 我怕的事：|What I'm afraid of:
 我怕选错了，影响以后的工作。可是一年以前，我也怕来上海。|I'm afraid of choosing wrong and harming my career. But a year ago I was afraid of coming to Shanghai, too.
@@ -123,7 +123,7 @@ title: 走，还是不走？|To go or not to go?|notebook page
 + 学得很快|He learns fast
 - 很没意思|It's dull
 - 太累了|It's too tiring
-= 周经理很少笑，可是跟着他，我学得比在课上快.
+= 周经理很少笑，可是跟着她，我学得比在课上快.
 ? 那封信是谁写的？|Who wrote the letter?
 - 林安的妈妈|Alex's mother
 - 王浩|Wang Hao

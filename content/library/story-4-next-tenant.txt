@@ -1,5 +1,5 @@
 ## scene
-A long letter left in a kitchen drawer in an old sixth-floor flat in Shanghai, from the tenant who is leaving to the tenant she'll never meet.
+A long letter left in a kitchen drawer in an old sixth-floor apartment in Shanghai, from the tenant who is leaving to the tenant she'll never meet.
 ## words
 房客|fángkè|n|tenant, lodger|上一个房客把钥匙放在门口的花盆下面了。|The last tenant left the keys under the flowerpot by the door.|找房客, 下一位房客
 抽屉|chōuti|n|drawer|护照在左边第二个抽屉里。|The passports are in the second drawer on the left.|拉开抽屉, 厨房的抽屉
@@ -9,47 +9,47 @@ A long letter left in a kitchen drawer in an old sixth-floor flat in Shanghai, f
 地板|dìbǎn|n|floor, floorboards|刚擦完地板，你先别进来。|I've just mopped the floor. Don't come in yet.|木地板, 擦地板
 分手|fēnshǒu|v|to break up (of a couple)|他们分手以后还一起养那只狗。|They still look after the dog together after breaking up.|跟男朋友分手, 分手以后
 书法|shūfǎ|n|calligraphy|我爷爷退休以后开始学书法。|My grandfather took up calligraphy when he retired.|练书法, 书法作品
-房租|fángzū|n|rent|房租又涨了，我想搬到远一点儿的地方。|The rent's gone up again; I'm thinking of moving further out.|交房租, 涨房租
+房租|fángzū|n|rent|房租又涨了，我想搬到远一点儿的地方。|The rent went up again; I'm thinking of moving farther out.|交房租, 涨房租
 晾|liàng|v|to hang out to dry|今天太阳好，把被子拿出去晾一晾。|It's sunny today; take the quilts out and air them.|晾衣服, 晾在外面
 裂缝|lièfèng|n|crack|杯子上有一条裂缝，别用了。|There's a crack in the cup; don't use it.|一条裂缝, 墙上的裂缝
 ## reading
 title: 给下一位房客的信|To the Next Tenant|letter (fiction)
 你好：|Hello,
 我不知道你是谁，但是你能看到这封信，说明你已经打开了厨房左边第二个抽屉，也说明你在找开瓶器。开瓶器在右边。|I don't know who you are, but if you're reading this, you've opened the second drawer on the left in the kitchen, which means you're looking for the bottle opener. It's on the right.
-这套房子我住了四年三个月。明天早上我就走了，睡不着，所以想告诉你一些事。房东不会告诉你的那种。|I've lived in this flat for four years and three months. I leave tomorrow morning and I can't sleep, so I want to tell you a few things. The kind the landlord won't.
-先说热水器。它不是坏了，它只是需要别人注意它。没有热水的时候，在右边拍两下，不要拍三下。拍三下它会生气，你就得洗冷水澡了。|First, the water heater. It isn't broken, it just needs attention. When there's no hot water, give it two slaps on the right side. Not three. Three makes it angry, and then you'll be having a cold shower.
-六楼没有电梯，这个你已经知道了。你会恨它一个月，然后你会发现，来看你的都是真朋友。|There's no lift to the sixth floor, as you'll know by now. You'll hate that for a month, and then you'll notice that anyone who comes to see you is a real friend.
+这套房子我住了四年三个月。明天早上我就走了，睡不着，所以想告诉你一些事。房东不会告诉你的那种。|I've lived in this apartment for four years and three months. I leave tomorrow morning and I can't sleep, so I want to tell you a few things. The kind the landlord won't.
+先说热水器。它没坏，只是需要有人关心。没有热水的时候，在右边拍两下，不要拍三下。拍三下它会生气，你就得洗冷水澡了。|First, the water heater. It isn't broken, it just needs attention. When there's no hot water, give it two slaps on the right side. Not three. Three makes it angry, and then you'll be taking a cold shower.
+六楼没有电梯，这个你已经知道了。你会恨它一个月，然后你会发现，来看你的都是真朋友。|There's no elevator to the sixth floor, as you'll know by now. You'll hate that for a month, and then you'll notice that anyone who comes to see you is a real friend.
 楼上没有人，楼上是屋顶。夏天很热，但是晚上可以上去坐坐。那把蓝色的椅子是我的，送给你。|There's nobody above you; above you is the roof. It's hot in summer, but you can go up and sit there in the evenings. The blue chair is mine. It's yours now.
-隔壁的陶老师，星期三和星期六晚上七点拉二胡。拉得不好。|Mr Tao next door plays the erhu on Wednesdays and Saturdays at seven in the evening. He plays badly.
-我刚搬来的时候很生气，敲过一次墙。第二天他送来一盘饺子，说对不起，他今年才开始学，他老伴以前最喜欢听这个。我把饺子吃了，从那以后再也没敲过墙。|When I'd just moved in it made me furious, and I banged on the wall once. The next day he brought me a plate of dumplings and said he was sorry; he'd only started learning that year, and it used to be his late wife's favourite. I ate the dumplings, and never banged on the wall again.
-四年了，他现在拉得……还是不好。可是上个月有一个星期六，七点没有声音，我马上去敲他的门。他只是睡着了。请你也注意一下时间。|That was four years ago, and now he plays... still badly. But one Saturday last month seven o'clock came and there wasn't a sound, and I went straight round and knocked. He'd only fallen asleep. Please keep an eye on the clock as well.
+隔壁的陶老师，星期三和星期六晚上七点拉二胡。拉得不好。|Mr. Tao next door plays the erhu on Wednesdays and Saturdays at seven in the evening. He plays badly.
+我刚搬来的时候很生气，敲过一次墙。第二天他送来一盘饺子，说对不起，他今年才开始学，他老伴以前最喜欢听这个。我把饺子吃了，从那以后再也没敲过墙。|When I'd just moved in it made me furious, and I banged on the wall once. The next day he brought me a plate of dumplings and said he was sorry; he'd only started learning that year, and it used to be his late wife's favorite. I ate the dumplings, and never banged on the wall again.
+四年了，他现在拉得……还是不好。可是上个月有一个星期六，七点没有声音，我马上去敲他的门。他只是睡着了。请你也注意一下时间。|That was four years ago, and now he plays... still badly. But one Saturday last month seven o'clock came and there wasn't a sound, and I went right over and knocked. He'd only fallen asleep. Please keep an eye on the clock as well.
 楼下的早饭店，早一点儿去还有菜包子，八点以后就只有肉的了。你要是连着三天都去，第四天老板就不问你要什么了。|At the breakfast place downstairs, if you go early they still have the vegetable buns; after eight there's only pork. Go three days running, and on the fourth the owner won't ask what you want.
-二楼的方阿姨什么都知道。你的快递，你的工作，你几点回来，跟谁一起回来。你可以不喜欢这样，可是你发烧的时候，第一个发现你两天没下楼的人，也是她。|Mrs Fang on the second floor knows everything: your parcels, your job, what time you came home and who with. You're free to dislike it. But when you have a fever, the first person to notice that you haven't been downstairs for two days will also be her.
-阳台只有早上七点到十点有太阳。晾衣服要快，要抢。|The balcony only gets the sun from seven to ten in the morning. If you want to dry clothes, you have to be quick about it.
+二楼的方阿姨什么都知道。你的快递，你的工作，你几点回来，跟谁一起回来。你可以不喜欢这样，可是你发烧的时候，第一个发现你两天没下楼的人，也是她。|Mrs. Fang on the second floor knows everything: your packages, your job, what time you came home and who with. You're free to dislike it. But when you have a fever, the first person to notice that you haven't been downstairs for two days will also be her.
+阳台只有早上七点到十点有太阳。晾衣服要抢时间。|The balcony only gets the sun from seven to ten in the morning. If you want to dry clothes, you have to be quick about it.
 从楼下走到地铁站要十一分钟，跑要六分钟。最后一班地铁是十点四十八分。这几个数字都是我跑出来的。|It's eleven minutes' walk to the metro, or six if you run. The last train is at ten forty-eight. I worked all these numbers out by running.
 客厅的天花板上有一条裂缝，长得像一张地图。我看了四年，觉得是澳大利亚。前面一位房客觉得是一只兔子。你看看像什么。|There's a crack in the living room ceiling that looks like a map. I've been looking at it for four years, and I say it's Australia. The tenant before me thought it was a rabbit. See what you think.
 现在说说卧室门口的第三块地板。踩上去会响，声音很大。|Now for the third floorboard outside the bedroom. It creaks when you step on it, loudly.
-第一年我想修。第二年，我跟一个人一起住，他每天加班，回来得很晚，怕吵醒我，脱了鞋走路。可是他总是忘记那块地板。|In the first year I meant to get it fixed. In the second year I was living with someone. He worked late every night, and when he came in he took off his shoes so as not to wake me. But he always forgot about that floorboard.
-“吱”的一声，然后是很小很小的“对不起”。我就知道他到家了，就可以真的睡着了。|A creak, and then a very, very small "sorry". Then I'd know he was home, and I could really go to sleep.
+第一年我想修。第二年，我跟一个人一起住，他每天加班，回来得很晚，怕吵醒我，脱了鞋走路。可是他总是忘记那块地板。|The first year I meant to get it fixed. The second year I was living with someone. He worked late every night, and when he came in he took off his shoes so as not to wake me. But he always forgot about that floorboard.
+“吱”的一声，然后是很小很小的“对不起”。我就知道他到家了，就可以真的睡着了。|A creak, and then a very, very small "sorry." Then I'd know he was home, and I could really go to sleep.
 第三年春天，我们分手了。没有什么大事，就是有一天晚上，我们坐在一张桌子前面，各看各的手机，看了两个小时。他抬起头说：“我们是不是早就分手了？”|In the spring of the third year we broke up. It wasn't over anything big. One evening we were sitting at the same table, each looking at our own phone, for two hours. He looked up and said, "Didn't we break up a while ago?"
-他搬走以后，我有半年都不踩那块地板，每次都跳过去。后来有一天我忘了，“吱”，我自己说了一声“对不起”，说完笑了。|After he moved out I didn't step on that board for six months. I jumped over it every time. Then one day I forgot. Creak. "Sorry," I said to nobody, and then I laughed.
+他搬走以后，我有半年没踩过那块地板，每次都跳过去。后来有一天我忘了，“吱”，我自己说了一声“对不起”，说完笑了。|After he moved out I didn't step on that board for six months. I jumped over it every time. Then one day I forgot. Creak. "Sorry," I said to nobody, and then I laughed.
 所以地板没修。你要修就修吧，我不会知道的。|So I never had it fixed. Go ahead and fix it if you like. I'll never know.
-房东贾先生人不坏，就是每年十月都想涨房租。告诉你一个办法：他来的时候，你先不要说钱，先看墙上那幅字。那是他自己写的。|The landlord, Mr Jia, isn't a bad man, but every October he wants to put the rent up. Here's a tip. When he comes, don't talk about money. Look first at the calligraphy on the wall. He wrote it himself.
-你说：“贾先生，您最近还在练书法吗？”然后听他讲四十分钟。讲完以后，他就不好意思了。这个办法我用了四次，成功了三次半。|Say, "Mr Jia, are you still practising your calligraphy?" Then listen to him for forty minutes. By the end he'll be too embarrassed to bring it up. I've used this method four times and it has worked three and a half.
-老实说，那幅字写得不怎么样。你别告诉他。|To be honest, the calligraphy isn't up to much. Don't tell him.
+房东贾先生人不坏，就是每年十月都想涨房租。告诉你一个办法：他来的时候，你先不要说钱，先看墙上那幅字。那是他自己写的。|The landlord, Mr. Jia, isn't a bad man, but every October he wants to raise the rent. Here's a tip. When he comes, don't talk about money. Look first at the calligraphy on the wall. He wrote it himself.
+你说：“贾先生，您最近还在练书法吗？”然后听他讲四十分钟。讲完以后，他就不好意思了。这个办法我用了四次，成功了三次半。|Say, "Mr. Jia, are you still practicing your calligraphy?" Then listen to him for forty minutes. By the end he'll be too embarrassed to bring it up. I've used this method four times and it has worked three and a half.
+老实说，那幅字写得不怎么样。你别告诉他。|To be honest, the calligraphy isn't very good. Don't tell him.
 你可能想问我为什么走。|You may be wondering why I'm leaving.
-我爸妈以为我在上海过得不好，才回去。我的同事以为我找到了更好的工作。都不是。|My parents think I'm going home because things didn't work out in Shanghai. My colleagues think I've found a better job. It isn't either of those.
-上个月有一天，我加班到十一点，走出地铁站，路口的水果店老板对我说：“今天这么晚啊。”我突然觉得，我在这个城市有家了。|One night last month I'd worked until eleven, and when I came out of the metro the man at the fruit shop on the corner said, "You're late tonight." And it struck me all at once that I had a home in this city.
-真奇怪，有了这种感觉以后，我反而敢走了。我以前不敢走，是因为怕别人说我失败了。现在我知道没有，那就可以去别的地方看看了。|The strange thing is that once I'd felt that, I wasn't afraid to leave. I'd been afraid before, because people might say I had failed. Now I know I didn't, so I can go and have a look at somewhere else.
-我去的地方在云南，一个小城，朋友在那儿开了一家旅馆，需要人管账。那儿的房子只有两层，我可能会不习惯。|I'm going to a small town in Yunnan, where a friend has opened a guesthouse and needs someone to do the accounts. The building only has two storeys. It may take some getting used to.
+我爸妈以为我在上海过得不好，才要离开。我的同事以为我找到了更好的工作。都不是。|My parents think I'm leaving because things didn't work out in Shanghai. My colleagues think I've found a better job. It isn't either of those.
+上个月有一天，我加班到十点，走出地铁站，路口的水果店老板对我说：“今天这么晚啊。”我突然觉得，我在这个城市有家了。|One night last month I'd worked until ten, and when I came out of the metro the man at the fruit shop on the corner said, "You're late tonight." And it struck me all at once that I had a home in this city.
+真奇怪，有了这种感觉以后，我反而敢走了。我以前不敢走，是因为怕别人说我失败了。现在我知道自己没有失败，就可以去别的地方看看了。|The strange thing is that once I'd felt that, I wasn't afraid to leave. I'd been afraid before, because people might say I had failed. Now I know I didn't, so I can go and see what it's like somewhere else.
+我去的地方在云南，一个小城，朋友在那儿开了一家旅馆，需要人管账。那儿的房子只有两层，我可能会不习惯。|I'm going to a small town in Yunnan, where a friend has opened a guesthouse and needs someone to do the accounts. The building only has two stories. It may take some getting used to.
 最后，说一件重要的事。我搬来的那天，也在这个抽屉里找到了一封信。写信的人我不认识，字很大，第一句话是：“开瓶器在右边。”|One last thing, and it matters. The day I moved in, I also found a letter in this drawer. I didn't know the person who wrote it. The handwriting was very big, and the first line was: "The bottle opener is on the right."
 那封信我放在下面了，你可以看。它的前面还有一封，是二〇〇九年的，那时候热水器还是新的。|I've left that letter underneath; do read it. Under that there's an even earlier one, from 2009, when the water heater was new.
 你走的时候，也写一封吧。不用写得好。|When you leave, write one too. It doesn't have to be good.
 祝你在这儿睡得好。|I hope you sleep well here.
 六〇二的前一位房客|The previous tenant of 602
-又及：冰箱里有半个西瓜，是今天买的，可以吃。|PS There's half a watermelon in the fridge. I bought it today. It's fine to eat.
-又又及，这是另外一个人写的，字很漂亮：|PPS, in a different and very beautiful hand:
-“本人是房东。检查房子的时候看到了这封信，内容基本上是真的。只有书法那一段，我有不同意见。贾。”|"I am the landlord. I came across this letter when I was checking the flat. Its contents are basically true. On the passage about the calligraphy alone, I beg to differ. Jia."
+又及：冰箱里有半个西瓜，是今天买的。你要是三天以内搬来，还可以吃。|P.S. There's half a watermelon in the fridge. I bought it today. If you move in within three days, it'll still be good.
+（下面还有两行，是另外一个人写的，字很漂亮。）|(Below that are two more lines, in a different and very beautiful hand.)
+“本人是房东。检查房子的时候看到了这封信，内容基本上是真的。只有书法那一段，我有不同意见。贾。”|"I am the landlord. I came across this letter when I was checking the apartment. Its contents are basically true. On the passage about the calligraphy alone, I beg to differ. Jia."
 “另外，今年房租不涨。”|"Also, the rent will not be going up this year."
 ## readcheck
 ? 写信的人怎么知道新房客在找开瓶器？|How does the writer know the new tenant is looking for the bottle opener?
@@ -57,12 +57,12 @@ title: 给下一位房客的信|To the Next Tenant|letter (fiction)
 - 因为房东告诉她了|Because the landlord told her
 - 因为桌子上有一瓶酒|Because there's a bottle on the table
 = It only becomes clear at the end: she too found a letter in this drawer, and its first line was 开瓶器在右边.
-? 她为什么后来不再敲陶老师的墙了？|Why did she stop banging on Mr Tao's wall?
+? 她为什么后来不再敲陶老师的墙了？|Why did she stop banging on Mr. Tao's wall?
 - 他拉得越来越好听|His playing got better and better
 + 她知道了他是为什么拉二胡|She learned why he plays
 - 他答应晚上不拉了|He promised not to play in the evening
 = 他老伴以前最喜欢听这个. The playing is still bad after four years, and she worries when it stops.
-? 她觉得方阿姨怎么样？|What does she think of Mrs Fang?
+? 她觉得方阿姨怎么样？|What does she think of Mrs. Fang?
 - 太讨厌，应该离她远一点儿|Unbearable, and best avoided
 - 人很好，从来不问别人的事|Lovely, and never asks questions
 + 爱管别人的事，可是关键的时候很可靠|Nosy, but there when it counts
@@ -79,7 +79,7 @@ title: 给下一位房客的信|To the Next Tenant|letter (fiction)
 = 有了这种感觉以后，我反而敢走了. Feeling at home is what set her free to leave.
 ? 房东最后写的话说明他是一个什么样的人？|What does the landlord's note tell us about him?
 - 很小气，不喜欢房客|Mean, and dislikes his tenants
-+ 有点儿骄傲，但是也幽默、大方|A little vain, but with humour and generosity
++ 有点儿骄傲，但是也幽默、大方|A little vain, but with humor and generosity
 - 不太认真，没看信|Careless, and hasn't read the letter
 = He objects only to the remark about his calligraphy, and then says 今年房租不涨.
 ? 这些信为什么一直留在抽屉里？|Why do the letters stay in the drawer?

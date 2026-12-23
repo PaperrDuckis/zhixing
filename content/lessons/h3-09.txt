@@ -1,0 +1,61 @@
+## a
+scene: Day three of training. It's six in the morning, and only one of the two roommates is happy about it.
+王浩: 快起来，六点了，锻炼去！|Get up, it's six! Time to work out!
+林安: 昨天不是锻炼过了吗？|Didn't we work out yesterday?
+王浩: 天天练，水平才能提高。你得坚持！|You only get better if you train every day. You've got to stick with it!
+林安: 我坚持了三天了，腿越来越疼。|I've stuck with it for three days, and my legs hurt more and more.
+王浩: 疼就对了。走，去球场！|If it hurts, it's working. Come on, to the field!
+旁白: 球场上，一位白头发的叔叔从他们身边跑了过去。|At the field, a white-haired man runs right past them.
+林安: 他跑步跑得真快！是运动员吧？|He runs so fast! He must be an athlete.
+王浩: 叔叔，您常参加比赛吗？|Sir, do you compete a lot?
+叔叔: 没有没有，我在体育馆工作，给你们开门的。|No, no. I work at the gym. I'm the one who opens up for you.
+林安: 那您跑步跑了多少年了？|So how many years have you been running?
+叔叔: 就一年。去年运动会以前，我太胖了，才开始跑的。|Just one. I only started before last year's sports meet, because I'd gotten too fat.
+旁白: 说完，他又跑远了。|With that, he's off again.
+林安: 王浩，他是开门的，你是体育系的。|Wang Hao, he opens the doors. You're a sports major.
+王浩: ……别说了，快跑！|…Not another word. Run!
+? 林安坚持锻炼了几天了？|How many days has Alex been working out?
+- 一天|One
++ 三天|Three
+- 三个星期|Three weeks
+= 我坚持了三天了，腿越来越疼.
+? 那位叔叔是做什么的？|What does the man do?
+- 他是体育老师|He's a PE teacher
+- 他是运动员|He's an athlete
++ 他给体育馆开门|He opens up the gym
+= 我在体育馆工作，给你们开门的. "Athlete" was only Alex's guess.
+? 王浩最后为什么说“快跑”？|Why does Wang Hao say "Run!" at the end?
++ 他不想比叔叔慢|He doesn't want to be slower than the man
+- 他们上课要迟到了|They're going to be late for class
+- 外面要下雨了|It's about to rain
+= Alex has just compared them: 他是开门的，你是体育系的.
+## c
+scene: Wang Hao has found a new way to coach. Alex runs, and Wang Hao rides along beside him.
+王浩: 快！还有一公里！|Faster! One more kilometer!
+林安: 你骑自行车，我跑步，你当然不累！|You're riding a bike and I'm running. Of course you're not tired!
+王浩: 我也累啊！你跑得太慢了，自行车越慢越难骑。|I am, too! You're so slow, and the slower you go, the harder it is to ride a bike.
+林安: 我又渴又饿……|I'm thirsty, and I'm hungry…
+王浩: 水在我这儿，你跑过来拿。|I've got the water. Run over here and get it.
+林安: 你越骑越远，我怎么拿得到？|You keep riding farther away! How am I supposed to get it?
+王浩: 不许停！你出院以后瘦了四公斤，得多练。|No stopping! You've lost four kilos since the hospital. You need more training.
+林安: 瘦了不是应该多吃吗？|If I've lost weight, shouldn't I be eating more?
+王浩: 有道理。跑完我请你吃饺子，两斤！|Good point. When you're done, dumplings are on me. Two jin!
+旁白: 林安突然跳了起来，一下子跑到了自行车前面。|Alex leaps into the air and in no time is ahead of the bike.
+王浩: 哎，等等我！你怎么越跑越快了？|Hey, wait for me! How come you're getting faster?
+林安: 两斤！你说的！|Two jin! You said so!
+王浩: 我说的是咱们俩一共两斤！|I meant two jin between the two of us!
+? 王浩怎么陪林安锻炼？|How does Wang Hao keep Alex company?
+- 他在前面跑|He runs in front
++ 他骑自行车|He rides a bike
+- 他站在路边看|He watches from the roadside
+= 你骑自行车，我跑步，你当然不累！
+? 王浩为什么说骑车也累？|Why does Wang Hao say riding is tiring, too?
++ 太慢了，不好骑|It's hard to ride that slowly
+- 他没吃早饭|He skipped breakfast
+- 自行车坏了|The bike is broken
+= 自行车越慢越难骑: the slower, the harder.
+? 林安为什么突然跑得快了？|Why does Alex suddenly speed up?
+- 他喝到水了|He got his water
+- 只有一公里了|There's only a kilometer left
++ 他想吃饺子|He wants the dumplings
+= It happens right after 跑完我请你吃饺子，两斤！

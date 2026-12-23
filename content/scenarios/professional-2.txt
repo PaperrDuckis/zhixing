@@ -8,7 +8,7 @@ level: 2
 npc: 前台
 background: It's ten to nine on your first day at 新月家居. The receptionist has never seen you before, and 周经理 is already upstairs.
 goal: Explain who you are and get up to the office before nine.
-words: 前台|reception desk, 实习生|intern, 工牌|staff badge, 电梯|lift
+words: 前台|reception desk, 实习生|intern, 工牌|staff badge, 电梯|elevator
 hint: People at a desk need two facts: who you are and why you're here. Give both in your first sentence.
 @start 前台: 早上好！请问您找谁？|Good morning! Who are you here to see?
 > 我找周经理。|Name the person you want.|1|visitor|Correct Chinese, but she now takes you for a visitor. Adding why you're here saves two more questions.
@@ -17,31 +17,31 @@ hint: People at a desk need two facts: who you are and why you're here. Give bot
 @newwhat 前台: 新的……什么？您是来送东西的吗？|A new... what? Are you here to deliver something?
 > 对不起，我的中文不好。|Apologize for your Chinese.|0|visitor|She isn't judging your Chinese; she just needs a fact. Repair the sentence instead: 我是新来的实习生。
 > 不是，我是新来的实习生。|Correct yourself.|2|name|One small word, 来, fixes it. Repairing quickly makes a better impression than apologizing.
-@visitor 前台: 周经理在开会。您跟周经理约好了吗？|周经理 is in a meeting. Do you have an appointment?
+@visitor 前台: 周经理在开会。您跟周经理约好了吗？|Manager Zhou is in a meeting. Do you have an appointment?
 > 约好了，周经理让我九点来。|Say you were told to come at nine.|2|name|让 here means "told me to". It shows that you're expected, which is all she needs to hear.
 > 没有，我今天来上班。|Say no, you start work today.|1|name|The second half helps, but opening with 没有 makes it sound as if you walked in unannounced.
 > 没关系，我可以等。|Offer to wait.|0|wait|Polite, but nobody upstairs knows you've arrived. On day one, say why you're here before you sit down.
-@wait 前台: 那您先坐一会儿吧。……现在九点了，您找周经理有什么事吗？|Have a seat, then. ...It's nine now. What did you want to see 周经理 about?
+@wait 前台: 那您先坐一会儿吧。……现在九点了，您找周经理有什么事吗？|Have a seat, then. ...It's nine now. What did you want to see Manager Zhou about?
 > 我是新来的实习生，今天第一天上班。|Finally explain.|1|name|Exactly the right sentence, ten minutes late. Next time open with it.
 > 没事，我再等等。|Say it's nothing and keep waiting.|0|end-late|没事 tells her there's no reason to call anyone. She'll believe you.
 @name 前台: 欢迎欢迎！您叫什么名字？我看一下。|Welcome! What's your name? Let me check.
 > 我贵姓林，叫林安。|Give your surname with 贵姓.|0|sign|贵 honors the other person, so it only goes in the question 您贵姓？ About yourself just say 我姓林.
 > 我叫林安，双木林，平安的安。|Give your name and explain the characters.|2|sign|双木林 ("two-trees Lin") is how people really identify this surname aloud. It saves her guessing between same-sounding characters.
 > 林安。|Just say your name.|1|sign|She can find you, but a bare name sounds clipped. 我叫林安 costs two syllables and sounds much friendlier.
-@sign 前台: 找到了，林安。请在这儿写一下您的名字。|Found you, 林安. Please write your name here.
+@sign 前台: 找到了，林安。请在这儿写一下您的名字。|Found you, Lin An. Please write your name here.
 > 好的。写中文名字还是英文名字？|Ask which name to write.|2|which|还是 is right for an either/or question, and it's worth asking: this name may end up on your badge.
 > 我不会写。|Say you can't write.|0|which|This sounds as if you can't write at all. Say which part is hard: 这个字我不会写.
 > 好，写好了。|Write it and say it's done.|2|badge|写好了 says the writing is finished and ready to look at. 我写了 would only say that you wrote something.
 @which 前台: 写中文的吧，您的工牌上也是中文名字。|The Chinese one. That's what's on your badge too.
 > 好，写好了，您看一下。|Finish and ask her to check.|2|badge|A verb with 好 means done and ready. 您看一下 politely hands the next step to her.
 > 好，我写了。|Say you wrote.|1|badge|Understandable, but it only reports that some writing took place. For "I'm done", use 写好了.
-@badge 前台: 这是您的工牌。办公室在八楼，电梯在那边。|Here's your badge. The office is on the eighth floor and the lift is over there.
+@badge 前台: 这是您的工牌。办公室在八楼，电梯在那边。|Here's your badge. The office is on the eighth floor and the elevator is over there.
 > 谢谢您！请问您贵姓？|Thank her and ask her surname.|2|end-good|Now 贵姓 is in the right place. You'll walk past this desk every day, so it's worth knowing who sits there.
 > 八楼，对吗？谢谢！|Repeat the floor to check.|2|end-ok|Repeating a number back is a good habit in a new building. 对吗 makes it a quick check, not a doubt.
 > 好，再见。|Say bye.|1|end-ok|Fine, but she has just set you up for the day. A 谢谢 belongs here.
-@end-good! 前台: 我姓吴，叫我小吴就行。快上去吧，周经理在等您！|I'm Wu. Just call me 小吴. Go on up, 周经理 is expecting you!|You reach the eighth floor on time and already know one colleague by name.
+@end-good! 前台: 我姓吴，叫我小吴就行。快上去吧，周经理在等您！|I'm Wu. Just call me Xiao Wu. Go on up, Manager Zhou is expecting you!|You reach the eighth floor on time and already know one colleague by name.
 @end-ok! 前台: 八楼，别走错了。快九点了，快上去吧！|Eighth floor, don't get lost. It's nearly nine, up you go!|You get upstairs on time. You still don't know the receptionist's name, but there's always tomorrow.
-@end-late! 周经理: 林安？你怎么坐在这儿？我们等了你半个小时！|林安? Why are you sitting here? We've been waiting half an hour for you!|You were in the building early but arrived late, because nobody knew who you were.
+@end-late! 周经理: 林安？你怎么坐在这儿？我们等了你半个小时！|Lin An? Why are you sitting here? We've been waiting half an hour for you!|You were in the building early but arrived late, because nobody knew who you were.
 
 # s-p2-cards
 title: 名片和微信|Cards and WeChat
@@ -54,7 +54,7 @@ goal: Swap contact details so that she'll still know who you are next month.
 words: 名片|business card, 扫|to scan, 加微信|to add on WeChat, 酒店|hotel
 hint: Take the card with both hands and read it before you put it away. The title on it tells you what to call her.
 @start 客户: 你好，我姓赵。这是我的名片。|Hello, my surname is Zhao. Here's my card.
-> 谢谢，赵敏！|Read the card and use her full name.|0|intro|You did read it, but a full name with no title sounds like a teacher calling the register. With a client, use surname plus title: 赵经理.
+> 谢谢，赵敏！|Read the card and use her full name.|0|intro|You did read it, but a full name with no title sounds like a teacher taking attendance. With a client, use surname plus title: 赵经理.
 > 谢谢。|Thank her and pocket the card.|0|pocket|One word, and the card is gone. Pausing to read it is how you show interest in the person, and it tells you how to address her.
 > 赵经理，您好！我叫林安，是这儿的实习生。|Read the card, greet her by title, and introduce yourself.|2|intro|Surname plus title straight off the card, and 您 for a client. You've also given her your own name without being asked.
 @pocket 客户: 你知道我们公司是做什么的吗？|Do you know what our company does?
@@ -73,8 +73,8 @@ hint: Take the card with both hands and read it before you put it away. The titl
 > 我的名片没有了。|Say your cards are gone.|1|scan|没有了 means you had some and ran out. For "I don't have any yet", say 我还没有名片. She offers WeChat herself.
 @nocard 客户: 那以后有事，我怎么找你呢？|Then how do I reach you if something comes up?
 > 您可以加我的微信。|Offer your WeChat.|2|scan|Good recovery: 可以 makes it an offer, not an order.
-> 您给公司打电话吧。|Tell her to ring the company.|0|end-phone|It sounds as if you don't want to be contacted. A client expects a direct line to someone she's just met.
-@scan 客户: 好，加微信！你扫我，还是我扫你？|OK, WeChat! Will you scan me, or shall I scan you?
+> 您给公司打电话吧。|Tell her to call the company.|0|end-phone|It sounds as if you don't want to be contacted. A client expects a direct line to someone she's just met.
+@scan 客户: 好，加微信！你扫我，还是我扫你？|OK, WeChat! Will you scan me, or should I scan you?
 > 给我你的微信。|Tell her to hand over her WeChat.|0|label|An order, and 你 instead of 您. Try 我扫您吧.
 > 我扫您吧。|Offer to scan hers.|2|label|Many people think it's courteous for the younger person or the host to do the scanning. 吧 makes it an offer.
 > 都可以。|Say either is fine.|1|label|Friendly, but now you're both holding out a phone. When someone offers a choice, choosing is the helpful thing to do.
@@ -82,9 +82,9 @@ hint: Take the card with both hands and read it before you put it away. The titl
 > 是我。我现在给您发一下我的名字和公司。|Say yes and send your real name and company.|2|end-good|This is the step learners forget. Sending 新月家居林安 as your first message lets her label the contact properly.
 > 是的，我很喜欢猫。|Say you like cats.|1|end-cat|Charming, but next month she'll be scrolling past a cat and wondering who it is. Send your name and company too.
 > 对，是我。|Just confirm.|1|end-cat|Correct, but she still has only "Kitten" on her phone. The first message should be your name and company.
-@end-good! 客户: 收到了：新月家居，林安。好，下个星期我找你！|Got it: Xinyue Home, 林安. Great, I'll be in touch next week!|She has your name, your company and a reason to remember you.
+@end-good! 客户: 收到了：新月家居，林安。好，下个星期我找你！|Got it: Xinyue Home, Lin An. Great, I'll be in touch next week!|She has your name, your company and a reason to remember you.
 @end-cat! 客户: 好的，小猫，再见！|OK, Kitten, bye!|You're connected, but not labelled. Two weeks later she messages 周经理 instead, because she can't find you.
-@end-phone! 客户: 打电话？好吧……那我还是找周经理。|Ring? All right... I'll just go through 周经理, then.|She leaves without your details, and you've lost your first contact.
+@end-phone! 客户: 打电话？好吧……那我还是找周经理。|Call? All right... I'll just go through Manager Zhou, then.|She leaves without your details, and you've lost your first contact.
 
 # s-p2-lunch
 title: 一起吃午饭吧|Come for lunch
@@ -96,15 +96,15 @@ background: It's noon in your first week. 刘杰, who is from Chengdu, stops at 
 goal: Accept or turn down lunch in a way that gets you invited again.
 words: 四川菜|Sichuan food, 辣|spicy, 转|to transfer money, 带饭|to bring lunch from home
 hint: A first invitation is about getting to know you, not about food. If you say no, give a reason and mention next time.
-@start 刘杰: 林安，十二点了，一起去吃饭吧！|林安, it's twelve. Come and have lunch!
+@start 刘杰: 林安，十二点了，一起去吃饭吧！|Lin An, it's twelve. Come and have lunch!
 > 不去。|Say you're not going.|0|refuse|Grammatical, but with no reason and no softener it sounds as if you don't want his company. 不好意思 plus a reason changes everything.
-> 好啊！去哪儿吃？|Accept and ask where.|2|where|好啊 sounds much keener than a flat 好. The 啊 carries the enthusiasm.
+> 好啊！去哪儿吃？|Accept and ask where.|2|where|好啊 sounds much warmer than a flat 好. The 啊 carries the enthusiasm.
 > 好，你等我十分钟，可以吗？|Accept, but ask for ten minutes.|2|wait|You say yes first and then add the condition, so he never hears a no.
 @refuse 刘杰: 啊？你不饿吗？大家都去。|Oh? Aren't you hungry? Everyone's going.
 > 不好意思，我今天带饭了。下次一起去吧！|Explain that you brought lunch, and suggest next time.|2|bring|Now he has a reason and a next time. That's a polite no in two short sentences.
 > 我喜欢一个人吃饭。|Say you like eating alone.|0|alone|Perhaps true, but as an answer to "everyone's going" it turns down the whole team, not just today's lunch.
 > 那好吧，我也去。|Change your mind.|1|where|那好吧 sounds like giving in. 好，那我也去！ has the same meaning with a better mood.
-@alone 刘杰: 哦……那我给你买一杯咖啡回来，好吗？|Oh... shall I bring you back a coffee, then?
+@alone 刘杰: 哦……那我给你买一杯咖啡回来，好吗？|Oh... should I bring you back a coffee, then?
 > 谢谢你！明天我跟你们一起去。|Thank him, and say you'll join them tomorrow.|2|end-good|He's still being friendly, and you've finally met him halfway. 跟你们一起 says that you want their company too.
 > 不用。|Say no need.|0|end-alone|不用 on its own is brisk, and it's the second offer you've turned down in a minute. At least add 谢谢你.
 @bring 刘杰: 带饭了？没关系，拿上你的饭，一起吃！|You brought lunch? No problem, bring it along and sit with us!
@@ -127,7 +127,7 @@ hint: A first invitation is about getting to know you, not about food. If you sa
 @table 刘杰: 来，多吃一点儿！在这儿工作，感觉怎么样？|Eat up! How are you finding it here?
 > 都很好。|Say it's all good.|1|pay|Safe, but it gives him nothing to pick up on. Add one real detail and you'll have a conversation.
 > 挺好的，就是开会的时候，有些话我听不懂。|Say it's good, but you don't follow everything in meetings.|2|pay|挺好的，就是…… is how people mention a small problem without complaining. He may well offer to help.
-> 工作太多了，周经理话也太多。|Complain about the work and 周经理.|0|pay|A complaint about the boss in your first week puts 刘杰 in an awkward spot. Get to know him first.
+> 工作太多了，周经理话也太多。|Complain about the work and Manager Zhou.|0|pay|A complaint about the boss in your first week puts 刘杰 in an awkward spot. Get to know him first.
 @pay 刘杰: 吃好了吗？今天的菜我请！|Finished? Today's food is on me!
 > 好。|Just say OK.|0|end-meh|He's treating you, and 好 doesn't even thank him. Add 谢谢，下次我请你.
 > 谢谢你！下次我请你。|Thank him and offer to pay next time.|2|end-good|This is the usual exchange between colleagues: accept gracefully, then take your turn. Do follow through.
@@ -153,25 +153,25 @@ hint: Phone numbers are read out one digit at a time, and 1 is usually said yāo
 @start 供应商: 喂，你好！是新月家居吗？|Hello! Is that Xinyue Home?
 > 我是林安。|Say who you are.|1|ask|She asked about the company, so confirm that first: 是的，您好！ Your name can come after.
 > 是的，您好！请问您找哪位？|Confirm and ask who they'd like to speak to.|2|ask|哪位 is the polite "who" for the phone. Company first, then a question: just what a caller hopes for.
-> 是。你是谁？|Say yes and ask who it is.|0|sharp|On the phone 你是谁 sounds suspicious, as if she'd rung you at midnight. Use 请问您是哪位？
-@sharp 供应商: 我……我是宁波工厂的，我姓孙。刘杰在吗？|I'm... I'm from the factory in Ningbo. My name's Sun. Is 刘杰 there?
+> 是。你是谁？|Say yes and ask who it is.|0|sharp|On the phone 你是谁 sounds suspicious, as if she'd called you at midnight. Use 请问您是哪位？
+@sharp 供应商: 我……我是宁波工厂的，我姓孙。刘杰在吗？|I'm... I'm from the factory in Ningbo. My name's Sun. Is Liu Jie there?
 > 孙女士，您好！刘杰现在不在，他在开会。|Greet her properly and say he's in a meeting.|2|mobile|Using her name right away repairs the cold start. 在开会 also tells her why he can't come to the phone.
-> 他不在。|Say he's not here.|0|mobile|Two facts missing: when he'll be back, and what you can do. No wonder she asks for his mobile.
-@ask 供应商: 我找刘杰，他在吗？|I'm looking for 刘杰. Is he in?
+> 他不在。|Say he's not here.|0|mobile|Two facts missing: when he'll be back, and what you can do. No wonder she asks for his cell number.
+@ask 供应商: 我找刘杰，他在吗？|I'm looking for Liu Jie. Is he in?
 > 他不在。|Say he's not here.|0|when|True, but it ends the conversation. Add where he is, or what you can do: 他在开会，您是哪位？
 > 不好意思，他在开会。请问您是哪位？|Say he's in a meeting and ask who's calling.|2|caller|Apology, reason, question. The order feels natural, and 哪位 keeps it polite.
 > 他是在的，可是你不能跟他说话。|Say he's here but she can't talk to him.|0|caller|It sounds as if he's refusing to speak to her. A short reason, 他在开会, is all you need.
 @when 供应商: 那他什么时候回来？|So when will he be back?
 > 他三点开完会。请问您是哪位？|Say the meeting ends at three, and ask who's calling.|2|caller|开完会 is "finish the meeting", with 完 inside the verb phrase. A real time is far better than "later".
 > 我不知道。|Say you don't know.|0|caller|If you don't know, offer something: 我不太清楚，我让他给您打电话，好吗？
-@caller 供应商: 我姓孙，是宁波工厂的。我有急事，你能给我他的手机号吗？|My name's Sun, from the Ningbo factory. It's urgent. Can you give me his mobile number?
-> 可以，我找一下，您等等。|Agree to give it.|0|gave|She's probably genuine, but it's his private number and you can't see who's calling. Offer to have him ring back.
+@caller 供应商: 我姓孙，是宁波工厂的。我有急事，你能给我他的手机号吗？|My name's Sun, from the Ningbo factory. It's urgent. Can you give me his cell number?
+> 可以，我找一下，您等等。|Agree to give it.|0|gave|She's probably genuine, but it's his private number and you can't see who's calling. Offer to have him call back.
 > 不可以。|Refuse.|0|number|The right decision with the wrong tone. Say what you can do: 我让他给您打电话，好吗？
-> 对不起，这个我不能给您。我让他给您打电话，好吗？|Decline politely and offer a call back.|2|number|You protect his privacy and still move her problem forward. 让 is right: you'll get him to ring her.
-@mobile 供应商: 我有急事，你能给我他的手机号吗？|It's urgent. Can you give me his mobile number?
+> 对不起，这个我不能给您。我让他给您打电话，好吗？|Decline politely and offer a call back.|2|number|You protect his privacy and still move her problem forward. 让 is right: you'll get him to call her.
+@mobile 供应商: 我有急事，你能给我他的手机号吗？|It's urgent. Can you give me his cell number?
 > 不好意思，手机号我不能给您。我让他三点给您打电话，好吗？|Decline, and offer a call at three.|2|number|A clear no with a clear time attached. 三点 makes the offer believable.
 > 好，我找一下。|Say you'll look for it.|0|gave|Helpful, but it isn't yours to give. Companies generally pass on messages, not private numbers.
-@gave 供应商: 谢谢！……他的手机没人接。你还是让他找我吧。|Thanks! ...No one's answering his mobile. You'd better get him to contact me.
+@gave 供应商: 谢谢！……他的手机没人接。你还是让他找我吧。|Thanks! ...No one's answering his cell. You'd better get him to contact me.
 > 好的，他开完会就给您打。您的电话是多少？|Promise a call back and ask for her number.|2|number|开完会就 means "as soon as the meeting's over". You're back where you could have been a minute ago.
 > 好的，再见！|Agree and hang up.|0|end-lost|You have no number and no message. Before you hang up, always ask 您的电话是多少？
 @number 供应商: 他有我们公司的电话。我的分机号是八零幺七。|He has our company number. My extension is 8-0-1-7.
@@ -188,10 +188,10 @@ hint: Phone numbers are read out one digit at a time, and 1 is usually said yāo
 @fix 供应商: 不是明天，是今天晚上！|Not tomorrow. Tonight!
 > 知道了，知道了。|Say you know.|0|end-wrong|Said twice, 知道了 sounds impatient, and she still hasn't heard you say the right day.
 > 对不起，是今天晚上到。我现在就去告诉他。|Say the right day and act on it.|2|end-good|You say the correct version aloud, so she can relax. 现在就 shows you've understood the hurry.
-@end-good! 供应商: 对，太谢谢你了！你叫什么名字？林安？好，再见！|That's it, thank you so much! What's your name? 林安? Lovely, goodbye!|刘杰 gets a clear note: who, which extension, and tonight. The delivery is met at the door.
-@end-ok! 供应商: 好……那麻烦你了，再见。|OK... thanks for your trouble. Bye.|You pass on the right message, but she rings again an hour later to make sure.
-@end-wrong! 刘杰: 林安，你写的是明天！货昨天晚上就到了，没人在！|林安, your note said tomorrow! The goods came last night and nobody was there!|One wrong word on a note cost the factory a wasted trip.
-@end-lost! 刘杰: 有人找我？谁啊？电话是多少？|Somebody rang? Who? What's the number?|You can answer none of his questions. Name, number, message: get all three before you hang up.
+@end-good! 供应商: 对，太谢谢你了！你叫什么名字？林安？好，再见！|That's it, thank you so much! What's your name? Lin An? Great, goodbye!|刘杰 gets a clear note: who, which extension, and tonight. The delivery is met at the door.
+@end-ok! 供应商: 好……那麻烦你了，再见。|OK... thanks for your trouble. Bye.|You pass on the right message, but she calls again an hour later to make sure.
+@end-wrong! 刘杰: 林安，你写的是明天！货昨天晚上就到了，没人在！|Lin An, your note said tomorrow! The goods came last night and nobody was there!|One wrong word on a note cost the factory a wasted trip.
+@end-lost! 刘杰: 有人找我？谁啊？电话是多少？|Somebody called? Who? What's the number?|You can answer none of his questions. Name, number, message: get all three before you hang up.
 
 # s-p2-term
 title: “打样”是什么意思？|What does "dǎyàng" mean?
@@ -200,7 +200,7 @@ cat: professional
 level: 3
 npc: 刘杰
 background: 刘杰 is handing you a small job with the factory, and the most important word in his sentence is one you've never heard at work.
-goal: Find out what 打样 means and prove you understood before you ring the factory.
+goal: Find out what 打样 means and prove you understood before you call the factory.
 words: 打样|to make a trial sample, 打烊|(of a shop) to close for the day, 样品|sample, 批|batch
 hint: Say exactly which word you don't know. "I don't understand" makes people start again from the beginning.
 @start 刘杰: 这个杯子下周先打样。你跟工厂说一声，没问题吧？|This cup goes to dǎyàng next week. Let the factory know, all right?
@@ -212,8 +212,8 @@ hint: Say exactly which word you don't know. "I don't understand" makes people s
 > 其实我没听懂“打样”这个词，你能给我解释一下吗？|Admit it and ask him to explain.|2|explain|其实 is the graceful way to take something back. Better thirty seconds late than after the phone call.
 @closed 刘杰: 哈哈，那是“打烊”，商店晚上关门！声音一样，字不一样。|Ha, that's the other dǎyàng, when a shop closes for the night! Same sound, different character.
 > 原来是两个词啊！那我们说的“打样”呢？|Say you see, and ask about the one you need.|2|explain|原来 marks the moment something becomes clear. You laugh it off and get straight back to the job.
-> 中文太难了！|Say Chinese is too hard.|1|explain|Everyone sympathises, but you still don't know what to tell the factory. Follow up with the question.
-@whole 刘杰: 啊？哪儿没听懂？要不要我从头再说一遍？|Oh? Which bit? Shall I go through it all again?
+> 中文太难了！|Say Chinese is too hard.|1|explain|Everyone sympathizes, but you still don't know what to tell the factory. Follow up with the question.
+@whole 刘杰: 啊？哪儿没听懂？要不要我从头再说一遍？|Oh? Which part? Should I go through it all again?
 > 都没听懂。|Say you didn't understand any of it.|0|explain|Not true: you understood the cup, next week and the factory. Saying so makes people switch to very simple Chinese with you.
 > 不用，就是“打样”这个词我没学过。|Say it's just the one word.|2|explain|就是……没学过 narrows the problem down to something he can fix in ten seconds.
 @explain 刘杰: 就是工厂先做一两个给我们看看，没问题了，再多做。|The factory makes one or two for us to look at first. If they're fine, they make more.
@@ -234,8 +234,8 @@ hint: Say exactly which word you don't know. "I don't understand" makes people s
 > 谢谢你！我把不懂的词记下来，下班以前一起问你，行吗？|Suggest collecting words and asking once a day.|2|end-best|You take up his offer and respect his time as well. Overworked colleagues remember that.
 > 好，我记在本子上了。以后可能还要麻烦你。|Note it down and say you may bother him again.|2|end-good|麻烦你 is a polite way to thank someone in advance. Writing it down shows he won't have to explain it twice.
 @end-best! 刘杰: 行啊，每天五分钟，没问题！|Sure, five minutes a day, no problem!|The factory gets the right instruction, and you now have a daily five-minute lesson in office Chinese.
-@end-good! 刘杰: 没事儿！我刚来上海的时候，也有很多话听不懂。|Don't worry! When I first came to Shanghai, there was plenty I didn't understand either.|You ring the factory, say 打样 with confidence, and they understand at once.
-@end-ok! 刘杰: 哦，我尽量吧。那你快给工厂打电话。|Oh, I'll try. Go on, ring the factory.|You know the word now. He's a bit less keen to explain the next one.
+@end-good! 刘杰: 没事儿！我刚来上海的时候，也有很多话听不懂。|Don't worry! When I first came to Shanghai, there was plenty I didn't understand either.|You call the factory, say 打样 with confidence, and they understand at once.
+@end-ok! 刘杰: 哦，我尽量吧。那你快给工厂打电话。|Oh, I'll try. Go on, call the factory.|You know the word now. He's a bit less keen to explain the next one.
 
 # s-p2-leave
 title: 跟经理请假|Asking for time off
@@ -254,29 +254,29 @@ hint: You ask leave 跟 or 向 someone. Give the day, the reason and a plan for 
 @notice 周经理: 不来？你是来请假的，还是来通知我的？|Won't be in? Are you asking me, or informing me?
 > 对不起，是来请假的。我星期五下午得去办签证。|Apologize, ask properly and give the reason.|2|cover|You answer the question head-on and supply the missing reason. 得 (děi) shows you have no choice about it.
 > 我已经约好了，不能改。|Say it's booked and can't be changed.|0|rules|It may be true, but it still isn't a request. You've answered "asking or telling?" with "telling".
-@rules 周经理: 公司有规定，请假要提前两天申请。没有批，就不能走。|There are rules. Leave must be requested two days ahead, and you can't go until it's approved.
+@rules 周经理: 公司有规定，请假要提前两天申请。没批就不能走。|There are rules. Leave must be requested two days ahead, and you can't go until it's approved.
 > 对不起，是我没说清楚。我想申请星期五下午的假，去办签证。|Apologize and make a proper request.|2|cover|没说清楚 takes the blame for the wording. Now there's a day, a reason and the verb 申请.
-> 可是别的公司没有这个规定。|Say other companies don't have this rule.|0|cover|You don't know that, and it doesn't help your case. Rules about advance notice are common almost everywhere.
+> 可是我得去办签证啊！别的公司都没有这个规定。|Protest that you have to get your visa, and that other companies don't have this rule.|0|cover|You don't know that about other companies, and it doesn't help your case. Rules about advance notice are common almost everywhere.
 @when 周经理: 哪天？什么原因？|Which day? What for?
 > 星期五下午，我约了两点去办签证。|Friday afternoon: a visa appointment at two.|2|cover|Day, time and reason in one short sentence. Most managers ask for nothing more.
 > 星期五，我有点儿私事。|Friday, for something personal.|1|private|私事 is perfectly acceptable, but when your reason is as good as a visa, saying so makes the answer easy.
 > 星期五，我有一点儿累。|Friday, because you're a bit tired.|0|tired|It isn't the real reason, and it worries 周经理 about something else. Say what you're actually doing.
-@private 周经理: 私事可以不说。不过星期五要交报告，你没忘吧？|You needn't tell me about it. But the report's due on Friday. You haven't forgotten?
+@private 周经理: 私事可以不说。不过星期五要交报告，你没忘吧？|You don't have to tell me about it. But the report's due on Friday. You haven't forgotten?
 > 哎呀，我忘了。|Admit you forgot.|0|handover|Honest, but now both the leave and the report are a problem. Follow it at once with a plan.
 > 没忘。我星期四下班以前就交给您。|Say you'll hand it in by Thursday evening.|2|system|就 stresses that it's early. You've turned the obstacle into a reason to say yes.
-@tired 周经理: 累？是工作太多，还是身体不舒服？|Tired? Too much work, or are you ill?
+@tired 周经理: 累？是工作太多，还是身体不舒服？|Tired? Too much work, or are you sick?
 > 都不是。其实是要去办签证，我应该直接说。|Say neither, it's your visa, and you should have said so.|2|cover|其实 corrects the record, and admitting it is disarming. 周经理 values directness.
 > 我就是想休息半天。|Say you just want half a day's rest.|1|handover|You're allowed to want that, but on the day a report is due it's a weak case, and it isn't even the true one.
 @cover 周经理: 办签证是大事，当然要去。那你的工作怎么办？|A visa matters, of course you must go. What about your work?
 > 我晚上回家再做。|Say you'll do it at home that evening.|1|system|Willing, but the client needs an answer during Friday afternoon. Think about who's waiting, not only about the hours.
 > 没关系，那天没什么事。|Say there's nothing much that day.|0|handover|There's a report due, and 周经理 knows it. 没关系 is also odd here: it's what you say to someone who has apologized.
-> 报告我星期四交。星期五下午的电话，刘杰说可以帮我接。|Report on Thursday; 刘杰 has agreed to take your calls.|2|system|You asked 刘杰 before you came in. A plan that's already arranged is almost impossible to refuse.
-@handover 周经理: 星期五下午客户会打电话来问报告。谁接？|The client will ring about the report on Friday afternoon. Who's going to answer?
-> 让刘杰接吧。|Say 刘杰 can do it.|0|end-partial|Have you asked him? Volunteering a colleague, especially one who's already overworked, isn't yours to do.
-> 我先去跟刘杰商量一下，再来告诉您，行吗？|Offer to talk to 刘杰 and come back.|2|system|You fix it properly instead of guessing. 商量 shows you'll ask him, not tell him.
+> 报告我星期四交。星期五下午的电话，刘杰说可以帮我接。|Report on Thursday; Liu Jie has agreed to take your calls.|2|system|You asked 刘杰 before you came in. A plan that's already arranged is almost impossible to refuse.
+@handover 周经理: 星期五下午客户会打电话来问报告。谁接？|The client will call about the report on Friday afternoon. Who's going to answer?
+> 让刘杰接吧。|Say Liu Jie can do it.|0|end-partial|Have you asked him? Volunteering a colleague, especially one who's already overworked, isn't yours to do.
+> 我先去跟刘杰商量一下，再来告诉您，行吗？|Offer to talk to Liu Jie and come back.|2|system|You fix it properly instead of guessing. 商量 shows you'll ask him, not tell him.
 @system 周经理: 好。你在系统里申请了吗？|Good. Have you put in the request online?
 > 还要申请吗？|Ask if you really have to.|1|end-ok|A fair question, but 还要……吗 sounds as if it's one chore too many. Try 还没有，我现在就去申请.
-> 还没有，我现在就去。谢谢周经理！|Say not yet, you'll do it now, and thank 周经理.|2|end-good|A direct answer, an immediate action and thanks. The conversation is over in a minute.
+> 还没有，我现在就去。谢谢周经理！|Say not yet, you'll do it now, and thank Manager Zhou.|2|end-good|A direct answer, an immediate action and thanks. The conversation is over in a minute.
 @end-good! 周经理: 去吧，我今天就批。星期五早点儿去，那儿人多。|Go ahead, I'll approve it today. Get there early on Friday, it's always busy.|Friday afternoon is yours, the report is safe, and 周经理 has even given you a tip.
 @end-ok! 周经理: 当然。你不申请，我怎么批？|Of course. How can I approve it if you don't apply?|You'll get the afternoon off once the form is in. Do it before you forget.
 @end-partial! 周经理: 你问过他了吗？先去问他，再来找我。|Have you asked him? Ask him first, then come back to me.|No approval yet. You leave with an awkward errand: asking 刘杰 for a favor you've already promised.
@@ -296,9 +296,9 @@ hint: Chinese counts in units of ten thousand: 一万五 is 15,000 and 十五万
 > 周经理，对不起，保温杯的数字我写错了。|Say at once that the number is wrong.|2|where|Direct and specific, with 我 as the one responsible. Early bad news is much easier to forgive.
 > 那个表……好像有一点儿问题。|Hint that there may be a problem.|1|vague|好像 and 一点儿 soften it so much that it sounds like someone else's problem. Say what's wrong, and that you did it.
 @praise 周经理: 十五万个，是上个月的十倍。我下午开会要告诉总经理。|150,000, ten times last month. I'm going to tell the general manager at this afternoon's meeting.
-> 请等一下！这个数字不对，是我写错了。|Stop 周经理 and own up.|2|where|Interrupting your manager is fine when it saves her from repeating a mistake in front of the general manager.
+> 请等一下！这个数字不对，是我写错了。|Stop Manager Zhou and own up.|2|where|Interrupting your manager is fine when it saves her from repeating a mistake in front of the general manager.
 > 嗯……好的。|Say OK.|0|record|You saw the danger and stepped aside. There's one more chance, but it'll be harder to take.
-@record 周经理: 对了，店里的记录你也发给我，我放在报告里。|Oh, and send me the shop's records too. I'll put them in the report.
+@record 周经理: 对了，店里的记录你也发给我，我放在报告里。|Oh, and send me the store's records too. I'll put them in the report.
 > 对不起，记录上是一万五。表里的数字是我写错了。|Confess: the records say 15,000.|2|cause|Later than it should have been, but still before the meeting. The records would have told 周经理 anyway.
 > 好，我马上发。|Say you'll send them right away.|0|end-bad|Now both numbers are on their way to the general manager, and they don't match.
 @vague 周经理: “好像”？到底哪儿有问题？|"Seems"? What exactly is wrong?
@@ -315,7 +315,7 @@ hint: Chinese counts in units of ten thousand: 一万五 is 15,000 and 十五万
 > 我现在就去查，五分钟以后告诉您。|Offer to check and be back in five minutes.|2|cause|Better than another guess. A short, definite time shows you're in control of it.
 > 我记得是一万五千多。|Say you remember it as 15,000-odd.|0|cause|多 is still a guess. When accuracy is the problem, memory isn't good enough.
 @cause 周经理: 怎么会写错呢？|How did that happen?
-> 因为刘杰说得太快了。|Say 刘杰 spoke too fast.|0|blame|Even if it's true, passing the blame is what 周经理 will remember. You wrote the number and you sent it.
+> 因为刘杰说得太快了。|Say Liu Jie spoke too fast.|0|blame|Even if it's true, passing the blame is what 周经理 will remember. You wrote the number and you sent it.
 > 中文的“万”太难了。|Say 万 is hard.|1|fix|It explains the mistake and most people will smile, but add what you'll do about it, or it's only an excuse.
 > 打电话的时候我听错了，写完也没检查。是我的问题。|Say you misheard and didn't check.|2|fix|Two honest reasons and one clear 是我的问题. There's nothing left for anyone to drag out of you.
 @blame 周经理: 他说得快，你可以请他再说一遍。|If he speaks fast, you can ask him to say it again.
@@ -324,7 +324,7 @@ hint: Chinese counts in units of ten thousand: 一万五 is 15,000 and 十五万
 @fix 周经理: 这个表，你还发给谁了？|Who else did you send it to?
 > 我不记得了。|Say you don't remember.|0|recall|The email will tell you in five seconds. Look before you answer.
 > 还有刘杰和总经理。我已经改好了，您看过以后，我马上再发一次。|Name them, and say the corrected sheet is ready.|2|prevent|You did the repair before you came in. Letting 周经理 look first is wise with a second version.
-> 就您一个人。……哦，还有总经理。|Say only 周经理... oh, and the general manager.|1|prevent|Bad news in small pieces feels worse than bad news at once. Check the list first, then say it all.
+> 就您一个人。……哦，还有总经理。|Say only Manager Zhou... oh, and the general manager.|1|prevent|Bad news in small pieces feels worse than bad news at once. Check the list first, then say it all.
 @recall 周经理: 打开邮件看看，别猜。|Open the email and look. Don't guess.
 > 好。一共三个人：您、刘杰和总经理。我现在就写邮件说清楚。|Check, list everyone and offer to write at once.|2|prevent|一共 shows the list is complete. One clear correction to everybody beats three separate chats.
 > 那我去跟他们说一下。|Say you'll go and tell them.|1|prevent|Good to act, but the wrong number is in writing, so the right one should be too.
@@ -334,7 +334,7 @@ hint: Chinese counts in units of ten thousand: 一万五 is 15,000 and 十五万
 > 以后我会小心的。|Say you'll be careful.|1|end-ok|Polite, and everyone says it. How will you be careful? One concrete step would make it believable.
 @end-good! 周经理: 好。错了马上说，这一点很好。去发吧。|Good. You told me right away, and I appreciate that. Go and send it.|The right number goes out before the meeting, and 周经理 trusts your figures more than before.
 @end-ok! 周经理: 嗯。下次发给别人以前，先给我看看。|Hm. Next time, show me before you send it to anyone.|The number is fixed, but for the next few weeks 周经理 checks everything you send.
-@end-bad! 周经理: 林安，总经理刚才问我，十五万是从哪儿来的。你知道吗？|林安, the general manager has just asked me where 150,000 came from. Do you know?|The mistake came out in front of the general manager, and now it's 周经理's embarrassment as well as yours.
+@end-bad! 周经理: 林安，总经理刚才问我，十五万是从哪儿来的。你知道吗？|Lin An, the general manager has just asked me where 150,000 came from. Do you know?|The mistake came out in front of the general manager, and now it's 周经理's embarrassment as well as yours.
 
 # s-p2-badaudio
 title: 您能听见吗？|Can you hear me?
@@ -344,13 +344,13 @@ level: 3
 npc: 客户
 background: You're on a video call with a client in Guangzhou. The picture keeps freezing and you only catch every third word.
 goal: Finish the call with the right facts and the right meeting time.
-words: 听不清|can't hear clearly, 样品|sample, 寄|to post, 网络|network
+words: 听不清|can't hear clearly, 样品|sample, 寄|to mail, 网络|network
 hint: 听不懂 means you don't understand, 听不见 means there's no sound, and 听不清 means the sound isn't clear. Choose the true one.
-@start 客户: 喂？林安……你们……样品……收到……吗？|Hello? 林安... you... samples... received...?
+@start 客户: 喂？林安……你们……样品……收到……吗？|Hello? Lin An... you... samples... received...?
 > 收到了！|Guess, and say you've received them.|0|guess|You caught 样品 and 收到 and filled in the rest. In business, a guess that sounds like a fact is a promise.
 > 不好意思，我听不懂。|Say you don't understand.|0|help|听不懂 blames your Chinese. The problem is the line: 我听不清.
 > 不好意思，声音不太清楚，您能再说一遍吗？|Say the sound isn't clear, and ask her to repeat.|2|again|You name the real problem and make a specific request. No one is to blame except the network.
-@help 客户: 听不懂？那我找一位会说英语的同事，好吗？|You don't understand? Shall I find a colleague who speaks English?
+@help 客户: 听不懂？那我找一位会说英语的同事，好吗？|You don't understand? Should I find a colleague who speaks English?
 > 不用不用，我听得懂，是网络不好，听不清。|Explain that it's the connection.|2|again|听得懂 and 听不清 side by side make the difference perfectly clear.
 > 不用，请您说慢一点儿。|Ask her to speak more slowly.|1|again|A useful sentence, but slower speech won't mend a bad line. Tell her it's the sound.
 @guess 客户: 已经收到了？那……颜色怎么样？|You've got them already? So... how's the color?
@@ -366,10 +366,10 @@ hint: 听不懂 means you don't understand, 听不见 means there's no sound, an
 @shout 客户: 我说，样品！到了没有？！|I said, the samples! Have they arrived?!
 > 您别生气。|Ask her not to be angry.|0|plan|She's shouting at the network, not at you. 您别生气 suggests a quarrel that isn't happening.
 > 听见了！样品还没到。|Say you heard, and answer.|2|plan|听见了 tells her she can stop shouting, and then she gets her answer.
-@sample 客户: 对！样品到了没有？|Yes! Have the samples arrived?
+@sample 客户: 哎，现在清楚多了。样品到了没有？|Oh, that's much clearer now. Have the samples arrived?
 > 还没有。请问是哪天寄的？|Say not yet, and ask when they were sent.|2|plan|The line's better for a moment, so you use it to get the one fact you need.
 > 没有。|Say no.|1|plan|没有 could mean they never came. 还没有, "not yet", is more accurate and less alarming.
-@plan 客户: 我们昨天寄的，明天能到。那我们后天下午……点再开个会？|We posted them yesterday; they'll be there tomorrow. So shall we talk again the day after, at... o'clock in the afternoon?
+@plan 客户: 我们昨天寄的，明天能到。那我们后天下午……点再开个会？|We mailed them yesterday; they'll be there tomorrow. So should we talk again the day after, at... o'clock in the afternoon?
 > 好的，后天下午见！|Say see you the day after tomorrow.|0|end-late|You agreed to a time you didn't hear. The missing word was the most important one.
 > 后天下午几点？时间我没听清。|Ask about the hour only.|2|time|You repeat what you have and ask for what's missing. She only needs to say one word.
 > 这个时间不清楚。|Say the time isn't clear.|1|time|She may think her plan is unclear. 我没听清时间 makes it plain that it's the sound.
@@ -382,8 +382,8 @@ hint: 听不懂 means you don't understand, 听不见 means there's no sound, an
 > 好好好，知道了。|Say OK, OK, got it.|1|end-ok|好好好 sounds as if you want to be done. Say the time aloud so that she knows you have it.
 @end-good! 客户: 对！那后天下午四点见！|Yes! Then see you at four the day after tomorrow!|Everything important was checked aloud. The samples arrive, and you're both on the call at four.
 @end-ok! 客户: 好，后天见！……喂？喂？|OK, see you then! ...Hello? Hello?|The line drops. You're fairly sure it's four o'clock, but you message her that evening to check.
-@end-late! 客户: 林安，我从四点等到现在。你在哪儿？|林安, I've been waiting since four. Where are you?|You guessed five. Asking "what time?" would have taken two seconds.
-@end-bad! 客户: 林安，快递刚才说，样品还在广州呢。你看的是谁的样品？|林安, the courier's just told me the samples are still in Guangzhou. Whose did you look at?|The truth took ten minutes to come out. She'll double-check whatever you tell her now.
+@end-late! 客户: 林安，我从四点等到现在。你在哪儿？|Lin An, I've been waiting since four. Where are you?|You guessed five. Asking "what time?" would have taken two seconds.
+@end-bad! 客户: 林安，快递刚才说，样品还在广州呢。你看的是谁的样品？|Lin An, the courier's just told me the samples are still in Guangzhou. Whose did you look at?|The truth took ten minutes to come out. She'll double-check whatever you tell her now.
 
 # s-p2-factory
 title: 参观工厂|A factory tour
@@ -391,7 +391,7 @@ place: office
 cat: professional
 level: 3
 npc: 厂长
-background: 周经理 has sent you to Ningbo to see the factory that makes your thermos cups. The factory manager is showing you round himself.
+background: 周经理 has sent you to Ningbo to see the factory that makes your thermos cups. The factory manager is showing you around himself.
 goal: Find out how many they can make and how they check quality, without upsetting your host.
 words: 厂长|factory manager, 车间|workshop, 生产|to produce, 质量|quality, 拍照|to take photos
 hint: You're a guest and a customer at once. Ask before you photograph anything, and ask about facts, not faults.
@@ -454,7 +454,7 @@ background: It's ten to six. 王浩's birthday dinner starts at seven, and 刘�
 goal: Keep your evening without leaving 刘杰 in trouble.
 words: 加班|to work overtime, 改图|to edit pictures, 剩|to be left over, 约|to arrange to meet
 hint: A good no has three parts: an apology, a reason, and something you can offer.
-@start 刘杰: 林安，今天能不能晚点儿走？还有三十张图要改。|林安, could you stay late today? There are thirty pictures still to edit.
+@start 刘杰: 林安，今天能不能晚点儿走？还有三十张图要改。|Lin An, could you stay late today? There are thirty pictures still to edit.
 > 不行，我下班了。|Say no, you've finished work.|0|hurt|You're within your rights, but to a colleague in trouble it lands like a closed door. Add a reason and an offer.
 > 这个……可能有点儿困难。|Say it might be a bit difficult.|1|hint|Many people would hear this as a polite no. Somebody desperate may hear "maybe", so be ready to be clearer.
 > 不好意思，今晚不行，我约了人。这些图什么时候要？|Apologize, say you have plans, and ask about the deadline.|2|deadline|The no is clear, the reason is short, and the question shows that you care about his problem.
@@ -462,12 +462,12 @@ hint: A good no has three parts: an apology, a reason, and something you can off
 > 加油！|Tell him 加油!|0|bye|You mean to cheer him on, but said while putting your coat on, it can sound like "good luck with that".
 > 对不起，我说得太直接了。今天是王浩的生日。这些图什么时候要？|Apologize, explain and ask about the deadline.|2|deadline|太直接了 takes back the tone, not the answer. You can be sorry about how you said no and still mean it.
 @bye 刘杰: ……那你明天早上几点来？|...So what time are you in tomorrow morning?
-> 八点！今天是王浩的生日，明天我早点儿来帮你。|Eight, and explain: it's 王浩's birthday, but you'll come early to help.|2|end-good|Now he knows why you're leaving, and he has something to count on. This would have worked from the start.
+> 八点！今天是王浩的生日，明天我早点儿来帮你。|Eight, and explain: it's Wang Hao's birthday, but you'll come early to help.|2|end-good|Now he knows why you're leaving, and he has something to count on. This would have worked from the start.
 > 跟平时一样，九点。|Nine, as usual.|0|end-cold|He wasn't asking about your schedule. It was his last, indirect request for help.
 @hint 刘杰: 有点儿困难……那就是说，你还能留一会儿？|A bit difficult... so you can stay for a while?
-> 不好意思，其实今晚真的不行，是王浩的生日。|Be clear: you really can't, it's 王浩's birthday.|2|deadline|其实 and 真的 turn the hint into a no, and the reason makes it easy to accept.
+> 不好意思，其实今晚真的不行，是王浩的生日。|Be clear: you really can't, it's Wang Hao's birthday.|2|deadline|其实 and 真的 turn the hint into a no, and the reason makes it easy to accept.
 > 嗯……那好吧。|Give in.|0|stay|You hoped he'd guess. Now he's happy, and you're the one with a problem at seven o'clock.
-@stay 刘杰: 太好了！你先改前面十五张。|Brilliant! You do the first fifteen.
+@stay 刘杰: 太好了！你先改前面十五张。|Great! You do the first fifteen.
 > 行，不过我六点半一定得走，能改几张就改几张。|Agree, but set a time limit.|2|half|能……几张就……几张 means "as many as I can". You've put the limit back before it was too late.
 > 好的。|Just agree.|0|end-tired|Fifteen pictures won't be finished by seven. You've said yes to 刘杰 and no to 王浩, without telling 王浩.
 @deadline 刘杰: 客户明天上午十点就要。我一个人改不完啊。|The client wants them at ten tomorrow morning. I can't finish them on my own.
@@ -487,39 +487,39 @@ hint: A good no has three parts: an apology, a reason, and something you can off
 > 那我再改一会儿吧。|Offer to stay a bit longer.|1|end-tired|Generous, but he's just let you go, and somebody is waiting for you. A limit only works if you keep it.
 > 我明天八点到，先帮你改完这十张。|Promise to finish the ten first thing tomorrow.|2|end-good|改完 promises a result, and 八点 makes it real. Now he can go home soon too.
 > 好，那我走了，辛苦了！|Say you're off and thank him.|1|end-fair|辛苦了 is the right thing to say when you leave first. Offering some help tomorrow would be warmer still.
-@end-good! 刘杰: 太谢谢你了！替我跟王浩说声生日快乐！|Thank you so much! Wish 王浩 a happy birthday from me!|You're at dinner by seven, and the pictures reach the client by ten. 刘杰 knows that when you say no, you mean it, and when you say yes, you mean that too.
+@end-good! 刘杰: 太谢谢你了！替我跟王浩说声生日快乐！|Thank you so much! Wish Wang Hao a happy birthday from me!|You're at dinner by seven, and the pictures reach the client by ten. 刘杰 knows that when you say no, you mean it, and when you say yes, you mean that too.
 @end-fair! 刘杰: 嗯，明天见。玩得开心点儿。|Mm, see you tomorrow. Have fun.|You kept your evening, which is fair. 刘杰 stays until nine, not sure whether you'll help in the morning.
 @end-tired! 王浩: 喂？都八点了，菜都凉了！你在哪儿啊？|Hello? It's eight already and the food's cold! Where are you?|You couldn't say no to one friend, so you let down another. A clear no at ten to six would have been kinder to both.
 @end-cold! 刘杰: ……好，你走吧。|...Right. Off you go, then.|You leave on time. Next month, when you need help with a report, 刘杰 is "a bit busy".
 
 # s-p2-booth
-title: 展会上的第一个客人|First visitor at the stand
+title: 展会上的第一个客人|First visitor at the booth
 place: mall
 cat: professional
 level: 3
 npc: 客人
-background: 新月家居 has a stand at a trade fair. 刘杰 is busy with a big buyer, so you're on your own when a woman stops and picks up a thermos cup.
+background: 新月家居 has a booth at a trade fair. 刘杰 is busy with a big buyer, so you're on your own when a woman stops and picks up a thermos cup.
 goal: Find out who she is, answer honestly, and get her contact details.
 words: 展会|trade fair, 保温杯|thermos cup, 克|gram, 打折|to give a discount
 hint: At a trade fair most visitors buy hundreds or nothing. Find out what kind of customer you have before you talk about price.
-@start 客人: 这个杯子挺好看的。|This cup's rather nice.
+@start 客人: 这个杯子挺好看的。|This cup is really nice.
 > 您要买吗？|Ask if she wants to buy it.|0|push|She's only just picked it up. Straight to buying makes people put things down again.
 > 您好！这是我们的新产品，您可以打开看看。|Say hello and invite her to open it.|2|differ|Something in the hand sells better than a speech. 打开看看 is light and carries no pressure.
-> 您好，您随便看，有问题可以问我。|Tell her to look around and ask if she likes.|1|differ|Polite and relaxed, but at a busy fair she may simply walk on. Give her a reason to stay.
+> 您好，您随便看，有问题可以问我。|Invite her to look around and to ask you if she has any questions.|1|differ|Polite and relaxed, but at a busy fair she may simply walk on. Give her a reason to stay.
 @push 客人: 哦，我就是随便看看。|Oh, I'm only looking.
 > 买一个吧，很便宜的！|Urge her to buy one, it's cheap.|0|shop|That's a market stall, not a trade fair. You still don't know who she is.
-> 没关系，您慢慢看。这个杯子上个月刚出来。|Say take your time, and mention it's new.|2|differ|慢慢看 takes the pressure off, and one small fact gives her something to ask about.
+> 没关系，您慢慢看。这个杯子上个月刚上市。|Say take your time, and mention it's new.|2|differ|慢慢看 takes the pressure off, and one small fact gives her something to ask about.
 @shop 客人: 我不是来买一两个的，我是开店的。|I'm not here to buy one or two. I own stores.
 > 不好意思！请问您的店主要卖什么？|Apologize and ask what her shops sell.|2|need|主要卖什么 is the right question. Now the conversation is about her business, not your cup.
 > 那您买十个？|Suggest ten, then.|0|need|You're still guessing at numbers. Ask about her shop and she'll tell you how many she needs.
 @differ 客人: 它跟别的保温杯有什么不一样？|How is it different from other thermos cups?
 > 它非常好，真的很好。|Say it's very good, really good.|0|proof|好 isn't a difference. Name one thing she can check for herself: weight, hours, size.
 > 它特别轻，只有两百克。您拿一下就知道了。|Say it's very light, only 200 grams, and let her feel it.|2|need|One number and one test she can do in a second. ……就知道了 lets the product make the argument.
-> 您最关心什么？是轻不轻，还是保温时间长不长？|Ask what matters most to her.|2|need|A good question saves you a speech. People listen better when you talk about what they asked for.
+> 您最关心什么？是重量，还是保温时间？|Ask what matters most to her.|2|need|A good question saves you a speech. People listen better when you talk about what they asked for.
 @proof 客人: 每家都说自己的好。到底哪儿好？|Everyone says theirs is good. Good in what way?
-> 质量好。|Say good quality.|0|need|That's still a word every stand uses. Good in what way: lighter, warmer, stronger?
+> 质量好。|Say good quality.|0|need|That's still a word every booth uses. Good in what way: lighter, warmer, stronger?
 > 早上倒的热水，晚上还是热的，而且只有两百克。|Hot from morning to evening, and only 200 grams.|2|need|而且 adds the second point neatly. Everyday pictures like 早上……晚上…… stay in people's heads.
-@need 客人: 我在苏州有三家店，卖厨房用的东西。这个多少钱？|I've got three shops in Suzhou selling kitchen things. How much is this?
+@need 客人: 我在苏州有三家店，卖厨房用的东西。这个多少钱？|I have three shops in Suzhou selling kitchen things. How much is this?
 > 我不知道，我只是实习生。|Say you don't know, you're only an intern.|0|contact|只是实习生 tells her she's wasting her time. Say who does know: 价格我请我同事跟您说.
 > 商店里卖九十九。您要得多，价格可以再谈。|Give the shop price, and say it's open to discussion for a larger order.|2|many|You give her a real number without promising anything. 可以再谈 keeps the door open.
 > 要看您买多少。您大概想要多少个？|Say it depends, and ask how many she wants.|2|many|要看…… is "it depends on". 大概 lets her answer without committing herself.
@@ -527,7 +527,7 @@ hint: At a trade fair most visitors buy hundreds or nothing. Find out what kind 
 > 可以！给您打五折！|Say yes, half price!|0|half|打五折 is 50% off, and it isn't your decision. Learners also mix this up: 打九折 is 10% off, not 90%.
 > 两百个应该可以谈。我请我同事跟您说价格，好吗？|Say it's possible, and offer to fetch your colleague.|2|contact|应该可以谈 is encouraging without being a promise. Knowing what you can't decide is professional.
 @half 客人: 五折？真的？那我现在就要！|Half price? Really? I'll take them right now, then!
-> 真的，没问题！|Say yes, no problem.|0|end-bad|The company would lose money on every cup. A promise at a stand is still a promise.
+> 真的，没问题！|Say yes, no problem.|0|end-bad|The company would lose money on every cup. A promise at a booth is still a promise.
 > 对不起，我说错了。价格我不能决定，我得问我同事。|Apologize: you can't set the price.|2|contact|Embarrassing for ten seconds, but the alternative is embarrassing for the whole company.
 @contact 客人: 你同事现在很忙啊。我还要去看看别的。|Your colleague looks busy right now. And I have other booths to see.
 > 那您一会儿再来吧。|Tell her to come back later.|0|end-lost|At a fair this size, almost nobody comes back. Don't let her go without a way to reach her.
@@ -537,9 +537,9 @@ hint: At a trade fair most visitors buy hundreds or nothing. Find out what kind 
 > 记得住，您放心！|Say of course, don't worry.|1|end-ok|记得住 is the right form, but by five o'clock you'll have met a hundred people. Write it down in front of her.
 > 我写一下：苏州，三家店，两百个保温杯。对吗？|Write it down and read it back.|2|end-good|Three facts, checked aloud. She can see that you listened, and 刘杰 will have what he needs.
 @end-good! 客人: 对，一点儿都没错！那我等你的信息。|Exactly right! I'll wait for your message.|刘杰 sends the price at three. On Monday she orders two hundred, and asks for you by name.
-@end-ok! 客人: 好，有需要我再联系你们。|OK, I'll get in touch if I need anything.|A friendly chat. She may ring, or she may have picked up forty other brochures.
+@end-ok! 客人: 好，有需要我再联系你们。|OK, I'll get in touch if I need anything.|A friendly chat. She may call, or she may have picked up forty other brochures.
 @end-lost! 客人: 好，再说吧。|OK, we'll see.|She doesn't come back. You never found out her name.
-@end-bad! 刘杰: 五折？！林安，这个价格比成本还低，卖一个赔一个！|Half price?! 林安, that's below cost. We'd lose money on every single one!|刘杰 has to run after her and apologize. She's polite about it, and orders from somebody else.
+@end-bad! 刘杰: 五折？！林安，这个价格比成本还低，卖一个赔一个！|Half price?! Lin An, that's below cost. We'd lose money on every single one!|刘杰 has to run after her and apologize. She's polite about it, and orders from somebody else.
 
 # s-p2-disagree
 title: 我有不同的看法|I see it differently
@@ -555,7 +555,7 @@ hint: Ask for the floor, give facts before opinions, and finish with a suggestio
 > 我不同意。|Say you disagree.|0|blunt|Clear and correct, but in front of the whole team it sounds like a challenge. Say that you see it differently and ask to explain.
 > 没意见。|Say you have no objection.|0|silent|You have evidence nobody else has. Staying silent now is not politeness; it leaves your manager uninformed.
 > 周经理，我有一点儿不同的看法，可以说说吗？|Say you see it a little differently, and ask to explain.|2|speak|不同的看法 puts the difference between ideas, not people. Asking permission lets 周经理 stay in charge.
-@silent 周经理: 等等，林安，你上周不是做了一个调查吗？结果怎么样？|Hold on, 林安, didn't you do a survey last week? How did it come out?
+@silent 周经理: 等等，林安，你上周不是做了一个调查吗？结果怎么样？|Hold on, Lin An, didn't you do a survey last week? How did it come out?
 > 还可以。|Say it was OK.|0|vague|A second chance, and you've dodged it. 还可以 tells the room nothing.
 > 结果跟我们想的不太一样，我应该早点儿说的。|Say the results weren't what we expected, and you should have mentioned it.|2|speak|我们想的 is generous: it shares the wrong guess. 应该……的 admits the delay without drama.
 @vague 周经理: “还可以”是什么意思？支持，还是不支持？|What does "OK" mean? Does it support the idea or not?
@@ -586,8 +586,8 @@ hint: Ask for the floor, give facts before opinions, and finish with a suggestio
 > 能不能先别决定，我再去大学附近调查一次？|Suggest waiting while you survey near a university.|2|propose|It slows the decision down without rejecting it, and you're offering to do the work.
 @propose 周经理: 可以，给你三天。要是结果还是一样呢？|All right, you have three days. And if the result's the same?
 > 那就说明我是对的。|Say that proves you're right.|0|end-stiff|Perhaps, but now it's a contest with your manager. Keep it about the customers.
-> 那我把两次的结果放在一起，请您决定。|Say you'll put both results together for 周经理 to decide.|2|end-good|You supply the evidence and leave the choice where it belongs. This is how a junior person can change a senior mind.
-> 那我就听您的。|Say you'll do as 周经理 says.|1|end-ok|Respectful, but it throws away your own evidence. If the data says the same thing twice, it deserves a hearing.
+> 那我把两次的结果放在一起，请您决定。|Say you'll put both results together for Manager Zhou to decide.|2|end-good|You supply the evidence and leave the choice where it belongs. This is how a junior person can change a senior mind.
+> 那我就听您的。|Say you'll do as Manager Zhou says.|1|end-ok|Respectful, but it throws away your own evidence. If the data says the same thing twice, it deserves a hearing.
 @end-good! 周经理: 好。下次有不同意见，早点儿说。|Good. Next time you disagree, tell me sooner.|From 周经理 that's high praise. Three days later the plan has two groups of customers, and one of them is yours.
 @end-ok! 周经理: 不用听我的，听数据的。三天以后见。|Don't listen to me, listen to the data. See you in three days.|You get your second survey, and a reminder to trust what you find.
 @end-stiff! 周经理: 先这样吧。下一个问题。|Let's leave it there. Next item.|You may well be right, but the discussion is closed and the plan stays as it was.
@@ -602,7 +602,7 @@ background: You have five minutes in the monthly meeting to present a line chart
 goal: Tell the team what the chart means, with correct numbers.
 words: 销售额|sales (in money), 倍|times, 增加到|to increase to, 整体|overall
 hint: 增加到三倍 and 增加了两倍 describe the same change. 到 gives the final level; 了 gives the amount added.
-@start 周经理: 下面请林安介绍一下上半年的销售情况。|Now 林安 will take us through sales for the first half of the year.
+@start 周经理: 下面请林安介绍一下上半年的销售情况。|Now Lin An will take us through sales for the first half of the year.
 > 大家好，我的中文不太好，请大家原谅。|Apologize for your Chinese.|1|trend|Friendly, but you've told everybody to expect problems. Start with the chart, and let your Chinese speak for itself.
 > 这张图很简单，大家自己看吧。|Say it's simple and they can read it themselves.|0|axis|Then why are you standing there? Even a simple chart needs one sentence on what it shows.
 > 大家好，请看这张图。横的是月份，竖的是销售额，单位是万元。|Explain what each axis shows, with the unit.|2|trend|Axes and unit first: now everybody is reading the same chart. More formally, 横轴 and 纵轴.
@@ -651,7 +651,7 @@ hint: "I don't know" is only half an answer. Add how you'll find out, and by whe
 > 我不知道。|Say you don't know.|0|who|Honest, but it leaves her with the problem. The same fact sounds quite different with 我帮您问一下 behind it.
 @who 客户: 那谁知道呢？|Well, who does?
 > 您可以看看说明。|Suggest reading the instructions.|1|manual|Reasonable if the answer's there. Have you checked? Sending a client to look for something that isn't there is worse than not knowing.
-> 产品部最清楚，我现在就给他们打电话。|Say the product department does, and ring them now.|2|call|You know who knows, which is often all a client needs. 现在就 turns a weak start into good service.
+> 产品部最清楚，我现在就给他们打电话。|Say the product department does, and call them now.|2|call|You know who knows, which is often all a client needs. 现在就 turns a weak start into good service.
 @manual 客户: 就是因为说明上没写，我才问你的。|I'm asking you precisely because the instructions don't say.
 > 那可能就是不行。|Say it probably can't, then.|0|when|Another guess, in the other direction. You could lose a sale over a box that's perfectly washable.
 > 对不起，是我没看清楚。我马上问产品部。|Apologize and ask the product department.|2|call|You take responsibility for sending her the wrong way, and then you do what she needed.
@@ -673,7 +673,7 @@ hint: "I don't know" is only half an answer. Add how you'll find out, and by whe
 > 明白了：盒子可以洗，盖子不行。谢谢！|Repeat both parts.|2|relay|You repeat the contrast exactly. Technical answers often have an "except", and the except is what matters.
 @relay 客户: 问到了吗？|Did you find out?
 > 问到了，可以洗。|Say yes, it's washable.|0|half|You dropped the lid. Half of a true answer can do as much damage as a false one.
-> 问到了。盒子可以放进去，盖子得用手洗，要不会变形。|Say the box can go in, but the lid must be washed by hand or it will warp.|2|second|The rule and the reason together. 要不 here is a natural spoken "otherwise".
+> 问到了。盒子可以放进去，盖子得用手洗，不然会变形。|Say the box can go in, but the lid must be washed by hand or it will warp.|2|second|The rule and the reason together. 不然 is the everyday spoken "otherwise".
 @half 客户: 盖子也可以？我们一天要洗五百个呢。|The lid too? We wash five hundred a day, you know.
 > 不好意思，我没说完：盖子不行，得用手洗。|Say you hadn't finished: the lid has to be hand-washed.|2|second|没说完 is a graceful way to add what you left out. For a cafeteria, this detail decides everything.
 > 应该没事吧。|Say it's probably all right.|0|end-bad|You know it isn't: you've just been told. This is no longer a guess, it's a false statement.
@@ -686,7 +686,7 @@ hint: "I don't know" is only half an answer. Add how you'll find out, and by whe
 > 所以……我们的产品都很安全。|Say your products are all very safe.|0|end-lost|She asked for a report and got an advertisement. Clients notice when the question changes.
 @end-good! 客户: 好。知道就说知道，不知道就去问，我喜欢跟这样的人合作。|Good. You say what you know and ask about what you don't. I like working with people like that.|You answered hardly anything from memory, and she trusts you more than the salesman she met yesterday.
 @end-lost! 客户: 好吧，那我先看看别家的。|All right. I'll have a look at some other suppliers first.|She wasn't put off by the lunch box, but by not getting a clear answer.
-@end-bad! 周经理: 林安，那个客户打电话来了。你是怎么跟她说的？|林安, that client's just rung. What exactly did you tell her?|You said something you couldn't back up. 周经理 sorts it out, and explains which three words an intern should avoid: 肯定, 负责 and 没事.
+@end-bad! 周经理: 林安，那个客户打电话来了。你是怎么跟她说的？|Lin An, that client just called. What exactly did you tell her?|You said something you couldn't back up. 周经理 sorts it out, and explains which three words an intern should avoid: 肯定, 负责 and 没事.
 
 # s-p2-product
 title: 只有三分钟|You've got three minutes
@@ -699,11 +699,11 @@ goal: Give her reasons her customers would care about, and agree on a next step.
 words: 采购|buyer (for a company), 折|to fold, 厘米|centimeter, 广告法|advertising law
 hint: Start with what it does for the user. Company history can wait, and so can the list of colors.
 @start 采购: 我只有三分钟。你们这个箱子有什么特别的？|I've only got three minutes. What's special about this box?
-> 它有三种颜色：白的、蓝的和灰的，还有大号和小号。|List the colors and sizes.|1|why|Accurate, but it's a catalogue. She asked what's special, and plenty of boxes come in blue.
+> 它有三种颜色：白的、蓝的和灰的，还有大号和小号。|List the colors and sizes.|1|why|Accurate, but it's a catalog. She asked what's special, and plenty of boxes come in blue.
 > 您看，不用的时候折起来，只有三厘米厚。|Show her: folded, it's only three centimeters thick.|2|weak|One benefit, one number, and something to look at. It takes five seconds and she already has a picture in her mind.
 > 我们公司是2008年成立的，一开始只有五个人……|Begin with the history of the company.|0|why|Company history is a common way to open a formal presentation, but she's just told you she has three minutes.
 @why 采购: 这些网上都有。顾客为什么要买它？|I can find all that online. Why would a customer buy it?
-> 因为很多年轻人租的房子小，不用的时候可以放在床下面。|Because many young people rent small flats, and it slides under the bed.|2|weak|You describe a person and a problem. A buyer can see her own customers in that sentence.
+> 因为很多年轻人租的房子小，不用的时候可以放在床下面。|Because many young people rent small apartments, and it slides under the bed.|2|weak|You describe a person and a problem. A buyer can see her own customers in that sentence.
 > 因为它又好看又便宜。|Because it's attractive and cheap.|1|weak|又……又…… is neat, but every seller in the building will say the same today. What can only this box do?
 @weak 采购: 能折的箱子我见多了，用几次就坏了。|I've seen plenty of folding boxes. They break after a few uses.
 > 我们的绝对不会坏。|Say yours absolutely won't break.|0|proof|绝对 invites her to prove you wrong. Everything breaks in the end; tell her how long it lasts.
@@ -730,8 +730,8 @@ hint: Start with what it does for the user. Company history can wait, and so can
 > 可是别的公司也这么写。|Say other companies do it too.|0|next|And some of them get fined. A buyer won't risk it for a line on your brochure.
 > 谢谢您提醒，我回去马上请同事改。|Thank her and promise to have it changed.|2|next|She's just saved your company some money. 谢谢您提醒 is the natural response to a useful warning.
 @next 采购: 好，时间差不多了。下一步呢？|Right, time's nearly up. What's the next step?
-> 我明天给您寄两个样品，下周三再联系您，好吗？|Offer two samples tomorrow and a call next Wednesday.|2|end-good|Two small steps with dates. It's easy for her to say yes, and you have a reason to ring.
-> 您要是有兴趣，就给我打电话。|Say ring me if you're interested.|1|end-ok|Polite, but it leaves all the work to the busiest person in the room. Keep the next move in your own hands.
+> 我明天给您寄两个样品，下周三再联系您，好吗？|Offer two samples tomorrow and a call next Wednesday.|2|end-good|Two small steps with dates. It's easy for her to say yes, and you have a reason to call.
+> 您要是有兴趣，就给我打电话。|Say call me if you're interested.|1|end-ok|Polite, but it leaves all the work to the busiest person in the room. Keep the next move in your own hands.
 > 那您今天就订一千个吧！|Suggest she order a thousand today.|0|end-lost|After three minutes and no sample, that's pressure. Buyers have a process; ask what it is.
 @end-good! 采购: 可以。样品要是没问题，我们先在五家店试试。|Fine. If the samples are all right, we'll try it in five shops first.|Three minutes, one real opportunity. The new line, "three seconds to fold", is on the brochure by Friday.
 @end-ok! 采购: 好，介绍我先拿着。|OK, I'll hang on to the brochure.|She liked it, but nothing's been agreed. The brochure goes on a pile with a dozen others.
@@ -743,11 +743,11 @@ place: office
 cat: professional
 level: 4
 npc: 供应商
-background: Five sample cups have arrived from a supplier. Two of them leak, and all of them are darker than the color you agreed on. The supplier rings, sounding cheerful.
+background: Five sample cups have arrived from a supplier. Two of them leak, and all of them are darker than the color you agreed on. The supplier calls, sounding cheerful.
 goal: Get new samples made before anyone starts mass production.
 words: 样品|sample, 漏水|to leak, 生产|to produce, 供应商|supplier
 hint: Say what's wrong, how many, and how you tested it. Facts are easier to accept than feelings.
-@start 供应商: 林安，样品收到了吧？怎么样，不错吧？|林安, you've got the samples? Not bad, are they?
+@start 供应商: 林安，样品收到了吧？怎么样，不错吧？|Lin An, you've got the samples? Not bad, are they?
 > 质量太差了！|Say the quality is terrible.|0|angry|太差了 judges everything at once, including him. He'll defend himself instead of listening.
 > 嗯，还可以。|Say they're all right.|0|fine|You wanted to be nice before the bad news, but he'll take 还可以 as approval.
 > 收到了，谢谢！样子很好看，不过有两个问题想跟您说一下。|Thank him, say they look good, and mention two problems.|2|which|One true compliment, then 不过. The number two tells him this is a list, not a complaint.
@@ -787,8 +787,8 @@ hint: Say what's wrong, how many, and how you tested it. Facts are easier to acc
 @date 供应商: 行。我们马上重做，星期五寄给你们。|Fine. We'll redo them right away and send them on Friday.
 > 好的，谢谢您！|Say OK, thank you.|1|end-ok|Friendly, but one thing's missing: what must not happen before Friday?
 > 谢谢您。我们看过新样品以前，请先不要生产。我发个邮件，把这些写清楚。|Thank him, ask him not to produce until you've approved the samples, and say you'll confirm by email.|2|end-good|The most important sentence of the call. Put in writing, it protects both sides.
-@end-good! 供应商: 没问题，等你们确认了我们再做。谢谢你说得这么清楚！|No problem, we'll wait until you've confirmed. Thanks for being so clear!|The ring was a millimeter too thin. The new samples don't leak, and he now rings you first when he sees a problem.
-@end-ok! 供应商: 不客气！哎，那生产的事，我们先准备着？|You're welcome! So, production: shall we start getting ready?|New samples are coming, but production isn't clearly on hold. You'll have to ring back this afternoon.
+@end-good! 供应商: 没问题，等你们确认了我们再做。谢谢你说得这么清楚！|No problem, we'll wait until you've confirmed. Thanks for being so clear!|The ring was a millimeter too thin. The new samples don't leak, and he now calls you first when he sees a problem.
+@end-ok! 供应商: 不客气！哎，那生产的事，我们先准备着？|You're welcome! So, production: should we start getting ready?|New samples are coming, but production isn't clearly on hold. You'll have to call back this afternoon.
 @end-cheap! 周经理: 便宜了百分之三？退货的已经有百分之二十了。|Three percent cheaper? Twenty percent have already been returned.|You saved a little on every cup, and lost far more on every angry customer.
 @end-bad! 供应商: 好！一千个杯子，下周就给你们送到！|Great! A thousand cups, with you by next week!|They'll arrive on time, in the wrong color, and two in five will leak. You now have a much harder phone call to make.
 
@@ -806,7 +806,7 @@ hint: Don't just ask for less. Offer something in return: a bigger order, faster
 > 好，那就五块五。|Accept 5.5.|0|accept|A first price is an opening, and both sides expect a conversation. Accepting at once also makes the seller wonder if he asked too little.
 > 比我们的预算高一点儿。要是我们订三千个呢？|Say it's slightly over budget, and ask about three thousand.|2|volume|A reason, not a complaint, and then something in return. 要是……呢 invites him to work out a new figure.
 > 太贵了！三块！|Say too expensive: three yuan!|0|low|This may work at a tourist market. Between companies, a number with no reason behind it shows you don't know the costs.
-@accept 销售: 真爽快！那我现在就写合同？|I like a quick decision! Shall I draw up the contract now?
+@accept 销售: 真爽快！那我现在就写合同？|I like a quick decision! Should I draw up the contract now?
 > 好，写吧。|Say go ahead.|0|contract|You haven't asked about quantity, delivery or tax. A contract is the last step, not the second.
 > 先别急。要是订三千个，还能便宜一点儿吗？|Ask him to hold off: would it be cheaper if you ordered three thousand?|2|volume|先别急 stops the contract politely, and the quantity gives him a reason to go lower. Nothing's signed, so nothing's lost.
 @contract 销售: 好嘞！五块五，要多少个？今天能付钱吗？|Right! 5.5 each. How many do you need? Can you pay today?
@@ -872,14 +872,14 @@ hint: In a brainstorm, build before you judge. 在你的想法上再加一点 wo
 > 不行，太普通了。|Say no, too ordinary.|0|shot|You may think it, but in a brainstorm 不行 kills the idea and the next three as well. Say what you'd add.
 > 我喜欢！会越开越长，人越来越困，只有咖啡还是热的。|Say you love it, and add: everyone gets sleepier, but the coffee stays hot.|2|slogan|You keep his idea and make it funnier. 越……越…… does the storytelling for you.
 > 可以，不过三个小时的会，是不是太夸张了？|Say fine, but isn't three hours a bit exaggerated?|1|slogan|A gentle way to question it, but exaggeration is what makes an advertisement funny. This detail can wait.
-@shot 刘杰: ……那你有更好的吗？|...Have you got a better one?
+@shot 刘杰: ……那你有更好的吗？|...Do you have a better one?
 > 现在还没有。|Say not yet.|0|slogan|Honest, and it proves his point. If you turn something down, try to have something to put in its place.
 > 对不起，我不是说你的想法不好。我是想让它更有意思一点儿。|Apologize, and say you want to make it more fun.|2|slogan|不是说……，是想…… separates the idea from the person and turns criticism into a contribution.
 @slogan 周经理: 视频可以。那广告词呢？|The video could work. What about a slogan?
 > “不要再喝冷咖啡了！”|Translate "Never drink cold coffee again!"|0|mum|Correct Chinese, wrong effect. In English it's a promise; in Chinese 不要再……了 is a scolding.
 > “再忙，也有一口热的。”|"However busy you are, there's always a warm sip."|2|choose|再……也…… is a natural frame for a slogan: short, balanced and warm. 一口热的 doesn't even need to name the drink.
-> 我想到一句英文的，大家能不能帮我想想，中文怎么说好？|Say you have one in English, and ask for help with the Chinese.|2|help|Knowing that a slogan can't simply be translated is a professional judgement. It also gets everyone working.
-@mum 刘杰: 哈哈，听着像我妈在说我！|Ha, that sounds like my mom telling me off!
+> 我想到一句英文的，大家能不能帮我想想，中文怎么说好？|Say you have one in English, and ask for help with the Chinese.|2|help|Knowing that a slogan can't simply be translated is a professional judgment. It also gets everyone working.
+@mum 刘杰: 哈哈，听着像我妈在说我！|Ha, that sounds like my mom scolding me!
 > 语法没有错啊。|Say the grammar's right.|0|help|It is right, but nobody buys grammar. When a native speaker laughs, ask what they heard.
 > 那我换一句：“你忙你的，咖啡我来热。”|Try again: "You get on with your work, I'll keep the coffee warm."|2|choose|你忙你的 is what a considerate friend says. You turned the scolding into someone looking after you.
 @help 刘杰: 广告词要短，而且要像平时说的话。|A slogan has to be short, and it has to sound like something people say.
@@ -890,8 +890,8 @@ hint: In a brainstorm, build before you judge. 在你的想法上再加一点 wo
 > 能不能各拍十秒，先看看大家更喜欢哪个？|Suggest ten seconds of each, to see which people prefer.|2|who|各 means "of each". A small test is often cheaper than a long discussion.
 > 先做办公室吧，我们的顾客大部分是上班族。|Suggest the office, since most customers work in one.|2|who|A choice and a reason. Even if they disagree, they now have something to disagree with.
 @who 周经理: 行。那谁来写第一稿？|Fine. Who's writing the first draft?
-> 刘杰写吧，他中文比我好。|Suggest 刘杰, because his Chinese is better.|0|end-dump|It's meant as a compliment, but 刘杰 hears "more work". Offer to write, and ask him to check it.
-> 我来写，星期三给大家看。中文请刘杰帮我改改，行吗？|Volunteer for Wednesday, and ask 刘杰 to polish the Chinese.|2|end-good|我来 is the phrase for stepping forward. You ask for a small, clear favor, and he can say no.
+> 刘杰写吧，他中文比我好。|Suggest Liu Jie, because his Chinese is better.|0|end-dump|It's meant as a compliment, but 刘杰 hears "more work". Offer to write, and ask him to check it.
+> 我来写，星期三给大家看。中文请刘杰帮我改改，行吗？|Volunteer for Wednesday, and ask Liu Jie to polish the Chinese.|2|end-good|我来 is the phrase for stepping forward. You ask for a small, clear favor, and he can say no.
 > 我可以试试。|Say you can give it a try.|1|end-ok|Modest and willing, but 周经理 still needs a date. Add 星期三以前给您.
 @end-good! 刘杰: 没问题，这个忙我一定帮！|No problem, that's a favor I'm happy to do!|Your draft is on the table on Wednesday. The best line in it began as 刘杰's joke, and you say so.
 @end-ok! 周经理: 好，那你试试。什么时候给我？|Good, you try it. When will I have it?|The job's yours, once you've supplied the date 周经理 was waiting for.
@@ -907,11 +907,11 @@ background: Another intern presents to 周经理 tomorrow morning. Her slides ar
 goal: Help her improve the slides without doing them for her or hurting her confidence.
 words: 页|page, 删|to delete, 关键词|key word, 改|to revise
 hint: 说实话 isn't an invitation to be harsh. Point to one place, say what the audience will experience, and suggest a change.
-@start 同事: 林安，明天的PPT我做好了，你帮我看看？要说实话啊！|林安, I've finished tomorrow's slides. Will you have a look? And be honest!
+@start 同事: 林安，明天的PPT我做好了，你帮我看看？要说实话啊！|Lin An, I've finished tomorrow's slides. Will you have a look? And be honest!
 > 说实话，不太好。|Say honestly, not very good.|0|hurt|You were honest, but not useful. "Not good" at five o'clock the day before gives her a bad night and nothing to fix.
 > 很好，很好！|Say it's great.|0|nice|She asked for help and got applause. If something goes wrong tomorrow, she'll wonder why you didn't mention it.
 > 内容很全，看得出来你准备了很久。有一页我有个小建议。|Praise the content, and say you have a small suggestion about one page.|2|which|The praise is specific and true, and 有一页 tells her at once that the rest is all right.
-@nice 同事: 真的吗？周经理上次说我字太多，我还有点儿担心呢。|Really? 周经理 said last time that I had too much text, so I was a bit worried.
+@nice 同事: 真的吗？周经理上次说我字太多，我还有点儿担心呢。|Really? Manager Zhou said last time that I had too much text, so I was a bit worried.
 > 没事，别担心！|Tell her not to worry.|0|worry|She practically pointed at the problem and you waved it away. Kindness today, embarrassment tomorrow.
 > 第三页的字是有点儿多，我们一起看看吧。|Say page three does have a lot of text, and suggest looking at it together.|2|cut|She raised the worry herself, so you can simply confirm it. 是有点儿多 agrees with her, and 一起 offers help.
 @worry 同事: 可是第三页，我自己看着都累……|But page three... even I get tired looking at it...
@@ -928,7 +928,7 @@ hint: 说实话 isn't an invitation to be harsh. Point to one place, say what th
 > 第三页有两百多个字，坐在后面的人可能看不清。|Say page three has over two hundred characters, and people at the back may not be able to read it.|2|cut|A number and its effect on the audience. There's nothing here about her, so there's nothing to defend.
 > 你写的字太多了。|Say you wrote too much.|1|cut|Right, but starting with 你 makes it about her. Try the page as the subject: 第三页字有点儿多.
 @cut 同事: 可是每句话都很重要啊，删哪句呢？|But every sentence matters. Which ones do I cut?
-> 你最希望周经理记住哪一句？|Ask which sentence she most wants 周经理 to remember.|2|chart|A question lets her find the answer herself. It will still be her presentation, only a better one.
+> 你最希望周经理记住哪一句？|Ask which sentence she most wants Manager Zhou to remember.|2|chart|A question lets her find the answer herself. It will still be her presentation, only a better one.
 > 都删了吧，没人会看的。|Say delete it all, nobody will read it.|0|chart|Close to the truth, but she spent two days on it. 没人会看 makes the work sound worthless.
 > 不用扔掉，你可以讲出来，页面上留三个关键词就行。|Say she can speak those sentences and leave three key words on the page.|2|chart|You show her that cutting from the page isn't losing the content. That was the real worry behind her question.
 @chart 同事: 有道理！那这张图呢？颜色是不是太多了？|That makes sense! What about this chart? Are there too many colors?
@@ -942,10 +942,10 @@ hint: 说实话 isn't an invitation to be harsh. Point to one place, say what th
 > 我没时间。|Say you don't have time.|0|end-cool|You may not have, but after such good advice it's a cold finish. Say what you can do, even if it's small.
 > 你先改，八点以前发给我，我再帮你看一遍。|Say she should revise it first, and you'll look again if she sends it by eight.|2|end-good|You stay involved without taking over. 再看一遍 is a promise you can keep, and 八点 protects your evening.
 > 都给我吧，我帮你改！|Offer to do it all.|1|end-take|Generous, but tomorrow she'll be presenting pages she didn't write. Helping isn't the same as doing.
-@end-good! 同事: 太好了，谢谢你！明天讲完我请你喝咖啡！|Brilliant, thank you! Coffee's on me after I've presented!|Page three now has three words and one picture. 周经理 asks a question about it, and she answers without looking.
+@end-good! 同事: 太好了，谢谢你！明天讲完我请你喝咖啡！|Great, thank you! Coffee's on me after I've presented!|Page three now has three words and one picture. 周经理 asks a question about it, and she answers without looking.
 @end-take! 同事: 真的？你太好了！那我先回家了！|Really? You're so kind! I'll head home, then!|You finish at eleven at night. In the morning 周经理 asks why the chart is blue, and she turns to look at you.
 @end-cool! 同事: 哦……好，那我自己再看看吧。|Oh... OK. I'll take another look on my own.|Your advice was sound and she uses some of it. She doesn't ask you again.
-@end-bad! 同事: 周经理说，第三页没有人看得清……你昨天看出来了吗？|周经理 said no one could read page three... Did you notice that yesterday?|A small awkward moment yesterday would have saved her a big one today.
+@end-bad! 同事: 周经理说，第三页没有人看得清……你昨天看出来了吗？|Manager Zhou said no one could read page three... Did you notice that yesterday?|A small awkward moment yesterday would have saved her a big one today.
 
 # s-p2-toast
 title: 我敬您一杯|A toast to you
@@ -962,9 +962,9 @@ hint: What counts is the gesture. You can raise a glass of tea with perfect mann
 > 谢谢赵总！干杯！|Thank him and empty your glass.|1|again|Warm and confident, but 干杯 literally means "dry the glass". If you weren't planning to drink, you've just set the pace for the evening.
 > 谢谢赵总！我不太会喝酒，我以茶代酒敬您，可以吗？|Thank him, say you're not much of a drinker, and offer to toast with tea.|2|words|以茶代酒 is a set phrase everyone at the table knows. 不会喝酒 is the usual polite way to say you don't drink.
 @refuse 赵总: 哎，一点儿都不喝？不给我面子啊？|What, not even a drop? You're not giving me face!
-> 在美国，没有人这样劝酒。|Say nobody in America pushes drinks like this.|0|step|You've turned a teasing remark into a judgement on his country. It's also a debate you can't win at his table.
-> 哪儿的话！我喝酒会不舒服，但是心意一定要到。我以茶代酒敬您！|Say not at all: drink makes you ill, but the goodwill is real, and toast with tea.|2|words|哪儿的话 waves the accusation away. A health reason closes the matter, and 心意要到 says what the toast is really for.
-@step 周经理: 赵总，小林年轻，说话直。小林，来，给赵总倒杯茶。|赵总, young Lin is direct, as young people are. Come on, pour 赵总 some tea.
+> 在美国，没有人这样劝酒。|Say nobody in America pushes drinks like this.|0|step|You've turned a teasing remark into a judgment on his country. It's also a debate you can't win at his table.
+> 哪儿的话！我喝酒会不舒服，但是心意一定要到。我以茶代酒敬您！|Say not at all: drink makes you sick, but the goodwill is real, and toast with tea.|2|words|哪儿的话 waves the accusation away. A health reason closes the matter, and 心意要到 says what the toast is really for.
+@step 周经理: 赵总，小林年轻，说话直。小林，来，给赵总倒杯茶。|Mr. Zhao, young Lin is direct, as young people are. Come on, pour Mr. Zhao some tea.
 > 哦，好。|Say oh, OK.|1|words|周经理 has just rescued you. Take the chance properly: pour the tea and say one friendly sentence.
 > 赵总，我刚才说得太直接了。我给您倒茶，敬您一杯！|Say you were too blunt, pour the tea, and toast him.|2|words|You follow 周经理's lead and turn an awkward moment into a gesture. Most hosts are glad to let it go.
 @again 赵总: 好！爽快！再来一杯！|Good! That's the spirit! Another one!
@@ -987,11 +987,11 @@ hint: What counts is the gesture. You can raise a glass of tea with perfect mann
 @business 赵总: 小林啊，你们那个价格，能不能再低一点儿？|So, young Lin, that price of yours. Couldn't it come down a little?
 > 今天不谈工作，吃饭！|Say no business tonight, let's eat!|1|end-ok|The host can say this, and so can 周经理. From the youngest person at the table it only works with a big smile.
 > 应该没问题吧。|Say it should be fine.|0|end-promise|He asked you, not 周经理, for a reason. A friendly 没问题 at dinner can turn up in an email the next morning.
-> 赵总，这个得问我们周经理，我可不敢说。我再敬您一杯茶！|Say that's one for 周经理, you wouldn't dare, and toast him again with tea.|2|end-good|我可不敢说 is light and humble, and it passes the question to the person who can answer it. The new toast changes the subject.
-@end-good! 赵总: 哈哈，小周，你们这个小林很会说话！来，喝茶！|Ha! 小周, this young Lin of yours has a way with words! Come on, tea all round!|You didn't touch a drop, you promised nothing, and he asks for you at the next dinner.
+> 赵总，这个得问我们周经理，我可不敢说。我再敬您一杯茶！|Say that's one for Manager Zhou, you wouldn't dare, and toast him again with tea.|2|end-good|我可不敢说 is light and humble, and it passes the question to the person who can answer it. The new toast changes the subject.
+@end-good! 赵总: 哈哈，小周，你们这个小林很会说话！来，喝茶！|Ha! Xiao Zhou, this young Lin of yours has a way with words! Come on, tea all around!|You didn't touch a drop, you promised nothing, and he asks for you at the next dinner.
 @end-ok! 赵总: 好好好，吃饭，吃饭！|All right, all right, let's eat!|He laughs, 周经理 raises an eyebrow, and the price waits until Monday.
-@end-promise! 赵总: 小周，你听见了吧？小林说没问题！|小周, you heard that? Young Lin says it's no problem!|周经理 smiles for the rest of the meal, and doesn't smile in the taxi.
-@end-drunk! 周经理: 林安，醒了吗？你昨天晚上给赵总唱了三首歌。|林安, are you awake? You sang 赵总 three songs last night.|He thought it was funny. You can't remember what else you said, and that's the part 周经理 is worried about.
+@end-promise! 赵总: 小周，你听见了吧？小林说没问题！|Xiao Zhou, you heard that? Young Lin says it's no problem!|周经理 smiles for the rest of the meal, and doesn't smile in the taxi.
+@end-drunk! 周经理: 林安，醒了吗？你昨天晚上给赵总唱了三首歌。|Lin An, are you awake? You sang Mr. Zhao three songs last night.|He thought it was funny. You can't remember what else you said, and that's the part 周经理 is worried about.
 
 # s-p2-reference
 title: 想请您写一封推荐信|Asking for a reference
@@ -1004,9 +1004,9 @@ goal: Get a good, honest letter from 周经理 and make it easy to write.
 words: 推荐信|letter of recommendation, 截止|to close (of a deadline), 要点|key points, 签字|to sign
 hint: A reference is a favor. Ask if the person is willing, give plenty of time, and supply the material.
 @start 周经理: 你找我？坐吧。|You wanted to see me? Have a seat.
-> 周经理，您最近忙吗？|Ask if 周经理 has been busy.|1|busy|A polite way in, but on its own it leaves a busy person guessing. Follow it with your request in the same breath.
+> 周经理，您最近忙吗？|Ask if Manager Zhou has been busy.|1|busy|A polite way in, but on its own it leaves a busy person guessing. Follow it with your request in the same breath.
 > 周经理，有件事想麻烦您。我想申请一个学习项目，能不能请您写一封推荐信？|Say you have a favor to ask: a letter for a program you're applying to.|2|who|有件事想麻烦您 announces a favor, and 能不能请您 leaves room for a no. Purpose and request in two sentences.
-> 周经理，你给我写一个推荐信。|Tell 周经理 to write you a letter.|0|order|It's an order, with 你, and the measure word is off: letters take 封. Try 能不能请您帮我写一封推荐信？
+> 周经理，你给我写一个推荐信。|Tell Manager Zhou to write you a letter.|0|order|It's an order, with 你, and the measure word is off: letters take 封. Try 能不能请您帮我写一封推荐信？
 @busy 周经理: 还行。有事就直接说。|Not too bad. If you want something, just say so.
 > 没事没事，就是问问。|Say it's nothing, you were just asking.|0|paper|You were given an open door and you closed it. 有事就直接说 means exactly what it says.
 > 好。我想请您帮我写一封推荐信，不知道您方便不方便。|Say you'd like a letter, if it's convenient.|2|who|不知道您方便不方便 is polite without being vague: the request itself is perfectly clear.
@@ -1015,7 +1015,7 @@ hint: A reference is a favor. Ask if the person is willing, give plenty of time,
 > 是申请表。其实我想请您写推荐信，不太好意思说。|Admit it's an application form, and that you were shy about asking.|2|who|不太好意思说 is a very human thing to admit. Asking feels bigger to you than it does to 周经理.
 @order 周经理: 给谁写？什么时候要？你什么都没说。|To whom? By when? You haven't told me anything.
 > 对不起，是我没说清楚。是申请学习项目用的，下个月十五号截止。|Apologize, and give the purpose and the deadline.|2|about|You answer both questions in order. 是……用的 explains what something is for.
-> 您先写吧，别的我以后再告诉您。|Tell 周经理 to start, and you'll explain later.|0|rush|Nobody can write a good letter without knowing who will read it. It also sounds as if you're giving out the work.
+> 您先写吧，别的我以后再告诉您。|Tell Manager Zhou to start, and you'll explain later.|0|rush|Nobody can write a good letter without knowing who will read it. It also sounds as if you're giving out the work.
 @who 周经理: 可以考虑。给谁的？什么时候要？|I'll consider it. Who's it for? When do you need it?
 > 越快越好！|Say the sooner the better.|1|rush|Fine from a boss, pushy from the person asking the favor. Give the real deadline and let 周经理 plan.
 > 您这两天写好就行。|Say it'll do if it's written in the next day or two.|0|rush|就行 sounds as if you're asking for very little, and in fact you're asking for a great deal, quickly.
@@ -1026,15 +1026,15 @@ hint: A reference is a favor. Ask if the person is willing, give plenty of time,
 @about 周经理: 行。你希望我写哪方面？|All right. What would you like me to write about?
 > 您能不能写写那个市场调查？我把资料都整理好了。|Suggest the market survey, and say your material's ready.|2|draft|One project 周经理 saw with her own eyes. Specific memories make strong letters, and you've saved an hour of searching.
 > 多写优点，别写缺点。|Ask for strengths and no weaknesses.|0|honest|Everybody hopes for this and nobody should say it. A letter that's all praise is easy for a university to ignore.
-> 您看着写吧。|Leave it to 周经理.|1|draft|It shows trust, but it also hands over all the work. A list of two or three projects would help both of you.
+> 您看着写吧。|Leave it to Manager Zhou.|1|draft|It shows trust, but it also hands over all the work. A list of two or three projects would help both of you.
 @honest 周经理: 我只写实话。你有一次把数据写错了，我不会说没有。|I only write the truth. You once got some data wrong, and I won't say you didn't.
 > 那个能不能不写？|Ask for that to be left out.|0|draft|周经理 has just told you honesty isn't up for discussion. What you did after the mistake is the better story anyway.
 > 应该的。那次以后，我每次都检查两遍，这个您也可以写。|Say that's right, and that you've double-checked ever since, which could go in too.|2|draft|You turn a weakness into evidence. Someone who learns from a mistake is more convincing than someone who never makes one.
 @draft 周经理: 有的人会自己写好，让我签个字。你呢？|Some people write it themselves and have me sign it. What about you?
 > 我已经写好了，您签个字就行。|Say you've written it and only need a signature.|0|language|It does happen, but many universities count it as dishonest, and 周经理 cares a lot about the truth.
-> 我给您准备一份要点，不过信还是想请您自己写。|Offer key points, but ask 周经理 to write the letter.|2|language|You help with the facts and leave the judgement to 周经理. That's exactly where the line should be.
+> 我给您准备一份要点，不过信还是想请您自己写。|Offer key points, but ask Manager Zhou to write the letter.|2|language|You help with the facts and leave the judgment to 周经理. That's exactly where the line should be.
 @language 周经理: 好。要中文的还是英文的？|Good. In Chinese or in English?
-> 英文的。您的英文没问题吧？|English. "Your English is all right, isn't it?"|0|end-cool|You meant to be considerate, but it questions your manager's ability. Offer help without the doubt: 需要的话，我可以帮忙翻译.
+> 英文的。您的英文没问题吧？|Say it's in English, and ask if her English is up to it.|0|end-cool|You meant to be considerate, but it questions your manager's ability. Offer help without the doubt: 需要的话，我可以帮忙翻译.
 > 最好是英文的。您要是觉得中文方便，学校也收中文的。|Preferably English, but say the university accepts Chinese if that's easier.|2|end-good|最好是 states your preference, and 您要是觉得方便 offers a choice without suggesting that 周经理 needs it.
 > 都可以。|Say either's fine.|1|end-ok|Easy-going, but is it true? If the university prefers one, say so now, not after it's been written.
 @end-good! 周经理: 好，下周五给你。申请别的地方也可以来找我。|Good. You'll have it next Friday. If you apply anywhere else, come and see me.|The letter's one page long and mentions a zero you once added by mistake, and what you did about it. It's the best reference you could have.
@@ -1063,25 +1063,25 @@ hint: "Real opinions" are welcome when they come with an example and a suggestio
 > 是啊，天天加班，累死了。|Yes, overtime every day, you're dead tired.|0|overtime|累死了 is for friends, and 天天 isn't accurate. If you want this taken seriously, give the real figures.
 > 我不是那个意思，我是说项目终于做完了，我很高兴。|Say you meant that the project's finally finished, and you're glad.|2|learned|我不是那个意思，我是说…… is the standard way to repair a misunderstanding. It's worth learning as one piece.
 @overtime 人事: 加班很多吗？你具体说说。|Was there a lot of overtime? Tell me exactly.
-> 您问刘杰吧，他比我累多了。|Tell her to ask 刘杰, who's far more tired.|0|third|You may be trying to help him, but he hasn't asked you to. In an HR office, even sympathy goes into the notes.
+> 您问刘杰吧，他比我累多了。|Tell her to ask Liu Jie, who's far more tired.|0|third|You may be trying to help him, but he hasn't asked you to. In an HR office, even sympathy goes into the notes.
 > 六月有三个星期每天加班到九点，主要是因为客户一直在改要求。|Say that for three weeks in June it was nine o'clock every night, because the client kept changing the brief.|2|improve|When, how long and why. That's something HR can act on, and nobody's being attacked.
-@third 人事: 刘杰跟你说过什么吗？|Has 刘杰 said something to you?
+@third 人事: 刘杰跟你说过什么吗？|Has Liu Jie said something to you?
 > 他说他不想干了。|Say he told you he wants to quit.|0|end-gossip|He told you that over noodles, not for the record. You can't take it back now.
 > 对不起，他的事应该让他自己说。我只说我自己的吧。|Apologize: that's for him to say. You'll only speak for yourself.|2|improve|You close the door you shouldn't have opened. She'll think better of you for it, and so would 刘杰.
-@learned 人事: 太好了。你觉得最大的收获是什么？|Lovely. What was the most valuable thing you gained?
+@learned 人事: 太好了。你觉得最大的收获是什么？|Great. What was the most valuable thing you gained?
 > 工作其实没什么难的。|Say the work wasn't actually hard.|0|improve|You mean that you coped well, but it sounds as if there was nothing to learn. Name one thing you couldn't do in the first week.
 > 我学会了先听别人说完，再说自己的意见。|Say you learned to hear people out before giving your own opinion.|2|improve|A skill, not a subject, and 先……再…… makes the change easy to see. It's far more memorable than "a lot".
 > 中文进步了很多。|Say your Chinese improved a lot.|1|improve|True and pleasant, but a language school could have given you that. What did this job teach you?
 @improve 人事: 那你觉得，公司有什么可以做得更好的地方？|And what do you think the company could do better?
-> 周经理太严格了。|Say 周经理 is too strict.|0|manager|A person, not a problem, and with no example. If something specific was hard, describe that instead.
+> 周经理太严格了。|Say Manager Zhou is too strict.|0|manager|A person, not a problem, and with no example. If something specific was hard, describe that instead.
 > 会太多了，浪费时间。|Say there are too many meetings, a waste of time.|1|meeting|She asked, and you may be right, but 浪费时间 is strong. Which meeting, and how could it be better?
-> 可以给新来的实习生一份常用词的单子，开会会容易很多。|Suggest a list of common terms for new interns.|2|manager|Small, cheap and based on what you went through. This is the kind of suggestion that really gets used.
+> 可以给新来的实习生一份常用词表，开会会容易很多。|Suggest a list of common terms for new interns.|2|manager|Small, cheap and based on what you went through. This is the kind of suggestion that really gets used.
 @meeting 人事: 那你有什么建议？|What would you suggest?
 > 我也不知道，反正太多了。|Say you don't know, there are just too many.|0|manager|反正 closes the subject with a shrug. Criticism without a suggestion is easy to write down and easy to forget.
-> 比如星期一的会，材料可以先发给大家，这样半个小时就够了。|Suggest sending the Monday material round beforehand, so half an hour would do.|2|manager|One meeting, one change, one result. 这样 links the change to the benefit.
-@manager 人事: 跟周经理一起工作，感觉怎么样？|How was it working with 周经理?
+> 比如星期一的会，材料可以先发给大家，这样半个小时就够了。|Suggest sending the Monday material around beforehand, so half an hour would do.|2|manager|One meeting, one change, one result. 这样 links the change to the benefit.
+@manager 人事: 跟周经理一起工作，感觉怎么样？|How was it working with Manager Zhou?
 > 要求很高，但是很公平。我做错了，也会告诉我为什么。|High standards, but fair: when you got something wrong, you were told why.|2|future|Balanced, and with evidence. You'd be happy for 周经理 to read it, which is a good test for anything you say in this room.
-> 有时候不知道周经理满意不满意，要是反馈多一点儿就好了。|Say you couldn't always tell if 周经理 was satisfied, and more feedback would have helped.|2|future|要是……就好了 turns a criticism into a wish. It's honest, it's about you, and it can be acted on.
+> 有时候不知道周经理满意不满意，要是反馈多一点儿就好了。|Say you couldn't always tell if Manager Zhou was satisfied, and more feedback would have helped.|2|future|要是……就好了 turns a criticism into a wish. It's honest, it's about you, and it can be acted on.
 > 说实话，我有点儿怕周经理。|Say that, honestly, you were a bit afraid.|1|future|It may be true, but it leaves her wondering what happened. Say what caused it: you often couldn't tell what 周经理 thought.
 @future 人事: 谢谢，我都记下来了。以后还想回来吗？|Thank you, I've noted it all. Would you like to come back one day?
 > 看工资吧。|Say it depends on the pay.|0|end-ok|Everyone thinks about it, and there's a time to discuss it. As an answer to a friendly question, it sounds as if nothing else mattered.
@@ -1089,4 +1089,4 @@ hint: "Real opinions" are welcome when they come with an example and a suggestio
 > 也许吧，现在还不好说。|Say perhaps, it's too early to tell.|1|end-ok|Honest, and 不好说 is very natural. But a door is open here, and it costs nothing to say you'd be glad to hear from them.
 @end-good! 人事: 当然可以！我们加个微信吧。明年招人的时候，我第一个告诉你。|Of course! Let's add each other on WeChat. When we're hiring next year, you'll be the first to know.|You leave with a contact, a clean conscience, and a word list that every new intern will get from now on.
 @end-ok! 人事: 好，那祝你以后一切顺利！|All right. I wish you every success!|A pleasant goodbye. She's written down your suggestions, and next to "come back?" she's put a question mark.
-@end-gossip! 刘杰: 林安，人事刚才找我谈话了。你跟她说什么了？|林安, HR has just called me in. What did you tell her?|You meant well, but it wasn't your story. This is the last conversation you'll have with him as a colleague.
+@end-gossip! 刘杰: 林安，人事刚才找我谈话了。你跟她说什么了？|Lin An, HR has just called me in. What did you tell her?|You meant well, but it wasn't your story. This is the last conversation you'll have with him as a colleague.

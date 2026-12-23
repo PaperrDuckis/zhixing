@@ -1,0 +1,61 @@
+## a
+scene: The first morning in Xiamen. Wang Hao has made himself the tour guide.
+王浩: 各位旅客，大家好！我是今天的导游，我姓王。|Good morning, travelers! I'm your tour guide today. My name is Wang.
+苏菲: 我们是来度假的，要什么导游啊？|We're here on vacation. What do we need a guide for?
+王浩: 我都安排好了，今天一共九个景点！七点看海，八点坐大巴，八点半换乘……|I've planned it all. Nine sights today! Seven o'clock, look at the sea. Eight, take the bus. Eight thirty, transfer…
+陈雨欣: 现在已经十点了。|It's already ten.
+王浩: 那就从第四个景点开始，来得及！|Then we'll start with sight number four. There's still time!
+林安: 到底是谁九点半才起床的？|And who was it that didn't get up until nine thirty?
+王浩: 导游也要休息嘛。走，上车！|Guides need their rest too. Come on, all aboard!
+旁白: 大巴开了四十分钟，路边的房子越来越少。|The bus drives for forty minutes. There are fewer and fewer houses along the road.
+售票员: 你们是哪个航班啊？下一站就是机场了。|Which flight are you on? The next stop's the airport.
+苏菲: 真快啊，刚来第一天，导游就要送我们回家了！|That was quick. It's our first day, and our guide is already sending us home!
+王浩: ……第四个景点取消。|… Sight number four is canceled.
+林安: 哎，你们看窗外的风景！停一下，我们在这儿下！|Hey, look at the view out there! Stop, please, we're getting off here!
+旁白: 于是四个人下了车，在那片没有人的海边坐了一下午。|So the four of them got off and spent the whole afternoon on that empty beach.
+陈雨欣: 王导游，这个景点叫什么名字？|Tour Guide Wang, what's this sight called?
+? 他们为什么从第四个景点开始？|Why do they start with sight number four?
+- 前三个景点今天不开门|The first three are closed today
++ 王浩起晚了，时间不够|Wang Hao overslept and they're short of time
+- 前三个景点太远了|The first three are too far away
+= It's already ten, and he only got up at 九点半.
+? 大巴去哪儿？|Where is the bus going?
+- 第四个景点|To sight number four
+- 他们的旅馆|To their hotel
++ 机场|To the airport
+= 下一站就是机场了. The conductor assumes they have a flight.
+? 这一天最后怎么样？|How does the day turn out?
++ 他们看到了很美的海|They find a beautiful stretch of sea
+- 他们去了九个景点|They visit nine sights
+- 他们坐飞机回家了|They fly home
+= The plan failed, and 于是 they spent the afternoon on an empty beach.
+## c
+scene: The morning after the typhoon. The power is still out, and the street is covered in branches.
+老板: 慢点儿走！前方有棵树倒了，路还没通呢。|Take it slow! There's a tree down up ahead. The road isn't clear yet.
+苏菲: 昨天夜里，我差一点儿以为房子要飞走了。|Last night I almost thought the house was going to fly away.
+王浩: 这算什么？我们老家冬天零下二十多摄氏度，那才叫可怕。|That was nothing. Back home it's below minus twenty in winter. Now *that's* scary.
+陈雨欣: 那你昨天夜里为什么一直抓着林安的手？|Then why were you holding Alex's hand all night?
+王浩: 我怕他冷。|I was afraid he'd be cold.
+林安: 昨天二十四度。|It was seventy-five degrees.
+老板: 小王，你路过十字路口的时候，顺便看看包子店开了没有。|Wang Hao, when you pass the intersection, take a look and see if the bun shop's open.
+王浩: 我去跑一趟！排队买包子，没有人比我快！|I'll go! When it comes to lining up for buns, nobody's faster than me!
+陈雨欣: 趁热拿回来，别凉了，也别在路上吃光了！|Bring them back while they're warm. Don't let them get cold, and don't eat them all on the way!
+旁白: 四十分钟以后，王浩回来了，手里是一个空袋子。|Forty minutes later Wang Hao comes back with an empty bag.
+苏菲: 你真的全吃了？！|You really ate them all?!
+王浩: 没有！路上有几个师傅在修电，一夜没吃东西，我就把包子给他们了。|No! There were some guys out there fixing the power lines. They hadn't eaten all night, so I gave them the buns.
+老板: 好小伙子！今天店里的小吃，你们随便吃！|Good for you! Today you can all eat anything you want in my shop!
+? 昨天夜里王浩怎么样？|How was Wang Hao last night?
+- 他冷得睡不着|He was too cold to sleep
+- 他一点儿也不怕|He wasn't scared at all
++ 他也很害怕|He was scared too
+= He held on to Alex's hand all night. 我怕他冷 is a poor excuse at 二十四度.
+? 包子去哪儿了？|What happened to the buns?
++ 给修电的师傅了|They went to the men fixing the power
+- 王浩在路上吃了|Wang Hao ate them on the way
+- 包子店没有开门|The bun shop wasn't open
+= 一夜没吃东西，我就把包子给他们了.
+? 老板为什么请他们吃小吃？|Why does the owner offer them free food?
+- 停电了，东西会坏|The power's out and the food will spoil
++ 他觉得王浩做得好|He's pleased with what Wang Hao did
+- 他们帮他搬了桌子|They carried in his tables
+= 好小伙子！ comes right after the story about the buns.

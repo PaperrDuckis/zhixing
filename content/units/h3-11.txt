@@ -3,18 +3,18 @@ Talk about study and career plans and the choices behind them
 Weigh up options with 如果…就… and …的话
 Give a considered opinion (认为), a feeling (觉得) and a mistaken belief (以为)
 ## scene
-The end of term is in sight, and Alex can't decide whether to go home or stay on. He knocks on 李老师's door hoping to be told what to do.
+The end of the semester is in sight, and Alex can't decide whether to go home or stay on. He knocks on 李老师's door hoping to be told what to do.
 ## words
 留学|liúxué|v|to study abroad|姐姐在英国留学，一年才回来一次。|My older sister's studying in the UK. She only comes back once a year.|去中国留学, 留学生活
 留学生|liúxuéshēng|n|international student|这个学校的留学生来自八十多个国家。|The international students at this university come from more than eighty countries.|外国留学生, 留学生宿舍
 认为|rènwéi|v|to think, to hold the view that|老师认为，多说比多写更重要。|The teacher believes that speaking a lot matters more than writing a lot.|我认为, 大家都认为
 如果|rúguǒ|conj|if|如果明天下雨，我们就不去公园了。|If it rains tomorrow, we won't go to the park.|如果…就…, 如果可以
-的话|dehuà|part|if (comes at the end of the clause)|有时间的话，来我家坐坐吧。|If you have time, drop in at my place.|方便的话, 想去的话, 如果…的话
-打算|dǎsuàn|v, n|to plan to; plan|放假以后，你打算去哪儿玩儿？|Where are you planning to go once the holidays start?|打算做什么, 有什么打算
-年级|niánjí|n|year, grade (at school)|妹妹今年上小学三年级。|My little sister's in Year Three at primary school.|一年级, 几年级
-学期|xuéqī|n|term, semester|这个学期我有五门课，星期五休息。|I've got five courses this term and Fridays off.|上个学期, 新学期, 一个学期
+的话|dehuà|part|if (comes at the end of the clause)|有时间的话，来我家坐坐吧。|If you have time, come hang out at my place.|方便的话, 想去的话, 如果…的话
+打算|dǎsuàn|v, n|to plan to; plan|放假以后，你打算去哪儿玩儿？|Where are you planning to go once vacation starts?|打算做什么, 有什么打算
+年级|niánjí|n|year, grade (at school)|妹妹今年上小学三年级。|My little sister's in third grade.|一年级, 几年级
+学期|xuéqī|n|semester|这个学期我有五门课，星期五休息。|I have five classes this semester and Fridays off.|上个学期, 新学期, 一个学期
 语言|yǔyán|n|language|学一门语言，最好的办法就是用它。|The best way to learn a language is to use it.|学语言, 语言水平, 两种语言
-数学|shùxué|n|mathematics|数学题我会做，可是题里的汉字我看不懂。|I can do the maths. It's the Chinese characters in the question I can't read.|数学课, 数学老师
+数学|shùxué|n|mathematics|数学题我会做，可是题里的汉字我看不懂。|I can do the math. It's the Chinese characters in the question I can't read.|数学课, 数学老师
 历史|lìshǐ|n|history|这条老街有两百多年的历史了。|This old street has more than two hundred years of history.|中国历史, 历史书, 学历史
 选|xuǎn|v|to choose, to pick|两件都好看，我不知道选哪件。|They're both nice. I don't know which to pick.|选课, 选一个, 选好了
 选择|xuǎnzé|v, n|to choose; choice|有三个时间可以选择，你哪天方便？|There are three times to choose from. Which day suits you?|自己选择, 没有选择, 两个选择
@@ -22,7 +22,7 @@ The end of term is in sight, and Alex can't decide whether to go home or stay on
 后年|hòunián|n|the year after next|我明年去北京学习，后年才回国。|I'm going to study in Beijing next year, and I won't go home till the year after.|后年春天, 后年回来
 初中|chūzhōng|n|middle school (ages 12-15)|我上初中的时候就认识他了。|I've known him since middle school.|上初中, 初中同学, 初中老师
 前年|qiánnián|n|the year before last|我前年第一次来中国，那时候一句汉语也不会说。|I first came to China the year before last, and back then I couldn't speak a word of Chinese.|前年夏天, 前年出生
-重要|zhòngyào|adj|important|明天的考试很重要，早点儿睡吧。|Tomorrow's exam is important. Get an early night.|很重要, 最重要, 重要的事
+重要|zhòngyào|adj|important|明天的考试很重要，早点儿睡吧。|Tomorrow's exam is important. Go to bed early.|很重要, 最重要, 重要的事
 出生|chūshēng|v|to be born|他们家的小女儿是前天出生的。|Their little daughter was born the day before yesterday.|在上海出生, 出生以后
 画家|huàjiā|n|painter|他爸爸是画家，家里到处都是画。|His father's a painter. There are pictures everywhere in their home.|当画家, 有名的画家
 家|jiā|suf|(someone expert in a field) -ist, -er|他想当音乐家，每天唱歌唱五个小时。|He wants to be a musician and sings for five hours a day.|画家, 音乐家, 历史学家
@@ -31,32 +31,32 @@ The end of term is in sight, and Alex can't decide whether to go home or stay on
 ## story
 旁白: 星期三下午，林安在李老师的办公室门口站了五分钟才进去。|Wednesday afternoon. Alex stands outside Professor Li's office for five minutes before going in.
 李老师: 坐吧。椅子上的书，你放在地上就行。|Have a seat. Just put the books on that chair on the floor.
-林安: 李老师，这个学期快结束了。我不知道应该回美国，还是在上海再学一年。|Professor Li, term's nearly over. I don't know whether I should go back to the US or study in Shanghai for another year.
+林安: 李老师，这个学期快结束了。我不知道应该回美国，还是在上海再学一年。|Professor Li, the semester's almost over. I don't know whether I should go back to the US or study in Shanghai for another year.
 李老师: 你自己怎么想？|What do you think yourself?
-林安: 我爸爸认为我应该回去，早点儿读完大学。我妈妈觉得都可以，我高兴就好。|My dad believes I should go back and finish university sooner. My mum feels either is fine, as long as I'm happy.
+林安: 我爸爸认为我应该回去，早点儿读完大学。我妈妈觉得都可以，我高兴就好。|My dad believes I should go back and finish college sooner. My mom's fine with either, as long as I'm happy.
 李老师: 我问的是你。|I was asking about you.
 林安: 我……如果回去的话，汉语很快就会忘。如果不回去，就得晚一年工作。|I… If I go back, I'll soon forget my Chinese. If I don't, I'll start work a year later.
-李老师: 你以后打算做什么？|What do you plan to do in future?
-林安: 上初中的时候，我想当画家。高中的时候，我想当数学老师。现在我想做国际生意。|In middle school I wanted to be a painter. In high school I wanted to teach maths. Now I want to go into international business.
+李老师: 你以后打算做什么？|What do you plan to do in the future?
+林安: 上初中的时候，我想当画家。高中的时候，我想当数学老师。现在我想做国际生意。|In middle school I wanted to be a painter. In high school I wanted to teach math. Now I want to go into international business.
 李老师: 画家？来，画一碗牛肉面给我看看。|A painter? Here, draw me a bowl of beef noodles.
 旁白: 林安画了两分钟。李老师看了半天。|Alex draws for two minutes. Professor Li studies it for a long time.
 李老师: 嗯，你选择不当画家是对的。|Mm. You were right to choose not to be a painter.
 林安: 老师，您年轻的时候就想当汉语老师吗？|When you were young, did you always want to teach Chinese?
-李老师: 不是。我前几年教初中历史，还以为自己会教一辈子。有一年，学校来了几个留学生，没有人教，就让我去了。|No. For the first few years I taught history in a middle school, and I thought I'd do it all my life. Then one year some international students came, there was nobody to teach them, and they sent me.
+李老师: 不是。我刚工作那几年教初中历史，还以为自己会教一辈子。有一年，学校来了几个留学生，没有人教，就让我去了。|No. For the first few years I taught history in a middle school, and I thought I'd do it all my life. Then one year some international students came, there was nobody to teach them, and they sent me.
 林安: 您不怕选错方向吗？|Weren't you afraid of going in the wrong direction?
 李老师: 怕。可是我认为，没有人能先看到答案再选择。你七月不是要去公司上班吗？|I was. But I believe nobody gets to see the answer before choosing. Aren't you starting at that company in July?
 林安: 是，两个月。|Yes, for two months.
 李老师: 那就先去工作，看看自己喜不喜欢。如果八月还不知道怎么选，就再来找我。|Then go and work first, and see whether you like it. If you still don't know what to choose in August, come and see me again.
 林安: 谢谢老师，我明白了。那我现在应该做什么？|Thank you. I see. So what should I do now?
-李老师: 现在？明天要考第十课。这个很容易选择。|Now? There's a test on Lesson Ten tomorrow. That's an easy choice.
+李老师: 现在？明天要考第十课。这个很容易选。|Now? There's a test on Lesson Ten tomorrow. That's an easy choice.
 ## check
 ? 林安为什么来找李老师？|Why has Alex come to see Professor Li?
 - 他想请假|He wants to ask for leave
 + 他不知道要不要回美国|He doesn't know whether to go back to the US
-- 他想换一门课|He wants to change course
+- 他想换一门课|He wants to switch classes
 = 我不知道应该回美国，还是在上海再学一年.
-? 林安的爸爸怎么认为？|What's Alex's father's view?
-+ 林安应该早点儿读完大学|Alex should finish university sooner
+? 林安的爸爸是怎么想的？|What's Alex's father's view?
++ 林安应该早点儿读完大学|Alex should finish college sooner
 - 林安应该在上海工作|Alex should work in Shanghai
 - 林安高兴就好|Whatever makes Alex happy
 = 我爸爸认为我应该回去，早点儿读完大学. 高兴就好 is his mother's feeling.
@@ -66,10 +66,10 @@ The end of term is in sight, and Alex can't decide whether to go home or stay on
 + 不好|It isn't good
 = 你选择不当画家是对的: a dry way of saying he can't draw.
 ? 李老师以前教什么？|What did Professor Li use to teach?
-- 数学|Maths
+- 数学|Math
 + 历史|History
 - 英语|English
-= 我前几年教初中历史，还以为自己会教一辈子.
+= 我刚工作那几年教初中历史，还以为自己会教一辈子.
 ? 李老师让林安先做什么，再选择？|What does Professor Li tell him to do before deciding?
 - 先问问爸爸妈妈|Ask his parents
 - 先回美国看看|Go back to the US for a look
@@ -80,33 +80,33 @@ The end of term is in sight, and Alex can't decide whether to go home or stay on
 如果你有时间，请来我家做客。|有时间的话，来我家玩儿啊。|Come over some time if you're free.|…的话 alone is enough in speech. 如果 can go.
 你未来的计划是什么？|你以后打算干什么？|What do you want to do later on?|The everyday question about someone's future, friendly rather than official.
 ## fix
-我以为你是对的，咱们就这样做吧。|我觉得你是对的，咱们就这样做吧。/ 我认为你是对的，咱们就这样做吧。|以为 means "I thought so, but I was wrong". For a real opinion use 觉得 or 认为.
+我以为你是对的，咱们就这样做吧。|我觉得你是对的，咱们就这样做吧。/ 我认为你是对的，咱们就这样做吧。|以为 means "I thought so, but I was wrong." For a real opinion use 觉得 or 认为.
 如果你有问题，就你来找我。|如果你有问题，就来找我。/ 如果你有问题，你就来找我。|就 comes after the subject, never before it.
-我去年毕业如果，就去北京。|如果我去年毕业，就去北京了。|如果 goes at the start of the clause (before or after the subject), not at the end. It's …的话 that goes at the end.
-他长大了一米九。|他长到一米九了。|长大 means "grow up". For reaching a height, say 长到.
+你有时间如果，就来找我。|如果你有时间，就来找我。/ 你有时间的话，就来找我。|如果 goes at the start of the clause (before or after the subject), not at the end. It's …的话 that goes at the end.
+他长大了一米九。|他长到一米九了。|长大 means "grow up." For reaching a height, say 长到.
 ## translate
-If it's convenient, call me tonight.|方便的话，今天晚上给我打个电话。/ 如果方便，今天晚上给我打电话吧。/ 如果方便的话，今天晚上给我打电话。
+If it's convenient, call me tonight.|方便的话，今天晚上给我打个电话。/ 如果方便，今天晚上给我打电话吧。/ 如果方便的话，今天晚上给我打电话。/ 方便的话，今天晚上给我打电话。/ 方便的话，今晚给我打电话。
 I thought you were a teacher!|我以为你是老师！/ 我还以为你是老师呢！/ 我以为你是老师呢！
-What do you plan to do next term?|你下个学期打算做什么？/ 下个学期你打算做什么？/ 下学期你打算做什么？
-If I were you, I'd stay in Shanghai.|如果我是你，我就不离开上海。/ 我是你的话，就不离开上海。/ 如果我是你，就留在上海。/ 如果我是你，我就留在上海。
+What do you plan to do next semester?|你下个学期打算做什么？/ 下个学期你打算做什么？/ 下学期你打算做什么？
+If I were you, I'd stay in Shanghai.|如果我是你，我就留在上海。/ 如果我是你，就留在上海。/ 我是你的话，就留在上海。/ 如果我是你，我会留在上海。/ 如果我是你，我就不离开上海。
 I believe this choice is very important.|我认为这个选择很重要。/ 我认为这个选择非常重要。
 ## culture
-Talking to your teacher|In Chinese universities students usually call lecturers 老师, with or without the surname, and rarely by first name. Many teachers are generous with advice on life as well as work, and it's normal to ask. It's polite to message first and ask when is convenient (您什么时候方便？), and to use 您. Opinions vary on how directly students should disagree: some teachers enjoy it, others expect you to raise doubts gently, with something like 我有个地方不太明白. After good advice, a short thank-you message that evening is appreciated.
+Talking to your teacher|In Chinese universities students usually call their professors 老师, with or without the surname, and rarely by first name. Many teachers are generous with advice on life as well as work, and it's normal to ask. It's polite to message first and ask when is convenient (您什么时候方便？), and to use 您. Opinions vary on how directly students should disagree: some teachers enjoy it, others expect you to raise doubts gently, with something like 我有个地方不太明白. After good advice, a short thank-you message that evening is appreciated.
 ## speak
 Tell your teacher about two options you have for next year, and what each would mean.|老师，我现在有两个选择。如果回国的话，我明年就能读完大学。如果再学一年汉语，我的水平会提高很多，可是得后年才能工作。我觉得第二个更好，您认为呢？
 ## write
-Write a paragraph about your plans for after this course.|这个学期结束以后，我打算先去公司工作两个月。如果我喜欢这个工作，就在上海再学一年汉语。如果不喜欢，就回国读完大学。我认为不用着急，做自己感兴趣的事最重要。
+Write a paragraph about your plans for after this semester.|这个学期结束以后，我打算先去公司工作两个月。如果我喜欢这个工作，就在上海再学一年汉语。如果不喜欢，就回国读完大学。我认为不用着急，做自己感兴趣的事最重要。
 ## reading
 title: 四个留学生，四种选择|Four international students, four choices|student magazine
-这个学期就要结束了。我们问了四位留学生：“下一步，你打算做什么？”|Term is nearly over. We asked four international students, "What are you planning to do next?"
+这个学期就要结束了。我们问了四位留学生：“下一步，你打算做什么？”|The semester is almost over. We asked four international students, "What are you planning to do next?"
 苏菲，法国人，二十二岁：|Sophie, French, 22:
-“我打算在上海再学一年。家里人都认为我应该回去，可是我觉得我还没认识够这个城市。如果他们不同意，我就请他们来上海看看，再选择。”|"I plan to study in Shanghai for another year. My family all think I should go back, but I feel I haven't got to know this city well enough. If they don't agree, I'll invite them to Shanghai to have a look, and then we can choose."
+“我打算在上海再学一年。家里人都认为我应该回去，可是我觉得这个城市我还没看够。如果他们不同意，我就请他们来上海看看，再决定。”|"I plan to study in Shanghai for another year. My family all think I should go back, but I feel I haven't seen enough of this city. If they don't agree, I'll invite them to Shanghai to have a look, and then we can decide."
 大卫，英国人，二十五岁：|David, British, 25:
 “我前年来的时候，以为汉语学一年就够了。现在两年过去了，我才发现，越学越觉得自己不会。|"When I came the year before last, I thought a year of Chinese would be enough. Two years on, I've found that the more I learn, the less I feel I know.
 我九月回国，去一个初中教汉语。学生会不会听我的？不知道！”|I'm going home in September to teach Chinese at a middle school. Will the students listen to me? No idea!"
 安娜，在北方出生、在南方长大的俄罗斯人，二十一岁：|Anna, a Russian born in the north and brought up in the south, 21:
 “我想当画家。很多人说，当画家不容易，应该选一个好找工作的方向。|"I want to be a painter. Lots of people say it isn't easy, and that I should choose something with better job prospects.
-他们说得对，可是如果现在不试的话，我以后一定会想：为什么那时候没试一试？”|They're right. But if I don't try now, I'm sure I'll think later: why didn't I give it a go back then?"
+他们说得对，可是如果现在不试的话，我以后一定会想：为什么那时候没试一试？”|They're right. But if I don't try now, I'm sure I'll think later: why didn't I give it a try back then?"
 林安，美国人，二十岁：|Alex, American, 20:
 “我还不知道。我的老师说，没有人能先看到答案再选择。所以我打算先工作两个月，看看自己喜欢什么、不喜欢什么。|"I don't know yet. My teacher says nobody gets to see the answer before choosing. So I plan to work for two months first and find out what I like and what I don't.
 八月以后你们再来问我吧。”|Ask me again after August."
@@ -115,7 +115,7 @@ title: 四个留学生，四种选择|Four international students, four choices|
 - 马上回法国|Go straight back to France
 + 请他们来上海看看|Invite them to Shanghai to see it
 - 换一个城市学习|Study in another city
-= 如果他们不同意，我就请他们来上海看看，再选择.
+= 如果他们不同意，我就请他们来上海看看，再决定.
 ? 大卫以前以为什么？|What did David once believe?
 - 汉语很难学|Chinese is hard to learn
 - 当老师很容易|Teaching is easy

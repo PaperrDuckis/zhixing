@@ -1,0 +1,49 @@
+## a
+scene: Saturday morning, just before Alex's first solo metro trip. 王浩 gives him directions without getting out of bed.
+林安: 王浩，地铁站怎么走？|Wang Hao, how do I get to the metro station?
+王浩: 从学校门口出去，往前走。路上有一家面包店。|Go out the campus gate and head straight. There's a bakery on the way.
+林安: 车站在面包店旁边吗？|Is the station next to the bakery?
+王浩: 不在，但是你可以给我买个面包。|No, but you could get me some bread.
+林安: 王浩！地铁站在哪儿？|Wang Hao! Where's the metro station?
+王浩: 再走五分钟，过了那条大路就是。|Another five minutes. It's just across that big road.
+林安: 从这儿到南京东路，要坐几站？|How many stops is it from here to Nanjing East Road?
+王浩: 七八站吧，二十多分钟。|Seven or eight, I think. Twenty-something minutes.
+林安: 往哪边坐呢？|And which direction do I take?
+王浩: 你上了车就知道了！|You'll find out once you're on the train!
+? 王浩为什么说到面包店？|Why does Wang Hao bring up the bakery?
+- 地铁站在面包店旁边|The metro station is next to it
++ 他想吃面包|He wants some bread
+- 他在面包店等林安|He'll wait for Alex there
+= The station isn't there at all. He says 你可以给我买个面包.
+? 从学校到南京东路要多长时间？|How long does it take from campus to Nanjing East Road?
+- 五分钟|Five minutes
+- 七八分钟|Seven or eight minutes
++ 二十多分钟|Twenty-something minutes
+= 七八站吧，二十多分钟. Seven or eight is the number of stops.
+? 往哪边坐，王浩告诉林安了吗？|Did Wang Hao tell Alex which direction to take?
++ 没有|No
+- 告诉了，往前坐|Yes, straight ahead
+- 告诉了，往学校那边坐|Yes, toward campus
+= All he says is 你上了车就知道了, which is exactly how you end up on the wrong train.
+## c
+scene: That evening, after a day out near Nanjing East Road, Alex wants to redeem himself. He has planned the trip home by bus.
+林安: 我们坐公交车回去吧。我都看好了，这次不会坐错！|Let's take the bus back. I've got it all figured out. No wrong way this time!
+陈雨欣: 好啊。你写在本子上了？|Sure. Did you write it in your notebook?
+林安: 对，坐四站就到，很近！|Yep. It's just four stops. Really close!
+陈雨欣: 四站？学校离这儿很远啊。|Four stops? Campus is a long way from here.
+林安: 我看看……哦，我写错了，是十四站。|Let me see… Oh, I wrote it down wrong. It's fourteen stops.
+旁白: 十分钟以后，车不走了。|Ten minutes later, the bus stops moving.
+司机: 不好意思，车坏了，请大家下车。|Sorry, folks, the bus has broken down. Everybody off, please.
+林安: 坏了？离学校还有几站？|Broken down? How many stops to campus?
+陈雨欣: 十三站。林安，我们去坐地铁吧。|Thirteen. Alex, let's go take the metro.
+林安: 好。这次你走前边。|OK. You lead the way this time.
+? 林安写错了什么？|What did Alex write down wrong?
+- 车站的名字|The name of the stop
++ 坐几站|The number of stops
+- 坐哪个公交车|Which bus to take
+= He says 四站, checks his notebook, and it's really 十四站.
+? 他们为什么下车？|Why do they get off?
++ 公交车坏了|The bus broke down
+- 他们坐错车了|They're on the wrong bus
+- 他们到学校了|They've reached campus
+= The driver says 车坏了，请大家下车.

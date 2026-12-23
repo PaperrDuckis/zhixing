@@ -11,14 +11,14 @@ The first hot Saturday of June. The four friends are at the zoo to see the panda
 毛|máo|n|fur, hair; (also) 0.1 yuan|这只小狗的毛又白又长。|This puppy's fur is long and white.|狗毛, 毛很长, 五毛钱
 可爱|kě'ài|adj|cute, lovable|你小时候的照片可爱极了。|You're absolutely adorable in your childhood photos.|可爱的孩子, 很可爱
 极|jí|adv|extremely (often adjective + 极了)|今天热极了，狗都不想出门。|It's boiling today. Even the dog doesn't want to go out.|好极了, 漂亮极了, 极少
-像|xiàng|v|to be like, to resemble|你笑起来特别像你妈妈。|You look just like your mum when you smile.|很像, 不像, 像他一样
+像|xiàng|v|to be like, to resemble|你笑起来特别像你妈妈。|You look just like your mom when you smile.|很像, 不像, 像他一样
 羊|yáng|n|sheep, goat|你看，那边有几只羊在吃草。|Look, there are a few sheep grazing over there.|一只羊, 小羊, 羊肉
 牛|niú|n|cow, cattle|这儿的牛一看见人就走过来。|The cows here come over as soon as they see people.|牛肉, 小牛, 养牛
 马|mǎ|n|horse|我没骑过马，有点儿害怕。|I've never ridden a horse. I'm a bit scared.|骑马, 一匹马, 白马
-鸡|jī|n|chicken|奶奶家的鸡每天早上五点就叫。|Grandma's chickens start up at five every morning.|养鸡, 鸡肉, 一只鸡
+鸡|jī|n|chicken|奶奶家的鸡每天早上五点就叫。|Grandma's chickens start crowing at five every morning.|养鸡, 鸡肉, 一只鸡
 公园|gōngyuán|n|park|下班以后，他喜欢一个人在公园里坐一会儿。|After work he likes to sit in the park by himself for a while.|去公园, 公园里
 草地|cǎodì|n|lawn, grass|天气好的时候，很多人坐在草地上看书。|When the weather's nice, lots of people sit on the grass and read.|一块草地, 坐在草地上
-照|zhào|v|to take (a photo); to shine on|请帮我们照一张，把后面的山也照上。|Please take one of us, and get the hills behind in too.|照一张, 照得很好
+照|zhào|v|to take (a photo); to shine on|请帮我们照一张，把后面的山也照进去。|Please take one of us, and get the hills behind us in too.|照一张, 照得很好
 拍照|pāizhào|v|to take photos|这里不能拍照，出去以后可以。|You can't take photos in here, but you can outside.|给我拍照, 拍张照, 不能拍照
 照相|zhàoxiàng|v|to take photos; to have one's photo taken|爷爷不喜欢照相，一照相就不笑了。|Grandpa doesn't like having his photo taken. He stops smiling the moment you point a camera.|给孩子照相, 照个相
 相机|xiàngjī|n|camera|这个旧相机是爸爸年轻的时候用的。|My dad used this old camera when he was young.|一个相机, 带相机
@@ -28,7 +28,7 @@ The first hot Saturday of June. The four friends are at the zoo to see the panda
 黄色|huángsè|n|yellow|黄色的那把伞是我的，蓝的是他的。|The yellow umbrella's mine. The blue one's his.|黄色的花, 浅黄色
 头|tóu|mw|(for cows, pigs and other large animals)|他叔叔家养了二十头牛，每天四点就得起床。|His uncle keeps twenty cows and has to get up at four every day.|一头牛, 三头牛
 种|zhǒng|mw|kind, type|这种水果我没吃过，甜吗？|I've never had this kind of fruit. Is it sweet?|一种动物, 这种人, 很多种
-游客|yóukè|n|tourist, visitor|一放假，外滩上到处都是游客。|As soon as the holidays start, the Bund is full of tourists.|外国游客, 游客很多
+游客|yóukè|n|tourist, visitor|一放假，外滩上到处都是游客。|As soon as a holiday starts, the Bund is full of tourists.|外国游客, 游客很多
 怕|pà|v|to be afraid of|我妹妹什么都不怕，就怕打雷。|My sister isn't afraid of anything except thunder.|怕狗, 怕冷, 不怕
 冰激凌|bīngjīlíng|n|ice cream|太阳这么大，冰激凌一会儿就变成水了。|The sun's so strong that ice cream turns to water in no time.|吃冰激凌, 一个冰激凌
 ## story
@@ -39,9 +39,9 @@ The first hot Saturday of June. The four friends are at the zoo to see the panda
 旁白: 他们看了羊，看了牛，还在草地上吃了冰激凌。|They look at the sheep and the cows, and eat ice cream on the grass.
 苏菲: 那头小牛头上的毛，跟王浩早上起床的头发一样！等一下，我照一张……我的手机呢？|The fur on that calf's head looks just like Wang Hao's hair when he gets up! Hang on, I'll take a picture… Where's my phone?
 林安: 包里没有吗？|Isn't it in your bag?
-苏菲: 没有！里面有笔记本、伞、香蕉，就是少了手机。急死我了！|No! There's a notebook, an umbrella, a banana… just no phone. I'm going out of my mind!
-陈雨欣: 别急。刚才吃冰激凌的时候，你还用它照相了。|Don't panic. You were still taking photos with it when we were having ice cream.
-林安: 我给你的手机打个电话。大家都别说话，听听声音。|I'll ring it. Everybody be quiet and listen.
+苏菲: 没有！里面有笔记本、伞、香蕉，就是少了手机。急死我了！|No! There's a notebook, an umbrella, a banana… just no phone. I'm freaking out!
+陈雨欣: 别急。刚才吃冰激凌的时候，你还用它照相呢。|Don't panic. You were still taking photos with it when we were having ice cream.
+林安: 我给你的手机打个电话。大家都别说话，听听声音。|I'll call it. Everybody be quiet and listen.
 旁白: 电话响了很久，突然有人接了。|It rings for a long time. Suddenly someone picks up.
 工作人员: 喂，你好。这是谁的手机啊？|Hello? Whose phone is this?
 林安: 您好！是我朋友丢的。您在哪儿？|Hello! My friend lost it. Where are you?
@@ -65,7 +65,7 @@ The first hot Saturday of June. The four friends are at the zoo to see the panda
 ? 他们怎么找到了手机？|How did they find the phone?
 - 他们回去看了草地|They went back to check the grass
 - 苏菲在包里找到了|Sophie found it in her bag
-+ 林安打电话，有人接了|Alex rang it and someone answered
++ 林安打电话，有人接了|Alex called it and someone answered
 = 我给你的手机打个电话…突然有人接了.
 ? 手机在哪儿？|Where was the phone?
 - 在大熊猫那儿|By the pandas
@@ -75,7 +75,7 @@ The first hot Saturday of June. The four friends are at the zoo to see the panda
 ? 最后苏菲想做什么？|What does Sophie want to do at the end?
 - 再买一个冰激凌|Buy another ice cream
 - 给羊吃香蕉|Feed the sheep a banana
-+ 跟那位叔叔照相|Have a photo with the man
++ 跟那位叔叔照相|Take a photo with the man
 = 叔叔，我能跟您照张相吗？
 ## natural
 这个孩子非常可爱。|这孩子可爱死了！|This kid is so cute!|…死了 is the strong, chatty version of 极了. Fine with friends about good or bad things.
@@ -83,34 +83,34 @@ The first hot Saturday of June. The four friends are at the zoo to see the panda
 您能为我们拍一张照片吗？|您好，能帮我们拍张照吗？|Hello, could you take a photo of us?|The standard request to a stranger. Hold out the phone and smile.
 ## fix
 一个人走来了前面。|前面走来了一个人。|When somebody new comes into view, start with the place: 前面 + 走来了 + 一个人.
-今天很热极了。|今天热极了。|极了 already means "extremely". Don't add 很 or 非常 in front.
+今天很热极了。|今天热极了。|极了 already means "extremely." Don't add 很 or 非常 in front.
 我妹妹怕很狗。|我妹妹很怕狗。|怕 is a verb of feeling: 很 goes in front of it.
 教室里少那个椅子了。|教室里少了一把椅子。|What appears or disappears is new information, so use a number + measure word, not 那个.
 ## translate
-A dog ran out of the park.|公园里跑出来一只狗。/ 公园里跑出来了一只狗。/ 从公园里跑出来一只狗。
-The pandas are extremely cute.|大熊猫可爱极了。/ 大熊猫可爱得很。
+A dog ran out of the park.|公园里跑出来一只狗。/ 公园里跑出来了一只狗。/ 从公园里跑出来一只狗。/ 一只狗从公园里跑出来了。/ 一只狗从公园里跑了出来。
+The pandas are extremely cute.|大熊猫可爱极了。/ 大熊猫可爱得很。/ 熊猫可爱极了。
 What kind of animal is this?|这是什么动物？/ 这是一种什么动物？/ 这是哪种动物？
 I've lost my camera.|我的相机丢了。/ 我把相机丢了。/ 我丢了相机。
-She looks like her older sister.|她很像她姐姐。/ 她像她姐姐。/ 她长得像她姐姐。/ 她长得很像她姐姐。
+She looks like her older sister.|她很像她姐姐。/ 她像她姐姐。/ 她长得像她姐姐。/ 她长得很像她姐姐。/ 她跟她姐姐很像。/ 她和她姐姐很像。
 ## culture
-Pandas and names|Giant pandas live in the wild only in Sichuan, Shaanxi and Gansu, but quite a few Chinese zoos have some. Each has a name, often a doubled one such as 花花, and the popular ones have fans who follow live video of them online. If you visit, go in the morning: pandas are most active then, and at weekends and on public holidays the queues can be long. Some places forbid flash photography and tapping on the glass. If you lose something, look for 失物招领, the lost property desk.
+Pandas and names|Giant pandas live in the wild only in Sichuan, Shaanxi and Gansu, but quite a few Chinese zoos have some. Each has a name, often a doubled one such as 花花, and the popular ones have fans who follow live video of them online. If you visit, go in the morning: pandas are most active then, and on weekends and on public holidays the lines can be long. Some places forbid flash photography and tapping on the glass. If you lose something, look for 失物招领, the lost and found.
 ## speak
-You've lost something at a park. Tell a member of staff what it is, what it looks like and when you last had it.|您好，我把相机丢了。是一个黑色的旧相机，不太大。半个小时以前，我在草地那边照相的时候还有，后来去看大熊猫，就突然不见了。我着急得很，您能帮我找找吗？
+You've lost something at a park. Tell a staff member what it is, what it looks like and when you last had it.|您好，我把相机丢了。是一个黑色的旧相机，不太大。半个小时以前，我在草地那边照相的时候还有，后来去看大熊猫，就突然不见了。我着急得很，您能帮我找找吗？
 ## write
 Post a short "lost" notice.|星期六上午，我在动物园丢了一个蓝色的包，里面有一个笔记本和一把黄色的伞。可能丢在羊和马中间的草地上了。如果您看到了，请给我打电话。谢谢您！苏菲
 ## reading
-title: 给游客的八句话|Eight things for visitors to know|zoo leaflet
+title: 给游客的八句话|Eight things for visitors to know|zoo brochure
 欢迎来动物园！我们这儿一共住着三百多种动物。看它们以前，请先看看这张纸。|Welcome to the zoo! More than three hundred kinds of animals live here. Before you look at them, please look at this sheet.
 一、动物也要休息。大熊猫上午九点到十一点最喜欢动，下午一般都在睡觉。想看它吃东西的游客，请早点儿来。|1. Animals need rest too. Giant pandas are liveliest from nine to eleven and usually sleep in the afternoon. If you want to see them eat, please come early.
-二、可以拍照，但是请把灯关掉。突然亮一下，小动物会害怕。|2. You may take photos, but please turn off the flash. A sudden bright light frightens small animals.
-三、别给动物吃东西。去年有一头牛吃了游客给的蛋糕，病了三天。|3. Don't feed the animals. Last year a cow ate some cake a visitor gave it and was ill for three days.
+二、可以拍照，但是请关掉闪光灯。突然亮一下，小动物会害怕。|2. You may take photos, but please turn off the flash. A sudden bright light frightens small animals.
+三、别给动物吃东西。去年有一头牛吃了游客给的蛋糕，病了三天。|3. Don't feed the animals. Last year a cow ate some cake a visitor gave it and was sick for three days.
 四、别把手机和相机拿得太近。羊什么都吃，真的，什么都吃。|4. Don't hold phones and cameras too close. The sheep eat anything. Really, anything.
-五、想骑马的小朋友，身高要在一米二以上，而且必须有大人在旁边。|5. Children who want to ride a horse must be over 1.2 metres tall, and an adult must be with them.
-六、在草地上可以坐，可以吃饭，走的时候请把自己的东西都带走，别给草地留下“礼物”。|6. You're welcome to sit and eat on the grass. When you leave, please take everything with you, and don't leave the lawn any "presents".
-七、如果孩子不见了，别到处跑，请马上告诉穿蓝衣服的人，我们会帮您一起找。|7. If you lose a child, don't run around. Tell someone in blue at once, and we'll help you look.
-八、东西丢了，请去南门旁边的小屋子。上个月那里有二十六把伞、九个手机，还有一条裤子。|8. If you've lost something, go to the hut by the south gate. Last month it held twenty-six umbrellas, nine phones and a pair of trousers.
+五、想骑马的小朋友，身高要在一米二以上，而且必须有大人在旁边。|5. Children who want to ride a horse must be over 1.2 meters tall, and an adult must be with them.
+六、在草地上可以坐，可以吃饭，走的时候请把自己的东西都带走，别给草地留下“礼物”。|6. You're welcome to sit and eat on the grass. When you leave, please take everything with you, and don't leave the lawn any "presents."
+七、如果孩子不见了，别到处跑，请马上告诉穿蓝衣服的人，我们会帮您一起找。|7. If you lose a child, don't run around. Tell someone in blue right away, and we'll help you look.
+八、东西丢了，请去南门旁边的小屋子。上个月那里有二十六把伞、九个手机，还有一条裤子。|8. If you've lost something, go to the little building by the south gate. Last month it held twenty-six umbrellas, nine phones and a pair of pants.
 我们不知道那位客人是怎么回家的。|We don't know how that visitor got home.
-祝大家今天玩儿得高兴！|Have a lovely day!
+祝大家今天玩儿得高兴！|Have a great day!
 ## readcheck
 ? 想看大熊猫吃东西，什么时候去好？|When should you go to see the pandas eat?
 + 上午十点|10 a.m.
@@ -119,11 +119,11 @@ title: 给游客的八句话|Eight things for visitors to know|zoo leaflet
 = 大熊猫上午九点到十一点最喜欢动，下午一般都在睡觉.
 ? 为什么拍照的时候不要离羊太近？|Why not get too close to the sheep with a camera?
 - 羊很怕人|Sheep are afraid of people
-- 羊病了|The sheep are ill
+- 羊病了|The sheep are sick
 + 羊可能会吃手机|They might eat your phone
 = 羊什么都吃，真的，什么都吃.
 ? “那位客人”是谁？|Who is "that visitor"?
 - 丢了孩子的人|Someone who lost a child
-+ 丢了裤子的人|Someone who lost a pair of trousers
++ 丢了裤子的人|Someone who lost a pair of pants
 - 骑马的小朋友|A child riding a horse
-= The lost property list ends with 一条裤子, hence the question of how they got home.
+= The lost-and-found list ends with 一条裤子, hence the question of how they got home.

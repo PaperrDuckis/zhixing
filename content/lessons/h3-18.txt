@@ -1,0 +1,58 @@
+## a
+scene: Friday evening in Shanghai. Alex and Sophie are checking in for their flight to Beijing.
+林安: 飞机几点起飞？|What time does the plane take off?
+苏菲: 八点二十，还早呢。|Eight twenty. We've got time.
+林安: 你的行李怎么这么重？我们只去三天！|Why is your luggage so heavy? We're only going for three days!
+苏菲: 里面有四瓶酒。放假了，得给北京的朋友带点儿礼物。|There are four bottles of wine in it. It's a holiday. I have to bring my friends in Beijing something.
+工作人员: 箱子上最好写个名字。今天飞北京的黑箱子特别多。|You'd better put your name on the suitcase. There are a lot of black ones flying to Beijing today.
+苏菲: 不用，我放了一块红布。没有别的箱子跟它一样。|That's OK, I tied a red cloth on it. No other suitcase looks like it.
+林安: 只有写上名字，才不会拿错。你听见了吗？|You have to write your name on it. That's the only way it won't get mixed up. Did you hear me?
+苏菲: 听见了，听见了。快走吧！往东还是往西？|I heard you, I heard you. Let's go! East or west?
+林安: 我看看地图……往东。|Let me check the map… East.
+苏菲: 你看，前面就是。我不看地图也知道。|See? It's right up ahead. I didn't need a map to know that.
+林安: 到了北京，宾馆在什么地方，你也知道吗？|And when we get to Beijing, do you know where the hotel is, too?
+苏菲: 不知道。可是我认得我的箱子！|No. But I know my own suitcase!
+? 苏菲的箱子为什么很重？|Why is Sophie's suitcase heavy?
++ 里面有四瓶酒|There are four bottles of wine in it
+- 里面都是书|It's full of books
+- 她带了很多裙子|She packed a lot of dresses
+= 里面有四瓶酒: presents for friends in Beijing.
+? 工作人员让苏菲做什么？|What does the airline worker suggest?
+- 换一个箱子|Using a different suitcase
+- 放一块红布|Tying on a red cloth
++ 写上名字|Writing her name on it
+= 箱子上最好写个名字. The red cloth was Sophie's own idea.
+? 苏菲听见了，后来她写了吗？|Sophie heard the advice. Did she follow it?
+- 写了，写在红布上|Yes, she wrote on the cloth
++ 没写，她觉得不用|No, she didn't think she needed to
+- 没写，她没有笔|No, she didn't have a pen
+= 听见了，听见了, but all she says is 我认得我的箱子！ Hearing isn't the same as listening.
+## c
+scene: Lunch with Mr. Fang at a small dumpling place. His suitcase, bottles and all, is standing next to the table.
+方老师: 老板，除了饺子以外，再来两瓶啤酒！|Sir, besides the dumplings, bring us two beers!
+林安: 方老师，我喝矿泉水就行。|Mr. Fang, mineral water's fine for me.
+老板: 方老师，您又来了！今天谁请客？|Mr. Fang, you're back! Who's paying today?
+林安: 我们。老板，你们店很有名吧？|We are. This place must be famous, right?
+老板: 以前没有名。后来方老师每个星期来一回，每回都带学生。|It didn't used to be. Then Mr. Fang started coming once a week, and he brings students every time.
+苏菲: 方老师，您为什么要买十四瓶醋？|Mr. Fang, why did you buy fourteen bottles of vinegar?
+方老师: 不是买的。这个假期，我去上海看了七个老同学。|I didn't buy them. I went to Shanghai this vacation to see seven old classmates.
+林安: 我知道了，一个人送您两瓶！|I get it. They each gave you two bottles!
+方老师: 对。他们都记得我爱吃饺子，可是谁都没问别人送什么。|Right. They all remembered that I love dumplings, but nobody asked what the others were giving me.
+苏菲: 那您送他们什么了？|And what did you give them?
+方老师: 啤酒，也是一人两瓶。|Beer. Two bottles each, too.
+老板: 饺子来了！醋在桌子上……哦，你们自己有。|Dumplings are up! The vinegar's on the… oh, you've brought your own.
+? 林安喝什么？|What does Alex drink?
+- 啤酒|Beer
++ 矿泉水|Mineral water
+- 茶|Tea
+= 我喝矿泉水就行.
+? 方老师的醋是从哪儿来的？|Where did Mr. Fang's vinegar come from?
+- 他在上海买的|He bought it in Shanghai
+- 饺子馆送的|The dumpling place gave it to him
++ 老同学送的|His old classmates gave it to him
+= Seven classmates, 一个人送您两瓶: that makes fourteen.
+? 这家店为什么越来越有名？|Why has the place become better known?
++ 方老师常带学生来|Mr. Fang often brings students
+- 那儿的啤酒很好喝|The beer there is good
+- 店在故宫旁边|It's next to the Forbidden City
+= 后来方老师每个星期来一回，每回都带学生.

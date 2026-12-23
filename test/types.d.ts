@@ -1,0 +1,1 @@
+declare module '*.mjs' { export const hash: (s: string) => string; export const jobs: () => { id: string; text: string; who: string; pack: string }[]; export const sayOf: (t: [string, string?][]) => { say: string[]; bad: string[] }; export const split: (py: string, n: number) => string[] | null; export const digits: (t: string, next?: string, prev?: string) => string | null }

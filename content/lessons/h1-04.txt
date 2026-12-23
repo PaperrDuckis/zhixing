@@ -30,15 +30,15 @@ scene: Out for a walk near campus, 苏菲 is hoping for something that smells li
 王浩: 包子。包子是中国的面包！|Steamed buns. They're Chinese bread!
 苏菲: 包子不是面包！你做饭吗？|Steamed buns are not bread! Do you cook?
 王浩: 我不做饭，我吃饭。|I don't cook. I eat.
-苏菲: 好，我做面包，你吃。|OK then, I'll bake the bread and you eat it.
-王浩: 好！我要很多很多！|Deal! I want lots and lots!
+苏菲: 好，我做饭，你吃饭。|OK then, I'll cook and you eat.
+王浩: 好！我想吃很多很多！|Deal! I'm going to eat lots and lots!
 ? 那是什么店？|What is the place they pass?
 - 面包店|A bakery
 - 茶店|A tea shop
 + 饭店|A restaurant
 = 苏菲 hopes it's a 面包店, but 王浩 says 那是饭店.
-? 谁做面包？|Who is going to make bread?
+? 谁做饭？|Who is going to cook?
 + 苏菲|Sophie
 - 王浩|Wang Hao
 - 张阿姨|Auntie Zhang
-= She offers: 我做面包，你吃. 王浩 only does the eating.
+= She offers: 我做饭，你吃饭. That suits 王浩 just fine.

@@ -2,8 +2,8 @@
 Field notes from a young linguist who recorded the last great storyteller of a mountain village, and then dropped the recorder in a river.
 ## words
 方言|fāngyán|n|dialect|我听不懂他们的方言，只能一直笑。|I can't understand their dialect, so all I can do is keep smiling.|说方言, 当地的方言
-录音|lùyīn|n|recording; to record sound|我把老师的课录音了，回家再听。|I recorded the lecture so I could listen again at home.|一段录音, 录音笔
-录音机|lùyīnjī|n|recorder|这台录音机比手机还小。|This recorder is even smaller than a phone.|打开录音机, 一台录音机
+录音|lùyīn|n|recording; to record sound|我把老师的课录音了，回家再听。|I recorded the lecture so I could listen again at home.|一段录音, 听录音
+录音笔|lùyīnbǐ|n|(pen-shaped) voice recorder|这支录音笔比手机还小。|This recorder is even smaller than a phone.|打开录音笔, 一支录音笔
 村子|cūnzi|n|village|村子里只有一家小商店。|There's just one small shop in the village.|山里的村子, 整个村子
 山路|shānlù|n|mountain road|下雨以后，山路很难走。|The mountain road is hard going after rain.|走山路, 一段山路
 桥|qiáo|n|bridge|过了这座桥就是我们学校。|Our school is just across this bridge.|一座桥, 过桥
@@ -14,7 +14,7 @@ Field notes from a young linguist who recorded the last great storyteller of a m
 口音|kǒuyīn|n|accent|他说普通话有一点儿南方口音。|He speaks Mandarin with a slight southern accent.|有口音, 南方口音
 ## reading
 title: 老虎借火|The Tiger Who Borrowed Fire|story
-我叫叶青，研究方言。去年秋天，我坐了五个小时汽车，又走了两个小时山路，到了一个叫石塘的村子。|My name is Ye Qing and I study dialects. Last autumn, after five hours on a bus and two hours walking on mountain roads, I arrived at a village called Shitang.
+我叫叶青，研究方言。去年秋天，我坐了五个小时汽车，又走了两个小时山路，到了一个叫石塘的村子。|My name is Ye Qing and I study dialects. Last fall, after five hours on a bus and two hours walking on mountain roads, I arrived at a village called Shitang.
 石塘话只有这个村子的人会说。年轻人都出去打工了，说普通话。真正说得好的，听说只剩一个人，姓康，八十八岁。|Shitang speech is spoken only in this village. The young people have all left to find work, and they speak Mandarin. Of those who really spoke it well, I'd heard, only one was left: Old Kang, aged eighty-eight.
 石塘在半山上，三十几座老房子，一半已经没有人住。村口有一棵大树，树下永远坐着两三个老人，看见我来了，就用我听不懂的话讨论我的鞋。|Shitang sits halfway up a mountain: thirty-odd old houses, half of them empty. There's a big tree at the entrance to the village with two or three old people always sitting under it. When they saw me coming they discussed my shoes, in words I couldn't understand.
 康大爷没有牙，但是有很多故事。我问他哪个最好，他想都没想：“老虎借火。”|Old Kang had no teeth, but he had plenty of stories. I asked him which was the best, and he answered without a second's thought: "The Tiger Who Borrowed Fire."
@@ -24,12 +24,12 @@ title: 老虎借火|The Tiger Who Borrowed Fire|story
 康大爷讲了四十七分钟。他学老虎说话，学老太太说话，还学风的声音。讲到最重要的地方，他咳嗽了三下，喝了口茶，才往下讲。|Old Kang talked for forty-seven minutes. He did the tiger's voice, he did the old woman's voice, and he did the wind. When he got to the most important part he coughed three times and took a sip of tea before going on.
 我后来才知道，他每次讲到那儿都咳嗽三下。那不是病，那是故事的一部分。|Only later did I learn that he coughed three times at that point every single time. It wasn't illness. It was part of the story.
 第二天我下山。在桥上，我想拍一张照片，手一滑，包掉进了河里。|The next day I started down the mountain. On the bridge I wanted to take a photo, my hand slipped, and my bag fell into the river.
-包后来找到了。录音机没找到。|The bag was found. The recorder wasn't.
-我站在桥上，水很急，很响。我想，那里面有四十七分钟，现在正往海里走。|I stood on the bridge. The water was fast and loud. There are forty-seven minutes in there, I thought, on their way to the sea.
-我给康大爷打电话道歉。他笑了半天，说：“掉了就掉了，我还在这儿呢。春天你再来，我再给你讲一遍，讲得更好。”|I phoned Old Kang to apologise. He laughed for a good while. "If it's gone, it's gone," he said. "I'm still here. Come back in spring and I'll tell it again, better."
+包后来找到了。录音笔没找到。|The bag was found. The recorder wasn't.
+我站在桥上，水很急，很响。我想，那里面有四十七分钟，现在正跟着河水往海里去。|I stood on the bridge. The water was fast and loud. There are forty-seven minutes in there, I thought, on their way to the sea.
+我给康大爷打电话道歉。他笑了半天，说：“掉了就掉了，我还在这儿呢。春天你再来，我再给你讲一遍，讲得更好。”|I called Old Kang to apologize. He laughed for a good while. "If it's gone, it's gone," he said. "I'm still here. Come back in spring and I'll tell it again, better."
 二月，他的孙女给我发了一条短信。只有一行字，我看完就知道，春天不用去了。|In February his granddaughter sent me a text message. It was only one line, and when I'd read it I knew there was no need to go in spring.
 可是三月我还是去了。我也说不清为什么，可能是想当面说一声对不起，可是已经没有人可以听了。|In March I went anyway. I couldn't really say why. Perhaps I wanted to say sorry in person, only there was no longer anyone to hear it.
-村里人在康家的院子里请我吃饭，来了十几个老人。我把丢录音机的事讲了，讲着讲着就哭了。|The villagers gave me a meal in the Kangs' yard. A dozen or so old people came. I told them how I'd lost the recorder, and as I told it I began to cry.
+村里人在康家的院子里请我吃饭，来了十几个老人。我把丢录音笔的事讲了，讲着讲着就哭了。|The villagers gave me a meal in the Kangs' yard. A dozen or so old people came. I told them how I'd lost the recorder, and as I told it I began to cry.
 坐在我旁边的一位奶奶拍拍我的手，说：“你哭什么？那个故事，我们都听过一百遍了。”|The old lady beside me patted my hand. "What are you crying for?" she said. "We've all heard that story a hundred times."
 她放下碗，马上就开始讲：“从前，冬天特别冷，山上的老虎……”|She put down her bowl and started straight in: "Once upon a time there was a bitterly cold winter, and the tiger on the mountain..."
 “不对！”对面的爷爷说，“先讲老太太，再讲老虎。”|"No!" said the old man opposite. "The old woman comes first, and then the tiger."
@@ -44,20 +44,20 @@ title: 老虎借火|The Tiger Who Borrowed Fire|story
 我以为他们忘了。可是没有人着急，好像都在等什么。|I thought they'd forgotten it. But nobody was in any hurry. They all seemed to be waiting for something.
 然后，门口传来了三声咳嗽。|Then from the doorway came three coughs.
 我后背一下子凉了。那是康大爷的声音，一点儿都没错。|A chill went down my back. It was Old Kang's voice, no question about it.
-我回头一看，门口站着他的重孙，十一岁，叫豆豆，手里拿着半个馒头。|I turned round. In the doorway stood his great-grandson Doudou, eleven years old, with half a steamed bun in his hand.
+我回头一看，门口站着他的重孙，十一岁，叫豆豆，手里拿着半个馒头。|I turned around. In the doorway stood his great-grandson Doudou, eleven years old, with half a steamed bun in his hand.
 “太爷爷每次到这儿都咳嗽。”他说，好像在说一件特别普通的事，“然后他喝茶。然后老虎说——”|"Great-grandpa always coughs here," he said, as if it were the most ordinary thing in the world. "Then he drinks his tea. Then the tiger says..."
-他换了一种声音，又老又低，一个牙都没有的声音，用石塘话说了下去。|And he changed his voice, to one that was old and low and hadn't a tooth in it, and carried on in Shitang.
+他换了一种声音，又老又低，一颗牙都没有的声音，用石塘话说了下去。|And he changed his voice, to one that was old and low and didn't have a tooth in it, and carried on in Shitang.
 老虎第二天真的来还火了。可是一夜过去，火已经没有了，他的尾巴上只剩下一圈一圈的黑色。|The next day the tiger really did come to return the fire. But a night had passed and the fire was out, and all that was left on his tail was ring after ring of black.
-老虎很不好意思，说：“老太太，火没了，我还不了了。”|The tiger was terribly ashamed. "Old mother," he said, "the fire's gone out. I can't give it back."
+老虎很不好意思，说：“老太太，火没了，我还不了了。”|The tiger was terribly ashamed. "Ma'am," he said, "the fire's gone out. I can't give it back."
 老太太说：“你这一夜暖和不暖和？”|"Were you warm all night?" asked the old woman.
 “暖和。”|"I was."
-“那就不用还了。”|"Then you've nothing to give back."
+“那就不用还了。”|"Then you have nothing to give back."
 院子里很安静。一个奶奶擦了擦眼睛，然后说：“是红薯，不是馒头。”大家又吵起来了。|The yard was quiet. One of the old ladies wiped her eyes. Then she said, "It was sweet potato, not steamed buns," and they were off again.
 回到学校，我把录音交给了我的教授，两小时四十分钟，十四个人，一个孩子，两只鸡。我说对不起，这个录音太乱了，不能用。|Back at the university I handed the recording to my professor: two hours and forty minutes, fourteen old people, one child and two chickens. I said I was sorry, it was too much of a mess to be of any use.
-教授戴着耳机听了一个下午。他说：“秋天那个，是一位老人在讲故事。这个，是一个村子在说话。你以为你丢了什么？”|He listened to it all afternoon with his headphones on. "The one from the autumn was an old man telling a story," he said. "This one is a village talking. What is it you think you lost?"
-故事到这儿应该结束了，可是六月，有人给我寄来了一个小盒子。|That ought to be the end, but in June somebody sent me a small box.
-是山下一个钓鱼的人寄的。他在河边捡到了一台录音机，后面贴着我的名字和学校。|It came from a man who fished at the foot of the mountain. He had picked up a recorder on the river bank, with my name and university on the back.
-学校里最会修东西的同学修了两个星期。四十七分钟，救回来的只有六秒。|The best repair man in our department worked on it for two weeks. Of forty-seven minutes, he saved six seconds.
+教授戴着耳机听了一个下午。他说：“秋天那个，是一位老人在讲故事。这个，是一个村子在说话。你以为你丢了什么？”|He listened to it all afternoon with his headphones on. "The one from last fall was an old man telling a story," he said. "This one is a village talking. What is it you think you lost?"
+故事到这儿本来应该结束了，可是六月，有人给我寄来了一个小盒子。|That ought to be the end, but in June somebody sent me a small box.
+是山下一个钓鱼的人寄的。他在河边捡到了一支录音笔，后面贴着我的名字和学校。|It came from a man who fished at the foot of the mountain. He had picked up a recorder on the riverbank, with my name and university on the back.
+学校里最会修东西的同学修了两个星期。四十七分钟，救回来的只有六秒。|The student in our department who's best at fixing things worked on it for two weeks. Of the forty-seven minutes, only six seconds could be saved.
 我一个人在办公室里听。先是水一样的声音，然后是一个没有牙的老人，用石塘话问我：|I listened to it alone in the office. First there was a sound like water. Then an old man with no teeth asked me in Shitang:
 “姑娘，录上了没有？”|"Well, girl, did you get that?"
 ## readcheck
@@ -75,7 +75,7 @@ title: 老虎借火|The Tiger Who Borrowed Fire|story
 + 每个人记得的故事都不太一样|Each remembers the story a little differently
 - 他们不喜欢康大爷|They didn't like Old Kang
 - 他们不想让叶青录音|They don't want Ye Qing to record
-= The order, the tail's colour and what the tiger ate are all disputed, because they've all heard it many times over many years.
+= The order, the tail's color and what the tiger ate are all disputed, because they've all heard it many times over many years.
 ? 讲到最重要的地方，大家为什么停了？|Why does everyone stop at the most important part?
 - 他们忘了后面的故事|They'd forgotten the rest
 + 他们在等那三声咳嗽|They were waiting for the three coughs
@@ -88,7 +88,7 @@ title: 老虎借火|The Tiger Who Borrowed Fire|story
 = 你这一夜暖和不暖和？… 那就不用还了. The fire did what it was for.
 ? 教授问“你以为你丢了什么”，他是什么意思？|What does the professor mean by "What is it you think you lost?"
 + 新的录音可能比原来的更有价值|The new recording may be worth more than the old
-- 她应该赔一台录音机|She should pay for the recorder
+- 她应该赔一支录音笔|She should pay for the recorder
 - 她忘了把什么东西带回来|She forgot to bring something back
 = The first was one man telling a story; the second is 一个村子在说话.
 ? 最后的六秒为什么让人难忘？|What makes the final six seconds so striking?

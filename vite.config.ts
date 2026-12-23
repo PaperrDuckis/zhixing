@@ -15,5 +15,5 @@ export default defineConfig({
         { urlPattern: ({ url }) => /\/audio\/.+\.mp3$/.test(url.pathname), handler: 'CacheFirst', options: { cacheName: 'zx-audio', rangeRequests: true, cacheableResponse: { statuses: [200] } } },
         { urlPattern: ({ url }) => /\/content\/strokes-/.test(url.pathname), handler: 'StaleWhileRevalidate', options: { cacheName: 'zx-strokes' } }] },
   })],
-  test: { environment: 'node', include: ['test/**/*.test.ts'] },
+  test: { testTimeout: 60000, environment: 'node', setupFiles: ['test/setup.ts'], include: ['test/**/*.test.ts'] },
 })

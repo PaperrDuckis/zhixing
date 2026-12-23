@@ -1,25 +1,25 @@
 ## goals
-Describe a flat: rooms, floor, facing, furniture and neighbourhood
+Describe an apartment: rooms, floor, facing, furniture and neighborhood
 Say that someone or something has appeared or disappeared (楼上搬来了一家人)
 Use 层, 张, 间 and doubled measure words like 间间
 ## scene
-It's early March. Alex and 王浩 are tired of dorm life, so an agent is showing them a two-bedroom flat near campus. It's on the fifth floor, and there's something behind the door.
+It's early March. Alex and 王浩 are tired of dorm life, so an agent is showing them a two-bedroom apartment near campus. It's on the fifth floor, and there's something behind the door.
 ## words
-房子|fángzi|n|house; flat|这套房子有两个房间，住三个人也可以。|This flat has two bedrooms; three people could live here too.|找房子, 看房子, 一套房子
-附近|fùjìn|n|nearby; the area around|请问，这附近有没有药店？|Excuse me, is there a chemist's around here?|学校附近, 住在附近
-小区|xiǎoqū|n|residential compound|我们小区门口有一家很好吃的包子店。|There's a great bun shop at the entrance to our compound.|老小区, 小区门口, 小区里
-层|céng|mw|floor; layer|书店在三层，你坐电梯上去吧。|The bookshop is on the third floor. Take the lift up.|第一层, 五层楼, 住几层
-电梯|diàntī|n|lift, elevator|电梯里人太多了，我们等下一个吧。|The lift is too full. Let's wait for the next one.|坐电梯, 等电梯
+房子|fángzi|n|house; apartment|这套房子有两个房间，住三个人也可以。|This apartment has two bedrooms; three people could live here too.|找房子, 看房子, 一套房子
+附近|fùjìn|n|nearby; the area around|请问，这附近有没有药店？|Excuse me, is there a drugstore around here?|学校附近, 住在附近
+小区|xiǎoqū|n|residential compound|我们小区门口有一家很好吃的包子店。|There's a great bun place at the entrance to our compound.|老小区, 小区门口, 小区里
+层|céng|mw|floor; layer|书店在三层，你坐电梯上去吧。|The bookstore is on the third floor. Take the elevator up.|第一层, 五层楼, 住几层
+电梯|diàntī|n|elevator|电梯里人太多了，我们等下一个吧。|The elevator is too full. Let's wait for the next one.|坐电梯, 等电梯
 楼梯|lóutī|n|stairs|上楼梯的时候别看手机，小心点儿！|Don't look at your phone while you're going up the stairs. Be careful!|走楼梯, 上楼梯
 空调|kōngtiáo|n|air conditioner|外面三十八度，教室里的空调还坏了。|It's 38 degrees outside, and the classroom air conditioner is broken.|开空调, 关空调
 冰箱|bīngxiāng|n|fridge|冰箱里只有一个鸡蛋和半瓶水。|There's only an egg and half a bottle of water in the fridge.|开冰箱, 放在冰箱里
-洗衣机|xǐyījī|n|washing machine|王浩把手机和裤子一起放进了洗衣机。|Wang Hao put his phone in the washing machine along with his trousers.|用洗衣机, 新洗衣机
+洗衣机|xǐyījī|n|washing machine|王浩把手机和裤子一起放进了洗衣机。|Wang Hao put his phone in the washing machine along with his pants.|用洗衣机, 新洗衣机
 卫生间|wèishēngjiān|n|bathroom, toilet|早上八点，两个人都想用卫生间。|At eight in the morning, both of them want the bathroom.|去卫生间, 打扫卫生间
 沙发|shāfā|n|sofa|我昨天晚上在沙发上睡着了。|I fell asleep on the sofa last night.|坐在沙发上, 一张沙发
 屋子|wūzi|n|room|屋子里真热，把窗户打开吧。|It's really hot in this room. Let's open the window.|一间屋子, 打扫屋子
 环境|huánjìng|n|environment; surroundings|这家咖啡店环境不错，可以坐一下午。|This café has a nice atmosphere. You could sit here all afternoon.|学习环境, 环境很好
 安静|ānjìng|adj|quiet|图书馆里很安静，大家都在看书。|It's quiet in the library. Everyone is reading.|很安静, 安静一点儿
-满意|mǎnyì|adj|satisfied, pleased|妈妈对新买的手机很满意。|Mum is very happy with the new phone she bought.|很满意, 对工作不满意
+满意|mǎnyì|adj|satisfied, pleased|妈妈对新买的手机很满意。|Mom is very happy with the new phone she bought.|很满意, 对工作不满意
 旧|jiù|adj|old, used (of things)|这本词典很旧了，可是我每天都用。|This dictionary is old, but I use it every day.|旧衣服, 旧手机, 又旧又小
 南|nán|n|south|一直往南走，十分钟就到同济大学了。|Keep going south and you'll reach Tongji University in ten minutes.|往南走, 南边, 南门
 方便|fāngbiàn|adj|convenient|从这儿坐地铁去外滩很方便。|It's easy to get to the Bund by metro from here.|很方便, 不方便, 方便的时候
@@ -27,22 +27,22 @@ It's early March. Alex and 王浩 are tired of dorm life, so an agent is showing
 室|shì|n|room (in room numbers and compounds)|我住在六号楼五零二室。|I live in Building 6, Room 502.|两室一厅, 教室, 办公室
 树|shù|n|tree|学校门口的那棵大树有一百多年了。|That big tree by the school gate is over a hundred years old.|一棵树, 大树, 树下
 带|dài|v|to take along; to lead someone|周末我带你去看看我的学校。|I'll take you to see my school this weekend.|带朋友, 带伞, 带孩子
-灯|dēng|n|lamp, light|这么晚了，李老师办公室的灯还开着。|It's so late, and the light in Professor Li's office is still on.|开灯, 关灯, 一个灯
-有些|yǒuxiē|adv|somewhat, rather|听说房子已经没有了，他有些不高兴。|He was rather unhappy to hear the flat had already gone.|有些累, 有些贵, 有些不好意思
-大小|dàxiǎo|n|size|这双鞋的大小正好，就是颜色不太好看。|These shoes are just the right size; I'm just not keen on the colour.|房间的大小, 大小不一样
+灯|dēng|n|lamp, light|这么晚了，李老师办公室的灯还开着。|It's so late, and the light in Professor Li's office is still on.|开灯, 关灯, 房间的灯
+有些|yǒuxiē|adv|somewhat, a little|听说那套房子已经没了，他有些不高兴。|He was a little unhappy to hear that the apartment was already gone.|有些累, 有些贵, 有些不好意思
+大小|dàxiǎo|n|size|这双鞋的大小正好，就是颜色不太好看。|These shoes are just the right size; I just don't love the color.|房间的大小, 大小不一样
 张|zhāng|mw|(for flat things: tables, beds, paper, tickets)|我的房间很小，只能放一张床和一张桌子。|My room is tiny. It only has space for a bed and a desk.|一张桌子, 两张票, 一张床
 ## story
-旁白: 三月的一个星期六，林安和王浩在学校附近看房子。|A Saturday in March. Alex and Wang Hao are looking at flats near campus.
+旁白: 三月的一个星期六，林安和王浩在学校附近看房子。|A Saturday in March. Alex and Wang Hao are looking at apartments near campus.
 中介: 就在前面。这个小区有些旧，可是很安静，也很安全。|It's just ahead. The compound's a bit old, but it's quiet, and it's safe.
-王浩: 房子在几层？有电梯吗？|Which floor is the flat on? Is there a lift?
-中介: 在五层。没有电梯，走楼梯。|Fifth. There's no lift. We take the stairs.
+王浩: 房子在几层？有电梯吗？|Which floor is the apartment on? Is there an elevator?
+中介: 在五层。没有电梯，走楼梯。|Fifth. There's no elevator. We take the stairs.
 王浩: 没事儿，我天天运动。林安，你怎么不说话？|No problem, I exercise every day. Alex, why have you gone quiet?
-林安: 等……等一下。我到三层再说。|Wait… wait a second. I'll talk when I get to the third floor.
-旁白: 门一开，里面跑出来一只大黄猫。|The moment the door opens, a big ginger cat runs out.
+林安: 等……等一下，到了三层再说。|Wait… wait a second. I'll talk when I get to the third floor.
+旁白: 门一开，里面跑出来一只大黄猫。|The moment the door opens, a big orange cat runs out.
 林安: 这猫也住在这儿吗？|Does the cat live here too?
-中介: 不好意思，那是邻居家的，常常自己进来。你们看，两个房间，间间都朝南。|Sorry, that's the neighbour's. It often lets itself in. Look: two bedrooms, and every one of them faces south.
-王浩: 沙发、空调、洗衣机，都有。冰箱里还有一个西瓜！这个也给我们吗？|Sofa, air con, washing machine, it's all here. There's even a watermelon in the fridge! Do we get that too?
-林安: 卫生间的灯坏了。还有，这个屋子里少了一张床。|The bathroom light is broken. And this room is short of a bed.
+中介: 不好意思，那是邻居家的，常常自己进来。你们看，两个房间，间间都朝南。|Sorry, that's the neighbor's. It often lets itself in. Look: two bedrooms, and every one of them faces south.
+王浩: 沙发、空调、洗衣机，都有。冰箱里还有一个西瓜！这个也给我们吗？|Sofa, AC, washing machine, it's all here. There's even a watermelon in the fridge! Do we get that too?
+林安: 卫生间的灯坏了。还有，这个屋子里少了一张床。|The bathroom light is broken. And this room is missing a bed.
 中介: 灯今天就换，床明天就送来。|The light will be replaced today, and the bed will come tomorrow.
 林安: 楼上住的是什么人？|Who lives upstairs?
 中介: 上个月刚搬来了一家人，有两个孩子，特别安静。|A family moved in just last month. Two children, extremely quiet.
@@ -50,11 +50,11 @@ It's early March. Alex and 王浩 are tired of dorm life, so an agent is showing
 王浩: 这叫“特别安静”？|You call this "extremely quiet"?
 中介: 孩子嘛……一个月六千，怎么样？|Well, kids… Six thousand a month. What do you say?
 林安: 五千五的话，我们今天就要。|If it's five and a half, we'll take it today.
-中介: 我先打个电话问问房东。|Let me ring the landlord and ask first.
+中介: 我先打个电话问问房东。|Let me call the landlord and ask first.
 ## check
-? 这套房子有什么问题？|What's wrong with this flat?
+? 这套房子有什么问题？|What's wrong with this apartment?
 - 离学校很远|It's far from the university
-+ 没有电梯|There's no lift
++ 没有电梯|There's no elevator
 - 没有洗衣机|There's no washing machine
 = The agent says 没有电梯，走楼梯. 王浩 finds the washing machine, and they're looking 在学校附近.
 ? 林安上楼的时候为什么不说话？|Why does Alex go quiet on the way up?
@@ -65,7 +65,7 @@ It's early March. Alex and 王浩 are tired of dorm life, so an agent is showing
 ? 那只猫是谁的？|Whose cat is it?
 - 房东的|The landlord's
 - 中介的|The agent's
-+ 邻居的|A neighbour's
++ 邻居的|A neighbor's
 = The agent says 那是邻居家的，常常自己进来.
 ? 楼上住着什么人？|Who lives upstairs?
 - 一个安静的老人|A quiet old man
@@ -80,42 +80,42 @@ It's early March. Alex and 王浩 are tired of dorm life, so an agent is showing
 ## natural
 这套房子每个月多少钱？|这房子一个月多少？|How much is it a month?|With an agent, 一个月多少 is enough; 钱 is understood.
 这里的环境使我很满意。|这儿环境真不错。|It's really nice around here.|People state the thing and comment on it. The first sentence sounds like a survey form.
-价格可以低一点儿吗？|能不能便宜点儿？|Could you come down a bit?|The everyday way to bargain. Fine with agents and at markets, not in a chain shop.
+价格可以低一点儿吗？|能不能便宜点儿？|Could you come down a bit?|The everyday way to bargain. Fine with agents and at markets, not in a chain store.
 ## fix
 一家人搬来了楼上。|楼上搬来了一家人。|For new arrivals, put the place first, then verb + 了, then who turned up.
-我们看了三张房子。|我们看了三套房子。/ 我们看了三个房子。|张 is for flat things such as beds and paper. A flat is counted with 套, or casually with 个.
+我们看了三张房子。|我们看了三套房子。/ 我们看了三个房子。|张 is for flat things such as beds and paper. An apartment is counted with 套, or casually with 个.
 我满意这个房间。|我对这个房间很满意。|满意 is an adjective. Say what you're pleased with using 对.
 书店在五楼层。|书店在五层。/ 书店在五楼。|Use 层 or 楼 after the number, not both.
 ## translate
-Is there a lift? I live on the sixth floor.|有电梯吗？我住六层。/ 有没有电梯？我住在六层。/ 有电梯吗？我住六楼。
-Two students moved in next door.|旁边搬来了两个学生。/ 隔壁搬来了两个学生。
-The flat is a bit old, but it's very convenient.|房子有些旧，但是很方便。/ 房子有点儿旧，可是很方便。/ 这套房子有些旧，可是很方便。
-Every room has air conditioning.|每个房间都有空调。/ 间间都有空调。/ 每间屋子都有空调。
+Is there an elevator? I live on the sixth floor.|有电梯吗？我住六层。/ 有没有电梯？我住在六层。/ 有电梯吗？我住六楼。/ 有没有电梯？我住六楼。/ 有电梯吗？我住在六楼。
+Two students moved in next door.|旁边搬来了两个学生。/ 隔壁搬来了两个学生。/ 隔壁搬来两个学生。/ 旁边搬来两个学生。
+The apartment is a bit old, but it's very convenient.|房子有些旧，但是很方便。/ 房子有点儿旧，但是很方便。/ 这套房子有点儿旧，但是很方便。/ 房子有点儿旧，可是很方便。/ 这套房子有些旧，可是很方便。
+Every room has air conditioning.|每个房间都有空调。/ 每间房都有空调。/ 间间都有空调。/ 每间屋子都有空调。
 I'm very happy with the surroundings here.|我对这儿的环境很满意。/ 我对这里的环境很满意。/ 我对这儿的环境非常满意。
 ## culture
-Reading a Chinese flat listing|Listings are written in shorthand. 两室一厅 means two bedrooms and one living room, and 朝南 means south-facing, which many buyers and tenants in Shanghai will pay extra for because of winter sun. Older blocks of six floors or fewer often have no lift, so the fifth and sixth floors tend to be cheaper. Tenants usually pay a deposit and often three months at a time (押一付三), though this varies by landlord. Agents normally charge a fee, so ask who pays it before you view.
+Reading a Chinese apartment listing|Listings are written in shorthand. 两室一厅 means two bedrooms and one living room, and 朝南 means south-facing, which many buyers and tenants in Shanghai will pay extra for because of winter sun. Older blocks of six floors or fewer often have no elevator, so the fifth and sixth floors tend to be cheaper. Tenants usually pay a deposit and often three months at a time (押一付三), though this varies by landlord. Agents normally charge a fee, so ask who pays it before you view.
 ## speak
-You're viewing a flat. Tell the agent what you like, point out one problem, and ask about the rent.|这个小区很安静，离地铁也近，我挺满意的。可是洗衣机坏了，能不能换一个新的？还有，一个月多少钱？
+You're viewing an apartment. Tell the agent what you like, point out one problem, and ask about the rent.|这个小区很安静，离地铁也近，我挺满意的。可是洗衣机坏了，能不能换一个新的？还有，一个月多少钱？
 ## write
-Message 陈雨欣 about the flat you've just seen: floor, size, neighbours, and whether you'll take it.|雨欣，我们今天看了一套房子，在五层，没有电梯。房间大小正好，间间都有太阳。楼上搬来了一家人，孩子们有点儿吵，可是我和王浩都很满意，打算下周搬过去！
+Message 陈雨欣 about the apartment you've just seen: floor, size, neighbors, and whether you'll take it.|雨欣，我们今天看了一套房子，在五层，没有电梯。房间大小正好，间间都有太阳。楼上搬来了一家人，孩子们有点儿吵，可是我和王浩都很满意，打算下周搬过去！
 ## reading
-title: 找房子：同济大学附近两室|Flat to let: two bedrooms near Tongji|listing
-【房子】两室一厅，六十五平方米，在五层，没有电梯。|THE FLAT: Two bedrooms and a living room, 65 square metres, fifth floor, no lift.
+title: 出租：同济大学附近两室一厅|For rent: two bedrooms near Tongji|listing
+【房子】两室一厅，六十五平方米，在五层，没有电梯。|THE FLAT: Two bedrooms and a living room, 65 square meters, fifth floor, no elevator.
 两个房间都朝南，冬天也有太阳。大的房间有一张大床，小的房间有一张小床和一张桌子。|Both bedrooms face south, so you get sun even in winter. The large room has a double bed; the small one has a single bed and a desk.
-【东西】空调两个，冰箱、洗衣机、沙发都有，都不太旧。|WHAT'S INCLUDED: Two air conditioners, plus a fridge, washing machine and sofa, none of them very old.
-卫生间去年换了新的灯，可以洗澡，也可以洗衣服。|The bathroom had new lights fitted last year. There's a shower and space for laundry.
+【东西】空调两个，冰箱、洗衣机、沙发都有，都不太旧。|WHAT'S INCLUDED: Two air conditioners, plus a fridge, washing machine and sofa. None of it is very old.
+卫生间去年换了新的灯，可以洗澡，也可以洗衣服。|The bathroom got new lights last year. There's a shower and space for laundry.
 【环境】小区不大，但是很安静，里面有很多大树，还有一个小花园。|SURROUNDINGS: The compound is small but quiet, with lots of big trees and a little garden.
-门口晚上有人，女孩子一个人住也很安全。|There's someone at the gate at night, so it's safe for a woman living alone.
+门口晚上有人，女孩子一个人住也很安全。|There's someone at the gate at night, so it's safe even for a woman living alone.
 【附近】走路五分钟到地铁站，十分钟到同济大学。|NEARBY: Five minutes' walk to the metro, ten to Tongji University.
-楼下有一家小超市，对面有一家面馆和一个药店，买东西特别方便。|There's a small supermarket downstairs, and a noodle place and a chemist's opposite, so shopping is very easy.
+楼下有一家小超市，对面有一家面馆和一家药店，买东西特别方便。|There's a small supermarket downstairs, and a noodle place and a drugstore opposite, so shopping is very easy.
 最近小区旁边还开了一家咖啡店，学生们都喜欢去那儿学习。|A café has also opened beside the compound recently, and students like studying there.
 【要求】最好是学生或者年轻人，最多住三个人。|TENANTS: Preferably students or young people, no more than three.
 可以养猫，但是不能养狗，因为楼下的老人怕狗。|Cats are fine, but no dogs, because the elderly man downstairs is afraid of them.
 【钱】一个月六千元，水电自己付。|COST: 6,000 yuan a month. You pay your own water and electricity.
-房子现在空着，看好了马上就能搬进来。|The flat is empty now. If you like it, you can move in right away.
-想看房子的人，请在晚上七点以后给我打电话，白天我上班，不方便接。|To arrange a viewing, please call after 7 p.m. I'm at work during the day and can't pick up.
+房子现在空着，满意的话，马上就能搬进来。|The apartment is empty now. If you like it, you can move in right away.
+想看房的话，请在晚上七点以后给我打电话。白天我上班，不方便接。|To arrange a viewing, please call after 7 p.m. I'm at work during the day and can't pick up.
 ## readcheck
-? 谁最可能喜欢这套房子？|Who is this flat most likely to suit?
+? 谁最可能喜欢这套房子？|Who is this apartment most likely to suit?
 + 两个养猫的学生|Two students with a cat
 - 一家四口人|A family of four
 - 一个养狗的年轻人|A young person with a dog

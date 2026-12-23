@@ -118,7 +118,7 @@ Your flight has been canceled because of the weather. At the airline desk, expla
 ## write
 Message a friend who is supposed to pick you up tonight. The typhoon has canceled your train. Say where you are, that you're safe, and when you'll arrive.|不好意思，今天晚上你不用来接我了！这边有台风，动车全取消了，于是我们又回到旅馆住一晚。我们离海很远，很安全，吃的也有的是。要是明天下午通车，我大概晚上九点到。上车以后我再告诉你。
 ## reading
-title: 一场台风，五条通知|One typhoon, five notices|phone notifications
+title: 一场台风，六条信息|One typhoon, six messages|phone notifications
 【天气】八月十四日中午十二点|[Weather] August 14, 12:00 noon
 台风“海花”中午忽然改变方向，将于今天夜里到达厦门。海边风力很大，气温下降到二十四摄氏度左右。请大家减少外出，不要去海边游玩。住在一楼的居民，请提前把东西搬到高处。|Typhoon Haihua suddenly changed direction at noon and will reach Xiamen tonight. Winds will be very strong along the coast, and temperatures will drop to about 24 degrees Celsius. Please limit trips outdoors and stay away from the shore. Residents on ground floors should move belongings to higher places in advance.
 【景区】下午两点|[Scenic area] 2:00 p.m.
@@ -127,6 +127,8 @@ title: 一场台风，五条通知|One typhoon, five notices|phone notifications
 今天下午四点以后的航班全部取消。请旅客不要来机场，在手机上就可以免费改到别的日期。已经在大厅的旅客，请到二层服务台，我们准备了水、面包和大巴，送您去附近的旅馆。|All flights after 4:00 p.m. today are canceled. Passengers are asked not to come to the airport. You can change to another date for free on your phone. Passengers already in the hall should go to the service desk on the second level. We have water, bread, and buses to take you to nearby hotels.
 【雨欣的爸爸】晚上九点四十分|[Yuxin's dad] 9:40 p.m.
 欣欣，电视上说台风到了。你们住的地方结实吗？窗户关好了吗？别站在窗边拍照！我不困，等你回了再睡。|Xinxin, the TV says the typhoon has arrived. Is the place you're staying in solid? Are the windows closed? Don't stand by the window taking pictures! I'm not sleepy. I'll go to bed when you've answered.
+【苏菲的朋友圈】八月十五日早上七点|[Sophie's Moments] August 15, 7:00 a.m.
+停电十个小时了。没有灯，没有网，没有空调。昨天夜里，我们四个人围着一支蜡烛讲故事。王浩讲了一个特别可怕的，结果最害怕的是他自己。老板说，台风来的时候，谁都没办法工作，只能跟身边的人待在一起。我觉得这个规定很好，应该每个月都有一天。不过，台风就不用来了。|Ten hours without power. No lights, no internet, no air conditioning. Last night the four of us sat around one candle telling stories. Wang Hao told a really scary one, and the person it scared most was himself. The owner says that when a typhoon comes nobody can work, so all you can do is stay with the people around you. I think that's an excellent rule. We should have a day like that every month. The typhoon needn't come, though.
 【小吃店老板】八月十七日上午十点|[Snack-shop owner] August 17, 10:00 a.m.
 小林，你们到家了吗？今天的海特别漂亮，拍给你们看。对了，你朋友把一把黑色的雨伞忘在楼上了，伞上写着“林安”。我给你寄过去，还是你下次自己来拿？|Alex, did you all get home? The sea's especially beautiful today, so I took a picture for you. By the way, your friend left a black umbrella upstairs. It has "Lin An" written on it. Should I mail it to you, or will you come and get it yourself next time?
 ## readcheck

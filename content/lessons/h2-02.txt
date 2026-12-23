@@ -1,0 +1,54 @@
+## a
+scene: Eleven at night. 王浩 is on the phone, standing outside in the rain.
+王浩: 林安，门关了，我还在外面呢！你下来开一下门吧！|Alex, the door's locked and I'm still outside! Come down and let me in!
+林安: 你在哪个门口？|Which entrance are you at?
+王浩: 就是我们楼的门口啊！外面下雨呢！|The entrance to our building! It's raining out here!
+林安: 我的雨伞不是在你那儿吗？|Don't you have my umbrella?
+王浩: 雨伞在楼上，在我床上……|The umbrella's upstairs. On my bed…
+林安: 好，我下去。|OK, I'm going down.
+林安: 喂？我下来了，门口没有人啊。|Hello? I'm down here. There's nobody at the door.
+王浩: 我在后门呢！我听见你说话了！|I'm at the back door! I can hear you talking!
+林安: 后门！你怎么不早说？|The back door! Why didn't you say so?
+王浩: 你没问啊！快出来吧，我请你吃包子！|You didn't ask! Come on out. Buns are on me!
+? 王浩为什么给林安打电话？|Why does Wang Hao call Alex?
+- 他想吃包子|He wants steamed buns
+- 他找不到林安的雨伞|He can't find Alex's umbrella
++ 门关了，他在外面|The door's locked and he's outside
+= 门关了，我还在外面呢: he needs Alex to come down (下来) and open up.
+? 林安的雨伞在哪儿？|Where is Alex's umbrella?
++ 在王浩的床上|On Wang Hao's bed
+- 在后门外面|Outside the back door
+- 在王浩手里|In Wang Hao's hand
+= 雨伞在楼上，在我床上. He borrowed it, and it's still not doing anyone any good.
+? 王浩在哪个门口？|Which door is Wang Hao at?
+- 学校大门|The campus gate
++ 楼的后门|The building's back door
+- 三号楼的前门|The front door of Building 3
+= Alex finds nobody at the front, and 王浩 says 我在后门呢.
+## c
+scene: Alex has ordered dumplings by himself for the first time. The app says they've arrived. His hands say they haven't.
+林安: 喂，您好！我点的饺子送到了吗？|Hello! Have my dumplings been delivered?
+外卖员: 送到了啊，七零八，一个女孩儿拿的。|Sure have. Room 708. A girl took them.
+林安: 七零八？我住六零八啊！|708? I live in 608!
+外卖员: 你点的时候，写的是七零八。|When you ordered, you put down 708.
+林安: 啊，是我写错了！谢谢，我上去拿。|Oh, that was my mistake! Thanks, I'll go up and get them.
+旁白: 林安跑上去，苏菲正在吃饺子。|Alex runs upstairs. Sophie is in the middle of eating dumplings.
+林安: 苏菲，等一下！那是我点的！|Sophie, wait! I ordered those!
+苏菲: 啊？不是你送我的吗？太好吃了！|Huh? They're not a present from you? They're so good!
+林安: 还有几个？|How many are left?
+苏菲: 还有一个。快吃吧！|One. Eat it, quick!
+? 饺子为什么送错了？|Why did the dumplings go to the wrong room?
++ 林安写错了房间|Alex put down the wrong room
+- 外卖员走错了楼|The rider went to the wrong building
+- 苏菲点错了菜|Sophie ordered the wrong dish
+= Alex lives in 608, but he typed 七零八. He admits 是我写错了.
+? 苏菲觉得，饺子是谁送的？|Who did Sophie think the dumplings were from?
+- 王浩|Wang Hao
+- 张阿姨|Auntie Zhang
++ 林安|Alex
+= She asks 不是你送我的吗？
+? 林安能吃几个饺子？|How many dumplings does Alex get?
+- 没有了|None
++ 一个|One
+- 一碗|A bowlful
+= 还有一个. One dumpling again, just like the first time he tried to order.

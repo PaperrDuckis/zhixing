@@ -3,19 +3,19 @@ Explain what's wrong with something you've bought
 Say what happened to something with 被 (箱子被他拿走了)
 Ask for a refund or an exchange and get a clear answer
 ## scene
-Alex bought a rice cooker online so he and 王浩 could stop living on takeaways. Last night the rice turned to soup. Tonight it stayed raw.
+Alex bought a rice cooker online so he and 王浩 could stop living on takeout. Last night the rice turned to soup. Tonight it stayed raw.
 ## words
-被|bèi|prep|(marks who did it in a passive sentence)|我的伞又被王浩拿走了。|Wang Hao's gone off with my umbrella again.|被人拿走了, 被老师发现了
-网站|wǎngzhàn|n|website|这个网站上的衣服比商场便宜多了。|Clothes on this website are much cheaper than at the shopping centre.|学校的网站, 上网站查
-发现|fāxiàn|v|to discover, to notice|回到家我才发现，手机忘在出租车上了。|It was only when I got home that I realised I'd left my phone in the taxi.|发现问题, 没发现
+被|bèi|prep|(marks who did it in a passive sentence)|我的伞又被王浩拿走了。|Wang Hao walked off with my umbrella again.|被人拿走了, 被老师发现了
+网站|wǎngzhàn|n|website|这个网站上的衣服比商场便宜多了。|Clothes on this website are much cheaper than at the mall.|学校的网站, 上网站查
+发现|fāxiàn|v|to discover, to notice|回到家我才发现，手机忘在出租车上了。|It was only when I got home that I realized I'd left my phone in the taxi.|发现问题, 没发现
 服务|fúwù|v, n|to serve; service|这家饭馆的菜一般，可是服务特别好。|The food at this restaurant is so-so, but the service is excellent.|为客人服务, 服务很差
 解决|jiějué|v|to solve, to sort out|别生气了，咱们先想想怎么解决。|Stop being angry. Let's think about how to sort it out first.|解决问题, 解决不了
 查|chá|v|to look up, to check|有不认得的字，我就用手机查一下。|When there's a character I don't know, I look it up on my phone.|查字典, 查时间, 上网查
-检查|jiǎnchá|v, n|to check, to inspect; check-up|出门以前再检查一遍，票带了吗？|Check once more before you go out. Have you got the tickets?|检查作业, 检查身体
+检查|jiǎnchá|v, n|to check, to inspect; check-up|出门以前再检查一遍，票带了吗？|Check once more before you go out. Do you have the tickets?|检查作业, 检查身体
 电|diàn|n|electricity; battery power|我的手机快没电了，你把地点再说一遍。|My phone's about to die. Tell me the place again.|没电了, 用电, 电话
 开机|kāijī|v|to switch on (a device)|这台电脑太旧了，开机要五分钟。|This computer's so old that it takes five minutes to start up.|开不了机, 开机试试
 关机|guānjī|v|to switch off (a device)|考试的时候，手机必须关机。|Phones must be switched off during the exam.|手机关机了, 自己关机
-关|guān|v|to close; to turn off|你出去的时候，把空调关了吧。|Turn the air con off when you go out.|关门, 关灯, 关上
+关|guān|v|to close; to turn off|你出去的时候，把空调关了吧。|Turn the AC off when you go out.|关门, 关灯, 关上
 声音|shēngyīn|n|sound, voice|洗衣机的声音太大，我听不见你说什么。|The washing machine's so loud that I can't hear what you're saying.|声音很大, 奇怪的声音
 奇怪|qíguài|adj|strange, odd|奇怪，家里没人，灯怎么开着？|That's odd. Nobody's home, so why's the light on?|很奇怪, 奇怪的人
 试|shì|v|to try|这双鞋有点儿小，我能试一下大一号的吗？|These shoes are a bit small. Can I try the next size up?|试衣服, 试一试, 试过了
@@ -24,11 +24,11 @@ Alex bought a rice cooker online so he and 王浩 could stop living on takeaways
 不行|bùxíng|adj, v|not OK, no good|不行，今天太晚了，明天再去。|No, it's too late today. Let's go tomorrow.|这样不行, 不行就算了
 行|xíng|adj, v|OK, all right|明天下午三点在门口见，行吗？|Three o'clock tomorrow at the entrance. Is that all right?|行不行, 都行, 这样就行
 可是|kěshì|conj|but|我给他发了三封邮件，可是他一封也没看。|I sent him three emails, but he hasn't read a single one.|虽然…可是…
-最近|zuìjìn|n|recently, lately|你最近忙什么呢？都看不见你了。|What have you been so busy with lately? We never see you.|最近很忙, 最近几天
+最近|zuìjìn|n|recently, lately|你最近忙什么呢？好几天没看见你了。|What have you been so busy with lately? I haven't seen you for days.|最近很忙, 最近几天
 其他|qítā|pron|other, the rest|除了王浩，其他人都到了。|Apart from Wang Hao, everyone else is here.|其他人, 其他问题, 其他地方
-方便面|fāngbiànmiàn|n|instant noodles|昨天下课太晚，我只吃了一包方便面。|Class finished so late yesterday that all I had was a packet of instant noodles.|吃方便面, 一包方便面
-外卖|wàimài|n|takeaway, delivery food|一下雨，点外卖的人就特别多。|The moment it rains, loads of people order takeaway.|点外卖, 送外卖, 外卖到了
-变成|biànchéng|v|to turn into|几年没来，这条小街变成了大商场。|I hadn't been here for a few years, and this little street has turned into a big shopping centre.|变成朋友, 变成红色
+方便面|fāngbiànmiàn|n|instant noodles|昨天下课太晚，我只吃了一包方便面。|Class finished so late yesterday that all I had was a pack of instant noodles.|吃方便面, 一包方便面
+外卖|wàimài|n|takeout, delivery food|一下雨，点外卖的人就特别多。|The moment it rains, tons of people order delivery.|点外卖, 送外卖, 外卖到了
+变成|biànchéng|v|to turn into|几年没来，这条小街变成了大商场。|I hadn't been here for a few years, and this little street has turned into a big mall.|变成朋友, 变成红色
 前天|qiántiān|n|the day before yesterday|我前天买的面包，今天还能吃吗？|I bought this bread the day before yesterday. Is it still all right to eat?|前天晚上, 前天下午
 ## story
 王浩: 林安，这饭怎么是硬的？昨天的饭变成了汤，今天的又没熟。|Alex, why's this rice hard? Yesterday it turned into soup, and today it isn't cooked.
@@ -39,8 +39,8 @@ Alex bought a rice cooker online so he and 王浩 could stop living on takeaways
 旁白: 林安在网站上找到了客服的电话。|Alex finds the customer service number on the website.
 客服: 您好，很高兴为您服务。|Hello, how can I help you?
 林安: 你好，我买的电饭锅坏了，做饭做到一半就自己关了。我想退货。|Hello. The rice cooker I bought is faulty. It switches itself off halfway through. I'd like to return it.
-客服: 真不好意思。您检查过电了吗？别的地方有没有电？|I'm so sorry. Have you checked the power? Do your other sockets work?
-林安: 检查过了，冰箱和空调都没问题。|Yes, I've checked. The fridge and the air con are fine.
+客服: 真不好意思。您检查过吗？是不是家里的电有问题？|I'm so sorry. Have you checked whether it's a problem with the power in your home?
+林安: 检查过了，冰箱和空调都没问题。|Yes, I've checked. The fridge and the AC are fine.
 客服: 好的，七天以内都可以退，也可以换一个新的。请把锅放回原来的箱子里。|All right. You can return it within seven days, or exchange it for a new one. Please put it back in its original box.
 林安: 行。王浩，箱子呢？|OK. Wang Hao, where's the box?
 王浩: 箱子……被我拿去放鞋了。|The box… I took it to keep my shoes in.
@@ -48,7 +48,7 @@ Alex bought a rice cooker online so he and 王浩 could stop living on takeaways
 客服: 先生，您还在吗？箱子有问题吗？|Sir, are you still there? Is there a problem with the box?
 林安: 没有没有，箱子找到了，只是……有一点儿味道。|No, no, we've found it. It just… smells a little.
 客服: 没关系。您要退钱还是换新的？|That's all right. Would you like a refund or a new one?
-林安: 换新的吧。我们最近天天吃外卖，想自己做饭。|A new one, please. We've been having takeaway every day and we'd like to cook for ourselves.
+林安: 换新的吧。我们最近天天吃外卖，想自己做饭。|A new one, please. We've been having takeout every day and we'd like to cook for ourselves.
 客服: 好，明天上午有人去您家拿，新的后天送到。|Right. Someone will collect it tomorrow morning, and the new one will arrive the day after.
 王浩: 那明天晚上吃什么？|So what do we eat tomorrow night?
 ## check
@@ -60,7 +60,7 @@ Alex bought a rice cooker online so he and 王浩 could stop living on takeaways
 ? 电饭锅有什么问题？|What's wrong with the rice cooker?
 + 做到一半就关机|It switches off halfway
 - 不能开机|It won't switch on
-- 颜色跟网站上不一样|The colour differs from the website
+- 颜色跟网站上不一样|The color differs from the website
 = 做饭做到一半就自己关了.
 ? 为什么不是电的问题？|How do they know it isn't the power supply?
 - 客服来检查过了|Customer service came and checked
@@ -75,7 +75,7 @@ Alex bought a rice cooker online so he and 王浩 could stop living on takeaways
 ? 林安最后要什么？|What does Alex ask for in the end?
 + 换一个新的|A replacement
 - 把钱退给他|His money back
-- 送他一个月的外卖|A month of takeaways
+- 送他一个月的外卖|A month of takeout
 = 换新的吧, because they want to cook for themselves.
 ## natural
 我要求退货。|你好，这个我想退一下。|Hi, I'd like to return this.|要求 sounds like a formal complaint. 想…一下 gets the same result with less friction.
@@ -84,31 +84,31 @@ Alex bought a rice cooker online so he and 王浩 could stop living on takeaways
 ## fix
 我的面包被吃王浩了。|我的面包被王浩吃了。|被 + person + verb. The one who did it comes straight after 被.
 那本书被他买。|那本书被他买走了。/ 那本书被他买了。|Like 把, 被 needs something after the verb: a result, a direction or 了.
-电脑被坏了。|电脑坏了。/ 电脑被他弄坏了。|坏 on its own just means "is broken". Use 被 only when there's an action such as 弄.
-他想出来了一个办法出来。|他想出来一个办法。/ 他想出了一个办法。|Say 出来 only once. It shows that the idea "came out".
+电脑被坏了。|电脑坏了。/ 电脑被他弄坏了。|坏 on its own just means "is broken." Use 被 only when there's an action such as 弄.
+他想出来了一个办法出来。|他想出来一个办法。/ 他想出了一个办法。|Say 出来 only once. It shows that the idea "came out."
 ## translate
-My umbrella was taken by someone else.|我的伞被别人拿走了。/ 我的伞被人拿走了。
+My umbrella was taken by someone else.|我的伞被别人拿走了。/ 我的伞被人拿走了。/ 我的伞被别人拿了。
 I've discovered a problem.|我发现了一个问题。/ 我发现一个问题。
-Can I exchange it for a new one?|能换一个新的吗？/ 可以换一个新的吗？/ 我能换个新的吗？/ 我可以换一个新的吗？
-He suddenly started laughing.|他突然笑了起来。/ 他突然笑起来了。
-I bought it the day before yesterday and it's already broken.|我前天买的，现在已经坏了。/ 我前天才买的，已经坏了。/ 这是我前天买的，已经坏了。
+Can I exchange it for a new one?|能换一个新的吗？/ 可以换一个新的吗？/ 我能换个新的吗？/ 我可以换一个新的吗？/ 可以换个新的吗？/ 能给我换一个新的吗？/ 能换个新的吗？
+He suddenly started laughing.|他突然笑了起来。/ 他突然笑起来了。/ 他忽然笑了起来。
+I bought it the day before yesterday and it's already broken.|我前天买的，现在已经坏了。/ 我前天才买的，已经坏了。/ 我前天刚买的，已经坏了。/ 我前天买的，已经坏了。/ 这是我前天买的，已经坏了。
 ## culture
 Returning things bought online|On China's big shopping platforms, many goods can be returned within seven days without giving a reason, a rule known as 七天无理由退货. Fresh food, custom-made items and some opened goods are usually excluded, and the item should still be in a condition to be resold. Everything happens in the app: you tap 退货, upload photos and choose a collection time, and a courier comes to the door. Customer service staff often write 亲, a chatty "dear" used in online shops. You don't need to say it back.
 ## speak
-Phone customer service about a lamp that keeps turning itself off. Say when you bought it, what's wrong, and what you want.|你好，我前天在你们网站上买了一个灯，用了一天就坏了，总是自己关。我检查过了，家里的电没问题。能不能给我换一个新的？
+Call customer service about a lamp that keeps turning itself off. Say when you bought it, what's wrong, and what you want.|你好，我前天在你们网站上买了一个灯，用了一天就坏了，总是开着开着就自己关了。我检查过了，家里的电没问题。能不能给我换一个新的？
 ## write
-Write a short product review of something that broke.|这个电饭锅我用了两天就坏了，饭做到一半就关机。客服的服务不错，马上给我换了新的。新的用了一个星期，还没发现问题。东西一般，服务很好。
+Write a short product review of something that broke.|这个电饭锅我用了两天就坏了，饭做到一半就自己关机了。客服的服务不错，马上给我换了新的。新的用了一个星期，还没发现问题。东西一般，服务很好。
 ## reading
 title: 买家怎么说？|What do buyers say?|product reviews
 新月小饭锅，一个人用正好，一百二十九元|Xinyue mini rice cooker, just right for one, 129 yuan
-一号客人：五颗星。锅不大，颜色很漂亮，放在桌子上大小正合适。三十分钟饭就做好了，特别好吃。|Customer 1: Five stars. It isn't big, the colour's lovely, and it's just the right size for the table. The rice is done in thirty minutes and tastes wonderful.
-我以前天天点外卖，现在每天自己做，一个月少花了八百块。|I used to order takeaway every day. Now I cook for myself and spend eight hundred yuan less a month.
+一号客人：五颗星。锅不大，颜色很漂亮，放在桌子上大小正合适。三十分钟饭就做好了，特别好吃。|Customer 1: Five stars. It isn't big, the color's beautiful, and it's just the right size for the table. The rice is done in thirty minutes and tastes wonderful.
+我以前天天点外卖，现在每天自己做，一个月少花了八百块。|I used to order takeout every day. Now I cook for myself and spend eight hundred yuan less a month.
 二号客人：两颗星。用起来还行，可是声音太奇怪了，饭一好就“嘀嘀”地叫半天。|Customer 2: Two stars. It works fine, but the noise is so odd. As soon as the rice is ready it beeps for ages.
 我家的狗特别怕它，现在一看见锅就跑。|My dog is terrified of it. Now it runs away whenever it sees the cooker.
 三号客人：一颗星！第一次用就开不了机。我检查了三遍，不是电的问题。|Customer 3: One star! It wouldn't turn on the first time I used it. I checked three times. It isn't the power.
-箱子也被打开过，里面还少了一把勺子。我前天给客服发了照片，到现在也没有人回答。|The box had been opened too, and the spoon inside was missing. I sent photos to customer service the day before yesterday, and nobody has replied yet.
-客服：您好，看到您的问题我们很着急。新的锅和勺子今天就给您送过去，坏的那个不用送回来了。|Customer service: Hello, we were very concerned to see this. We're sending you a new cooker and spoon today. There's no need to send back the faulty one.
-三号客人（两天以后）：新的收到了，很好用。问题解决得很快，我再加三颗星。|Customer 3 (two days later): I've got the new one, and it works well. The problem was solved fast, so I'm adding three stars.
+箱子也被打开过，里面还少了一把勺子。我前天给客服发了照片，到现在也没有人回复。|The box had been opened too, and the spoon inside was missing. I sent photos to customer service the day before yesterday, and nobody has replied yet.
+客服：您好，真对不起，给您添麻烦了！新的锅和勺子今天就给您送过去，坏的那个不用送回来了。|Customer service: Hello, we're so sorry for the trouble! We're sending you a new cooker and spoon today. There's no need to send back the faulty one.
+三号客人（两天以后）：新的收到了，很好用。问题解决得很快，我再加三颗星。|Customer 3 (two days later): The new one came, and it works well. The problem was solved fast, so I'm adding three stars.
 四号客人：我是给儿子买的。他在外地上学，不会做饭。|Customer 4: I bought it for my son. He's studying in another city and can't cook.
 昨天他发给我一张照片，米饭变成了黑色的。我不知道这是锅的问题，还是他的问题。|Yesterday he sent me a photo: the rice had turned black. I don't know whether the problem is the cooker or him.
 ## readcheck
@@ -116,14 +116,14 @@ title: 买家怎么说？|What do buyers say?|product reviews
 - 饭做得太慢|The rice takes too long
 - 锅太大了|The cooker's too big
 + 锅的声音|The noise it makes
-= 声音太奇怪了，饭一好就“嘀嘀”地叫个不停. Otherwise 用起来还行.
+= 声音太奇怪了，饭一好就“嘀嘀”地叫半天. Otherwise 用起来还行.
 ? 三号客人最后给了几颗星？|How many stars does Customer 3 give in the end?
 - 一颗|One
 + 四颗|Four
 - 三颗|Three
 = One star at first, then 我再加三颗星: 1 + 3 = 4.
 ? 四号客人的意思是什么？|What does Customer 4 mean?
-+ 饭变黑可能是儿子不会做|The black rice may be her son's fault
++ 饭变黑可能是儿子不会做|The black rice may be the son's own doing
 - 锅一定坏了|The cooker is definitely broken
-- 儿子不喜欢吃米饭|Her son doesn't like rice
-= She can't tell whether it's 锅的问题 or 他的问题, and he 不会做饭.
+- 儿子不喜欢吃米饭|The son doesn't like rice
+= The customer can't tell whether it's 锅的问题 or 他的问题, and the son 不会做饭.

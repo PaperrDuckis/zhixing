@@ -1,30 +1,30 @@
 ## goals
-Complain to a neighbour without starting a fight
+Complain to a neighbor without starting a fight
 Say how recent something is with 刚 and 刚才
 Tell what happened next with 后来, and talk about the future with 以后
 ## scene
 Half past ten on a July night. Something is bouncing on the floor above. Alex has work in the morning, so up he goes, in his slippers, with a sentence he's been rehearsing on the stairs.
 ## words
-邻居|línjū|n|neighbour|邻居家的猫又跑到我们家来了。|The neighbour's cat has got into our flat again.|新邻居, 楼上的邻居
-刚|gāng|adv|just, only just|等一下，我刚到家，还没换鞋呢。|Hang on, I've only just got home. I haven't even changed my shoes.|刚来, 刚起床, 刚搬来
+邻居|línjū|n|neighbor|邻居家的猫又跑到我们家来了。|The neighbor's cat got into our apartment again.|新邻居, 楼上的邻居
+刚|gāng|adv|just, only just|等一下，我刚到家，还没换鞋呢。|Hang on, I just got home. I haven't even changed my shoes yet.|刚来, 刚起床, 刚搬来
 刚才|gāngcái|n|just now, a moment ago|刚才有人找你，你去哪儿了？|Someone was looking for you just now. Where were you?|刚才的电话, 刚才在哪儿
-刚刚|gānggāng|adv|just, a moment ago|你没来晚，电影刚刚开始，快坐下！|You're not late, the film's only just started. Sit down, quick!|刚刚好, 刚刚出去
-以后|yǐhòu|n|after; later, in future|下班以后，咱们一块儿去打球吧。|Let's go and play ball together after work.|吃饭以后, 以后再说
-以前|yǐqián|n|before; in the past|这儿以前是个小公园，现在都是高楼。|This used to be a little park. Now it's all tower blocks.|睡觉以前, 很久以前
+刚刚|gānggāng|adv|just, a moment ago|你没来晚，电影刚刚开始，快坐下！|You're not late, the movie's only just started. Sit down, quick!|刚刚好, 刚刚出去
+以后|yǐhòu|n|after; later, in future|下班以后，咱们一块儿去打球吧。|Let's go play ball together after work.|吃饭以后, 以后再说
+以前|yǐqián|n|before; in the past|这儿以前是个小公园，现在都是高楼。|This used to be a little park. Now it's all high-rises.|睡觉以前, 很久以前
 后来|hòulái|n|later, afterwards (in the past)|我们小时候天天一起玩儿，后来他搬走了。|We played together every day as kids. Then he moved away.|后来呢, 后来怎么样了
 借|jiè|v|to borrow; to lend|能借我一支笔吗？下课就还你。|Can I borrow a pen? I'll give it back after class.|借书, 跟朋友借钱, 借给我
 还|huán|v|to give back, to return|图书馆的书明天必须还。|The library books have to go back tomorrow.|还书, 还钱, 还给你
 阿姨|āyí|n|auntie (a woman of your mother's age)|楼上的阿姨一见我就问：“吃饭了吗？”|Whenever the lady upstairs sees me she asks, "Have you eaten?"|王阿姨, 那位阿姨
 老人|lǎorén|n|old person|早上的公园里，锻炼的老人比年轻人多。|In the park in the morning, there are more old people exercising than young ones.|照顾老人, 一位老人
-糖|táng|n|sugar; sweets|医生说，爷爷得少吃糖，多走路。|The doctor says Grandpa has to eat less sugar and walk more.|吃糖, 加糖, 一块糖
-甜|tián|adj|sweet|这个西瓜真甜，你再吃一块。|This watermelon's so sweet. Have another slice.|很甜, 太甜了, 又甜又新鲜
+糖|táng|n|sugar; candy|医生说，爷爷得少吃糖，多走路。|The doctor says Grandpa has to eat less sugar and walk more.|吃糖, 加糖, 一块糖
+甜|tián|adj|sweet|这个西瓜真甜，你再吃一块。|This watermelon's so sweet. Have another piece.|很甜, 太甜了, 又甜又新鲜
 尝|cháng|v|to taste, to try (food)|这是我第一次做的菜，你尝一口。|This is the first dish I've ever made. Have a taste.|尝一尝, 尝过, 尝尝这个
 做客|zuòkè|v|to be a guest, to visit|奶奶听说有人来做客，从早上就开始做饭了。|When Grandma heard guests were coming, she started cooking in the morning.|去朋友家做客, 来我家做客
 礼物|lǐwù|n|present, gift|这个礼物是我自己做的，希望你喜欢。|I made this present myself. I hope you like it.|生日礼物, 送礼物, 收到礼物
 大人|dàren|n|adult, grown-up|大人们聊天儿的时候，孩子们在旁边玩儿。|While the grown-ups chatted, the children played nearby.|大人和孩子, 像个大人
 叔叔|shūshu|n|uncle (a man of your father's age)|叔叔，请问地铁站怎么走？|Excuse me, sir, how do I get to the metro?|陈叔叔, 一位叔叔
 爱人|àiren|n|husband or wife|这是我爱人，我们去年结的婚。|This is my wife. We got married last year.|我爱人, 他爱人
-夫妻|fūqī|n|married couple|他们夫妻两个都是医生，平时忙得很。|They're a married couple, both doctors, and normally rushed off their feet.|年轻夫妻, 一对夫妻
+夫妻|fūqī|n|married couple|他们夫妻两个都是医生，平时忙得很。|They're a married couple, both doctors, and normally super busy.|年轻夫妻, 一对夫妻
 结婚|jiéhūn|v|to get married|姐姐十月结婚，我们一家人都很高兴。|My sister's getting married in October, and our whole family's delighted.|跟她结婚, 结过婚, 没结婚
 姐妹|jiěmèi|n|sisters|她们姐妹两个长得一点儿也不像。|The two sisters don't look at all alike.|两姐妹, 好姐妹
 接|jiē|v|to pick up, to meet; to answer (the phone)|我去机场接朋友，晚一点儿回来。|I'm going to the airport to pick up a friend. I'll be back a bit later.|接孩子, 接电话, 接人
@@ -37,10 +37,10 @@ Half past ten on a July night. Something is bouncing on the floor above. Alex ha
 旁白: 晚上十点半，林安刚睡着，楼上又“咚咚咚”地响了起来。|Half past ten at night. Alex has only just fallen asleep when the thumping starts up again overhead.
 林安: 王浩，你听见了吗？昨天也是这样！|Wang Hao, can you hear that? It was the same yesterday!
 王浩: 听见什么？|Hear what?
-旁白: 王浩用着耳机，什么都没听见。林安自己上楼了。|Wang Hao has his headphones in and hasn't heard a thing. Alex goes up by himself.
+旁白: 王浩戴着耳机，什么都没听见。林安自己上楼了。|Wang Hao has his headphones on and hasn't heard a thing. Alex goes up by himself.
 王阿姨: 谁呀？|Who is it?
 林安: 您好，我是楼下五零二的。不好意思，刚才……你们家的声音有点儿大。|Hello, I'm from 502 downstairs. I'm sorry, but just now… it was a bit noisy.
-王阿姨: 哎呀，对不起！我女儿和她爱人都是医生，今天上夜班，两个孩子不睡觉，在屋子里打球！|Oh dear, I'm sorry! My daughter and her husband are both doctors, on nights tonight. The two girls won't sleep, and they're playing ball indoors!
+王阿姨: 哎呀，对不起！我女儿和她爱人都是医生，今天上夜班，两个孩子不睡觉，在屋子里拍球！|Oh dear, I'm sorry! My daughter and her husband are both doctors, and they're on the night shift. The two girls won't sleep, and they're bouncing a ball indoors!
 旁白: 门后面走出来两个小女孩儿，是姐妹，一个八岁，一个五岁。|Two little girls come out from behind the door, sisters, one eight and one five.
 小雨: 叔叔，你说话怎么跟电视里的外国人一样？|Mister, why do you talk like the foreigners on TV?
 林安: 因为我就是外国人啊。|Because I am a foreigner.
@@ -48,7 +48,7 @@ Half past ten on a July night. Something is bouncing on the floor above. Alex ha
 林安: 不用不用，太晚了……|No, really, it's so late…
 旁白: 五分钟以后，林安坐在桌子旁边，手里拿着碗。|Five minutes later Alex is at the table, a bowl in his hands.
 王阿姨: 小雨，给叔叔拿勺子！哎呀，勺子都没洗。|Xiaoyu, get him a spoon! Oh dear, they're all dirty.
-林安: 没关系，我家有。我下楼拿几把来。|No problem, we've got some. I'll pop down and get a few.
+林安: 没关系，我家有。我下楼去拿几把。|No problem, we have some. I'll run down and get a few.
 旁白: 后来，绿豆汤喝完了，故事也讲了三个，姐妹俩终于睡着了。|In the end the soup was finished, three stories were told, and the sisters fell asleep at last.
 王阿姨: 谢谢你啊，小林！勺子我明天洗干净还你。|Thank you so much, Alex! I'll wash the spoons and bring them back tomorrow.
 林安: 不急，您先用着。以后孩子们不想睡，就叫我。|No rush, keep them for now. In future, if the girls won't sleep, just call me.
@@ -57,14 +57,14 @@ Half past ten on a July night. Something is bouncing on the floor above. Alex ha
 ## check
 ? 楼上的声音是怎么来的？|What's making the noise upstairs?
 - 有人在搬桌子|Someone's moving a table
-+ 孩子们在打球|The children are playing ball
++ 孩子们在拍球|The children are bouncing a ball
 - 阿姨在跳舞|The lady is dancing
-= 两个孩子不睡觉，在屋子里打球.
+= 两个孩子不睡觉，在屋子里拍球.
 ? 王浩为什么没听见？|Why didn't Wang Hao hear it?
-+ 他用着耳机|He had headphones in
++ 他戴着耳机|He had headphones on
 - 他睡着了|He was asleep
 - 他不在家|He wasn't at home
-= 王浩用着耳机，什么都没听见.
+= 王浩戴着耳机，什么都没听见.
 ? 孩子的爸爸妈妈在哪儿？|Where are the children's parents?
 - 在外地旅游|Travelling
 - 在睡觉|Asleep
@@ -73,48 +73,48 @@ Half past ten on a July night. Something is bouncing on the floor above. Alex ha
 ? 林安为什么下楼？|Why does Alex go back downstairs?
 - 他要去睡觉|To go to bed
 + 他去拿勺子|To get some spoons
-- 他去叫王浩|To fetch Wang Hao
-= 我家有。我下楼拿几把来.
+- 他去叫王浩|To get Wang Hao
+= 我家有。我下楼去拿几把.
 ? 王浩为什么说“这次不是我拿的”？|Why does Wang Hao say "this time it wasn't me"?
 - 他把勺子丢了|He lost the spoons
 - 阿姨已经还了勺子|The lady has already returned them
 + 他以前常拿别人的东西|He's often taken other people's things before
 = 这次 ("this time") hints at the past: the toothbrush, the umbrella, the box.
 ## natural
-请你安静一点儿。|不好意思，能不能小点儿声？|Sorry, could you keep it down a bit?|Apology first, then a request about the sound, not the person. Works on neighbours of any age.
+请你安静一点儿。|不好意思，能不能小点儿声？|Sorry, could you keep it down a bit?|Apology first, then a request about the sound, not the person. Works on neighbors of any age.
 我将在明天归还你的书。|书我明天还你啊。|I'll give you your book back tomorrow.|归还 is library language. Friends say 还你.
-你结婚了吗？|你成家了吗？|Are you married?|成家 is what older neighbours often ask. It's meant as friendly interest; 还没呢 is a perfectly good answer.
+你结婚了吗？|你成家了吗？|Are you married?|成家 is what older neighbors often ask. It's meant as friendly interest; 还没呢 is a perfectly good answer.
 ## fix
-我刚才到上海，还不认得路。|我刚到上海，还不认得路。|刚 = "only just (arrived)". 刚才 is a time word meaning "a few minutes ago".
+我刚才到上海，还不认得路。|我刚到上海，还不认得路。|刚 = "only just (arrived)." 刚才 is a time word meaning "a few minutes ago."
 我后来想当老师。|我以后想当老师。|For the future use 以后. 后来 only tells what happened next in the past.
-我从图书馆借给了一本书。|我从图书馆借了一本书。|借给 is "lend to". When you are the borrower, use 借 alone, with 从 or 跟 for the source.
+我从图书馆借给了一本书。|我从图书馆借了一本书。|借给 is "lend to." When you are the borrower, use 借 alone, with 从 or 跟 for the source.
 我结婚他三年了。|我跟他结婚三年了。/ 我和他结婚三年了。|结婚 can't take a person as its object. Use 跟.
 ## translate
 Where were you just now?|你刚才在哪儿？/ 你刚才去哪儿了？/ 刚才你在哪儿？
 He's just got up.|他刚起床。/ 他刚刚起床。
-We were neighbours, and later we became good friends.|我们以前是邻居，后来成了好朋友。/ 我们是邻居，后来变成了好朋友。/ 我们以前是邻居，后来变成了好朋友。
-Can I borrow your headphones?|能借我你的耳机吗？/ 我能借一下你的耳机吗？/ 可以借我用一下你的耳机吗？/ 你的耳机能借我用一下吗？
-Come and visit us again soon (in future, often).|以后常来做客啊！/ 以后常来我们家做客。/ 以后常来玩儿。
+We were neighbors, and later we became good friends.|我们以前是邻居，后来成了好朋友。/ 我们是邻居，后来变成了好朋友。/ 我们以前是邻居，后来变成了好朋友。
+Can I borrow your headphones?|能借我你的耳机吗？/ 我能借一下你的耳机吗？/ 可以借我用一下你的耳机吗？/ 你的耳机能借我用一下吗？/ 我能借你的耳机吗？/ 能借用一下你的耳机吗？/ 能借我用一下你的耳机吗？
+Come and visit us again soon (in future, often).|以后常来做客啊！/ 以后常来我们家做客。/ 以后常来玩儿。/ 以后常来做客。/ 以后常来玩儿啊！/ 以后常来我家玩儿。
 ## culture
-Neighbours in a Shanghai compound|In older compounds, where many residents are retired, neighbours may know each other well: they chat downstairs, hold parcels for each other and send up food. In new high-rises people may live next door for years without speaking, and dealings happen in the compound's WeChat group. For a noise problem, going up in person with a smile, once, is usually the best first step; after that you can ask the property office (物业) to help. If a neighbour gives you a dish of food, don't return the bowl empty. Fruit or a few sweets will do.
+Neighbors in a Shanghai compound|In older compounds, where many residents are retired, neighbors may know each other well: they chat downstairs, hold packages for each other and send up food. In new high-rises people may live next door for years without speaking, and dealings happen in the compound's WeChat group. For a noise problem, going up in person with a smile, once, is usually the best first step; after that you can ask the property office (物业) to help. If a neighbor gives you a dish of food, many people feel it's nicer not to return the bowl empty. Some fruit or a little candy will do.
 ## speak
-Your neighbour is making noise late at night. Knock, explain politely, and offer something friendly.|您好，我是楼下的邻居，刚搬来不久。不好意思，我明天六点就得起床，现在的声音有点儿大。能不能小一点儿？对了，这是新鲜的水果，您尝尝。
+Your neighbor is making noise late at night. Knock, explain politely, and offer something friendly.|您好，我是楼下的邻居，刚搬来不久。不好意思，我明天六点就得起床，现在的声音有点儿大。能不能小一点儿？对了，这是新鲜的水果，您尝尝。
 ## write
-Write a note to go with something you're returning to a neighbour.|王阿姨，您好！刚才我来还碗，您不在家，我把碗放在门口了。绿豆汤又甜又好喝，谢谢您！这点儿水果很新鲜，请您和孩子们尝尝。以后有什么事，就叫我。楼下小林
+Write a note to go with something you're returning to a neighbor.|王阿姨，您好！刚才我来还碗，您不在家，我把碗放在门口了。绿豆汤又甜又好喝，谢谢您！这点儿水果很新鲜，请您和孩子们尝尝。以后有什么事，就叫我。楼下小林
 ## reading
 title: 门上的纸条|Notes on a door|notes
-七月十二日|12 July
-楼上的邻居：你们好！我们是五零二的。这几天晚上十点以后，楼上总有“咚咚”的声音，我们早上七点就得起床。能不能早一点儿休息？谢谢！林安|Dear neighbours upstairs: Hello! We're in 502. These past few nights there's been a thumping noise from upstairs after ten, and we have to get up at seven. Could you settle down a bit earlier? Thank you! Alex
-七月十三日|13 July
+七月十二日|July 12
+楼上的邻居：你们好！我们是五零二的。这几天晚上十点以后，楼上总有“咚咚”的声音，我们早上七点就得起床。能不能早一点儿休息？谢谢！林安|Dear neighbors upstairs: Hello! We're in 502. These past few nights there's been a thumping noise from upstairs after ten, and we have to get up at seven. Could you settle down a bit earlier? Thank you! Alex
+七月十三日|July 13
 小林：昨天真对不起，也谢谢你来做客！孩子们说，你讲的故事比她们爸爸讲的好听。|Alex: I'm so sorry about yesterday, and thank you for coming in! The girls say your stories are better than their dad's.
 勺子洗好了，先还你三把，还有一把小雨不想还，她说那是“叔叔送的礼物”。王阿姨|The spoons are clean. Here are three back. Xiaoyu doesn't want to return the fourth: she says it's a present from you. Auntie Wang
-七月十四日|14 July
+七月十四日|July 14
 王阿姨：勺子送给小雨了！那是我们公司新做的小勺子，她觉得好用吗？我正想听听孩子们怎么说。林安|Auntie Wang: Xiaoyu can keep the spoon! It's a new small one my company has made. Does she find it easy to use? I'd love to hear what children think. Alex
-七月十五日|15 July
-叔叔：这个勺子比我家的小，正好放进我的嘴里。可是颜色不好看，应该是黄色的。小雨（我自己写的！）|Mister: This spoon's smaller than ours and just fits in my mouth. But the colour isn't nice. It should be yellow. Xiaoyu (I wrote this all by myself!)
-七月二十日|20 July
-楼下的两位：我和我爱人刚下班，看见了门上的纸条。我们夫妻两个常常不在家，谢谢你们照顾老人和孩子！|To you two downstairs: My husband and I have just come off shift and seen the notes on the door. The two of us are often away, so thank you for looking after Grandma and the girls!
-星期天晚上来我们家吃饭吧，大人聊天儿，孩子听故事。对了，猫也是我们养的，希望它没去你们家拿东西吃。小雨妈妈|Come and have dinner with us on Sunday. The grown-ups can chat, and the girls can listen to stories. By the way, the cat's ours too. I hope it hasn't been helping itself to your food. Xiaoyu's mum
+七月十五日|July 15
+叔叔：这个勺子比我家的小，正好放进我的嘴里。可是颜色不好看，应该是黄色的。小雨（我自己写的！）|Mister: This spoon's smaller than ours and just fits in my mouth. But the color isn't nice. It should be yellow. Xiaoyu (I wrote this all by myself!)
+七月二十日|July 20
+楼下的两位：我和我爱人刚下班，看见了门上的纸条。我们夫妻两个常常不在家，谢谢你们照顾老人和孩子！|To you two downstairs: My husband and I just got off work and seen the notes on the door. The two of us are often away, so thank you for looking after Grandma and the girls!
+星期天晚上来我们家吃饭吧，大人聊天儿，孩子听故事。对了，猫也是我们养的，希望它没去你们家找东西吃。小雨妈妈|Come and have dinner with us on Sunday. The grown-ups can chat, and the girls can listen to stories. By the way, the cat's ours too. I hope it hasn't been helping itself to your food. Xiaoyu's mom
 ## readcheck
 ? 王阿姨还了几把勺子？|How many spoons did Auntie Wang return?
 + 三把|Three
@@ -123,11 +123,11 @@ title: 门上的纸条|Notes on a door|notes
 = 先还你三把，还有一把小雨不想还.
 ? 小雨觉得勺子怎么样？|What does Xiaoyu think of the spoon?
 - 太大了|It's too big
-- 颜色很漂亮|It's a lovely colour
-+ 大小合适，颜色不好|The right size, but the wrong colour
+- 颜色很漂亮|It's a lovely color
++ 大小合适，颜色不好|The right size, but the wrong color
 = 正好放进我的嘴里。可是颜色不好看.
 ? 最后一张纸条是谁写的？|Who wrote the last note?
 - 王阿姨|Auntie Wang
 + 小雨的妈妈|Xiaoyu's mother
 - 小雨的爸爸|Xiaoyu's father
-= It's signed 小雨妈妈. 我和我爱人 means "my husband and I".
+= It's signed 小雨妈妈. 我和我爱人 means "my husband and I."

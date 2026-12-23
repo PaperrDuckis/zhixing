@@ -1,0 +1,61 @@
+## a
+scene: At the hospital, before they see the doctor. Wang Hao has just learned that a check-up includes a blood test.
+护士: 王浩！体温、体重都量完了，来，抽血。把胳膊伸出来。|Wang Hao! Temperature and weight are done. Come on, time to draw blood. Hold out your arm.
+王浩: 护士，能不能不打针？|Can we skip the needle?
+护士: 这不是打针，是抽血，三秒就好。|It's not a shot, it's a blood test. It takes three seconds.
+林安: 你在球队里天天受伤，怎么还怕这个？|You get banged up on that team every day, and you're scared of this?
+王浩: 我们球队没有人不怕！|There's nobody on our team who isn't!
+护士: 是吗？上星期你们有三个队员来体检，一声都没叫。|Really? Three of your teammates came in for check-ups last week, and not one made a sound.
+王浩: ……林安，你跟我说说话，说什么都行。|… Alex, talk to me. About anything.
+林安: 好啊。你为什么咳嗽了一个月？|Sure. Why have you been coughing for a month?
+王浩: 换一个！|Something else!
+护士: 好了，抽完了。|All right, all done.
+王浩: 好了？我怎么一点儿都不疼？|Done? How come it didn't hurt at all?
+护士: 因为疼的是他。你看看他的胳膊。|Because he's the one who's hurting. Look at his arm.
+林安: ……你的力气，不得不说，真的很大。|… I have to say, you've got quite a grip.
+? 护士在给王浩做什么？|What is the nurse doing to Wang Hao?
+- 打针|Giving him a shot
++ 抽血|Taking blood
+- 量体温|Taking his temperature
+= 这不是打针，是抽血. Temperature and weight are already done.
+? 林安问咳嗽的事，王浩怎么回答？|How does Wang Hao react when Alex asks about the cough?
++ 他不想说这个|He doesn't want to talk about it
+- 他说自己感冒了|He says he has a cold
+- 他说已经好了|He says it's gone
+= 换一个！ He'd just said 说什么都行, so this is a clue that he's hiding something.
+? 林安的胳膊为什么疼？|Why does Alex's arm hurt?
+- 护士也给他抽血了|The nurse took his blood too
+- 他打球的时候受伤了|He got hurt playing ball
++ 王浩太紧张，一直抓着他|Wang Hao was so nervous he kept squeezing it
+= 疼的是他。你看看他的胳膊, and Alex remarks on his strength.
+## c
+scene: The Sunday after the big win, Auntie Zhang turns up at the athletic field in sneakers.
+张阿姨: 谁是队长？站出来！|Who's the captain? Step forward!
+王浩: 阿姨？您怎么穿了一身运动服？|Auntie? What are you doing in a tracksuit?
+张阿姨: 大赛我看了。赢是赢了，可是接球太难看了，我看着难受。|I watched the big match. You won, I'll give you that, but the passing was so ugly it hurt to watch.
+王浩: 我们打败了去年的第一名啊！|We beat last year's champions!
+张阿姨: 来，你发球，我接。|Come on, you serve, I'll receive.
+林安: 阿姨，太危险了，受伤了怎么办？|Auntie, that's dangerous. What if you get hurt?
+张阿姨: 我端了二十年的面，这点儿力气还没有？发！|I've been carrying noodles for twenty years. You think I'm not strong enough? Serve!
+旁白: 王浩轻轻地发了一个球，张阿姨一下就打了回来。王浩没接到。|Wang Hao serves gently. Auntie Zhang sends it straight back. He misses it.
+林安: 王浩，你输了一分。|Wang Hao, you lost the point.
+张阿姨: 你没吃饭啊？用力！|Haven't you eaten? Put some muscle into it!
+旁白: 二十分钟以后，王浩全身都是汗，躺在了操场上。|Twenty minutes later Wang Hao is drenched in sweat and flat on his back on the field.
+王浩: 我受不了了……阿姨，您明天还来吗？|I can't take any more… Auntie, are you coming tomorrow too?
+张阿姨: 来！下次参赛，我不当球迷了，我当教练。谁不听我的，谁就没有面吃！|I am! Next time you compete, I won't be a fan. I'll be the coach. Anyone who doesn't listen gets no noodles!
+王浩: 没有人敢不听……|Nobody would dare not listen…
+? 张阿姨觉得那场大赛怎么样？|What did Auntie Zhang think of the big match?
++ 赢了，但是球接得不好|They won, but the passing was poor
+- 输得很可惜|It was a shame they lost
+- 打得非常漂亮|They played beautifully
+= 赢是赢了，可是接球太难看了.
+? 张阿姨打球打得怎么样？|How well does Auntie Zhang play?
+- 她老了，没有力气|She's old and has no strength
+- 她一发球就受伤了|She got hurt right away
++ 很好，王浩都打不过她|Very well: even Wang Hao can't beat her
+= He loses the point, and after twenty minutes he's the one lying down.
+? 不听张阿姨的会怎么样？|What happens to anyone who doesn't listen to her?
+- 不能参加比赛|They can't compete
++ 没有面吃|They get no noodles
+- 要跑二十圈|They have to run twenty laps
+= 谁不听我的，谁就没有面吃！

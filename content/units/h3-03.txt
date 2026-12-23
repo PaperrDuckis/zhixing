@@ -3,7 +3,7 @@ Say what has to be done, should be done and needn't be done (必须, 得, 应该
 Complain politely, and less politely, with 不是…吗？
 Share out household chores and say whose turn it is
 ## scene
-One week into flat-sharing. Alex comes home from class to a sink full of bowls, a wet bathroom floor and a missing toothbrush.
+One week into sharing an apartment. Alex comes home from class to a sink full of bowls, a wet bathroom floor and a missing toothbrush.
 ## words
 打扫|dǎsǎo|v|to clean, to tidy up|客人六点就到，咱们得快点儿打扫。|The guests get here at six. We need to clean up fast.|打扫房间, 打扫干净
 扫|sǎo|v|to sweep|你扫地，我洗碗，十分钟就好了。|You sweep the floor and I'll do the dishes. It'll take ten minutes.|扫地, 扫干净, 扫一扫
@@ -14,14 +14,14 @@ One week into flat-sharing. Alex comes home from class to a sink full of bowls, 
 应该|yīnggāi|v|should, ought to|你感冒了，应该多喝水，早点儿睡。|You've got a cold. You should drink more water and go to bed early.|应该做, 不应该
 该1|gāi|v|should; to be somebody's turn|昨天是我做的饭，今天该你了。|I cooked yesterday. Today it's your turn.|该你了, 该睡觉了, 不该说
 需要|xūyào|v|to need|你一个人搬得动吗？需要我帮忙吗？|Can you move it on your own? Do you need me to help?|需要帮忙, 需要时间, 不需要
-不用|bùyòng|adv|needn't, no need to|不用买水，我包里有两瓶。|No need to buy water. I've got two bottles in my bag.|不用谢, 不用去, 不用等我
+不用|bùyòng|adv|don't have to, no need to|不用买水，我包里有两瓶。|No need to buy water. I've got two bottles in my bag.|不用谢, 不用去, 不用等我
 得|děi|v|to have to|十一点了，我得回家了，明天还有课。|It's eleven. I have to go home. I've got class tomorrow.|得走了, 得问问, 还得去
 生气|shēngqì|v|to be angry|我忘了她的生日，她真的生气了。|I forgot her birthday, and she got really angry.|别生气, 生他的气
 习惯|xíguàn|v, n|to be used to; habit|我习惯先喝一杯咖啡再开始工作。|I'm used to having a cup of coffee before I start work.|好习惯, 不习惯, 生活习惯
-总是|zǒngshì|adv|always|王浩总是说“明天做”，可是明天也不做。|Wang Hao always says "I'll do it tomorrow", and tomorrow he doesn't do it either.|总是很忙, 总是忘
-平时|píngshí|n|normally, on ordinary days|我平时六点半起床，周末睡到十点。|I normally get up at half past six. At weekends I sleep till ten.|平时很忙, 平时和周末
+总是|zǒngshì|adv|always|王浩总是说“明天做”，可是明天也不做。|Wang Hao always says "I'll do it tomorrow," and tomorrow he doesn't do it either.|总是很忙, 总是忘
+平时|píngshí|n|normally, on ordinary days|我平时六点半起床，周末睡到十点。|I normally get up at half past six. On weekends I sleep till ten.|平时很忙, 平时和周末
 到处|dàochù|adv|everywhere|床上、桌子上、沙发上，到处都是他的书。|On the bed, on the desk, on the sofa: his books are everywhere.|到处都是, 到处找, 到处跑
-牙|yá|n|tooth|我这两天牙疼，不能吃太冷的东西。|I've had toothache for a couple of days, so I can't eat anything too cold.|刷牙, 牙疼, 看牙
+牙|yá|n|tooth|我这两天牙疼，不能吃太冷的东西。|I've had a toothache for a couple of days, so I can't eat anything too cold.|刷牙, 牙疼, 看牙
 牙刷|yáshuā|n|toothbrush|出门旅游，别忘了带牙刷。|When you go travelling, don't forget your toothbrush.|一把牙刷, 新牙刷
 洗澡|xǐzǎo|v|to have a shower or bath|他每天打完球就回来洗澡。|Every day he comes back and has a shower as soon as he's finished playing ball.|洗个澡, 洗完澡, 去洗澡
 地|dì|n|floor, ground; land|沙发坐不下了，我坐地上就行。|There's no room on the sofa. I'm fine on the floor.|扫地, 地上, 坐在地上
@@ -54,7 +54,7 @@ One week into flat-sharing. Alex comes home from class to a sink full of bowls, 
 + 昨天|Yesterday
 - 上个星期|Last week
 - 今天早上|This morning
-= 你昨天不是也说“一会儿洗”吗？ The question means "you did say so yesterday".
+= 你昨天不是也说“一会儿洗”吗？ The question means "you did say so yesterday."
 ? 王浩用林安的牙刷做什么了？|What did Wang Hao do with Alex's toothbrush?
 - 刷牙|Brushed his teeth
 + 刷鞋|Scrubbed his shoes
@@ -69,59 +69,59 @@ One week into flat-sharing. Alex comes home from class to a sink full of bowls, 
 + 王浩|Wang Hao
 - 林安|Alex
 - 不用打扫|Nobody has to
-= 二、四、六该你: "Tuesday, Thursday and Saturday are your turn", said to 王浩.
+= 二、四、六该你: "Tuesday, Thursday and Saturday are your turn," said to 王浩.
 ? 星期天他们要做什么？|What happens on Sundays?
 - 两个人一起打扫|They clean together
 + 王浩请林安吃饭|Wang Hao buys Alex a meal
 - 林安洗碗|Alex does the dishes
 = 星期天不用打扫，可是你得请我吃饭.
 ## natural
-你应该打扫房间了。|你这屋该打扫了吧？|Isn't it time you cleaned your room?|该…了 says "it's time". Softer than 你应该, because no one is being blamed.
+你应该打扫房间了。|你这屋该打扫了吧？|Isn't it time you cleaned your room?|该…了 says "it's time." Softer than 你应该, because no one is being blamed.
 我必须走了。|我得走了。|I have to go.|In speech 得 (děi) is the normal word. 必须 sounds like a rule or an order.
-请不要生气。|好啦，别生气了。|Come on, don't be cross.|好啦 softens it. Use it between friends, not to a customer.
+请不要生气。|好啦，别生气了。|Come on, don't be mad.|好啦 softens it. Use it between friends, not to a customer.
 ## fix
-你不得去，我去就行。|你不用去，我去就行。|得 (děi) has no negative 不得 for "needn't". Use 不用.
-这不是你的手机？|这不是你的手机吗？|The rhetorical pattern is 不是…吗？ With 吗 it means "surely this is your phone".
-今天该你打扫吧房间。|今天该你打扫房间了。/ 今天该你打扫房间吧？|吧 and 了 go at the very end, after the object.
+你不得去，我去就行。|你不用去，我去就行。|得 (děi) has no negative 不得 for "needn't." Use 不用.
+不是这你的手机吗？|这不是你的手机吗？|不是 goes after the subject 这, not before it. The question means "surely this is your phone."
+今天打扫该你了。|今天该你打扫了。|For turns, the order is 该 + person + verb. 了 goes at the very end.
 你洗澡完了吗？|你洗完澡了吗？|洗澡 is verb + object, so the result 完 goes in the middle.
 ## translate
-Whose turn is it to do the dishes today?|今天该谁洗碗了？/ 今天该谁洗碗？
+Whose turn is it to do the dishes today?|今天该谁洗碗了？/ 今天该谁洗碗？/ 今天轮到谁洗碗了？/ 今天轮到谁洗碗？
 Isn't this your toothbrush?|这不是你的牙刷吗？/ 这个不是你的牙刷吗？
-You don't need to sweep the floor. I swept it this morning.|你不用扫地，我早上扫了。/ 不用扫地了，我早上扫过了。/ 你不用扫地，我今天早上扫过了。
+You don't need to sweep the floor. I swept it this morning.|你不用扫地，我早上扫了。/ 不用扫地了，我早上扫过了。/ 不用扫地了，我早上扫了。/ 你不用扫地了，我今天早上扫过了。/ 你不用扫地，我今天早上扫过了。
 You should ask first before using other people's things.|用别人的东西，应该先问一下。/ 用别人的东西以前，应该先问一下。/ 你用别人的东西应该先问一下。
-I have to have a shower before I go out.|我得洗了澡再出门。/ 我得先洗澡再出去。/ 出门以前我得洗个澡。/ 我得先洗个澡再出去。
+I have to have a shower before I go out.|我得洗了澡再出门。/ 我得先洗澡再出去。/ 出门以前我得洗个澡。/ 我得先洗个澡再出去。/ 我得先洗个澡再出门。/ 我出门以前得洗个澡。
 ## culture
-Sharing a flat: saying it out loud|Splitting housework is a frequent source of friction among young renters anywhere, and in Chinese cities it's common to agree rules early, either in a WeChat group or on a sheet on the fridge. When something annoys them, many people begin indirectly, for example 这个碗是谁的呀？ rather than 你怎么不洗碗？ Direct complaints with 不是…吗？ sound like proper irritation, so they suit close friends more than new flatmates. Money is usually split straight after a bill arrives, by phone transfer.
+Sharing an apartment: saying it out loud|Splitting housework is a frequent source of friction among young renters anywhere, and in Chinese cities it's common to agree rules early, either in a WeChat group or on a sheet on the fridge. When something annoys them, many people begin indirectly, for example 这个碗是谁的呀？ rather than 你怎么不洗碗？ Direct complaints with 不是…吗？ sound like proper irritation, so they suit close friends more than new roommates. Money is usually split straight after a bill arrives, by phone transfer.
 ## speak
-Your flatmate hasn't done the dishes for two days. Remind them, say what the rule is, and offer a fair split.|这些碗不是前天的吗？咱们说好了，碗必须当天洗。这样吧，今天我洗，明天该你了，行吗？
+Your roommate hasn't done the dishes for two days. Remind them, say what the rule is, and offer a fair split.|这些碗不是前天的吗？咱们说好了，碗必须当天洗。这样吧，今天我洗，明天该你了，行吗？
 ## write
-Write a short cleaning rota message for your flat's group chat.|大家好！从这个星期起，咱们分一下打扫的事：我扫地，王浩洗碗，客人走了以后一起打扫卫生间。脏衣服最好当天洗，不要放在沙发上。谢谢大家！
+Write a short message for your apartment's group chat, dividing up the cleaning.|大家好！从这个星期起，咱们分一下打扫的事：我扫地，王浩洗碗，客人走了以后一起打扫卫生间。脏衣服最好当天洗，不要放在沙发上。谢谢大家！
 ## reading
-title: 五零二室的“法律”|The laws of Flat 502|house rules
+title: 五零二室的“法律”|The laws of Apartment 502|house rules
 这张纸要一直放在冰箱上，谁也不能拿走！|This sheet stays on the fridge. Nobody may take it down!
 一、碗必须当天洗。说“一会儿洗”不算，说“明天洗”更不算。|1. Bowls must be washed the same day. "In a bit" doesn't count, and "tomorrow" counts even less.
 二、星期一、三、五林安打扫，星期二、四、六王浩打扫。星期天不用打扫，王浩请客。|2. Alex cleans on Mondays, Wednesdays and Fridays; Wang Hao on Tuesdays, Thursdays and Saturdays. No cleaning on Sundays: Wang Hao pays for dinner.
-如果有事不能打扫，应该早一点儿告诉别人，可以换一天，但是不能忘记。|If something comes up, tell the other person early. You can swap days, but you can't "forget".
+如果有事不能打扫，应该早一点儿告诉对方，可以换一天，但是不能忘记。|If something comes up, tell the other person early. You can swap days, but you can't "forget."
 三、洗完澡，得把地上的水和头发扫干净。|3. After a shower, you have to clear the water and hair off the floor.
 四、用别人的东西以前，必须先问。牙刷不用问，因为不能用！|4. You must ask before using other people's things. No need to ask about toothbrushes, because you can't use them!
-五、运动鞋不能放在桌子上，也不能放在沙发上。鞋应该放在哪儿？门口！|5. Trainers can't go on the table, or on the sofa. Where should shoes go? By the door!
-六、晚上十一点以后要安静。王浩看球的时候，可以高兴，但是不可以大声叫。|6. Quiet after eleven at night. When Wang Hao's watching a match he may be happy, but he may not shout.
+五、运动鞋不能放在桌子上，也不能放在沙发上。鞋应该放在哪儿？门口！|5. Sneakers can't go on the table, or on the sofa. Where should shoes go? By the door!
+六、晚上十一点以后要安静。王浩看球的时候，可以高兴，但是不可以大声叫。|6. Quiet after eleven at night. When Wang Hao's watching a game he may be happy, but he may not shout.
 七、朋友来玩儿没问题，最好先说一声。如果朋友把屋子弄脏了，谁的朋友谁打扫。|7. Having friends over is fine, but it's best to mention it first. If friends make a mess, you clean up after your own.
-八、冰箱里的东西，写了名字的不能吃。没写名字的，先到先吃。|8. Food in the fridge with a name on it is off limits. Food without a name: first come, first served.
+八、冰箱里的东西，写了名字的，别人不能吃。没写名字的，先到先吃。|8. Food in the fridge with a name on it is off limits to everyone else. Food without a name: first come, first served.
 九、谁忘了上面的事，谁就去楼下买早饭，买三天！包子要肉的，豆浆要热的。|9. Whoever forgets any of the above goes down to buy breakfast for three days! Meat buns, please, and hot soy milk.
-林安、王浩，三月二十一日|Alex and Wang Hao, 21 March
+林安、王浩，三月二十一日|Alex and Wang Hao, March 21
 （王浩：第八条是我写的，我很满意。）|(Wang Hao: I wrote number eight. I'm very pleased with it.)
 ## readcheck
 ? 王浩星期四没有时间打扫，他应该怎么做？|Wang Hao can't clean on Thursday. What should he do?
 - 星期天请林安吃饭|Buy Alex dinner on Sunday
 + 早点儿告诉林安，换一天|Tell Alex early and swap days
 - 不用打扫了|Skip it
-= Rule 2: 应该早一点儿告诉别人，可以换一天，但是不能忘记.
+= Rule 2: 应该早一点儿告诉对方，可以换一天，但是不能忘记.
 ? 雨欣来玩儿，把沙发弄脏了，她是王浩请来的。谁打扫？|Yuxin comes over as Wang Hao's guest and dirties the sofa. Who cleans up?
 - 雨欣|Yuxin
 - 林安|Alex
 + 王浩|Wang Hao
-= Rule 7: 谁的朋友谁打扫, "whoever's friend it is does the cleaning".
+= Rule 7: 谁的朋友谁打扫, "whoever's friend it is does the cleaning."
 ? 冰箱里有一个蛋糕，上面没写名字。谁能吃？|There's a cake in the fridge with no name on it. Who can eat it?
 + 谁先看见谁吃|Whoever sees it first
 - 只有林安能吃|Only Alex

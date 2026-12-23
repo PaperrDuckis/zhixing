@@ -1,9 +1,9 @@
 ## scene
-A diary. A green parrot lands on the balcony, and two flatmates try to work out who its owner is from the things it says. The things it says are not reassuring.
+A diary. A green parrot lands on the balcony, and two roommates try to work out who its owner is from the things it says. The things it says are not reassuring.
 ## words
 鹦鹉|yīngwǔ|n|parrot|这只鹦鹉会说三种语言。|This parrot can speak three languages.|一只鹦鹉, 绿色的鹦鹉
 阳台|yángtái|n|balcony|衣服都在阳台上呢。|The clothes are all out on the balcony.|在阳台上, 大阳台
-主人|zhǔrén|n|owner, master|这只狗的主人是谁？|Who's this dog's owner?|小狗的主人, 找主人
+主人|zhǔrén|n|owner (of a pet), master|这只狗的主人是谁？|Who's this dog's owner?|小狗的主人, 找主人
 张嘴|zhāngzuǐ|v|to open one's mouth|孩子不张嘴，怎么吃药啊？|How can he take his medicine if he won't open his mouth?|张张嘴, 不张嘴
 警察|jǐngchá|n|police officer, police|前面有警察，慢点儿开。|There's a policeman up ahead. Slow down.|找警察, 一位警察
 骗|piàn|v|to fool, to lie to|你别骗我，我都看见了。|Don't try to fool me. I saw everything.|骗人, 骗你的
@@ -11,34 +11,34 @@ A diary. A green parrot lands on the balcony, and two flatmates try to work out 
 牙医|yáyī|n|dentist|我小时候特别怕牙医。|I was terrified of the dentist when I was small.|看牙医, 一位牙医
 ## reading
 title: 阳台上的鹦鹉|The Parrot on the Balcony|story
-五月三号，星期六。|Saturday, 3 May.
+五月三号，星期六。|Saturday, May 3.
 早上我打开阳台的门，看见一只绿色的鹦鹉站在我的短裤上。它看着我，说：“别动。”|This morning I opened the balcony door and saw a green parrot standing on my shorts. It looked at me and said, "Don't move."
 我没动。|I didn't move.
-我的室友大鹏也过来了。鹦鹉看了看他，说：“别动，马上就好。”大鹏也不动了。|My flatmate Dapeng came over too. The parrot looked him up and down. "Don't move," it said. "Nearly done." Dapeng stopped moving as well.
+我的室友大鹏也过来了。鹦鹉看了看他，说：“别动，马上就好。”大鹏也不动了。|My roommate Dapeng came over too. The parrot looked him up and down. "Don't move," it said. "Nearly done." Dapeng stopped moving as well.
 两个大男人在阳台上站了三分钟。后来我们给了它一块苹果，它就自己走进来了，像回自己家一样。|Two grown men stood on that balcony for three minutes. Then we gave it a piece of apple, and it walked in by itself as if it lived here.
 我们决定帮它找到主人。大鹏说：“鹦鹉只会说它常常听到的话。把它的话都记下来，我们就能知道它的主人是什么人。”|We decided to help it find its owner. "Parrots only say what they hear a lot," said Dapeng. "If we write down everything it says, we'll know what kind of person the owner is."
 大鹏看过很多关于警察的电视剧。|Dapeng has seen a lot of police dramas.
-五月四号，星期日。|Sunday, 4 May.
+五月四号，星期日。|Sunday, May 4.
 今天它说了四句话，我都写在本子上了：“别动。”“不疼。”“真的不疼。”“骗你的。”|It said four things today, and I wrote them all down: "Don't move." "It doesn't hurt." "It really doesn't hurt." "I lied."
 我和大鹏看着这个本子，看了很久。|Dapeng and I looked at that notebook for a long time.
 “可能它的主人有孩子，”我说，“给孩子洗头什么的。”|"Maybe the owner has a kid," I said. "Washing its hair, that sort of thing."
 “可能吧。”大鹏说。然后他去检查了一下门。|"Maybe," said Dapeng. Then he went to check the door.
-五月五号，星期一。|Monday, 5 May.
+五月五号，星期一。|Monday, May 5.
 新的话：“张嘴。”“别叫。”“叫也没有用。”|New ones: "Open your mouth." "Don't scream." "Screaming won't help."
 大鹏在网上查了一个晚上。他说，他已经知道这个人是做什么的了。|Dapeng spent the whole evening looking things up online. He says he already knows what this person does for a living.
 “做什么的？”|"What?"
 “我不说。”他看了看鹦鹉，“我怕它听见。”|"I'm not saying." He glanced at the parrot. "It might hear."
 晚上大鹏睡觉的时候没关灯。|Dapeng slept with the light on tonight.
-五月六号，星期二。|Tuesday, 6 May.
+五月六号，星期二。|Tuesday, May 6.
 早上六点，鹦鹉在客厅里大声说：“下一个！”|At six in the morning the parrot shouted from the living room: "Next!"
 大鹏从他的房间里跑了出来，脸都白了。“还有下一个！”他说，“小秦，这个人不止做过一次！”|Dapeng came running out of his room, white as a sheet. "There's a next one!" he said. "Qin, this person's done it more than once!"
 “我们要不要找警察？”|"Should we go to the police?"
 “怎么说？说是一只鸟告诉我们的？”|"And say what? That a bird told us?"
-中午，它学了一种新的声音。那不是话，很高，很长，像一种机器：“滋——”|At noon it did a new sound. It wasn't words. It was very high and very long, like some kind of machine: "Zzzzzz—"
+中午，它又学了一种新的声音。不是说话，声音又高又长，像一种机器：“滋——”|At noon it did a new sound. It wasn't words. It was very high and very long, like some kind of machine: "Zzzzzz—"
 我们都没有吃午饭。|Neither of us ate any lunch.
-下午我们下楼买菜，觉得小区里每个人都很奇怪。门口的保安问：“你们家来客人了吧？我早上听见有人喊‘下一个’。”|In the afternoon we went down to buy some food, and everyone on the estate looked suspicious to us. The guard at the gate said, "Got visitors, have you? I heard someone shouting 'Next!' this morning."
+下午我们下楼买菜，觉得小区里每个人都很奇怪。门口的保安问：“你们家来客人了吧？我早上听见有人喊‘下一个’。”|In the afternoon we went down to buy some food, and everyone in our apartment complex looked suspicious to us. The guard at the gate said, "You have visitors, don't you? I heard someone shouting 'Next!' this morning."
 “没有！没有客人！”大鹏说完，拉着我就走。|"No! No visitors!" said Dapeng, and dragged me away.
-五月七号，星期三。|Wednesday, 7 May.
+五月七号，星期三。|Wednesday, May 7.
 今天早上，鹦鹉用一个女人的声音，非常温柔地说：“好了，去外面交钱吧。”|This morning, in a woman's voice, very gently, the parrot said, "All done. You can pay outside."
 大鹏马上打了电话。|Dapeng got straight on the phone.
 来的警察姓常，很年轻。他听我们说完，又看了我的本子，没有笑。他在沙发上坐下，看着鹦鹉。鹦鹉也看着他。|The policeman who came was called Chang, and he was very young. He heard us out, read my notebook and didn't laugh. He sat down on the sofa and looked at the parrot. The parrot looked at him.
@@ -46,25 +46,25 @@ title: 阳台上的鹦鹉|The Parrot on the Balcony|story
 “昨天半夜还说了一句，”大鹏小声说，“它说：‘都拿出来了，你要不要看看？’”|"One more thing, in the middle of last night," Dapeng whispered. "It said, 'It's all out now. Would you like to see it?'"
 常警察把这句话也记了下来。|Officer Chang wrote that down as well.
 “你的主人叫什么名字？”他问鹦鹉。|"What's your owner's name?" he asked the parrot.
-“你多久没来了？”鹦鹉说。|"How long since you were last in?" said the parrot.
+“你多久没来了？”鹦鹉说。|"How long has it been since you last came in?" said the parrot.
 常警察想了想。“我没来过啊。”|Officer Chang thought about it. "I've never been here before."
 “晚上刷牙了吗？”鹦鹉问。|"Did you brush last night?" asked the parrot.
-常警察的脸红了一点儿。我和大鹏你看看我，我看看你。|Officer Chang went slightly pink. Dapeng and I looked at each other.
+常警察的脸有点儿红了。我和大鹏你看看我，我看看你。|Officer Chang went slightly pink. Dapeng and I looked at each other.
 “再说一遍。”我对鹦鹉说。|"Say that again," I told the parrot.
-“一天两次，”鹦鹉说，“一次三分钟。少吃糖。下一个！”|"Twice a day," said the parrot. "Three minutes each time. Go easy on the sweets. Next!"
+“一天两次，”鹦鹉说，“一次三分钟。少吃糖。下一个！”|"Twice a day," said the parrot. "Three minutes each time. Go easy on the candy. Next!"
 我打开本子，从第一页开始，又读了一遍。别动，马上就好。不疼。张嘴。叫也没有用。都拿出来了，你要不要看看？|I opened the notebook at page one and read it through again. Don't move, nearly done. It doesn't hurt. Open your mouth. Screaming won't help. It's all out now, would you like to see it?
 “滋——”鹦鹉帮我读完了。|"Zzzzzz—" The parrot finished it for me.
 房间里安静了很久。最后，常警察站起来，说他还有别的工作。走到门口，他又回过头来，小声问我：“真的是一天两次吗？”|There was a long silence in the room. Eventually Officer Chang stood up and said he had other work to do. At the door he turned back and asked me quietly, "Is it really twice a day?"
-五月八号，星期四。|Thursday, 8 May.
-离我们小区两条街，有一家很小的牙科。门上贴着一张纸：“找鸟！绿色，很爱说话。名字叫‘大夫’。”|Two streets from our estate there's a tiny dental clinic. On the door was a notice: "MISSING BIRD! Green, very talkative. Answers to 'Doctor'."
-牙医姓龚，六十岁左右，头发是灰色的，声音跟鹦鹉说的一样温柔。|The dentist was a Dr Gong, about sixty, with grey hair, and a voice exactly as gentle as the parrot's.
+五月八号，星期四。|Thursday, May 8.
+离我们小区两条街的地方，有一家很小的牙科诊所。门上贴着一张纸：“找鸟！绿色，很爱说话。名字叫‘大夫’。”|Two blocks from our complex there's a tiny dental clinic. On the door was a notice: "MISSING BIRD! Green, very talkative. Answers to 'Doctor'."
+牙医姓龚，六十岁左右，头发是灰色的，声音跟鹦鹉学的一样温柔。|The dentist was a Dr. Gong, about sixty, with gray hair, and a voice exactly as gentle as the parrot's.
 看见鹦鹉，她的眼睛红了。“它在我这里住了十一年，”她说，“病人都是听着它的声音长大的。”|When she saw the parrot her eyes went red. "It's lived here for eleven years," she said. "My patients have grown up with that voice."
 “那它是怎么跑出去的？”|"So how did it get out?"
-“是一个孩子，八岁，很怕看牙。”龚医生笑了，“我跟他说，进来吧，大夫在里面等你呢。他就想，如果大夫不在了，就不用看牙了。所以他打开窗户，把大夫放走了。”|"It was a little boy, eight years old, scared stiff of having his teeth done." Dr Gong laughed. "I said to him, come on in, the Doctor's waiting for you. And he thought, if the Doctor wasn't there he wouldn't have to have his teeth done. So he opened the window and let the Doctor go."
+“是一个孩子，八岁，很怕看牙。”龚医生笑了，“我跟他说，进来吧，大夫在里面等你呢。他就想，如果大夫不在了，就不用看牙了。所以他打开窗户，把大夫放走了。”|"It was a little boy, eight years old, scared to death of the dentist." Dr. Gong laughed. "I said to him, come on in, the Doctor's waiting for you. And he thought, if the Doctor wasn't there he wouldn't have to get his teeth looked at. So he opened the window and let the Doctor go."
 “后来呢？”|"And then?"
 “后来，我就给他看牙了啊。”她说，“叫也没有用。”|"And then I did his teeth," she said. "Screaming didn't help."
 鹦鹉站在她的肩膀上，看着很高兴。我们也很高兴。大鹏笑得嘴都合不上了。|The parrot stood on her shoulder, looking very pleased. We were pleased too. Dapeng was grinning from ear to ear with his mouth wide open.
-龚医生突然不说话了。她看着大鹏，看的不是他的眼睛。|Suddenly Dr Gong stopped talking. She was looking at Dapeng, and not at his eyes.
+龚医生突然不说话了。她看着大鹏，看的不是他的眼睛。|Suddenly Dr. Gong stopped talking. She was looking at Dapeng, and not at his eyes.
 “小伙子，”她非常温柔地说，“你右边上面的那颗牙，疼了多久了？”|"Young man," she said, very gently, "that tooth of yours, upper right. How long has it been hurting?"
 大鹏往后走了一步。门在他后面，已经关上了。|Dapeng took a step back. The door behind him was already closed.
 “别动。”鹦鹉说。|"Don't move," said the parrot.
@@ -72,7 +72,7 @@ title: 阳台上的鹦鹉|The Parrot on the Balcony|story
 ? 大鹏打算怎么找到鹦鹉的主人？|How does Dapeng plan to find the parrot's owner?
 + 把鹦鹉说的话记下来|Write down what the parrot says
 - 在网上发照片|Post photos online
-- 带它去问邻居|Take it round to the neighbours
+- 带它去问邻居|Take it around to the neighbors
 = 鹦鹉只会说它常常听到的话, so its words should point to the owner.
 ? 大鹏为什么睡觉的时候不关灯？|Why did Dapeng sleep with the light on?
 - 鹦鹉怕黑|The parrot is afraid of the dark
@@ -86,18 +86,18 @@ title: 阳台上的鹦鹉|The Parrot on the Balcony|story
 = Nobody says so, but on his way out he checks: 真的是一天两次吗？
 ? 鹦鹉说的“好了，去外面交钱吧”，其实是谁的话？|Whose words were "All done. You can pay outside"?
 - 一个坏人的话|A criminal's
-- 商店服务员的话|A shop assistant's
+- 商店服务员的话|A store clerk's
 + 牙医对病人说的话|What the dentist says to patients
-= The gentle woman's voice is Dr Gong's, at the end of a treatment.
+= The gentle woman's voice is Dr. Gong's, at the end of a treatment.
 ? 那个孩子为什么把鹦鹉放走？|Why did the little boy let the parrot go?
 + 他以为“大夫”不在，就不用看牙了|He thought that with "the Doctor" gone he wouldn't need treatment
 - 他想把鹦鹉带回家|He wanted to take it home
 - 鹦鹉说的话让他生气|It said something that made him angry
-= The parrot's name is 大夫, and Dr Gong had told him 大夫在里面等你.
+= The parrot's name is 大夫, and Dr. Gong had told him 大夫在里面等你.
 ? 故事的最后，大鹏会怎么样？|What is about to happen to Dapeng?
 - 他要把鹦鹉带回家|He's going to take the parrot home
-+ 他要看牙了|He's going to have his tooth seen to
++ 他要看牙了|He's going to get his tooth looked at
 - 他要给警察打电话|He's going to call the police
-= Dr Gong has noticed his bad tooth, the door is closed, and the parrot has begun: 别动.
+= Dr. Gong has noticed his bad tooth, the door is closed, and the parrot has begun: 别动.
 ## speak
-You are Officer Chang. Report back to your boss about today's visit.|今天有两个年轻人找警察，说他们家来了一只鹦鹉，它的主人可能是坏人。我去看了看。鹦鹉问我多久没来了，还问我晚上刷牙了没有。其实它的主人是牙医，没有坏人。对了，我明天上午想请假，去看看牙。
+You are Officer Chang. Report back to your boss about today's visit.|今天有两个年轻人报警，说他们家来了一只鹦鹉，它的主人可能是坏人。我去看了看。鹦鹉问我多久没来了，还问我晚上刷牙了没有。其实它的主人是牙医，没有坏人。对了，我明天上午想请假，去看看牙。

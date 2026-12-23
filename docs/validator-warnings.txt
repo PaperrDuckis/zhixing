@@ -6,12 +6,9 @@ f06 story: 17% above level: 等 累 饺 先
 f07 story: 11% above level: 汤 草 头 火 炒 烤 菜单
 f08 story: 16% above level: 页 懂 遍 慢 意思 先
 h1-04 reading: 17% above level: 牛 肉 面 碗 门
-h1-05 多少: duplicate of examples L1-a 多少: 你们学校有多少学生？
 h1-05 哪个: tone differs: nǎge vs nǎgè
-h1-07 工作: duplicate of examples L1-a 什么: 你妈妈做什么工作？
-h1-09 休息: duplicate of examples L1-a 休息: 你太忙了，休息一下吧。
-h1-09 玩: duplicate of examples L1-a 们: 孩子们在外边玩呢。
-h1-12 知道: duplicate of examples L1-a 知道: 你知道他住哪儿吗？
+lessons h2-06 c: uses only 5 of its 6 new words
 h4-08 袋子: tone differs: dàizi vs dàizǐ
-h4-18 底: 3 words above level (磨 平 滑): 鞋底都磨平了，难怪走路会滑。
 h4-18 reading: 15% above level: 签 甲 方 杨 浦 套 乙 应 于 舍不得 如 损坏 因 墙 充电 黄 押金 退
+h4-21 首都: 5 words above level (澳 利 亚 悉 尼): 很多人以为澳大利亚的首都是悉尼，其实不是。
+h4-21 叫作: 3 words above level (老婆 饼 老婆): 这种点心叫作“老婆饼”，可是里面没有老婆。

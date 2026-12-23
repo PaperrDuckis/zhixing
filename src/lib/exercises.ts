@@ -4,7 +4,8 @@ import { HAN, sample, shuffle, syllables } from './util'
 type R = () => number
 const near = (w: Word, n: number, r: R, ok: (x: Word) => boolean = () => true) => { // distractors: same part of speech and level first
   const pool = C.words.filter(x => x.w !== w.w && x.en !== w.en && !overlap(x.en, w.en) && ok(x)), a = pool.filter(x => x.pos === w.pos && Math.abs(x.l - w.l) <= 1)
-  return sample(a.length >= n ? a : pool, n, r)
+  const out: Word[] = []; for (const x of shuffle(a.length >= n * 3 ? a : pool, r)) { if (out.length === n) break; if (!out.some(y => y.w === x.w || y.en === x.en)) out.push(x) }
+  return out
 }
 const overlap = (a: string, b: string) => { const s = (x: string) => new Set(x.toLowerCase().replace(/\(.*?\)|^to /g, '').split(/[;,]\s*/).map(y => y.replace(/^(to|a|an|the) /, '').trim())); const B = s(b); return [...s(a)].some(x => B.has(x)) }
 const pick = (opts: { text: string; sub?: string; t?: any }[], right: { text: string; sub?: string; t?: any }, r: R) => { const o = shuffle([right, ...opts], r); return { options: o, answer: o.indexOf(right) } }

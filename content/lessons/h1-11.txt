@@ -45,5 +45,5 @@ scene: 王浩 is showing Alex photos on his phone from his very first trip to Sh
 ? 王浩吃了谁的东西？|Whose food did Wang Hao eat?
 - 林安的|Alex's
 - 他妈妈的|His mom's
-+ 火车上的人的|The other passengers'
++ 火车上那些人的|The other passengers'
 = 他们的东西，我吃了一半: 他们 are the people he met on the train.

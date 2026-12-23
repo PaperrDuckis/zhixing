@@ -1,0 +1,55 @@
+## a
+scene: Course selection for next semester has just opened. Sophie is choosing quickly. Alex isn't choosing at all.
+苏菲: 下个学期的课可以选了！你选什么？|We can pick courses for next semester! What are you taking?
+林安: 我还不知道下个学期在不在这儿呢。|I don't even know if I'll be here next semester.
+苏菲: 那也先选。如果你走的话，就不上了。|Pick some anyway. If you leave, you just won't take them.
+林安: 你打算选几门？|How many are you planning to take?
+苏菲: 四门：语言、历史、文化，还有数学。|Four: language, history, culture, and math.
+林安: 数学？我以为你最怕数学！|Math? I thought you were scared of math!
+苏菲: 是啊。可是听说那个数学老师又年轻又好看。|I am. But I hear the math teacher's young and good-looking.
+林安: 你认为这是选课的好方法？|And in your view, that's a good way to choose a course?
+苏菲: 我觉得是。来留学，什么都得试一试。|I think so. You're studying abroad. You have to try everything.
+林安: 你先看看，那是几年级的课？|Check something first. What year is that course for?
+苏菲: ……三年级。|…Third year.
+林安: 三年级的数学，用中文上，留学生听得懂吗？|Third-year math, taught in Chinese. Can international students follow that?
+苏菲: 如果听不懂，就看老师。|If I can't follow it, I'll just look at the teacher.
+? 林安为什么还没选课？|Why hasn't Alex picked his courses?
+- 他觉得课都太难|He thinks they're all too hard
++ 他不知道下学期在不在上海|He doesn't know if he'll be in Shanghai next semester
+- 他不知道选几门|He doesn't know how many to take
+= 我还不知道下个学期在不在这儿呢.
+? 苏菲为什么想选数学？|Why does Sophie want to take math?
+- 她从小喜欢数学|She's always liked math
+- 三年级必须选数学|Third-years have to take it
++ 听说老师很好看|She's heard the teacher is good-looking
+= 听说那个数学老师又年轻又好看. When Alex says 我以为你最怕数学, she agrees that she is.
+## c
+scene: Wang Hao's mother has mailed him a box from home. On top is something he wrote in middle school.
+林安: 《我长大以后》，王浩，初中一年级。这是你写的？|"When I Grow Up," by Wang Hao, seventh grade. Did you write this?
+王浩: 别看！快给我！|Don't look! Give it here!
+林安: “我出生在哈尔滨。长大以后，我要当画家。”|"I was born in Harbin. When I grow up, I'm going to be a painter."
+陈雨欣: 画家？你？|A painter? You?
+王浩: 那时候我以为，当画家很容易，不用早起。|Back then I thought being a painter was easy, and you didn't have to get up early.
+林安: 后面还有：“如果当不了画家，我就当音乐家。”|There's more: "If I can't be a painter, I'll be a musician."
+陈雨欣: 我听过你唱歌。谢谢你没选择这个方向。|I've heard you sing. Thank you for not choosing that direction.
+王浩: 你们看最后一句，那句最重要！|Look at the last line. That's the most important one!
+林安: “如果都不行的话，我就开一家饺子馆，天天自己吃。”|"If none of that works out, I'll open a dumpling place and eat there every day."
+陈雨欣: 你一点儿也没变。|You haven't changed a bit.
+王浩: 后年咱们三个一起开，怎么样？林安包，我吃。|What do you say the three of us open one the year after next? Alex makes them, I eat them.
+林安: 那谁洗碗？|So who does the dishes?
+王浩: ……这个不重要。|…That's not important.
+? 王浩小时候为什么想当画家？|Why did Wang Hao want to be a painter?
++ 他以为不用早起|He thought you didn't have to get up early
+- 他画得很好|He was good at drawing
+- 他妈妈是画家|His mother is a painter
+= 那时候我以为，当画家很容易，不用早起. 以为 shows he no longer thinks so.
+? 陈雨欣觉得王浩唱歌怎么样？|What does Chen Yuxin think of Wang Hao's singing?
+- 很好听|It's lovely
+- 她没听过|She's never heard it
++ 不好听|It's bad
+= 我听过你唱歌。谢谢你没选择这个方向: a polite way to be very rude.
+? 王浩说后年想做什么？|What does Wang Hao say he wants to do the year after next?
+- 回哈尔滨|Go back to Harbin
++ 开饺子馆|Open a dumpling place
+- 学画画儿|Learn to paint
+= 后年咱们三个一起开: "it" is the 饺子馆 from the last line he wrote.

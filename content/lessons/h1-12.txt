@@ -3,13 +3,13 @@ scene: Rain in Shanghai, snow in Chicago. It's Monday evening for Alex and early
 林美: 哥哥，下雪了！|Alex, it's snowing!
 林安: 下雪了？我们这儿下雨了。|Snowing? It's raining here.
 林美: 下雨不好玩儿，下雪好玩儿！|Rain's no fun. Snow is!
-林安: 你知道现在几点了吗？你不上学了？|Do you know what time it is? Aren't you going to school?
+林安: 你知道现在几点了吗？你怎么没去上学？|Do you know what time it is? Why aren't you at school?
 林美: 雪太大了，今天不上学了！|There's too much snow. School's canceled!
 林安: 真好！|Lucky you!
 林美: 哥哥，我明年去中国看你，好吗？|Can I come see you in China next year?
 林安: 好，你来吧！我知道很多好吃的东西。|Sure, come! I know lots of good things to eat.
 林美: 太好了！我去玩雪了，再见！|Yay! I'm off to play in the snow. Bye!
-林安: 再见！不要穿太少了！|Bye! Don't go out without enough clothes on!
+林安: 再见！不要穿太少！|Bye! Don't go out without enough clothes on!
 ? 林美今天为什么不上学？|Why isn't Mei going to school today?
 - 她生病了|She's sick
 - 今天星期日|It's Sunday

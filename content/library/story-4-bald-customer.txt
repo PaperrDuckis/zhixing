@@ -1,96 +1,96 @@
 ## scene
-A young barber who does home visits gets a regular booking: every Saturday, three o'clock, one haircut. The customer hasn't a single hair on his head.
+A young barber who does home visits gets a regular booking: every Saturday, three o'clock, one haircut. The customer doesn't have a single hair on his head.
 ## words
 理发|lǐfà|v|to have or give a haircut|过年以前，大家都要去理发。|Everyone gets a haircut before Chinese New Year.|去理发, 给客人理发
 理发师|lǐfàshī|n|barber, hairdresser|这个理发师从来不问我要剪多短。|This barber never asks me how short I want it.|当理发师, 一位理发师
-上门|shàngmén|v|to come to one's home (to provide a service)|老人行动不便，医生可以上门。|For elderly people who can't get about, the doctor can come to the home.|上门服务, 上门理发
+上门|shàngmén|v|to come to one's home (to provide a service)|老人行动不便，医生可以上门。|For elderly people who have trouble getting around, the doctor can come to the home.|上门服务, 上门理发
 光头|guāngtóu|n|shaved head, bald head|他夏天剃了一个光头，说这样凉快。|He shaved his head in summer and said it was cooler.|一个光头, 变成光头
 梳子|shūzi|n|comb|我的梳子又找不到了，肯定是妹妹拿走了。|My comb's gone again; my sister must have taken it.|一把梳子, 用梳子梳头
-剃|tì|v|to shave|爷爷每天早上自己剃胡子。|Grandad shaves himself every morning.|剃头, 剃胡子
-老伴|lǎobàn|n|husband or wife (of an elderly person)|我老伴不会用手机，都是我帮她看。|My wife can't use a mobile; I read everything for her.|他的老伴, 跟老伴一起
+剃|tì|v|to shave|爷爷每天早上自己剃胡子。|Grandpa shaves himself every morning.|剃头, 剃胡子
+老伴|lǎobàn|n|husband or wife (of an elderly person)|我老伴不会用手机，都是我帮她看。|My wife can't use a cell phone; I read everything for her.|他的老伴, 跟老伴一起
 记性|jìxing|n|memory (ability to remember)|我记性不好，得写下来。|I've got a bad memory; I have to write things down.|记性好, 记性越来越差
-认不出|rèn bu chū|phr|to be unable to recognise|你瘦了这么多，我差点儿认不出你。|You've lost so much weight I almost didn't recognise you.|认不出来, 谁都认不出
+认不出|rèn bu chū|phr|to be unable to recognize|你瘦了这么多，我差点儿认不出你。|You've lost so much weight I almost didn't recognize you.|认不出来, 谁都认不出
 徒弟|túdi|n|apprentice|他当了三年徒弟，才可以自己做菜。|He was an apprentice for three years before he was allowed to cook on his own.|收徒弟, 我的徒弟
 刮|guā|v|to scrape, to shave|别动，刮到耳朵就麻烦了。|Don't move, or I'll nick your ear.|刮胡子, 刮脸
 ## reading
 title: 没有头发的客人|The Customer with No Hair|story
-小满是上门理发的。谁走不动，谁不方便出门，就给她打电话。|Xiao Man cut hair at people's homes. Anyone who couldn't walk far, or found it hard to go out, could phone her.
+小满是上门理发的。谁走不动，谁不方便出门，就给她打电话。|Xiao Man cut hair at people's homes. Anyone who couldn't walk far, or found it hard to go out, could call her.
 她二十四岁，有一个蓝色的箱子，里面有剪刀、梳子、一块白布，还有一面小镜子。|She was twenty-four, with a blue case that held scissors, combs, a white cloth and a small mirror.
 五月，她接到一个电话。一位老先生问：“星期六下午三点，行吗？以后每个星期六都要。”|In May she got a call. "Saturday at three, would that be all right?" asked an elderly gentleman. "And every Saturday after that."
 “每个星期？”小满说，“头发长得没有那么快，一个月一次就够了。”|"Every week?" said Xiao Man. "Hair doesn't grow that fast. Once a month is plenty."
 “每个星期。”他说，“钱照付。”|"Every week," he said. "I'll pay the full price."
-星期六，她爬上五楼，敲了门。开门的老先生姓邵，七十九岁，穿着干净的白衬衫。|On Saturday she climbed to the fifth floor and knocked. The gentleman who opened the door was called Mr Shao. He was seventy-nine and wore a clean white shirt.
+星期六，她爬上五楼，敲了门。开门的老先生姓邵，七十九岁，穿着干净的白衬衫。|On Saturday she climbed to the fifth floor and knocked. The gentleman who opened the door was called Mr. Shao. He was seventy-nine and wore a clean white shirt.
 他的头又圆又亮，一根头发都没有。|His head was round and shiny, without a hair on it.
 小满看了看他后面，以为还有别人。邵爷爷小声说：“就是我。你进来，什么都别问，像平常一样剪。”|Xiao Man looked past him, thinking there must be someone else. "It's me," he whispered. "Come in, don't ask anything, and just cut as you normally would."
 客厅的窗户旁边已经放好了一把椅子。椅子对面坐着一位老太太，头发雪白，坐得很直，手里拿着一把旧梳子。|A chair had already been set by the living room window. Facing it sat an old lady with snow-white hair and a very straight back, holding an old comb.
-屋子不大，墙上挂着一张黑白照片，是一家理发店的门口，十几个年轻人站成两排，中间那个女的没有笑。|It was a small flat. On the wall hung a black-and-white photograph of the front of a barber's shop, with a dozen or so young people standing in two rows. The woman in the middle wasn't smiling.
+屋子不大，墙上挂着一张黑白照片，是一家理发店的门口，十几个年轻人站成两排，中间那个女的没有笑。|It was a small apartment. On the wall hung a black-and-white photograph of the front of a barbershop, with a dozen or so young people standing in two rows. The woman in the middle wasn't smiling.
 “新来的？”老太太看着小满，“洗手了没有？”|"New here?" said the old lady, looking Xiao Man over. "Have you washed your hands?"
 “还……还没有。”|"Not... not yet."
 “去洗。客人等着呢。”|"Go and wash them. The customer's waiting."
-小满洗了手，回来，把白布围在邵爷爷的脖子上。她拿着剪刀，对着一个光头，不知道从哪儿开始。|Xiao Man washed her hands, came back, and put the white cloth round Mr Shao's neck. She stood holding her scissors over a bald head with no idea where to begin.
-邵爷爷闭着眼睛，说：“两边短一点儿，上面不要动。”|"Short at the sides," said Mr Shao with his eyes shut, "and leave the top."
-小满学了三年理发，从来没有这么紧张过。她在空气里剪了一下。咔嚓。|In three years of training Xiao Man had never been so nervous. She made one cut in the air. Snip.
+小满洗了手，回来，把白布围在邵爷爷的脖子上。她拿着剪刀，对着一个光头，不知道从哪儿开始。|Xiao Man washed her hands, came back, and put the white cloth around Mr. Shao's neck. She stood holding her scissors over a bald head with no idea where to begin.
+邵爷爷闭着眼睛，说：“两边短一点儿，上面不要动。”|"Short on the sides," said Mr. Shao with his eyes shut, "and leave the top."
+小满学了三年理发，从来没有这么紧张过。她对着空气剪了一下。咔嚓。|In three years of training Xiao Man had never been so nervous. She made one cut in the air. Snip.
 “手太高了。”老太太马上说。|"Your hand's too high," said the old lady at once.
 小满的手低了一点儿。咔嚓，咔嚓。|Xiao Man lowered her hand a little. Snip, snip.
 “对。左边，左边还长。你别着急，剪头发不是切菜。”|"That's it. The left, it's still long on the left. Don't rush. You're cutting hair, not chopping vegetables."
-就这样，小满在一个没有头发的头上剪了二十分钟。最后她拿出镜子给邵爷爷看前面，又看后面。|And so for twenty minutes Xiao Man cut the hair on a head that had none. At the end she took out the mirror and showed Mr Shao the front, and then the back.
-他很认真地看了看，说：“不错，精神多了。”|He examined it gravely. "Very good," he said. "Much smarter."
+就这样，小满在一个没有头发的头上剪了二十分钟。最后她拿出镜子给邵爷爷看前面，又看后面。|And so for twenty minutes Xiao Man cut the hair on a head that had none. At the end she took out the mirror and showed Mr. Shao the front, and then the back.
+他很认真地看了看，说：“不错，精神多了。”|He examined it gravely. "Very good," he said. "You look much sharper."
 老太太点了点头，好像终于放心了，然后靠在椅子上，睡着了。|The old lady nodded, as if she could rest easy at last. Then she leaned back in her chair and fell asleep.
-邵爷爷把小满送到门口，才跟她说明白。|Only when he saw Xiao Man to the door did Mr Shao explain.
-老太太姓姜，开了四十年理发店，收过十九个徒弟。四年前，她的记性开始不行了。先忘了钥匙，后来忘了路，再后来忘了人。|The old lady was called Mrs Jiang. She'd run a barber's shop for forty years and trained nineteen apprentices. Four years ago her memory had started to go. First she forgot her keys, later she forgot her way home, and after that she forgot people.
-“现在她认不出我。”邵爷爷说，“她问我：‘先生，您贵姓？’”|"She doesn't recognise me now," said Mr Shao. "She asks me, 'And your name is, sir?'"
-“可是有一天，电视里有人在理发，她一看就坐直了，说那个师傅手太高。她什么都忘了，就是没忘这个。”|"But one day there was someone having a haircut on television. She took one look, sat up straight, and said his hand was too high. She's forgotten everything else, but she hasn't forgotten that."
+邵爷爷把小满送到门口，才跟她说明白。|Only when he saw Xiao Man to the door did Mr. Shao explain.
+老太太姓姜，在理发店干了四十年，收过十九个徒弟。四年前，她的记性开始不行了。先忘了钥匙，后来忘了路，再后来忘了人。|The old lady was called Mrs. Jiang. She'd worked in a barbershop for forty years and trained nineteen apprentices. Four years ago her memory had started to go. First she forgot her keys, later she forgot her way home, and after that she forgot people.
+“现在她认不出我。”邵爷爷说，“她问我：‘先生，您贵姓？’”|"She doesn't recognize me now," said Mr. Shao. "She asks me, 'And your name is, sir?'"
+“可是有一天，电视里有人在理发，她一看就坐直了，说那个师傅手太高。她什么都忘了，就是没忘这个。”|"But one day there was someone having a haircut on television. She took one look, sat up straight, and said the barber's hand was too high. She's forgotten everything else, but she hasn't forgotten that."
 “所以我想，让她每个星期上一次班。”|"So I thought she might go to work once a week."
 小满想把钱还给他，他不要：“你是来上课的，本来应该我们收你的钱。”|Xiao Man tried to give him his money back. He wouldn't have it. "You're here for a lesson," he said. "By rights we should be charging you."
 这句话，过了几个星期，小满才知道是真的。|It took Xiao Man a few weeks to find out how true that was.
-姜奶奶教她怎么拿梳子，怎么用手指量长短，怎么看一个人头上的“旋”。小满在学校里学了三年，没有人告诉过她这些。|Mrs Jiang taught her how to hold the comb, how to measure length with her fingers, and how to read the whorl on a person's crown. In three years at college nobody had told Xiao Man any of this.
-“这个客人，”有一次姜奶奶指着邵爷爷的光头说，“头发硬，往右边长。你得顺着它，别跟它吵架。”|"This customer," said Mrs Jiang once, pointing at Mr Shao's bald head, "has stiff hair, and it grows to the right. Go along with it. Don't pick a fight with it."
-姜奶奶很严格。梳子掉在地上，她让小满重新洗手。小满跟邵爷爷多说了两句话，她就说：“嘴停一停，手不要停。”|Mrs Jiang was strict. If a comb fell on the floor, Xiao Man had to wash her hands again. If she chatted to Mr Shao for a sentence too long, Mrs Jiang said, "Rest your mouth, not your hands."
-七月，小满别的客人都发现了。一位奶奶照着镜子说：“你最近剪得真好，跟谁学的？”|By July Xiao Man's other customers had noticed. "You've been cutting so well lately," said one old lady, looking in the mirror. "Who's been teaching you?"
-“跟一位老师傅。”小满说，“在一个光头上练的。”|"An old master," said Xiao Man. "I've been practising on a bald head."
-那位奶奶笑了半天，以为她在开玩笑。|The old lady laughed for ages. She thought it was a joke.
-邵爷爷闭着眼睛，嘴角动了一下。|Mr Shao's eyes were shut. The corner of his mouth moved.
-后来他告诉小满，那是真的。他年轻的时候头发又黑又硬，就是往右边长。他第一次走进那个店，是一九六八年，剪了一次，第二个星期又去了，第三个星期还去。|Later he told Xiao Man that it was true. When he was young his hair was black and stiff, and it did grow to the right. He first walked into that shop in 1968. He had a haircut, went back the next week, and again the week after.
+姜奶奶教她怎么拿梳子，怎么用手指量长短，怎么看一个人头上的“旋”。小满在学校里学了三年，没有人告诉过她这些。|Mrs. Jiang taught her how to hold the comb, how to measure length with her fingers, and how to read the whorl on a person's crown. In three years at college nobody had told Xiao Man any of this.
+姜奶奶很严格。梳子掉在地上，她让小满重新洗手。小满跟邵爷爷多说了两句话，她就说：“嘴停一停，手不要停。”|Mrs. Jiang was strict. If a comb fell on the floor, Xiao Man had to wash her hands again. If she chatted to Mr. Shao for a sentence too long, Mrs. Jiang said, "Rest your mouth, not your hands."
+七月，小满的其他客人都看出来了。一位奶奶照着镜子说：“你最近剪得真好，跟谁学的？”|By July Xiao Man's other customers had noticed. "You've been cutting so well lately," said one old lady, looking in the mirror. "Who's been teaching you?"
+“跟一位老师傅。”小满说，“在一个光头上练的。”|"An old master," said Xiao Man. "I've been practicing on a bald head."
+那位奶奶笑了半天，以为她在开玩笑。|The old lady laughed for a long time. She thought it was a joke.
+“这个客人，”有一次姜奶奶指着邵爷爷的光头说，“头发硬，往右边长。你得顺着它，别跟它吵架。”|"This customer," said Mrs. Jiang once, pointing at Mr. Shao's bald head, "has stiff hair, and it grows to the right. Go along with it. Don't pick a fight with it."
+邵爷爷闭着眼睛，嘴角动了一下。|Mr. Shao's eyes were shut. The corner of his mouth moved.
+后来他告诉小满，那是真的。他年轻的时候头发又黑又硬，就是往右边长。他第一次走进那家店，是一九六八年，剪了一次，第二个星期又去了，第三个星期还去。|Later he told Xiao Man that it was true. When he was young his hair was black and stiff, and it did grow to the right. He first walked into that shop in 1968. He had a haircut, went back the next week, and again the week after.
 “她说：‘头发长得没有那么快，一个月一次就够了。’”他笑了，“我说：‘每个星期。钱照付。’”|"She said, 'Hair doesn't grow that fast. Once a month is plenty.'" He laughed. "I said, 'Every week. I'll pay the full price.'"
-八月的一个星期六，特别热。小满剪到一半，姜奶奶突然站了起来。|One Saturday in August it was very hot. Xiao Man was halfway through when Mrs Jiang suddenly stood up.
+八月的一个星期六，特别热。小满剪到一半，姜奶奶突然站了起来。|One Saturday in August it was very hot. Xiao Man was halfway through when Mrs. Jiang suddenly stood up.
 “你让开，我来。”|"Move aside," she said. "I'll do it."
-小满看了看邵爷爷，他轻轻点了一下头。她就把剪刀放下，让老人拿着那把旧梳子。|Xiao Man looked at Mr Shao, who gave a small nod. She put down the scissors and let the old woman take that old comb of hers.
-姜奶奶的手平时一直在抖，拿不住杯子，可是拿起梳子的时候，不抖了。|Mrs Jiang's hands shook all the time; she couldn't hold a cup. But when they took hold of the comb, they were still.
+小满看了看邵爷爷，他轻轻点了一下头。她就放下剪刀，让到了一边。|Xiao Man looked at Mr. Shao, who gave a small nod. She put down the scissors and stepped aside.
+姜奶奶的手平时一直在抖，连杯子都拿不住，可是一拿起那把旧梳子，就不抖了。|Mrs. Jiang's hands shook all the time; she couldn't even hold a cup. But the moment she picked up that old comb, they were still.
 她走得不稳，可是走到椅子后面，她站住了，两只脚分开，跟墙上那张照片里一样。|She wasn't steady on her feet, but when she got behind the chair she planted herself with her feet apart, just as in the photograph on the wall.
-她站在邵爷爷后面，用梳子慢慢地梳，从前面到后面，一下，两下。那里什么都没有。|She stood behind Mr Shao and combed, slowly, from front to back, once, twice. There was nothing there.
-梳着梳着，她停了，用手摸了摸他的头，摸了很久。|She went on combing, and then she stopped, and laid her hand on his head, and kept it there a long while.
-“你啊，”她说，声音很轻，“怎么把头发都弄没了。”|"Oh, you," she said, very softly. "What have you done with all your hair?"
-邵爷爷没有睁开眼睛。白布下面，他的肩膀动了一下。|Mr Shao didn't open his eyes. Under the white cloth, his shoulders moved.
+她站在邵爷爷后面，用梳子慢慢地梳，从前面到后面，一下，两下。那里什么都没有。|She stood behind Mr. Shao and combed, slowly, from front to back, once, twice. There was nothing there.
+梳着梳着，她停了，把手放在他的头上，放了很久。|She went on combing, and then she stopped, and laid her hand on his head, and kept it there a long while.
+“你啊，”她说，声音很轻，“怎么把头发都弄没了？”|"Oh, you," she said, very softly. "What have you done with all your hair?"
+邵爷爷没有睁开眼睛。白布下面，他的肩膀动了一下。|Mr. Shao didn't open his eyes. Under the white cloth, his shoulders moved.
 “对不起，”他说，“没看好。”|"Sorry," he said. "I didn't look after it."
-小满转过去，把箱子里的剪刀拿出来，又放进去，又拿出来。|Xiao Man turned away and took the scissors out of her case, put them back, and took them out again.
-过了一会儿，姜奶奶坐回自己的椅子上，看着小满说：“新来的？洗手了没有？”|A little later Mrs Jiang sat down in her own chair again and looked at Xiao Man. "New here?" she said. "Have you washed your hands?"
+小满转过身去，把箱子里的剪刀拿出来，又放进去，又拿出来。|Xiao Man turned away and took the scissors out of her case, put them back, and took them out again.
+过了一会儿，姜奶奶坐回自己的椅子上，看着小满说：“新来的？洗手了没有？”|A little later Mrs. Jiang sat down in her own chair again and looked at Xiao Man. "New here?" she said. "Have you washed your hands?"
 “马上去。”小满说。|"Just going," said Xiao Man.
-她在洗手间里洗了很长时间。出来的时候，邵爷爷已经坐好了，衬衫的领子整整齐齐。|She spent a long time washing them. When she came out, Mr Shao was sitting ready, his collar perfectly straight.
-“师傅，”他说，“两边短一点儿，上面不要动。”|"Short at the sides, please," he said, "and leave the top."
+她在洗手间里洗了很长时间。出来的时候，邵爷爷已经坐好了，衬衫的领子整整齐齐。|She spent a long time washing them. When she came out, Mr. Shao was sitting ready, his collar perfectly straight.
+“师傅，”他说，“两边短一点儿，上面不要动。”|"Short on the sides, please," he said, "and leave the top."
 ## readcheck
-? 小满第一次听电话的时候，觉得什么很奇怪？|What strikes Xiao Man as odd on the first phone call?
+? 小满第一次接到电话的时候，觉得什么很奇怪？|What strikes Xiao Man as odd on the first phone call?
 + 他每个星期都要理发|He wants a haircut every week
 - 他要晚上理发|He wants it done at night
 - 他不愿意付钱|He doesn't want to pay
 = 头发长得没有那么快，一个月一次就够了. She doesn't yet know he's bald.
-? 邵爷爷请小满来，真正的原因是什么？|What is Mr Shao's real reason for hiring Xiao Man?
+? 邵爷爷请小满来，真正的原因是什么？|What is Mr. Shao's real reason for hiring Xiao Man?
 - 他想学理发|He wants to learn to cut hair
 + 他想让老伴做她还记得的事|He wants his wife to do the one thing she still remembers
 - 他想让小满照顾老伴|He wants Xiao Man to look after his wife
 = 她什么都忘了，就是没忘这个… 让她每个星期上一次班.
-? “这句话是真的”，指的是什么？|Xiao Man finds out "how true that was". What was true?
-- 邵爷爷以前有头发|That Mr Shao used to have hair
-- 姜奶奶有十九个徒弟|That Mrs Jiang had nineteen apprentices
+? “小满才知道是真的”，指的是什么？|Xiao Man finds out "how true that was." What was true?
+- 邵爷爷以前有头发|That Mr. Shao used to have hair
+- 姜奶奶有十九个徒弟|That Mrs. Jiang had nineteen apprentices
 + 小满真的是来上课的|That Xiao Man really was there for a lesson
-= 你是来上课的. Mrs Jiang goes on to teach her things nobody taught her in college.
-? 邵爷爷年轻的时候为什么每个星期去理发？|Why did the young Mr Shao go for a haircut every week?
+= 你是来上课的. Mrs. Jiang goes on to teach her things nobody taught her in college.
+? 邵爷爷年轻的时候为什么每个星期去理发？|Why did the young Mr. Shao go for a haircut every week?
 + 他喜欢那个理发师|He liked the barber
 - 他的头发长得特别快|His hair grew very fast
 - 他在那个店里工作|He worked in the shop
 = He used exactly the same words then as he did on the phone to Xiao Man: 每个星期。钱照付.
-? 姜奶奶摸着他的头说话的时候，可能发生了什么？|What may have happened as Mrs Jiang touches his head and speaks?
-- 她发现客人不满意|She realised the customer was unhappy
-+ 她认出他了，虽然时间很短|She recognised him, though only briefly
+? 姜奶奶把手放在他头上说话的时候，可能发生了什么？|What may have happened as Mrs. Jiang touches his head and speaks?
+- 她发现客人不满意|She realized the customer was unhappy
++ 她认出他了，虽然时间很短|She recognized him, though only briefly
 - 她觉得小满剪得不好|She thought Xiao Man had cut it badly
 = She stops calling him "sir" and speaks to him like a husband: 你啊，怎么把头发都弄没了. A moment later she's forgotten again.
 ? 小满为什么把剪刀拿出来又放进去？|Why does Xiao Man keep taking the scissors out and putting them back?
@@ -98,10 +98,10 @@ title: 没有头发的客人|The Customer with No Hair|story
 - 她想快点儿回家|She wanted to get home
 + 她不想让别人看见她的心情|She didn't want them to see how she felt
 = She has turned away from them. Busy hands cover the feeling, and then she 洗了很长时间.
-? 故事结束的时候，邵爷爷又说了一遍“两边短一点儿”，这说明什么？|Mr Shao says "Short at the sides" again at the end. What does it show?
+? 故事结束的时候，邵爷爷又说了一遍“两边短一点儿”，这说明什么？|Mr. Shao says "Short on the sides" again at the end. What does it show?
 + 他愿意为她一次一次地重新开始|He's willing to begin again for her as many times as it takes
 - 他也开始忘事了|He's starting to forget things too
 - 他对刚才的理发不满意|He wasn't happy with the haircut
 = She has gone back to the beginning (新来的？), so he straightens his collar and goes back there with her.
 ## speak
-Retell the story from Xiao Man's point of view: the first Saturday, what you learned, and the day in August.|第一次去的时候，我吓了一跳，因为客人是个光头。他让我什么都别问，我就在空气里剪了二十分钟。后来我才知道，他老伴以前是理发师，现在什么都忘了，只记得怎么理发。她教了我很多东西。八月有一天，她自己拿起了梳子，好像突然认出了他。我那天洗手洗了很久。
+Retell the story from Xiao Man's point of view: the first Saturday, what you learned, and the day in August.|第一次去的时候，我吓了一跳，因为客人是个光头。他让我什么都别问，我就对着空气剪了二十分钟。后来我才知道，他老伴以前是理发师，现在什么都忘了，只记得怎么理发。她教了我很多东西。八月有一天，她自己拿起了梳子，好像突然认出了他。我那天洗手洗了很久。

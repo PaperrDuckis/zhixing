@@ -1,0 +1,52 @@
+## a
+scene: The evening after the hospital visit, 陈雨欣 calls to check on the patient.
+陈雨欣: 林安，你头还疼吗？|Alex, does your head still hurt?
+林安: 头不疼了，眼睛还有点儿疼。|My head's fine now. My eyes still hurt a little.
+陈雨欣: 药吃了吗？|Did you take your medicine?
+林安: 吃了，晚饭后吃的。|Yes, after dinner.
+陈雨欣: 王浩呢？他不是说手疼吗？|And Wang Hao? Didn't he say his hand hurt?
+林安: 他说他身体非常好，去打篮球了。|He says he's in perfect health. He's gone to play basketball.
+陈雨欣: 你别学他，早点儿睡！|Don't be like him. Go to bed early!
+林安: 知道了，我正要睡觉呢。|I know, I was just about to go to sleep.
+陈雨欣: 那你手里拿的是什么？手机吧？医生说晚上别看手机！|So what's that in your hand? A phone, right? The doctor said no phone at night!
+林安: 但是，是你给我打的电话啊！|But YOU'RE the one who called ME!
+? 林安现在哪儿疼？|Where does Alex hurt now?
+- 头|His head
++ 眼睛|His eyes
+- 手|His hand
+= 头不疼了，眼睛还有点儿疼. The sore hand is 王浩's.
+? 王浩现在在做什么？|What is Wang Hao doing right now?
+- 看医生|Seeing the doctor
+- 睡觉|Sleeping
++ 打篮球|Playing basketball
+= The man with the sore hand 去打篮球了.
+? 林安为什么还拿着手机？|Why is Alex still holding his phone?
++ 陈雨欣给他打电话了|Because Yuxin called him
+- 他在用手机学汉字|He's studying characters on it
+- 他在给医生打电话|He's calling the doctor
+= His defense is hard to beat: 是你给我打的电话啊！
+## c
+scene: The hospital pharmacy, after seeing the doctor. Alex has his medicine, but 王浩 has vanished.
+林安: 喂，王浩，你在哪儿？我在药店等了二十分钟了！|Hello, Wang Hao, where are you? I've been waiting at the pharmacy for twenty minutes!
+王浩: 我在洗手间呢，一会儿就来。|I'm in the bathroom. Be there in a bit.
+林安: 你今天上午去了三次洗手间了！怎么了？|That's three times this morning! What's wrong?
+王浩: 没事，早上喝了四杯牛奶。|Nothing. I had four glasses of milk this morning.
+林安: 四杯？我们再去问问医生吧。|Four? Let's go ask the doctor.
+王浩: 别去别去！……林安，你有纸吗？|No, don't! … Alex, do you have any toilet paper?
+林安: 有。你别动，我给你送过去。|I do. Don't move, I'll bring it to you.
+王浩: 我能去哪儿啊？你快点儿！|Where would I go? Just hurry!
+? 林安等了多长时间了？|How long has Alex been waiting?
+- 一会儿|Just a moment
++ 二十分钟|Twenty minutes
+- 三个小时|Three hours
+= 等了二十分钟了: verb + 了 + length of time.
+? 王浩为什么去了三次洗手间？|Why has Wang Hao been to the bathroom three times?
++ 他早上喝了四杯牛奶|He drank four glasses of milk this morning
+- 他吃了林安的药|He took Alex's medicine
+- 他洗了三次手|He washed his hands three times
+= He explains 早上喝了四杯牛奶. Four glasses, three trips.
+? 林安要去做什么？|What is Alex about to do?
+- 去问医生|Ask the doctor
+- 去买药|Buy medicine
++ 给王浩送纸|Bring Wang Hao some paper
+= 你有纸吗？ and Alex says 我给你送过去.

@@ -3,7 +3,7 @@ Helping his grandparents move, a young man finds a box under the bed: forty-six 
 ## words
 信|xìn|n|letter|这封信是谁写的？|Who wrote this letter?|写信, 一封信
 封|fēng|mw|(for letters)|我今天写了三封信。|I wrote three letters today.|一封信, 每封
-寄|jì|v|to post, to mail|我想寄一本书去北京。|I'd like to post a book to Beijing.|寄信, 寄东西
+寄|jì|v|to mail|我想寄一本书去北京。|I'd like to mail a book to Beijing.|寄信, 寄东西
 盒子|hézi|n|box|这个小盒子里有什么？|What's in this little box?|旧盒子, 打开盒子
 搬家|bānjiā|v|to move house|搬家的时候，我找到了很多旧书。|I found a lot of old books when we moved.|要搬家, 帮他搬家
 结婚|jiéhūn|v|to get married|他们是去年结婚的。|They got married last year.|结婚二十年, 跟她结婚
@@ -12,20 +12,20 @@ Helping his grandparents move, a young man finds a box under the bed: forty-six 
 ## reading
 title: 没寄的信|The Letters He Never Sent|story
 爷爷奶奶要搬家了，我去帮忙。|My grandparents were moving house, and I went to help.
-爷爷在楼下跟司机说话，奶奶在洗碗。我一个人在他们的房间里，准备拿床下面的东西。|Grandpa was downstairs talking to the driver and Grandma was washing up. I was alone in their room, getting the things out from under the bed.
+爷爷在楼下跟司机说话，奶奶在洗碗。我一个人在他们的房间里，准备拿床下面的东西。|Grandpa was downstairs talking to the driver and Grandma was doing the dishes. I was alone in their room, getting the things out from under the bed.
 床下面有一个旧盒子。里面没有钱，也没有照片，都是信。一共四十六封。|There was an old box under there. No money in it, no photographs, only letters. Forty-six of them.
 每封信的第一句话都一样：“小兰，你好！”每封信的最后都是爷爷的名字。|Every letter began the same way: "Dear Xiaolan." Every letter ended with Grandpa's name.
-一年一封，都是九月六号写的。没有一封寄出去了。|One a year, all written on the sixth of September. Not one of them had been posted.
+一年一封，都是九月六号写的。一封也没寄出去。|One a year, all written on the sixth of September. Not one of them had been mailed.
 我坐在地上，不知道怎么办。小兰是谁？|I sat down on the floor and didn't know what to do. Who was Xiaolan?
 我知道我不应该看。我看了。|I knew I shouldn't read them. I read them.
-“小兰，你好！今天下雨了。我想起第一次看见你，你也没拿伞。那天我有伞，但是我没敢跟你说话。这件事，我没告诉过你。”|"Dear Xiaolan, It rained today. It made me think of the first time I saw you. You had no umbrella then either. I did have one that day, but I didn't dare speak to you. I've never told you that."
+“小兰，你好！今天下雨了。我想起第一次看见你的那天，你也没带伞。我有伞，但是我没敢跟你说话。这件事，我没告诉过你。”|"Dear Xiaolan, It rained today. It made me think of the first time I saw you. You had no umbrella then either. I did have one, but I didn't dare speak to you. I've never told you that."
 “小兰，你好！今年儿子上大学了。车开走以后，你说你眼睛不舒服。我知道你的眼睛没有问题。”|"Dear Xiaolan, Our son went off to university this year. After the bus pulled out you said your eyes were bothering you. I know there is nothing wrong with your eyes."
 儿子？那是我爸爸。|Our son? That was my dad.
-“小兰，你好！医生说我不能喝酒了。你没说什么，但是第二天，家里的酒都不见了。我知道在哪儿，在洗手间的椅子后面。我没喝。”|"Dear Xiaolan, The doctor says I can't drink any more. You didn't say anything, but the next day all the alcohol in the house had disappeared. I know where it is. It's behind the chair in the bathroom. I haven't touched it."
+“小兰，你好！医生说我不能喝酒了。你没说什么，但是第二天，家里的酒都不见了。我知道在哪儿，在洗手间的椅子后面。我没喝。”|"Dear Xiaolan, The doctor says I can't drink anymore. You didn't say anything, but the next day all the alcohol in the house had disappeared. I know where it is. It's behind the chair in the bathroom. I haven't touched it."
 “小兰，你好！今天我们结婚二十年了。我做了一条鱼，做坏了。你说很好吃，吃了三天。谢谢你。”|"Dear Xiaolan, Today we have been married for twenty years. I cooked a fish and ruined it. You said it was delicious and ate it for three days. Thank you."
 小兰就是奶奶。|Xiaolan was Grandma.
 我今年十九岁，第一次知道奶奶叫什么名字。|I was nineteen, and it was the first time I'd known my grandmother's name.
-但是我不懂。他们每天坐在一张桌子前面吃饭，这些信，他为什么不给她？|But I didn't understand. They sat down to eat at the same table every day. Why didn't he give her the letters?
+但是我不懂。他们每天在一张桌子上吃饭，这些信，他为什么不给她？|But I didn't understand. They sat down to eat at the same table every day. Why didn't he give her the letters?
 爷爷上来了。他看见我手里的信，站在门口，没进来。|Grandpa came up. He saw the letters in my hand, stopped in the doorway and didn't come in.
 过了很久，他小声说：“你奶奶不认识字。”|After a long while he said quietly, "Your grandmother can't read."
 “我们结婚那天，要写自己的名字。她拿着笔，写不出来。她说，她手疼。”|"The day we married, we had to sign our names. She held the pen and couldn't write. She said her hand hurt."
@@ -35,14 +35,14 @@ title: 没寄的信|The Letters He Never Sent|story
 “有的话，我说不出来，”他说，“写下来，就是说过了。”|"There are things I can't say out loud," he said. "Once I've written them down, I've said them."
 他看了看那个盒子，又下楼了。|He looked at the box and went back downstairs.
 我准备关上盒子。这个时候，我看见了一点儿红色。|I was about to close the box. That was when I noticed a bit of red.
-第九封信里，爷爷写错了一个字。旁边有人用红笔写了一个对的。|In the ninth letter Grandpa had got a character wrong. Beside it, in red pen, someone had written the right one.
-我又开始看。第十一封，有两个红字。第十五封，一个错字也没有，最后有一个红色的“好”。|I started reading again. Letter eleven: two characters in red. Letter fifteen: not a single mistake, and at the end, in red, the word "Good".
+第九封信里，爷爷写错了一个字。旁边有人用红笔写了一个对的。|In the ninth letter Grandpa had gotten a character wrong. Beside it, in red pen, someone had written the right one.
+我又开始看。第十一封，有两个红字。第十五封，一个错字也没有，最后有一个红色的“好”。|I started reading again. Letter eleven: two characters in red. Letter fifteen: not a single mistake, and at the end, in red, the word "Good."
 第二十八封信，爷爷写：“你做的菜都好吃，但是我最喜欢你做的饺子。这句话我说不出来，因为你会说，那我天天都要做饺子了。”|In letter twenty-eight Grandpa had written: "Everything you cook is good, but your dumplings are what I like best. I can't tell you this, because you'd say, then I'll have to make dumplings every day."
 旁边有三个很小的红字：“知道了。”|Next to it were three tiny characters in red: "Noted."
 我想起来了。我小时候，每个星期天，奶奶家都吃饺子。每个星期天。|And then I remembered. When I was little, every Sunday, we had dumplings at Grandma's. Every single Sunday.
 门开了，奶奶进来了。她看了看盒子，看了看我，又看了看我手里的信。|The door opened and Grandma came in. She looked at the box, looked at me, and looked at the letter in my hand.
 她慢慢地关上了门。|Slowly, she closed the door.
-“我五十岁学的，”她小声说，“看电视学的，还有你爸爸上小学的书。你爷爷不知道。”|"I learned when I was fifty," she said in a low voice. "From the television, and from your dad's old primary school books. Your grandfather doesn't know."
+“我五十岁学的，”她小声说，“看电视学的，还有你爸爸上小学的书。你爷爷不知道。”|"I learned when I was fifty," she said in a low voice. "From the television, and from your dad's old elementary school books. Your grandfather doesn't know."
 “您第一个学的是什么字？”|"What was the first character you learned?"
 “我的名字。”|"My name."
 “您为什么不告诉他？”|"Why don't you tell him?"
@@ -50,8 +50,8 @@ title: 没寄的信|The Letters He Never Sent|story
 “他知道我会看，”她说，“就不写了。”|"If he knew I could read them," she said, "he'd stop writing."
 她坐在床上，从盒子里拿出最上面的一封，今年九月的。她看得很慢，看到最后，笑了。|She sat down on the bed and took the top letter out of the box, the one from this September. She read it very slowly, and when she got to the end she smiled.
 我没问她写的是什么。|I didn't ask what it said.
-“你看，这个字，”她说，“他写错四十年了。”|"Look at this one," she said. "Forty years he's been getting it wrong."
-她从衣服里拿出来一支红笔。|From inside her jacket she took out a red pen.
+“你看，这个字，”她说，“他写错四十年了。”|"Look at this one," she said. "He's been getting it wrong for forty years."
+她从衣服里拿出一支红笔。|From inside her jacket she took out a red pen.
 “小兰！”爷爷在楼下叫，“好了没有？车要走了！”|"Xiaolan!" Grandpa called from downstairs. "Are you ready? The van's leaving!"
 “好了，好了！”奶奶说。她写完了那个字，关上了盒子。|"Coming, coming!" said Grandma. She finished writing the character and closed the box.
 “新家的床，我已经看过了，”她告诉我，“下面有地方。”|"I've already looked at the bed in the new place," she told me. "There's room underneath."
@@ -72,7 +72,7 @@ title: 没寄的信|The Letters He Never Sent|story
 - 不是，她不想结婚|No, she didn't want to get married
 = She said so to hide that she couldn't write, and he understood and let it pass.
 ? 为什么奶奶家每个星期天都吃饺子？|Why were there dumplings at Grandma's every Sunday?
-- “我”最爱吃饺子|They were the narrator's favourite
+- “我”最爱吃饺子|They were the narrator's favorite
 - 奶奶只会做饺子|They were all Grandma could make
 + 奶奶看了爷爷的信|Grandma had read Grandpa's letter
 = He wrote that he loved her dumplings but couldn't say so. Beside it, in red: 知道了.
@@ -87,4 +87,4 @@ title: 没寄的信|The Letters He Never Sent|story
 - 爷爷可以把东西放在楼下|Grandpa can put his things downstairs
 = She has already checked. The arrangement is going to continue exactly as before.
 ## speak
-It's next September 6th. Write and say this year's letter from Grandpa to Xiaolan, about the new home.|小兰，你好！我们搬到新家一年了。新家的楼很高，你说你不怕，但是你从来不往下看。昨天你做了饺子，我吃了二十个。我没说好吃，因为我嘴里都是饺子。明年我还给你写。
+It's next September 6th. Write and say this year's letter from Grandpa to Xiaolan, about the new home.|小兰，你好！我们搬到新家快一年了。新家的楼很高，你说你不怕，但是你从来不往下看。昨天你做了饺子，我吃了二十个。我没说好吃，因为我嘴里都是饺子。明年我还给你写。

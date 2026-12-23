@@ -24,9 +24,9 @@ scene: Tuesday evening, Wang Hao's first turn to clean. Chen Yuxin has stopped b
 + 五点五十|5:50
 = Alex gets home at 六点, and 陈雨欣 says 还有十分钟.
 ## c
-scene: Two days later, there's hair all over the apartment again, and this time neither of them will take the blame.
-林安: 王浩，卫生间的地上怎么又有头发？你洗澡以后又忘记扫了吧？|Wang Hao, why is there hair on the bathroom floor again? You forgot to sweep after your shower again, didn't you?
-王浩: 我平时会忘记，可是今天真的扫了！|I usually do forget, but today I really did sweep!
+scene: The next morning there's hair all over the apartment again, and neither of them will take the blame.
+林安: 王浩，卫生间的地上怎么又有头发？你昨天洗澡以后又忘记扫了吧？|Wang Hao, why is there hair on the bathroom floor again? You forgot to sweep after your shower yesterday, didn't you?
+王浩: 我平时会忘记，可是昨天真的扫了！|I usually do forget, but yesterday I really did sweep!
 林安: 那沙发上呢？到处都是，还是黄色的。|Then what about the sofa? It's everywhere, and it's yellow.
 王浩: 我的头发不是黑的吗？那是别人的。|Isn't my hair black? It's somebody else's.
 林安: 谁的？昨天只有雨欣来过。|Whose? Yuxin's the only one who was here yesterday.

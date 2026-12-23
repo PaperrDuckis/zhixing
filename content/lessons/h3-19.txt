@@ -1,0 +1,60 @@
+## a
+scene: Half an hour later, at Auntie Zhang's. Chen Yuxin's eyes are still red, and Auntie Zhang never misses a thing.
+张阿姨: 雨欣，你哭了？是不是他让你难过了？|Yuxin, have you been crying? Did he upset you?
+林安: 不是我！|It wasn't me!
+陈雨欣: 不是他。我写的东西，报社总是不要。|It wasn't him. The newspapers never want what I write.
+张阿姨: 哦。看来，今天得多放点儿牛肉。|Oh. Looks like today calls for extra beef.
+陈雨欣: 张阿姨，我现在是不是很难看？|Auntie Zhang, do I look awful right now?
+张阿姨: 有一点儿。吃完面就好看了。|A little. You'll look fine after some noodles.
+林安: 张阿姨！|Auntie Zhang!
+陈雨欣: 哈哈，没关系，我喜欢听真的。|Haha, it's OK. I like hearing the truth.
+张阿姨: 我开店不久的时候，一天只来三个客人。我嘴上不说，心里天天哭。|When I'd just opened this place, I got three customers a day. I didn't say so, but inside I was crying every day.
+林安: 后来您用了什么方法？|So what method did you use?
+张阿姨: 没有方法。只要第二天还有人来，我就开门。|No method. As long as somebody was still coming the next day, I opened up.
+陈雨欣: 那三个客人后来呢？|What happened to those three customers?
+张阿姨: 有一位就坐在你后面，还是老样子，一碗面，不要葱。|One of them's sitting right behind you. Same as always: one bowl, no scallions.
+? 陈雨欣问自己难不难看，张阿姨怎么说？|What does Auntie Zhang say when Chen Yuxin asks if she looks awful?
+- 一点儿也不难看|Not at all
+- 她没有回答|She doesn't answer
++ 有一点儿难看|She does, a little
+= 有一点儿。吃完面就好看了. Alex is shocked, but it makes 陈雨欣 laugh.
+? 张阿姨刚开店的时候怎么样？|How were things when Auntie Zhang first opened?
++ 客人很少，她很难过|Few customers came, and she was sad
+- 客人很多，她很累|Lots of customers came, and she was tired
+- 她每天只开三个小时|She only opened three hours a day
+= 一天只来三个客人……心里天天哭. 三个 counts customers, not hours.
+? 坐在陈雨欣后面的是谁？|Who's sitting behind Chen Yuxin?
+- 张阿姨的同学|A classmate of Auntie Zhang's
++ 一位老客人|One of the very first customers
+- 报社的人|Someone from the newspaper
+= 那三个客人……有一位就坐在你后面: still coming after all these years.
+## c
+scene: A few days later in the library, Chen Yuxin has a new plan, and Alex is part of it.
+陈雨欣: 从今天起，我每天找一个人练习问问题。今天是你。|Starting today, I'm going to find one person a day to practice asking questions on. Today it's you.
+林安: 在图书馆？小声点儿，别的人在复习呢。|In the library? Keep your voice down. Other people are studying.
+陈雨欣: 第一个问题：听说你在家养花？|First question: I hear you're growing a plant at home?
+林安: 养了一个月了，可它就是不开花。|I've had it for a month, but it just won't bloom.
+陈雨欣: 你多长时间浇一次水？|How often do you water it?
+林安: 每天一次。前天我才知道，王浩也每天浇一次。|Once a day. I only found out the day before yesterday that Wang Hao's been watering it once a day, too.
+陈雨欣: 你们俩谁都没说一声？|And neither of you said a word?
+林安: 没有。现在它像住在河里一样。|No. Now it's like it's living in a river.
+陈雨欣: 太好了，我就写这个！《一朵住在河里的花》！|Perfect. That's what I'll write about! "The Flower That Lived in a River"!
+林安: 你不写点儿别的？比如大新闻？|Don't you want to write about something else? Like big news?
+陈雨欣: 大新闻有人写，这样的小事没有人写。|Big news has plenty of people writing about it. Nobody writes about little things like this.
+林安: 在我看来，只要你写，就有人想看。|The way I see it, as long as you write it, somebody will want to read it.
+同学: 我想看。可是你们能不能去花园里聊？|I'd read it. But could you two go talk in the garden?
+? 林安的花为什么长得不好？|Why isn't Alex's plant doing well?
+- 家里太热了|The apartment is too hot
++ 水太多了|It's getting too much water
+- 林安总忘记浇水|Alex keeps forgetting to water it
+= He waters it 每天一次, and 王浩也每天浇一次.
+? 陈雨欣为什么要写这件事？|Why does Chen Yuxin want to write about it?
++ 这样的小事没有人写|Nobody writes about little things like this
+- 报社让她写花|The newspaper asked for something on flowers
+- 林安请她写|Alex asked her to
+= 大新闻有人写，这样的小事没有人写.
+? 旁边的同学想让他们做什么？|What does the student next to them want?
+- 再讲一遍|Tell it again
+- 帮他复习|Help him study
++ 去外面聊|Go talk outside
+= 你们能不能去花园里聊？ Polite, and fair enough in a library.

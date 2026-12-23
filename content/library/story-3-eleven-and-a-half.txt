@@ -2,65 +2,65 @@
 Follow a story that builds atmosphere through small details
 Talk about something you can't quite explain
 ## scene
-A delivery rider who knows every lane in Shanghai gets an order for an address he's never heard of: number eleven and a half.
+A delivery driver who knows every lane in Shanghai gets an order for an address he's never heard of: number eleven and a half.
 ## words
 弄堂|lòngtáng|n|lane (traditional Shanghai housing)|外婆家在一条老弄堂里。|Grandma's home is in an old lane.|老弄堂, 弄堂口
-馄饨|húntun|n|wonton|早上来一碗小馄饨，真舒服。|A bowl of small wontons in the morning is just the thing.|小馄饨, 一碗馄饨
-葱|cōng|n|spring onion|老板，面里不要放葱。|No spring onion in the noodles, please.|不要葱, 放点儿葱
+鸡汤|jītāng|n|chicken soup|天冷的时候，喝一碗鸡汤真舒服。|A bowl of chicken soup really hits the spot when it's cold.|鸡汤面, 一碗鸡汤
+香菜|xiāngcài|n|cilantro|老板，面里不要放香菜。|No cilantro in the noodles, please.|不要香菜, 放点儿香菜
 墙|qiáng|n|wall|墙上有一张旧照片。|There's an old photo on the wall.|一面墙, 墙上
 窗户|chuānghu|n|window|窗户开着，有点儿冷。|The window's open and it's a bit cold.|打开窗户, 小窗户
-糖|táng|n|sweet; sugar|孩子们一人拿了一颗糖。|The children took one sweet each.|一颗糖, 吃糖
+糖|táng|n|candy; sugar|孩子们一人拿了一颗糖。|The children took one piece of candy each.|一颗糖, 吃糖
 订单|dìngdān|n|order|下雨的晚上，订单特别多。|There are lots of orders on rainy nights.|新订单, 最后一个订单
-拆|chāi|v|to pull down; to demolish|那条老街去年拆了。|That old street was pulled down last year.|拆房子, 拆了
+拆|chāi|v|to tear down; to demolish|那条老街去年拆了。|That old street was torn down last year.|拆房子, 拆了
 ## reading
 title: 十一号半|Number Eleven and a Half|story
-阿力送外卖已经三年了，上海的小路他都认识。可是他从来没听说过“十一号半”。|A Li had been delivering food for three years and knew every little street in Shanghai. But he'd never heard of "number eleven and a half".
-那天夜里下着小雨。十一点五十分，手机响了：“小馄饨一碗，不要葱。平安里十一号半。”|It was drizzling that night. At ten to twelve his phone rang: "One bowl of small wontons, no spring onion. 11½ Ping'an Lane."
-平安里是一条很老的弄堂，一半的人已经搬走了，路灯也坏了几个。|Ping'an Lane was very old. Half the people had already moved out, and several of the street lamps were broken.
+阿力送外卖已经三年了，上海的小路他都认识。可是他从来没听说过“十一号半”。|A Li had been delivering food for three years and knew every little street in Shanghai. But he'd never heard of "number eleven and a half."
+那天夜里下着小雨。十一点五十分，手机响了：“鸡汤面一碗，不要香菜。长福里十一号半。”|It was drizzling that night. At eleven fifty his phone rang: "One bowl of chicken noodle soup, no cilantro. 11½ Changfu Lane."
+长福里是一条很老的弄堂，一半的人已经搬走了，路灯也坏了几个。|Changfu Lane was very old. Half the people had already moved out, and several of the streetlights were broken.
 阿力找到了十一号，也找到了十二号。两个门中间只有一面墙。|A Li found number eleven, and he found number twelve. Between the two doors there was only a wall.
-他正想打电话，墙上一个小窗户开了。奇怪，刚才他没看见有窗户。|He was about to phone when a small window opened in the wall. Strange. He hadn't noticed a window a moment ago.
+他正想打电话，墙上一个小窗户开了。奇怪，刚才他没看见有窗户。|He was about to call when a small window opened in the wall. Strange. He hadn't noticed a window a moment ago.
 窗户里有黄色的灯光，一只很瘦的手伸了出来。|There was yellow light inside, and a very thin hand reached out.
 “放这儿吧，”是一位老太太的声音，“辛苦了。外面冷吧？”|"Put it here," said an old lady's voice. "Thank you for your trouble. It must be cold out there."
 “还好，不太冷。”阿力说。|"It's all right, not too cold," said A Li.
-“拿着，路上吃。”窗户边上放着一颗糖。|"Take this, for the road." On the edge of the window lay a sweet.
-阿力回家以后，看了看那颗糖。糖纸很旧，他只在奶奶家见过这种糖，那是他很小的时候。|When he got home, A Li looked at the sweet. The wrapper was old-fashioned. He'd only ever seen that kind at his grandmother's, when he was very small.
-第二天夜里，同样的时间，同样的馄饨。第三天也是。每次都有一颗糖，每次她都问：“外面冷吧？”|The next night: the same time, the same wontons. And the night after. Each time there was a sweet, and each time she asked, "It must be cold out there?"
-第四天中午，阿力正好经过平安里。他想看看白天的那个窗户。|At noon on the fourth day A Li happened to pass Ping'an Lane. He wanted to see that window in daylight.
+“拿着，路上吃。”窗户边上放着一颗糖。|"Take this, for the road." On the windowsill lay a piece of candy.
+阿力回家以后，看了看那颗糖。糖纸很旧，他只在奶奶家见过这种糖，那是他很小的时候。|When he got home, A Li looked at the candy. The wrapper was old-fashioned. He'd only ever seen that kind at his grandmother's, when he was very small.
+第二天夜里，同样的时间，同样的鸡汤面。第三天也是。每次都有一颗糖，每次她都问：“外面冷吧？”|The next night: the same time, the same noodles. And the night after. Each time there was a piece of candy, and each time she asked, "It must be cold out there?"
+第四天中午，阿力正好经过长福里。他想看看那个窗户白天是什么样子。|At noon on the fourth day A Li happened to pass Changfu Lane. He wanted to see that window in daylight.
 十一号，十二号，中间一面墙。没有窗户。|Number eleven, number twelve, and a wall in between. No window.
 他走近看，又用手摸了摸。墙很旧，很冷，什么都没有。|He went closer and ran his hand over it. The wall was old and cold, and there was nothing there.
 旁边有一位老爷爷正在晒太阳。阿力问他：“爷爷，请问十一号半在哪儿？”|An old man was sitting nearby in the sun. A Li asked him, "Excuse me, where's number eleven and a half?"
 老爷爷看了他很久。“十一号半？五十年前有。你怎么知道的？”|The old man looked at him for a long time. "Eleven and a half? There was one fifty years ago. How do you know about it?"
-“那时候房子不够住，有人在两个房子中间又盖了一个小房间，就叫十一号半。后来拆了。”|"There weren't enough homes in those days. Somebody built an extra little room between the two houses, and it was called eleven and a half. It was pulled down later."
+阿力还没回答，他又说：“那时候房子不够住，有人在两个房子中间又盖了一个小房间，就叫十一号半。后来拆了。”|Before A Li could answer, he went on, "There weren't enough homes in those days. Somebody built an extra little room between the two houses, and it was called eleven and a half. It was torn down later."
 “里面住的是谁？”|"Who lived there?"
-“沈太太。她丈夫开夜班车，每天十二点以后才下班。她就在窗户边上等他，给他准备一碗小馄饨。”|"Mrs Shen. Her husband drove the night bus and never finished before midnight. She used to wait for him by the window with a bowl of small wontons."
-老爷爷笑了笑。“他不吃葱。”|The old man smiled a little. "He didn't like spring onion."
+“沈太太。她丈夫开夜班车，每天十二点以后才下班。她就在窗户边上等他，给他准备一碗鸡汤面。”|"Mrs. Shen. Her husband drove the night bus and never finished before midnight. She used to wait for him by the window with a bowl of chicken noodle soup."
+老爷爷笑了笑。“他不吃香菜。”|The old man smiled a little. "He didn't eat cilantro."
 阿力觉得有点儿冷。“后来呢？”|A Li felt a chill. "And then?"
-“有一天夜里，他没回来。沈太太还是天天等。夜里谁从这儿走过，她就给谁一颗糖，问人家冷不冷。”|"One night he didn't come home. Mrs Shen went on waiting every day. Whoever passed by at night, she'd give them a sweet and ask if they were cold."
-那天晚上，十一点五十分，手机又响了。平安里，十一号半。|That night, at ten to twelve, his phone rang again. Ping'an Lane, 11½.
+“有一天夜里，他没回来。沈太太还是天天等。夜里谁从这儿走过，她就给谁一颗糖，问人家冷不冷。”|"One night he didn't come home. Mrs. Shen went on waiting every day. Whoever passed by at night, she'd give them a piece of candy and ask if they were cold."
+那天晚上，十一点五十分，手机又响了。长福里，十一号半。|That night, at eleven fifty, his phone rang again. Changfu Lane, 11½.
 阿力看着手机，很久没有动。他害怕，可是他又想起了那句“外面冷吧”。|A Li stared at the phone and didn't move for a long while. He was scared. But then he thought of those words: "It must be cold out there."
 他还是去了。|He went.
-窗户开着，灯也开着。阿力把馄饨放好，说：“沈奶奶，我能问您一个问题吗？”|The window was open and the light was on. A Li put down the wontons and said, "Mrs Shen, may I ask you something?"
+窗户开着，灯也开着。阿力把面放好，说：“沈奶奶，我能问您一个问题吗？”|The window was open and the light was on. A Li put down the noodles and said, "Mrs. Shen, may I ask you something?"
 “你问吧。”|"Go ahead."
-“这碗馄饨，是给您自己吃的吗？”|"This bowl of wontons, is it for you?"
-里面安静了一会儿。“不是。是给夜里还在外面跑的人的。我做不动了，只好请你们送来。”|It was quiet for a moment. "No. It's for people who are still out at night. I can't make them myself any more, so I have to ask you to bring them."
-“你吃饭了吗？”她问。|"Have you eaten?" she asked.
-阿力这才想起来，他从中午到现在什么都没吃。“还没有。”|Only then did A Li remember that he'd had nothing since midday. "Not yet."
+“这碗面，是给您自己吃的吗？”|"This bowl of noodles, is it for you?"
+里面安静了一会儿。“不是。是给夜里还在外面跑的人的。我做不动了，只好请你们送来。”|It was quiet for a moment. "No. It's for people who are still out at night. I can't make them myself anymore, so I have to ask you to bring them."
+“你吃饭了吗？”她又问。|"Have you eaten?" she asked.
+阿力这才想起来，他从中午到现在什么都没吃。“还没有。”|Only then did A Li remember that he'd had nothing since noon. "Not yet."
 “那就坐下吃吧。吃完再走。”|"Then sit down and eat. Finish it before you go."
-阿力坐在墙边，打开盒子。雨停了，弄堂里一点儿声音都没有。馄饨很热，没有葱。|A Li sat down against the wall and opened the box. The rain had stopped, and there wasn't a sound in the lane. The wontons were hot, with no spring onion.
+阿力坐在墙边，打开盒子。雨停了，弄堂里一点儿声音都没有。面很热，没有香菜。|A Li sat down against the wall and opened the box. The rain had stopped, and there wasn't a sound in the lane. The noodles were hot, with no cilantro.
 他想起自己的奶奶。以前他放学晚了，奶奶也是这样，坐在旁边看着他吃。|He thought of his own grandmother. When he was late home from school, she used to sit beside him just like this and watch him eat.
 吃完了，他抬起头，想说谢谢。|When he'd finished he looked up to say thank you.
-前面只有一面墙。墙边放着一颗糖。|There was only a wall. At the foot of it lay a sweet.
+前面只有一面墙。墙边放着一颗糖。|There was only a wall. At the foot of it lay a piece of candy.
 从那以后，十一号半的订单再也没有来过。|After that, no order ever came from number eleven and a half again.
-阿力现在还在送外卖，他的包里总是有糖。夜里送完最后一个订单，他会给客人一颗，问一句：“外面冷吧？”|A Li still delivers food, and there are always sweets in his bag. When he drops off the last order of the night, he gives the customer one and says, "It must be cold out there."
-有一次，一位刚下夜班的护士看着那颗糖，奇怪地问：“这是哪儿买的？我小时候吃过，早就没有卖的了。”|Once a nurse who'd just come off the night shift looked at the sweet in surprise. "Where did you buy this? I had these when I was little. They stopped selling them ages ago."
-阿力看了看自己的包。他也不知道为什么，里面的糖一直没有少过。|A Li looked into his bag. He didn't know why either, but the sweets inside never seemed to run out.
+阿力现在还在送外卖，他的包里总是有糖。夜里送完最后一个订单，他会给客人一颗，问一句：“外面冷吧？”|A Li still delivers food, and there's always candy in his bag. When he drops off the last order of the night, he gives the customer one and says, "It must be cold out there."
+有一次，一位刚下夜班的护士看着那颗糖，奇怪地问：“这是哪儿买的？我小时候吃过，早就没有卖的了。”|Once a nurse who'd just come off the night shift looked at the candy in surprise. "Where did you buy this? I used to have this kind when I was little. They stopped selling it ages ago."
+阿力看了看自己的包。他也不知道为什么，里面的糖一直没有少过。|A Li looked into his bag. He didn't know why either, but the candy inside never seemed to run out.
 ## readcheck
 ? 白天阿力在十一号和十二号中间看见了什么？|What did A Li see between numbers eleven and twelve in the daytime?
 - 一个小窗户|A small window
 + 一面墙|A wall
-- 一家馄饨店|A wonton shop
+- 一家面馆|A noodle shop
 = 十一号，十二号，中间一面墙。没有窗户.
-? 沈太太以前为什么夜里准备馄饨？|Why did Mrs Shen use to prepare wontons at night?
+? 沈太太以前为什么夜里准备鸡汤面？|Why did Mrs. Shen use to make noodles at night?
 + 她丈夫下班很晚|Her husband finished work very late
 - 她自己晚上工作|She worked at night
 - 她开了一家饭馆|She ran a restaurant
@@ -70,15 +70,15 @@ title: 十一号半|Number Eleven and a Half|story
 - 老爷爷让他去|The old man told him to
 + 他想起了老太太关心他的话|He remembered the old lady's kind words
 = 他害怕，可是他又想起了那句“外面冷吧”.
-? 最后那碗馄饨是谁吃的？|Who ate the last bowl of wontons?
+? 最后那碗面是谁吃的？|Who ate the last bowl of noodles?
 + 阿力|A Li
-- 沈太太的丈夫|Mrs Shen's husband
+- 沈太太的丈夫|Mrs. Shen's husband
 - 老爷爷|The old man
 = 那就坐下吃吧。吃完再走. He sat against the wall and ate it.
 ? 故事最后，哪件事最奇怪？|What's the strangest thing at the end of the story?
-- 护士不喜欢吃糖|The nurse doesn't like sweets
-+ 糖早就不卖了，可是阿力包里的糖一直没有少|The sweets aren't sold any more, but A Li's never run out
+- 护士不喜欢吃糖|The nurse doesn't like candy
++ 糖早就不卖了，可是阿力包里的糖一直没有少|The candy isn't sold anymore, but A Li's never runs out
 - 阿力不送外卖了|A Li has stopped delivering food
 = 早就没有卖的了, and yet 里面的糖一直没有少过.
 ## speak
-Tell the story to a friend as if you'd heard it from A Li himself. Then say in one sentence whether you believe it.|我认识一个送外卖的人，他叫阿力。有几天夜里，他总是收到“十一号半”的订单，可是白天去看，那儿只有一面墙。一位老爷爷告诉他，五十年前那儿住着一位沈太太，天天等丈夫回家。最后一次，老太太让阿力把馄饨吃了，然后窗户就不见了。我不知道是不是真的，不过我很喜欢这个故事。
+Tell the story to a friend as if you'd heard it from A Li himself. Then say in one sentence whether you believe it.|我认识一个送外卖的人，他叫阿力。有几天夜里，他总是收到“十一号半”的订单，可是白天去看，那儿只有一面墙。一位老爷爷告诉他，五十年前那儿住着一位沈太太，天天等丈夫回家。最后一次，老太太让阿力把面吃了，然后窗户就不见了。我不知道是不是真的，不过我很喜欢这个故事。

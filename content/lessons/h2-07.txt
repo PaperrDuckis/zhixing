@@ -1,0 +1,52 @@
+## a
+scene: The Hangzhou trip is on. That night Alex is online buying train tickets, with 王浩 reading over his shoulder.
+林安: 王浩，你在网上买过火车票吗？|Wang Hao, have you ever bought train tickets online?
+王浩: 买过很多次。你先上网看看有几点的。|Tons of times. First go online and see what times there are.
+林安: 有七点的，也有八点的。买七点的还是八点的？|There's a seven o'clock and an eight o'clock. Seven or eight?
+王浩: 早上七点？我没见过早上七点。|Seven in the morning? I've never seen seven in the morning.
+林安: 我们是去旅游，不是去睡觉。|We're going sightseeing, not going to sleep.
+王浩: 那八点吧。我可以在火车上睡。|Eight, then. I can sleep on the train.
+林安: 好，四张票，买好了！你现在给我钱还是明天给？|OK, four tickets. Done! Are you paying me back now or tomorrow?
+王浩: 明年给，可以吗？|How about next year?
+? 他们坐几点的火车？|What time is their train?
+- 早上七点|7 a.m.
++ 早上八点|8 a.m.
+- 晚上八点|8 p.m.
+= 王浩 says 那八点吧, and Alex buys four tickets.
+? 王浩为什么说“没见过早上七点”？|Why does Wang Hao say he's never seen seven in the morning?
++ 他每天起床都很晚|He always gets up late
+- 他没坐过火车|He's never been on a train
+- 网上没有七点的票|There are no seven o'clock tickets online
+= 没见过 = has never seen. At seven he's always asleep.
+? 王浩今天给钱了吗？|Did Wang Hao pay today?
+- 给了|Yes
+- 没有，他明天给|No, he'll pay tomorrow
++ 没有，他说明年给|No, he says he'll pay next year
+= Offered 现在 or 明天, he picks a third option: 明年.
+## c
+scene: 苏菲 still thinks one day in Hangzhou isn't enough, so she calls a tiny hotel near West Lake.
+苏菲: 喂，你好！请问，下周六还有房间吗？|Hello! Do you have any rooms next Saturday?
+老板: 还有一间。您几位？|There's one left. How many of you?
+苏菲: 四位。四个人住一间，可以吗？|Four. Can four people stay in one room?
+老板: 四位？房间里就一个床啊。|Four? There's only one bed in the room.
+苏菲: 没关系，我们不睡觉，说一晚上话，多有意思！|That's OK, we won't sleep. We'll talk all night. So much fun!
+老板: 您的朋友也觉得有意思吗？|Do your friends think it's fun too?
+苏菲: 没有，他们觉得没意思，就想去一天。|No, they think it's boring. They only want to go for a day.
+老板: 那你们就来喝杯茶吧！不住酒店也可以来。|Then just come by for a cup of tea! You don't have to be staying at the hotel.
+苏菲: 喝茶要不要买门票？|Do we need a ticket to have tea?
+老板: 我们这儿是酒店，不是西湖！不要门票！|This is a hotel, not a tourist attraction! No ticket!
+? 酒店周六还有几间房间？|How many rooms does the hotel have on Saturday?
+- 没有了|None
++ 一间|One
+- 四间|Four
+= 还有一间. Four is the number of people.
+? 苏菲晚上想做什么？|What does Sophie want to do at night?
+- 睡觉|Sleep
+- 去西湖玩|Go out to West Lake
++ 跟朋友说话|Talk with her friends
+= 我们不睡觉，说一晚上话，多有意思！
+? 老板让他们来做什么？|What does the owner invite them to do?
++ 喝茶|Have tea
+- 买门票|Buy tickets
+- 看房间|Look at the room
+= 你们就来喝杯茶吧！ Free, and no ticket needed.

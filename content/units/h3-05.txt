@@ -7,10 +7,10 @@ The internship is his: the email came on Friday. But 新月家居 can only pay i
 ## words
 银行|yínháng|n|bank|银行四点半就关门了，你现在去还能进去。|The bank closes at half past four. If you go now you can still get in.|去银行, 中国银行
 银行卡|yínhángkǎ|n|bank card|我把银行卡忘在家里了，可以用手机吗？|I've left my bank card at home. Can I use my phone?|一张银行卡, 办银行卡
-信用卡|xìnyòngkǎ|n|credit card|这家小店不能用信用卡，用微信就行。|This little shop doesn't take credit cards. WeChat is fine.|用信用卡, 一张信用卡
-卡|kǎ|n|card|妈妈，我的卡里只有三十块钱了！|Mum, there's only thirty yuan left on my card!|学生卡, 电话卡, 刷卡
+信用卡|xìnyòngkǎ|n|credit card|这家小店不能用信用卡，用微信就行。|This little store doesn't take credit cards. WeChat works.|用信用卡, 一张信用卡
+卡|kǎ|n|card|妈妈，我的卡里只有三十块钱了！|Mom, there's only thirty yuan left on my card!|学生卡, 电话卡, 刷卡
 护照|hùzhào|n|passport|出国以前，先看看护照还能用多久。|Before going abroad, check how long your passport's still good for.|带护照, 看一下护照
-号码|hàomǎ|n|number|我换手机了，号码还是以前的那个。|I've got a new phone. The number's the same as before.|手机号码, 电话号码, 护照号码
+号码|hàomǎ|n|number|我换手机了，号码还是以前的那个。|I got a new phone. The number's the same as before.|手机号码, 电话号码, 护照号码
 办|bàn|v|to do, to handle, to get (a document)|请问，办一张学生卡要几天？|Excuse me, how many days does it take to get a student card?|办卡, 办护照, 办事
 办法|bànfǎ|n|way, solution|没办法，票都卖完了，我们明天再来吧。|There's nothing we can do. The tickets are sold out. Let's come back tomorrow.|想办法, 好办法, 没办法
 为了|wèile|prep|in order to; for the sake of|为了早点儿到公司，他搬到了地铁站旁边。|To get to work earlier, he moved next to the metro station.|为了学习, 为了孩子, 为了你
@@ -18,41 +18,41 @@ The internship is his: the email came on Friday. But 新月家居 can only pay i
 收|shōu|v|to receive, to take, to accept|张阿姨不收我的钱，说这碗面是送我的。|Auntie Zhang wouldn't take my money. She said the noodles were on the house.|收钱, 收礼物, 不收
 收到|shōudào|v|to receive|你寄给我的照片，我昨天收到了。|I got the photos you sent me yesterday.|收到礼物, 收到短信, 没收到
 发|fā|v|to send (a message, a file)|你把地点发给我，我自己走过去。|Send me the location and I'll walk over by myself.|发邮件, 发照片, 发给我
-邮件|yóujiàn|n|email|经理的邮件我看了三次，还是没看懂。|I read the manager's email three times and still didn't understand it.|写邮件, 一封邮件, 收到邮件
+邮件|yóujiàn|n|email|经理的邮件我看了三遍，还是没看懂。|I read the manager's email three times and still didn't understand it.|写邮件, 一封邮件, 收到邮件
 邮箱|yóuxiāng|n|email address; mailbox|你的邮箱是多少？我把课文发给你。|What's your email address? I'll send you the text.|我的邮箱, 发到邮箱
-纸|zhǐ|n|paper|有纸和笔吗？我把路名写给你。|Have you got a pen and paper? I'll write down the street name for you.|一张纸, 白纸, 纸杯
-铅笔|qiānbǐ|n|pencil|考试得用铅笔，我包里只有红笔。|You have to use a pencil in the exam, and all I've got in my bag is a red pen.|一支铅笔, 用铅笔写
+纸|zhǐ|n|paper|有纸和笔吗？我把路名写给你。|Do you have a pen and paper? I'll write down the street name for you.|一张纸, 白纸, 纸杯
+铅笔|qiānbǐ|n|pencil|考试得用铅笔，我包里只有红笔。|You have to use a pencil in the exam, and all I have in my bag is a red pen.|一支铅笔, 用铅笔写
 只|zhǐ|adv|only|我昨天只睡了四个小时，现在头很疼。|I only got four hours' sleep last night, and now my head hurts.|只有, 只吃水果, 只去过一次
 照片|zhàopiàn|n|photo|护照上的照片一点儿也不像我。|The photo in my passport doesn't look like me at all.|一张照片, 看照片, 发照片
-页|yè|mw|page|这本书一共三百页，我才看到第十页。|This book's three hundred pages long, and I've only got to page ten.|第一页, 一页纸, 看了几页
-遍|biàn|mw|time (from start to finish)|这个电影我看了三遍，遍遍都哭。|I've watched this film three times, and I've cried every time.|再说一遍, 看一遍, 听了两遍
+页|yè|mw|page|这本书一共三百页，我才看到第十页。|This book's three hundred pages long, and I've only gotten to page ten.|第一页, 一页纸, 看了几页
+遍|biàn|mw|time (from start to finish)|这个电影我看了三遍，遍遍都哭。|I've watched this movie three times, and I've cried every time.|再说一遍, 看一遍, 听了两遍
 角|jiǎo|n|corner; (also) one tenth of a yuan|请把日期写在这张纸的右上角。|Please write the date in the top right-hand corner of this sheet.|右下角, 桌子角, 五角钱
 封|fēng|mw|(for letters and emails)|桌子上有一封信，是给你的。|There's a letter on the table. It's for you.|一封信, 两封邮件
 以下|yǐxià|n|below, under|十八岁以下的人不能买酒。|People under eighteen can't buy alcohol.|十块以下, 十二岁以下, 六十分以下
-认得|rènde|v|to recognise, to know|几年不见，你还认得我吗？|It's been years. Do you still recognise me?|认得路, 不认得, 认得这个字
+认得|rènde|v|to recognize, to know|几年不见，你还认得我吗？|It's been years. Do you still recognize me?|认得路, 不认得, 认得这个字
 ## story
 旁白: 星期一上午，林安到了学校旁边的银行。|Monday morning. Alex arrives at the bank by the university.
 柜员: 您好，您办什么业务？|Hello, what can I do for you?
 林安: 我想办一张银行卡。为了七月去公司上班，我得有一张中国的卡。|I'd like to get a bank card. I'm starting work at a company in July, so I need a Chinese card.
 柜员: 好的。请把护照给我。|Certainly. Your passport, please.
 林安: 给您。这是学校写的信，也给您。|Here you are. And here's a letter from the university.
-柜员: 请先把这张表写一下，一共两页。|Please fill in this form first. It's two pages.
+柜员: 请先把这张表填一下，一共两页。|Please fill in this form first. It's two pages.
 旁白: 林安拿出铅笔，认认真真地写了起来。|Alex takes out a pencil and starts writing very carefully.
 柜员: 不好意思，不能用铅笔，请用黑色的笔再写一遍。|Sorry, you can't use pencil. Please write it out again in black pen.
 林安: 啊？我都快写完了！|What? I'd nearly finished!
 柜员: 还有，您把名字写成“林安”了。这儿得写护照上的名字。|Also, you've written your name as 林安. It has to be the name in your passport.
 林安: 为什么？大家都叫我林安。|Why? Everyone calls me 林安.
-柜员: 我知道，可是银行只认得护照上的那个。|I know, but the bank only recognises the one in your passport.
-林安: 好吧，我再写一遍。手机号码写在哪儿？|All right, I'll write it again. Where do I put my mobile number?
-柜员: 写在第二页的右下角。我们给您发了一个号码，您收到了吗？|At the bottom right of page two. We've sent you a code. Have you got it?
-林安: 没收到……糟了，我把手机忘在家里了！|No… Oh no, I left my phone at home!
+柜员: 我知道，可是银行只认护照上的那个。|I know, but the bank only recognizes the one in your passport.
+林安: 好吧，我再写一遍。手机号码写在哪儿？|All right, I'll write it again. Where do I put my phone number?
+柜员: 写在第二页的右下角。我们马上给您发一个验证码，收到以后告诉我。|At the bottom right of page two. We're about to text you a verification code. Tell me when you get it.
+林安: 好……糟了，我把手机忘在家里了！|OK… Oh no, I left my phone at home!
 柜员: 没有手机，今天办不了。|Without your phone, we can't do it today.
-林安: 没有别的办法吗？我已经写了三遍了！|Isn't there any other way? I've already written it out three times!
+林安: 没有别的办法吗？我已经写了两遍了！|Isn't there any other way? I've already written it out twice!
 柜员: 您住得远吗？我们四点半才关门。|Do you live far away? We don't close till half past four.
 旁白: 二十分钟以后，林安跑回来了。他左手拿着手机，右手拿着……一支铅笔。|Twenty minutes later Alex comes running back, with his phone in his left hand and, in his right… a pencil.
 ## check
 ? 林安为什么要办银行卡？|Why does Alex want a bank card?
-- 他想在中国买房子|He wants to buy a flat in China
+- 他想在中国买房子|He wants to buy an apartment in China
 + 他七月要去公司上班|He's starting work at a company in July
 - 学校要求他办|The university requires it
 = 为了七月去公司上班，我得有一张中国的卡. The university only wrote him a letter.
@@ -65,8 +65,8 @@ The internship is his: the email came on Friday. But 新月家居 can only pay i
 - 写中文名字|Use his Chinese name
 - 写两个名字|Write both names
 + 写护照上的名字|Write the name in his passport
-= 银行只认得护照上的那个.
-? 手机号码写在哪儿？|Where does the mobile number go?
+= 银行只认护照上的那个.
+? 手机号码写在哪儿？|Where does the phone number go?
 - 第一页的左上角|Top left of page one
 + 第二页的右下角|Bottom right of page two
 - 护照的右边|To the right of the passport
@@ -79,34 +79,34 @@ The internship is his: the email came on Friday. But 新月家居 can only pay i
 ## natural
 请问我应该在哪里写我的名字？|名字写哪儿？|Where do I put my name?|Quick and normal at a counter. Add 请问 to be more polite.
 我想要办理一张银行卡。|你好，我想办张卡。|Hi, I'd like to get a card.|办理 is the word printed on signs. Out loud, people just say 办.
-我没有收到您的邮件。|我这边没收到，您再发一遍行吗？|I haven't got it here. Could you send it again?|我这边 ("at my end") avoids suggesting the other person made a mistake.
+我没有收到您的邮件。|我这边没收到，您再发一遍行吗？|I don't see it on my end. Could you send it again?|我这边 ("at my end") avoids suggesting the other person made a mistake.
 ## fix
 为了我去上班，所以我办卡。|为了去上班，我得办卡。|为了 states a purpose, not a cause. Don't add 所以, and don't repeat the subject.
 请把护照。|请把护照给我。|把 always needs a verb after the object: give it, put it, open it.
 我把收到了你的邮件。|我收到了你的邮件。|收到 just happens to you; you aren't doing anything to the email. No 把.
 请再写一次遍。|请再写一遍。/ 请再写一次。|遍 and 次 are both measure words. Choose one; 遍 stresses going from beginning to end.
 ## translate
-Please give me your passport.|请把护照给我。/ 请把您的护照给我。/ 请给我您的护照。
+Please give me your passport.|请把护照给我。/ 请把您的护照给我。/ 请把你的护照给我。/ 请给我您的护照。
 I've left my bank card at home.|我把银行卡忘在家里了。/ 我的银行卡忘在家里了。
-To learn Chinese well, he talks to 张阿姨 every day.|为了学好汉语，他每天跟张阿姨聊天儿。/ 为了学好汉语，他每天都跟张阿姨说话。/ 为了学好中文，他每天都和张阿姨聊天儿。
+To learn Chinese well, he talks to 张阿姨 every day.|为了学好汉语，他每天跟张阿姨聊天儿。/ 为了学好汉语，他每天都跟张阿姨说话。/ 为了学好汉语，他每天跟张阿姨说话。/ 为了学好汉语，他每天都跟张阿姨聊天儿。/ 为了学好中文，他每天都和张阿姨聊天儿。
 Did you get the email I sent you?|你收到我发给你的邮件了吗？/ 我发给你的邮件你收到了吗？/ 你收到我发的邮件了吗？
-Could you write it out again?|你能再写一遍吗？/ 请再写一遍，可以吗？/ 您能再写一遍吗？
+Could you write it out again?|你能再写一遍吗？/ 请再写一遍，可以吗？/ 您能再写一遍吗？/ 你可以再写一遍吗？/ 可以再写一遍吗？
 ## culture
-Bank cards, phones and real names|Mobile payment in China runs on Alipay (支付宝) and WeChat Pay (微信支付). Visitors can link many foreign cards to both, but a salary normally has to go into a Chinese account. To open one you usually need your passport, a Chinese mobile number in your own name, and sometimes a letter from your university or employer. Branches differ, so it's worth phoning ahead. Your name must match your passport exactly, in capital letters, even if everyone knows you by your Chinese name. Take the phone with you: a code is sent while you wait.
+Bank cards, phones and real names|Mobile payment in China runs on Alipay (支付宝) and WeChat Pay (微信支付). Visitors can link many foreign cards to both, but a salary normally has to go into a Chinese account. To open one you usually need your passport, a Chinese cell phone number in your own name, and sometimes a letter from your university or employer. Branches differ, so it's worth calling ahead. Your name must match your passport exactly, usually in capital letters, even if everyone knows you by your Chinese name. Take the phone with you: a code is sent while you wait.
 ## speak
 You're at a bank counter. Explain what you want, why, and what you've brought.|您好，我想办一张银行卡。为了在上海实习，我得有一张中国的卡。我把护照和学校的信都带来了，手机号码也有。请问还需要什么？
 ## write
 Email the company to say your card is ready and check they've received the details.|周经理，您好！我昨天把银行卡办好了，照片和号码都发到您的邮箱了。您收到了吗？如果还需要别的，请告诉我，我马上发给您。谢谢！林安
 ## reading
 title: 留学生怎么办银行卡？|How do international students get a bank card?|student guide
-每年九月都有很多同学问我这个问题。去年我为了办一张卡，去了三次银行。为了不让你也去三次，我写了下面这些话。|Every September lots of people ask me this. Last year it took me three trips to the bank to get one card. So that you don't have to go three times, I've written this.
+常常有同学问我这个问题。我刚来的时候，为了办一张卡，去了三次银行。为了不让你也去三次，我写了下面这些话。|Other students often ask me this. When I first got here, it took me three trips to the bank to get one card. So that you don't have to go three times, I've written this.
 第一，把东西带好。护照、学生卡、学校的信，还有手机，一个都不能少。|First, take everything you need: passport, student card, letter from the university, and your phone. Not one of them can be missing.
-手机号码必须是你自己的，不能用朋友的。|The mobile number must be your own. You can't use a friend's.
-第二，早点儿去，最好别在周末去。银行九点开门，九点以前去，前面大概只有两三个人；十一点去，你可能得等一个多小时。|Second, go early, and preferably not at a weekend. The bank opens at nine. Get there before that and there'll be about two or three people ahead of you. Go at eleven and you may wait over an hour.
-第三，写名字的时候要小心。我第一次把中文名字写上了，不行；第二次把姓和名写反了，也不行。|Third, be careful when you write your name. The first time I put my Chinese name: no good. The second time I got my surname and first name the wrong way round: no good either.
+手机号码必须是你自己的，不能用朋友的。|The phone number must be your own. You can't use a friend's.
+第二，早点儿去，最好别在周末去。银行九点开门，九点以前去，前面大概只有两三个人；十一点去，你可能得等一个多小时。|Second, go early, and preferably not on a weekend. The bank opens at nine. Get there before that and there'll be about two or three people ahead of you. Go at eleven and you may wait over an hour.
+第三，写名字的时候要小心。我第一次把中文名字写上了，不行；第二次把姓和名写反了，也不行。|Third, be careful when you write your name. The first time I put my Chinese name: no good. The second time I got my last name and first name in the wrong order: no good either.
 最好打开护照，一个字母一个字母地看着写。|It's best to open your passport and copy it letter by letter.
 第四，听不懂就问。银行里的人说话有时候很快，你可以说：“不好意思，请您再说一遍。”他们不会生气的，有的人还会把要写的地方一个一个告诉你。|Fourth, if you don't understand, ask. The staff sometimes talk fast. You can say, "Sorry, could you say that again?" They won't be annoyed, and some will show you every place you need to fill in.
-第五，拿到卡以后，把卡和微信、支付宝连上，买东西就方便多了。|Fifth, once you have the card, link it to WeChat and Alipay. Shopping gets much easier.
+第五，拿到卡以后，把卡绑到微信和支付宝上，买东西就方便多了。|Fifth, once you have the card, link it to WeChat and Alipay. Shopping gets much easier.
 最后，别把卡和护照放在一个包里。丢了一个，还有一个。|Finally, don't keep your card and your passport in the same bag. Lose one and you'll still have the other.
 苏菲|Sophie
 ## readcheck
@@ -118,7 +118,7 @@ title: 留学生怎么办银行卡？|How do international students get a bank c
 ? 第二次办卡，苏菲哪儿写错了？|What did Sophie get wrong on her second try?
 - 她写了中文名字|She wrote her Chinese name
 - 她写了朋友的号码|She wrote a friend's number
-+ 她把姓和名写反了|She swapped her surname and first name
++ 她把姓和名写反了|She swapped her last name and first name
 = 第二次把姓和名写反了. The Chinese name was the first mistake.
 ? 她觉得什么时候去银行最好？|When does she think it's best to go?
 + 九点以前|Before nine

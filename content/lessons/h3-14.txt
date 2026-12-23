@@ -1,0 +1,61 @@
+## a
+scene: In the farm corner of the zoo, something has started following Wang Hao.
+陈雨欣: 王浩，你后面跟来了一只鸡。|Wang Hao, there's a chicken following you.
+王浩: 没事儿，动物都喜欢我。|That's OK. Animals love me.
+林安: 现在又走过来一只羊。|And now here comes a sheep.
+王浩: 你看它的毛，白极了！真可爱！|Look at that wool. It's so white! How cute!
+苏菲: 它很像你，一看见吃的就走不动了。|It's just like you. The minute it sees food, it can't walk away.
+王浩: 吃的？哪儿有吃的？|Food? What food?
+陈雨欣: 你的包里。它正在吃你的包。|In your bag. It's eating your bag right now.
+王浩: 啊！我的面包！|Ah! My bread!
+林安: 快走吧，那边还有一头牛在看你呢！|Let's get out of here. There's a cow over there looking at you, too!
+旁白: 四个人一口气跑到了草地上。|The four of them don't stop running till they reach the lawn.
+林安: 它们没跟来吧？|They didn't follow us, did they?
+王浩: 没有。可是包里少了两个面包。|No. But there are two rolls missing from my bag.
+陈雨欣: 看，今天动物园里终于有人比你还饿了。|Look at that. Somebody at the zoo is finally hungrier than you.
+? 动物为什么跟着王浩？|Why are the animals following Wang Hao?
+- 他穿着白衣服|He's wearing white
++ 他包里有面包|There's bread in his bag
+- 他给它们照相|He's taking their picture
+= The sheep is after his 包, and he cries 我的面包！
+? 苏菲说谁像王浩？|Who does Sophie say is like Wang Hao?
++ 那只羊|The sheep
+- 那只鸡|The chicken
+- 那头牛|The cow
+= 它很像你，一看见吃的就走不动了. 它 is the sheep that has just walked up.
+? 王浩发现少了什么？|What does Wang Hao find is missing?
+- 一个包|A bag
+- 一部手机|A phone
++ 两个面包|Two rolls
+= 包里少了两个面包. 少了 + number + thing says what has gone missing.
+## c
+scene: On the way out, an older visitor with an old film camera stops Alex.
+游客: 小伙子，能帮我和我爱人照张相吗？|Young man, could you take a picture of my wife and me?
+林安: 当然可以！这种相机我没见过，漂亮极了！|Of course! I've never seen a camera like this. It's gorgeous!
+游客: 用了三十年了。你按那个黄色的就行。|I've had it for thirty years. Just press the yellow one.
+林安: 好。一、二、三！……怎么没有声音？|OK. One, two, three! …Why didn't it make a sound?
+游客: 你再用力一点儿。不过，只能再照一张了。|Press a little harder. But there's only one shot left.
+林安: 只有一张？我突然有点儿怕了。|Only one? Now I'm kind of scared.
+陈雨欣: 别怕，你越怕，手越动。|Don't be. The more scared you are, the more your hands shake.
+林安: 一、二……啊！|One, two… Ah!
+陈雨欣: 怎么了？|What happened?
+林安: 苏菲的冰激凌掉在我脚上了！|Sophie's ice cream fell on my foot!
+苏菲: 对不起，对不起！我也想看看相机！|Sorry, sorry! I wanted to see the camera, too!
+游客: 那张照上了没有？|Did you get the shot?
+林安: 照上了……可是照的好像是天。|I did… but I think it's a picture of the sky.
+游客: 那也挺好，今天的天蓝得很。|That's fine, too. The sky's really blue today.
+? 相机还能照几张？|How many shots does the camera have left?
+- 三张|Three
++ 一张|One
+- 三十张|Thirty
+= 只能再照一张了. 三十 is how many years he's had it.
+? 林安照的时候发生了什么事？|What happens while Alex is taking the picture?
+- 相机丢了|The camera gets lost
+- 突然下雨了|It suddenly starts raining
++ 冰激凌掉在他脚上了|Ice cream falls on his foot
+= 苏菲的冰激凌掉在我脚上了！
+? 最后一张照片上大概是什么？|What's probably in the last photo?
++ 蓝色的天|The blue sky
+- 两位游客|The two visitors
+- 苏菲的冰激凌|Sophie's ice cream
+= 照的好像是天. The visitor is kind about it: 今天的天蓝得很.

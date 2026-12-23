@@ -5,12 +5,12 @@ Discuss what a character feels without saying it
 At a slow-post shop you write a letter today and it's delivered years later. The shop is closing. One letter is left, and the address on it no longer exists.
 ## words
 慢递|màndì|n|"slow post": letters delivered on a future date|他在慢递店给十年后的自己写了一封信。|At the slow-post shop he wrote a letter to himself in ten years' time.|慢递店, 寄慢递
-喇叭|lǎba|n|horn (of a vehicle); loudspeaker|学校旁边不能按喇叭。|You mustn't sound your horn near a school.|按喇叭, 两声喇叭
-货车|huòchē|n|lorry; truck|一辆大货车从门口开过去。|A big lorry drove past the gate.|大货车, 开货车
+喇叭|lǎba|n|horn (of a vehicle); loudspeaker|学校旁边不能按喇叭。|You can't honk near a school.|按喇叭, 两声喇叭
+货车|huòchē|n|truck|一辆大货车从门口开过去。|A big truck drove past the gate.|大货车, 开货车
 终点站|zhōngdiǎnzhàn|n|last stop; terminus|我睡着了，一直坐到了终点站。|I fell asleep and rode all the way to the last stop.|到终点站
 信封|xìnfēng|n|envelope|信封上没有写名字。|There was no name on the envelope.|打开信封, 旧信封
 招手|zhāoshǒu|v|to wave|孩子站在窗边向我招手。|The child stood at the window and waved to me.|向他招手
-操场|cāochǎng|n|sports ground; playground|下课以后，学生们都在操场上玩儿。|After class the students all play on the sports ground.|在操场上
+操场|cāochǎng|n|athletic field; playground|下课以后，学生们都在操场上玩儿。|After class the students all play on the athletic field.|在操场上
 打扰|dǎrǎo|v|to disturb|他在休息，别去打扰他。|He's resting. Don't disturb him.|打扰别人, 打扰一下
 ## reading
 title: 两声喇叭|Two Honks|story
@@ -21,36 +21,36 @@ title: 两声喇叭|Two Honks|story
 信是十年前寄的。可是那个地址已经没有了，老房子拆了，现在是一个大商场。|The letter had been left there ten years before. But the address no longer existed. The old houses had been pulled down, and now there was a big shopping mall.
 寄信人的电话也打不通。妻子对老罗说：“算了吧，你已经尽力了。”|The sender's phone couldn't be reached either. "Let it go," Old Luo's wife told him. "You've done what you could."
 老罗摇摇头。“我答应过人家的。”|Old Luo shook his head. "I gave him my word."
-他找了两个星期，问了很多老邻居。最后，一位卖早饭的阿姨说：“方家的女儿？她在开十六路公共汽车呢。”|He searched for two weeks and asked a lot of the old neighbours. In the end a woman who sold breakfasts said, "The Fangs' daughter? She drives the number sixteen bus."
+他找了两个星期，问了很多老邻居。最后，一位卖早饭的阿姨说：“方家的女儿？她现在开十六路公共汽车。”|He searched for two weeks and asked a lot of the old neighbors. In the end a woman who sold breakfasts said, "The Fangs' daughter? She drives the number sixteen bus."
 生日那天傍晚，老罗上了十六路车。司机是个短头发的姑娘，开得又稳又安静。|On the evening of the birthday, Old Luo got on a number sixteen. The driver was a young woman with short hair, and she drove smoothly and quietly.
 到了终点站，乘客都下去了，只有他还坐着。|At the last stop all the passengers got off. Only he stayed in his seat.
 “大叔，到终点站了。”|"This is the last stop, sir."
 “请问，你是方小雨吗？这儿有你的一封信。”|"Excuse me, are you Fang Xiaoyu? I've got a letter for you."
 姑娘看到信封上的名字，脸色一下子变了。|When she saw the name on the envelope, her face changed at once.
-“我不要。”她说，“他走了十年，一个电话都没打过。现在写信有什么用？”|"I don't want it," she said. "He's been gone for ten years and never once rang. What's the use of writing now?"
+“我不要。”她说，“他走了十年，一个电话都没打过。现在写信有什么用？”|"I don't want it," she said. "He's been gone for ten years and never once called. What's the use of writing now?"
 “这封信不是现在写的，”老罗说，“是他十年前写的。”|"This letter wasn't written now," said Old Luo. "He wrote it ten years ago."
 车里很安静。过了一会儿，她伸出手，把信接了过去。|It was very quiet in the bus. After a while she put out her hand and took the letter.
 里面只有一张纸，字写得又大又难看。|There was just one sheet of paper inside, covered in big, clumsy writing.
 “小雨：生日快乐！你今年二十二岁了，是大人了。爸爸不会写信，写错了你别笑。|"Xiaoyu, happy birthday! You're twenty-two this year, all grown up. Dad's no good at writing letters. Don't laugh if I get things wrong.
-“我跟你妈妈分开的时候说好了，不去打扰你们的生活。我答应了，就得做到。|"When your mum and I separated, we agreed that I wouldn't disturb your lives. I promised, so I have to keep to it.
-“我开大货车，每个星期二早上从城北送货到城南。本来不用经过你的学校，不过多开六公里，就能从你们操场旁边过。|"I drive a big lorry. Every Tuesday morning I take goods from the north of the city to the south. I don't need to go past your school, but if I drive six kilometres more, I can go by your sports ground.
-“七点十分，你们班正好在跑步。我不能停车，也不能叫你，就按两声喇叭。学校旁边不让按喇叭，我知道。就两声。|"At ten past seven your class is always out running. I can't stop and I can't call you, so I sound my horn twice. You're not supposed to do that near a school, I know. Just twice.
+“我跟你妈妈分开的时候说好了，不去打扰你们的生活。我答应了，就得做到。|"When your mom and I separated, we agreed that I wouldn't disturb your lives. I promised, so I have to keep to it.
+“我开大货车，每个星期二早上从城北送货到城南。本来不用经过你的学校，不过多开六公里，就能从你们操场旁边过。|"I drive a big truck. Every Tuesday morning I take goods from the north of the city to the south. I don't need to go past your school, but if I drive six kilometers more, I can go right by your track.
+“七点十分，你们班正好在跑步。我不能停车，也不能叫你，就按两声喇叭。学校旁边不让按喇叭，我知道。就两声。|"At ten past seven your class is always out running. I can't stop and I can't call you, so I honk twice. You're not supposed to do that near a school, I know. Just twice.
 “有一次，你跟同学一起向我招手。你不知道是我。我高兴了一个星期。”|"Once you and your classmates waved to me. You didn't know it was me. I was happy for a whole week."
 方小雨看到这里，停住了。|Fang Xiaoyu stopped reading.
-她记得那辆车。全班都记得那辆车。|She remembered that lorry. The whole class remembered it.
-每个星期二，七点十分，一辆绿色的大货车从操场旁边开过去，嘀，嘀。大家给它起了个名字，叫“两声”。|Every Tuesday at ten past seven a big green lorry drove past the sports ground. Beep, beep. They'd given it a name: "Two Honks".
+她记得那辆车。全班都记得那辆车。|She remembered that truck. The whole class remembered it.
+每个星期二，七点十分，一辆绿色的大货车从操场旁边开过去，嘀，嘀。大家给它起了个名字，叫“两声”。|Every Tuesday at ten past seven a big green truck drove past the track. Beep, beep. They'd given it a name: "Two Honks."
 谁先听到，谁就喊：“‘两声’来了！”然后全班一起招手。那是早上跑步时唯一让人高兴的事。|Whoever heard it first would shout, "It's Two Honks!" and the whole class would wave. It was the only good thing about the morning run.
-初一那年春天，“两声”忽然不来了。他们等了几个星期，后来就慢慢忘了。|In the spring of her first year at middle school, Two Honks suddenly stopped coming. They waited for a few weeks, and then little by little they forgot.
+初一那年春天，“两声”忽然不来了。他们等了几个星期，后来就慢慢忘了。|In the spring of seventh grade, Two Honks suddenly stopped coming. They waited for a few weeks, and then little by little they forgot.
 她低下头，继续看。|She bent her head and read on.
-“最近爸爸身体不太好，医生不让我开车了。下个星期二，我就不能去了。|"Dad hasn't been very well lately, and the doctor won't let me drive any more. Next Tuesday I won't be able to come.
-“要是你发现没有喇叭声了，别担心，好好跑步，别跑太快，你小时候一跑快就肚子疼。|"If you notice there's no horn any more, don't worry. Keep running, but don't run too fast. When you were little you always got a stomach ache if you ran too fast.
+“最近爸爸身体不太好，医生不让我开车了。下个星期二，我就不能去了。|"Dad hasn't been very well lately, and the doctor won't let me drive anymore. Next Tuesday I won't be able to come.
+“你那时候可能会想，怎么没有喇叭声了？爸爸不是忘了你。以后跑步别跑太快，你小时候一跑快就肚子疼。|"You may have wondered at the time why the horn stopped. It wasn't because I forgot you. When you go running, don't run too fast. When you were little you always got a stomachache if you did.
 “我也不知道二十二岁的你会做什么工作，会不会还在生我的气。|"I don't know what job you'll have when you're twenty-two, or whether you'll still be angry with me.
-“要是不生气了，你就找个地方，按两声喇叭吧。我听得见。爸爸。”|"If you aren't, find somewhere and sound a horn twice. I'll hear it. Dad."
+“要是不生气了，你就找个地方，按两声喇叭吧。我听得见。爸爸。”|"If you aren't, find a place and honk twice. I'll hear it. Dad."
 天快黑了，路灯一个一个地亮了起来。方小雨坐在那里，很久没有说话。|It was getting dark, and the street lamps came on one after another. Fang Xiaoyu sat there and didn't speak for a long time.
 老罗站起来，准备悄悄下车。|Old Luo stood up to slip quietly off the bus.
 “大叔，”她忽然说，“您坐好。”|"Please sit down, sir," she said suddenly.
 她把车慢慢开了出去，没有回停车场，而是往城北开。|She drove slowly out of the station, and instead of going back to the depot she headed north.
-那所中学还在。操场上开着灯，有几个学生正在跑步。|The middle school was still there. The lights were on over the sports ground, and a few students were out running.
+那所中学还在。操场上开着灯，有几个学生正在跑步。|The middle school was still there. The lights were on over the track, and a few students were out running.
 方小雨看着他们，把手放在喇叭上。|Fang Xiaoyu looked at them and put her hand on the horn.
 嘀，嘀。|Beep, beep.
 学生们抬起头，不知道为什么有一辆空的公共汽车在跟他们打招呼。可是他们笑了，一起向她招手。|The students looked up. They had no idea why an empty bus was saying hello to them. But they laughed, and they all waved.
@@ -67,19 +67,19 @@ title: 两声喇叭|Two Honks|story
 - 她以为是别人的信|She thinks it's someone else's letter
 - 她正在开车，没有时间|She's driving and has no time
 = 他走了十年，一个电话都没打过.
-? 爸爸为什么每个星期二多开六公里？|Why did her father drive six extra kilometres every Tuesday?
+? 爸爸为什么每个星期二多开六公里？|Why did her father drive six extra kilometers every Tuesday?
 - 那条路车少|There was less traffic that way
 - 他要去学校送货|He had goods to deliver to the school
 + 他想看看女儿|He wanted to see his daughter
 = 多开六公里，就能从你们操场旁边过.
 ? “两声”为什么不来了？|Why did "Two Honks" stop coming?
-- 学校不让货车经过|The school banned lorries
-+ 爸爸身体不好，不能开车了|Her father was ill and couldn't drive any more
+- 学校不让货车经过|The school banned trucks
++ 爸爸身体不好，不能开车了|Her father was sick and couldn't drive anymore
 - 爸爸换了一条路|Her father changed his route
 = 最近爸爸身体不太好，医生不让我开车了.
-? 方小雨最后按两声喇叭，说明什么？|What does it tell us when Fang Xiaoyu sounds the horn twice?
+? 方小雨最后按两声喇叭，说明什么？|What does it tell us when Fang Xiaoyu honks twice?
 + 她不生爸爸的气了|She's no longer angry with her father
-- 她想让学生离开操场|She wants the students to leave the sports ground
+- 她想让学生离开操场|She wants the students to leave the track
 - 公共汽车坏了|The bus has broken down
 = The letter asks for exactly that signal: 要是不生气了，你就找个地方，按两声喇叭吧.
 ## speak

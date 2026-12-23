@@ -1,0 +1,61 @@
+## a
+scene: Two days before the gala. Alex is at Auntie Zhang's, secretly studying the way she talks.
+张阿姨: 林安，你今天怎么一直看着我？|Alex, why do you keep staring at me today?
+林安: 没有啊。张阿姨，客人进来的时候，您一般怎么说？|I'm not. Auntie Zhang, what do you usually say when customers come in?
+张阿姨: “欢迎，里面坐！”你问这个干什么？|"Welcome, come on in and have a seat!" Why do you ask?
+林安: 学校有个晚会，每个班级要表演一个节目。|There's a gala at school, and every class has to put on an act.
+张阿姨: 你们唱歌？|Are you going to sing?
+林安: 或者唱歌，或者讲故事，还不知道呢。|Either sing or tell a story. We don't know yet.
+张阿姨: 那你在本子上写什么呢？给我看看。|So what are you writing in that notebook? Let me see.
+林安: 别别别，这是作业！|No, no, no, it's homework!
+张阿姨: “很热情。向客人走过去，问他有没有女朋友。”这是什么作业？|"Very warm. Walks over to the customer and asks if he has a girlfriend." What kind of homework is this?
+林安: 文……文化课的作业。|For… for culture class.
+张阿姨: 这个人说话挺有意思的。她像谁呢？|This person has a funny way of talking. Who does she remind me of?
+林安: 谁都不像！|Nobody!
+张阿姨: 行，晚会结束以后，你来告诉我，大家喜不喜欢她。|OK. When the gala's over, come and tell me whether people liked her.
+? 林安为什么一直看着张阿姨？|Why does Alex keep looking at Auntie Zhang?
+- 他想再要一碗面|He wants another bowl of noodles
+- 她今天换了衣服|She's wearing something different today
++ 他在学她怎么说话|He's learning how she talks
+= His notes give it away: 很热情。向客人走过去，问他有没有女朋友.
+? 林安说本子上写的是什么？|What does Alex say is in the notebook?
++ 作业|Homework
+- 菜单|A menu
+- 歌的名字|Song titles
+= 这是作业！ And when she reads it out, he says it's for 文化课.
+? 张阿姨最后让林安做什么？|What does Auntie Zhang ask Alex to do in the end?
+- 请她去看晚会|Invite her to the gala
++ 晚会以后来找她|Come and see her after the gala
+- 别再写了|Stop writing
+= 晚会结束以后，你来告诉我，大家喜不喜欢她. She seems to have a pretty good idea who "she" is.
+## c
+scene: The Monday after the gala, crossing campus with Alex takes a lot longer than it used to.
+男生: 你就是那个“张阿姨”吧？能跟你照张相吗？|You're that "Auntie Zhang," right? Can I get a picture with you?
+林安: 我叫林安……行，照吧。|My name's Alex… Fine, go ahead.
+苏菲: 你看，你成了校园名人了！|See? You're famous on campus!
+林安: 刚才李老师见了我也说：“张阿姨，早。”|Mr. Li saw me just now and said, "Morning, Auntie Zhang."
+苏菲: 受到大家的喜爱，你不开心吗？|Everybody loves you. Aren't you happy?
+林安: 开心。可是有个女生向我要牛肉面，我没有啊！|I am. But a girl asked me for beef noodles, and I don't have any!
+旁白: 放学以后，他们去了老张面馆。桌子上放着一个大蛋糕。|After school they go to Auntie Zhang's. There's a big cake on the table.
+张阿姨: 来来来，吃蛋糕！今天我特别高兴！|Come, come, have some cake! I'm so happy today!
+林安: 今天是什么节日？|What's the occasion?
+张阿姨: 不是节日。这个周末来了一百多个学生，都要吃“林阿姨牛肉面”！|No occasion. Over a hundred students came this weekend, and they all wanted "Auntie Lin's Beef Noodles"!
+林安: “林阿姨”是谁？|Who's "Auntie Lin"?
+张阿姨: 你啊！你看，菜单我都换了。|You are! Look, I've already changed the menu.
+苏菲: 这碗面有什么特别的？|What's special about it?
+张阿姨: 跟以前的一样，就是贵两块。|It's the same as before. It just costs two yuan more.
+? 那个男生为什么要跟林安照相？|Why does the student want a picture with Alex?
++ 他看过林安的表演|He saw Alex perform
+- 他们是一个班的|They're in the same class
+- 他第一次见到外国人|He's never met a foreigner before
+= 你就是那个“张阿姨”吧？ That was Alex's part at the gala.
+? 张阿姨为什么请大家吃蛋糕？|Why is Auntie Zhang treating them to cake?
+- 今天是她的生日|It's her birthday
+- 今天过节|It's a holiday
++ 来了很多新客人|Lots of new customers came
+= 不是节日。这个周末来了一百多个学生.
+? “林阿姨牛肉面”跟以前的有什么不同？|How is "Auntie Lin's Beef Noodles" different from the old kind?
+- 牛肉更多|There's more beef
++ 更贵|It costs more
+- 更辣|It's spicier
+= 跟以前的一样，就是贵两块.

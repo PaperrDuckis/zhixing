@@ -1,18 +1,18 @@
 ## scene
-Night shift in a convenience store. At ten past three every morning a man buys two cups of hot milk, drinks one, and leaves the other outside. In the morning there's an orange next to the empty cup.
+Night shift in a convenience store. At ten past three every morning a man buys two cups of hot milk, drinks one, and leaves the other outside. In the morning there's a tangerine next to the empty cup.
 ## words
 便利店|biànlìdiàn|n|convenience store|楼下的便利店晚上不关门。|The convenience store downstairs doesn't close at night.|一家便利店, 去便利店
-夜班|yèbān|n|night shift|他这个星期上夜班，白天在家睡觉。|He's on nights this week, so he sleeps at home in the daytime.|上夜班, 下夜班
-橘子|júzi|n|tangerine, orange|这些橘子是奶奶从家里拿来的。|Grandma brought these oranges from home.|一个橘子, 吃橘子
+夜班|yèbān|n|night shift|他这个星期上夜班，白天在家睡觉。|He's working nights this week, so he sleeps at home in the daytime.|上夜班, 下夜班
+橘子|júzi|n|tangerine|这些橘子是奶奶从家里拿来的。|Grandma brought these tangerines from home.|一个橘子, 吃橘子
 放|fàng|v|to put, to place|你的咖啡我放在桌子上了。|I've put your coffee on the table.|放在这儿, 放下
-扫|sǎo|v|to sweep|他每天早上扫门口的路。|He sweeps the path by the gate every morning.|扫地, 扫路
+扫|sǎo|v|to sweep|他每天早上扫门口的路。|He sweeps the path by the gate every morning.|扫地, 扫马路
 甜|tián|adj|sweet|这个苹果又大又甜。|This apple is big and sweet.|很甜, 甜面包
 奇怪|qíguài|adj|strange, odd|奇怪，我的手表怎么不走了？|That's odd. Why has my watch stopped?|真奇怪, 奇怪的人
 空|kōng|adj|empty|杯子空了，再来一杯吧。|Your cup's empty. Have another.|空杯子, 空房间
 ## reading
 title: 三点十分的牛奶|Milk at Ten Past Three|story
 我在一家便利店上夜班，晚上十一点到早上七点。|I work nights in a convenience store, eleven in the evening to seven in the morning.
-上夜班的人都知道，三点到四点走得最慢。那个时候，时间也累了。|Anyone who works nights knows that three to four is the slowest hour. By then even time is tired.
+上夜班的人都知道，三点到四点，时间走得最慢。那个时候，好像时间也累了。|Anyone who works nights knows that three to four is the slowest hour. It's as if time itself is tired by then.
 店里只有我，还有包子。|There's only me in the shop, and the steamed buns.
 有时候也有人来。有的人刚下班，有的人还没睡，有的人已经起床了。他们拿一瓶水，给了钱就走，都不爱说话。|Sometimes people do come in. Some have just finished work, some haven't been to bed, some are already up. They take a bottle of water, pay and go. None of them is chatty.
 每天三点十分，门会开，进来一个男人。|Every night at ten past three the door opens and a man comes in.
@@ -21,73 +21,73 @@ title: 三点十分的牛奶|Milk at Ten Past Three|story
 他在店里喝一杯，拿着第二杯出去。|He drinks one in the shop and takes the second outside.
 我问过他一次：“那杯是给女朋友的吧？”他笑了笑，没说话。|I asked him once, "That one's for your girlfriend, right?" He smiled and said nothing.
 后来有一天，我在里面看见了。那杯牛奶，他没拿走。|Then one night I saw it from inside. He didn't take the milk with him.
-门外有一张小桌子。他在桌子上放下牛奶，上车，走了。|There's a small table outside the door. He put the milk down on it, got into his car and drove off.
+门外有一张小桌子。他放下牛奶，上车，走了。|There's a small table outside the door. He put the milk down on it, got into his car and drove off.
 我想，这个人真奇怪。买两杯，忘一杯，每天都忘。|What an odd man, I thought. He buys two, forgets one, and does it every single night.
 我跑出去叫他：“先生，您的牛奶！”他的车已经开远了。|I ran out and called, "Sir, your milk!" But his car was already a long way off.
-早上七点我下班的时候，桌子上只有一个空杯子。空杯子旁边，有一个橘子。|When I finished at seven, there was only an empty cup on the table. Next to the empty cup was an orange.
+早上七点我下班的时候，桌子上只有一个空杯子。空杯子旁边，有一个橘子。|When I finished at seven, there was only an empty cup on the table. Next to the empty cup was a tangerine.
 第二天早上也是。第三天早上也是。|The next morning too. And the morning after that.
-我想，他一会儿会回来喝牛奶，喝完了，就送我一个橘子。这个人不爱说话，但是很客气。|I supposed that he came back later for his milk, and when he'd drunk it he left me an orange. Not a talker, but very polite.
-我每天吃着橘子回家。十二月的早上很冷，橘子也很冷，但是很甜。|I ate my orange on the way home every day. December mornings are cold, and the orange was cold too, but sweet.
+我想，他一会儿会回来喝牛奶，喝完了，就送我一个橘子。这个人不爱说话，但是很客气。|I supposed that he came back later for his milk, and when he'd drunk it he left me a tangerine. Not a talker, but very polite.
+我每天吃着橘子回家。十二月的早上很冷，橘子也很冷，但是很甜。|I ate my tangerine on the way home every day. December mornings are cold, and the tangerine was cold too, but sweet.
 上个星期二，三点十分，门没开。|Last Tuesday, at ten past three, the door didn't open.
 三点十五，门没开。三点二十，我开始往外面看。|Quarter past three: it didn't open. Twenty past: I started looking outside.
 三点二十五，我自己拿了一杯热牛奶，放在门外的小桌子上。五块钱，我自己给的。|At twenty-five past three I took a cup of hot milk myself and put it on the little table outside. Five yuan. I paid for it.
 为什么？我也不知道。那张桌子上没有牛奶，看着不对。|Why? I don't know either. That table looked wrong without milk on it.
-三点半，我听见外面有人。我开门一看，是一位扫路的老奶奶。|At half past three I heard someone outside. I opened the door, and it was an old lady who sweeps the streets.
+三点半，我听见外面有人。我开门一看，是一位扫马路的老奶奶。|At half past three I heard someone outside. I opened the door, and it was an old lady who sweeps the streets.
 她坐在小桌子旁边，两只手拿着那杯牛奶，在慢慢地喝。|She was sitting by the little table with the cup of milk in both hands, drinking it slowly.
 看见我，她马上站了起来。|When she saw me she stood up at once.
-“小姑娘，”她说，“我早就想跟你说谢谢。每天三点半都有一杯热牛奶，两个月了。你看，我也没什么好东西，家里只有橘子。”|"My dear," she said, "I've been meaning to say thank you for ages. A cup of hot milk every day at half past three, for two months now. And look, I've nothing nice to give you. All I have at home is oranges."
+“小姑娘，”她说，“我早就想跟你说谢谢。每天三点半都有一杯热牛奶，两个月了。你看，我也没什么好东西，家里只有橘子。”|"Young lady," she said, "I've been meaning to thank you for a long time. A cup of hot milk every day at half past three, for two months now. And look, I don't have anything nice to give you. All I have at home is tangerines."
 我站在门口，说不出话来。|I stood in the doorway and couldn't say anything.
-橘子不是他送的。牛奶也不是我送的。|The oranges weren't from him. And the milk wasn't from me.
+橘子不是他送的。牛奶也不是我送的。|The tangerines weren't from him. And the milk wasn't from me.
 我想告诉她：不是我，是一个穿黑衣服的男人。但是她笑得那么高兴。|I wanted to tell her: it wasn't me, it was a man in black. But she was smiling so happily.
-“橘子很甜。”我说。|"The oranges are very sweet," I said.
+“橘子很甜。”我说。|"The tangerines are very sweet," I said.
 “那明天还有！”她说。|"Then there'll be one tomorrow too!" she said.
-星期三，他没来。星期四，他也没来。我每天三点二十拿一杯牛奶出去，老奶奶每天给我一个橘子。|He didn't come on Wednesday. He didn't come on Thursday either. Every night at twenty past three I took a cup of milk outside, and every night the old lady gave me an orange.
-“小姑娘，你怎么不高兴？”她问我。|"What's making you so glum, my dear?" she asked me.
-“没事，”我说，“有一个人几天没来了。”|"It's nothing," I said. "Someone hasn't been in for a few days."
+星期三，他没来。星期四，他也没来。我每天三点二十拿一杯牛奶出去，老奶奶每天给我一个橘子。|He didn't come on Wednesday. He didn't come on Thursday either. Every night at twenty past three I took a cup of milk outside, and every night the old lady gave me a tangerine.
+“小姑娘，你怎么不高兴？”她问我。|"Why so sad, my dear?" she asked me.
+“没事，”我说，“有一个人好几天没来了。”|"It's nothing," I said. "Someone hasn't been in for a few days."
 星期五，三点十分，门开了。他进来了，手里拿着一包药，眼睛红红的。|On Friday, at ten past three, the door opened. In he came, with a bag of medicine in his hand and red eyes.
 “两杯热牛奶。”|"Two cups of hot milk."
 我给了他两杯，没要钱。|I gave him two and didn't take his money.
-“今天我请您。”我说，“对不起，有一件事我要告诉您。那位老奶奶觉得，牛奶是我送的。我没跟她说。”|"Tonight's on me," I said. "I'm sorry, but there's something I have to tell you. That old lady thinks the milk is from me. I didn't put her right."
+“今天我请您。”我说，“对不起，有一件事我要告诉您。那位老奶奶觉得，牛奶是我送的。我没跟她说。”|"Tonight's on me," I said. "I'm sorry, but there's something I have to tell you. That old lady thinks the milk is from me. I never told her it isn't."
 “那很好啊。”他说。这是他第一次跟我说别的话。|"That's fine," he said. It was the first time he had ever said anything else to me.
 “您认识她吗？”|"Do you know her?"
 “不认识。”|"No."
-他慢慢地喝完了他的牛奶，看着外面的路。|He drank his milk slowly to the end, looking out at the road.
+他慢慢地喝完了牛奶，看着外面的路。|He slowly finished his milk, looking out at the road.
 “我妈妈以前也是三点半上班，”他说，“扫的也是这条路。”|"My mother used to start work at half past three too," he said. "She swept this same road."
 过了一会儿，他又说：“那个时候，这里还没有便利店。”|After a moment he added, "There wasn't a convenience store here then."
-他拿着第二杯牛奶出去了。我看着他放下杯子，往车那边走。|He went out with the second cup. I watched him put it down and walk towards his car.
-我想起一件事，拿着东西跑了出去。|Then I thought of something, picked it up and ran out.
+他拿着第二杯牛奶出去了。我看着他放下杯子，往车那边走。|He went out with the second cup. I watched him put it down and walk toward his car.
+我想起一件事，拿了一个东西，跑了出去。|Then I thought of something, grabbed it and ran out.
 “先生！”我叫他，“等一下，这是您的。”|"Sir!" I called. "Wait a second, this is yours."
-我给了他一个橘子。|I gave him an orange.
-他看着手里的橘子，看了很长时间，没问我为什么。|He looked at the orange in his hand for a long time. He didn't ask me why.
+我给了他一个橘子。|I gave him a tangerine.
+他看着手里的橘子，看了很长时间，没问我为什么。|He looked at the tangerine in his hand for a long time. He didn't ask me why.
 车开走以后，路上一个人也没有。|After the car had gone there was no one on the road at all.
 我回到店里，看了看手表。三点二十分。|I went back into the shop and looked at my watch. Three twenty.
 还有十分钟。|Ten minutes to go.
 ## readcheck
-? 那个男人每天买两杯牛奶，第二杯他怎么了？|What did the man do with the second cup of milk every night?
+? 那个男人每天买两杯牛奶，第二杯呢？|What did the man do with the second cup of milk every night?
 - 他拿回家给女朋友|He took it home to his girlfriend
 + 他放在门外的桌子上|He left it on the table outside
 - 他在车上喝了|He drank it in the car
-= 他在桌子上放下牛奶，上车，走了.
-? “我”开始觉得橘子是谁送的？|Who did the narrator first think the oranges were from?
+= 门外有一张小桌子。他放下牛奶，上车，走了.
+? “我”一开始觉得橘子是谁送的？|Who did the narrator first think the tangerines were from?
 + 那个男人|The man
 - 老奶奶|The old lady
 - 便利店的经理|The store manager
-= She imagined he came back, drank the milk and left an orange as thanks.
-? 老奶奶为什么送橘子？|Why did the old lady leave oranges?
-- 她是卖橘子的|She sells oranges
-- 她不喜欢吃橘子|She doesn't like oranges
-+ 她想谢谢“我”的牛奶|She wanted to thank the narrator for the milk
+= She imagined he came back, drank the milk and left a tangerine as thanks.
+? 老奶奶为什么送橘子？|Why did the old lady leave tangerines?
+- 她是卖橘子的|She sells tangerines
+- 她不喜欢吃橘子|She doesn't like tangerines
++ 她想谢谢“我”给她牛奶|She wanted to thank the narrator for the milk
 = “我早就想跟你说谢谢……家里只有橘子。”
 ? 男人为什么每天买第二杯牛奶？|Why does the man buy the second cup every night?
 - 他的妈妈每天三点半来喝|His mother comes to drink it at half past three
 + 他想起了他妈妈以前的工作|It reminds him of the job his mother used to do
 - 便利店的牛奶很便宜|The store's milk is cheap
 = His mother also started at half past three and swept this same road, when there was nowhere to get a hot drink.
-? “我”最后为什么给男人一个橘子？|Why does the narrator give the man an orange at the end?
-- 他买牛奶的钱太多了|He paid too much for the milk
-- 她不爱吃橘子了|She's tired of oranges
-+ 她觉得橘子应该是他的|She feels the oranges are really his
-= The oranges were thanks for milk that he had been paying for: 这是您的.
+? “我”最后为什么给男人一个橘子？|Why does the narrator give the man a tangerine at the end?
+- 他给的钱太多了|He paid too much for the milk
+- 她不爱吃橘子了|She's tired of tangerines
++ 她觉得橘子应该是他的|She feels the tangerines are really his
+= The tangerines were thanks for milk that he had been paying for: 这是您的.
 ? “还有十分钟”，“我”在等什么？|"Ten minutes to go": what is she waiting for?
 + 老奶奶三点半来喝牛奶|The old lady coming for her milk at half past three
 - 下班的时间|The end of her shift

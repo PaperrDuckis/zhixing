@@ -1,7 +1,7 @@
 ## goals
 Say where to put things and what to do with them using 把
 Say how an action turned out with 到, 住, 上, 走, 完
-Organise a move: boxes, vans, who carries what
+Organize a move: boxes, vans, who carries what
 ## scene
 Moving day. The van is waiting at the roadside, 王浩 has far more boxes than he promised, and 陈雨欣 has taken charge.
 ## words
@@ -9,7 +9,7 @@ Moving day. The van is waiting at the roadside, 王浩 has far more boxes than h
 搬家|bānjiā|v|to move house|我们下个星期六搬家，你能来帮忙吗？|We're moving next Saturday. Can you come and help?|帮朋友搬家, 搬了三次家
 把|bǎ|prep|(puts the object before the verb)|你把门口的箱子拿进来吧。|Bring in the box that's by the door.|把书放在桌子上, 把门关上
 箱子|xiāngzi|n|box; suitcase|这个箱子里都是书，特别重。|This box is all books. It's really heavy.|大箱子, 打开箱子, 搬箱子
-碗|wǎn|n|bowl|昨天的碗还在桌子上，谁洗？|Yesterday's bowls are still on the table. Who's washing up?|洗碗, 一个大碗, 饭碗
+碗|wǎn|n|bowl|昨天的碗还在桌子上，谁洗？|Yesterday's bowls are still on the table. Who's doing the dishes?|洗碗, 一个大碗, 饭碗
 盘子|pánzi|n|plate|那个白盘子放饺子正合适。|That white plate is just right for the dumplings.|洗盘子, 一个盘子
 筷子|kuàizi|n|chopsticks|服务员，请再给我们一双筷子。|Excuse me, could we have another pair of chopsticks?|一双筷子, 用筷子
 勺子|sháozi|n|spoon|喝汤得用勺子，别用筷子了。|You need a spoon for soup. Put the chopsticks down.|一把勺子, 用勺子吃
@@ -18,16 +18,16 @@ Moving day. The van is waiting at the roadside, 王浩 has far more boxes than h
 衬衫|chènshān|n|shirt|明天有事，我得找一件干净的衬衫。|I've got something on tomorrow, so I need to find a clean shirt.|白衬衫, 一件衬衫, 穿衬衫
 双|shuāng|mw|pair|这双红色的鞋是妹妹送给我的。|My younger sister gave me this pair of red shoes.|一双鞋, 两双筷子
 换|huàn|v|to change, to swap|外面下雨了，你换双鞋再出去吧。|It's raining. Change your shoes before you go out.|换衣服, 换钱, 换房间
-鞋|xié|n|shoes|进门的时候要不要换鞋？|Should I take off my shoes when I come in?|一双鞋, 穿鞋, 运动鞋
+鞋|xié|n|shoes|进门的时候要不要换鞋？|Do I need to change my shoes when I come in?|一双鞋, 穿鞋, 运动鞋
 周末|zhōumò|n|weekend|这个周末我哪儿也不去，就在家睡觉。|I'm not going anywhere this weekend. I'm staying in to sleep.|上个周末, 周末快乐
 辆|liàng|mw|(for vehicles)|楼下来了一辆大车，是来搬家的。|A big van has turned up downstairs. It's here for a house move.|一辆车, 这辆出租车
 一共|yīgòng|adv|altogether, in total|两碗面一瓶水，一共四十块。|Two bowls of noodles and a bottle of water, forty yuan altogether.|一共多少钱, 一共十个人
 中间|zhōngjiān|n|middle; between|我们家在学校和医院的中间。|Our home is between the school and the hospital.|房间中间, 坐在中间
-挺|tǐng|adv|quite, pretty (often with 的)|他做菜挺好吃的，就是有点儿慢。|His cooking's pretty good. It's just a bit slow.|挺好的, 挺贵的, 挺喜欢
-好多|hǎoduō|num|a lot of, many|旅游回来，她给我们看了好多照片。|When she got back from her trip, she showed us loads of photos.|好多人, 好多次, 好多东西
+挺|tǐng|adv|quite, pretty (often with 的)|他做的菜挺好吃的，就是做得有点儿慢。|His food's pretty good. He's just a little slow making it.|挺好的, 挺贵的, 挺喜欢
+好多|hǎoduō|num|a lot of, many|旅游回来，她给我们看了好多照片。|When she got back from her trip, she showed us tons of photos.|好多人, 好多次, 好多东西
 上衣|shàngyī|n|top, jacket|穿黑色上衣的那个人是我们老师。|The person in the black jacket is our teacher.|一件上衣, 红色的上衣
 一会儿|yīhuìr|adv|in a moment, shortly|你先吃吧，我一会儿就来。|You start eating. I'll be there in a minute.|一会儿见, 一会儿再说
-合适|héshì|adj|suitable; right (fit)|这条裤子你穿正合适，买吧。|Those trousers fit you perfectly. Buy them.|很合适, 合适的时间, 不太合适
+合适|héshì|adj|suitable; right (fit)|这条裤子你穿正合适，买吧。|Those pants fit you perfectly. Buy them.|很合适, 合适的时间, 不太合适
 一块儿|yīkuàir|adv|together (casual)|下课以后咱们一块儿去吃面吧。|Let's go for noodles together after class.|一块儿走, 一块儿吃饭
 路边|lùbiān|n|roadside|路边开着很多黄色的小花。|Lots of little yellow flowers are blooming by the road.|站在路边, 路边的小店
 小心|xiǎoxīn|v, adj|to be careful|小心，这杯茶很热，慢点儿喝！|Careful, this tea is hot. Drink it slowly!|小心点儿, 不小心, 路上小心
@@ -36,12 +36,12 @@ Moving day. The van is waiting at the roadside, 王浩 has far more boxes than h
 陈雨欣: 王浩，你说你只有三个箱子。这是几个？|Wang Hao, you said you only had three boxes. How many is this?
 王浩: 一共……十一个。都是要用的东西！|Eleven… altogether. It's all stuff I need!
 林安: 这个箱子里怎么只有鞋？|Why is this box nothing but shoes?
-王浩: 那是我的运动鞋，有篮球鞋、跑步鞋、足球鞋……|Those are my trainers: basketball shoes, running shoes, football boots…
+王浩: 那是我的运动鞋，有篮球鞋、跑步鞋、足球鞋……|Those are my sneakers: basketball shoes, running shoes, soccer cleats…
 陈雨欣: 好了好了，把箱子搬上车吧。司机还等着呢。|All right, all right, get the boxes in the van. The driver's waiting.
-旁白: 一个小时以后，他们到了新家。|An hour later they're at the new flat.
+旁白: 一个小时以后，他们到了新家。|An hour later they're at the new apartment.
 陈雨欣: 把沙发放在中间，把桌子搬到那边去。|Put the sofa in the middle, and move the table over there.
 林安: 碗和盘子放在哪儿？|Where do the bowls and plates go?
-陈雨欣: 你先把它们洗干净，一会儿再放。小心点儿，我们只有这几个！|Wash them first, then put them away in a bit. Be careful, these are the only ones we've got!
+陈雨欣: 你先把碗和盘子洗干净，一会儿再放。小心点儿，我们只有这几个！|Wash them first, then put them away in a bit. Be careful, these are the only ones we've got!
 王浩: 筷子我找到了，可是勺子呢？一把也没有。|I've found the chopsticks, but what about the spoons? There isn't a single one.
 林安: 你把勺子放在哪个箱子里了？|Which box did you put the spoons in?
 王浩: 我想想……哎呀！我把那个箱子忘在宿舍门口了！|Let me think… Oh no! I left that box by the dorm entrance!
@@ -65,7 +65,7 @@ Moving day. The van is waiting at the roadside, 王浩 has far more boxes than h
 - 放进箱子里|They go into a box
 + 洗干净|They get washed
 - 放在桌子上|They go on the table
-= 你先把它们洗干净，一会儿再放.
+= 你先把碗和盘子洗干净，一会儿再放.
 ? 他们为什么回宿舍？|Why do they go back to the dorm?
 - 王浩想吃饭|Wang Hao wants to eat
 - 他们把沙发忘了|They've forgotten the sofa
@@ -73,13 +73,13 @@ Moving day. The van is waiting at the roadside, 王浩 has far more boxes than h
 = 我把那个箱子忘在宿舍门口了. The spoons and Alex's umbrella are in it.
 ? 最后林安的伞怎么样了？|What happens to Alex's umbrella in the end?
 + 还是没找到|It still isn't found
-- 在新家找到了|It turns up in the new flat
+- 在新家找到了|It turns up in the new apartment
 - 王浩用坏了|Wang Hao broke it
 = 箱子还在，可是伞不见了.
 ## natural
 请把这个箱子搬到房间里去。|这个搬屋里去吧。|Take this one into the room.|When you're both looking at the thing, 把 often disappears and the object comes first.
 我和你一起去。|我跟你一块儿去。|I'll come with you.|一块儿 is the warm, spoken version, especially common in the north.
-你把我的伞放到什么地方了？|我伞呢？|Where's my umbrella?|Thing + 呢 is how close friends ask where something has got to. Too abrupt for a teacher.
+你把我的伞放到什么地方了？|我伞呢？|Where's my umbrella?|Thing + 呢 is how close friends ask where something has gone. Too abrupt for a teacher.
 ## fix
 我把杯子放桌子。|我把杯子放在桌子上。/ 我把杯子放在桌子上了。|After 把 the verb needs an ending. Say where the thing ends up: 放在…上.
 他把好多朋友有。|他有好多朋友。|把 needs a verb that does something to the object. 有, 是, 喜欢 and 知道 can't take it.
@@ -87,28 +87,28 @@ Moving day. The van is waiting at the roadside, 王浩 has far more boxes than h
 他买了一件鞋。|他买了一双鞋。|Things that come in pairs take 双. 件 is for tops and matters.
 ## translate
 Put the plates on the table.|把盘子放在桌子上。/ 请把盘子放在桌子上。/ 把盘子放到桌子上。
-I've found your shoes.|我找到你的鞋了。/ 你的鞋我找到了。/ 我把你的鞋找到了。
-Please move this box to the bedroom.|请把这个箱子搬到房间里。/ 把这个箱子搬到房间里吧。/ 请把这个箱子搬到房间去。
+I've found your shoes.|我找到你的鞋了。/ 我找到了你的鞋。/ 你的鞋我找到了。/ 我把你的鞋找到了。
+Please move this box into the room.|请把这个箱子搬到房间里。/ 把这个箱子搬到房间里吧。/ 请把这个箱子搬到房间里去。/ 请把这个箱子搬进房间。/ 请把这个箱子搬进房间里。
 How many people are there altogether?|一共有多少人？/ 一共有几个人？/ 一共多少人？
-Wait a moment, I'll change my shirt.|等一下，我换件衬衫。/ 等一会儿，我换一件衬衫。/ 等一下，我去换衬衫。
+Wait a moment, I'll change my shirt.|等一下，我换件衬衫。/ 等一下，我换一件衬衫。/ 等一会儿，我换一件衬衫。/ 等一下，我去换衬衫。
 ## culture
-Helping friends move|Students and young renters often ask friends to help them move, then treat everyone to a meal afterwards. In big cities many people now book a van through an app and pay by distance, by floor and by the number of large items, so tell the driver in advance if there's no lift. Once settled, some people invite friends round for a housewarming meal, often called 暖房 or 温居. Fruit, a plant or something useful for the kitchen is a safe present; customs around lucky dates vary a lot by family.
+Helping friends move|Students and young renters often ask friends to help them move, then treat everyone to a meal afterwards. In big cities many people now book a van through an app and pay by distance, by floor and by the number of large items, so tell the driver in advance if there's no elevator. Once settled, some people invite friends over for a housewarming meal, often called 暖房 or 温居. Fruit, a plant or something useful for the kitchen is a safe gift; customs around lucky dates vary a lot by family.
 ## speak
 Friends are helping you move in. Tell them where three things should go, and thank them.|把大箱子放在我房间里，把碗和盘子放在桌子上就行。鞋先放在门口吧，我一会儿再拿。今天辛苦你们了，晚上我请大家吃饭！
 ## write
-Leave a note for your flatmate: say what you've put where, and what you couldn't find.|王浩，我把你的衬衫放在沙发上了，把筷子和勺子放在冰箱旁边了。可是我找了半天，没找到那个黑色的箱子。你知道在哪儿吗？我七点回来，咱们一块儿吃饭。
+Leave a note for your roommate: say what you've put where, and what you couldn't find.|王浩，我把你的衬衫放在沙发上了，把筷子和勺子放在冰箱旁边了。可是我找了半天，没找到那个黑色的箱子。你知道在哪儿吗？我七点回来，咱们一块儿吃饭。
 ## reading
 title: 搬家的那一天|The day we moved|diary
-三月十四日，星期六，晴|Saturday 14 March, sunny
+三月十四日，星期六，晴|Saturday, March 14, sunny
 今天我和王浩终于搬家了！|Wang Hao and I finally moved today!
 早上八点，一辆小货车就到了楼下。司机看了看我们的箱子，说：“两个人，怎么有这么多东西？”|At eight a small van was already downstairs. The driver looked at our boxes and said, "Two people? How come there's so much stuff?"
 其实我只有两个箱子，王浩有十一个。|Actually I only had two boxes. Wang Hao had eleven.
-新家在五层，没有电梯。我们一共走了二十多次楼梯。|The new flat is on the fifth floor with no lift. We went up and down the stairs more than twenty times altogether.
-搬到最后，我的腿都不是我的了。可是王浩还说：“挺好的，今天不用去跑步了！”|By the end my legs no longer felt like mine. Wang Hao still said, "This is great. No need to go running today!"
-雨欣也来帮忙了。她不搬东西，她“当经理”。|Yuxin came to help as well. She didn't carry anything. She was "management".
+新家在五层，没有电梯。我们一共走了二十多次楼梯。|The new apartment is on the fifth floor with no elevator. We went up and down the stairs more than twenty times altogether.
+搬到最后，我觉得腿都不是自己的了。可是王浩还说：“挺好的，今天不用去跑步了！”|By the end my legs no longer felt like mine. Wang Hao still said, "This is great. No need to go running today!"
+雨欣也来帮忙了。她不搬东西，她“当经理”。|Yuxin came to help as well. She didn't carry anything. She was "management."
 “把床放在那边！”“把书放好！”“王浩，别坐下！”|"Put the bed over there!" "Put those books away properly!" "Wang Hao, don't sit down!"
-可是没有她，我们可能到晚上九点也做不完。|Then again, without her we might not have finished by nightfall.
-下午四点，东西都放好了。沙发在中间，电视在前面，我的桌子在窗户旁边。|By four in the afternoon everything was in place: the sofa in the middle, the television in front of it, my desk by the window.
+可是如果没有她，我们可能到晚上九点也搬不完。|Then again, without her we might still have been at it at nine in the evening.
+下午四点，东西都放好了。沙发在中间，电视在前面，我的桌子在窗户旁边。|By four in the afternoon everything was in place: the sofa in the middle, the TV in front of it, my desk by the window.
 我很喜欢这个地方，因为坐在那儿能看见一棵大树。|I love that spot, because from there I can see a big tree.
 晚上，王浩请我们去老张面馆吃饭。|In the evening Wang Hao treated us to dinner at Lao Zhang's.
 张阿姨听说我们搬家了，送给我们三双新筷子和三把勺子。|When Auntie Zhang heard we'd moved, she gave us three new pairs of chopsticks and three spoons.
@@ -118,11 +118,11 @@ title: 搬家的那一天|The day we moved|diary
 ? 今天雨欣做了什么？|What did Yuxin do today?
 - 她搬了很多箱子|She carried a lot of boxes
 + 她告诉他们东西放在哪儿|She told them where to put things
-- 她开车送他们去新家|She drove them to the new flat
+- 她开车送他们去新家|She drove them to the new apartment
 = 她不搬东西，她“当经理”: the quotes that follow are all instructions with 把.
 ? 林安为什么喜欢窗户旁边的桌子？|Why does Alex like his desk by the window?
 + 坐在那儿看得见大树|He can see a big tree from there
-- 离电视很近|It's close to the television
+- 离电视很近|It's close to the TV
 - 那儿最安静|It's the quietest spot
 = 坐在那儿能看见一棵大树.
 ? 张阿姨送了什么？|What does Auntie Zhang give them?

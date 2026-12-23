@@ -1,7 +1,7 @@
 ## scene
 A delivery rider finds a way to save three minutes. Then the app finds out.
 ## words
-骑手|qíshǒu|n|(food) delivery rider|下雨天，骑手们都特别忙。|On rainy days the delivery riders are run off their feet.|外卖骑手, 一个骑手
+骑手|qíshǒu|n|(food) delivery rider|下雨天，骑手们都特别忙。|On rainy days the delivery riders are run ragged.|外卖骑手, 一个骑手
 近路|jìnlù|n|shortcut|抄近路的话，十分钟就到了。|If you take the shortcut, you'll be there in ten minutes.|抄近路, 一条近路
 系统|xìtǒng|n|system (computer)|系统坏了，今天不能办卡。|The system's down, so we can't issue cards today.|系统出问题了, 公司的系统
 派单|pài dān|v|to assign an order (to a rider or driver)|平台给他派单，他不能随便拒绝。|The platform assigns him orders and he can't just turn them down.|系统派单, 派了一单
@@ -9,24 +9,24 @@ A delivery rider finds a way to save three minutes. Then the app finds out.
 扣钱|kòu qián|v|to dock pay, to deduct money|迟到一次扣五十块钱。|They dock you fifty yuan each time you're late.|被扣钱, 不会扣钱
 看门|kānmén|v|to mind the gate|他白天睡觉，晚上给工厂看门。|He sleeps in the daytime and minds the factory gate at night.|看门的, 给学校看门
 铁门|tiěmén|n|iron gate|学校后面有一扇旧铁门。|There's an old iron gate behind the school.|一扇铁门, 打开铁门
-绕路|ràolù|v|to take a roundabout route|司机绕路了，多花了二十块。|The driver went the long way round, and it cost twenty yuan more.|不想绕路, 绕了很远的路
+绕路|ràolù|v|to take a roundabout route|司机绕路了，多花了二十块。|The driver went the long way around, and it cost twenty yuan more.|不想绕路, 绕了很远的路
 算法|suànfǎ|n|algorithm|算法知道我喜欢看猫，就一直给我放猫的视频。|The algorithm knows I like cats, so it keeps showing me cat videos.|算法推荐, 平台的算法
 截图|jiétú|n|screenshot|你把地址的截图发给我。|Send me a screenshot of the address.|发截图, 一张截图
 ## reading
 title: 近路|The Shortcut|story
 石磊送了三年外卖，他的脑子里有一张地图，比手机里的那张更清楚。|After three years of delivering food, Shi Lei had a map in his head that was better than the one on his phone.
-他知道哪家医院的电梯最慢，哪个小区的保安爱聊天儿，哪栋楼的十八层其实是十七层。|He knew which hospital had the slowest lift, which estate had a guard who liked to chat, and in which building the eighteenth floor was really the seventeenth.
+他知道哪家医院的电梯最慢，哪个小区的保安爱聊天儿，哪栋楼的十八层其实是十七层。|He knew which hospital had the slowest elevator, which housing complex had a guard who liked to chat, and in which building the eighteenth floor was really the seventeenth.
 六月，他又发现了一件事：幸福新村的后面有一扇铁门。|In June he discovered something new: at the back of Happiness New Village there was an iron gate.
-从小吃街到东边的办公楼，手机上让骑手走大路，过两个红绿灯，要十二分钟。如果从那扇铁门穿过去，九分钟就到了。|To get from the food street to the office towers in the east, the phone sent riders along the main road and through two sets of lights: twelve minutes. Cut through the iron gate and it took nine.
-看门的是一位阿姨，姓苗，坐在一把竹椅子上，旁边放着一台收音机。|The gate was minded by a Mrs Miao, who sat in a bamboo chair with a radio beside her.
+从小吃街到东边的办公楼，手机上让骑手走大路，过两个红绿灯，要十二分钟。如果从那扇铁门穿过去，九分钟就到了。|To get from the food street to the office towers in the east, the phone sent riders along the main road and through two sets of traffic lights: twelve minutes. Cut through the iron gate and it took nine.
+看门的是一位阿姨，姓苗，坐在一把竹椅子上，旁边放着一台收音机。|The gate was minded by a Mrs. Miao, who sat in a bamboo chair with a radio beside her.
 “这儿不让过。”她说。|"You can't come through here," she said.
 “阿姨，我就过一次。”|"Just this once, Auntie."
 “你们都说就过一次。”|"That's what you all say."
 石磊看见收音机是坏的，声音一会儿大，一会儿小。他从车上拿出工具，蹲在地上修了五分钟。那一单他超时了，被扣了四块钱。|Shi Lei saw that the radio was broken, with the sound swelling and fading. He took some tools from his bike, squatted down and spent five minutes fixing it. That order was late, and it cost him four yuan.
-第二天，铁门是开着的。苗阿姨看着别的地方，好像不知道门为什么开了。|The next day the gate was open. Mrs Miao was looking the other way, as if she had no idea how that could have happened.
+第二天，铁门是开着的。苗阿姨看着别的地方，好像不知道门为什么开了。|The next day the gate was open. Mrs. Miao was looking the other way, as if she had no idea how that could have happened.
 从那天开始，石磊每天从那儿过二十几次。每次省三分钟，一天就能多送五六单。|From then on Shi Lei went through more than twenty times a day. At three minutes a time, he could fit in five or six extra orders.
-到了周末，平台给他发来一张小奖状，上面写着：“本周最快骑手”。没有奖金，但是有一个会动的小火箭。|At the weekend the platform sent him a little certificate that said "Fastest Rider of the Week". There was no bonus, but there was a small animated rocket.
-石磊看着那个火箭，笑了一下。他从小学到现在，这是第一次拿奖。|Shi Lei looked at the rocket and gave a small laugh. It was the first prize he'd had since primary school.
+到了周末，平台给他发来一张小奖状，上面写着：“本周最快骑手”。没有奖金，但是有一个会动的小火箭。|That weekend the platform sent him a little certificate that said "Fastest Rider of the Week." There was no bonus, but there was a small animated rocket.
+石磊看着那个火箭，笑了一下。小学毕业以后，这是他第一次拿奖。|Shi Lei looked at the rocket and gave a small laugh. It was the first prize he'd had since elementary school.
 他没告诉别人。骑手们中午都在一家小店门口休息，有人问他：“磊子，你最近怎么这么快？”他说：“我瘦了。”|He told no one. At midday the riders all rested outside a little shop. "Leizi," somebody asked him, "how come you're so fast these days?" "I've lost weight," he said.
 两个星期以后，事情开始不对了。|Two weeks later, things started to go wrong.
 先是老乔超时了。老乔四十六岁，是他们里面最稳的，一年也超时不了几次。那天中午他一口气超了四单。|First it was Lao Qiao who was late. Lao Qiao was forty-six and the steadiest of them all, late only a few times a year. That lunchtime he ran over on four orders in a row.
@@ -34,14 +34,14 @@ title: 近路|The Shortcut|story
 别的骑手也拿出手机。二十九，二十九，二十八。所有去东边的单子，时间都少了三分钟。|The others got out their phones. Twenty-nine, twenty-nine, twenty-eight. Every order for the east side had lost three minutes.
 石磊坐在那儿，嘴里的饭突然没有味道了。|Shi Lei sat there. All at once the rice in his mouth had no taste.
 三分钟。他知道这三分钟是从哪儿来的。|Three minutes. He knew where those three minutes came from.
-系统每天都在看着他们。它不知道什么铁门，也不认识苗阿姨，它只看见有一个骑手，每天二十几次，九分钟就到了东边。|The system watched them all day long. It knew nothing about iron gates and had never met Mrs Miao. All it saw was that one rider, twenty-odd times a day, got to the east side in nine minutes.
+系统每天都在看着他们。它不知道什么铁门，也不认识苗阿姨，它只看见有一个骑手，每天二十几次，九分钟就到了东边。|The system watched them all day long. It knew nothing about iron gates and had never met Mrs. Miao. All it saw was that one rider, twenty-odd times a day, got to the east side in nine minutes.
 所以它想：原来九分钟就可以。那为什么要给别人十二分钟呢？|So it thought: nine minutes is possible, then. Why give the others twelve?
-那天晚上，石磊躺在床上算了一笔账。他自己这两个星期多赚了八百多。别人呢？三十几个骑手，每人每天超时一两次，一次扣四块。|That night Shi Lei lay in bed and did the sums. In two weeks he had made over eight hundred extra. And the others? Thirty-odd riders, each late once or twice a day, at four yuan a time.
+那天晚上，石磊躺在床上算了一笔账。他自己这两个星期多赚了八百多。别人呢？三十几个骑手，每人每天超时一两次，一次扣四块。|That night Shi Lei lay in bed and did the math. In two weeks he had made over eight hundred extra. And the others? Thirty-odd riders, each late once or twice a day, at four yuan a time.
 他没有算完，因为他不想知道答案。|He didn't finish. He didn't want to know the answer.
 第二天中午，他买了三十几瓶冰水，放在小店门口。大家都很吃惊：“磊子，你中奖了？”|The next day at noon he bought thirty-odd bottles of iced water and set them down outside the shop. Everyone was astonished. "Leizi, did you win the lottery?"
-他说：“我有件事要告诉你们。你们先喝水，喝完再骂我。”|"I've got something to tell you," he said. "Drink your water first. You can shout at me afterwards."
-他说完以后，没有人骂他。这比骂他更难受。|When he'd finished, nobody shouted. That was worse than being shouted at.
-老乔把水瓶拿在手里，一直没有喝。他上个月刚告诉大家，女儿考上了大学。|Lao Qiao held the bottle in his hand and didn't drink from it. Only last month he'd told them all that his daughter had got into university.
+他说：“我有件事要告诉你们。你们先喝水，喝完再骂我。”|"I've got something to tell you," he said. "Drink your water first. You can yell at me afterward."
+他说完以后，没有人骂他。这比骂他更难受。|When he'd finished, nobody shouted. That was worse than being yelled at.
+老乔把水瓶拿在手里，一直没有喝。他上个月刚告诉大家，女儿考上了大学。|Lao Qiao held the bottle in his hand and didn't drink from it. Only last month he'd told them all that his daughter had gotten into college.
 有一个年轻骑手说：“那简单啊，咱们都走铁门不就行了？”|"That's easy, then," said one of the younger riders. "Why don't we all use the gate?"
 “三十几辆车，一天过七八百次？”老乔说，“那是人家的小区，里面有老人，有孩子。再说，咱们都九分钟了，下个月系统就想要八分钟。”|"Thirty-odd bikes, seven or eight hundred times a day?" said Lao Qiao. "People live there. There are old folk and kids. Besides, once we're all doing nine minutes, next month the system will want eight."
 大家都不说话了，只有喝水的声音。|Everyone fell silent. There was just the sound of people drinking.
@@ -49,23 +49,23 @@ title: 近路|The Shortcut|story
 “对。”石磊说。|"Right," said Shi Lei.
 “那咱们就再教教它。”|"Then let's teach it something else."
 从星期一开始，这条街上的骑手都变得特别守规矩。|From Monday on, every rider on the street became remarkably law-abiding.
-他们走大路。看见黄灯就停。电梯人多，他们就等下一趟。到了路口，他们下车，推着车走过去，还对路边的老人点点头。|They took the main road. They stopped when the light turned yellow. If the lift was crowded they waited for the next one. At crossings they got off and pushed their bikes across, nodding to the old people by the roadside.
-每一单都超时一点儿，不多，两三分钟。每个人每天都被扣钱。石磊用他多赚的那八百块，每天给大家买午饭。|Every order was a little late; not much, two or three minutes. Everyone lost money every day. Shi Lei used his extra eight hundred to buy lunch for them all.
-有个客人打电话问：“你们今天怎么这么慢？”老乔说：“先生，我们在上课。”|One customer rang to ask, "Why are you all so slow today?" "We're giving a lesson, sir," said Lao Qiao.
+他们走大路。看见黄灯就停。电梯人多，他们就等下一趟。到了路口，他们下车，推着车走过去，还对路边的老人点点头。|They took the main road. They stopped when the light turned yellow. If the elevator was crowded they waited for the next one. At crossings they got off and pushed their bikes across, nodding to the old people by the roadside.
+每一单都超时一点儿，不多，两三分钟。每个人每天都被扣钱。石磊用他多赚的那八百块，每天给大家买水喝。|Every order was a little late; not much, two or three minutes. Everyone lost money every day. Shi Lei used his extra eight hundred to buy everyone cold drinks.
+有个客人打电话问：“你们今天怎么这么慢？”老乔说：“先生，我们在上课。”|One customer called to ask, "Why are you all so slow today?" "We're giving a lesson, sir," said Lao Qiao.
 第九天中午，老乔的手机响了一下。他看了看，没说话，把截图发到了群里。|At noon on the ninth day Lao Qiao's phone buzzed. He looked at it, said nothing, and sent a screenshot to the group.
 三十二分钟。|Thirty-two minutes.
 没有人大喊大叫。大家只是坐着，把那顿饭慢慢吃完了。石磊后来说，那是他送外卖三年，吃过的最慢的一顿午饭。|Nobody shouted or cheered. They just sat there and finished their meal in their own time. In three years as a rider, Shi Lei said later, it was the slowest lunch he had ever eaten.
 下午他去了幸福新村，车停在外面，走着进去的。|In the afternoon he went to Happiness New Village. He left his bike outside and walked in.
-“苗阿姨，以后我不从这儿过了，门您关上吧。”|"I won't be coming through any more, Mrs Miao. You can shut the gate."
-“怎么了？有人说你了？”|"Why? Has somebody been getting at you?"
+“苗阿姨，以后我不从这儿过了，门您关上吧。”|"I won't be coming through anymore, Mrs. Miao. You can shut the gate."
+“怎么了？有人说你了？”|"Why? Did somebody say something to you?"
 “没有。就是太快了。”|"No. It's just too fast."
-苗阿姨听不懂，不过她把门关了，然后又搬出一把椅子：“那你坐会儿。你不是不赶时间了吗？”|Mrs Miao didn't follow, but she shut the gate, and then brought out a second chair. "Sit down for a bit, then. You're not in a hurry any more, are you?"
+苗阿姨听不懂，不过她把门关了，然后又搬出一把椅子：“那你坐会儿。你不是不赶时间了吗？”|Mrs. Miao didn't follow, but she shut the gate, and then brought out a second chair. "Sit down for a bit, then. You're not in a hurry anymore, are you?"
 石磊坐下来，听了十分钟收音机。手机在车上响，他没去拿。|Shi Lei sat down and listened to the radio for ten minutes. His phone was ringing out on the bike. He didn't go and get it.
-秋天，店门口来了个新骑手，二十岁，跑得满头大汗。他问石磊：“哥，我看见那边小学后面有条小路，那条路通哪儿？”|In the autumn a new rider turned up outside the shop, twenty years old and streaming with sweat. "Hey," he asked Shi Lei, "I saw a little lane behind the primary school over there. Where does it go?"
+秋天，店门口来了个新骑手，二十岁，跑得满头大汗。他问石磊：“哥，我看见那边小学后面有条小路，那条路通哪儿？”|In the fall a new rider turned up outside the shop, twenty years old and dripping with sweat. "Hey," he asked Shi Lei, "I saw a little lane behind the elementary school over there. Where does it go?"
 那条小路通地铁站，能省五分钟，石磊去年就知道了。|The lane goes to the metro station and saves five minutes. Shi Lei had known about it since last year.
 “不通。”他说，“坐下，先喝点儿水。”|"Nowhere," he said. "Sit down. Have some water first."
 ## readcheck
-? 苗阿姨为什么第二天把门打开了？|Why does Mrs Miao leave the gate open the next day?
+? 苗阿姨为什么第二天把门打开了？|Why does Mrs. Miao leave the gate open the next day?
 - 石磊给了她四块钱|Shi Lei gave her four yuan
 + 石磊帮她修好了收音机|Shi Lei had fixed her radio
 - 小区的人要求开门|The residents asked for it
@@ -80,14 +80,14 @@ title: 近路|The Shortcut|story
 - 路上的红绿灯变多了|There were more traffic lights
 + 系统因为石磊的速度减少了大家的时间|The system cut everyone's time because of Shi Lei's speed
 = 原来九分钟就可以。那为什么要给别人十二分钟呢？
-? 石磊晚上算账，为什么没有算完？|Why doesn't Shi Lei finish his sums that night?
-- 数学不好，算不出来|He's bad at maths
+? 石磊晚上算账，为什么没有算完？|Why doesn't Shi Lei finish the math that night?
+- 数学不好，算不出来|He's bad at math
 + 他知道结果会让他很难受|He knows the result will make him feel bad
 - 他太累，睡着了|He was tired and fell asleep
 = 他不想知道答案. He has seen that the others lost what he gained, and more.
 ? 老乔为什么不同意大家都走铁门？|Why is Lao Qiao against everyone using the gate?
 + 会影响小区的人，系统还会要求更快|It would disturb the residents, and the system would demand even more speed
-- 苗阿姨会要钱|Mrs Miao would ask for money
+- 苗阿姨会要钱|Mrs. Miao would ask for money
 - 铁门太小，车过不去|The gate is too narrow for the bikes
 = 那是人家的小区… 下个月系统就想要八分钟.
 ? 老乔说“我们在上课”，真正的意思是什么？|What does Lao Qiao really mean by "We're giving a lesson"?
