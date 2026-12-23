@@ -10,18 +10,19 @@ import { Speak, Zh } from '../ui/Zh'
 export type Mode = 'gentle' | 'standard' | 'strict' | 'immersion'
 export const MODES: [Mode, string, string, string, string][] = [['gentle', 'Gentle', '温和', 'Fixes only what blocks understanding', '只改影响理解的错误'], ['standard', 'Standard', '标准', 'One key correction per turn', '每次改一个重点'], ['strict', 'Strict', '严格', 'Every error, with reasons', '所有错误都改'], ['immersion', 'Immersion', '沉浸', 'Chinese only', '只用中文']]
 const TOPICS: [string, string][] = [['Small talk about my day', '聊聊今天'], ['Ordering food and changing my mind', '点菜和换菜'], ['Job interview at a Shanghai company', '上海公司面试'], ['Explaining American university life', '介绍美国大学'], ['Disagreeing politely with a classmate', '礼貌地表达不同意见'], ['Renting an apartment', '租房']]
+const API: string = (import.meta as any).env?.VITE_TUTOR_URL || './api/tutor'
 type Msg = { role: 'user' | 'assistant'; content: string }
 /** words that came up wrong or are fading, so practice elsewhere targets them too */
 async function targets() { const ms = (await db.mistakes.toArray()).filter(m => !m.resolved).sort((a, b) => b.last - a.last).map(m => m.ex.word), cs = (await db.cards.toArray()).filter(c => c.skill === 'rcl' && c.last).sort((a, b) => strength(a) - strength(b)).map(c => c.word); return [...new Set([...ms, ...cs].filter(Boolean))].slice(0, 12).map(id => C.byId.get(id!)?.w).filter(Boolean) as string[] }
 export default function Tutor() {
   const [mode, sm] = useState<Mode>('standard'), [topic, st] = useState(''), [log, sl] = useState<Msg[]>([]), [text, sx] = useState(''), [busy, sb] = useState(false), [err, se] = useState(''), [server, ss] = useState<boolean | null>(null), [code, sc] = useState(''), [copied, scp] = useState(false), ws = useLive(targets, [], [] as string[]), prof = useLive(() => getKv<Profile | null>('profile', null), [], null), end = useRef<HTMLDivElement>(null), ac = useRef<AbortController | null>(null)
-  useEffect(() => { fetch('./api/tutor').then(async r => ss(r.ok && (await r.json()).ready === true)).catch(() => ss(false)); getKv('device', {} as any).then(d => sc(d.code ?? '')); getKv<any>('tutor', null).then(x => { if (x && Date.now() - x.at < DAY) { sl(x.log); st(x.topic); sm(x.mode) } }); return () => ac.current?.abort() }, [])
+  useEffect(() => { fetch(API).then(async r => ss(r.ok && (await r.json()).ready === true)).catch(() => ss(false)); getKv('device', {} as any).then(d => sc(d.code ?? '')); getKv<any>('tutor', null).then(x => { if (x && Date.now() - x.at < DAY) { sl(x.log); st(x.topic); sm(x.mode) } }); return () => ac.current?.abort() }, [])
   useEffect(() => end.current?.scrollIntoView({ block: 'end' }), [log])
   const level = Math.max(1, Math.min(4, prof?.levels.rcl || prof?.levels.rec || 1))
   const send = async (say: string) => {
     if (!say.trim() || busy) return; const base: Msg[] = [...log, { role: 'user', content: say.trim() }]; sl(base); sx(''); se(''); sb(true); ac.current = new AbortController()
     try {
-      const r = await fetch('./api/tutor', { method: 'POST', signal: ac.current.signal, headers: { 'content-type': 'application/json', 'x-tutor-passcode': code }, body: JSON.stringify({ mode, level, topic, words: ws.join('、'), messages: base.slice(-(base.length % 2 ? 39 : 40)) }) })
+      const r = await fetch(API, { method: 'POST', signal: ac.current.signal, headers: { 'content-type': 'application/json', 'x-tutor-passcode': code }, body: JSON.stringify({ mode, level, topic, words: ws.join('、'), messages: base.slice(-(base.length % 2 ? 39 : 40)) }) })
       if (!r.ok) throw new Error((await r.json().catch(() => null))?.error ?? `Error ${r.status}`)
       const rd = r.body!.pipeThrough(new TextDecoderStream()).getReader(); let out = ''
       for (;;) { const { done, value } = await rd.read(); if (done) break; out += value; sl([...base, { role: 'assistant', content: out }]) }

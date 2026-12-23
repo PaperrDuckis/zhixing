@@ -48,7 +48,7 @@ Say what you see in a painting, and what you think of it
 仍|réng|adv|(written) still|奶奶今年八十，仍每天自己买菜做饭。|Grandma is eighty this year and still shops and cooks for herself every day.|仍在, 仍有, 仍需努力
 少年|shàonián|n|boy; teenager; youth|照片里的少年，就是现在白头发的爷爷。|The boy in the photo is my grandfather, who's white-haired now.|少年时代, 青少年
 ## story
-旁白: 博物馆的夜场，晚上七点。李老师站在门口等林安和苏菲。|The museum's evening opening, seven o'clock. Teacher Li is waiting for Alex and Sophie at the door.
+旁白: 博物馆的夜场，晚上七点。李老师站在门口等林安和苏菲。|The museum's evening opening, seven o'clock. Professor Li is waiting for Alex and Sophie at the door.
 李老师: 有一个规定：先看画，再看说明。谁先看说明，谁请喝茶。|One rule: look at the painting first, then read the label. Whoever reads a label first buys the tea.
 林安: 可是不看说明，我怎么知道它好在哪儿？|But if I don't read the label, how do I know what's good about it?
 李老师: 你吃面以前，也先看说明书吗？|Do you read the instructions before you eat noodles, too?
@@ -65,11 +65,11 @@ Say what you see in a painting, and what you think of it
 苏菲: “不详”是什么意思？|What does 不详 mean?
 林安: 就是不知道是谁做的。……我们公司的杯子，八百年以后，会不会也放在这儿？|It means nobody knows who made it. … Do you think our company's cup will be here in eight hundred years?
 李老师: 会的。说明上写：“杯，二十一世纪。盖子盖不上。”|Absolutely. And the label will say: "Cup, 21st century. Lid won't close."
-林安: 李老师！那个问题已经解决了！|Teacher Li! We fixed that problem!
+林安: 李老师！那个问题已经解决了！|Professor Li! We fixed that problem!
 李老师: 我知道。你送我的那个，很好用。走吧，苏菲请喝茶，她刚才看了三个说明。|I know. The one you gave me works beautifully. Come on, Sophie's buying the tea. She's already read three labels.
 苏菲: 我是为了学汉字才看的！|I only read them to learn characters!
 ## check
-? 李老师的规定是什么？|What is Teacher Li's rule?
+? 李老师的规定是什么？|What is Professor Li's rule?
 - 不可以看说明|You can't read the labels at all
 + 先看画，后看说明|Look at the painting first, then the label
 - 看完说明再看画|Read the label, then look at the painting
@@ -79,7 +79,7 @@ Say what you see in a painting, and what you think of it
 - 有人在河里游泳|Someone is swimming in the river
 - 有人在桥下卖面|Someone is selling noodles under the bridge
 = 那条船快撞到桥了！
-? 李老师为什么喜欢这幅画？|Why does Teacher Li like this painting?
+? 李老师为什么喜欢这幅画？|Why does Professor Li like this painting?
 - 它画了很多皇帝|It shows a lot of emperors
 - 它是新画的|It's a new painting
 + 它让我们看见普通人的生活|It lets us see ordinary people's lives
@@ -92,7 +92,7 @@ Say what you see in a painting, and what you think of it
 ? 最后谁请喝茶？|Who ends up paying for tea?
 + 苏菲，因为她先看了说明|Sophie, because she read the labels first
 - 林安，因为他猜错了|Alex, because he guessed wrong
-- 李老师，因为他有票|Teacher Li, because he had the tickets
+- 李老师，因为他有票|Professor Li, because he had the tickets
 = 谁先看说明，谁请喝茶, and she had read three.
 ## natural
 我来这里的目的是学习汉语。|我是为了学汉语才来的。|I came here to learn Chinese.|是为了…才… sounds like a person; 目的是 sounds like a form.

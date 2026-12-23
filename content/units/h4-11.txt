@@ -130,7 +130,7 @@ title: 写给老顾客的一封信|A letter to my regular customers|letter on a 
 茶还热着，有空来坐。|The tea's still hot. Come and sit whenever you have time.
 老陈|Lao Chen
 ## readcheck
-? 陈叔叔为什么想过关门？|Why had Uncle Chen thought of closing?
+? 陈叔叔为什么想过要关门？|Why had Uncle Chen thought of closing?
 + 房租涨了，客人也少了|Rent is up and customers are down
 - 他想回老家|He wants to go back to his hometown
 - 他女儿不愿意帮忙|His daughter won't help

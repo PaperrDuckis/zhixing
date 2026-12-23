@@ -28,7 +28,7 @@ scene: The evening before the presentation. Chen Yuxin has agreed to be the most
 - 他不想做这个报告了|He doesn't want to give the talk anymore
 = He's joking: after her questions, a hundred colleagues look easy.
 ## c
-scene: The day after the presentation, Alex runs into Teacher Li, who already seems to know something.
+scene: The day after the presentation, Alex runs into Professor Li, who already seems to know something.
 李老师: 看你的样子，昨天的报告不错？|By the look of you, yesterday's presentation went well?
 林安: 您怎么知道？我刚上去的时候，忽然一个字都说不出来，手上全是汗。|How do you know? When I first got up there I suddenly couldn't say a word. My hands were soaked.
 李老师: 停了多长时间？|How long did you stop for?
@@ -52,7 +52,7 @@ scene: The day after the presentation, Alex runs into Teacher Li, who already se
 - 特别喜欢讲笑话|He loved telling jokes
 + 很害羞|He was very shy
 = 连点菜都要先深吸一口气.
-? 李老师同意减少作业吗？|Does Teacher Li agree to cut the homework?
+? 李老师同意减少作业吗？|Does Professor Li agree to cut the homework?
 + 不同意|No
 - 同意，减少一半|Yes, by half
 - 他还要考虑考虑|He'll think about it

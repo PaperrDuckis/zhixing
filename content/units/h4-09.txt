@@ -79,7 +79,7 @@ It's nine at night, a week before the trial batch arrives from the factory. 刘�
 + 你自己先走，不用管我|Off you go, don't mind me
 - 你走路太慢了|You walk too slowly
 - 你走的时候叫我|Call me when you leave
-= V + 你的 means "just get on with it". He adds 别等我.
+= V + 你的 means "just get on with it." He adds 别等我.
 ? 刘杰的妈妈怎么了？|What has happened to Liu Jie's mother?
 - 她来上海看他了|She has come to Shanghai to see him
 + 她住院做了手术|She was in the hospital for an operation
@@ -98,7 +98,7 @@ It's nine at night, a week before the trial batch arrives from the factory. 刘�
 ## natural
 我非常累。|我累死了。|I'm exhausted.|…死了 is an exaggeration for feelings: 饿死了, 困死了, 高兴死了. Avoid it around real illness or bad news.
 没有关系，我可以吃快餐。|快餐就快餐吧。|Fast food it is, then.|X就X吧 accepts something you wouldn't have chosen. The tone does the sighing for you.
-请你不用等我，你先工作。|你忙你的，不用管我。|You carry on, don't mind me.|A kind thing to say when you arrive while someone's busy. Said coldly, it can also mean "leave me alone".
+请你不用等我，你先工作。|你忙你的，不用管我。|You carry on, don't mind me.|A kind thing to say when you arrive while someone's busy. Said coldly, it can also mean "leave me alone."
 ## fix
 他感冒得死了。|他感冒得很厉害。/ 他感冒很厉害。|死了 follows feelings and adjectives (累死了). For illness use 厉害 or 严重.
 我很累死了。|我累死了。/ 我很累。|…死了 is already extreme, so drop 很.
@@ -111,7 +111,7 @@ You go ahead and watch TV, don't mind me.|你看你的电视，别管我。/ 你
 If it's expensive, it's expensive. I'll buy it anyway.|贵就贵吧，我还是要买。/ 贵就贵吧，我买了。/ 贵就贵吧，我还是买。/ 贵就贵吧，我还是会买。
 He keeps forgetting to turn off the lights.|他老是忘记关灯。/ 他老忘关灯。/ 他老是忘了关灯。/ 他总是忘记关灯。/ 他总是忘了关灯。/ 他老是忘关灯。
 ## culture
-996 and what came after|"996", working nine to nine, six days a week, became shorthand for tech-industry overtime around 2019. In 2021 China's Supreme People's Court stated plainly that it's illegal, and labor law sets limits and pay for extra hours. Practice still varies a great deal by industry, city and boss. 辛苦了 is what you say to a colleague who has stayed late or finished a hard job. It means "that was tough, thank you", and it rarely goes wrong.
+996 and what came after|"996," working nine to nine, six days a week, became shorthand for tech-industry overtime around 2019. In 2021 China's Supreme People's Court stated plainly that it's illegal, and labor law sets limits and pay for extra hours. Practice still varies a great deal by industry, city and boss. 辛苦了 is what you say to a colleague who has stayed late or finished a hard job. It means "that was tough, thank you," and it rarely goes wrong.
 ## speak
 A colleague looks worn out and keeps saying she's fine. Say what you've noticed, offer to take over one thing, and send her home.|你这几天都是最后一个走，脸色也不太好。别说没事儿了，我看你困得厉害。这张表我来做，你回家好好睡一觉，明天再继续。工作是做不完的。
 ## write
@@ -127,7 +127,7 @@ title: 刘杰的手机笔记|Notes on Liu Jie's phone|private notes
 星期四|Thursday
 对林安发了脾气。他没有错，错的是我。我以前最讨厌的就是压力一大就骂人的人，没想到今天自己也成了这样。他却把我的电脑关了，说剩下的他来做。这个朋友，我交对了。|Lost my temper with Alex. He'd done nothing wrong. I had. People who shout at others when they're stressed are the ones I've always hated most, and today I turned into one. And he just closed my laptop and said he'd do the rest. I chose the right friend there.
 星期五，在回成都的飞机上|Friday, on the plane to Chengdu
-窗外全是云。手机关了两个小时，谁也找不到我，我反而不习惯了。我想，公司没有我一个星期，也不会关门；可是妈妈醒来的时候，床边只有爸爸一个人。这几年，我老是说“等忙完这一段就回去”，然而忙完一段，还有下一段。那“以后”到底是什么时候？|Nothing but clouds outside the window. My phone has been off for two hours and nobody can reach me. It feels strange. The company won't close if I'm away for a week. But when Mom woke up, there was only Dad by her bed. For years I've kept saying "I'll go back once this busy patch is over". Yet after every busy patch there's another. So when exactly is "later"?
+窗外全是云。手机关了两个小时，谁也找不到我，我反而不习惯了。我想，公司没有我一个星期，也不会关门；可是妈妈醒来的时候，床边只有爸爸一个人。这几年，我老是说“等忙完这一段就回去”，然而忙完一段，还有下一段。那“以后”到底是什么时候？|Nothing but clouds outside the window. My phone has been off for two hours and nobody can reach me. It feels strange. The company won't close if I'm away for a week. But when Mom woke up, there was only Dad by her bed. For years I've kept saying "I'll go back once this busy patch is over." Yet after every busy patch there's another. So when exactly is "later"?
 星期六|Saturday
 睡了十一个小时。妈妈让我帮她把苹果洗了，然后把最大的那个给了我。她说：“瘦了就瘦了吧，回来多吃点儿。”|Slept eleven hours. Mom asked me to wash some apples, then gave me the biggest one. "So you've gotten thin," she said. "Never mind. Eat more while you're home."
 新的规定，写给自己：一，每周最多加两次班；二，每天坐下来吃一顿热的；三，每个月回一次家，机票先买好，否则又会“没时间”。|New rules, to myself: one, overtime at most twice a week; two, sit down to one hot meal a day; three, home once a month. Buy the ticket first, or I'll "have no time" again.

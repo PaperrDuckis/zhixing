@@ -18,7 +18,7 @@
   ["speak","Introduce yourself to 陈雨欣: name, where you're from, and one thing you like.","你好！我叫林安，是美国人。我很喜欢打篮球，你呢？"]]},
  {"zh":"买生活用品","en":"Shop for essentials","place":"supermarket","ex":[
   ["choice","You need something to dry your hands and face with.","",["毛巾","牙刷","枕头","杯子"],0,"毛巾 towel, 牙刷 toothbrush, 枕头 pillow, 杯子 cup."],
-  ["type","Ask how much this towel is. (measure word: 条)",["这条毛巾多少钱？","请问，这条毛巾多少钱？","请问这条毛巾多少钱？"]],
+  ["type","Ask how much this towel is. (measure word: 条)",["这条毛巾多少钱？","请问，这条毛巾多少钱？","你好，这条毛巾多少钱？","您好，这条毛巾多少钱？"]],
   ["choice","Listen. How much do you pay?","",["¥46.50","¥64.50","¥45.60","¥40.65"],0,"四十六块五 leaves out 毛; the 5 is five 毛.","一共四十六块五。"]]},
  {"zh":"办校园卡","en":"Get a student card","place":"campus","ex":[
   ["choice","What does this notice tell you to bring?","办卡请带护照和一张照片。",["Passport and one photo","Passport and cash","Two photos","Student letter and one photo"],0,"带 = bring; 一张照片 = one photo."],

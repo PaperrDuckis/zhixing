@@ -125,7 +125,7 @@ title: 没有手机的四十八小时|Forty-eight hours without a phone|diary
 晚上睡不着，我就找了一支笔写日记。平时打字，错了就改，很快；用手写，一个字想半天，写着写着，这一天的事情反而记得更清楚了。王浩在客厅问我：“现在几点？”这是他今天第三十次问。|I couldn't sleep, so I found a pen and wrote in my diary. When I type, I fix mistakes as I go and it's quick. By hand I puzzle over every character. Yet as I wrote, the day came back to me more clearly. From the living room Wang Hao called, "What time is it?" That was the thirtieth time today.
 星期天，多云|Sunday, cloudy
 早上被阳光叫醒，不是被闹钟。没有天气预报，我就打开窗户，把手伸出去：有点儿凉，带一件外套吧。|The sunlight woke me this morning, not an alarm. With no weather forecast I opened the window and put my hand out: a bit cool, better take a jacket.
-中午我约了李老师在食堂吃饭。约好十二点，他十二点十分还没来。平时我会马上发信息问“您到哪儿了”，今天只能等。我就看食堂的阿姨打菜，听后面两个同学讨论哪部电视剧好看。等到李老师来，我竟然觉得那十分钟挺有意思的。|I'd arranged to have lunch with Teacher Li in the cafeteria. We'd said twelve, and at ten past he still wasn't there. Normally I'd have messaged right away to ask where he was. Today I could only wait. So I watched the cafeteria ladies serving and listened to two students behind me discussing which series was worth watching. By the time Teacher Li came, I'd actually found those ten minutes rather interesting.
+中午我约了李老师在食堂吃饭。约好十二点，他十二点十分还没来。平时我会马上发信息问“您到哪儿了”，今天只能等。我就看食堂的阿姨打菜，听后面两个同学讨论哪部电视剧好看。等到李老师来，我竟然觉得那十分钟挺有意思的。|I'd arranged to have lunch with Professor Li in the cafeteria. We'd said twelve, and at ten past he still wasn't there. Normally I'd have messaged right away to ask where he was. Today I could only wait. So I watched the cafeteria ladies serving and listened to two students behind me discussing which series was worth watching. By the time Professor Li came, I'd actually found those ten minutes rather interesting.
 晚上九点，拿回手机。一百二十七条消息，真正需要回答的只有五条。|At nine I got my phone back. A hundred and twenty-seven messages. Only five really needed an answer.
 我不会从此不用手机，那不现实。没有它，我查不了生词，也找不到路，更不能跟芝加哥的家人视频。手机是好东西，这一点我承认。不过我决定，以后每个星期天上午，让它在盒子里休息半天。它休息，我也休息。|I'm not going to give up my phone. That isn't realistic. Without it I can't look up words or find my way, let alone video-call my family in Chicago. A phone's a good thing, I admit that. But I've decided that from now on, every Sunday morning, it gets half a day's rest in the tin. It rests, and so do I.
 ## readcheck
@@ -139,7 +139,7 @@ title: 没有手机的四十八小时|Forty-eight hours without a phone|diary
 - 他在看一个好笑的视频|He was watching a funny video
 + 只有他们两个人在看窗外|Only the two of them were looking outside
 = 只有一个小女孩儿和我在看窗外.
-? 等李老师的十分钟，林安觉得怎么样？|How did Alex find the ten minutes waiting for Teacher Li?
+? 等李老师的十分钟，林安觉得怎么样？|How did Alex find the ten minutes waiting for Professor Li?
 + 比他想的有意思|More interesting than he expected
 - 非常着急|Very frustrating
 - 浪费时间|A waste of time

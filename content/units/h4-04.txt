@@ -97,7 +97,7 @@ Alex presents the survey results to the whole company. He has practiced eight ti
 - 笑话不好笑，下次别讲了|The joke wasn't funny and should go
 = She even tells Alex to keep the joke: 笑话留着，下次还可以用.
 ## natural
-下面我开始我的报告。|那我就开始了。|Right, I'll make a start.|Less stiff than announcing "my report". In a formal hall, 下面由我来介绍一下…… is also good.
+下面我开始我的报告。|那我就开始了。|Right, I'll make a start.|Less stiff than announcing "my report." In a formal hall, 下面由我来介绍一下…… is also good.
 我忘记了我要说什么。|哎，我说到哪儿了？|Now, where was I?|Said lightly, it turns a blank moment into a normal one.
 你的问题很好，我不知道答案。|这个问题我得回去查一下，明天给您答复。|I'll have to look into that and get back to you tomorrow.|More useful than 不知道, as long as you really do answer the next day.
 ## fix
@@ -112,7 +112,7 @@ Can you give me an example?|你能给我举个例子吗？/ 你能举个例子�
 The number of customers has increased to three hundred.|顾客增加到了三百个。/ 顾客的人数增加到了三百。/ 顾客人数增加到了三百人。/ 顾客增加到三百人了。/ 顾客数量增加到了三百。/ 顾客数量增加到了三百人。
 This hotel really is very convenient.|这家宾馆确实很方便。/ 这个宾馆确实很方便。/ 这家酒店确实很方便。
 ## culture
-Being modest about it|You'll often hear a Chinese presenter open with 讲得不好的地方，请大家多多指教, roughly "please correct me wherever I go wrong". It is a courtesy, not a confession, and nobody will take it as proof that you're unprepared. Younger presenters and people in start-ups may skip it. What tends to go down badly is apologizing again and again in the middle. One polite line at the start and a clear 谢谢大家 at the end are enough.
+Being modest about it|You'll often hear a Chinese presenter open with 讲得不好的地方，请大家多多指教, roughly "please correct me wherever I go wrong." It is a courtesy, not a confession, and nobody will take it as proof that you're unprepared. Younger presenters and people in start-ups may skip it. What tends to go down badly is apologizing again and again in the middle. One polite line at the start and a clear 谢谢大家 at the end are enough.
 ## speak
 Open a two-minute presentation on how students at your university use their phones. Greet the audience, say how many parts there are, and give one figure and one example.|大家好，今天我想介绍一下大学生用手机的情况。我的报告分为两个部分：什么时候用，用来做什么。根据一项调查，百分之八十的学生起床以后第一件事就是看手机。举个例子，我的室友连刷牙的时候都在看视频。
 ## write

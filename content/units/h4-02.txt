@@ -27,7 +27,7 @@ Saturday at a shopping mall in 徐家汇. Marketing is short of people, so Alex 
 少量|shǎoliàng|adj|a small amount of|菜里放少量的糖，味道会更好。|A little sugar in the dish will make it taste better.|少量的水, 少量喝酒
 填写|tiánxiě|v|to fill in (a form)|请在这里填写您的姓名和手机号码。|Please fill in your name and phone number here.|填写表格, 填写地址, 认真填写
 表格|biǎogé|n|form; table|这张表格太长了，我填了半个小时。|This form is so long that it took me half an hour.|填表格, 一张表格, 做表格
-性别|xìngbié|n|sex; gender|“性别”后面写“男”或者“女”就行。|After "sex", just write "male" or "female".|性别不同, 填写性别
+性别|xìngbié|n|sex; gender|“性别”后面写“男”或者“女”就行。|After "sex," just write "male" or "female."|性别不同, 填写性别
 年龄|niánlíng|n|age|这个游戏适合各种年龄的人。|This game suits people of all ages.|年龄大, 平均年龄, 年龄不到
 男士|nánshì|n|gentleman; men (polite)|男士的衬衫在三楼，女士的在二楼。|Men's shirts are on the third floor, women's on the second.|这位男士, 男士衬衫, 男士皮鞋
 女性|nǚxìng|n|woman; female|我们公司百分之六十的经理是女性。|Sixty percent of the managers at our company are women.|职业女性, 女性顾客, 中年女性
@@ -60,14 +60,14 @@ Saturday at a shopping mall in 徐家汇. Marketing is short of people, so Alex 
 林安: 那您觉得一个好的保温杯多少钱合适？|And how much do you think is right for a good one?
 小伙子: 八十块左右吧。超过一百，我就不买了。|Around eighty, I suppose. Over a hundred and I wouldn't buy it.
 林安: 颜色呢？您喜欢什么颜色？|And the color? What colors do you like?
-小伙子: 什么颜色都行，主要是要好洗！我妈的那些杯子，我的手都放不进去。|Any color. The main thing is that it's easy to wash. I can't even get my hand into my mom's cups.
+小伙子: 什么颜色都行，最重要的是好洗！我妈的那些杯子，我的手都放不进去。|Any color. The most important thing is that it's easy to wash. I can't even get my hand into my mom's cups.
 旁白: 到了下午五点左右，箱子里只剩下十来双筷子了。|By around five in the afternoon there are only ten or so pairs of chopsticks left in the box.
 刘杰: 数一下，今天一共收了多少张表格？|Count them up. How many forms have we got today?
 林安: 二百零四张！女性一百三十六个，正好是三分之二。|Two hundred and four! A hundred and thirty-six women: exactly two thirds.
 刘杰: 女顾客是男顾客的两倍，跟我估计的差不多。价格呢？|Twice as many women as men, about what I figured. And the price?
 林安: 百分之六十的人说一百块以内。不过最重要的是这个问题：“您买杯子的时候，最关心什么？”|Sixty percent said under a hundred. But this is the most important question: "What matters most to you when you buy a cup?"
 刘杰: 肯定是颜色好看。市场部开会的时候一直这么说。|Must be a nice color. That's what marketing kept saying in the meeting.
-林安: 不对，一半以上的人选了“好洗”，选颜色的还不到五分之一。|Wrong. More than half chose "easy to wash". Fewer than a fifth chose the color.
+林安: 不对，一半以上的人选了“好洗”，选颜色的还不到五分之一。|Wrong. More than half chose "easy to wash." Fewer than a fifth chose the color.
 刘杰: 真的？……这个数字，周经理一定会喜欢。|Really? … Manager Zhou is going to love that number.
 林安: 刘杰，我还有一个数字：今天拒绝我的有七十来个人。|Liu Jie, I've got one more number: seventy-odd people turned me down today.
 刘杰: 那也说明，愿意回答你的，差不多是拒绝你的三倍。走，我请你吃饭！|Which also means that nearly three times as many said yes. Come on, dinner's on me!
@@ -99,13 +99,13 @@ Saturday at a shopping mall in 徐家汇. Marketing is short of people, so Alex 
 = 204 answers against seventy-odd refusals is close to three to one. He is looking on the bright side.
 ## natural
 请问您的年龄是多少？|方便问一下您的年龄吗？|Would you mind telling me your age?|方便……吗 lets a stranger say no without embarrassment.
-大约三十个人左右。|三十来个人吧。|Thirty or so.|来 after a round number is the everyday way to say "or so". Don't stack 大约 and 左右.
+大约三十个人左右。|三十来个人吧。|Thirty or so.|来 after a round number is the everyday way to say "or so." Don't stack 大约 and 左右.
 百分之五十的人喜欢蓝色。|一半人都喜欢蓝的。|Half of them like the blue one.|In conversation people reach for 一半, 一大半 or 三分之一 rather than exact percentages.
 ## fix
 这个杯子左右八十块。|这个杯子八十块左右。|左右 goes after the number. 大约 goes before it.
 我们问了二十个来人。|我们问了二十来个人。|来 goes right after the round number, before the measure word.
 百分之六十人选了蓝色。|百分之六十的人选了蓝色。|Link the fraction to the noun with 的.
-女顾客比男顾客多两倍，男的一百，女的二百。|女顾客是男顾客的两倍。/ 女顾客比男顾客多一倍。|是……的两倍 is "twice as many". 多两倍 would mean three times as many.
+女顾客比男顾客多两倍，男的一百，女的二百。|女顾客是男顾客的两倍。/ 女顾客比男顾客多一倍。|是……的两倍 is "twice as many." 多两倍 would mean three times as many.
 ## translate
 About a third of the customers are students.|大约三分之一的顾客是学生。/ 顾客里大约三分之一是学生。/ 三分之一左右的顾客是学生。/ 大约有三分之一的顾客是学生。
 It costs around fifty yuan.|五十块左右。/ 大约五十块。/ 大约要五十块。/ 要五十块左右。
@@ -125,11 +125,11 @@ title: 二百零四个人和他们的杯子|204 people and their cups|survey rep
 调查地点：市区一家购物中心的一层|Place: first floor of a shopping center in the city
 调查人数：二百零四人，女性一百三十六人，男性六十八人|People surveyed: 204 (136 women, 68 men)
 一、谁在用保温杯？|1. Who uses a thermos?
-大约四分之三的人家里有保温杯，可是每天都用的不到一半。中年顾客用得最多，百分之八十的人说自己“基本上每天都用”。二十五岁以下的青年用得最少，不过，他们当中有三分之一的人表示“如果样子好看，我会买”。|About three quarters have a thermos at home, but fewer than half use one every day. Middle-aged customers use them most: 80% say they do so "basically every day". Under-25s use them least, yet a third of them say "I'd buy one if it looked good".
+大约四分之三的人家里有保温杯，可是每天都用的不到一半。中年顾客用得最多，百分之八十的人说自己“基本上每天都用”。二十五岁以下的青年用得最少，不过，他们当中有三分之一的人表示“如果样子好看，我会买”。|About three quarters have a thermos at home, but fewer than half use one every day. Middle-aged customers use them most: 80% say they do so "basically every day." Under-25s use them least, yet a third of them say "I'd buy one if it looked good."
 二、多少钱合适？|2. What's the right price?
 百分之六十的人希望价格在一百块以内，百分之二十五的人能接受一百到一百五。愿意花高价的人很少，二百块以上的，二百零四个人里只有九个。有意思的是，价格也不能太低。一位女士说：“低于三十块的，我不敢买，怕不安全。”|60% want to pay no more than a hundred yuan, and 25% would accept 100 to 150. Very few are willing to pay a high price: only nine out of 204 would go above 200. Interestingly, the price can't be too low either. One woman said: "I wouldn't dare buy one for under thirty. I'd worry it wasn't safe."
 三、最关心什么？|3. What matters most?
-选“好洗”的人最多，达到百分之五十四；第二是“保温时间长”，百分之二十三；选“颜色”的只有百分之十八。选“好洗”的人数是选“颜色”的三倍。|"Easy to wash" came top, at 54%. "Stays warm for a long time" came second, at 23%. Only 18% chose "color". Three times as many people chose "easy to wash" as "color".
+选“好洗”的人最多，达到百分之五十四；第二是“保温时间长”，百分之二十三；选“颜色”的只有百分之十八。选“好洗”的人数是选“颜色”的三倍。|"Easy to wash" came top, at 54%. "Stays warm for a long time" came second, at 23%. Only 18% chose "color." Three times as many people chose "easy to wash" as "color."
 四、顾客说的话|4. In their words
 “我洗杯子要用三种东西，还是洗不干净。”（男，二十来岁）|"I need three different things to wash mine and it still isn't clean." (Man, twenties)
 “我买过五个，丢了四个。能不能写上我的名字？”（女，四十岁左右）|"I've bought five and lost four. Could you put my name on it?" (Woman, about forty)

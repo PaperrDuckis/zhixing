@@ -7,7 +7,7 @@ Tell a firm "no" from a polite one
 ## words
 意见|yìjiàn|n|opinion; complaint|大家对食堂有很多意见，尤其是价格。|Everyone has a lot of complaints about the cafeteria, especially the prices.|提意见, 有意见, 听听你的意见
 尽管|jǐnguǎn|conj|although; even though|尽管外面很冷，他还是每天出去跑步。|Although it's cold out, he still goes running every day.|尽管……还是……, 尽管很累
-然而|ránér|conj|however (written)|他准备了一年，然而考试那天却生病了。|He prepared for a year. However, on the day of the exam he got sick.|然而事实上, 然而没有人知道
+然而|rán'ér|conj|however (written)|他准备了一年，然而考试那天却生病了。|He prepared for a year. However, on the day of the exam he got sick.|然而事实上, 然而没有人知道
 却|què|adv|but; yet (after the subject)|我叫他早点儿来，他却十点才到。|I told him to come early, yet he didn't show up till ten.|却没有, 却不知道, 却忘了
 不过|bùguò|conj|but; though (softer than 但是)|这家店有点儿远，不过味道是真好。|This place is a bit far, but the food really is good.|不过没关系, 不过还可以
 看法|kànfǎ|n|view; way of seeing something|你对大学生打工有什么看法？|What do you think about students having part-time jobs?|不同的看法, 说说看法, 看法一样
@@ -56,7 +56,7 @@ Tell a firm "no" from a polite one
 周经理: ……我知道了。今天先到这儿。|… Noted. That's all for today.
 刘杰: 林安，你真勇敢。上次敢这么说的人，现在在别的公司上班。|Alex, that was brave. The last person who dared talk like that works at another company now.
 林安: 可是她问我们有没有意见啊！在美国，大家都是直接说的。|But she asked if we had comments! In the US people just say it.
-刘杰: 问题不是你有意见，是你的态度。你说“太无聊了”，她听到的是“你没有想法”。|The problem isn't that you had an opinion, it's how you put it. You said "so boring". What she heard was "you have no ideas".
+刘杰: 问题不是你有意见，是你的态度。你说“太无聊了”，她听到的是“你没有想法”。|The problem isn't that you had an opinion, it's how you put it. You said "so boring." What she heard was "you have no ideas."
 林安: 那我怎么办？尽管她是经理，我却真的觉得她错了。|Then what do I do? She may be the manager, but I really do think she's wrong.
 刘杰: 那就别在大家面前说，去她办公室说。先说她对的地方，再说你担心的事，最后给一个建议。|Then don't say it in front of everybody. Go to her office. Start with what she got right, then say what worries you, and finish with a suggestion.
 旁白: 下午四点，林安敲了敲周经理的门。|At four in the afternoon Alex knocks on Manager Zhou's door.
@@ -121,7 +121,7 @@ title: 该不该当面反对老板？|Should you disagree with your boss face to
 提问|The question
 工作半年了，上周开会的时候，老板的想法明显有问题，可是没有一个人说话。我想说，却不敢。回家以后越想越难受。尽管我是新人，但是我也想把事情做好。如果是你，你会当面说吗？|I've been working for six months. In a meeting last week my boss's idea clearly had a problem, but not one person spoke up. I wanted to, but didn't dare. The more I thought about it at home, the worse I felt. I may be new, but I want things to go well too. If it were you, would you say it to his face?
 回答一（三百二十人同意）|Answer 1 (320 agree)
-我当了十年经理，说说我的看法。我不怕别人反对我，我讨厌的是会上大家都点头，会后却到处说我错了。不过，方法很重要。请别说“这样不行”，说“这样做，会不会出现某某问题？”意思相同，听的人感觉却完全不一样。|I've been a manager for ten years, so here's my view. I'm not afraid of being disagreed with. What I hate is when everyone nods in the meeting and then goes around afterward saying I'm wrong. But how you do it matters. Please don't say "this won't work". Say "if we do it this way, might such-and-such happen?" It means the same, but feels completely different to the person listening.
+我当了十年经理，说说我的看法。我不怕别人反对我，我讨厌的是会上大家都点头，会后却到处说我错了。不过，方法很重要。请别说“这样不行”，说“这样做，会不会出现某某问题？”意思相同，听的人感觉却完全不一样。|I've been a manager for ten years, so here's my view. I'm not afraid of being disagreed with. What I hate is when everyone nods in the meeting and then goes around afterward saying I'm wrong. But how you do it matters. Please don't say "this won't work." Say "if we do it this way, might such-and-such happen?" It means the same, but feels completely different to the person listening.
 回答二（二百零五人同意）|Answer 2 (205 agree)
 我的意见正好相反。要是公司真的尊重员工，就应该谁都能直接说。我以前的公司很“客气”，有问题没人敢提，结果去年关门了。现在的公司每次开会都有一个人专门负责提反对意见，这个月是我，下个月是他。这样，反对就不是对人，而是工作的一部分。|I think just the opposite. If a company really respects its staff, anyone should be able to speak up directly. My last company was very "polite": nobody dared mention problems, and it closed down last year. In my present company, someone at every meeting is given the job of raising objections: me this month, someone else next month. That way an objection isn't aimed at a person, it's part of the work.
 回答三（九十八人同意）|Answer 3 (98 agree)

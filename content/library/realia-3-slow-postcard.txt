@@ -1,0 +1,39 @@
+## goals
+Read a handwritten postcard from a traveler
+## scene
+A postcard has just arrived for a boy called 乐乐. The picture side shows a line of camels. His grandmother wrote it ten days ago.
+## words
+明信片|míngxìnpiàn|n|postcard|我每到一个城市都买一张明信片。|I buy a postcard in every city I go to.|一张明信片, 写明信片
+敦煌|Dūnhuáng|n|Dunhuang, a desert town in northwest China|从上海去敦煌，坐飞机要四个多小时。|It takes more than four hours to fly from Shanghai to Dunhuang.|去敦煌旅游
+骆驼|luòtuo|n|camel|骆驼可以很多天不喝水。|A camel can go many days without water.|骑骆驼, 一只骆驼
+邮局|yóujú|n|post office|邮局五点关门，快走吧。|The post office closes at five. Let's hurry.|去邮局
+葡萄干|pútáogān|n|raisins|西北的葡萄干特别甜。|Raisins from the northwest are really sweet.|一包葡萄干
+臭|chòu|adj|smelly|你的鞋太臭了，放到外边去！|Your shoes stink. Put them outside!|很臭, 臭不臭
+## reading
+title: 奶奶从敦煌写来的|From Grandma in Dunhuang|postcard
+乐乐：你好！奶奶现在坐在敦煌的一个小邮局里，给你写这张明信片。|Hello, Lele! Grandma's sitting in a little post office in Dunhuang, writing you this postcard.
+这里白天三十度，晚上要穿大衣。山是沙子的，黄黄的，天特别蓝。|It's thirty degrees here during the day, and at night you need a coat. The mountains are made of sand, all yellow, and the sky is so blue.
+昨天我骑骆驼了。它突然站起来的时候，我叫得很大声，大家都笑了。|I rode a camel yesterday. When it suddenly stood up I screamed, and everyone laughed.
+你爷爷没笑。他说他一点儿也不怕，可是下来以后，他的腿十分钟都站不直。|Your grandpa didn't laugh. He says he wasn't the least bit scared, but once he got down it was ten minutes before he could stand up straight.
+邮局的人说，明信片要走十天。我们星期五就坐飞机回家了。|The man at the post office says the card will take ten days. We're flying home on Friday.
+所以你看到这些字的时候，我可能就坐在你旁边。|So by the time you see these words, I may be sitting right next to you.
+那你现在就看着我，问一句：“奶奶，骆驼臭不臭？”|If I am, look at me right now and ask, "Grandma, do camels smell?"
+这个问题我等了好几天了。|I've been waiting days for that question.
+还有，我给你买了一大包葡萄干。先别告诉你妈妈，她总说你的牙不好。|Also, I bought you a big bag of raisins. Don't tell your mom yet. She's always saying your teeth are bad.
+爱你的奶奶|Love, Grandma
+## readcheck
+? 乐乐收到明信片的时候，奶奶可能在哪儿？|Where is Grandma probably when Lele gets the card?
+- 在敦煌|In Dunhuang
++ 已经回到家了|Already back home
+- 在飞机上|On the plane
+= The card takes ten days and they fly home on Friday: 我可能就坐在你旁边.
+? 爷爷骑骆驼的时候怎么样？|How was Grandpa when he rode the camel?
+- 他觉得很没意思|He was bored
+- 他笑得很大声|He laughed out loud
++ 他也很害怕，但是没说|He was scared too, but didn't say so
+= He says he wasn't afraid, but 他的腿十分钟都站不直.
+? 奶奶让乐乐做什么？|What does Grandma ask Lele to do?
++ 问她一个关于骆驼的问题|Ask her a question about camels
+- 给她写一张明信片|Write her a postcard
+- 把葡萄干给妈妈|Give the raisins to his mom
+= 你现在就看着我，问一句：“奶奶，骆驼臭不臭？” The raisins are a secret from Mom.

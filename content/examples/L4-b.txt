@@ -173,7 +173,7 @@
 气候|这里的气候很适合种茶。|The climate here is ideal for growing tea.
 气候|刚来的时候，我不太习惯南方潮湿的气候。|When I first came, I wasn't really used to the damp climate of the south.
 期末|期末到了，图书馆里连一个空座位都没有。|It's the end of the semester, and there isn't a single free seat in the library.
-期末|李老师说，期末成绩下星期一出来。|Teacher Li says the final grades will be out next Monday.
+期末|李老师说，期末成绩下星期一出来。|Professor Li says the final grades will be out next Monday.
 琴|家里的琴很久没人弹，音都不准了。|Nobody has played the piano at home for so long that it's out of tune.
 琴|这把琴是她爷爷留下来的，声音特别好听。|This instrument was left to her by her grandfather, and it sounds beautiful.
 轻|这台笔记本电脑很轻，出差带着正好。|This laptop is very light, just right for business trips.
@@ -784,7 +784,7 @@
 优点|面试时，别光说优点，也要说说缺点。|In an interview, don't just talk about your strengths. Mention your weaknesses too.
 友好|这只狗看着大，其实对人很友好。|This dog looks big, but he's actually very friendly.
 友好|两个城市的友好关系已经有三十多年了。|The two cities have had friendly ties for more than thirty years.
-幽默|李老师很幽默，不过他自己从来不笑。|Teacher Li is very funny, though he never laughs himself.
+幽默|李老师很幽默，不过他自己从来不笑。|Professor Li is very funny, though he never laughs himself.
 幽默|用幽默的方式批评人，对方更容易接受。|People take criticism better when it's delivered with humor.
 尤其|我喜欢吃辣的，尤其是成都火锅。|I love spicy food, especially Chengdu hot pot.
 尤其|晚上开车要小心，尤其是下雨的时候。|Be careful driving at night, especially when it's raining.

@@ -79,7 +79,7 @@ Forty sample cups reach a café owner in pieces. She phones 新月家居, and th
 - 她想知道是谁弄破的|She wants to know who broke them
 - 她觉得可能是自己弄破的|She thinks she may have broken them
 + 她觉得林安在怀疑她|She thinks Alex suspects her
-= 难道…吗 isn't a real question. It means "of course I didn't". Asking about the box sounded like blame.
+= 难道…吗 isn't a real question. It means "of course I didn't." Asking about the box sounded like blame.
 ? 后来，林安先做了什么？|What did Alex deal with first?
 + 先解决明天要用的杯子|The cups she needs tomorrow
 - 先找是谁的错|Whose fault it was

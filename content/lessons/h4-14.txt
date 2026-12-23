@@ -1,6 +1,6 @@
 ## a
-scene: A few days before the talk, Alex asks Teacher Li about something he has wondered about for a long time.
-林安: 李老师，我下周去雨欣的学院谈师生关系，想先问您一个问题。|Teacher Li, next week I'm giving a talk about teachers and students at Yuxin's school. I'd like to ask you something first.
+scene: A few days before the talk, Alex asks Professor Li about something he has wondered about for a long time.
+林安: 李老师，我下周去雨欣的学院谈师生关系，想先问您一个问题。|Professor Li, next week I'm giving a talk about teachers and students at Yuxin's school. I'd like to ask you something first.
 李老师: 问吧。是语法的问题，还是功课的问题？|Go ahead. Is it about grammar or about homework?
 林安: 都不是。跟美国相比，这儿的学生为什么从来不叫老师的名字？|Neither. Compared with the US, why do students here never call teachers by their names?
 李老师: 你想叫我的名字？|You want to call me by my name?
@@ -8,11 +8,11 @@ scene: A few days before the talk, Alex asks Teacher Li about something he has w
 李老师: 你可以试试。|You could try.
 林安: ……我不敢。|… I don't dare.
 李老师: 你看，这就是区别。|There you are. That's the difference.
-林安: 老师，说实话，我上了快两年您的课，还不知道您叫什么名字。|To be honest, Teacher Li, I've been in your class for almost two years and I still don't know your first name.
+林安: 老师，说实话，我上了快两年您的课，还不知道您叫什么名字。|To be honest, Professor Li, I've been in your class for almost two years and I still don't know your first name.
 李老师: 第一节课，我写在黑板上了。|I wrote it on the board in the first class.
 林安: 那天我既紧张又困，什么都没记住。|I was both nervous and sleepy that day. I didn't remember a thing.
 李老师: 课程表上也有。来问我，不如自己去查。这也是教育。|It's on the course schedule too. Looking it up yourself is better than asking me. That's education too.
-? 林安想问李老师什么？|What does Alex ask Teacher Li about?
+? 林安想问李老师什么？|What does Alex ask Professor Li about?
 - 一个语法问题|A grammar point
 - 怎么准备功课|How to do his homework
 + 学生为什么不叫老师的名字|Why students don't use teachers' names
@@ -22,8 +22,8 @@ scene: A few days before the talk, Alex asks Teacher Li about something he has w
 - 叫了，老师很高兴|Yes, and the teacher is pleased
 - 叫了，可是叫错了|Yes, but he gets it wrong
 = 我不敢. And as it turns out, he doesn't know the name either.
-? 林安要怎么知道李老师的名字？|How will Alex find out Teacher Li's name?
-- 李老师写给他|Teacher Li writes it down for him
+? 林安要怎么知道李老师的名字？|How will Alex find out Professor Li's name?
+- 李老师写给他|Professor Li writes it down for him
 + 自己去看课程表|By checking the course schedule himself
 - 去问陈雨欣|By asking Chen Yuxin
 = 课程表上也有。来问我，不如自己去查.

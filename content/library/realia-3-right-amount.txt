@@ -1,0 +1,44 @@
+## goals
+Follow a home recipe, step by step
+Ask about the part nobody explains
+## scene
+小雪 lives alone for the first time and wants to cook her mother's noodles. Her mother types the recipe on WeChat.
+## words
+西红柿|xīhóngshì|n|tomato|西红柿一块五一斤，买两斤吧。|Tomatoes are one-fifty a jin. Let's get two jin.|两个西红柿, 西红柿汤
+盐|yán|n|salt|这个汤忘了放盐。|Somebody forgot to put salt in this soup.|放盐, 一点儿盐
+适量|shìliàng|adj|the right amount (recipe word that never says how much)|菜单上写着“糖适量”，那是几勺？|The recipe says "sugar, the right amount." How many spoonfuls is that?|盐适量, 适量的水
+锅|guō|n|pot; pan; wok|锅里还有面，你自己拿。|There are more noodles in the pot. Help yourself.|一口锅, 放进锅里
+炒|chǎo|v|to stir-fry|鸡蛋炒一分钟就好了。|The eggs only need a minute in the pan.|炒鸡蛋, 炒菜
+油|yóu|n|oil|油太多了，不健康。|That's too much oil. It isn't healthy.|放油, 少放油
+## reading
+title: 妈妈的西红柿鸡蛋面|Mom's tomato and egg noodles|recipe in a chat
+妈妈：西红柿两个，鸡蛋三个，面条儿一个人的，盐适量。|Mom: Two tomatoes, three eggs, noodles for one, salt: the right amount.
+小雪：适量是多少？|Xiaoxue: How much is the right amount?
+妈妈：就是不多也不少。|Mom: Not too much and not too little.
+妈妈：第一步，鸡蛋里放一点儿盐，用筷子打一分钟。|Mom: Step one: put a little salt in the eggs and beat them with chopsticks for a minute.
+妈妈：第二步，锅热了再放油，炒鸡蛋。炒好马上拿出来，别留在锅里。|Mom: Step two: get the pan hot, then add the oil and fry the eggs. Take them out as soon as they're done. Don't leave them in the pan.
+妈妈：第三步，炒西红柿，炒软了，加两碗水。|Mom: Step three: fry the tomatoes until they're soft, then add two bowls of water.
+小雪：我的碗是你买的那个，比我的头还大。|Xiaoxue: My bowl's the one you bought me. It's bigger than my head.
+妈妈：那就一碗。水开了放面条儿，五分钟以后，再把鸡蛋放回去。|Mom: Then one bowl. When the water boils, put the noodles in. After five minutes, put the eggs back.
+小雪：做好了！看起来跟你做的一样，可是没有味道。|Xiaoxue: Done! It looks just like yours, but it doesn't taste of anything.
+妈妈：你放盐了吗？|Mom: Did you add salt?
+小雪：放了，鸡蛋里。|Xiaoxue: Yes, in the eggs.
+妈妈：汤里呢？|Mom: And in the soup?
+小雪：你没说汤里也要放！|Xiaoxue: You never said the soup needed it too!
+妈妈：我第一句就说了：适量。|Mom: I said it in the very first line: the right amount.
+## readcheck
+? 鸡蛋什么时候放回锅里？|When do the eggs go back into the pot?
+- 炒西红柿以前|Before the tomatoes are fried
+- 加水的时候|When the water goes in
++ 面条儿放进去五分钟以后|Five minutes after the noodles go in
+= 水开了放面条儿，五分钟以后，再把鸡蛋放回去.
+? 小雪为什么只加一碗水？|Why does Xiaoxue add only one bowl of water?
++ 她的碗特别大|Her bowl is huge
+- 她喜欢汤少一点儿|She likes less soup
+- 她只做一个人的面|She's cooking for one
+= Her bowl is 比我的头还大, so Mom says 那就一碗.
+? 面为什么没有味道？|Why don't the noodles taste of anything?
+- 西红柿不新鲜|The tomatoes weren't fresh
++ 汤里没有放盐|There was no salt in the soup
+- 鸡蛋里忘了放盐|She forgot to salt the eggs
+= She salted the eggs but not the soup: 你没说汤里也要放！

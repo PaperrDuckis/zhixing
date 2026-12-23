@@ -52,7 +52,7 @@ Mid-September, just before the Mid-Autumn Festival. Alex flies back to Chicago i
 陈雨欣: 我先说一个好消息。晚报给我打电话了，下个星期一就上班。|I have some good news first. The evening paper called. I start next Monday.
 王浩: 真的？！陈记者！以后写我的时候，把我写瘦一点儿。|Really?! Reporter Chen! When you write about me, make me a little thinner.
 李老师: 我也有一个礼物，不值钱。你们猜是什么。|I have a gift, too. It isn't worth anything. Guess what it is.
-旁白: 李老师从背包里拿出一张旧试卷，上面都是红色的字。|From his backpack Teacher Li takes out an old test paper covered in red ink.
+旁白: 李老师从背包里拿出一张旧试卷，上面都是红色的字。|From his backpack Professor Li takes out an old test paper covered in red ink.
 林安: 这是……我第一次期中考试的作文！您还留着呢？|That's… my first midterm essay! You still have it?
 李老师: 题目是《我的中国朋友》。你写：“我有一个中国朋友，他很好吃。”|The title was "My Chinese Friend." You wrote: "I have a Chinese friend. He is delicious."
 旁白: 所有的人都笑得直不起腰，王浩笑得最厉害。|Everyone doubles over laughing, Wang Hao most of all.
@@ -71,7 +71,7 @@ Mid-September, just before the Mid-Autumn Festival. Alex flies back to Chicago i
 + 她要请大家吃饭|She's having everyone over for dinner
 - 菜都卖完了|The food's sold out
 = The sign says 家里吃饭: she counts them all as family.
-? 李老师送的礼物是什么？|What is Teacher Li's gift?
+? 李老师送的礼物是什么？|What is Professor Li's gift?
 - 一本作文书|A book of essays
 - 一支红笔|A red pen
 + 林安以前的一篇作文|An old essay of Alex's
@@ -113,7 +113,7 @@ Give a one-minute toast at your own farewell dinner. Thank one person for someth
 ## write
 Write a card to someone who taught you something. Mention one small moment they may have forgotten.|张老师：您可能不记得了。有一次我把试题答得乱七八糟，下课后您没有批评我，只是问我：“昨天睡了几个小时？”从那以后，我再也没有因为怕错而不敢举手。感谢您。祝您暑假愉快！
 ## reading
-title: 李老师的一封信|A letter from Teacher Li|letter
+title: 李老师的一封信|A letter from Professor Li|letter
 林安：|Dear Alex,
 有些话，饭桌上太吵，说不清楚，所以写下来。你可以在飞机上看。看不懂的字，请不要查，先猜。|There are things I couldn't say properly at dinner. It was too noisy. So I'm writing them down. You can read this on the plane. If there's a character you don't know, please don't look it up. Guess first.
 第一次上课，我问你为什么学汉语。你站起来，背了一段准备好的话，每个字都对，每个声调也都对，可是我不记得你说了什么。第二个星期，你在走廊里跟王浩吵架，为了一双袜子，错了十几个地方，我却听得清清楚楚。那天我在本子上写：“这个学生会学好的。”|In our first class I asked why you were learning Chinese. You stood up and recited something you'd prepared. Every word was right and every tone was right, and I don't remember a thing you said. The next week you had an argument with Wang Hao in the hallway about a pair of socks. You made a dozen mistakes, and I understood you perfectly. That day I wrote in my notebook: "This student will do well."
@@ -122,7 +122,7 @@ title: 李老师的一封信|A letter from Teacher Li|letter
 你总担心回国以后会忘。会的。即使你每天练习，也会忘掉一些。不用怕。忘了的词像借出去的雨伞，你以为丢了，过一段日子，它自己又回来了。|You're always worrying that you'll forget it all once you go home. You will. Even if you practice every day, you'll lose some of it. Don't be afraid. Forgotten words are like umbrellas you've lent out. You think they're gone, and then one day they come back on their own.
 最后，我要改一改我自己的规定。以前我说：“先说，再说对。”现在你说对了，那么下一步是：说你自己的话。|Finally, I want to change my own rule. I used to say, "Speak first, then speak correctly." Now you can speak correctly. So the next step is: say things that are your own.
 下次见面，我请你喝茶。不过，还是别先看说明。|Next time we meet, the tea's on me. But the rule still stands: no reading the label first.
-李老师|Teacher Li
+李老师|Professor Li
 九月十三日|September 13
 ## readcheck
 ? 第一次上课，林安说得怎么样？|How did Alex do in the first class?
@@ -130,12 +130,12 @@ title: 李老师的一封信|A letter from Teacher Li|letter
 + 都对，可是老师没记住内容|It was all correct, but his teacher didn't remember what he said
 - 他什么也没说|He didn't say anything
 = 每个字都对……可是我不记得你说了什么.
-? 李老师为什么觉得林安会学好？|Why did Teacher Li think Alex would do well?
+? 李老师为什么觉得林安会学好？|Why did Professor Li think Alex would do well?
 + 他敢用汉语跟人吵架|He dared to argue with someone in Chinese
 - 他的声调很准|His tones were accurate
 - 他借给王浩袜子|He lent Wang Hao socks
 = Full of mistakes, but 我却听得清清楚楚: he had something real to say.
-? 李老师觉得考试怎么样？|What does Teacher Li think of exams?
+? 李老师觉得考试怎么样？|What does Professor Li think of exams?
 - 完全没有用|They're completely useless
 - 比练习更重要|They matter more than practice
 + 有用，可是有很多东西考不出来|They're useful, but there's a lot they can't test

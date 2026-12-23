@@ -84,7 +84,7 @@ Seven in the evening at the tea shop. One phone, one lamp, eleven viewers. 陈�
 + 让茶叶的香味出来|To bring out the fragrance
 - 第一杯太贵了|The first cup is too expensive
 - 给客人洗杯子|To wash the guests' cups
-= 第一杯是给茶叶“洗澡”的，好把香味叫醒. Here 好 means "so as to".
+= 第一杯是给茶叶“洗澡”的，好把香味叫醒. Here 好 means "so as to."
 ? 陈叔叔觉得应该怎么买茶？|How does Uncle Chen say you should buy tea?
 - 看盒子漂亮不漂亮|See how pretty the box is
 - 买最贵的|Buy the most expensive
@@ -119,10 +119,10 @@ A friend's first video got only twenty views and she wants to quit. Send her an 
 ## reading
 title: 二两红茶，一条老街|Two liang of black tea, one old street|magazine article
 作者：陈雨欣|By Chen Yuxin
-虹口的一条老街上，有一家三十平方米的茶叶店。店名是“陈家茶店”，可是街上的人都叫它“老陈那儿”。老陈是我父亲。|On an old street in Hongkou there's a tea shop of thirty square meters. The sign says "Chen Family Tea Shop", but people on the street just call it "Lao Chen's". Lao Chen is my father.
+虹口的一条老街上，有一家三十平方米的茶叶店。店名是“陈家茶店”，可是街上的人都叫它“老陈那儿”。老陈是我父亲。|On an old street in Hongkou there's a tea shop of thirty square meters. The sign says "Chen Family Tea Shop," but people on the street just call it "Lao Chen's." Lao Chen is my father.
 我小时候不喜欢这家店。别人的爸爸周末带孩子去公园，我的爸爸周末最忙。我在茶叶的香味里写作业，在客人的说话声里睡着。我告诉自己，长大以后要当记者，去很远的地方，写很大的事。|I didn't like the shop as a child. Other people's dads took them to the park on weekends; weekends were when mine was busiest. I did my homework in the smell of tea and fell asleep to the sound of customers talking. I told myself that when I grew up I'd be a journalist, go to faraway places and write about big things.
 今年五月，房东说房租要涨三分之一。父亲第一次对我说：“要不，关了吧。”他一边洗杯子一边说，说得很轻，像在说别人的事。那天晚上，我看见他一个人把店里的每张椅子都擦了一遍，擦到我小时候写作业的那张，他停了一会儿。|This May the landlord said the rent was going up by a third. For the first time my father said to me, "Maybe we should close." He was washing cups as he spoke, and he said it lightly, as if it were someone else's business. That evening I saw him, alone, wiping down every chair in the shop. When he came to the one where I used to do my homework, he paused.
-后来的事，有些读者可能已经在网上看到了。一个五十三岁的人，对着一部手机，从第一天的九个观众，讲到今天的两万多人。有人说他“一下就火了”。这话对，也不对。其实不是一下，是二十年。这二十年，他记得每一位客人爱喝什么，此外，还记得谁的孩子哪年考大学，谁的腿一下雨就疼。互联网没有改变他，只是让更多人听见了他说的话。|Some readers may already have seen online what happened next. A man of fifty-three, talking to a phone, went from nine viewers on the first day to over twenty thousand today. People say he "blew up overnight". That's true, and it isn't. It wasn't overnight. It took twenty years. In those years he remembered what every customer liked to drink. He also remembered whose child was taking the college entrance exam in which year, and whose leg ached when it rained. The internet didn't change him. It just let more people hear him.
+后来的事，有些读者可能已经在网上看到了。一个五十三岁的人，对着一部手机，从第一天的九个观众，讲到今天的两万多人。有人说他“一下就火了”。这话对，也不对。其实不是一下，是二十年。这二十年，他记得每一位客人爱喝什么，此外，还记得谁的孩子哪年考大学，谁的腿一下雨就疼。互联网没有改变他，只是让更多人听见了他说的话。|Some readers may already have seen online what happened next. A man of fifty-three, talking to a phone, went from nine viewers on the first day to over twenty thousand today. People say he "blew up overnight." That's true, and it isn't. It wasn't overnight. It took twenty years. In those years he remembered what every customer liked to drink. He also remembered whose child was taking the college entrance exam in which year, and whose leg ached when it rained. The internet didn't change him. It just let more people hear him.
 上个星期，一位老先生坐了两个小时的地铁来店里，甚至没买茶，只是想看看父亲是不是真的。父亲给他倒了一杯，两个人下了一下午棋。走的时候，他说：“你比手机里瘦。下个星期三，我还来。”|Last week an old gentleman spent two hours on the subway to come to the shop. He didn't even buy tea. He just wanted to see whether my father was real. Father poured him a cup and they played chess all afternoon. As he left he said, "You're thinner than on the phone. I'll be back next Wednesday."
 我一直想去很远的地方找故事。原来，最值得写的那个，一直坐在我家店里，等着我把茶喝完。|I'd always wanted to go far away to find stories. It turns out the one most worth writing had been sitting in our shop all along, waiting for me to finish my tea.
 ## readcheck
@@ -134,7 +134,7 @@ title: 二两红茶，一条老街|Two liang of black tea, one old street|magazi
 ? “不是一下，是二十年”是什么意思？|What does 不是一下，是二十年 mean?
 - 父亲直播了二十年|Her father has livestreamed for twenty years
 - 父亲花了二十年学用手机|It took him twenty years to learn to use a phone
-+ 大家喜欢他，是因为他一直很关心客人|People like him because he has always cared about people
++ 大家喜欢他，是因为他一直很关心客人|People like him because he has always cared about his customers
 = She lists what he has remembered about every customer over those years.
 ? 那位老先生为什么来店里？|Why did the old gentleman come to the shop?
 - 他要买很多茶叶|To buy a lot of tea

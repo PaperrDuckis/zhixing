@@ -910,3 +910,219 @@ hint: In a quality dispute, the side with the facts can afford to be polite. Num
 @end-good! 供应商: 行，我亲自来。你这个小伙子，讲道理。|Right, I'll come myself. You're a reasonable young man.|They find 338 chipped mugs in two days. The new ones arrive on day nine, each wrapped twice.
 @end-cold! 供应商: ……明白了。四个人，明天到。|...Understood. Four people, tomorrow.|The mugs are replaced on time. When you call in the spring about a rush order, he says he's very busy.
 @end-swallow! 供应商: 就是嘛！那尾款，这个星期能付吧？|There you go! So you can pay the balance this week, right?|Two weeks later the stores start sending mugs back. 周经理 asks when you first knew.
+
+# s-b3-delay
+title: 船晚了五天|The ship is five days late
+place: office
+cat: professional
+level: 4
+npc: 孟经理
+background: 2,400 gift sets for an American client should have sailed on October 12. A typhoon closed the port, and the ship now leaves on the 17th. 孟经理, who represents the client in Shanghai, doesn't know yet. The goods were due in Chicago on November 10, and the client's big sale begins on the 20th.
+goal: Tell her early and clearly, and give her a plan that she can pass on to the Americans.
+words: 台风|typhoon, 港口|port, 船期|sailing date, 空运|to ship by air, 促销|sale; promotion, 代理|agent
+hint: She has to explain this to someone else tonight. Give her the new date, the reason, the effect and the plan, in words she can forward.
+@start 孟经理: 喂，小林，你好！船今天开了吧？|Hello, Xiao Lin! The ship left today, right?
+> 孟经理，有件事得告诉您：船晚了五天，十七号才开。|Tell her there's something she needs to know: the ship's five days late and leaves on the 17th.|2|reason|Bad news in the first sentence, with a number and a date. Anyone who's been in business a while prefers this to a gentle fog.
+> 这个嘛……可能有一点儿小问题。|Say well... there may be a small problem.|0|small|You're trying to be gentle, but 可能, 一点儿 and 小 in one sentence make her more nervous than the truth would.
+> 应该开了吧，我再看看。|Say it should have, you'll check.|0|small|You know that it hasn't. Tomorrow she'll check for herself, and then there are two problems, the ship and you.
+@small 孟经理: 什么意思？到底开了没有？|What do you mean? Has it left or hasn't it?
+> 没有。因为台风，十七号才能开，晚五天。对不起，我应该直接说。|Say no: because of the typhoon it leaves on the 17th, five days late. Apologize for not saying so directly.|2|effect|到底 is a sign that her patience is running out. You answered, gave the reason and owned the fog. Good save.
+> 您别急，听我慢慢说。|Tell her not to worry, and let you explain slowly.|0|reason|您别急 nearly always makes people more anxious. Say the date first and then explain as slowly as you like.
+@reason 孟经理: 晚五天？你们为什么不早点儿发？|Five days late? Why didn't you ship earlier?
+> 这是台风，又不是我们的错。|Say it was a typhoon, it isn't your fault.|0|fault|True, and 又不是 makes it sound like a quarrel. She isn't asking who made the typhoon. She's asking what to tell her client.
+> 台风来了，港口关了四天，所有的船都停了。货我们九号就准备好了。|Say the typhoon closed the port for four days and stopped every ship, though the goods were ready on the 9th.|2|effect|A reason she can check, plus the one fact that shows you did your part. No complaint, no drama.
+> 对不起，对不起，都是我们不好。|Apologize over and over, and say it's all your fault.|1|effect|Kind, but it isn't true, and she may have to repeat it to a lawyer one day. Be sorry about the effect, not guilty of the weather.
+@fault 孟经理: 我没说是你们的错。可是美国那边一定会问我，我怎么说？|I didn't say it was. But the Americans are going to ask me, and what do I tell them?
+> 您可以说：台风让港口关了四天，货九号就准备好了，十七号的船已经订好。|Give her the words: the port was closed for four days, the goods were ready on the 9th, and space is booked on the 17th.|2|effect|Three facts she can translate word for word. You've gone from defending yourself to helping her.
+> 您就说是台风。|Tell her to just say it was a typhoon.|1|effect|It's a start. The Americans will want to know the new date, and whether it can slip again.
+@effect 孟经理: 那什么时候能到芝加哥？他们二十号开始促销啊！|So when will it get to Chicago? Their sale starts on the twentieth!
+> 十一月十五号左右。离促销还有五天，不过比原来紧。|Say around November 15: five days before the sale, but tighter than planned.|2|worry|You give the date, then the margin, and admit it's tight. She trusts the first two because of the third.
+> 来得及，来得及，您放心！|Say there's enough time, don't worry.|0|promise|How much time? She can't write "don't worry" in an email to Chicago. Give her the date and let her do the subtraction.
+> 不好说，得看天气。|Say it's hard to tell, it depends on the weather.|0|promise|Honest in a way, but it leaves her with nothing. Give your best date and say what could change it.
+@promise 孟经理: 我要的是日期，小林。你给我一个日期。|What I need is a date, Xiao Lin. Give me a date.
+> 十一月十五号左右，离促销还有五天。要是有变化，我当天就告诉您。|Around November 15, five days before the sale, and if anything changes, you'll tell her the same day.|2|worry|A date and a promise about news. You can't control the sea, but you can control how fast she hears about it.
+> 那就十五号，一定到！|Say the fifteenth, guaranteed!|0|worry|You can't guarantee a ship, a port and a train. If it comes on the 16th, she'll remember 一定.
+@worry 孟经理: 只有五天……万一再晚呢？他们三家大店，第一天没有货怎么行？|Only five days... And if it slips again? Three big stores can't be without stock on the first day!
+> 不会再晚了吧。|Say it surely won't be late again.|0|risk|吧 gave you away. She's asked what your plan is, and hope isn't one.
+> 我们可以先空运三百套，每家店一百套，二十号以前一定够第一天卖。|Offer to send 300 sets by air, a hundred for each store, so there's enough for the first day.|2|cost|You found the smallest thing that solves the biggest worry. 300 of 2,400 cost far less to fly than all of them.
+> 要不全部空运？|Suggest flying all of it.|1|cost|It would work, and it would cost more than the profit on the whole order. Ask what they really need on day one.
+@risk 孟经理: 我不能这么跟客户说。你们有没有第二个办法？|I can't tell the client that. Do you have a plan B?
+> 有。先空运三百套，三家店各一百套，第一天就不怕了。|Say yes: 300 sets by air, a hundred for each of the three stores, so the first day is safe.|2|cost|She asked for a second plan and you had one ready. Next time bring it up before she has to ask.
+> 我回去问问周经理。|Say you'll go and ask Manager Zhou.|1|cost|Fair, if you don't have the authority. But say when you'll be back: 半个小时以后给您回电话. She presses you for details.
+@cost 孟经理: 空运？那运费谁出？|By air? Who's paying for that?
+> 当然是客户出，又不是我们的错。|Say the client, of course, since it isn't your fault.|0|write|Legally you may well be right, and she'll remember 当然. If your boss hasn't decided, say so and give a time.
+> 这个我得先问周经理，今天五点以前给您答复。不管谁出，我先把位子订上。|Say you need to ask Manager Zhou and will answer by five, but you'll reserve the space now either way.|2|write|You don't promise money that isn't yours, and you don't lose a day over it. Reserving first is what makes it a real plan.
+> 我们出，没问题！|Say you'll pay, no problem!|0|write|Air freight for 300 sets might cost more than your monthly stipend many times over. Has 周经理 agreed? Exactly.
+@write 孟经理: 行，五点以前给我消息。美国那边，我今天晚上就得告诉他们。|All right, let me know by five. I have to tell the Americans tonight.
+> 辛苦您了，那就麻烦您跟他们解释一下。|Thank her for her trouble, and ask her to explain it to them.|1|end-ok|Polite, but now she has to write the whole thing herself, in English, from memory. You could make her evening much shorter.
+> 我现在写一份英文的说明：原因、新的日期、办法。您直接发给他们就行。|Offer to write an explanation in English now, with the reason, new dates and plan, so she can just forward it.|2|end-good|You're the one person in this chain who writes English like a native. She'll have it before dinner, and nothing will get lost on the way.
+> 能不能先别告诉他们？也许船能快一点儿。|Ask her not to tell them yet, since the ship might make up time.|0|end-hide|You're asking her to hide something from her own client. If it comes out, she loses her job and you lose the order.
+@end-good! 孟经理: 太好了，我就等你这个。小林，你要是早来两年就好了！|Wonderful, that's just what I needed. Xiao Lin, I wish you'd turned up two years ago!|The Americans answer in one line: "Thanks for the early warning." The 300 sets land on the 12th.
+@end-ok! 孟经理: 好吧，我来写。五点以前，别忘了啊。|All right, I'll write it. By five. Don't forget.|She writes it at eleven at night. Somewhere on the way to Chicago, "five days late" turns into "delayed by a storm, details unclear".
+@end-hide! 孟经理: 小林，这种话，我就当没听见。|Xiao Lin, I'm going to pretend I didn't hear that.|She calls 周经理 directly from now on. The client hears about the ship that evening, and about you as well.
+
+# s-b3-invoice
+title: 那笔钱什么时候到？|About that payment
+place: office
+cat: professional
+level: 4
+npc: 财务
+background: A client in Hangzhou owes 新月家居 46,800 yuan. It was due on November 30 and today is December 12. They're a good customer, so 周经理 wants the money and the friendship. You're calling their accounting department.
+goal: Get a firm payment date, find out what's holding things up, and stay on good terms.
+words: 货款|payment for goods, 发票|official invoice, 到期|to fall due, 签字|to sign, 催|to chase; to press, 快递单号|tracking number
+hint: The person who answers rarely caused the delay. Make it easy for her to find the invoice, and she'll be on your side.
+@start 财务: 你好，财务部。请问哪位？|Hello, accounting. Who's calling, please?
+> 你好，你们欠我们的钱什么时候还？|Ask when they're going to pay back what they owe you.|0|debt|欠……还 is how you talk about a friend who borrowed money. Between companies, say 那笔货款.
+> 您好，我是新月家居的林安。想跟您核对一笔货款，您现在方便吗？|Give your name and company, say you'd like to check a payment with her, and ask if it's a good time.|2|which|核对 means "check together". It leaves room for a mistake on either side, even though you know there isn't one on yours.
+> 您好，我是新月家居的，我没什么事，就是问候一下。|Say you're from Xinyue Home, and only calling to say hello.|0|hello|You're embarrassed about asking for money, so you're hiding the reason. She's busy, and nobody calls accounting to say hello.
+@debt 财务: 欠钱？您是哪家公司啊？说话客气一点儿。|Owe you? Which company is this? Mind your tone, please.
+> 对不起，是我没说清楚。我是新月家居的林安，想跟您核对一笔货款。|Apologize for not being clear, introduce yourself, and say you'd like to check a payment.|2|which|You start again and do it properly. She was annoyed by a word, not by you, and words can be changed.
+> 已经晚了十二天，我还要客气吗？|Say it's twelve days late, and ask if you still have to be polite.|0|which|Yes, especially then. She decides whether your invoice is on the top of the pile or at the bottom.
+@hello 财务: 哦……谢谢啊。那没事我就先忙了？|Oh... thanks. Well, if that's all, I'll get back to work?
+> 其实有一件事：想跟您核对一笔货款，四万六千八。|Say there is one thing: you'd like to check a payment of 46,800.|2|find|A bit clumsy, but it's out now. Asking for money that's due is ordinary work, and she does it herself every day.
+> 好，您忙，再见。|Say of course, and goodbye.|0|end-nothing|You now know that their accounting department is well. 周经理 will want to know about the 46,800.
+@which 财务: 哪一笔？我们这儿一个月有几百笔。|Which one? We have hundreds of payments a month.
+> 就是上个月那笔。|Say the one from last month.|0|find|Hundreds of payments, remember? Give her a number to type in and she'll have it in ten seconds.
+> 四万六千八，十一月三十号到期，发票号最后四位是三三零九。|Give the amount, the due date, and the last four digits of the invoice number.|2|lost|Everything that she needs to look it up, in the order she needs it. You've clearly done your homework.
+@find 财务: 您有发票号吗？没有号码，我找不到。|Do you have the invoice number? I can't find it without one.
+> 有，最后四位是三三零九，十一月三十号到期。|Say yes: it ends in 3309 and was due on November 30.|2|lost|Digit by digit, with the date to confirm. Before a call like this, put the number on your screen, not at the back of a drawer.
+> 您能不能按公司的名字找找？|Ask if she could search by company name.|1|lost|It works, and it takes her five minutes that she didn't plan to give you. The number was on your desk.
+@lost 财务: 三三零九……我们没收到这张发票啊。没有发票，付不了款。|3309... We never received this invoice. Without an invoice we can't pay.
+> 不可能，我们早就寄了！|Say impossible, you sent it long ago!|0|proof|You may be right, but 不可能 calls her a liar. You've got the tracking number, so let it do the arguing.
+> 我们是十一月三号寄的，五号有人签收了。我把快递单号发给您，您看看是谁收的？|Say it was mailed on November 3 and signed for on the 5th, and offer the tracking number so she can see who took it.|2|sign|Dates, evidence, and a face-saving way out: someone else in the building has it. Now you're looking for it together.
+> 那我们再开一张吧。|Offer to issue another.|0|proof|Two official invoices for one payment is a real headache for both accounting departments. First find out where the first one went.
+@proof 财务: 那您有寄出的记录吗？|Then do you have a record of sending it?
+> 有，五号签收的，签收人姓马。单号我现在发给您。|Say yes: it was signed for on the 5th by someone named Ma, and you'll send the number now.|2|sign|She asked for proof and you had it ready. The name lets her walk down the corridor and solve the problem.
+> 我找找看，应该有吧……|Say you'll look, there should be one...|1|sign|It turns up in the end, but 应该有吧 gave her a reason to doubt you. Prepare first and call afterward.
+@sign 财务: 哦，小马收的……找到了，在他桌上。不过付款还得王总签字，他出差了。|Oh, Xiao Ma took it... Found it, it's on his desk. But the payment needs Mr. Wang's signature, and he's on a business trip.
+> 那我直接给王总打电话！|Say you'll call Mr. Wang directly, then.|0|over|You'd be going over her head thirty seconds after she helped you. Keep that call for when everything else has failed.
+> 理解。那王总什么时候回来？能不能先在网上签？|Say you understand, and ask when he's back and if he could sign online in the meantime.|2|date|Two questions, and each one can speed things up. 能不能先 suggests a way without telling her how to do her job.
+> 好吧，那我再等等。|Say all right, you'll wait some more.|0|week|Wait until when? You've been told a reason, not a date, and reasons can last for months.
+@over 财务: 您给他打电话也没用，他还得来问我。|Calling him won't help. He'd only come and ask me.
+> 那还是麻烦您。他哪天回来？能不能先请他在网上签？|Say then you'll leave it in her hands. Ask which day he's back, and if he could sign online.|2|date|麻烦您 puts her back in charge, and that's where she really was all along.
+> 那我请我们经理给他打。|Say you'll have your manager call him, then.|0|week|周经理 would have to spend a favor on something that one signature can fix. Save the big guns.
+@week 财务: 您别急，下个星期应该差不多。|Don't worry, it should be more or less done next week.
+> 好，那我等您的消息。|Say fine, you'll wait to hear from her.|0|end-soft|下个星期, 应该 and 差不多 in one sentence: that's three soft words and no date. She means well, and it won't be next week.
+> 下个星期哪一天？我好跟我们经理说。|Ask which day next week, so you can tell your manager.|2|date|我好跟我们经理说 is a gentle way to press: you aren't doubting her, you just need something to report.
+@date 财务: 王总星期三回来，签了字，最快星期五付款。|Mr. Wang is back on Wednesday. Once he's signed, Friday at the earliest.
+> 最快星期五？太慢了。|Say Friday at the earliest is too slow.|0|confirm|It's the first real date you've been given. Take it, and make it firmer.
+> 好，那就是十八号，星期五，四万六千八。我记下来了，谢谢您！|Repeat it: Friday the 18th, 46,800. Say you've written it down, and thank her.|2|confirm|最快 has quietly disappeared, and nobody was pushed. She'll correct you now if it isn't possible.
+> 行，差不多就行。|Say sure, more or less is fine.|0|end-soft|It isn't fine, and you've just told her so. If you treat the date as soft, so will she.
+@confirm 财务: 行，十八号，我尽量。|OK, the eighteenth. I'll do my best.
+> 尽量？您得保证！|Say do your best? She has to guarantee it!|0|end-push|She can't sign for Mr. Wang. You're asking the most helpful person in the building for something that isn't in her hands.
+> 谢谢您！我把发票号和金额发到您微信上，十七号下午再跟您确认一下，可以吗？|Thank her, say you'll send the number and amount on WeChat, and ask to check in on the afternoon of the 17th.|2|end-good|One day before, not one day after. She has everything in writing, and she's agreed to the reminder herself.
+> 好的，谢谢，再见！|Say OK, thank her, and hang up.|1|end-ok|Pleasant, and you've got a date. A short written message would have turned 尽量 into something more solid.
+@end-good! 财务: 可以，您想得真周到。早知道都像您这样，我就轻松了。|Sure. You think of everything. If everybody were like you, my job would be easy.|The money arrives on Friday at four. The following week they place another order, a bigger one.
+@end-ok! 财务: 好，再见。|OK, goodbye.|Friday comes and goes. You call on Monday, she apologizes, and it's there on Tuesday.
+@end-soft! 财务: 好的好的，有消息我告诉您。|Sure, sure, I'll let you know.|You make the same call on December 22, and again on January 4. Both times she's very nice.
+@end-push! 财务: 这个我保证不了。您还是找王总吧。|I can't guarantee that. You'd better talk to Mr. Wang.|She was about to walk it down the hall herself. Now it waits for its turn like the rest.
+@end-nothing! 周经理: 他们财务怎么说？|What did their accounting department say?|"They said thank you" isn't an answer that you enjoy giving.
+
+# s-b3-clause
+title: 这一条是什么意思？|What does this clause mean?
+place: office
+cat: professional
+level: 4
+npc: 徐律师
+background: 新月家居 is about to sign a 200,000-yuan sales contract with a hotel. 周经理 has asked you to check that the Chinese and English versions match, and one clause has stopped you cold: 乙方逾期交货的，每逾期一日，按合同总价的千分之五支付违约金。 徐律师, the company lawyer, has ten minutes before her next meeting.
+goal: Understand exactly what the clause costs, find what's missing, and know what to tell 周经理.
+words: 乙方|Party B, 逾期|to be past the deadline, 千分之五|0.5 percent, 违约金|penalty for breach of contract, 上限|upper limit, 不可抗力|force majeure
+hint: With contract language, don't ask "is this OK?" Turn the clause into a real example with real numbers and ask if you've got it right.
+@start 徐律师: 进来吧，我只有十分钟。什么问题？|Come in. I've only got ten minutes. What's the problem?
+> 这份合同我看不懂。|Say you can't understand this contract.|0|lost|Eighteen pages, ten minutes. She doesn't know where to begin, so show her the line.
+> 徐律师，这个合同没问题吧？|Ask if the contract is all right.|0|lost|It asks her to read everything and take responsibility for it. She'll say yes when she's read it, not now.
+> 第八条，乙方交货晚了要付钱。我想确认一下我理解得对不对。|Point to clause eight, on late delivery, and say you want to check if you've understood it.|2|who|A clause number, the subject, and what you want from her. You've used about eight seconds of the ten minutes.
+@lost 徐律师: 哪一条看不懂？十八页，我不能从第一页开始讲。|Which clause? It's eighteen pages. I can't start from page one.
+> 第八条，这一句：“每逾期一日”。|Say clause eight, this line: "for each day past the deadline".|2|who|Now you're both looking at the same line. Put a sticker on the page next time and walk in with it open.
+> 差不多都不太懂。|Say pretty much all of it.|0|end-time|It may feel that way, but you surely understood a lot of it. Choose the line that would cost the most if you got it wrong.
+@who 徐律师: 好，第八条。先说说，乙方是谁？|All right, clause eight. First tell me, who's Party B?
+> 是酒店吧？|Guess that it's the hotel.|0|party|If you've got the parties the wrong way around, everything after that is the wrong way around too. Look at page one before you guess.
+> 是我们。我们卖，酒店买，所以酒店是甲方。|Say it's you: you're selling and the hotel's buying, so the hotel is Party A.|2|rate|You checked, and you gave the reason. The buyer is often 甲方, but not always, so page one is the only safe answer.
+@party 徐律师: 你翻到第一页看看。|Turn to page one and look.
+> 啊，乙方是新月家居。那晚了是我们付钱！|Realize that Party B is Xinyue Home, so if it's late, you're the ones who pay.|2|rate|You said the consequence out loud, and that's the point of finding out. Now the clause has your name on it.
+> 哦，是我们。那没关系，下一个问题。|Say oh, it's you. Never mind, next question.|0|rate|It's not a small detail. A minute ago you thought the money was coming in, and now it's going out.
+@rate 徐律师: 对，晚交货是我们付。那一天付多少，你算过吗？|Right, if we deliver late, we pay. How much a day? Have you worked it out?
+> 百分之五，一天一万！太可怕了！|Say five percent, ten thousand a day. How terrible!|0|percent|千分之五 is five per thousand, 0.5 percent. One character, and you're wrong by a factor of ten.
+> 千分之五，二十万的合同，一天一千，对吗？|Say 0.5 percent of 200,000 is a thousand a day, and check it.|2|long|You turned four legal characters into a number of yuan. It's the best test there is for whether you've understood a clause.
+> 没算过，应该不多吧。|Say you haven't, but it can't be much.|0|percent|"It can't be much" isn't a figure 周经理 can use. It takes five seconds on your phone.
+@percent 徐律师: 你再看看，是千分之五，不是百分之五。总价二十万，一天多少？|Look again: it's five per thousand, not five per hundred. The total's two hundred thousand. How much a day?
+> 一天一千。我看错了，谢谢您。|Say a thousand a day, you misread it, and thank her.|2|long|千 and 百 are easy to mix up when you're reading fast. In contracts, read numbers twice, once aloud.
+> 一天一千？那就没事了，不多。|Say a thousand a day? That's fine then, it's not much.|1|long|For one day, no. The clause says 每, though, and it doesn't say when it stops.
+@long 徐律师: 对，一天一千。听起来不多，那你觉得这一条有没有问题？|Right, a thousand a day. Doesn't sound like much. So do you see any problem with this clause?
+> 没问题，我们不会晚的。|Say no, you won't be late.|0|typhoon|Contracts are written for the day when things go wrong. You had a typhoon this year. Ask 刘杰.
+> 它没写上限。要是晚了三个月，就是九万，快一半了。|Say there's no upper limit: three months late would be ninety thousand, nearly half the contract.|2|other|You read what isn't there. A daily penalty with no ceiling is the kind of thing that looks small right up to the moment when it isn't.
+> 我觉得不太公平，可是说不清楚为什么。|Say it feels unfair, but you can't say why.|1|typhoon|A useful feeling. Follow it: what if it goes on a long time, what if it isn't your fault, and what if they're the late ones?
+@typhoon 徐律师: 要是来了台风，港口关了，晚了三个月呢？|And if there's a typhoon, the port closes, and you're three months late?
+> 三个月就是九万。所以要写一个上限，对吗？|Say three months would be ninety thousand, so it needs an upper limit, right?|2|other|She gave you a story and you did the math. That's just how to explain it to 周经理 too.
+> 台风是天气，他们会理解的。|Say a typhoon's just weather, they'll understand.|0|other|The people you know may understand. The person who's reading this contract in two years may never have met you.
+@other 徐律师: 对。一般我们写“最高不超过合同总价的百分之十”，也就是两万。还有吗？|Right. We usually write "not to exceed ten percent of the total price", so twenty thousand. Anything else?
+> 没有了，谢谢徐律师！|Say no, that's all, thank you.|1|equal|You've fixed the biggest hole. But turn the clause around: what happens when the other side is the one who's late?
+> 我们交货晚了要付钱，那酒店付款晚了呢？我没找到。|Ask what happens if the hotel pays late, because you couldn't find anything about it.|2|equal|Checking that a duty runs both ways is what lawyers do for a living. She puts down her pen and looks at you properly.
+@equal 徐律师: 你看，付款晚了，合同里一个字都没写。要么两边都写，要么都不写。|Look: if they pay late, the contract doesn't say a word. Either it's there for both sides, or for neither.
+> 那我现在就给酒店打电话，让他们改！|Say you'll call the hotel right now and have them change it.|0|report|You're an intern with a pencil in your hand. Changes go through 周经理 first, and they go in writing.
+> 所以有三个地方：加上限，写清楚台风这种情况，还有付款晚了怎么办。对吗？|Sum up three points: a cap, cases like typhoons, and what happens with late payment. Check if that's right.|2|report|You've got the whole conversation down to three points that fit on a sticky note. She can correct it in one second.
+> 太复杂了，还是您来写吧。|Say it's too complicated, so she'd better write it.|1|report|She will write the final wording, because that's her job. But 周经理 will ask you what's wrong first.
+@report 徐律师: 差不多就是这三点。你准备怎么跟周经理说？|Those are the three main points, yes. How are you going to tell Manager Zhou?
+> 我跟她说，这份合同有问题，不能签。|Tell her that there's a problem with the contract and she can't sign.|0|end-alarm|True, and frightening. She'll ask three questions, and you'll have to come back here for the answers.
+> 我写半页纸：哪三点，会多花多少钱，怎么改。请您先看一眼，行吗？|Write half a page: three points, what each might cost, and how to change it. Ask if she'd take a quick look first.|2|end-good|Half a page is as much as a busy person will read. And a legal note should be seen by a lawyer before it goes any further.
+> 我告诉她您说没问题。|Tell her that the lawyer says it's fine.|0|end-quote|She said nothing of the kind. Quoting a lawyer wrongly is a quick way to lose the lawyer.
+@end-good! 徐律师: 行，下午发给我。你以后看合同，都先算一算钱，这个习惯很好。|Fine, send it to me this afternoon. Always do the math first when you read a contract. It's a good habit.|The hotel accepts all three changes without a murmur. 周经理 keeps your half page in the file.
+@end-alarm! 徐律师: “有问题”？那她五分钟以后就会来找我。|"There's a problem"? Then she'll be in here in five minutes.|She's there in four. You stand between them and slowly explain the three points you could have written down.
+@end-quote! 徐律师: 等等，我什么时候说没问题了？|Hold on. When did I say it was fine?|She calls 周经理 herself. From then on you get her answers in writing.
+@end-time! 徐律师: 那你先把不懂的地方画出来，明天再来。我得去开会了。|Then mark the places you don't understand and come back tomorrow. I have a meeting to get to.|You go back to your desk with a highlighter. By the evening you've found that only one clause really matters.
+
+# s-b3-interpret
+title: 临时当翻译|Interpreter for a day
+place: office
+cat: professional
+level: 4
+npc: 周经理
+background: The interpreter is sick. Mr. Baker, a buyer from Chicago, is sitting across from 周经理, and you're in the chair between them. He speaks no Chinese at all. The narrator tells you what he says in English.
+goal: Pass on what both sides mean, including the uncomfortable parts, and never answer for either of them.
+words: 贝克先生|Mr. Baker, 翻译|to interpret; interpreter, 降价|to lower the price, 研究|to look into, 语气|tone
+hint: You're a window, not a wall and not a painter. If you aren't sure what someone means, ask before you translate.
+@start 周经理: 小林，今天辛苦你了。开始以前，你有什么要跟我说好的吗？|Xiao Lin, thanks for doing this today. Is there anything we should agree on before we start?
+> 没有，我的中文和英文都没问题。|Say no, your Chinese and English are both fine.|0|tea|Interpreting isn't just knowing two languages. If she talks for three minutes without stopping, you'll find out what else it is.
+> 您一次说两三句就停一下。我不确定您的意思时，会先问您，行吗？|Ask her to stop after two or three sentences, and say you'll check with her when you're unsure what she means.|2|tea|Two simple rules that every interpreter needs. Setting them now means that your questions later won't look like weakness.
+> 您说慢一点儿就行。|Ask her just to speak slowly.|1|tea|It helps a little, but slow and endless is still endless. What you need are pauses.
+@tea 周经理: 好。你跟贝克先生说：我们这儿的茶不太好，请他随便喝一点儿。|All right. Tell Mr. Baker: our tea isn't very good, but please have a little.
+> 好，我就告诉他，我们的茶不好。|Say OK, you'll tell him that your tea's no good.|0|bad|Word for word, and completely wrong. It's a host's modesty in Chinese, but in English he'll put down the cup.
+> 我说“请尝尝我们的茶”，意思差不多，可以吗？|Suggest "Please try our tea" as close to what she means, and ask if that's OK.|2|price|You carried the welcome across and left the modesty behind, and you told her so. That's the difference between words and meaning.
+> 您太客气了，这个茶很贵吧？|Tell her she's too modest, the tea must be expensive.|0|bad|You've started a conversation of your own, while Mr. Baker looks from one face to the other. Interpreters don't chat.
+@bad 旁白: 贝克先生看了看杯子，笑得有点儿尴尬。|Mr. Baker looks at his cup and gives a rather awkward smile.
+> 周经理，是我没翻好。我再跟他说一次：请尝尝我们的好茶。|Tell Manager Zhou you put it badly, and you'll tell him again: please try our good tea.|2|price|You told her what went wrong and fixed it out loud. An interpreter who hides mistakes is far more dangerous than one who makes them.
+> 没事，他是美国人，不懂茶。|Say never mind, he's American, he doesn't know tea.|0|price|He doesn't speak Chinese, but he can see that you're talking about him. So can she.
+@price 旁白: 贝克先生喝了一口茶，用英文说：产品他很喜欢，不过价格比他想的高不少。|Mr. Baker takes a sip and says, in English, that he likes the products very much, but the price is a good deal higher than he'd expected.
+> 他说他很喜欢我们的产品。|Tell her he likes your products very much.|0|half|You left out the half that matters because it was uncomfortable. She'll go on as if there were no problem.
+> 他说太贵了。|Tell her he says it's too expensive.|1|study|The point, minus the kindness. 太贵了 sounds like a man in a market, and he was more careful than that.
+> 他说产品他很喜欢，不过价格比他想的高不少。|Say he likes the products very much, but the price is a good deal higher than he expected.|2|study|Both halves, same order, same strength. 高不少 is exactly as soft and as clear as what he said.
+@half 周经理: 是吗？那他的眉头怎么这么紧？|Really? Then why is he frowning like that?
+> 对不起，他还说，价格比他想的高不少。|Apologize: he also said the price is a good deal higher than he expected.|2|study|She reads faces very well. Bad news that comes from the interpreter late looks worse than bad news from the client on time.
+> 可能是茶太热了。|Say maybe the tea's too hot.|0|study|Now you're inventing. Fortunately Mr. Baker taps the price list with his pen, and she understands without you.
+@study 周经理: 哦，价格。你跟他说，这个我们再研究研究。|Ah, the price. Tell him we'll look into it.
+> 好，我跟他说，我们很快会降价。|Say OK, you'll tell him that the price will come down soon.|0|wrongstudy|再研究研究 promises nothing. You've turned a cloud into a check, and he'll want to cash it.
+> 您的意思是还可以谈，还是不太可能？我好知道怎么翻。|Ask if she means it's open to discussion or not really possible, so you know how to put it.|2|mean|再研究研究 is often a polite no, but not always, and only she knows which it is. Asking quietly is the most professional thing you'll do today.
+> 好，我就说我们要研究一下价格。|Say OK, you'll say you're going to study the price.|0|wrongstudy|Literally correct. But he'll hear "we're working on it" and expect a number on Friday, and she may have meant no.
+@wrongstudy 旁白: 贝克先生高兴地问：那新的价格，星期五能给我吗？|Mr. Baker asks happily: so can I have the new price on Friday?
+> 周经理，他以为我们会降价，星期五想要新的价格。我刚才没说准，您到底是什么意思？|Tell her he thinks you'll lower the price and wants it by Friday. You weren't exact enough, so what did she really mean?|2|mean|You stopped the misunderstanding before it had a date on it. She'd rather hear this now than on Friday.
+> 他问星期五可以吗？|Ask her if Friday's OK.|0|mean|Friday for what? She has to find out for herself what you told him, and she looks at you a little longer than you'd like.
+@mean 周经理: 降价不太可能，除非他一次订两千个以上。|Lowering it isn't very likely, unless he orders more than two thousand at a time.
+> 明白了。我就说：现在这个数量很难降，两千个以上可以谈。这样行吗？|Say you'll put it like this: hard at the present quantity, but open to discussion above two thousand. Ask if that's right.|2|chat|A clear no with an open door. You let her hear your version before he does, so there'll be no surprises.
+> 好，我跟他说不行。|Say OK, you'll tell him no.|0|chat|You've dropped 除非, and that was the only good news in the sentence. That little word is worth two thousand cups.
+@chat 旁白: 贝克先生点点头，忽然问你是不是芝加哥人。你们用英文聊起了棒球，周经理在旁边看着。|Mr. Baker nods, then suddenly asks if you're from Chicago. The two of you start chatting about baseball in English while 周经理 looks on.
+> 周经理，没什么，我们随便聊聊。|Tell her that it's nothing, you're just chatting.|1|number|At least you told her something. But "nothing" and two minutes of laughter don't match, and she'll wonder what was so funny.
+> 周经理，他跟我是老乡，我们在说棒球。他还问您平时喜欢什么运动。|Tell her he's from your hometown and you're talking about baseball, and that he'd like to know what sport she likes.|2|number|One sentence, and she's back in the room. You also give her a way into the conversation, which is where relationships start.
+@number 旁白: 贝克先生看了看笔记本，用英文说：那他订“二十四个百”，分两次发货。|Mr. Baker checks his notebook and says: in that case, twenty-four hundred, in two shipments.
+> 他要两万四千个，分两次发货。|Tell her he wants 24,000 in two shipments.|0|check|Big numbers are where interpreters fall over. 百, 千 and 万 don't line up with English, so write the figure down with all its zeros first.
+> 他要两千四百个，分两次发货。我把数字写下来，请您看一下。|Tell her 2,400, in two shipments, and write the number down for her to see.|2|secret|"Twenty-four hundred" is 两千四百. Writing it down means that the paper is right even if your tongue slips.
+@check 周经理: 两万四？你再问问他，是两千四还是两万四。|Twenty-four thousand? Ask him again: 2,400 or 24,000?
+> 对不起，是我翻错了，是两千四百个。我写给您看。|Apologize: you got it wrong, it's 2,400, and you'll write it down for her.|2|secret|She heard that the number didn't fit, and you corrected it without excuses. Always write figures down.
+> 没错，两万四，他很有钱。|Insist: 24,000, he's very rich.|0|end-number|She offered you a chance to check, and you didn't take it. Pride and large numbers are a poor combination.
+@secret 周经理: 好。两千四的话，可以降百分之五。这句先别翻，我想一下。|Good. For 2,400 I could come down five percent. Don't translate that yet. Let me think.
+> 可是他听见您说话了，正看着我呢。我跟他说您在算价格，行吗？|Say he heard her speak and he's looking at you. Ask if you can tell him she's working out the price.|2|end-good|True, polite to him, and loyal to her. You didn't lie, you didn't leak, and she made the decision herself.
+> 好消息啊！我现在就告诉他。|Say that's good news, and you'll tell him now.|0|end-leak|She said 先别翻. An interpreter who picks what to pass on has started doing the negotiating.
+> 好。他要是问我，我就说您没说什么。|Say all right, and if he asks, you'll say she didn't say anything.|1|end-ok|You kept her secret, but he saw her lips move. A small untruth to the client is still an untruth, and there was an honest way to say it.
+@end-good! 周经理: 可以。……好，你告诉他，百分之五，今天就能签。小林，翻得不错。|You may. ...All right, tell him five percent, and we can sign today. Xiao Lin, nicely done.|They shake hands over the bad tea, which he's finished. Three cups.
+@end-ok! 周经理: 嗯。好，现在告诉他吧，降百分之五。|Mm. All right, you can tell him now: five percent off.|The deal is done. On the way out Mr. Baker asks you, smiling, what "nothing" sounds like in Chinese.
+@end-leak! 旁白: 贝克先生听了，马上问：既然能降百分之五，那百分之八行不行？|Mr. Baker hears it and says at once: if you can do five percent, how about eight?|She was going to ask him for faster payment in return for the five. You've given it away for free.
+@end-number! 周经理: 那我给工厂打电话，准备两万四千个。|Then I'll call the factory and get twenty-four thousand ready.|The mistake lives for forty minutes, until the contract is printed in English. You explain it to two people in two languages.

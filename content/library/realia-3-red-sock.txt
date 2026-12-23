@@ -1,0 +1,37 @@
+## goals
+Understand a request in a handwritten note, and what came of it
+## scene
+A note is taped to washing machine number 2 in the laundry room of a student building. Someone has written underneath.
+## words
+袜子|wàzi|n|sock|这只袜子怎么是湿的？|Why is this sock wet?|一双袜子, 穿袜子
+主人|zhǔrén|n|owner|这只狗的主人去哪儿了？|Where's this dog's owner?|狗的主人, 手机的主人
+粉色|fěnsè|n|pink|她把房间的墙变成了粉色。|She turned the walls of her room pink.|粉色的裙子
+面试|miànshì|n|interview|明天的面试在上午还是下午？|Is tomorrow's interview in the morning or the afternoon?|参加面试, 第一次面试
+中号|zhōnghào|n|size medium|这件有中号的吗？|Do you have this in a medium?|穿中号, 中号衬衫
+## reading
+title: 给红袜子的主人|To the owner of the red sock|note on a washing machine
+给红袜子的主人：|To the owner of the red sock:
+昨天晚上九点，我用了这台洗衣机。我放进去三件白衬衫，拿出来三件粉色衬衫，还有一只红袜子。|I used this machine at nine last night. I put in three white shirts and took out three pink shirts and one red sock.
+袜子不是我的，我想是你忘在里面的。|The sock isn't mine. I think you left it in there.
+我不生气。好吧，有一点儿。问题是，我明天上午十点有面试，白衬衫只有这三件。|I'm not angry. OK, a little. The problem is that I have an interview at ten tomorrow morning, and those three are the only white shirts I own.
+所以请你帮个忙：如果你有中号的白衬衫，能借我穿一天吗？我住四零三。|So please do me a favor: if you have a white shirt in a medium, could I borrow it for a day? I'm in 403.
+你的袜子在窗户旁边，很干净。小何|Your sock's by the window. It's very clean. Xiao He
+真对不起，是我的！衬衫我放在你门口了。只有大号的，你把上衣穿好，别人看不出来。五一二|I'm so sorry, it's mine! I left a shirt outside your door. I only have a large, but keep your jacket on and no one will notice. 512
+五一二：面试过了！他们问我，遇到问题的时候怎么办，我就讲了袜子的事。|To 512: I passed the interview! They asked what I do when I run into a problem, so I told them about the sock.
+衬衫洗好了，今天晚上还给你。这次我先看了看洗衣机里面。小何|Your shirt's washed and I'll bring it back tonight. This time I looked inside the machine first. Xiao He
+## readcheck
+? 小何写这张纸，最想要什么？|What does Xiao He want most from this note?
+- 让袜子的主人买三件新衬衫|For the sock's owner to buy three new shirts
+- 让大家别用二号洗衣机|For everyone to stop using machine 2
++ 借一件白衬衫去面试|To borrow a white shirt for the interview
+= 能借我穿一天吗？ The interview is at ten the next morning.
+? 五一二的衬衫有什么问题？|What's the problem with 512's shirt?
++ 有点儿大|It's a bit big
+- 不太干净|It isn't very clean
+- 是粉色的|It's pink
+= Xiao He wears a medium; 512 只有大号的.
+? 面试的时候发生了什么？|What happened at the interview?
+- 小何的衬衫被发现了|They noticed Xiao He's shirt
++ 小何讲了袜子的故事|Xiao He told the story of the sock
+- 小何迟到了|Xiao He was late
+= They asked about dealing with problems, and 我就讲了袜子的事.

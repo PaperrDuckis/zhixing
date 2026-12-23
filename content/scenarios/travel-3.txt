@@ -419,7 +419,7 @@ hint: A ticket for a later day can usually still be changed. Read the date out l
 @how 工作人员: 车还没开，可以改签。改签就是换一张别的时间的票。你想坐几点的？|The train on your ticket hasn't left yet, so you can change it. That means swapping it for a ticket at another time. Which train do you want?
 > 今天的都行。|Say any one today.|1|same|Flexible, but there's a train every fifteen minutes or so, and your friends are on just one of them.
 > 我想坐我朋友他们那趟，九点半的。|Say you want the same one as your friends, the 9:30.|2|same|那趟 + the time: now she knows exactly what to look for.
-@same 工作人员: 九点半的？还有二十分钟。你去窗口改，或者用手机改。窗口那边人很多。|The 9:30? That's in twenty minutes. You can change it at the ticket window or on your phone. There are a lot of people at the window.
+@same 工作人员: 你朋友坐的是九点半的吧？还有二十分钟。你去窗口改，或者用手机改。窗口那边人很多。|Your friends are on the 9:30, right? That's in twenty minutes. You can change it at the ticket window or on your phone. There are a lot of people at the window.
 > 我去窗口，我想跟人说话。|Say you'll go to the window, you'd rather talk to a person.|0|end-late|Good for your Chinese, bad for your weekend. She told you about the line for a reason.
 > 我用手机改。请您帮我看一下，按哪儿？|Say you'll use your phone, and ask her to show you what to tap.|2|seat|按哪儿 is wonderfully useful for any app in Chinese. People like being asked something so easy.
 @seat 工作人员: 按这儿，“改签”。你看，还有两张，不过跟你朋友不在一个车厢。|Tap here, "change". See, there are two left, but they're not in the same car as your friends.
@@ -596,10 +596,10 @@ hint: First question: is it only your apartment? Then ask how long it's going to
 @notice 邻居阿姨: 啊，我想起来了！电梯旁边有一张通知，上星期就有了。你没看见吗？|Oh, I remember now! There's a notice by the elevator. It's been there since last week. Didn't you see it?
 > 我看见了，可是没看懂。上面写了什么？|Say you saw it but didn't understand, and ask what it said.|2|what|没看懂 is honest and not embarrassing at all. Everybody has signs they walk past.
 > 没人告诉我！|Say nobody told you!|0|what|The notice told you, every day for a week, at eye level.
-> 没看见，我去楼下看看。|Say no, you'll go downstairs and have a look.|2|lift|Good: read it yourself. You're on the ninth floor, by the way.
-@lift 邻居阿姨: 哎，没有电，电梯也不能坐！九楼呢，天这么黑，走楼梯小心一点儿。|Hey, no power means no elevator either! It's nine floors, and it's so dark. Careful on the stairs.
-> 对啊！那您还记得上面写了什么吗？|Say of course! Then does she remember what it said?|2|what|Eighteen flights saved with one question. 还记得……吗 is perfect here.
-> 没事，我跑下去！|Say it's fine, you'll run down!|0|end-knee|Nine floors, no light, flip-flops. It isn't a race.
+> 没看见，我去楼下看看。|Say no, you'll go downstairs and have a look.|2|lift|Good: read it yourself. You're on the fifth floor, by the way.
+@lift 邻居阿姨: 哎，没有电，电梯也不能坐！五楼呢，天这么黑，走楼梯小心一点儿。|Hey, no power means no elevator either! It's the fifth floor, and it's so dark. Careful on the stairs.
+> 对啊！那您还记得上面写了什么吗？|Say of course! Then does she remember what it said?|2|what|Ten flights of stairs saved with one question. 还记得……吗 is perfect here.
+> 没事，我跑下去！|Say it's fine, you'll run down!|0|end-knee|Five floors, no light, flip-flops. It isn't a race.
 @what 邻居阿姨: 上面写着，换新的电表，今天晚上六点到十点停电。|It said they're putting in new electricity meters. The power's off from six to ten this evening.
 > 六点到十点？现在才六点二十！|Say from six to ten? It's only twenty past six!|2|fridge|才 says it all: it's still so early. She laughs because she thought the same.
 > 四个小时，没关系，我睡觉。|Say four hours, no problem, you'll go to sleep.|1|fridge|At twenty past six, at ninety-five degrees, without air conditioning. Good luck.
@@ -616,4 +616,324 @@ hint: First question: is it only your apartment? Then ask how long it's going to
 > 谢谢阿姨。王浩也没吃，他能来吗？|Thank her, and ask if 王浩 can come, he hasn't eaten either.|2|end-party|A bit bold, but you asked. She has watched him carry his groceries home, and she's curious.
 @end-party! 邻居阿姨: 来来来，都来！小心，这儿有个椅子！|Come on, come on, everyone! Watch out, there's a chair here!|Fried rice by flashlight, five kinds of ice cream, and three families in one kitchen. At ten the lights come on, and everyone says "aww".
 @end-dark! 邻居阿姨: 那好吧，有事就来找我。|All right, then. Come over if you need anything.|You eat melted ice cream alone in the dark until ten. Through the wall, you can hear people laughing.
-@end-knee! 邻居阿姨: 小林！小林？你没事吧？|Xiao Lin! Xiao Lin? Are you OK?|You miss the last step on the sixth floor. She comes down with a flashlight, an ice pack and a tub of ice cream.
+@end-knee! 邻居阿姨: 小林！小林？你没事吧？|Xiao Lin! Xiao Lin? Are you OK?|You miss the last step on the second floor. She comes down with a flashlight, an ice pack and a tub of ice cream.
+
+# s-t3-luggage
+title: 行李没到|The bag that didn't arrive
+place: airport        cat: living
+level: 3
+npc: 工作人员
+background: You've flown back to Shanghai from Chengdu, where you spent the weekend with 刘杰's family. The belt has gone around empty four times now. You find the baggage desk in the corner of the hall.
+goal: Report the bag clearly enough to be found, and get it brought to you.
+words: 行李牌|baggage tag, 登机牌|boarding pass, 转盘|baggage carousel, 航班|flight, 特征|distinguishing feature, 送上门|deliver to the door
+hint: The sticker with the number is worth more than any description. After that: size, color, and one thing that only your bag has.
+@start 工作人员: 您好，行李没出来吗？您坐的是哪个航班？|Hello. Has your luggage not come out? Which flight were you on?
+> 你们把我的箱子弄丢了！|Say they've lost your suitcase!|0|calm|It may be in Chengdu, or on the next belt. She hasn't done anything yet, and you need her to want to help.
+> 我是从成都来的，等了半个小时，箱子一直没出来。|Say you're from Chengdu, you've waited half an hour and your case never came out.|2|tag|Where from, how long, what happened. 一直没出来 says you watched the whole time.
+> 成都。|Say Chengdu.|1|tag|There are a dozen flights a day from Chengdu. She'll have to ask for the rest.
+@calm 工作人员: 先生，您先别着急。大部分行李一两天就能找到。请问是哪个航班？|Please don't worry, sir. Most bags turn up in a day or two. Which flight was it?
+> 对不起，我有点儿急。是从成都来的，刚到。|Apologize, say you're a bit stressed, and it's the one that's just in from Chengdu.|2|tag|One 对不起 and you're on the same side of the desk again.
+> 一两天？那我今天晚上穿什么？|Say a day or two? What are you supposed to wear tonight?|1|tag|A real problem, and worth raising. But first she needs to know which plane to look in.
+@tag 工作人员: 好的。您有行李牌吗？就是托运的时候给您的那张小纸，上面有号码。|All right. Do you have your baggage tag? It's the little piece of paper they gave you at check-in, with a number on it.
+> 那张纸？我以为没用，扔了。|Say that paper? You thought it was useless and threw it out.|1|lost|Honest, and very common. Next time, stick it on your phone until you have the bag in your hand.
+> 有，贴在我的登机牌后面了。给您。|Say yes, it's stuck to the back of your boarding pass, and hand it over.|2|look|贴在……后面 says exactly where it is. That little sticker does most of the work today.
+> “托运”是什么意思？|Ask what 托运 means.|2|ask|A word that's on half the signs in this building. Good moment to learn it.
+@ask 工作人员: 就是把大行李交给我们，不带上飞机。交的时候，会给您一张有号码的纸。|It means handing us your big luggage instead of taking it on board. When you do, they give you a paper with a number.
+> 啊，有！在我的登机牌后面。|Say oh, you do have it! It's on the back of your boarding pass.|2|look|You understood the explanation from the situation, and found it in your own pocket.
+> 我好像扔了。|Say you think you threw it away.|1|lost|好像 is honest about not being sure. She sighs very quietly.
+@lost 工作人员: 没有号码也能查，就是慢一点儿。护照和登机牌给我看看吧。|We can look it up without the number, it'll just take longer. Let me see your passport and boarding pass.
+> 好的，麻烦您了。|Say OK, and thank her for the trouble.|2|look|麻烦您了 before she starts looking. It costs nothing, and she'll look a little harder.
+> 快一点儿，我还要赶地铁。|Tell her to be quick, you have a metro to catch.|0|look|She was just about to do you a favor. There's a night bus, too.
+@look 工作人员: 查到了，您的箱子还在成都，没上飞机。请您说一下，箱子是什么样子的？|Found it. Your case is still in Chengdu, it never got on the plane. Could you describe it for me?
+> 黑色的，不大不小。|Say it's black, not too big, not too small.|1|mark|So are most of the suitcases in the world. What does yours have that others don't?
+> 是一个很好看的箱子。|Say it's a very nice-looking suitcase.|0|mark|She's sure it is. She's trying to picture it among four hundred others.
+> 黑色的，中号，把手上绑着一条红毛巾。|Say it's black, medium-sized, with a red towel tied to the handle.|2|inside|Color, size, and one thing nobody else has. That towel has just found your bag.
+@mark 工作人员: 黑色的箱子太多了。有没有什么特征？比如贴了什么，哪儿坏了？|There are so many black ones. Is there anything special about it? A sticker, say, or something broken?
+> 啊，把手上绑着一条红毛巾，是我妈妈绑的。|Say oh, there's a red towel tied to the handle. Your mom did that.|2|inside|Moms know. You were embarrassed about it at the airport in Chicago, weren't you?
+> 没有，就是普通的箱子。|Say no, it's just an ordinary case.|1|inside|Think again before you say that: a scratch, a name tag, a missing wheel. She writes "ordinary".
+@inside 工作人员: 好，我记下了。里面有没有贵重的东西，或者吃的？|Good, I've made a note. Is there anything valuable in it, or any food?
+> 没有贵重的，有十包火锅底料。|Say nothing valuable, but ten packs of hotpot base.|2|send|Honest and precise. If one of them has burst, at least nobody will be surprised.
+> 有一台新电脑，很贵！|Say there's a new computer, very expensive!|0|send|There isn't, and the form has your signature on it. Making things up can cost you the whole claim.
+> 里面都是我的东西。|Say it's all your things.|1|send|You'd hope so. She meant laptop, jewelry, cash, and anything that can leak.
+@send 工作人员: 知道了。明天早上的航班会把箱子带过来。您自己来拿，还是我们送上门？|Understood. It'll be on a flight tomorrow morning. Will you pick it up yourself, or shall we deliver it?
+> 我明天再来吧。|Say you'll come again tomorrow.|1|form|You can. It's over an hour each way, for something that they left behind.
+> 送上门要加钱吗？|Ask if delivery costs extra.|2|free|Always worth asking, and politely put. When it's the airline's mistake, delivery is often free.
+> 请送到我家吧，我下午四点以后在家。|Ask them to deliver it, and say you're home after four.|2|form|A choice plus a time. Now the driver won't be standing in front of a locked door.
+@free 工作人员: 不用，是我们的问题，当然由我们来送。您几点在家？|No, it's our fault, so of course we'll bring it. What time are you home?
+> 下午四点以后，来以前请给我打个电话。|Say after four, and ask for a call before they come.|2|form|The call is the clever part. Couriers and lectures always happen at the same time.
+> 什么时候都行。|Say any time.|0|form|You have class until half past three. The driver doesn't know that, and now neither does she.
+@form 工作人员: 好的。请在这张表上写您的地址和电话。这是您的查询号码，别丢了。|OK. Please write your address and phone number on this form. Here's your reference number. Don't lose it.
+> 谢谢。要是明天晚上还没到，我打哪个电话？|Thank her, and ask which number to call if it isn't there by tomorrow night.|2|end-home|要是……还没 plans for the bad case without being unpleasant. She circles the number for you.
+> 好，再见。|Say OK, bye.|1|end-wait|The reference number is in your hand, but whom do you call with it? You'll wonder about that tomorrow.
+@end-home! 工作人员: 打这个，我给您画出来了。放心吧，您的红毛巾很好认！|This one, I've circled it for you. Don't worry, your red towel's easy to spot!|It arrives at ten past four the next day. One hotpot pack has burst. All your shirts smell of Chengdu.
+@end-wait! 工作人员: 再见，路上小心。|Bye. Get home safely.|It comes a day late, after you've spent an hour looking for a number to call. The suitcase is fine. The towel has gone.
+
+# s-t3-cancel
+title: 你取消一下吧|The driver who won't come
+place: lane        cat: daily
+level: 3
+npc: 司机
+background: You've ordered a car on your phone to get to 陈叔叔's birthday dinner. The little car on the map hasn't moved for six minutes. Now the driver's calling.
+goal: Get to dinner without paying for somebody else's cancellation.
+words: 取消|cancel, 订单|order, 平台|the ride app or platform, 堵车|traffic jam, 扣钱|deduct money, 路口|intersection
+hint: The person who taps "cancel" is often the one who pays. Stay friendly, but don't tap it for him.
+@start 司机: 喂，你是叫车的吧？你在哪儿啊？|Hello, you're the one who ordered a car? Where are you?
+> 地图上有啊，你自己看。|Say it's on the map, he can see for himself.|0|curt|It is, but maps in the old lanes are often wrong, and you've started with a door slam.
+> 我在三号门，门口有个银行。你到哪儿了？|Say you're at Gate 3, by a bank, and ask where he's got to.|2|far|A landmark he can see from the driver's seat, and then your own question.
+> 对，你怎么还没来？|Say yes, and why isn't he here yet?|1|far|怎么还没 is a complaint disguised as a question. He starts explaining instead of driving.
+@curt 司机: 地图上不准，我才打电话的。你到底在哪个门？|The map isn't accurate, that's why I'm calling. Which gate are you actually at?
+> 不好意思，三号门，银行旁边。|Say sorry: Gate 3, next to the bank.|2|far|The information he needed, with a 不好意思 on top. Fresh start.
+> 三号门。快点儿吧。|Say Gate 3, and hurry up.|1|far|The gate's useful. 快点儿吧 to someone in traffic isn't.
+@far 司机: 我在桥那边，堵得一动也不动，过去要二十分钟。要不，你取消一下吧？|I'm on the other side of the bridge, and nothing's moving. It'd take me twenty minutes. Why don't you cancel?
+> 二十分钟我可以等。你还过来吗？|Say you can wait twenty minutes, and ask if he's still coming.|2|truth|You took his reason seriously and called his bluff at the same time. Very neat.
+> 好，我取消。|Say OK, you'll cancel.|0|fee|He asked so casually. But if you're the one who cancels, you may be the one who pays.
+> 为什么要我取消？|Ask why you should be the one to cancel.|2|why|The right question. Keep your voice light: you're curious, not angry.
+@fee 司机: 好好好，那你按“取消”就行了，很快的。|Great, great. Just tap "cancel", it's really quick.
+> 等一下，它说要扣我五块钱。|Say hang on, it says you'll be charged five kuai.|2|why|You read the screen before you tapped. That's the whole trick.
+> 好了，取消了。|Say done, it's canceled.|0|end-paid|Five yuan isn't much. But you've paid it for the pleasure of being left on the sidewalk.
+@why 司机: 我取消的话，平台要扣我的分。你取消，没什么事，最多扣几块钱。|If I cancel, the platform takes points off me. If you do, it's no big deal. A few kuai at the most.
+> 可是不能来的是你，不是我啊。|Say but he's the one who can't come, not you.|2|truth|Calm, short and hard to argue with. The 是……不是…… does the arguing for you.
+> 那你给我五块钱，我就取消。|Say if he gives you five kuai, you'll cancel.|1|truth|Logical, but now you're both haggling on the phone and nobody's moving.
+> 你们司机都这样！|Say drivers are all like this!|0|angry|One man is stuck behind a bridge. You've just insulted a few hundred thousand others.
+@angry 司机: 你怎么这么说话？我开了十二个小时的车了！|What kind of way to talk is that? I've been driving for twelve hours!
+> 对不起，我说得不对。那我们看看怎么办。|Apologize, say that wasn't right, and suggest working out what to do.|2|truth|You took back the insult but not your position. He's quiet for a second. Then he sighs.
+> 我不管，你必须来！|Say you don't care, he must come!|0|end-stuck|He mustn't, and he won't. You're both proud, and you're the one without a car.
+@truth 司机: ……好吧，说实话，我没堵车。你那儿太近了，我等了一个小时，才等到你这一单，十几块钱，不值得。|…All right, to be honest, I'm not in traffic. You're not going far enough. I waited an hour for this order, and it's only ten-odd kuai. It's not worth it.
+> 你骗我？我要投诉你！|Say he lied to you? You're going to report him!|1|deal|You have the right to. But he's just told you the truth, and that's the moment to use it.
+> 明白了，你也不容易。那请你来取消吧，我再叫一辆。|Say you see, it isn't easy for him either. Then would he cancel, and you'll order another.|2|cancel|You understood him without paying for him. 你也不容易 is a sentence people remember.
+@deal 司机: 别别别，别投诉！要不这样，你取消，我过去接你，你直接给我二十，不走平台。|No, no, don't do that! How about this: you cancel, I come and get you, and you pay me twenty directly, off the app.
+> 不走平台的话，我不放心。还是你取消吧。|Say you don't feel safe going off the app, so he'd better cancel.|2|cancel|Without the order, there's no record, no route and probably no insurance. 我不放心 says no without calling him a crook.
+> 二十？行，你来吧。|Say twenty? Fine, come over.|0|end-cash|It works most of the time. But if something happens on the way, no one knows whose car you're in.
+@cancel 司机: 行吧，那我取消。你别给我写不好的评价啊。|OK then, I'll cancel. Just don't write me a bad review.
+> 你取消了，我就不写。路上小心，早点儿回家休息。|Say if he cancels, you won't. Tell him to drive safely and get home for some rest.|2|new|Firm about the order, kind to the man. He'd been driving for twelve hours, after all.
+> 那要看你快不快。|Say that depends how fast he is.|1|new|It's a joke, almost. The notification comes in four seconds.
+@new 司机: 好，已经取消了，不扣你的钱。你往前走，到大路口叫车，那儿车多。|There, it's canceled, no charge for you. Walk up to the big intersection and order there, there are more cars.
+> 不用你管。|Say it's none of his business.|0|end-late|He was making up for it. You stand at Gate 3 out of pride, where there are no cars.
+> 谢谢你告诉我！再见！|Thank him for telling you, and say goodbye.|2|end-dinner|He knows this city better than the map does. Two people who started badly end well.
+@end-dinner! 司机: 再见！祝你好运！|Bye! Good luck!|A car's there in three minutes. You're seven minutes late, the noodles have just been served, and you have a story.
+@end-paid! 司机: 好，谢谢啊！|Right, thanks!|Five yuan gone, and he's already hung up. The next car takes twelve minutes. You read every button now.
+@end-late! 司机: ……好吧，再见。|…All right, bye.|After ten minutes you walk to the big intersection after all. Three empty cars go by on the way.
+@end-cash! 司机: 好，五分钟就到！|Great, I'll be there in five minutes!|He drives well and talks about his daughter. You get there. Still, you check the door handle twice on the way.
+@end-stuck! 司机: 那就等着吧！|Then keep waiting!|Neither of you cancels. For fifteen minutes the little car sits on the map. In the end you take the metro.
+
+# s-t3-allergy
+title: 我朋友对花生过敏|No peanuts, not even one
+place: restaurant        cat: living
+level: 3
+npc: 服务员
+background: A friend from high school is visiting you from Chicago. She's so allergic to peanuts that she carries an injection in her bag, and she doesn't speak Chinese. You're about to order in a busy Sichuan restaurant.
+goal: Order a meal that's safe for her, and be sure that the kitchen knows.
+words: 过敏|allergic, 花生|peanut, 花生油|peanut oil, 厨师|cook, 锅|wok, 严重|serious
+hint: 不要 sounds like a matter of taste. 过敏 is a medical word. Then ask about oil, sauces and the pan as well.
+@start 服务员: 两位想吃点儿什么？我们的宫保鸡丁最有名。|What would you two like? We're famous for our kung pao chicken.
+> 好，来一个！|Say great, you'll have one!|0|peanut|The most famous thing in kung pao chicken, after the chicken, is the peanuts.
+> 我朋友不喜欢吃花生。|Say your friend doesn't like peanuts.|1|like|She likes them fine. They could kill her. 不喜欢 and 过敏 are very far apart.
+> 先问一下，我朋友对花生过敏，很严重。哪些菜没有花生？|Say first, your friend's badly allergic to peanuts, and ask which dishes have none.|2|which|对……过敏 plus 很严重, before a single dish is ordered. The waitress has put down her pen.
+@peanut 服务员: 好的，宫保鸡丁一个。花生我们都是当天炸的，特别香！|OK, one kung pao chicken. We fry the peanuts fresh every day. They're delicious!
+> 等一下！有花生？那不行，我朋友对花生过敏！|Say wait! There are peanuts? No good, your friend's allergic!|2|which|You caught it. 等一下 is allowed to be loud when it matters.
+> 那花生少放一点儿。|Ask for fewer peanuts, then.|0|like|With an allergy like hers, there's no such thing as fewer. The number is zero.
+@like 服务员: 没问题，让厨师少放点儿，不喜欢的话，挑出来就行。|No problem, I'll have the cook go easy on them. If she doesn't like them, just pick them out.
+> 不行，不是不喜欢，是过敏！吃一点儿就要去医院。|Say no: it isn't that she dislikes them, it's an allergy! Even a little means the hospital.|2|which|不是……，是…… clears up the misunderstanding, and 去医院 makes it real.
+> 好，挑出来吧。|Say OK, she'll pick them out.|0|end-er|The peanuts have already been in the sauce, in the oil and on the spoon. You can't pick that out.
+@which 服务员: 哦，过敏啊！那不能吃宫保鸡丁。麻婆豆腐和西红柿炒鸡蛋没有花生，可以吗？|Oh, an allergy! Then no kung pao chicken. There are no peanuts in the mapo tofu or the scrambled eggs with tomato. Would those do?
+> 可以。你们炒菜用什么油？|Say yes, and ask what oil they cook with.|2|oil|The question that most people forget. Peanut oil is common in Chinese kitchens.
+> 可以，就要这两个。|Say yes, those two, please.|1|sure|Both sound safe. What they're fried in, you don't know yet.
+> 豆腐？我朋友不喜欢豆腐。|Say tofu? Your friend doesn't like tofu.|0|sure|Your friend's kicking you under the table. She likes breathing more than she dislikes tofu.
+@sure 服务员: 好的。喝点儿什么？花生汤要不要？今天免费的。|OK. Anything to drink? Would you like some peanut soup? It's free today.
+> 不要！她对花生过敏，汤也不能喝。你们用的油里有花生吗？|Say no! She's allergic, so no soup either. And is there peanut in the oil you use?|2|oil|She's friendly and she's had forty tables today. Say it twice; nobody minds.
+> 那我喝，她不喝。|Say you'll have it, then, and she won't.|1|oil|Your choice, but you're sharing dishes and spoons. Tonight, peanuts are off the menu for both of you.
+@oil 服务员: 油啊……这个我不太清楚。应该没问题吧。|The oil… I'm not too sure about that. It should be fine.
+> “应该”？好吧，我相信你。|Say "should"? All right, you believe her.|0|end-itch|应该没问题 is what people say when they don't know. She's being nice, not certain.
+> 麻烦你去问一下厨师，好吗？这个很重要。|Ask her to check with the cook, because this is important.|2|cook|You didn't accept 应该, and you didn't blame her for it either. You sent the question to the one person who knows.
+> 你怎么会不知道？|Ask how she can possibly not know.|0|cook|She carries plates, she doesn't cook. She goes off to ask, but her smile stays behind.
+@cook 服务员: 我问了，平时用的就是花生油。厨师说，可以给你们换玉米油，用干净的锅单独炒。|I asked. What we normally use is peanut oil. The cook says he can switch to corn oil for you, and make it separately in a clean wok.
+> 不用这么麻烦，花生油没关系吧。|Say there's no need to go to such trouble, peanut oil's fine, right?|0|end-itch|This isn't the moment to be polite. They offered. Say yes.
+> 太好了，谢谢！勺子也请用干净的。|Say great, thank you, and ask for a clean spoon as well.|2|epi|单独炒, a clean wok, and you thought of the spoon. You'd make a good doctor's son. Oh, wait.
+@epi 服务员: 好，勺子也换。你朋友要是不小心吃到了，会怎么样？|OK, a new spoon too. What happens if your friend eats some by accident?
+> 没事，不会的。|Say it's fine, that won't happen.|1|check|You hope so. But she's asking because she wants to know what to do. That's a gift.
+> 她会喘不过气来。她包里有药，也得马上打120。|Say she won't be able to breathe. She has medicine in her bag, and someone must call 120 right away.|2|check|What it looks like, where the medicine is, whom to call. Now three people at this table know, not one.
+@check 服务员: 知道了，我跟同事也说一声。……来，菜来了！上面这个是芝麻，不是花生。|Got it, I'll tell the others too. … Here's your food! Those are sesame seeds on top, not peanuts.
+> 好，吃吧！|Say OK, let's eat!|1|end-good|She told you, fine. A last look and a last question never hurt anybody.
+> 谢谢！我再确认一下，这两个菜都是用玉米油炒的吧？|Thank her, and check once more that both were made with corn oil.|2|end-good|确认一下 is polite and grown-up. Dishes do get mixed up on busy nights.
+@end-good! 服务员: 放心，厨师自己看着炒的，用的都是玉米油。慢慢吃！|Don't worry, the cook saw to it himself, and it's all corn oil. Enjoy your meal!|Your friend eats two bowls of rice with it and learns to say 好吃. On the way out, the cook waves from the kitchen.
+@end-itch! 服务员: 好的，马上就来！|OK, coming right up!|After three bites her lips start to itch. She takes her medicine, you spend the evening at the hospital, and she's all right. You're not, for a while.
+@end-er! 服务员: 好，花生给你们放旁边。|OK, I'll put the peanuts on the side for you.|One bite is enough. The injection, 120, a night in the ER. She's all right in the morning, and forgives you before you forgive yourself.
+
+# s-t3-er
+title: 送苏菲去急诊|Taking Sophie to the ER
+place: hospital        cat: living
+level: 3
+npc: 护士
+background: It's one in the morning. 苏菲 has had stomach pains since the afternoon, and for the last hour she hasn't been able to stand up straight. You've brought her to the emergency room in a taxi. She's sitting behind you, gray in the face, and she's too weak to speak Chinese.
+goal: Give the nurse the facts she needs, quickly and correctly, and stay useful.
+words: 急诊|emergency room, 挂号|register with a department, 肚子|belly, 吐|vomit, 体温|body temperature, 药物过敏|drug allergy, 家属|family member
+hint: What, where, since when, how bad. Say what you've seen, not what you think it is.
+@start 护士: 怎么了？谁不舒服？|What's happened? Who's the patient?
+> 我朋友病了，你们快救救她！|Say your friend's ill, please save her!|1|what|She can hear you're frightened. Now give her something she can write down.
+> 我朋友肚子疼，从下午疼到现在，站不直了。|Say your friend has had stomach pains since this afternoon and can't stand up straight.|2|where|Who, what, since when and how bad, in one breath. 站不直 tells a nurse a lot.
+> 我朋友可能吃坏东西了。|Say your friend's probably eaten something bad.|0|guess|It's a guess. If they start looking there, they may lose time looking in the wrong place.
+@what 护士: 你先别急。她哪儿不舒服？什么时候开始的？|Take a breath. What's wrong with her? When did it start?
+> 肚子疼，下午四点左右开始的，越来越疼。|Say stomach pains, since around four, and getting worse.|2|where|越来越疼 is the most important word here: it tells her which way it's going.
+> 她很疼，特别疼！|Say she's in pain, in really bad pain!|1|where|You're worried. But 疼 without a place and a time is only half an answer.
+@guess 护士: 她晚上吃什么了？别人也不舒服吗？|What did she eat this evening? Is anyone else ill?
+> 没吃什么，其实我不知道是为什么。她下午就开始疼了。|Say not much, and that actually you don't know the cause. It started this afternoon.|2|where|其实我不知道 is a strong sentence in a hospital. Facts first, reasons later.
+> 可能是中午的鱼，我也吃了，我没事。|Say maybe the fish at lunch. You had it too, and you're fine.|1|where|Then it probably wasn't the fish. But it's useful that you told her you ate it as well.
+@where 护士: 疼在哪边？吐了吗？发不发烧？|Which side does it hurt on? Has she been vomiting? Any fever?
+> 右边下面，一碰就疼。吐了两次，没量过体温。|Say low on the right, it hurts as soon as it's touched. She's been sick twice, and you haven't taken her temperature.|2|allergy|Three questions, three answers, one of them an honest "we haven't checked". You sound like your father.
+> 都有，都有。|Say yes to everything.|0|side|She asked about a side. 都有 can't answer that. In a hurry, it's better to be slow and exact.
+> 我问问她。……她说在右边，下面。|Say you'll ask her. She says it's on the right, low down.|2|side|Asking the patient is never wrong. You're the voice here, but it's her stomach.
+@side 护士: 右边下面，好。那吐了没有？几次？|Low on the right, OK. Has she been vomiting? How many times?
+> 吐了两次，最后一次是十二点左右。|Say twice, the last time around midnight.|2|allergy|A number and a time. She writes both of them down.
+> 吐了，太可怕了。|Say yes, it was awful.|1|allergy|She has no doubt about that. 几次 wants a number.
+@allergy 护士: 好，我给她量体温，三十八度五。她对什么药过敏吗？这个你一定要问清楚。|OK, I'll take her temperature. 38.5. Is she allergic to any medicine? You have to be sure about this one.
+> 应该没有吧。|Say probably not.|0|sure|应该 isn't good enough here. She's sitting three steps away from you. Ask.
+> 苏菲，你对什么药过敏吗？……她说对青霉素过敏。|Turn and ask Sophie. She says she's allergic to penicillin.|2|id|You asked and passed it on word for word. That sentence goes in red on the first page.
+@sure 护士: “应该”不行。问她，现在就问。|"Probably" won't do. Ask her. Now.
+> 对不起，我马上问。……她对青霉素过敏！|Say sorry, ask at once, and report: she's allergic to penicillin!|2|id|You were pulled up, and you fixed it at once. That's all that anybody in this room cares about.
+> 她现在不想说话。|Say she doesn't want to talk right now.|0|end-slow|She only has to nod. Now they have to wait until a doctor can find it out in English.
+@id 护士: 很重要，我写下来了。她带护照了吗？你是她家属吗？|That's important, I've written it down. Does she have her passport with her? Are you family?
+> 我是她哥哥。|Say you're her brother.|0|friend|You mean it kindly. But a "brother" may be asked to sign for her, and that's not your decision to make.
+> 我是她同学。护照在这儿，她爸妈在法国。|Say you're her classmate, hand over the passport, and say her parents are in France.|2|pay|True, complete, and it answers the next question too: who else can be reached?
+> 不是。她没带护照，怎么办？|Say no, and she didn't bring her passport. What can you do?|1|pay|Honest. You could check her bag first, though. It's in the side pocket.
+@friend 护士: 哥哥？你们俩的护照，一个是美国的，一个是法国的。|Her brother? Of these two passports, one's American and one's French.
+> 对不起，我是她同学。我怕你们不让我进去。|Apologize: you're her classmate. You were afraid they wouldn't let you in.|2|pay|The reason makes it human. She's heard bigger lies at this desk, for worse reasons.
+> 我们家很国际化。|Say you have a very international family.|0|pay|On another night she might laugh. She writes "classmate" and holds out her hand for the passport.
+@pay 护士: 好，同学也行。现在去那边窗口挂号、交钱，然后推她去二号诊室。医生马上来。|All right, a classmate's fine. Now go to that window over there, register her and pay. Then take her to Room 2 in a wheelchair. The doctor will be right with you.
+> 先挂号、交钱，再去二号诊室。我去的时候，您能看着她吗？|Repeat it: register and pay, then Room 2. Ask if she can keep an eye on her while you go.|2|end-good|You repeated the steps and made sure that 苏菲 isn't alone. People in a panic forget one or the other.
+> 为什么先交钱？她都这样了！|Ask why you have to pay first, with her in this state!|1|end-good|It feels cold, but registering is how she gets into the system. Nobody's waiting for the money to look at her.
+> 好，谢谢。|Say OK, thanks, and hurry off.|1|end-good|Quick. Halfway across the hall you'll wonder whether it was Room 2 or Room 12.
+@end-good! 护士: 去吧，我看着她。你说得很清楚，帮了大忙。|Go on, I'll watch her. You were very clear. That was a big help.|It's her appendix. They operate at four, and at ten she asks for coffee. Her parents call you from Lyon to thank you.
+@end-slow! 护士: 那我们只能等医生来问她了。你先去挂号吧。|Then we'll have to wait for the doctor to ask her. You go and register her.|It takes another forty minutes before anyone can give her something for the pain. She's all right in the end. She does mention it.
+
+# s-t3-tour
+title: 三天两晚，只要二百九十九|Three days for 299 yuan
+place: restaurant        cat: daily
+level: 3
+npc: 张阿姨
+background: It's a quiet afternoon at the noodle restaurant. 张阿姨 sits down at your table, which she never does, and puts a shiny flyer next to your bowl. "Yellow Mountain! Three days, two nights, hotel and meals included!" It costs less than the train alone.
+goal: Find out what's behind the price, and give her an honest answer that doesn't spoil her fun.
+words: 旅行团|tour group, 黄山|Yellow Mountain, 购物|shopping, 合同|contract, 导游|tour guide, 包吃包住|meals and hotel included
+hint: She's proud of this find. Ask questions before you give opinions, and let her get there herself.
+@start 张阿姨: 小林，你看！黄山三天两晚，包吃包住，才二百九十九！我给你也报个名吧？|Xiao Lin, look! Three days and two nights at Yellow Mountain, meals and hotel included, and it's only 299! Shall I sign you up too?
+> 阿姨，这是骗人的！|Tell her it's a scam!|0|hurt|You may even be right. But you've told her in one breath that she's a fool, in her own restaurant.
+> 这么便宜？您是从哪儿看到的？|Say that's so cheap! And ask where she found it.|2|where|Surprise, not suspicion. 从哪儿 is a gentle first step toward the real question.
+> 好啊，我最喜欢爬山了！|Say great, you love climbing mountains!|1|sign|She's thrilled. So are you, until you remember that things have a price even when the flyer doesn't say so.
+@hurt 张阿姨: 骗人？我朋友去过，她说挺好的！你们年轻人，什么都不相信。|A scam? My friend's been, and she said it was quite good! You young people don't believe in anything.
+> 对不起，我说得太快了。您朋友是怎么说的？|Apologize, say you spoke too soon, and ask what her friend said.|2|where|You backed off and asked for the evidence. Now she'll tell you everything, including the important bit.
+> 我是为您好。|Say it's for her own good.|0|where|Parents say that to children. She's got thirty years on you, and a wooden spoon.
+@sign 张阿姨: 太好了！那你把护照号码给我，今天就要交钱，明天就没有这个价了。|Wonderful! Then give me your passport number. We have to pay today, the price is gone tomorrow.
+> 今天就要交？为什么这么急？|Ask why it has to be today, what's the rush?|2|where|When someone hurries you, slow down. That rule works in every country.
+> 好，我现在就转给您。|Say OK, you'll send her the money right now.|0|end-pillow|You've bought something and you don't know what it is. In three days you'll own a pillow.
+@where 张阿姨: 楼下王姐给我的。她上个月去的，买了一个枕头，说睡得特别好。|Wang downstairs gave it to me. She went last month. She bought a pillow, and says she sleeps wonderfully.
+> 枕头？去黄山为什么要买枕头？|Say a pillow? Why would anyone buy a pillow on Yellow Mountain?|2|shop|You heard the one word that didn't fit. And you laughed, so she's laughing too.
+> 那枕头多少钱？|Ask how much the pillow was.|2|price|A very short question that does a lot of work. Watch her face.
+> 王姐喜欢就好。|Say as long as Wang likes it.|1|shop|Kind. But you've walked right past the most interesting thing in the story.
+@price 张阿姨: 嗯……好像是两千八。她说原来要五千呢。|Um… 2,800, I think. She says it was 5,000 before.
+> 那王姐这次旅游一共花了三千多啊。|Work it out: so Wang's trip cost her over three thousand in all.|2|think|You didn't say "scam". You added two numbers, and let the sum do the talking.
+> 两千八买枕头？她疯了吧！|Say 2,800 for a pillow? She must be crazy!|0|think|Wang's her friend. And she lives downstairs, with thin walls.
+@shop 张阿姨: 导游带他们去了几个店。王姐说，不买的话，导游就不太高兴。|The guide took them to a few stores. Wang says he wasn't too happy with people who didn't buy anything.
+> 去了几个店？在山上玩儿了多长时间？|Ask how many stores, and how long they had on the mountain.|2|think|Two questions that no flyer likes. She has to stop and count.
+> 导游高兴不高兴，跟您有什么关系？|Say what does it matter to her whether the guide's happy?|1|think|Easy for you to say. On a bus with forty people and a microphone, it matters more than you'd think.
+@think 张阿姨: 你这么一说……三天，她去了五个店，在山上只待了半天。那还旅什么游啊！|Now that you mention it… Three days, five stores, and only half a day on the mountain. What kind of trip is that?
+> 所以才这么便宜，钱是从店里来的。|Say that's why it's so cheap: the money comes from the stores.|2|wish|所以才 ties it together. You explained how it works, and nobody was stupid.
+> 我早就说了。|Say you told her so.|0|wish|Five syllables that have never made anyone happier. She'd just got there by herself.
+@wish 张阿姨: 唉，我开店十五年了，一次都没出去玩儿过，看见便宜就高兴。黄山，我是真想去。|Ah, I've had this place for fifteen years, and I haven't been away once. I saw it was cheap and got excited. I really do want to see Yellow Mountain.
+> 那就算了，在家也挺好。|Say then forget it, home's nice too.|0|end-home|She has just told you a wish that she's had for fifteen years. You closed the door on it with a yawn.
+> 那我帮您找一个不购物的团，先看合同，再交钱。|Offer to find her a group with no shopping, and to read the contract before anyone pays.|2|plan|You solved it instead of just stopping it. And 先看合同，再交钱 is worth more than the flyer.
+> 您真的应该去！我们坐高铁去，自己玩儿，怎么样？|Say she really should go! How about going by train and doing it on your own?|2|plan|You heard the wish behind the flyer. 我们 has just made her afternoon.
+@plan 张阿姨: 真的？那得花不少钱吧？店怎么办？|Really? That must cost quite a bit, though? And what about the restaurant?
+> 贵是贵一点儿，可是三天都在山上，不用买枕头！|Say it costs a bit more, but you get all three days on the mountain, and no pillows!|2|end-go|贵是贵……可是 admits the bad part and then beats it. The pillow finishes the job.
+> 没多少钱，您别担心。|Say it's not much, she shouldn't worry.|1|end-go|She runs a business. She'd rather have a number. You'll have to give her one tonight.
+@end-go! 张阿姨: 哈哈哈！好，去！我叫我妹妹来看三天店。面，今天不要钱！|Hahaha! All right, let's go! I'll have my sister look after the place for three days. No charge for the noodles today!|In October you watch the sunrise with her above the clouds. She's brought twelve boiled eggs and tells everyone that you're her nephew.
+@end-pillow! 张阿姨: 好！星期六早上五点，门口见！|Great! Saturday, five in the morning, by the gate!|Five stores, half a day of fog, and a guide who won't talk to you. The pillow's not even comfortable.
+@end-home! 张阿姨: ……也是。面凉了，我给你加点儿汤。|…I suppose so. Your noodles are cold. Let me add some soup.|She folds up the flyer and puts it in her apron. You notice that she doesn't throw it away.
+
+# s-t3-scam
+title: 您的快递丢了|A very helpful phone call
+place: dorm        cat: living
+level: 3
+npc: 客服
+background: An unknown number. A friendly voice knows your name and says it's from a delivery company. You did order a pair of running shoes last week, and they did cost 298 yuan.
+goal: End the call with all your money, and with your verification codes still secret.
+words: 客服|customer service, 快递|package delivery, 赔|compensate, 验证码|verification code, 骗子|scammer, 屏幕|screen, 余额|balance
+hint: A true detail, like your name, proves nothing. Real companies let you hang up and call them back.
+@start 客服: 您好，请问是林安先生吗？我是快递公司的客服。真对不起，您的快递被我们弄丢了。|Hello, is this Mr. Lin An? I'm calling from customer service at the delivery company. I'm so sorry, but we've lost your package.
+> 啊？我的鞋丢了？|Say what? Your shoes are lost?|1|shoes|A natural reaction. You've also just told her what was in the box.
+> 哪个快递？单号是多少？|Ask which package, and what the tracking number is.|2|number|Let them prove what they know. A real agent has the number on the screen.
+> 对，我是林安，怎么了？|Say yes, this is Lin An, what's up?|1|shoes|Polite and normal. Just remember that names leak easily. The fact that she knows yours means nothing.
+@shoes 客服: 对对对，就是您的鞋！二百九十八块的那双。我们要赔您三倍，八百九十四块！|Yes, yes, your shoes! The pair for 298 yuan. We're going to pay you three times the price, 894 yuan!
+> 三倍？太好了！怎么给我？|Say three times? Great! How do I get it?|0|app|And there goes your common sense. Companies don't usually chase you to hand out triple refunds.
+> 三倍？为什么赔这么多？|Ask why they'd pay that much.|2|rule|Good news from a stranger deserves the same questions as bad news.
+> 我先看看我的订单。|Say you'll check your order first.|2|number|Looking for yourself, in your own app, is the best thing you can do. She'll try to stop you.
+@number 客服: 单号……我这边系统有点儿慢。您不用查，这是给您赔钱的，不是要您的钱。|The number… The system's a bit slow at my end. There's no need to look it up. We're giving you money, not asking you for any.
+> 你说得也对。那怎么赔？|Say that's true, so how does it work?|0|app|She didn't answer your question. She only made you feel silly for asking. That's a technique.
+> 没有单号，我怎么知道你是谁？|Ask how you can know who she is without a number.|2|rule|Direct, reasonable and unanswerable. She'll now try a different door.
+@rule 客服: 这是公司的规定。不过今天下午五点以前要办完，不办的话，就没有了。|It's company policy. But it has to be done before five this afternoon. After that, it's gone.
+> 五点？那快一点儿吧！|Say five? Then let's be quick!|0|app|It's 4:40, of course. It's always 4:40. People who are in a hurry don't think, and she knows that.
+> 我挂了以后，自己打公司的电话问，行吗？|Ask if you can hang up and call the company yourself.|2|push|The one test that no scammer can pass. Listen to how fast her voice changes.
+@push 客服: 不用不用！那个电话要等很久。您下载一个软件，把屏幕给我看，我一步一步教您，两分钟就好。|No, no, there's no need! You'd be waiting for ages on that line. Just download an app and share your screen with me. I'll take you through it step by step. Two minutes and we're done.
+> 你要看我的屏幕？为什么？|Ask why she wants to see your screen.|2|bank|You heard the odd part. Whoever can see your screen can see your messages, your bank and your codes.
+> 好，软件叫什么？|Say OK, and ask what the app's called.|0|app|Stop here. No refund in the world needs a stranger looking at your phone.
+> 你是骗子吧？|Ask if she's a scammer.|2|bye|You don't have to win the argument or be polite about it. You've noticed. Now hang up.
+@app 客服: 太好了！软件我发给您了。打开以后，把屏幕给我看，再打开您的银行。|Great! I've sent you the app. When you've opened it, share your screen with me, then open your bank app.
+> 打开银行？等一下，我不想让你看。|Say open your bank? Hang on, you don't want her to see that.|2|bank|等一下 is the best brake in Chinese. You can use it at any point, even this late.
+> 打开了，看见了吗？|Say it's open, and ask if she can see it.|0|code|She can. She can see all of it, right down to the last yuan.
+@bank 客服: 我只是帮您啊！您的银行卡里有多少钱？我要看看能不能收我们的钱。|I'm only trying to help! How much is there on your bank card? I have to see if it can receive our money.
+> 收钱不用知道我有多少钱。再见。|Say nobody needs to know how much you have to send you money. Goodbye.|2|bye|Logic, then goodbye. Any account can receive 894 yuan, even a completely empty one. Especially that one.
+> 三千多吧。|Say a bit over three thousand.|0|code|You've just told a stranger what the evening's worth to her.
+@code 客服: 好。现在您会收到一个六位数的验证码，您念给我听就行了。|Good. You'll get a six-digit code now. Just read it out to me.
+> 短信上写着“不要告诉别人”。我不能给你。|Say the text says "don't tell anyone", so you can't give it to her.|2|bye|You read the whole message, not only the number. That line is there for exactly this phone call.
+> 好，四零七……|Say OK, 407…|0|end-lost|That number was the key to your account. She didn't ask for your money. She asked for the key.
+@bye 客服: 先生！您别挂！您不要钱了吗？五点就没有了！|Sir! Don't hang up! Don't you want your money? It'll be gone at five!
+> 对不起，不好意思，我真的不需要，谢谢您……|Say sorry, excuse me, you really don't need it, thank you…|1|end-ok|You don't owe her any manners. The longer you apologize, the longer she has to try again.
+> 不要了。我现在给快递公司打电话，再打96110。|Say no. You'll call the delivery company now, and then 96110.|2|end-safe|96110 is the police anti-fraud line. You named your next two steps, and they were both correct.
+@end-safe! 客服: ……|…|Silence, then a click. Your shoes arrive the next morning. The officer on the phone says that you've made his day.
+@end-ok! 客服: 先生，您听我说……|Sir, just listen to me…|She calls back three times. In the end you block the number. Your shoes arrive the next morning, and they're a bit too small.
+@end-lost! 客服: 好的，马上就办好了，请您等一下……|Thank you, it's nearly done, just a moment please…|3,126 yuan gone in nine seconds. You call the bank and the police at once, and get some of it back. Many people don't.
+
+# s-t3-typhoon
+title: 台风要来了|Typhoon day
+place: apartment        cat: living
+level: 3
+npc: 王浩
+background: A typhoon will reach Shanghai this evening. Classes are canceled, the metro's closing early, and your phone keeps buzzing with alerts. 王浩, who comes from Harbin and has never seen a typhoon, is putting his shoes on.
+goal: Keep 王浩 indoors and get the apartment ready before the wind arrives.
+words: 台风|typhoon, 预警|weather alert, 江边|riverside, 阳台|balcony, 花盆|flowerpot, 停水|water cut
+hint: He isn't stupid, he's excited. Give him a reason, and then give him something to do.
+@start 王浩: 走！我们去江边看浪！听说有三米高！|Come on! Let's go to the river and watch the waves! I heard they're ten feet high!
+> 你疯了吗？|Ask if he's crazy.|1|why|It's what friends say to each other. It isn't a reason, though, and he's already got one shoe on.
+> 好啊，等我一下！|Say sure, wait a second!|0|river|Two people who come from places without typhoons. What could possibly go wrong?
+> 别去，今天是红色预警，江边已经关了。|Tell him not to: it's a red alert, and the riverside's already closed.|2|why|A fact he can check, not an opinion he can argue with. And 已经关了 takes the fun out of it.
+@river 王浩: 太好了！要不要带伞？|Awesome! Should we take umbrellas?
+> 带伞有什么用？等等，我看看手机……红色预警！|Say what use is an umbrella? Hang on, you'll check your phone… it's a red alert!|2|why|The umbrella brought you to your senses. In wind like this, it's a kite with a handle.
+> 带，带两把！|Say yes, take two!|0|end-wet|In twenty minutes, neither of them will be an umbrella anymore.
+@why 王浩: 现在外面一点儿风都没有啊！你看，还出太阳了呢。|But there's no wind out there at all! Look, the sun's even come out.
+> 就是因为台风快来了，才这么安静。晚上七八点最大。|Say it's this quiet because the typhoon's on its way. It'll be strongest around seven or eight.|2|bored|就是因为……才 turns his argument around. The calm is part of it.
+> 真的呢，那晚一点儿再说。|Say true, let's see a bit later, then.|0|bored|A bit later is exactly when you don't want to be tying down flowerpots.
+> 天气预报经常不准。|Say the forecast's often wrong.|0|bored|Whose side are you on? With typhoons, if they're wrong you've lost an afternoon. If they're right, you've lost your windows.
+@bored 王浩: 那我们在家干什么？坐着等台风？|So what do we do at home? Sit and wait for it?
+> 你可以写作业。|Say he could do his homework.|1|food|He looks at you as if you'd suggested going back to Harbin on foot.
+> 先准备一下。家里有多少吃的？|Say let's get ready first, and ask how much food there is.|2|food|You've given an athlete a job. 先 suggests there's a plan, and by the second sentence there is one.
+@food 王浩: 我看看……半瓶辣椒酱，三个鸡蛋，还有你的燕麦。|Let me see… half a jar of chili sauce, three eggs and your oatmeal.
+> 够了，我们吃一天燕麦。|Say that's enough, you'll eat oatmeal for a day.|1|shop|You'd manage. He eats that much between lunch and dinner.
+> 你把别的都吃了？昨天冰箱还是满的！|Say he ate everything else? The fridge was full yesterday!|1|shop|He did, and you both know it. But the store closes in an hour.
+> 不够。趁现在没风，你去楼下超市买点儿面包、水和电池。|Say not enough. While there's still no wind, he should go to the store downstairs for bread, water and batteries.|2|shop|趁现在 = while you still can. A clear list, a short trip, and he gets to go outside after all.
+@shop 王浩: 好，我去！……我回来了！面包只剩两个，方便面全没了。我还买了六根香肠！|OK, I'm on it! … I'm back! There were only two loaves left, and the instant noodles had all gone. I got six sausages as well!
+> 水呢？|Ask about the water.|1|water|A bit abrupt after all that running, but it's the right question.
+> 你太厉害了！水和电池买到了吗？|Say he's amazing, and ask if he managed to get water and batteries.|2|water|Praise first, then the two things that aren't sausages. 买到 asks whether he succeeded.
+> 六根香肠？你就知道吃！|Say six sausages? All he ever thinks about is food!|0|water|He went out so you didn't have to. And you'll be asking for one of those sausages by nine.
+@water 王浩: 电池有，水卖光了，一瓶都没有。会停水吗？|I got batteries, but the water's sold out, there isn't a single bottle. Will they cut it off?
+> 应该不会吧，别担心。|Say probably not, don't worry.|1|balcony|Probably. But a full bucket costs nothing, and an empty one is hard to fill once the tap's dry.
+> 说不定。我们先把锅和桶都装满水。|Say you never know. Fill all the pots and buckets first.|2|balcony|说不定 is calm and careful at once. The 把 sentence tells him exactly what to do with what.
+@balcony 王浩: 装好了！连你的杯子都装满了。还有什么？|All full! I even filled your mug. What else?
+> 阳台上的花盆要搬进来，风一吹，会掉下去砸到人。|Say the flowerpots on the balcony have to come in: the wind could blow them down onto someone.|2|window|The most important job of the day. You're on the fifth floor, and people walk past below.
+> 没有了，我们看电影吧。|Say that's it, let's watch a movie.|0|pots|Look out of the window. What's out there that isn't tied down?
+@pots 王浩: 等一下，阳台上那些花怎么办？外面开始刮风了！|Wait, what about those plants on the balcony? The wind's picking up!
+> 快，你搬大的，我搬小的！|Quick, he takes the big ones, you take the small ones!|2|window|Just in time. You divided the work in eight syllables.
+> 没事，花盆很重。|Say it's fine, the pots are heavy.|0|end-pot|That's what makes it dangerous from the fifth floor. A typhoon doesn't ask how much a thing weighs.
+@window 王浩: 都搬进来了。窗户也关好了，要不要贴胶带？我在网上看见的。|They're all in. The windows are shut, too. Should we put tape on them? I saw it online.
+> 不用，关紧就行，别站在窗户旁边。|Say no need: shut them tight, and stay away from them.|2|end-cozy|A tape cross doesn't make glass any stronger. Distance does. Good call.
+> 贴吧，你想贴就贴。|Say go ahead, tape them if he likes.|1|end-cozy|It keeps him happy for ten minutes. You'll be scraping it off for ten weeks.
+@end-cozy! 王浩: 你听，好大的风！……哎，香肠你吃不吃？|Listen to that wind! … Hey, do you want a sausage?|The building hums all night. You play cards by the light of a flashlight, eat all six sausages, and he admits this is better than the river.
+@end-wet! 王浩: 我的伞！我的伞飞了！|My umbrella! My umbrella's flying away!|You never get to the river. A policeman sends you home, soaked, from the first corner. You have two umbrella handles and no bread.
+@end-pot! 王浩: 你听见了吗？……楼下是不是有声音？|Did you hear that? … Was that something downstairs?|One pot lands on a parked car. Nobody's hurt. You're lucky, and it still costs you 2,000 yuan and a lot of sleep.

@@ -49,7 +49,7 @@ Stack up advantages with 不仅/不光…还/而且…
 样子|yàngzi|n|look; appearance|她笑起来的样子跟她妈妈一模一样。|She looks exactly like her mother when she smiles.|好看的样子, 看样子, 老样子
 ## story
 周经理: 今天两个小组介绍自己的广告。市场部先来。|Today two teams present their ads. Marketing first.
-市场部同事: 我们想请一位有名的演员，拍一张漂亮的照片，上面写着“美丽的一天，从一杯水开始”。|We'd like to hire a well-known actor and shoot one beautiful picture, with the words "A beautiful day begins with a cup of water".
+市场部同事: 我们想请一位有名的演员，拍一张漂亮的照片，上面写着“美丽的一天，从一杯水开始”。|We'd like to hire a well-known actor and shoot one beautiful picture, with the words "A beautiful day begins with a cup of water."
 刘杰: 请他要多少钱？|How much would he cost?
 市场部同事: 不便宜。可是他不仅有名，而且年轻人都喜欢他。|He isn't cheap. But he's not only famous, young people love him.
 周经理: 嗯。林安，你们呢？|Mm. Alex, what about you two?
@@ -96,9 +96,9 @@ Stack up advantages with 不仅/不光…还/而且…
 - 她觉得广告没有作用|She thinks advertising is useless
 = She tests both ideas online, then checks brand recall as well as views.
 ## natural
-这个广告非常幽默。|这个广告挺逗的。|This ad's pretty funny.|逗 is everyday spoken Chinese for "funny". 幽默 is fine too but sounds more like a comment on style.
+这个广告非常幽默。|这个广告挺逗的。|This ad's pretty funny.|逗 is everyday spoken Chinese for "funny." 幽默 is fine too but sounds more like a comment on style.
 我不同意你的主意。|有意思是有意思，就是……|It's interesting, it's just that…|A soft way to disagree: grant the point with X是X, then raise the problem.
-请你想一个办法。|你给出个主意呗。|Come on, help me think of something.|出主意 is "to come up with an idea for someone". 呗 makes it casual, for friends only.
+请你想一个办法。|你给出个主意呗。|Come on, help me think of something.|出主意 is "to come up with an idea for someone." 呗 makes it casual, for friends only.
 ## fix
 这个杯子不是贵，但是大。|这个杯子不是贵，而是大。|To replace a wrong idea with the right one, pair 不是 with 而是.
 不仅他会英语，还会法语。|他不仅会英语，还会法语。|One subject with two abilities: put the subject before 不仅.
@@ -124,7 +124,7 @@ title: 广告小组的群聊|The ad team's group chat|chat log
 市场部小组长：手大没关系，便于看清楚。现在“新月”两个字很清楚，一眼就能看见，这是最大的优点。|Marketing lead: That's fine, it makes it easy to see. The word 新月 is very clear now and jumps out at once. That's its biggest strength.
 市场部同事：我有个问题。下面的文字太多了：“不仅好洗，而且保温时间长，颜色多样，价格合适，老人孩子都适合。”谁看得完啊？|Marketing colleague: One problem. There's too much text underneath: "Not only easy to wash, but keeps warm for hours, in a range of colors, at the right price, for young and old alike." Who's going to read all that?
 林安：可是这些都是真的……|Alex: But it's all true…
-市场部小组长：广告不是说明书。你什么都说，别人就什么都记不住。只留一个特点，我建议留“好洗”。|Marketing lead: An ad isn't a manual. Say everything and people remember nothing. Keep just one feature. I suggest "easy to wash".
+市场部小组长：广告不是说明书。你什么都说，别人就什么都记不住。只留一个特点，我建议留“好洗”。|Marketing lead: An ad isn't a manual. Say everything and people remember nothing. Keep just one feature. I suggest "easy to wash."
 刘杰：同意。调查的时候，一半以上的人都选了这个。|Liu Jie: Agreed. More than half the people in the survey picked that.
 林安：好，我改。我以前觉得优点写得越多，效果越好，看来我想错了。|Alex: OK, I'll change it. I used to think the more strengths you list, the better it works. Looks like I was wrong.
 市场部同事：很多人都有这个想法，不是你笨，而是你太喜欢这个杯子了，哈哈。|Marketing colleague: Lots of people think that. It's not that you're slow, it's that you love this cup too much, haha.
@@ -135,7 +135,7 @@ title: 广告小组的群聊|The ad team's group chat|chat log
 刘杰：……|Liu Jie: …
 市场部小组长：说正事。广告下个星期一推出，先在地铁站和网上放两个星期，看看效果。如果有效，九月再多放几个地方。|Marketing lead: Back to business. The ad comes out next Monday, in subway stations and online, for two weeks at first, to see how it does. If it works, we'll put it in more places in September.
 周经理：改得不错。记住，好广告不是让人觉得广告有意思，而是让人觉得杯子有意思。|Manager Zhou: Good changes. Remember: a good ad doesn't make people think the ad is interesting, it makes them think the cup is.
-林安：明白！我把这句话写在本子上了，就写在“两点”的下面。|Alex: Got it! I've written that down in my notebook, right under "two points".
+林安：明白！我把这句话写在本子上了，就写在“两点”的下面。|Alex: Got it! I've written that down in my notebook, right under "two points."
 刘杰：经理，我现在就去剪指甲。|Liu Jie: Manager Zhou, I'm off to cut my nails.
 ## readcheck
 ? 小组长为什么说“广告不是说明书”？|Why does the team lead say "an ad isn't a manual"?

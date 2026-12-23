@@ -1,0 +1,41 @@
+## goals
+Check a restaurant bill before you pay
+## scene
+Three students have just finished a hotpot dinner. One of them posts a photo of the bill in their group chat.
+## words
+小票|xiǎopiào|n|receipt; itemized bill|小票别丢，换东西的时候要用。|Don't lose the receipt. You'll need it if you want to exchange anything.|看小票, 一张小票
+火锅|huǒguō|n|hotpot|天一冷，我就想吃火锅。|As soon as it gets cold, I want hotpot.|吃火锅, 火锅店
+锅底|guōdǐ|n|hotpot broth|锅底要辣的还是不辣的？|Do you want the spicy broth or the plain one?|点锅底, 辣锅底
+豆腐|dòufu|n|tofu|这家的豆腐又便宜又新鲜。|The tofu here is cheap and fresh.|一盘豆腐
+打九折|dǎ jiǔ zhé|phr|to give 10% off (you pay nine tenths)|今天所有的书打九折。|All books are 10% off today.
+## reading
+title: 谁吃了五碗米饭？|Who ate five bowls of rice?|receipt and group chat
+小月亮火锅店。十二号桌，三位客人。星期五晚上八点二十五分。|Little Moon Hotpot. Table 12, party of three. Friday, 8:25 p.m.
+锅底一个，一半辣，一半不辣：五十八元。|Broth, one pot, half spicy and half plain: 58 yuan.
+牛肉两盘：九十六元。羊肉一盘：四十二元。|Beef, two plates: 96 yuan. Lamb, one plate: 42 yuan.
+青菜一大盘：二十六元。豆腐一盘：十二元。|Mixed greens, one large plate: 26 yuan. Tofu, one plate: 12 yuan.
+米饭五碗：十五元。啤酒两瓶：二十四元。|Rice, five bowls: 15 yuan. Beer, two bottles: 24 yuan.
+一共：二百七十三元。|Total: 273 yuan.
+学生打九折，付钱以前请给服务员看学生证。|Students get 10% off. Please show your server your student ID before paying.
+付钱以后发现问题，请在三天以内带着小票来店里。|If you find a mistake after paying, please bring this receipt to the restaurant within three days.
+小雨：等等，先别付！米饭五碗？我一碗都没吃。|Xiaoyu: Wait, don't pay yet! Five bowls of rice? I didn't have any.
+大伟：我只吃了一碗。他们一定写错了，我去跟服务员说。|Dawei: I only had one. They must've gotten it wrong. I'll go talk to the server.
+志明：……别去。没写错。|Zhiming: ...Don't. It isn't wrong.
+志明：我点了辣的，太辣了，我又不好意思说。|Zhiming: I'm the one who ordered spicy. It was way too spicy, and I was too embarrassed to say so.
+小雨：那你把学生证拿出来，这次你去付。|Xiaoyu: Then get your student ID out. You're paying this time.
+## readcheck
+? 志明吃了几碗米饭？|How many bowls of rice did Zhiming eat?
+- 一碗|One
+- 三碗|Three
++ 四碗|Four
+= Five bowls in all: 小雨 had none, 大伟 had one, and 志明 says the bill 没写错.
+? 他们想少付一点儿钱，应该怎么做？|They want to pay a little less. What should they do?
++ 付钱以前给服务员看学生证|Show a student ID before paying
+- 三天以内再来吃一次|Eat there again within three days
+- 告诉服务员米饭写错了|Tell the server the rice is wrong
+= 学生打九折，付钱以前请给服务员看学生证. The three days are for reporting mistakes.
+? 志明为什么一开始没说菜太辣？|Why didn't Zhiming say at first that the food was too spicy?
+- 他怕服务员生气|He was afraid the server would be angry
++ 他觉得不好意思|He was embarrassed
+- 他以为大家都觉得辣|He thought everyone found it spicy
+= 太辣了，我又不好意思说: he was the one who had ordered it.

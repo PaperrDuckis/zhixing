@@ -47,7 +47,7 @@ Pudong Airport, a September morning, two years after Alex landed here with a sui
 发出|fāchū|v|to send out; to give off (sound, light)|冰箱半夜发出奇怪的声音，我以为家里有老鼠。|The fridge made such odd noises at night that I thought we had mice.|发出通知, 发出声音
 赶上|gǎnshàng|v|to make it in time; to catch up with|我跑得鞋都掉了，终于赶上了最后一班车。|I ran so hard I lost a shoe, but I caught the last bus.|赶上飞机, 赶上了, 赶不上
 ## story
-旁白: 早晨六点半，浦东机场。林安拉着一个箱子，旁边站着陈雨欣、王浩和陈叔叔。|Six thirty in the morning, Pudong Airport. Alex is pulling a suitcase, with Yuxin, Wang Hao and Uncle Chen beside him.
+旁白: 早晨六点半，浦东机场。林安刚托运完箱子，旁边站着陈雨欣、王浩和陈叔叔。|Six thirty in the morning, Pudong Airport. Alex has just checked his suitcase. Yuxin, Wang Hao and Uncle Chen are beside him.
 陈叔叔: 小林，箱子里我给你装了三罐茶叶，还有馒头。飞机上的饭，我不放心。|Alex, I packed three tins of tea in your suitcase, and some steamed buns. I don't trust airplane food.
 林安: 叔叔，这把钥匙还给您。这两个月，谢谢您。|Uncle, here's the key back. Thank you for these two months.
 陈叔叔: 你留着。那间屋子，我不租给别人。|You keep it. I'm not renting that room to anybody else.
@@ -118,7 +118,7 @@ Write a message to send when your plane lands: you've arrived safely, one thing 
 ## reading
 title: 飞机上的座位12A|Seat 12A|journal
 这是我第三本绿色笔记本的第一页。飞机刚刚起飞，窗外全是云，一片一片的，像陈叔叔倒茶时的热气。|This is the first page of my third green notebook. The plane's just taken off, and outside the window it's all clouds, drift after drift of them, like the steam when Uncle Chen pours tea.
-过安检的时候，工作人员指着我的箱子问：“这里面是什么？”我说：“三罐茶叶，八个馒头，一包干辣椒，还有一袋花生糖。”他看了我一眼，笑了：“你家里人给装的吧？”我本来想说不是，不知道为什么，说出来的却是：“对，家里人。”|At security the officer pointed at my suitcase and asked, "What's in here?" "Three tins of tea," I said, "eight steamed buns, a pack of dried chilies, and a bag of peanut candy." He glanced at me and smiled. "Your family packed that for you, didn't they?" I meant to say no. I don't know why, but what came out was, "Yes, my family."
+托运行李的时候，工作人员指着我的箱子问：“这里面是什么？”我说：“三罐茶叶，八个馒头，半瓶辣椒酱，还有一袋花生糖。”他看了我一眼，笑了：“你家里人给装的吧？”我本来想说不是，不知道为什么，说出来的却是：“对，家里人。”|At the baggage counter the agent pointed at my suitcase and asked, "What's in here?" "Three tins of tea," I said, "eight steamed buns, half a jar of chili sauce, and a bag of peanut candy." He glanced at me and smiled. "Your family packed that for you, didn't they?" I meant to say no. I don't know why, but what came out was, "Yes, my family."
 两年前，我也坐在靠窗的座位上，城市的灯光一点儿一点儿变大。那时候我最怕的是说错。现在我想了想，这两年里最好的事，没有一件不是从说错开始的：叫错了马女士，认识了一位朋友；听错了“两点”，学会了开会；甚至那碗太辣的面，也是因为我没说清楚。|Two years ago I had a window seat, too, and I watched the city's lights grow little by little. What I was most afraid of then was getting something wrong. Thinking about it now, there isn't one good thing in these two years that didn't start with a mistake. I got Ms. Ma's name wrong and made a friend. I misheard 两点 and learned how to run a meeting. Even that bowl of noodles that was too spicy came from my not being clear.
 背包里有三样东西，我不知道回国以后怎么跟人解释：一把上海老街上的钥匙，一篇说朋友“很好吃”的作文，还有一张面馆的菜单，背面写满了大家的名字。张阿姨写的是：“多辣，已记住。”爸爸大概会问，这些东西有什么用。我得好好想一想，应该从哪儿讲起。|There are three things in my backpack that I don't know how I'll explain back home: a key from an old street in Shanghai, an essay that says my friend is "delicious," and a menu from the noodle place with everyone's names all over the back. Auntie Zhang wrote: "Extra spicy. Noted." Dad will probably ask what any of this is good for. I'll have to think about where to begin.
 我还没适应这个安静的座位。没有王浩的歌声，没有楼上孩子的脚步声，也没有人喊“小林，吃饭了”。|I'm not used to this quiet seat yet. There's no Wang Hao singing, no kids' footsteps upstairs, nobody shouting, "Alex, dinner!"
@@ -129,7 +129,7 @@ title: 飞机上的座位12A|Seat 12A|journal
 ## readcheck
 ? 工作人员问箱子的时候，林安为什么说“家里人”？|Why did Alex say 家里人 when he was asked about the suitcase?
 - 他父母从美国来了|His parents had come from the US
-- 他怕工作人员检查太久|He was afraid the search would take too long
+- 他怕工作人员检查太久|He was afraid the inspection would take too long
 + 在上海的朋友对他像家人一样|His friends in Shanghai are like family to him
 = 我本来想说不是……说出来的却是：“对，家里人。”
 ? 林安觉得这两年最好的事有什么共同的地方？|What do the best things of these two years have in common, according to Alex?

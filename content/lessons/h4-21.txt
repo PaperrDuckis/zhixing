@@ -34,9 +34,9 @@ scene: In the tea house after the museum. Sophie has been drawing on a paper nap
 林安: 熊？|A bear?
 苏菲: 是老虎！博物馆里那只布老虎！|It's a tiger! The cloth tiger from the museum!
 李老师: 这么像熊的老虎，很少见。|A tiger that looks this much like a bear. Very rare.
-苏菲: 老师！|Teacher Li!
+苏菲: 老师！|Professor Li!
 李老师: 我是说，你下了功夫。这两只眼睛一大一小，画得很巧。|I mean you put real work into it. One eye big, one eye small. That's skillful.
-林安: 老师，您也会画画吗？|Can you draw too, Teacher Li?
+林安: 老师，您也会画画吗？|Can you draw too, Professor Li?
 李老师: 少年的时候学过，还拿过一个奖。|I took lessons as a boy. I even won a prize.
 苏菲: 您画的是什么？|What did you draw?
 李老师: 题目叫作“大桥”。当时四十个学生，三十九个画的是桥，只有我画的是桥底下卖西瓜的。|The topic was "The Great Bridge." There were forty of us. Thirty-nine drew the bridge. I was the only one who drew the man selling watermelons under it.
@@ -48,8 +48,8 @@ scene: In the tea house after the museum. Sophie has been drawing on a paper nap
 - 一只熊|A bear
 + 一只老虎|A tiger
 - 一个西瓜|A watermelon
-= 是老虎！ Alex guessed 熊, and Teacher Li can see why.
-? 李老师小时候画了什么？|What did Teacher Li draw as a boy?
+= 是老虎！ Alex guessed 熊, and Professor Li can see why.
+? 李老师小时候画了什么？|What did Professor Li draw as a boy?
 - 一座大桥|A big bridge
 - 一碗面|A bowl of noodles
 + 一个卖西瓜的人|A man selling watermelons

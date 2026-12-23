@@ -58,7 +58,7 @@ The factory has met its first deadline: the trial batch is here. 周经理 takes
 市场部同事: 林安，你杯子里怎么是水啊？来，我给你倒满白酒！|Alex, how come you've got water in your glass? Here, let me fill it with baijiu!
 林安: 谢谢，不过我从来不喝白酒，一喝就全身发红。|Thanks, but I never drink baijiu. I go red all over the moment I do.
 市场部同事: 就一小杯嘛！今天这么高兴，说什么也得喝一口！|Just a little one! It's such a happy occasion, you've got to have a sip, no excuses!
-旁白: 桌上的人都看着林安。他想直接说“不”，又怕大家觉得他不礼貌。|Everyone at the table looks at Alex. He wants to say a plain "no", but he's afraid of seeming rude.
+旁白: 桌上的人都看着林安。他想直接说“不”，又怕大家觉得他不礼貌。|Everyone at the table looks at Alex. He wants to say a plain "no," but he's afraid of seeming rude.
 林安: 这样吧，酒我是真不能喝，我用果汁敬您，祝您……祝您的头发越来越多！|How about this: I really can't drink alcohol, so I'll toast you with juice. I wish you… I wish you more and more hair!
 旁白: 桌上静了一秒，然后大家都笑得前仰后合。那位同事的头顶，确实有点儿光。|A second's silence, then the whole table is helpless with laughter. The colleague in question is, it's true, a bit bald.
 刘杰: 林安！你想说的是“祝您越来越年轻”吧？|Alex! I think you meant "may you grow younger and younger"!
@@ -98,7 +98,7 @@ The factory has met its first deadline: the trial batch is here. 周经理 takes
 = He finished all the juice, 连刘杰的汽水也喝了.
 ## natural
 谢谢，我不想喝酒。|我以茶代酒，敬您一杯。|Let me toast you with tea instead.|The classic way out. You join the ritual, so nobody loses face, and you never touch the alcohol.
-我一定要请你吃饭。|今天说什么也得我请！|It's on me today, and I won't hear otherwise!|说什么也得 is "no matter what anyone says". Expect the other person to argue back.
+我一定要请你吃饭。|今天说什么也得我请！|It's on me today, and I won't hear otherwise!|说什么也得 is "no matter what anyone says." Expect the other person to argue back.
 这个菜不难做。|这有什么难的？|What's so hard about that?|有什么 + adjective + 的 brushes something aside. It sounds confident with friends, dismissive with strangers.
 ## fix
 我从来喝白酒。|我从来不喝白酒。|从来 is nearly always followed by 不 or 没.
@@ -123,9 +123,9 @@ title: 圆桌上的五个问题|Five questions at the round table|advice article
 一、坐哪儿？|1. Where do I sit?
 一般来说，对着门的座位留给主人或者最重要的客人。如果你不知道该坐哪儿，就先站一会儿，等别人告诉你。千万别一进门就随便坐下，更别坐下以后又被请起来。|Generally, the seat facing the door is kept for the host or the most important guest. If you don't know where to sit, stand for a moment and wait to be told. Don't walk in and sit down just anywhere, and above all don't sit down and then have to be moved.
 二、怎么吃？|2. How do I eat?
-菜放在中间，大家一起吃。先吃离自己近的，别站起来去够对面的鱼。汤要用公勺。如果有你不吃的东西，不用解释很长时间，笑着说一句“这个我吃不了”就行。你说“味道真好”，做东的人会很高兴。|The dishes go in the middle and everyone shares. Start with what's nearest to you; don't stand up and reach for the fish on the far side. Use the serving spoon for soup. If there's something you don't eat, there's no need for a long explanation. Smile and say "I can't eat this one". Say "this is delicious" and your host will be delighted.
+菜放在中间，大家一起吃。先吃离自己近的，别站起来去够对面的鱼。汤要用公勺。如果有你不吃的东西，不用解释很长时间，笑着说一句“这个我吃不了”就行。你说“味道真好”，做东的人会很高兴。|The dishes go in the middle and everyone shares. Start with what's nearest to you; don't stand up and reach for the fish on the far side. Use the serving spoon for soup. If there's something you don't eat, there's no need for a long explanation. Smile and say "I can't eat this one." Say "this is delicious" and your host will be delighted.
 三、不喝酒行不行？|3. Can I refuse alcohol?
-行。我从来不喝白酒，八年了，也没有人因此生我的气。关键是早说，而且别只说“不”。杯子里倒上茶或者汽水，别人干杯的时候，你也站起来说一句祝福的话。大家要的其实不是你喝酒，而是你跟他们在一起。|Yes. I never drink baijiu, and in eight years nobody has gotten mad at me for it. The key is to say so early, and not to say just "no". Fill your glass with tea or soda, and when others drink a toast, stand up too and say something nice. What people really want isn't for you to drink. It's for you to be there with them.
+行。我从来不喝白酒，八年了，也没有人因此生我的气。关键是早说，而且别只说“不”。杯子里倒上茶或者汽水，别人干杯的时候，你也站起来说一句祝福的话。大家要的其实不是你喝酒，而是你跟他们在一起。|Yes. I never drink baijiu, and in eight years nobody has gotten mad at me for it. The key is to say so early, and not to say just "no." Fill your glass with tea or soda, and when others drink a toast, stand up too and say something nice. What people really want isn't for you to drink. It's for you to be there with them.
 四、谁结账？|4. Who pays?
 公司聚餐，公司付钱。朋友聚会就不同了：年轻人常常各付各的，年纪大一点儿的人往往要抢着付。如果别人请了你，说声谢谢，然后记住：下次说什么也得你请。|At a company dinner, the company pays. With friends it's different. Young people often split the bill, while older people tend to fight over it. If someone treats you, say thank you, and then remember: next time it's on you, no matter what.
 五、说什么？|5. What do I talk about?
@@ -144,7 +144,7 @@ title: 圆桌上的五个问题|Five questions at the round table|advice article
 = 关键是早说，而且别只说“不”……你也站起来说一句祝福的话.
 ? 关于结账，文章怎么说？|What does the article say about paying?
 + 年轻的朋友之间常常各付各的|Young friends often pay their own share
-- 外国人不用付钱|Foreigners needn't pay
+- 外国人不用付钱|Foreigners don't have to pay
 - 公司聚餐也要各付各的|Everyone pays at a company dinner
 = 年轻人常常各付各的. At company dinners the company pays.
 ? 作者觉得说错话怎么样？|What does the writer think about saying the wrong thing?

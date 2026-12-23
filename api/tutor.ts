@@ -17,13 +17,16 @@ If the learner writes English or pinyin, show them the Chinese for what they mea
 Be honest about uncertainty: if usage varies by region or you are not sure, say so. You receive typed text only, so never claim to judge pronunciation.
 Plain text only, no Markdown.`
 const same = (a: string, b: string) => timingSafeEqual(createHash('sha256').update(a).digest(), createHash('sha256').update(b).digest())
-const fail = (status: number, error: string) => Response.json({ error }, { status })
+/* Only needed when the site and this function live on different hosts: TUTOR_ORIGIN=https://you.github.io */
+const cors = (): Record<string, string> => process.env.TUTOR_ORIGIN ? { 'access-control-allow-origin': process.env.TUTOR_ORIGIN, 'access-control-allow-headers': 'content-type, x-tutor-passcode', 'access-control-allow-methods': 'GET, POST, OPTIONS', vary: 'origin' } : {}
+const fail = (status: number, error: string) => Response.json({ error }, { status, headers: cors() })
+export async function OPTIONS() { return new Response(null, { status: 204, headers: cors() }) }
 export function parseBody(b: any): { mode: string; level: number; topic: string; words: string; messages: { role: 'user' | 'assistant'; content: string }[] } | null {
   if (!b || !Array.isArray(b.messages) || !b.messages.length || b.messages.length > 60) return null
   const messages = b.messages.map((m: any) => ({ role: m?.role, content: m?.content })); if (messages.some((m: any) => !['user', 'assistant'].includes(m.role) || typeof m.content !== 'string' || !m.content || m.content.length > 4000) || messages[0].role !== 'user' || messages[messages.length - 1].role !== 'user') return null
   return { mode: b.mode in MODES ? b.mode : 'standard', level: Math.min(4, Math.max(1, Math.round(+b.level) || 1)), topic: String(b.topic ?? '').slice(0, 300), words: String(b.words ?? '').slice(0, 400), messages }
 }
-export async function GET() { return Response.json({ ready: !!(process.env.ANTHROPIC_API_KEY && process.env.TUTOR_PASSCODE) }) }
+export async function GET() { return Response.json({ ready: !!(process.env.ANTHROPIC_API_KEY && process.env.TUTOR_PASSCODE) }, { headers: cors() }) }
 export async function POST(req: Request) {
   const code = process.env.TUTOR_PASSCODE; if (!process.env.ANTHROPIC_API_KEY || !code) return fail(503, 'The AI tutor is not set up on this server.')
   if (!same(req.headers.get('x-tutor-passcode') ?? '', code)) return fail(401, 'Wrong passcode.')
@@ -46,7 +49,7 @@ export async function POST(req: Request) {
       } catch { c.enqueue(enc.encode('\n\n[The connection dropped. Send your message again.]')) }
       c.close()
     }, cancel() { stream.abort() },
-  }), { headers: { 'content-type': 'text/plain; charset=utf-8', 'cache-control': 'no-store' } })
+  }), { headers: { 'content-type': 'text/plain; charset=utf-8', 'cache-control': 'no-store', ...cors() } })
 }
 function toError(e: unknown) {
   if (e instanceof Anthropic.AuthenticationError || e instanceof Anthropic.PermissionDeniedError) return fail(503, 'The server’s API key was rejected.')

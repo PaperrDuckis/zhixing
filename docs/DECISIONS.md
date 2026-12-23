@@ -1,0 +1,17 @@
+# Decisions
+| Decision | Why |
+|---|---|
+| HSK 3.0 syllabus of November 2025, not the 2021 standard or HSK 2.0 | It's the newest official list. The old level is kept as a separate field per word |
+| Text files as the source of all content | Anyone can correct a sentence without touching code, and changes show up clearly in version control |
+| Static site with hash routes | Free hosting anywhere, works offline, no server to maintain |
+| One review card per word per skill | The brief asks for active and passive vocabulary to be told apart. Averages would hide the gap |
+| Generated exercises counted separately from written ones | Multiplying templates to reach 12,000 would have been inflation |
+| No pronunciation score | Browser tools can't score Mandarin pronunciation reliably. The app shows pitch and, if you turn it on, what a recognizer heard |
+| Pinyin forced into the speech engine | Speech models misread characters with several readings. The app's own pinyin decides, so text and audio agree |
+| Every audio clip checked by a speech recognizer | Listening to 24,000 clips by hand wasn't possible |
+| Narrator voice from a non-commercial corpus | Clearest free Mandarin voice found, and this is for personal study. The other engine can replace it |
+| Updates ask first | A page that reloads by itself could lose a half-typed answer |
+| AI tutor off by default, behind a passcode | It costs money per message, and an open URL would let strangers spend it |
+| Practice papers built from course items | Real papers are copyrighted. They're labeled unofficial everywhere |
+| Speech recognition off by default | Some browsers send recordings to their maker |
+| Lesson dialogues, stories and scenes share one cast and timeline | `STORY_BIBLE.md` settles facts, so units written separately agree |

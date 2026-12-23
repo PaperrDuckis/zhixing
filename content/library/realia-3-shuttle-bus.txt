@@ -1,0 +1,39 @@
+## goals
+Use a timetable with exceptions to choose the right bus
+## scene
+Your university has two campuses, forty minutes apart. The shuttle timetable is posted at the stop, with a yellow sheet stuck over one corner.
+## words
+校区|xiàoqū|n|campus (one of several)|我们学校有三个校区。|Our university has three campuses.|南校区, 新校区
+校车|xiàochē|n|school bus; campus shuttle|校车每天早上七点到小区门口。|The school bus gets to the gate of our complex at seven every morning.|坐校车
+座位|zuòwèi|n|seat|后面还有座位，进来吧。|There are still seats at the back. Come on in.|有座位, 没有座位
+刷卡|shuākǎ|v|to tap or swipe a card|进图书馆要先刷卡。|You have to tap your card to get into the library.|刷校园卡
+免费|miǎnfèi|adj|free of charge|六岁以下的孩子免费。|Children under six are free.|学生免费
+## reading
+title: 校车时间表|Campus shuttle timetable|timetable
+南校区到北校区，路上要四十分钟。|South Campus to North Campus: 40 minutes.
+星期一到星期五，从南校区出发：七点十分、八点、九点半、一点、三点、五点半。|Monday to Friday, leaving South Campus: 7:10, 8:00, 9:30, 1:00, 3:00, 5:30.
+从北校区回来：十点二十、十二点、两点、四点十分、六点半、九点。|Returning from North Campus: 10:20, 12:00, 2:00, 4:10, 6:30, 9:00.
+周末只有一班：上午九点去，下午五点回。节日没有校车。|Weekends, one bus only: out at 9 a.m., back at 5 p.m. No service on public holidays.
+上车地点：南校区在图书馆东边，北校区在体育馆门口。|Boarding points: east of the library on South Campus; outside the gym on North Campus.
+学生刷校园卡，免费。其他人五块钱，请用手机付。|Students tap their campus card and ride free. Everyone else pays five yuan by phone.
+车上有四十五个座位，坐满以后不能再上，也不能站着。|The bus has 45 seats. Once they're full, no one else can board, and standing isn't allowed.
+八点那班人最多，常常七点五十就坐满了。九点有课的同学，最好坐七点十分的。|The 8:00 is the busiest and is often full by 7:50. If you have a nine o'clock class, the 7:10 is your best bet.
+黄色的纸：|Yellow sheet:
+这个星期三，北校区开运动会，附近的路下午两点到五点不能过车。|This Wednesday there's a sports meet on North Campus, and the roads nearby are closed to traffic from 2 to 5 p.m.
+三点去的那班和两点、四点十分回来的那两班都没有。其他的不变。|The 3:00 out and the 2:00 and 4:10 back won't run. All other buses are unchanged.
+## readcheck
+? 这个星期三下午四点，你在北校区有课。你应该坐几点的车？|You have a class on North Campus at four this Wednesday afternoon. Which bus should you take?
+- 三点的|The 3:00
++ 一点的|The 1:00
+- 五点半的|The 5:30
+= On Wednesday 三点去的那班 isn't running, so the last bus before your class is at one.
+? 为什么最好别坐八点的车去上九点的课？|Why is it better not to take the 8:00 to a nine o'clock class?
+- 路上太慢，九点到不了|It's too slow to get there by nine
+- 八点的车要付五块钱|The 8:00 costs five yuan
++ 可能没有座位，上不去|It may be full and you won't get on
+= 常常七点五十就坐满了, and 坐满以后不能再上. The ride itself takes only forty minutes.
+? 你的朋友不是学生，星期六想跟你去北校区。哪个是对的？|Your friend isn't a student and wants to go to North Campus with you on Saturday. Which is right?
++ 上午九点坐车，他要用手机付五块钱|Take the 9 a.m. bus; he pays five yuan by phone
+- 上午九点半坐车，他不用付钱|Take the 9:30 a.m. bus; he rides free
+- 周末没有校车，要坐地铁|There's no weekend bus, so take the metro
+= 周末只有一班：上午九点去. Non-students: 五块钱，请用手机付.

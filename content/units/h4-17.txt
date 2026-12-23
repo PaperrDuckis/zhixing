@@ -114,7 +114,7 @@ Introduce yourself in a job interview: what you study, one strength with an exam
 ## write
 Email a company to ask about a summer job. Introduce yourself, say why you're suitable, and ask politely whether you can have an interview.|您好！我在网上看到贵公司正在招聘暑期翻译。我是大学三年级的学生，英语是我的母语，汉语通过了四级考试。去年我在一家公司打过工，对翻译工作很熟悉。不知能否给我一次面试的机会？谢谢！
 ## reading
-title: 李老师的二十个毕业生|Teacher Li's twenty graduates|newspaper column
+title: 李老师的二十个毕业生|Professor Li's twenty graduates|newspaper column
 每年六月，都有学生来问我：“老师，我应该选什么工作？”我不会算命，所以只能讲讲以前的学生。|Every June students come and ask me, "Sir, what job should I choose?" I can't tell fortunes, so all I can do is tell them about former students.
 十年前，我教过一个班，一共二十个人。毕业的时候，我让他们每个人写下自己的理想，放在一个盒子里。今年春天，我们又见了一次面，大家一起把盒子打开了。|Ten years ago I taught a class of twenty. When they graduated I had each of them write down their ambition and put it in a box. This spring we met again, and we opened it together.
 结果很有意思。二十个人里，真正做了当年想做的工作的，只有四个。想当律师的开了一家面包店，想当翻译的成了警察，说“这辈子不当老师”的那位，现在是我的同事。|The result was interesting. Of the twenty, only four were actually doing what they'd wanted to do. The one who wanted to be a lawyer had opened a bakery. The would-be translator had become a police officer. And the one who'd said, "I'll never be a teacher as long as I live", is now my colleague.
@@ -134,12 +134,12 @@ title: 李老师的二十个毕业生|Teacher Li's twenty graduates|newspaper co
 - 她没有通过考试|She failed her exams
 + 她发现自己更关心吃的|She found that food was what she cared about
 = 每天都在想中午吃什么……那才是我真正关心的问题.
-? 李老师为什么喜欢换了五次工作的学生说的话？|Why does Teacher Li like what the student who changed jobs five times said?
+? 李老师为什么喜欢换了五次工作的学生说的话？|Why does Professor Li like what the student who changed jobs five times said?
 + 他没有把失败看成坏事|He doesn't treat failure as a bad thing
 - 他最后很成功|He became very successful
 - 他现在也是老师|He's a teacher now too
 = 我也知道了五种不适合我的生活，这也是收获.
-? 李老师最后想告诉毕业生什么？|What does Teacher Li want to tell graduates in the end?
+? 李老师最后想告诉毕业生什么？|What does Professor Li want to tell graduates in the end?
 - 分数和工资最重要|Grades and salary matter most
 + 想一想自己真正喜欢什么，不用着急|Think about what you really love, and don't rush
 - 马上写下自己的理想|Write down your ambition at once

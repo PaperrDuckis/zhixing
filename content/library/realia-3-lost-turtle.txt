@@ -1,0 +1,36 @@
+## goals
+Read a lost-pet poster and work out what's already been solved
+## scene
+A poster is taped up beside the elevator in an apartment building. Two people have added to it by hand.
+## words
+乌龟|wūguī|n|turtle; tortoise|这只乌龟比我爷爷还老。|This turtle's older than my grandpa.|一只乌龟, 养乌龟
+闪电|shǎndiàn|n|lightning|下雨以前，天上有闪电。|There was lightning in the sky before the rain.|一道闪电
+壳|ké|n|shell|乌龟一害怕，头就回到壳里去了。|When a turtle gets scared, its head goes back into its shell.|乌龟壳, 鸡蛋壳
+咬|yǎo|v|to bite|别怕，我家的狗不咬人。|Don't be scared, our dog doesn't bite.|咬人, 咬一口
+## reading
+title: 找乌龟！|Lost turtle!|poster
+它叫“闪电”，今年十二岁，跟盘子差不多大，壳是绿色的，上面有一个白点儿。|His name is Lightning. He's twelve, about the size of a plate, with a green shell that has one white spot on it.
+星期六下午，我在楼下给它洗澡。我接了一个电话，再一看，它不见了。|On Saturday afternoon I was giving him a bath downstairs. I took a phone call, looked again, and he was gone.
+我知道你们想说什么：“乌龟能跑多快？”请相信我，它很快。|I know what you're going to say: "How fast can a turtle run?" Believe me, he's fast.
+它不咬人，但是特别怕狗。|He doesn't bite, but he's terrified of dogs.
+如果您看见它，请先把它放进一个箱子里，然后来找我。别给它吃面包，可以给它一点儿苹果。|If you see him, please put him in a box first, then come and find me. No bread, but he can have a little apple.
+我住三号楼二零一，晚上七点以后都在家。谢谢！小方|I'm in Building 3, Apartment 201, and I'm always home after seven. Thank you! Xiao Fang
+铅笔写的：星期日早上，我在五号楼门口看见它了，可是我没追上。王奶奶|In pencil: I saw him outside Building 5 on Sunday morning, but I couldn't catch up with him. Grandma Wang
+红笔写的：找到了，谢谢大家！它在六号楼后面的草地上，正在吃草。|In red pen: Found him! Thanks, everyone! He was on the grass behind Building 6, having a snack.
+一天半，它走了三百米。以后谁再说这个名字不合适，我就请他看这张纸。小方|Three hundred meters in a day and a half. The next person who says the name doesn't suit him gets shown this poster. Xiao Fang
+## readcheck
+? “闪电”是怎么丢的？|How did Lightning get lost?
+- 有一只狗跑过来，它害怕了|A dog ran up and scared him
++ 小方接电话的时候没看着它|Xiao Fang took a call and wasn't watching him
+- 小方出门的时候忘了关门|Xiao Fang left the door open on the way out
+= 我接了一个电话，再一看，它不见了. The dog is only something he's afraid of.
+? 你今天看见这张纸，应该做什么？|You see this poster today. What should you do?
+- 去六号楼后面找乌龟|Go and look for the turtle behind Building 6
+- 晚上七点以后去二零一|Go to Apartment 201 after seven
++ 什么都不用做|Nothing at all
+= The note in red pen says 找到了，谢谢大家！
+? 小方现在觉得“闪电”这个名字怎么样？|What does Xiao Fang think of the name Lightning now?
++ 很合适|It fits
+- 应该换一个|It should be changed
+- 太难听了|It sounds awful
+= Three hundred meters in a day and a half is the proof for anyone who says 这个名字不合适.

@@ -197,5 +197,5 @@ Checked the generated pinyin of every example, first accepted answer, filled clo
 - Pinyin 偶尔 shows as ǒuěr; standard spelling is ǒu'ěr. It comes from `content/units/h4-10.txt`, which was outside this review.
 - 李老师 is "Professor Li" here because the setting is a university. Check that this matches the stories, and whether the English should use a title that fits Professor Li's gender elsewhere.
 - "Metro" was kept because the rest of the course uses it. "Subway" is the more usual American word.
-- Order exercises accept one order only. I removed the clear double answers, but Chinese lets a topic or time phrase move for emphasis, so a few learners may still build another defensible sentence.
-- Drills and typed corrections accept only the listed answers. The obvious alternatives are in, but free translation always has more. An "I was right" button or a self-check would cover the rest.
+- Order exercises accept one order only. I removed the clear double answers, but Chinese lets a topic or time phrase move for emphasis, so a learner may still build another defensible sentence; the "Mine was right too" button covers that.
+- Drills and typed corrections accept only the listed answers. The obvious alternatives are in, but free translation always has more.
