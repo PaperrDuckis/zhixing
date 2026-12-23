@@ -9,7 +9,7 @@ Make sure the goods you receive match the sample you approved
 大货|dàhuò|n|bulk goods; the main production run|大货的颜色比样品深一点儿。|The bulk goods are slightly darker than the sample.|大货质量, 做大货
 贸易公司|màoyì gōngsī|n|trading company|贸易公司自己不生产，但是认识很多工厂。|A trading company doesn't make anything itself, but it knows a lot of factories.|一家贸易公司
 手工|shǒugōng|adj/n|handmade; handwork|手工做的，每一个都有一点儿不一样。|When things are made by hand, each one's a little different.|手工制作, 手工费
-封样|fēngyàng|v|to seal a sample as the agreed standard|双方先封样，收货的时候按照它检查。|The two sides seal a sample first and check the delivery against it.|签字封样, 封样两个
+封样|fēngyàng|v|to seal a sample as the agreed standard|双方先封样，收货的时候按照它检查。|The two sides seal a sample first and check the delivery against it.|签字封样, 封样两份
 询价|xúnjià|v|to ask for a quotation|询价的时候，要把大小和数量写清楚。|When you ask for a quote, be clear about size and quantity.|向工厂询价, 询价邮件
 托盘|tuōpán|n|tray|这个托盘能放一个茶壶和四个杯子。|This tray holds a teapot and four cups.|竹托盘, 木托盘
 变形|biànxíng|v|to warp; to lose shape|便宜的托盘遇到热水容易变形。|Cheap trays warp easily when hot water gets on them.|不变形, 容易变形
@@ -62,7 +62,7 @@ title: 竹托盘询价|Request for quotation: bamboo tray|request for quotation
 二、样品费，做样品需要几天。|2. The cost of samples and how many days they take.
 三、收到定金以后，多少天可以交货。|3. How many days after receiving the deposit you can deliver.
 四、产品由哪家工厂生产。如果您是贸易公司，请直接写明工厂的名字和地址，这不影响我们的选择。|4. Which factory will make the product. If you're a trading company, simply give the factory's name and address. This won't count against you.
-请注意，样品必须跟大货用一样的材料、一样的方法做。确定以后，我们会封样两个，双方各留一个，收货的时候按照封样检查。|Please note that samples must be made with the same materials and by the same method as the bulk goods. Once approved, two will be sealed, one for each side, and the delivery will be checked against them.
+请注意，样品必须跟大货用一样的材料、一样的方法做。确定以后，我们会封样两份，双方各留一份，收货的时候按照封样检查。|Please note that samples must be made with the same materials and by the same method as the bulk goods. Once approved, two will be sealed, one for each side, and the delivery will be checked against them.
 请在6月18日（星期五）以前把报价发到这个邮箱。我们6月25日以前回复每一家，包括没有选上的。|Please send your quotation to this address by Friday, June 18. We'll reply to everyone by June 25, including those not chosen.
 价格不是我们唯一的标准，质量、时间和回复的速度也一样重要。|Price isn't our only criterion. Quality, timing and how quickly you respond matter just as much.
 联系人：市场部 林安|Contact: Alex Lin, Marketing
@@ -72,11 +72,11 @@ title: 竹托盘询价|Request for quotation: bamboo tray|request for quotation
 + 可以，但是要写清楚哪家工厂生产|Yes, but they must say which factory makes the product
 - 可以，但是价格要低一点儿|Yes, but their price has to be lower
 = 如果您是贸易公司，请直接写明工厂的名字和地址，这不影响我们的选择.
-? 第二个封样为什么留给供应商？|Why does the supplier keep the second sealed sample?
+? 第二份封样为什么留给供应商？|Why does the supplier keep the second sealed sample?
 + 双方用同一个标准检查|So that both sides check against the same standard
 - 供应商可以把它卖掉|So that the supplier can sell it
 - 新月家居只有放一个的地方|Because Xinyue Home has room for only one
-= 双方各留一个. If there's an argument later, two identical samples settle it.
+= 双方各留一份. If there's an argument later, two identical samples settle it.
 ? 没有选上的公司会怎么样？|What happens to the companies that aren't chosen?
 - 什么消息都收不到|They hear nothing
 - 可以再报一次价|They can quote again

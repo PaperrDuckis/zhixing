@@ -1,6 +1,6 @@
 name: Publish to GitHub Pages
 on:
-  push: { branches: [main] }
+  push: { branches: [main, audio] }
   workflow_dispatch:
 permissions: { contents: read, pages: write, id-token: write }
 concurrency: { group: pages, cancel-in-progress: true }
@@ -10,6 +10,9 @@ jobs:
     environment: { name: github-pages, url: '${{ steps.out.outputs.page_url }}' }
     steps:
       - uses: actions/checkout@v4
+        with: { ref: main }
+      - name: Add the audio, if it has been pushed
+        run: node tools/get-audio.mjs
       - uses: actions/setup-node@v4
         with: { node-version: 22, cache: npm }
       - run: npm ci

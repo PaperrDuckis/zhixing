@@ -15,8 +15,8 @@ title: 车号五八二|Bus 582|tour guide talk
 导游：想买茶的，别在第一家买，往里走，越走越便宜。|If you want to buy tea, don't buy it at the first shop. Keep walking. The farther you go, the cheaper it gets.
 导游：洗手间在左边。车上没有，现在就去！|The restrooms are on the left. There isn't one on the bus, so go now!
 女生：导游，早上坐我旁边的先生呢？|Excuse me, where's the man who was sitting next to me this morning?
-导游：他刚才没听车号，上了别人的车，现在在去苏州的路上。|He didn't listen for the number and got on somebody else's bus. He's on his way to Suzhou now.
-导游：所以，大家告诉我，车号是多少？|So tell me, everyone, what's our number?
+导游：他在第一家店，已经买了三包茶。他没听我说话。|He's in the first shop, and he's already bought three bags of tea. He wasn't listening to me.
+导游：你们都听了吧？车号是多少？|But you were all listening, weren't you? What's our number?
 大家：五八二！|582!
 ## readcheck
 ? 几点上车，在哪儿？|When and where do you get back on the bus?
@@ -30,7 +30,7 @@ title: 车号五八二|Bus 582|tour guide talk
 + 往里走，后面的店|Shops farther in
 = 别在第一家买，往里走，越走越便宜.
 ? 早上的那位先生怎么了？|What happened to the man from this morning?
-+ 他坐错车了|He got on the wrong bus
++ 他在第一家店买茶了|He bought tea at the first shop
 - 他去洗手间了|He went to the restroom
-- 他还在买茶|He's still buying tea
-= 上了别人的车，现在在去苏州的路上.
+- 他坐错车了|He got on the wrong bus
+= 他在第一家店，已经买了三包茶. That's just where the guide said not to buy.

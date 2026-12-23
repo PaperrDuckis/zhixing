@@ -5,13 +5,13 @@ Ten past five on a Friday. A young woman with a suitcase has ordered a car to th
 ## words
 招手|zhāoshǒu|v|to wave|她在窗户里跟我们招手。|She's waving to us from the window.|向我招手, 招一下手
 来得及|láidejí|v|to be in time; there's still time|现在出门还来得及。|We can still make it if we leave now.|还来得及
-水果店|shuǐguǒdiàn|n|fruit shop|水果店的老板送了我一个苹果。|The owner of the fruit shop gave me an apple.|一家水果店
+水果店|shuǐguǒdiàn|n|fruit store|水果店的老板送了我一个苹果。|The owner of the fruit store gave me an apple.|一家水果店
 东湖|Dōng Hú|n|East Lake (here: a neighborhood name)|东湖路上有三家书店。|There are three bookstores on East Lake Road.|东湖路
 ## reading
 title: 我在北门，你在哪儿？|I'm at the north gate. Where are you?|phone call with a driver
 司机：喂，您好，我到了，您在哪儿？|Hello, I'm here. Where are you?
-女生：我就在北门，水果店前面。|I'm right at the north gate, in front of the fruit shop.
-司机：我也在北门啊，没有水果店，我旁边是银行。|I'm at the north gate too. There's no fruit shop. I'm next to a bank.
+女生：我就在北门，水果店前面。|I'm right at the north gate, in front of the fruit store.
+司机：我也在北门啊，没有水果店，我旁边是银行。|I'm at the north gate too. There's no fruit store. I'm next to a bank.
 女生：我这儿没有银行。您的车是白色的吗？|There's no bank here. Is your car white?
 司机：对，白色的，灯都开着呢。您招一下手。|Yes, white. I've got all my lights on. Can you wave?
 女生：我在招手。……大家都在看我。|I'm waving. ...Everyone's looking at me.
@@ -30,7 +30,7 @@ title: 我在北门，你在哪儿？|I'm at the north gate. Where are you?|phon
 - 司机走错了路|The driver took a wrong turn
 = 您叫车的时候选的是大学, but she's at the middle school.
 ? 她应该在哪儿等车？|Where should she wait for the car?
-- 水果店前面|In front of the fruit shop
+- 水果店前面|In front of the fruit store
 - 银行旁边|Next to the bank
 + 公交车站后面|Behind the bus stop
 = 北门那条路不让停车, so she walks right and waits 在公交车站后面.

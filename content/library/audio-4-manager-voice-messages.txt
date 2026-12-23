@@ -8,6 +8,7 @@ Nine at night. Alex's phone buzzes: voice messages from 周经理. She doesn't u
 名片|míngpiàn|n|business card|这是我的名片，请多关照。|Here's my card. I look forward to working with you.|一张名片
 签|qiān|v|to sign|看清楚了再签字。|Read it carefully before you sign.|签合同, 签名
 合同|hétong|n|contract|合同下个星期签。|The contract will be signed next week.|签合同
+补充|bǔchōng|v|to add (something left out)|我再补充一点，票要提前买。|One more thing: tickets have to be bought in advance.|补充一下
 ## reading
 title: 明天的安排有变化|Tomorrow's plan has changed|voice messages
 周经理: 林安，明天的安排有变化，你找支笔，记一下。|Alex, tomorrow's plan has changed. Get a pen and write this down.

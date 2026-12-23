@@ -9,20 +9,21 @@ Tell the estimated time from the time you have to be there
 关闭|guānbì|v|to close|门马上就要关闭了。|The doors are about to close.|准时关闭
 航空|hángkōng|n|aviation; airline|他在一家航空公司工作。|He works for an airline.|航空公司
 昆明|Kūnmíng|n|Kunming (capital of Yunnan)|昆明的冬天不太冷。|Winters in Kunming aren't very cold.|去昆明
+好转|hǎozhuǎn|v|to improve; to get better|休息了两天，他的病好转了。|After two days' rest, he's getting better.|天气好转
 ## reading
 title: 飞机到底几点飞？|So when does the plane leave?|text messages
-海天航空，11:30：由于昆明有大雨，您乘坐的5217航班预计从15:40改到17:50起飞。时间可能随时提前，请您仍然按照原来的时间到达机场。|Haitian Airlines, 11:30 a.m.: Due to heavy rain in Kunming, your flight 5217 is expected to be delayed from 3:40 to 5:50 p.m. The departure may be moved up at any time, so please still arrive at the airport according to the original schedule.
+海天航空，11:30：由于昆明有大雨，您乘坐的5217航班预计起飞时间由15:40改为17:50。起飞时间可能提前，请您仍然按照原来的时间到达机场。|Sea & Sky Airlines, 11:30 a.m.: Due to heavy rain in Kunming, the estimated departure time of your flight 5217 has changed from 3:40 to 5:50 p.m. The departure may be moved up, so please still arrive at the airport according to the original schedule.
 小伍，11:35：太好了，晚两个小时！我再睡一会儿，下午四点半机场见。|Xiao Wu, 11:35: Great, two hours late! I'm going back to sleep for a bit. See you at the airport at 4:30.
 唐宁，11:36：短信让我们按原来的时间到，你看完了吗？|Tang Ning, 11:36: The message says to get there at the original time. Did you read all of it?
 小伍，11:40：航空公司每次都这么写，放心吧。|Xiao Wu, 11:40: Airlines always say that. Don't worry.
 唐宁，13:50：我到机场了，C18登机口，人很多。你最好早点儿来。|Tang Ning, 1:50 p.m.: I'm at the airport, gate C18. It's packed. You'd better come early.
-海天航空，14:20：昆明天气变好，5217航班改为16:10起飞。登机口从C18改为C52，走路大约需要十五分钟。登机口15:55关闭。|Haitian Airlines, 2:20 p.m.: The weather in Kunming has improved. Flight 5217 will now depart at 4:10 p.m. The gate has changed from C18 to C52, about a fifteen-minute walk. The gate closes at 3:55.
+海天航空，14:20：昆明天气好转，5217航班改为16:10起飞。登机口从C18改为C52，走路大约需要十五分钟。登机口15:55关闭。|Sea & Sky Airlines, 2:20 p.m.: The weather in Kunming has improved. Flight 5217 will now depart at 4:10 p.m. The gate has changed from C18 to C52, about a fifteen-minute walk. The gate closes at 3:55.
 唐宁，14:21：小伍！！你在哪儿？|Tang Ning, 2:21: Xiao Wu!! Where are you?
 小伍，14:24：刚上出租车。司机说大概五十分钟。|Xiao Wu, 2:24: Just got in a taxi. The driver says about fifty minutes.
 唐宁，14:25：别去C18了，直接到C52。我在这儿等你。|Tang Ning, 2:25: Don't go to C18. Come straight to C52. I'll wait for you there.
 小伍，15:31：安检排了好长的队，刚出来，我在跑！|Xiao Wu, 3:31: There was a huge line at security. I'm finally through, and I'm running!
 小伍，15:53：我看见你了！别让他们关门！|Xiao Wu, 3:53: I can see you! Don't let them close the gate!
-唐宁，16:05：你先别说话，好好呼吸。下次别再跟我说“放心”了。|Tang Ning, 4:05: Don't try to talk, just breathe. And next time, don't tell me "don't worry".
+唐宁，16:05：你先别说话，坐好休息一会儿。下次别再跟我说“放心”了。|Tang Ning, 4:05: Don't try to talk. Just sit still and get your breath back. And next time, don't tell me "don't worry".
 小伍，16:06：好。不过你看，这不是赶上了吗？放心吧。|Xiao Wu, 4:06: OK. But look, we made it, didn't we? Don't worry.
 ## readcheck
 ? 第一条短信要求旅客怎么做？|What does the first message ask passengers to do?

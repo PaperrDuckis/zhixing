@@ -6,11 +6,14 @@ A small piece from the readers' page of a magazine, the kind people read aloud t
 机器人|jīqìrén|n|robot|这个机器人会说三种语言。|This robot speaks three languages.|扫地机器人
 喊|hǎn|v|to shout; to call out|别喊了，我听见了。|Stop shouting, I heard you.|大声喊, 喊名字
 碰|pèng|v|to bump into; to touch|桌子上的杯子别碰，很热。|Don't touch the cup on the table. It's hot.|碰到, 碰坏了
+扫地|sǎodì|v|to sweep the floor|你扫地，我洗碗。|You sweep, I'll do the dishes.|每天扫地
+抬|tái|v|to lift; to raise|你抬头看，那是什么？|Look up. What's that?|抬头, 抬手
+厨房|chúfáng|n|kitchen|厨房里有人吗？|Is there anyone in the kitchen?|在厨房做饭
 偷偷|tōutōu|adv|secretly; on the quiet|他上课的时候偷偷看手机。|He sneaks looks at his phone in class.|偷偷地问, 偷偷看
 ## reading
 title: 我家有两个小王|We have two Xiao Wangs|reader's anecdote
 我爸爸姓王。妈妈从认识他那天开始就叫他“小王”，一直叫了三十年。|My dad's last name is Wang. My mom has called him "Xiao Wang" since the day they met, thirty years ago.
-去年，我给他们买了一个扫地机器人。要先给它一个名字，你一喊，它就开始工作。|Last year I bought them a robot vacuum. You have to give it a name first, and when you call it, it starts working.
+去年，我给他们买了一个扫地机器人。要先给它起个名字，你一喊，它就开始工作。|Last year I bought them a robot vacuum. You have to give it a name first, and when you call it, it starts working.
 妈妈想都没想，说：“就叫小王。”|Mom didn't think twice. "Xiao Wang," she said.
 第一天，妈妈在厨房里喊：“小王，扫地！”机器人马上动了，爸爸也马上从沙发上站了起来。|On the first day, Mom called from the kitchen, "Xiao Wang, sweep the floor!" The robot started up at once, and at once my dad got up off the sofa.
 他看了看机器人，又坐了回去。我从来没见过他那么高兴。|He looked at the robot and sat back down. I'd never seen him so happy.

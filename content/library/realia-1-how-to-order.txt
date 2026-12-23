@@ -4,21 +4,21 @@ Follow step-by-step instructions to order food
 You sit down in a small restaurant and nobody comes over. There's a card on the table.
 ## words
 扫码|sǎomǎ|v|to scan a code|请在这儿扫码。|Please scan here.|手机扫码, 扫码点菜
-点菜|diǎncài|v|to order food|你会用手机点菜吗？|Do you know how to order on your phone?|手机点菜, 坐下点菜
+点菜|diǎncài|v|to order food|你会用手机点菜吗？|Do you know how to order on your phone?|手机点菜, 会点菜
 再|zài|adv|then; and only then|我们吃了饭再去吧。|Let's eat first and then go.|看了再买
 没电|méi diàn|phr|out of battery|我的电脑没电了。|My laptop's dead.|手机没电了
 ## reading
 title: 怎么点菜？|How do I order?|instructions
 一、看一下桌子上的字，你是几号桌？|1. Look at the number on your table. Which one are you?
-二、用手机扫码，写桌子号。|2. Scan the code with your phone and enter the table number.
+二、用手机扫码，写桌号。|2. Scan the code with your phone and enter the table number.
 三、点菜，看一下，再给钱。|3. Choose your dishes, check them, and then pay.
-昨天有个先生想吃三个包子，点了三十个。请看好！|Yesterday a gentleman wanted three steamed buns and ordered thirty. Please check carefully!
-四、十分钟后，菜到你的桌子上。|4. Ten minutes later, your food will be on your table.
+昨天有个先生想吃三个包子，点了三十个。请看好再给钱！|Yesterday a gentleman wanted three steamed buns and ordered thirty. Please check before you pay!
+四、十分钟后，菜会到你的桌子上。|4. Ten minutes later, your food will be on your table.
 手机没电了？叫我们一下，我们来写。|Phone dead? Just call us over and we'll write it down.
-不会点菜？没关系，二号桌的周女士天天来，请问她！|Don't know what to order? No problem. Ms. Zhou at table 2 comes every day. Ask her!
+不会点菜？没关系，二号桌的周女士天天来，你可以问她！|Not sure how to order? No problem. Ms. Zhou at table 2 comes every day. You can ask her!
 ## readcheck
 ? 坐下后，第一件事做什么？|You've sat down. What do you do first?
-+ 看桌子号|Look at the table number
++ 看桌号|Look at the table number
 - 给钱|Pay
 - 叫店里的人|Call the staff
 = Step 一 is 看一下桌子上的字，你是几号桌？
@@ -26,7 +26,7 @@ title: 怎么点菜？|How do I order?|instructions
 - 叫大家多吃包子|To get people to eat more buns
 - 叫大家不要用手机|To get people not to use their phones
 + 叫大家看好再给钱|To get people to check before they pay
-= He ordered 三十个 instead of 三个. 请看好！
+= He ordered 三十个 instead of 三个. 请看好再给钱！
 ? 你的手机没电了，怎么点菜？|Your phone's dead. How do you order?
 - 问周女士有没有手机|Ask Ms. Zhou if she has a phone
 + 叫店里的人来写|Call someone over to write it down

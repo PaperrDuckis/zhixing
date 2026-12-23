@@ -11,13 +11,13 @@ You're sharing a taxi to the airport with a coworker, Mr. Ding, who made the boo
 ## reading
 title: 您下车吧|You'd better get out|taxi conversation
 丁先生：师傅，我们的飞机六点半起飞，能赶上吗？|Driver, our plane leaves at six thirty. Will we make it?
-司机：现在四点四十。平时没问题，今天前面车太多，可能要两个小时。|It's 4:40 now. Usually that's no problem, but there's too much traffic today. It could take two hours.
+司机：现在四点四十。别的时候没问题，今天前面车太多，可能要两个小时。|It's 4:40 now. Usually that's no problem, but there's too much traffic today. It could take two hours.
 丁先生：两个小时？那怎么办？|Two hours? What do we do?
 司机：听我的，你们在前面下车，坐地铁，五十分钟就到机场了。|Take my advice. Get out up ahead and take the metro. You'll be at the airport in fifty minutes.
-丁先生：可是我们有两个大箱子。|But we have two big suitcases.
+丁先生：但是我们有两个大箱子。|But we have two big suitcases.
 司机：箱子大没关系，赶不上飞机，关系就大了！|A big suitcase is a small problem. Missing your plane is a big one!
 丁先生：那您今天就少赚钱了。|But then you'll make less money today.
-司机：没事儿。上个星期有位先生不听我的，一定要坐到机场。|That's OK. Last week a man wouldn't listen to me and insisted on going all the way to the airport.
+司机：没事儿。上个星期有位先生不听我的，还是要坐到机场。|That's OK. Last week a man wouldn't listen to me and insisted on going all the way to the airport.
 丁先生：他赶上飞机了吗？|Did he make his flight?
 司机：没有。他坐我的车去，又坐我的车回来了。|No. He rode there in my taxi, and he rode back in my taxi.
 丁先生：哈哈！好，我们在这儿下！|Haha! OK, we'll get out here!

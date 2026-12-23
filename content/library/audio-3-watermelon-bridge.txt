@@ -5,12 +5,12 @@ A quarter to eight on a weekday morning. You're in a taxi heading across the riv
 ## words
 堵|dǔ|v|to be jammed (traffic); to block|前面堵了，我们走路吧。|It's jammed up ahead. Let's walk.|堵车, 堵住了
 桥|qiáo|n|bridge|过了桥就是我家。|My place is just across the bridge.|大桥, 过桥
-隧道|suìdào|n|tunnel|隧道里手机没有声音了。|The phone went silent in the tunnel.|走隧道, 江边的隧道
+隧道|suìdào|n|tunnel|隧道里手机没有信号。|There's no phone signal in the tunnel.|走隧道, 江边的隧道
 扫|sǎo|v|to sweep|门口的雪扫了没有？|Has anyone swept the snow by the door?|扫地, 扫干净
 ## reading
 title: 桥上都是西瓜|Watermelons all over the bridge|radio traffic report
 女主持：早上好，现在是七点四十五分，我们来听听路上怎么样。高先生，今天哪儿最堵？|Good morning, it's 7:45. Let's hear how the roads are doing. Mr. Gao, where's the worst traffic today?
-高先生：东湖大桥。一辆送西瓜的车坏在桥中间了，车上的西瓜到处跑。|East Lake Bridge. A watermelon truck has broken down in the middle of the bridge, and its watermelons are running all over the place.
+高先生：东湖大桥。一辆送西瓜的车坏在桥中间了，西瓜掉得到处都是。|East Lake Bridge. A watermelon truck has broken down in the middle of the bridge, and there are watermelons everywhere.
 女主持：人没事吧？|Is everyone all right?
 高先生：人没事，西瓜有事。工作人员说，大概九点才能扫干净。|The people are fine. The watermelons aren't. The crew says it'll be about nine before it's all swept up.
 女主持：那要过江的朋友，走北边的老桥行吗？|So can people crossing the river use the old bridge to the north?
@@ -22,6 +22,7 @@ title: 桥上都是西瓜|Watermelons all over the bridge|radio traffic report
 高先生：我爱人今天要用车。她刚给我发了一张照片，她就在那辆西瓜车后面。|My wife needed the car today. She's just sent me a picture. She's right behind that watermelon truck.
 女主持：哎呀，她生气了吗？|Oh no. Is she mad?
 高先生：没有，她问我，晚上想吃几个。|No, she asked me how many I want tonight.
+女主持：好，我们再说一遍：开车过江的朋友，请走南边的隧道。|OK, once more: if you're driving across the river, take the tunnel to the south.
 ## readcheck
 ? 现在开车过江，走哪儿最好？|What's the best way to drive across the river right now?
 - 东湖大桥|East Lake Bridge

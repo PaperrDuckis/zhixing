@@ -24,7 +24,7 @@ Write minutes that say who does what by when
 刘杰: 好好好，跑题了。|Right, right, I've gone off the topic.
 林安: 江雯，如果用红色，你最担心的是什么？|Jiang Wen, if we used red, what would worry you most?
 江雯: 中秋节的时候，商场里一片红，谁也看不见我们。|At Mid-Autumn everything in the mall is red. Nobody would notice us.
-秦姐: 那外面用红的，里面用绿的呢？打开的时候，让人吃一惊。|What about red outside and green inside? A surprise when you open it.
+秦姐: 那外面用红的，里面用绿的呢？打开的时候，有个惊喜。|What about red outside and green inside? A surprise when you open it.
 江雯: ……这个我还真没想过。可以！|…I really hadn't thought of that. That works!
 林安: 有人反对吗？没有，那就这么定了。第二个，数量。|Any objections? No? Then it's settled. Second item: how many.
 秦姐: 去年做了五千，剩八百。今年四千，不能再多了。|We made five thousand last year and had eight hundred left. Four thousand this year, and not one more.
@@ -54,7 +54,7 @@ Write minutes that say who does what by when
 title: 中秋礼盒会议纪要|Minutes: Mid-Autumn gift box|meeting minutes
 时间：7月6日（星期二）下午三点到四点。地点：十二层会议室。|Time: Tuesday, July 6, 3:00 to 4:00 p.m. Place: 12th-floor meeting room.
 主持和记录：林安（周经理因为航班晚点，没有参加）。|Chair and notes: Alex Lin (Manager Zhou was absent because of a delayed flight).
-参加人：江雯（设计部）、秦丽（仓库）、刘杰（市场部）。|Present: Jiang Wen (Design), Qin Li (Warehouse), Liu Jie (Marketing).
+参加人员：江雯（设计部）、秦丽（仓库）、刘杰（市场部）。|Present: Jiang Wen (Design), Qin Li (Warehouse), Liu Jie (Marketing).
 一、已经决定的|1. Decided
 颜色：外面红色，里面绿色。红色适合过节，绿色让人打开的时候有惊喜。|Color: red outside, green inside. Red suits the holiday, and the green is a surprise when the box is opened.
 数量：四千个。去年做了五千个，剩下八百个。|Quantity: four thousand. Last year five thousand were made and eight hundred were left over.
@@ -62,7 +62,7 @@ title: 中秋礼盒会议纪要|Minutes: Mid-Autumn gift box|meeting minutes
 刘杰：今天下午四点半以前，把颜色和数量告诉印刷厂。（四点二十已经完成。）|Liu Jie: tell the printer the color and quantity by 4:30 this afternoon. (Done at 4:20.)
 江雯：7月8日中午以前，把最后的设计图发给印刷厂，同时抄送周经理。|Jiang Wen: send the final design to the printer by noon on July 8, copying Manager Zhou.
 秦丽：7月12日以前，在仓库里留出地方，并且提出怎么处理去年的八百个绿盒子。|Qin Li: clear space in the warehouse by July 12, and suggest what to do with last year's eight hundred green boxes.
-林安：7月9日以前，问清楚三家快递公司的价格，还有东西坏了怎么赔。|Alex: by July 9, find out what three delivery companies charge and how they pay for damage.
+林安：7月9日以前，问清楚三家快递公司的价格，以及东西损坏以后怎么赔。|Alex: by July 9, find out what three delivery companies charge and how they pay for damage.
 三、待定的|3. Still to be decided
 礼盒的价格。江雯建议一百六十八元，刘杰建议一百五十八元，请周经理决定。|The price of the gift box. Jiang Wen suggests 168 yuan and Liu Jie 158. Manager Zhou to decide.
 下次会议：7月13日（星期二）下午三点。印刷厂的样品那天上午送到。|Next meeting: Tuesday, July 13, 3:00 p.m. The printer's sample will arrive that morning.
@@ -84,7 +84,7 @@ title: 中秋礼盒会议纪要|Minutes: Mid-Autumn gift box|meeting minutes
 + 第二天中午以前告诉林安|Tell Alex by noon the next day
 = 请在明天中午以前告诉我. Silence counts as agreement, which is worth knowing before you ignore an email.
 ## natural
-请你不要说了，我们没有时间了。|这个点很重要，我先记下来，咱们最后再谈。|That's an important point. I'll note it down and we'll come back to it at the end.|You can interrupt almost anyone if you save their point first. Then do come back to it, or it won't work twice.
+请你不要说了，我们没有时间了。|这一点很重要，我先记下来，咱们最后再谈。|That's an important point. I'll note it down and we'll come back to it at the end.|You can interrupt almost anyone if you save their point first. Then do come back to it, or it won't work twice.
 我们进行下一个议题的讨论。|好，这个就这么定了，看下一个。|Right, that's settled. Next one.|就这么定了 closes a subject with a click. Pause for a second before it, so that anyone who disagrees can still say so.
 ## speak
 Open a meeting: say why you're here, how long it'll take and what has to be decided.|大家下午好，人到齐了，我们开始吧。今天只有半个小时，要决定两件事：第一，新杯子的颜色；第二，谁负责联系工厂。如果有别的问题，我先记下来，最后再谈。

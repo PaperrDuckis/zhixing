@@ -8,6 +8,8 @@ Pick-up time at a kindergarten. The children are still putting on their shoes, a
 雨衣|yǔyī|n|raincoat|骑车的时候，穿雨衣比打伞安全。|On a bike, a raincoat's safer than an umbrella.|穿雨衣
 猴子|hóuzi|n|monkey|那只猴子拿走了我的帽子。|That monkey took my hat.|一只猴子
 群|qún|n|(chat) group|时间改了，我在群里说过。|The time's changed. I said so in the group.|家长群, 微信群
+照样|zhàoyàng|adv|all the same; as before|天气再冷，他照样每天去跑步。|However cold it is, he still goes running every day.|照样去
+不像话|bùxiànghuà|adj|outrageous; not right|让大家等一个小时，太不像话了。|Making everyone wait an hour is just not right.|真不像话
 ## reading
 title: 明天去动物园|Tomorrow we're going to the zoo|class announcement
 方老师: 各位家长，孩子们还在穿鞋，我先说一下明天去动物园的事。|Parents, while the children are getting their shoes on, let me tell you about tomorrow's trip to the zoo.

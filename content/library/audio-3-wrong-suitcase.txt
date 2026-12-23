@@ -2,7 +2,7 @@
 Solve a problem with a stranger over the phone
 Catch a meeting place that changes
 ## scene
-A phone call at four in the afternoon. A student has just got back to her dorm from the train station and opened her black suitcase. It isn't hers.
+A phone call at four in the afternoon. A student has just gotten back to her dorm from the train station and opened her black suitcase. It isn't hers.
 ## words
 名片|míngpiàn|n|business card|这是我的名片，上面有电话。|Here's my card. My number's on it.|一张名片
 行李箱|xínglixiāng|n|suitcase|我的行李箱坏了一个轮子。|One of the wheels on my suitcase is broken.|黑色的行李箱
@@ -15,13 +15,13 @@ title: 我的箱子里为什么有熊猫？|Why is there a panda in my suitcase?
 女生：我在火车站拿错了，把您的拿回来了。我的也是黑色的，也这么大。|I picked up the wrong one at the train station and took yours home. Mine's black too, the same size.
 孙先生：等一下，我打开看看。……哎呀，怎么都是裙子？|Hang on, let me open it. ...Oh no, why is it all skirts?
 女生：那是我的。您的箱子里是一只很大的熊猫，对吗？|Those are mine. There's a very big panda in yours, right?
-孙先生：对对，那是给我女儿的，她今天过生日。你千万别丢了！|Yes, yes! It's for my daughter. It's her birthday today. Whatever you do, don't lose it!
+孙先生：对对，那是给我女儿的，她今天过生日。你千万别弄丢了！|Yes, yes! It's for my daughter. It's her birthday today. Whatever you do, don't lose it!
 女生：您放心。您现在在哪儿？我给您送过去。|Don't worry. Where are you now? I'll bring it to you.
 孙先生：在人民公园旁边的酒店。生日晚会六点开始，现在已经四点了。|At a hotel next to People's Park. The party starts at six, and it's four already.
 女生：我坐地铁过去要四十分钟。五点在公园南门见，行吗？|It'll take me forty minutes by metro. Shall we meet at the south gate of the park at five?
 孙先生：南门离地铁站太远，你拿着箱子不方便。我去地铁站等你，二号口。|The south gate's a long way from the metro, and you'll have the suitcase. I'll wait for you at the metro station, Exit 2.
 女生：好，二号口。我穿红色的大衣。|OK, Exit 2. I'll be wearing a red coat.
-孙先生：没关系，两个人拿着一样的箱子，一定认得出来。|Don't worry. Two people with the same suitcase: we'll know each other all right.
+孙先生：行，我们两个人拿着一样的箱子，一定认得出来。|Sure. We'll both have the same suitcase, so we'll know each other all right.
 女生：好。这次我们先打开看看，再说再见。|Right. And this time let's open them before we say goodbye.
 ## readcheck
 ? 他们最后决定在哪儿见面？|Where do they finally agree to meet?

@@ -2,7 +2,7 @@
 Read the main clauses of a simple purchase contract
 Ask for changes to wording without starting a fight
 ## scene
-Twenty-four display shelves for three new stores, 120,000 yuan. The seller wants the contract signed today, because wood goes up tomorrow. Alex, reading slowly, finds what he takes for a typo.
+Twenty-four display cabinets for three new stores, 120,000 yuan. The seller wants the contract signed today, because wood goes up tomorrow. Alex, reading slowly, finds what he takes for a typo.
 ## words
 甲方|jiǎfāng|n|Party A (usually the buyer or client)|合同里的甲方是我们，乙方是工厂。|In the contract we're Party A and the factory is Party B.|甲方签字
 乙方|yǐfāng|n|Party B (usually the seller or supplier)|乙方应该在八月二十号以前交货。|Party B must deliver by August 20.|乙方负责
@@ -20,7 +20,7 @@ Twenty-four display shelves for three new stores, 120,000 yuan. The seller wants
 林安: 不是一个意思吗？读音完全一样！|Don't they mean the same thing? They sound exactly alike!
 刘杰: 差远了。付了“定金”，对方要是不交货，一般得还你双倍。“订金”呢，多半只是先付一部分，不交货，退给你就行了。|Far from it. With 定金, if the other side doesn't deliver, they generally have to pay you back double. 订金 is mostly just part of the price paid early. If they don't deliver, they return it and that's that.
 林安: 所以我们付两万四，他们要是不做了，也只还两万四。可是三家新店九月一号就开门了！|So if we pay 24,000 and they decide not to do it, 24,000 is all we get back. But three new stores open on September 1!
-刘杰: 没有柜子，杯子放地上卖吗？你快给他们打电话。|And with no shelves, do we sell cups off the floor? Call them, quick.
+刘杰: 没有柜子，杯子放地上卖吗？你快给他们打电话。|And with no cabinets, do we sell cups off the floor? Call them, quick.
 钱经理: 林先生，合同看完了吧？今天签了，明天就能安排工人。明天木头又要涨价了。|Mr. Lin, you've read the contract, haven't you? Sign today, and I can put people on it tomorrow. Wood's going up again tomorrow.
 林安: 钱经理，有两个地方，我想跟您确认一下。第一，“订金”能不能改成“定金”？|Manager Qian, there are two places I'd like to check with you. First, could 订金 be changed to 定金?
 钱经理: 哎呀，这两个词不是都一样嘛！我们跟谁都是这么签的。|Oh, come on, those two words are the same! That's how we sign with everybody.
@@ -49,24 +49,24 @@ Twenty-four display shelves for three new stores, 120,000 yuan. The seller wants
 + 没有写清楚是哪一天|It doesn't name a date
 = “尽快”是哪一天？ You can't be late for a date that isn't there.
 ## reading
-title: 展示柜采购合同（节选）|Display shelf purchase contract (excerpt)|contract
+title: 展示柜采购合同（节选）|Display cabinet purchase contract (excerpt)|contract
 甲方（买方）：新月家居有限公司|Party A (buyer): Xinyue Home Co., Ltd.
 乙方（卖方）：大木家具有限公司|Party B (seller): Damu Furniture Co., Ltd.
-第一条 产品：乙方为甲方制作展示柜二十四个，大小和颜色见附件一。|Article 1. Product: Party B shall make twenty-four display shelves for Party A. For size and color, see Appendix 1.
+第一条 产品：乙方为甲方制作展示柜二十四个，大小和颜色见附件一。|Article 1. Product: Party B shall make twenty-four display cabinets for Party A. For size and color, see Appendix 1.
 第二条 价格：每个五千元，一共十二万元，含税，含送货和安装。|Article 2. Price: 5,000 yuan each, 120,000 in total, including tax, delivery and installation.
-第三条 付款：合同签订以后三日内，甲方付定金两万四千元。全部验收合格以后十日内，甲方付清剩下的九万六千元。|Article 3. Payment: Party A shall pay a deposit (定金) of 24,000 yuan within three days of signing. Party A shall pay the remaining 96,000 within ten days of all the goods passing inspection.
-第四条 交货：乙方应在8月20日以前，把展示柜送到甲方的三家店，并且安装好。|Article 4. Delivery: Party B shall deliver the shelves to Party A's three stores and install them by August 20.
+第三条 付款：合同签订以后三日内，甲方付定金两万四千元。全部验收合格以后十日内，甲方付清余款九万六千元。|Article 3. Payment: Party A shall pay a deposit (定金) of 24,000 yuan within three days of signing. Party A shall pay the remaining 96,000 within ten days of all the goods passing inspection.
+第四条 交货：乙方应在8月20日以前，把展示柜送到甲方的三家店，并且安装好。|Article 4. Delivery: Party B shall deliver the cabinets to Party A's three stores and install them by August 20.
 第五条 验收：安装以后三日内，甲方进行检查。有质量问题的，乙方应在五日内免费修理或者更换。|Article 5. Inspection: Party A shall inspect the goods within three days of installation. If there are quality problems, Party B shall repair or replace the goods free of charge within five days.
-第六条 违约责任：乙方不交货的，应双倍返还定金。甲方不按照合同购买的，无权要求返还定金。乙方晚交货的，每晚一天，付合同总价的千分之三。|Article 6. Breach: If Party B fails to deliver, it shall return double the deposit. If Party A fails to buy as agreed, it has no right to ask for the deposit back. If Party B delivers late, it shall pay 0.3 percent of the contract total for each day of delay.
+第六条 违约责任：乙方不交货的，应双倍返还定金。甲方不按照合同购买的，无权要求返还定金。乙方晚交货的，每晚一天，应付合同总价千分之三的违约金。|Article 6. Breach: If Party B fails to deliver, it shall return double the deposit. If Party A fails to buy as agreed, it has no right to ask for the deposit back. If Party B delivers late, it shall pay a penalty of 0.3 percent of the contract total for each day of delay.
 第七条 双方有不同意见的，应先协商；协商不成的，由甲方所在地的法院处理。|Article 7. The parties shall first try to settle any disagreement by discussion. If this fails, it shall be handled by the court where Party A is located.
 第八条 本合同一式两份，双方各留一份，签字并盖章以后生效。|Article 8. This contract is made in two copies, one for each party, and takes effect when signed and stamped.
 ## readcheck
-? 如果乙方一个柜子都没做，应该付给甲方多少钱？|If Party B never makes a single shelf, how much must it pay Party A?
+? 如果乙方一个柜子都没做，应该付给甲方多少钱？|If Party B never makes a single cabinet, how much must it pay Party A?
 - 两万四千元|24,000 yuan
 - 十二万元|120,000 yuan
 + 四万八千元|48,000 yuan
 = 应双倍返还定金: twice 24,000.
-? 柜子8月30日才送到，晚了十天，乙方要付多少？|The shelves arrive on August 30, ten days late. How much does Party B owe?
+? 柜子8月30日才送到，晚了十天，乙方要付多少？|The cabinets arrive on August 30, ten days late. How much does Party B owe?
 - 三百六十元|360 yuan
 + 三千六百元|3,600 yuan
 - 三万六千元|36,000 yuan

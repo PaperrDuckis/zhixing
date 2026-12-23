@@ -5,7 +5,7 @@ Alex finds a supermarket receipt stuck to the door of 608. 王浩 has written on
 ## words
 小票|xiǎopiào|n|receipt|请给我小票，谢谢。|Could I have the receipt, please?|超市小票, 看小票
 一共|yīgòng|adv|altogether; in total|这些一共多少钱？|How much is all this together?|一共六个人
-一人一半|yī rén yībàn|phr|half each|这个面包我们一人一半。|Let's go halves on this bread.|我们一人一半
+一人一半|yī rén yībàn|phr|half each|这个面包我们一人一半。|Let's split this bread.|我们一人一半
 ## reading
 title: 超市小票|A supermarket receipt|receipt
 大学超市|University Supermarket
@@ -15,10 +15,10 @@ title: 超市小票|A supermarket receipt|receipt
 苹果，五个：十五块|Apples, 5: 15 yuan
 面包，一个：九块|Bread, 1: 9 yuan
 一共：六十二块|Total: 62 yuan
-林安，牛奶是你的，鸡蛋我们一人一半。|Alex, the milk's yours, and we go halves on the eggs.
+林安，牛奶是你的，鸡蛋我们一人一半。|Alex, the milk's yours, and we split the eggs.
 苹果和面包是我的。|The apples and the bread are mine.
-不要找面包！我在车上吃了。|Don't go looking for the bread! I ate it on the bus.
-你给我多少钱？你是大学生，你写。|So how much do you owe me? You're the college student. You write it down.
+不要找面包！我吃了。|Don't go looking for the bread! I ate it.
+你要给我多少钱？请写在下边！|So how much do you owe me? Write it below!
 王浩|Wang Hao
 ## readcheck
 ? 林安要给王浩多少钱？|How much should Alex give Wang Hao?
@@ -30,7 +30,7 @@ title: 超市小票|A supermarket receipt|receipt
 + 王浩吃了|Wang Hao ate it
 - 超市没有了|The supermarket had run out
 - 王浩没买|Wang Hao didn't buy any
-= 不要找面包！我在车上吃了.
+= 不要找面包！我吃了.
 ? 哪个东西是王浩一个人的？|Which of these belongs only to Wang Hao?
 + 苹果|The apples
 - 牛奶|The milk

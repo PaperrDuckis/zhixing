@@ -7,33 +7,34 @@ Follow a package through tracking updates and chat messages
 海口|Hǎikǒu|n|Haikou, a city in the tropical far south|海口的冬天也能游泳。|You can swim in Haikou even in winter.|去海口
 红肠|hóngcháng|n|Harbin smoked sausage|红肠切开就能吃，不用做。|You can eat the sausage as soon as you slice it. No cooking needed.|哈尔滨红肠
 毛衣|máoyī|n|sweater|这件毛衣是奶奶做的。|Grandma made this sweater.|穿毛衣, 一件毛衣
+快递|kuàidì|n|package; courier delivery|你的快递到了，在楼下。|Your package is here. It's downstairs.|送快递, 收快递
 快递员|kuàidìyuán|n|courier; delivery person|快递员说他五分钟以后到。|The courier says he'll be here in five minutes.|送货的快递员
 ## reading
 title: 妈妈寄的箱子在哪儿？|Where's the box Mom mailed?|package tracking and chat
-星期一上午十点：您的箱子从哈尔滨出发了，重五公斤。|Monday, 10 a.m.: Your package has left Harbin. Weight: 5 kg.
+星期一上午十点：您的快递已经从哈尔滨发出，重五公斤。|Monday, 10 a.m.: Your package has left Harbin. Weight: 5 kg.
 王浩：我妈寄的！星期三就能到！|Wang Hao: It's from my mom! It'll be here Wednesday!
-星期三早上七点：您的箱子已经到了海口。|Wednesday, 7 a.m.: Your package has arrived in Haikou.
+星期三早上七点：您的快递已经到了海口。|Wednesday, 7 a.m.: Your package has arrived in Haikou.
 王浩：海口？！上海的“海”，他们只看了一个字吗？|Wang Hao: Haikou?! The "hai" in Shanghai... Did they only read one character?
 林安：你的箱子先去海边玩儿了。我还没去过呢。|Alex: Your box went to the beach first. I've never even been there.
-星期三中午：对不起，我们送错了地方，现在马上送去上海。|Wednesday, noon: We're sorry. Your package was sent to the wrong place. It's on its way to Shanghai now.
+星期三中午：对不起，您的快递送错了地方，现在正在送往上海。|Wednesday, noon: We're sorry. Your package was sent to the wrong place. It's on its way to Shanghai now.
 星期五上午九点：快递员正在给您送货，请别关机。|Friday, 9 a.m.: Your courier is on the way. Please keep your phone on.
-星期五上午九点四十：电话没人接，箱子放在您的邻居家了。|Friday, 9:40 a.m.: No answer by phone. Your package has been left with your neighbor.
-王浩：我在洗澡！哪个邻居？|Wang Hao: I was in the shower! Which neighbor?
+星期五上午九点四十：电话没人接，快递放在您的邻居家了。|Friday, 9:40 a.m.: No answer by phone. Your package has been left with your neighbor.
+王浩：我刚才在体育馆洗澡！哪个邻居？|Wang Hao: I was in the shower at the gym! Which neighbor?
 林安：五零一的奶奶。她刚才问我，这个箱子怎么这么香。|Alex: The old lady in 501. She just asked me why the box smells so good.
 王浩：是红肠！你快去拿，晚了就没有了！|Wang Hao: It's the sausage! Go get it, quick, before it's gone!
-林安：拿到了。还有两件毛衣，你妈妈写了一张纸：“南方也冷，多穿点儿。”|Alex: Got it. There are two sweaters too, and a note from your mom: "It gets cold in the south too. Dress warmly."
-王浩：你把红肠给奶奶送两根。毛衣……已经去过南方了，它们知道冷不冷。|Wang Hao: Take the old lady two of the sausages. As for the sweaters... they've been south already. They know how cold it is.
+林安：拿到了。还有两件毛衣，你妈妈还写了一张纸条：“南方也冷，多穿点儿。”|Alex: Got it. There are two sweaters too, and a note from your mom: "It gets cold in the south too. Dress warmly."
+王浩：你把红肠给奶奶送两根，别的我们晚上一起吃。我现在就给我妈打电话。|Wang Hao: Take the old lady two of the sausages, and we'll have the rest together tonight. I'm calling my mom right now.
 ## readcheck
 ? 箱子为什么晚到了？|Why was the box late?
 - 王浩的手机关机了|Wang Hao's phone was off
 + 先被送到了别的城市|It was sent to another city first
 - 妈妈写错了地址|Mom wrote the wrong address
-= 我们送错了地方. The mistake was the delivery company's.
+= 您的快递送错了地方. The mistake was the delivery company's.
 ? 星期五上午，王浩为什么没接电话？|Why didn't Wang Hao answer his phone on Friday morning?
 - 他在上课|He was in class
 - 他在邻居家|He was at the neighbor's
 + 他在洗澡|He was in the shower
-= 王浩：我在洗澡！
+= 王浩：我刚才在体育馆洗澡！
 ? 王浩让林安做什么？|What does Wang Hao ask Alex to do?
 + 送红肠给邻居奶奶|Take some sausage to the old lady next door
 - 把毛衣寄回哈尔滨|Mail the sweaters back to Harbin

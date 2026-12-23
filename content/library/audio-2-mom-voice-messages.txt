@@ -6,7 +6,7 @@ Xiaowen comes out of class on Friday and finds four voice messages from her moth
 条|tiáo|mw|measure word for messages|我给你发了三条信息，你看见了吗？|I sent you three messages. Did you see them?|一条信息, 上一条
 打车|dǎchē|v|to take a taxi|太晚了，我们打车回去吧。|It's late. Let's take a taxi back.|打车去
 刚|gāng|adv|just now|我刚起床，还没吃饭呢。|I just got up and haven't eaten yet.|刚到, 刚下课
-一定|yídìng|adv|definitely; be sure to|明天你一定要早点儿来。|Be sure to come early tomorrow.|一定要, 不一定
+一定|yīdìng|adv|definitely; be sure to|明天你一定要早点儿来。|Be sure to come early tomorrow.|一定要, 不一定
 ## reading
 title: 妈妈的四条语音|Four voice messages from Mom|voice messages
 妈妈：小文，妈妈今天去上海看你。火车四点，你来车站，好吗？|Xiaowen, I'm coming to Shanghai to see you today. The train's at four. Come to the station, OK?
@@ -14,7 +14,7 @@ title: 妈妈的四条语音|Four voice messages from Mom|voice messages
 妈妈：还是我。你别来车站了，那个时候地铁上人太多。我自己打车去你那儿。|It's me again. Don't come to the station. The metro's too crowded at that hour. I'll take a taxi to your place.
 妈妈：对了，你别吃晚饭！我做了你爱吃的鱼，在包里呢。|Oh, and don't eat dinner! I made that fish you love. It's in my bag.
 小文：妈，我刚下课。鱼我一定吃，车站我也一定去！|Mom, I just got out of class. I'm definitely eating the fish, and I'm definitely going to the station!
-小文：你知道我住几号楼吗？你上次打车，去了我们学校的老师楼！|Do you even know which building I'm in? The last time you took a taxi, you ended up at the faculty building!
+小文：你知道我住几号楼吗？你上次打车，去了老师住的楼！|Do you even know which building I'm in? The last time you took a taxi, you ended up at the building where the teachers live!
 妈妈：那好吧，你来。多穿点儿衣服！|All right then, come. And put on something warm!
 ## readcheck
 ? 妈妈的火车几点到上海？|What time does Mom's train get to Shanghai?
@@ -25,10 +25,10 @@ title: 妈妈的四条语音|Four voice messages from Mom|voice messages
 ? 小文今天晚上在哪儿找妈妈？|Where will Xiaowen meet her mother this evening?
 + 在火车站|At the train station
 - 在学校门口|At the campus gate
-- 在老师楼|At the faculty building
+- 在老师住的楼|At the teachers' building
 = Mom says not to come, but 小文 insists (车站我也一定去) and Mom gives in: 那好吧，你来.
 ? 小文为什么不想让妈妈自己打车？|Why doesn't Xiaowen want her mother to take a taxi alone?
 - 打车太贵|Taxis are too expensive
 - 路上车太多|There's too much traffic
 + 妈妈上次去错了楼|She went to the wrong building last time
-= 你上次打车，去了我们学校的老师楼！
+= 你上次打车，去了老师住的楼！

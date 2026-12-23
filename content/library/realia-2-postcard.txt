@@ -1,5 +1,5 @@
 ## goals
-Read a postcard and notice who gets home first, the writer or the card
+Read a postcard and pick out what the writer saw, ate and bought
 ## scene
 Your friend Xiaomin spent a winter week in Harbin and mailed this card to her grandmother. Her grandmother shows it to you.
 ## words
@@ -16,8 +16,8 @@ title: 给奶奶的明信片|A postcard to Grandma|postcard
 我穿了三条裤子，走路很慢，也坐不下来。|I'm wearing three pairs of pants. I walk very slowly and I can't sit down.
 昨天晚上看了冰灯，红的、绿的、黄的，真漂亮！我想多拍几张，但是手机也怕冷，一拿出来就没电了。|Last night I saw the ice lanterns, red and green and yellow. So beautiful! I wanted to take more photos, but my phone hates the cold too. It died as soon as I took it out.
 这儿的人在外面吃冰棍，边走边吃。我也吃了一个，不冷，真的！|People here eat ice pops outdoors, walking down the street. I had one too. It wasn't cold, honest!
-我星期天坐飞机回家。明信片走得慢，它到的时候，我可能已经在您旁边吃饺子了。|I'm flying home on Sunday. Postcards are slow. By the time this gets there, I may already be sitting next to you eating dumplings.
-那时候您别说“我知道了”，我还想再给您说一次。|When it does, please don't say "I know." I'll want to tell you all of it again.
+这儿的面包很好吃，也很大，比我的头还大！我给您买了一个。|The bread here is delicious, and it's huge. It's bigger than my head! I bought you one.
+我星期天坐飞机回家。您准备好红茶，我们一起吃！|I'm flying home on Sunday. Get some black tea ready, and we'll eat it together!
 小敏|Xiaomin
 ## readcheck
 ? 她为什么没拍很多照片？|Why didn't she take many photos?
@@ -25,13 +25,13 @@ title: 给奶奶的明信片|A postcard to Grandma|postcard
 + 手机太冷，没电了|Her phone got too cold and died
 - 她忘了拿手机|She forgot her phone
 = 手机也怕冷，一拿出来就没电了.
-? 小敏觉得谁先到家？|Who does Xiaomin think will get home first?
-+ 她自己|She will
-- 明信片|The postcard
-- 一样快|They'll arrive at the same time
-= 明信片走得慢，它到的时候，我可能已经在您旁边吃饺子了.
-? 她想让奶奶做什么？|What does she want Grandma to do?
-- 来哈尔滨找她|Come and join her in Harbin
-- 别告诉别人|Not tell anyone
-+ 再听她说一次|Listen to it all again
-= 您别说“我知道了”，我还想再给您说一次.
+? 小敏给奶奶买了什么？|What did Xiaomin buy for Grandma?
++ 一个很大的面包|A huge loaf of bread
+- 三条裤子|Three pairs of pants
+- 一个冰棍|An ice pop
+= 比我的头还大！我给您买了一个. The pants and the ice pop were for herself.
+? 星期天以前，奶奶要准备什么？|What should Grandma get ready before Sunday?
+- 饺子|Dumplings
+- 面包|Bread
++ 红茶|Black tea
+= 您准备好红茶，我们一起吃！ Xiaomin is bringing the bread.

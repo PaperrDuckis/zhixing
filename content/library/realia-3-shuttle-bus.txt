@@ -11,8 +11,8 @@ Your university has two campuses, forty minutes apart. The shuttle timetable is 
 ## reading
 title: 校车时间表|Campus shuttle timetable|timetable
 南校区到北校区，路上要四十分钟。|South Campus to North Campus: 40 minutes.
-星期一到星期五，从南校区出发：七点十分、八点、九点半、一点、三点、五点半。|Monday to Friday, leaving South Campus: 7:10, 8:00, 9:30, 1:00, 3:00, 5:30.
-从北校区回来：十点二十、十二点、两点、四点十分、六点半、九点。|Returning from North Campus: 10:20, 12:00, 2:00, 4:10, 6:30, 9:00.
+星期一到星期五，从南校区出发：上午七点十分、八点、九点半，下午一点、三点、五点半。|Monday to Friday, leaving South Campus: 7:10, 8:00 and 9:30 a.m.; 1:00, 3:00 and 5:30 p.m.
+从北校区回来：上午十点二十，中午十二点，下午两点、四点十分、六点半，晚上九点。|Returning from North Campus: 10:20 a.m., 12 noon, 2:00, 4:10, 6:30 and 9:00 p.m.
 周末只有一班：上午九点去，下午五点回。节日没有校车。|Weekends, one bus only: out at 9 a.m., back at 5 p.m. No service on public holidays.
 上车地点：南校区在图书馆东边，北校区在体育馆门口。|Boarding points: east of the library on South Campus; outside the gym on North Campus.
 学生刷校园卡，免费。其他人五块钱，请用手机付。|Students tap their campus card and ride free. Everyone else pays five yuan by phone.
@@ -20,7 +20,7 @@ title: 校车时间表|Campus shuttle timetable|timetable
 八点那班人最多，常常七点五十就坐满了。九点有课的同学，最好坐七点十分的。|The 8:00 is the busiest and is often full by 7:50. If you have a nine o'clock class, the 7:10 is your best bet.
 黄色的纸：|Yellow sheet:
 这个星期三，北校区开运动会，附近的路下午两点到五点不能过车。|This Wednesday there's a sports meet on North Campus, and the roads nearby are closed to traffic from 2 to 5 p.m.
-三点去的那班和两点、四点十分回来的那两班都没有。其他的不变。|The 3:00 out and the 2:00 and 4:10 back won't run. All other buses are unchanged.
+三点去的那班和两点、四点十分回来的那两班都不开。其他的不变。|The 3:00 out and the 2:00 and 4:10 back won't run. All other buses are unchanged.
 ## readcheck
 ? 这个星期三下午四点，你在北校区有课。你应该坐几点的车？|You have a class on North Campus at four this Wednesday afternoon. Which bus should you take?
 - 三点的|The 3:00

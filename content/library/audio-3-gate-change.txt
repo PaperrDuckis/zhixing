@@ -1,7 +1,7 @@
 ## goals
 Catch a gate change and a new departure time at a train station
 ## scene
-A big railway station on a rainy afternoon. You're on train 7126 to Nanjing, and so are the two students next to you.
+A big train station on a rainy afternoon. You're on train 7126 to Nanjing, and so are the two students next to you.
 ## words
 检票口|jiǎnpiàokǒu|n|ticket gate; boarding gate (trains)|检票口在二楼，我们上去吧。|The gate's on the second floor. Let's go up.|十二号检票口
 列车|lièchē|n|train (used in announcements)|列车马上就要出发了。|The train's about to depart.|一次列车
@@ -11,7 +11,7 @@ A big railway station on a rainy afternoon. You're on train 7126 to Nanjing, and
 title: 十二号，还是二十三号？|Gate 12 or Gate 23?|station announcements
 广播：各位旅客，请注意。开往南京的七一二六次列车，因为大雨晚点。|Attention, passengers. Train 7126 to Nanjing is delayed due to heavy rain.
 广播：现在预计下午三点二十分到站，比原来晚四十分钟。|It's now expected at 3:20 p.m., forty minutes later than scheduled.
-广播：检票口也有变化，从十二号换到了二十三号。二十三号检票口在二楼东边。|The gate has also changed, from Gate 12 to Gate 23. Gate 23 is on the second floor, at the east end.
+广播：检票口也有变化，从十二号改到了二十三号。二十三号检票口在二楼东边。|The gate has also changed, from Gate 12 to Gate 23. Gate 23 is on the second floor, at the east end.
 女生：你听见了吗？是不是我们的车？|Did you hear that? Is that our train?
 男生：是。晚四十分钟，够我去买一碗面了。|Yeah. Forty minutes late. That's enough time for me to get a bowl of noodles.
 女生：先去二十三号吧，到那边再买。|Let's go to Gate 23 first. You can get some over there.
@@ -26,7 +26,7 @@ title: 十二号，还是二十三号？|Gate 12 or Gate 23?|station announcemen
 - 一楼，十二号|First floor, Gate 12
 + 二楼，二十三号|Second floor, Gate 23
 - 二楼，十二号|Second floor, Gate 12
-= 从十二号换到了二十三号. 二十三号检票口在二楼东边.
+= 从十二号改到了二十三号. 二十三号检票口在二楼东边.
 ? 列车原来应该几点到？|What time was the train originally due?
 + 两点四十|2:40
 - 三点二十|3:20

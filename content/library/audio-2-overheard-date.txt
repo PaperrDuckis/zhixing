@@ -6,6 +6,7 @@ You're in line at a bubble tea shop. The two young women in front of you are tal
 见|jiàn|v|to see; to meet|你想不想见我爸爸妈妈？|Do you want to meet my parents?|见朋友, 想见他
 客气|kèqi|adj|polite|别客气，多吃点儿！|Don't be polite, eat up!|很客气, 太客气了
 拿给|ná gěi|v|to hand to; to take to|这本书请你拿给李老师。|Please take this book to Professor Li.|拿给我
+蛋糕|dàngāo|n|cake|冰箱里的蛋糕是谁的？|Whose cake is that in the fridge?|做蛋糕, 吃蛋糕
 高个子|gāo gèzi|n|tall person|那个高个子是谁？|Who's that tall person?|高个子男生
 ## reading
 title: 昨天那个男的怎么样？|How was the guy last night?|overheard conversation
@@ -20,7 +21,7 @@ title: 昨天那个男的怎么样？|How was the guy last night?|overheard conv
 小月：那你还想见他吗？|So do you want to see him again?
 小美：不想。但是我想见见他妈妈。|No. But I wouldn't mind meeting his mom.
 小月：啊？为什么？|What? Why?
-小美：她做了几个包子，让他拿给我。真好吃！我一个人吃了四个。|She made some steamed buns and had him bring them for me. They were so good! I ate four all by myself.
+小美：她做了一个蛋糕，让他拿给我。真好吃！我一个人都吃完了。|She made a cake and had him bring it for me. It was so good! I ate the whole thing by myself.
 ## readcheck
 ? 小美觉得那个男的怎么样？|What does Xiaomei think of the guy?
 - 不客气，工作也不好|Rude, with a bad job
@@ -35,5 +36,5 @@ title: 昨天那个男的怎么样？|How was the guy last night?|overheard conv
 ? 小美为什么想见他妈妈？|Why does Xiaomei want to meet his mom?
 - 她想问问他的工作|She wants to ask about his job
 - 她认识他妈妈|She knows her already
-+ 他妈妈做的包子很好吃|His mom's steamed buns are delicious
-= 真好吃！我一个人吃了四个.
++ 他妈妈做的蛋糕很好吃|His mom's cake is delicious
+= 真好吃！我一个人都吃完了.

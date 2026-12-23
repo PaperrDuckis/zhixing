@@ -9,6 +9,9 @@ Ask about the part nobody explains
 适量|shìliàng|adj|the right amount (recipe word that never says how much)|书上写着“糖适量”，那是几勺？|The cookbook says "sugar, the right amount." How many spoonfuls is that?|盐适量, 适量的水
 锅|guō|n|pot; pan; wok|锅里还有面，你自己拿。|There are more noodles in the pot. Help yourself.|一口锅, 放进锅里
 炒|chǎo|v|to stir-fry|鸡蛋炒一分钟就好了。|The eggs only need a minute in the pan.|炒鸡蛋, 炒菜
+汤|tāng|n|soup; broth|面吃完了，汤我不要了。|I've finished the noodles. I don't want the broth.|喝汤, 鸡蛋汤
+软|ruǎn|adj|soft|这个面包又热又软。|This bread's warm and soft.|很软, 变软
+味道|wèidào|n|taste; flavor|你做的菜味道真好！|Your cooking tastes great!|没有味道, 味道不错
 油|yóu|n|oil|油太多了，不健康。|That's too much oil. It isn't healthy.|放油, 少放油
 ## reading
 title: 妈妈的西红柿鸡蛋面|Mom's tomato and egg noodles|recipe in a chat
@@ -16,7 +19,7 @@ title: 妈妈的西红柿鸡蛋面|Mom's tomato and egg noodles|recipe in a chat
 小雪：适量是多少？|Xiaoxue: How much is the right amount?
 妈妈：就是不多也不少。|Mom: Not too much and not too little.
 妈妈：第一步，鸡蛋里放一点儿盐，用筷子打一分钟。|Mom: Step one: put a little salt in the eggs and beat them with chopsticks for a minute.
-妈妈：第二步，锅热了再放油，炒鸡蛋。炒好马上拿出来，别留在锅里。|Mom: Step two: get the pan hot, then add the oil and fry the eggs. Take them out as soon as they're done. Don't leave them in the pan.
+妈妈：第二步，锅热了再放油，炒鸡蛋。炒好马上放到碗里。|Mom: Step two: get the pan hot, then add the oil and fry the eggs. Move them to a bowl as soon as they're done.
 妈妈：第三步，炒西红柿，炒软了，加两碗水。|Mom: Step three: fry the tomatoes until they're soft, then add two bowls of water.
 小雪：我的碗是你买的那个，比我的头还大。|Xiaoxue: My bowl's the one you bought me. It's bigger than my head.
 妈妈：那就一碗。水开了放面条儿，五分钟以后，再把鸡蛋放回去。|Mom: Then one bowl. When the water boils, put the noodles in. After five minutes, put the eggs back.
@@ -35,7 +38,7 @@ title: 妈妈的西红柿鸡蛋面|Mom's tomato and egg noodles|recipe in a chat
 ? 小雪为什么只加一碗水？|Why does Xiaoxue add only one bowl of water?
 + 她的碗特别大|Her bowl is huge
 - 她喜欢汤少一点儿|She likes less soup
-- 她只做一个人的面|She's cooking for one
+- 她的锅太小了|Her pot is too small
 = Her bowl is 比我的头还大, so Mom says 那就一碗.
 ? 面为什么没有味道？|Why don't the noodles taste of anything?
 - 西红柿不新鲜|The tomatoes weren't fresh

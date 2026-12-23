@@ -47,24 +47,24 @@ Find out politely what someone can't eat, and handle the bill
 ## reading
 title: 星期二晚上，请您来吃饭|Please join us for dinner on Tuesday|invitation
 罗女士、小陆：|Dear Ms. Luo and Xiao Lu,
-你们好！下个星期二晚上，周经理想请你们再吃一次饭。|Hello! Manager Zhou would like to invite you to dinner again next Tuesday evening.
+你们好！下个星期二晚上，周经理想再请你们吃一次饭。|Hello! Manager Zhou would like to invite you to dinner again next Tuesday evening.
 时间：10月27日，星期二，晚上六点半。|Time: Tuesday, October 27, 6:30 p.m.
 地点：江南饭馆二楼，“西湖”包间。饭馆就在你们宾馆对面，走路三分钟。|Place: Jiangnan Restaurant, second floor, the "West Lake" private room. It's right across from your hotel, three minutes on foot.
 我们这边有三个人：周经理、刘杰和我。|There'll be three of us: Manager Zhou, Liu Jie and me.
 这次点菜以前，我想先问清楚：除了海鲜，你们还有什么不能吃的吗？能吃辣吗？|This time I'd like to ask before I order. Apart from seafood, is there anything else you can't eat? Is spicy food all right?
 罗女士请放心，我已经给饭馆打了电话，那天的菜里不会有海鲜，做菜用的锅也会分开。|Ms. Luo, please don't worry. I've already called the restaurant. There'll be no seafood in any of the dishes, and they'll use separate pans.
-那天不谈工作，只吃饭、聊天儿。酒和茶都有，喝什么都行。|We won't talk business, just eat and chat. There'll be both wine and tea, so drink whatever you like.
+那天不谈工作，只吃饭、聊天儿。酒和茶都有，想喝什么都可以。|We won't talk business, just eat and chat. There'll be both wine and tea, so drink whatever you like.
 请在星期一中午以前告诉我，我好早点儿准备。|Please let me know by noon on Monday so that I can get everything ready early.
 如果下雨，我六点二十带着伞在宾馆门口等你们。|If it rains, I'll be waiting at the hotel entrance with umbrellas at 6:20.
 希望你们都能来！|We hope you can both come!
 林安|Alex Lin
 ## readcheck
 ? 林安为什么先给饭馆打电话？|Why did Alex call the restaurant ahead of time?
-+ 他要确定罗女士吃了没问题|He wants to be sure the food's safe for Ms. Luo
++ 他要确定那天的菜罗女士都能吃|He wants to be sure the food's safe for Ms. Luo
 - 他想换一个大一点儿的包间|He wants a bigger private room
 - 他想问饭馆在哪儿|He wants to know where the restaurant is
 = 那天的菜里不会有海鲜，做菜用的锅也会分开.
-? 罗女士和小陆什么时候以前要回答？|By when should Ms. Luo and Xiao Lu answer?
+? 罗女士和小陆最晚什么时候要回答？|What's the latest Ms. Luo and Xiao Lu should answer?
 - 星期二晚上六点半|Tuesday, 6:30 p.m.
 + 星期一中午|Monday noon
 - 星期一晚上|Monday evening

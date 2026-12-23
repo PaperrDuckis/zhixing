@@ -8,7 +8,7 @@ Everything the app ships that didn't start here, where it came from, and what th
 | Make Me a Hanzi | Character structure and origins (`data-src/mmh.txt`) | [skishore/makemeahanzi](https://github.com/skishore/makemeahanzi) | See its COPYING: Unihan, CJKlib and CC-CEDICT data (dictionary), Arphic Public License (graphics) |
 | hanzi-writer, hanzi-writer-data | Stroke order and handwriting | [chanind/hanzi-writer](https://github.com/chanind/hanzi-writer) | MIT code; stroke data Arphic Public License |
 | Kokoro-82M v1.1-zh | Character voices in the audio files | hexgrad/kokoro, packaged by k2-fsa/sherpa-onnx | Apache 2.0 |
-| Matcha-TTS "zh-baker" and Vocos vocoder | Narrator voice in the audio files | shivammehta25/Matcha-TTS, packaged by k2-fsa/sherpa-onnx | MIT code. The voice was trained on the DataBaker corpus, **which is for non-commercial use**. Fine for personal study; replace the narrator (`FORCE=cast`) before any commercial use |
+| Matcha-TTS "zh-baker" and Vocos vocoder | Narrator voice in the audio files | shivammehta25/Matcha-TTS, packaged by k2-fsa/sherpa-onnx | MIT code. Missing neutral-tone syllables were estimated by `tools/patch-narrator.py`. The voice was trained on the DataBaker corpus, **which is for non-commercial use**. Fine for personal study; replace the narrator (`FORCE=cast`) before any commercial use |
 | SenseVoice | Checking the audio (not shipped) | FunAudioLLM/SenseVoice | Its own model license |
 | React, Dexie, ts-fsrs, pinyin-pro, OpenCC (opencc-js), Tailwind, Vite | Code | npm | MIT or Apache 2.0 |
 

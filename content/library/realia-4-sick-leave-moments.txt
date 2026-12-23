@@ -2,21 +2,22 @@
 Follow a comment thread where the mood changes
 Read a boss's tone
 ## scene
-高远 told the office he was ill today. At three in the afternoon he posts four photos of the sea.
+高远 told the office he was sick today. At three in the afternoon he posts four photos of the sea.
 ## words
 朋友圈|péngyouquān|n|WeChat Moments (friends' feed)|他一个月没发朋友圈了。|He hasn't posted on Moments for a month.|发朋友圈
 病假|bìngjià|n|sick leave|我发烧了，想请一天病假。|I've got a fever and I'd like to take a day's sick leave.|请病假
 年假|niánjià|n|annual leave|今年的年假你打算什么时候休？|When are you planning to take your annual leave this year?|休年假
 海鲜|hǎixiān|n|seafood|到了海边，当然要吃海鲜。|When you're at the seaside, of course you eat seafood.|新鲜的海鲜
+照常|zhàocháng|adv|as usual|下雨也没关系，比赛照常进行。|The rain doesn't matter. The match is going ahead as usual.|照常上班
 ## reading
-title: 我的病在海边|My illness is at the seaside|social post
+title: 到海边去看病|Off to the seaside for treatment|social post
 高远，15:02：今天请了病假，到海边来看病。空气好，人少，下午三点的啤酒最有效。|Gao Yuan, 3:02 p.m.: Took a sick day and came to the seaside for treatment. Fresh air, hardly any people, and a beer at three in the afternoon works better than any medicine.
 老同学大鹏：什么病啊？|Dapeng, an old classmate: What's wrong with you?
 高远：不想上班的病，挺严重的。|Gao Yuan: I've got a bad case of not wanting to go to work.
 妈妈：儿子，你生病了？怎么不告诉妈妈？|Mom: You're sick, son? Why didn't you tell me?
 高远：妈，我没事，开玩笑呢。|Gao Yuan: I'm fine, Mom. I'm just joking.
 同事小郑：哥，你这条朋友圈，方经理看不见吧？|Xiao Zheng, a coworker: Hey, Manager Fang can't see this post, can she?
-高远：放心，我早就选了“不让她看”。这点儿经验我还是有的。|Gao Yuan: Relax, I set it to "hide from her" ages ago. I wasn't born yesterday.
+高远：放心，我早就选了“不给她看”。这点儿经验我还是有的。|Gao Yuan: Relax, I set it to "hide from her" ages ago. I wasn't born yesterday.
 同事小郑：厉害，向你学习！|Xiao Zheng: Smart. I should learn from you!
 方经理：你选的是我以前那个号吧？我上个月换新号了，还是你帮我弄的。|Manager Fang: I think you mean my old account. I switched to a new one last month. You helped me set it up.
 同事小郑：我突然想起来，我还有个会。|Xiao Zheng: I just remembered I have a meeting.
@@ -29,7 +30,7 @@ title: 我的病在海边|My illness is at the seaside|social post
 ? 方经理为什么能看到这条朋友圈？|Why can Manager Fang see the post?
 - 小郑告诉她了|Xiao Zheng told her
 + 她换了新的微信号|She has a new WeChat account
-- 高远忘了选“不让她看”|Gao Yuan forgot to hide it from her
+- 高远忘了选“不给她看”|Gao Yuan forgot to hide it from her
 = 你选的是我以前那个号吧？我上个月换新号了.
 ? 方经理是怎么处理这件事的？|How does Manager Fang deal with it?
 + 把今天算成年假|She counts today as annual leave

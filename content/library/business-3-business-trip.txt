@@ -6,7 +6,7 @@ Alex's first business trip: a day in Hangzhou with 刘杰. The client is expecti
 ## words
 出差|chūchāi|v|to travel on business|我下个星期三要去杭州出差。|I'm going to Hangzhou on business next Wednesday.|去外地出差, 第一次出差
 样品|yàngpǐn|n|sample|样品都在这个箱子里，一共六个。|The samples are all in this case. There are six.|带样品, 看样品
-退票|tuìpiào|v|to return a ticket for a refund|开车以前可以在手机上退票。|You can return a ticket on your phone before the train leaves.|退票的钱, 不能退票
+退票|tuìpiào|v|to return a ticket for a refund|开车以前可以在手机上退票。|You can return a ticket on your phone before the train leaves.|退票费, 不能退票
 高铁站|gāotiězhàn|n|high-speed rail station|从公司到高铁站要坐一个小时地铁。|It takes an hour by metro from the office to the high-speed rail station.|去高铁站
 当天|dàngtiān|n|the same day|杭州不远，可以当天去，当天回。|Hangzhou isn't far. You can go and come back the same day.|当天回来, 会议当天
 证件|zhèngjiàn|n|ID; identity document|没有证件就进不了站。|You can't get into the station without ID.|带好证件, 检查证件
@@ -26,7 +26,7 @@ Alex's first business trip: a day in Hangzhou with 刘杰. The client is expecti
 刘杰: 等等，先念给我听。从哪儿到哪儿？|Hold on, read it out to me first. From where to where?
 林安: 从“上海虹桥”到“杭州东”。……客户的公司离杭州东站近吗？|From Shanghai Hongqiao to Hangzhou East. …Is the client's office near Hangzhou East?
 刘杰: 近，坐地铁三站。你看，这次你就问对了。|It is, three stops on the metro. You see? This time you asked the right question.
-林安: 退票的钱应该我来出。是我买错的。|I should pay the refund fee. I'm the one who bought the wrong tickets.
+林安: 退票费应该我来出。是我买错的。|I should pay the refund fee. I'm the one who bought the wrong tickets.
 刘杰: 回去跟经理说清楚就行。我第一次出差，去了“苏州北”，客户在“苏州”站外面等了我一个小时。|Just explain it to the manager when we get back. On my first business trip I went to Suzhou North, and the client waited an hour for me outside Suzhou Station.
 林安: 后来呢？|And then?
 刘杰: 后来，我买票都看三遍。走吧，检票了！|After that, I've checked every ticket three times. Come on, they're letting people through!

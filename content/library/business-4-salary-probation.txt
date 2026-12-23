@@ -26,7 +26,7 @@ Point out a problem in a document without accusing anyone
 许经理: 是吗？我看看……你说得对。这是三年合同的模板，我忘了改。|Is it? Let me see… You're right. This is the template for three-year contracts. I forgot to change it.
 方晓: 没关系，我也是昨天晚上才查到的。|That's all right. I only found out last night myself.
 许经理: 我马上改成两个月。还有别的吗？|I'll change it to two months right away. Anything else?
-方晓: 还有一点。我刚毕业，租房一下子要付四个月的钱，试用期打八折，有点儿紧张。工资能不能不打折？|One more thing. I've just graduated, and renting a place means paying four months' money up front. At eighty percent during probation, it's a bit tight. Could I have full pay?
+方晓: 还有一点。我刚毕业，租房一下子要付四个月的钱，试用期打八折，钱有点儿紧。工资能不能不打折？|One more thing. I've just graduated, and renting a place means paying four months' money up front. At eighty percent during probation, it's a bit tight. Could I have full pay?
 许经理: 工资的标准我改不了。不过，我可以帮你申请租房补贴，每个月八百，一共六个月。|The pay scale isn't something I can change. But I can apply for a housing allowance for you: eight hundred a month for six months.
 方晓: 太谢谢您了！这个能写进录用通知吗？|Thank you so much! Could that go into the offer letter?
 许经理: 怎么，我口头答应的，你不放心？|What, my word isn't good enough?
@@ -57,7 +57,7 @@ title: 录用通知书|Letter of offer|offer letter
 二、入职时间：8月2日（星期一）上午九点，请到十二层前台。|2. Start date: Monday, August 2, 9:00 a.m., at the front desk on the 12th floor.
 三、合同：一年。试用期两个月，从8月2日到10月1日。|3. Contract: one year. Probation: two months, from August 2 to October 1.
 四、工资：转正以后，月薪九千元；试用期月薪七千二百元，都是税前。每月十五日发上个月的工资。|4. Pay: 9,000 yuan a month after probation and 7,200 a month during probation, both before tax. Each month's salary is paid on the fifteenth of the following month.
-五、租房补贴：每月八百元（税前），从入职的那个月开始，一共六个月，试用期也有。|5. Housing allowance: 800 yuan a month (before tax) for six months from the month you start, including during probation.
+五、租房补贴：每月八百元（税前），从入职的那个月开始，一共六个月，试用期内也发。|5. Housing allowance: 800 yuan a month (before tax) for six months from the month you start, including during probation.
 六、社保和公积金：从入职的那个月开始，按照国家和上海市的规定交。|6. Social insurance and housing fund: paid from the month you start, according to national and Shanghai regulations.
 七、工作时间：周一到周五，上午九点到下午六点，中午休息一个小时。|7. Working hours: Monday to Friday, 9:00 a.m. to 6:00 p.m., with an hour's lunch break.
 八、年终奖：根据公司的情况和个人的表现决定，不保证每年都有。|8. Year-end bonus: depends on the company's results and your performance. It isn't guaranteed every year.
@@ -70,7 +70,7 @@ title: 录用通知书|Letter of offer|offer letter
 - 七千二百元|7,200 yuan
 + 八千元|8,000 yuan
 - 九千八百元|9,800 yuan
-= 七千二百 plus 八百. The allowance applies 试用期也有.
+= 七千二百 plus 八百. The allowance: 试用期内也发.
 ? 八月的工资什么时候发？|When is the August salary paid?
 - 8月15日|August 15
 - 8月31日|August 31

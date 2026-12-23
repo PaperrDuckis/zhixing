@@ -9,6 +9,8 @@ A small item at the bottom of the city page. It's about a checkout line where no
 催|cuī|v|to rush; to urge|别催我，我马上就好。|Don't rush me. I'm nearly done.|催别人
 葱|cōng|n|scallion|妈妈让我下楼买一根葱。|Mom told me to go down and buy a scallion.|一根葱
 队伍|duìwu|n|line (of people)|队伍一直排到了门外。|The line stretched all the way out the door.|排队的队伍
+反而|fǎn'ér|adv|on the contrary; instead|他吃了药，咳嗽反而更厉害了。|He took the medicine, but his cough only got worse.|反而更慢
+轮到|lúndào|v|to be someone's turn|今天轮到你洗碗了。|It's your turn to do the dishes today.|轮到我了
 ## reading
 title: 超市开了一个“不着急收银台”|Supermarket opens a "no hurry" checkout|news item
 上个月，白塔市的一家超市开了一个特别的收银台。上面的牌子写着：“不着急收银台。您可以慢慢来，也可以聊聊天儿。”|Last month a supermarket in Baita opened an unusual checkout. The sign above it reads: "No-hurry checkout. Take your time. Feel free to chat."

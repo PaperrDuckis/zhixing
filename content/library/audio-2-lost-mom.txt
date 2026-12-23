@@ -16,7 +16,7 @@ title: 妈妈走丢了|Mom got lost|mall announcement
 广播：请他妈妈快来一楼服务台，在大门右边，水果店前面。|Would his mother please come quickly to the first-floor service desk. It's to the right of the main entrance, in front of the fruit store.
 妈妈：来了，我来了！宝宝，你哭了没有？|I'm here, I'm here! Did you cry, sweetie?
 小朋友：没哭。妈妈，你别怕，我找到你了。|No. Don't be scared, Mommy. I found you.
-服务员：他真的没哭，他吃了我三个苹果。|He really didn't cry. He ate three of my apples.
+服务员：他真的没哭。他还对我说：“没事，我妈妈会来的。”|He really didn't cry. He even told me, "It's OK. My mom will come."
 ## readcheck
 ? 妈妈要去哪儿？|Where does the mother need to go?
 + 一楼，大门右边|First floor, right of the main entrance
@@ -27,7 +27,7 @@ title: 妈妈走丢了|Mom got lost|mall announcement
 - 一个苹果|An apple
 - 妈妈的包|His mom's bag
 + 一个小飞机|A toy airplane
-= 穿着绿色的衣服，手里拿着一个小飞机. The apples he has already eaten.
+= 穿着绿色的衣服，手里拿着一个小飞机.
 ? 小朋友觉得是谁走丢了？|Who does the boy think was lost?
 - 他自己|He was
 + 妈妈|His mom

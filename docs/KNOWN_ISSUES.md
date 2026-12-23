@@ -17,7 +17,6 @@
 - Tested in Chromium at iPhone and iPad sizes. **Not yet tried on a real iPhone or iPad**, so Safari's own habits with sound, the microphone and storage are untested.
 - Sync is tested against a simulated server, not a live Supabase project.
 - The AI tutor's checks and error paths are tested. No real conversation has been run, because that needs your key.
-- Study time per day merges by taking the larger number, so studying on two devices on the same day before a sync undercounts.
 - If the same card is reviewed on two offline devices, the newer review wins. The other stays in the history.
 - iOS doesn't let web apps send reliable reminders at a set time, so there are none.
 - Open answers (speaking, long writing) are self-checked against a model. The app doesn't pretend to grade them.

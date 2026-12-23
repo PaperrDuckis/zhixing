@@ -3,8 +3,8 @@ Check a supermarket receipt and find out how to put a mistake right
 ## scene
 Outside the supermarket you look at your receipt, because the total seems high. In your bag you have one carton of milk, a loaf of bread, some apples, a box of eggs and six packs of instant noodles.
 ## words
-小票|xiǎopiào|n|store receipt|小票在书包里，你自己找找。|The receipt's in the bag. Have a look for it.|看小票, 拿好小票
-一共|yígòng|adv|altogether|我们一共五个人，两个不喝酒。|There are five of us altogether, and two don't drink.|一共多少钱
+小票|xiǎopiào|n|store receipt|小票在书包里，你自己找找。|The receipt's in the bag. Look for it yourself.|看小票, 拿好小票
+一共|yīgòng|adv|altogether|我们一共五个人，两个不喝酒。|There are five of us altogether, and two don't drink.|一共多少钱
 半价|bànjià|n|half price|晚上八点以后，水果半价。|After eight in the evening, fruit is half price.|第二杯半价
 退|tuì|v|to return (goods); to refund|这条裤子太小，我想退。|These pants are too small. I'd like to return them.|退钱, 不能退
 以内|yǐnèi|n|within|我十分钟以内就到。|I'll be there within ten minutes.|三天以内
@@ -16,7 +16,7 @@ title: 你的小票|Your receipt|store receipt
 面包，十块，一个：十块|Bread, ¥10 x 1: ¥10
 苹果，四个：十二块|Apples x 4: ¥12
 鸡蛋，十个：十四块|Eggs x 10: ¥14
-方便面，五块，六个：三十块|Instant noodles, ¥5 x 6: ¥30
+方便面，五块，六包：三十块|Instant noodles, ¥5 x 6: ¥30
 一共：八十二块|Total: ¥82
 请在离开以前看一看小票。|Please check your receipt before you leave.
 东西不对、钱不对，请三天以内拿着小票来一号门找我们。|If an item or the amount is wrong, bring your receipt to us at Door 1 within three days.

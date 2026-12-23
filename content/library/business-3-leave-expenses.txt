@@ -52,19 +52,19 @@ title: 十一月报销通知|November expense claims|notice
 交以前，请检查一下：|Before you hand them in, please check:
 一、有没有发票？小票和手机付款的照片都不行。|1. Do you have an official invoice? Store receipts and screenshots of phone payments won't do.
 二、发票的抬头对不对？要写“新月家居有限公司”，不能写你自己的名字。|2. Is it made out to the right name? It should say "新月家居有限公司", not your own name.
-三、五百块以上的东西，买以前问过经理吗？买了再问，可能就报销不了了。|3. For anything over 500 yuan, did you ask your manager before buying? If you ask afterward, we may not be able to pay you back.
+三、超过五百块的东西，买以前问过经理吗？买了再问，可能就报销不了了。|3. For anything over 500 yuan, did you ask your manager before buying? If you ask afterward, we may not be able to pay you back.
 四、出差吃饭，一个人一天最多报销一百块。|4. For meals on business trips, the limit is 100 yuan per person per day.
 发票丢了怎么办？先找商店，请他们再发一次。|Lost your invoice? Ask the store to send it again first.
 如果商店也没办法，就来找我们，别自己着急。|If they can't help, come and see us. Don't worry about it on your own.
-交了以后，钱大概十个工作日到你的银行卡上。|The money should reach your bank card about ten working days after you hand in your claim.
-每个月最后一天，我们门口都像火车站。请大家早点儿来！|On the last day every month, it looks like a train station outside our door. Please come early!
+交了以后，钱大概三个工作日到你的银行卡上。|The money should reach your bank card about three working days after you hand in your claim.
+每次到了最后一天，我们门口都像火车站。请大家早点儿来！|On the last day for claims, it always looks like a train station outside our door. Please come early!
 财务部|Finance Department
 ## readcheck
 ? 一个同事想买六百块的灯，他应该先做什么？|A colleague wants to buy a 600-yuan lamp. What should he do first?
 - 先买，再开发票|Buy it, then get an invoice
 + 先问经理|Ask his manager
 - 先给财务部打电话|Call Finance
-= 五百块以上的东西，买以前问过经理吗？
+= 超过五百块的东西，买以前问过经理吗？
 ? 出差一天，吃饭花了一百三十块，能报销多少？|You spend 130 yuan on meals in one day of a business trip. How much can you claim?
 - 一百三十块|130 yuan
 - 三十块|30 yuan
@@ -72,7 +72,7 @@ title: 十一月报销通知|November expense claims|notice
 = 一个人一天最多报销一百块.
 ? 11月25日才交，会怎么样？|What happens if you hand it in on November 25?
 + 要等下个月再报销|It has to wait until next month
-- 钱十天以后就到|The money comes ten days later
+- 钱三天以后就到|The money comes three days later
 - 不能再报销了|You can no longer claim it at all
 = 晚了，就要等到下个月. Late doesn't mean never.
 ## natural

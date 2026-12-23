@@ -1,0 +1,49 @@
+## goals
+Understand a closing announcement: which checkout, which exit, what's on sale
+Follow a lost-and-found message to its owner
+## scene
+A big supermarket at 9:30 on a Sunday night. Two roommates are pushing a cart down the last aisle when the music stops.
+## words
+顾客|gùkè|n|customer|这家店的顾客大部分是学生。|Most of this store's customers are students.|各位顾客, 老顾客
+收银台|shōuyíntái|n|checkout counter|收银台前面排了很长的队。|There's a long line at the checkout.|三号收银台, 去收银台
+买一送一|mǎi yī sòng yī|phr|buy one, get one free|今天酸奶买一送一。|Yogurt's buy one, get one free today.
+捡|jiǎn|v|to pick up; to find (something dropped)|我在楼下捡到一把钥匙。|I found a key downstairs.|捡到手机, 捡起来
+眼镜|yǎnjìng|n|glasses|没有眼镜，我看不清楚黑板。|I can't see the board clearly without my glasses.|戴眼镜, 一副眼镜
+排队|páiduì|v|to stand in line|这么多人在排队，我们换一家吧。|There are so many people in line. Let's try another place.|排队付钱, 排了半天队
+## reading
+title: 还有半个小时关门|Closing in half an hour|supermarket announcement
+广播：各位顾客，晚上好！现在是九点半，我们超市十点关门。|Good evening, shoppers. It's 9:30. Our store closes at ten.
+广播：一号到六号收银台已经关了，付钱请到七号或者八号。|Checkouts 1 through 6 are now closed. Please pay at 7 or 8.
+广播：面包现在半价，牛奶买一送一，卖完就没有了。|Bread is now half price, and milk is buy one, get one free, while they last.
+广播：还有，有人在二楼捡到了眼镜。丢了眼镜的顾客，请到一楼服务台来拿。|Also, a pair of glasses has been found on the second floor. If you've lost yours, please come to the service desk on the first floor.
+女生：面包半价！买两个吧，明天早上吃。|Half-price bread! Let's get two for tomorrow morning.
+男生：好，你去拿，我先去七号排队。|OK, you go get them. I'll get in line at 7.
+女生：牛奶要不要？|Do we want milk?
+男生：不要了，冰箱里还有三瓶，喝不完。|No, there are still three bottles in the fridge. We'll never finish them.
+广播：现在是九点五十，还有十分钟关门。停车场的北门已经关了，开车的顾客请走南门。|It's 9:50, and we close in ten minutes. The north gate of the parking lot is now closed. If you're driving, please use the south gate.
+广播：眼镜还在服务台。眼镜盒里有一张纸条，写着“奶奶，别再忘了”。请这位奶奶快来拿。|The glasses are still at the service desk. There's a note in the case that says, "Grandma, don't forget them again." Would this grandmother please come and pick them up?
+女生：前面那位奶奶，看价格看了半天了，是不是她？|That old lady up ahead has been staring at a price for ages. Could it be her?
+男生：奶奶，您的眼镜是不是忘在二楼了？|Excuse me, ma'am, did you leave your glasses on the second floor?
+奶奶：哎呀，是我的！我说今天怎么什么都看不清楚。|Oh my, they're mine! I was wondering why I couldn't see a thing today.
+女生：别着急，我们陪您去服务台。|No rush. We'll walk you to the service desk.
+## readcheck
+? 现在付钱应该去几号收银台？|Which checkout should you go to now?
+- 一号|Number 1
+- 六号|Number 6
++ 八号|Number 8
+= 一号到六号收银台已经关了，付钱请到七号或者八号.
+? 他们为什么不买牛奶？|Why don't they buy milk?
++ 家里还有很多|They still have plenty at home
+- 已经卖完了|It's sold out
+- 今天的牛奶太贵|Milk's too expensive today
+= 冰箱里还有三瓶，喝不完. The milk is on sale; they just don't need it.
+? 开车的顾客应该从哪儿出去？|Which way should customers with cars leave?
+- 停车场北门|The north gate of the parking lot
++ 停车场南门|The south gate of the parking lot
+- 一楼服务台旁边|Next to the service desk on the first floor
+= 停车场的北门已经关了，开车的顾客请走南门.
+? 工作人员怎么知道眼镜是一位奶奶的？|How do the staff know the glasses belong to a grandmother?
+- 有人看见她忘了拿|Someone saw her leave them behind
+- 她打电话来问过|She called to ask about them
++ 眼镜盒里的纸条上写着|A note in the case says so
+= 眼镜盒里有一张纸条，写着“奶奶，别再忘了”.

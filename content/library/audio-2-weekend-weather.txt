@@ -5,11 +5,11 @@ It's Thursday evening. You want to go cycling with friends this weekend, and the
 ## words
 阴天|yīntiān|n|cloudy, overcast day|今天是阴天，但是不会下雨。|It's overcast today, but it isn't going to rain.|大阴天
 度|dù|mw|degree|今天二十度，真舒服。|It's 20 degrees today, so comfortable.|十五度, 几度
-周末|zhōumò|n|weekend|这个周末你有事吗？|Do you have anything on this weekend?|周末快乐, 上个周末
+周末|zhōumò|n|weekend|这个周末你有事吗？|Do you have plans this weekend?|周末快乐, 上个周末
 结婚|jiéhūn|v|to get married|他们下个月结婚。|They're getting married next month.|结婚了
 ## reading
 title: 周末天气怎么样？|What's the weekend weather like?|weather report
-主持人：晚上好！我们来看看周末的天气。|Good evening! Let's have a look at the weekend weather.
+主持人：晚上好！我们来看看周末的天气。|Good evening! Let's take a look at the weekend weather.
 主持人：明天星期五，白天阴天，晚上开始下雨。下班早的朋友，快点儿回家。|Tomorrow, Friday, will be cloudy during the day, with rain starting in the evening. If you finish work early, head straight home.
 主持人：星期六下一天雨，上午最大，也最冷，就八度。|It'll rain all day Saturday, heaviest in the morning. It'll be the coldest day too, only 8°C.
 主持人：星期日早上还有小雨，十点以后天就晴了，下午有十六度。|There'll still be light rain early on Sunday, but it'll clear up after ten, with 16°C in the afternoon.

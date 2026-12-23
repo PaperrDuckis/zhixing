@@ -10,6 +10,7 @@ You want to cook something warm on a cold evening. The recipe is short. The comm
 煮|zhǔ|v|to boil; to cook in water|鸡蛋再煮三分钟就好了。|Boil the eggs three more minutes and they're done.|煮面, 煮鸡蛋
 炒|chǎo|v|to stir-fry|这个菜炒两分钟就能吃。|Stir-fry this for two minutes and it's ready.|炒菜, 炒鸡蛋
 蛋炒饭|dànchǎofàn|n|egg fried rice|我只会做蛋炒饭。|Egg fried rice is the only thing I can make.|一份蛋炒饭
+勺|sháo|mw|spoonful|汤太淡了，再放半勺盐吧。|The soup's too bland. Add another half spoonful of salt.|一勺糖, 半勺盐
 ## reading
 title: 土豆牛肉：做法和评论|Beef and potatoes: recipe and comments|recipe page
 材料：牛肉一斤，土豆两个，洋葱一个，酱油两勺，糖半勺。|Ingredients: 500 grams of beef, two potatoes, one onion, two spoonfuls of soy sauce, half a spoonful of sugar.
@@ -23,8 +24,7 @@ title: 土豆牛肉：做法和评论|Beef and potatoes: recipe and comments|rec
 小米，四颗星：我没听您的，跟牛肉一起放的土豆，真的找不到了。不过汤很好喝。|Xiaomi, four stars: I didn't listen and put the potatoes in with the beef. I really couldn't find them. The broth was delicious, though.
 飞飞，一颗星：我不吃牛肉，换成了鸡蛋。家里没有土豆，换成了米饭。水也没放。五分钟就做好了，跟照片完全不一样，太失望了！|Feifei, one star: I don't eat beef, so I used eggs instead. We didn't have any potatoes, so I used rice. I left out the water too. It was done in five minutes and looked nothing like the photo. So disappointing!
 作者回复飞飞：您做的这个菜，叫蛋炒饭。|Author's reply to Feifei: The dish you made is called egg fried rice.
-飞飞：难怪味道还不错。那请问，蛋炒饭的做法在哪儿？|Feifei: No wonder it tasted pretty good. So where can I find the recipe for egg fried rice?
-作者：您已经会了。|Author: You already know it.
+作者：谢谢大家的评论！很多人问能不能不放糖。可以，不过放半勺，牛肉的味道会更香。|Author: Thanks for all the comments! A lot of you have asked whether you can leave out the sugar. You can, but half a spoonful makes the beef taste better.
 ## readcheck
 ? 土豆应该什么时候放？|When should you add the potatoes?
 - 跟牛肉一起放|Together with the beef

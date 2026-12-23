@@ -22,7 +22,7 @@ title: 四十公斤的快递|A forty-kilo delivery|phone call
 快递小哥: 您最好找个人一起搬，一个人上楼太危险了。|You'd better get someone to help you. It's too dangerous to take it up the stairs alone.
 王浩: 没问题，我室友林安在家，他力气挺大的。|No problem, my roommate Alex is home. He's pretty strong.
 快递小哥: 您室友？刚才有个小伙子下楼，看了看箱子上的名字，又看了看楼梯。|Your roommate? A young guy came down just now. He looked at the name on the box, and then he looked at the stairs.
-王浩: 对，那就是他！他说什么了？|Yes, that's him! What did he say?
+王浩: 那肯定就是他！他说什么了？|That must be him! What did he say?
 快递小哥: 他说，他不认识王浩。|He said he doesn't know any Wang Hao.
 ## readcheck
 ? 快递小哥为什么不送上楼？|Why won't the courier bring it upstairs?

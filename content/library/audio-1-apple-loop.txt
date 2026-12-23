@@ -12,9 +12,9 @@ title: 三块钱一个|Three yuan each|street-stall loop
 老板: 苹果，苹果，好吃的苹果！|Apples, apples, delicious apples!
 老板: 三块钱一个，十块钱四个！|Three yuan each, four for ten!
 老板: 不好吃，不要钱！|If they're no good, they're free!
-老板: 喂，妈？我在忙呢。好，晚上回家吃饺子。|Hello, Mom? I'm busy. OK, I'll be home for dumplings tonight.
+老板: 喂，妈？我在忙呢。好，好，晚上我买牛奶回家。|Hello, Mom? I'm busy. OK, OK, I'll bring home some milk tonight.
 老板: 苹果，苹果，好吃的苹果！|Apples, apples, delicious apples!
-女生: 老板，我买四个。您今天晚上吃饺子，对吧？|Four, please. You're having dumplings tonight, right?
+女生: 老板，我买四个。您今天晚上要买牛奶，对吧？|Four, please. You have to buy milk tonight, right?
 老板: 对，你怎么知道？|Yes. How did you know?
 女生: 大家都知道！|Everybody knows!
 ## readcheck
@@ -23,10 +23,10 @@ title: 三块钱一个|Three yuan each|street-stall loop
 - 十二块|12 yuan
 + 十块|10 yuan
 = 十块钱四个. One at a time they'd be 三块钱一个.
-? 女生怎么知道老板晚上吃什么？|How does the girl know what the owner's having for dinner?
+? 女生怎么知道老板晚上要买牛奶？|How does the girl know the owner has to buy milk tonight?
 + 老板的电话大家都能听见|Everyone can hear the owner's phone call
 - 她认识老板的妈妈|She knows the owner's mom
-- 老板今天也卖饺子|The owner sells dumplings today too
+- 老板今天也卖牛奶|The owner sells milk today too
 = The call to 妈 got recorded into the loop, so it plays again and again.
 ? 苹果不好吃，怎么办？|What if the apples aren't good?
 - 再给四个|You get four more

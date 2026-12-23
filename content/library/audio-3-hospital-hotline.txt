@@ -5,25 +5,27 @@ You have an eye appointment on Thursday morning, but now you have an exam at tha
 ## words
 预约|yùyuē|n|appointment; booking|我有一个下午三点的预约。|I have an appointment at three this afternoon.|看病预约, 取消预约
 按|àn|v|to press|去几楼？我帮你按。|Which floor? I'll press it for you.|按一, 按电梯
-取消|qǔxiāo|v|to cancel|老师病了，今天的课取消了。|The teacher's ill, so today's class is canceled.|取消预约, 取消考试
+改|gǎi|v|to change|会议的时间改了，你知道吗？|The meeting time's changed. Did you know?|改时间, 改名字
+取消|qǔxiāo|v|to cancel|老师病了，今天的课取消了。|The teacher's sick, so today's class is canceled.|取消预约, 取消考试
 眼科|yǎnkē|n|eye department|眼科在三楼，坐电梯上去。|The eye department's on the third floor. Take the elevator.|看眼科
+人工服务|réngōng fúwù|n|speaking to a real person (on a phone menu)|我想找人工服务，应该按几？|I want to talk to a real person. Which number do I press?|人工服务请按零
 身份证|shēnfènzhèng|n|ID card|没有身份证，不能住酒店。|You can't check into a hotel without an ID card.|带身份证
 ## reading
-title: 换时间，请按二|To change the time, press two|recorded phone menu
-广播：您好，这里是东湖医院。看病预约，请按一。取消预约或者换时间，请按二。问检查结果，请按三。|Hello, this is East Lake Hospital. To make an appointment, press one. To cancel or change an appointment, press two. For test results, press three.
-广播：找工作人员，请按零。现在前面有二十六位客人，大概要等四十分钟。|To speak to a member of staff, press zero. There are twenty-six callers ahead of you. The wait is about forty minutes.
-广播：您按的是二。您有一个预约，星期四上午九点，三楼眼科。取消，请按一。换时间，请按二。|You pressed two. You have one appointment: Thursday, 9 a.m., eye department, third floor. To cancel, press one. To change the time, press two.
-广播：这个星期已经满了。下个星期有两个时间：星期二下午两点半，请按一；星期五上午十点，请按二。|This week is full. There are two times available next week. For Tuesday at 2:30 p.m., press one. For Friday at 10 a.m., press two.
-广播：换好了。您的新时间是下个星期五上午十点，还是三楼眼科。|Your appointment has been changed. Your new time is next Friday at 10 a.m., still in the eye department on the third floor.
-广播：请提前二十分钟到，先去一楼拿号。请带好身份证或者护照。|Please arrive twenty minutes early and take a number on the first floor first. Bring your ID card or passport.
-广播：检查以后，几个小时里眼睛可能看不清楚，请不要自己开车来。|Your vision may be blurry for several hours after the exam, so please don't drive yourself here.
+title: 改时间，请按二|To change the time, press two|recorded phone menu
+广播：您好，这里是东湖医院。预约看病，请按一。取消预约或者改时间，请按二。想知道检查结果，请按三。|Hello, this is East Lake Hospital. To make an appointment, press one. To cancel or change an appointment, press two. For test results, press three.
+广播：人工服务，请按零。现在您前面有二十六个人，大概要等四十分钟。|To speak to a staff member, press zero. There are twenty-six callers ahead of you. The wait is about forty minutes.
+广播：您按的是二。您有一个预约，星期四上午九点，三楼眼科。取消，请按一。改时间，请按二。|You pressed two. You have one appointment: Thursday, 9 a.m., eye department, third floor. To cancel, press one. To change the time, press two.
+广播：这个星期已经没有时间了。下个星期有两个时间：星期二下午两点半，请按一；星期五上午十点，请按二。|This week is fully booked. There are two times available next week. For Tuesday at 2:30 p.m., press one. For Friday at 10 a.m., press two.
+广播：改好了。您的新时间是下个星期五上午十点，还在三楼眼科。|Your appointment has been changed. Your new time is next Friday at 10 a.m., still in the eye department on the third floor.
+广播：请提前二十分钟到，先去一楼取号。请带好身份证或者护照。|Please arrive twenty minutes early and take a number on the first floor first. Bring your ID card or passport.
+广播：检查以后的几个小时里，眼睛可能看不清楚，请不要自己开车来。|Your vision may be blurry for several hours after the exam, so please don't drive yourself here.
 广播：再听一遍，请按九。再见，祝您健康。|To hear this again, press nine. Goodbye. We wish you good health.
 ## readcheck
 ? 第一次应该按几？|Which key should you press first?
 - 一|One
 + 二|Two
 - 零|Zero
-= 取消预约或者换时间，请按二. Zero gets you a person, but only after 四十分钟.
+= 取消预约或者改时间，请按二. Zero gets you a person, but only after 四十分钟.
 ? 新的时间是什么时候？|When is the new appointment?
 - 这个星期四上午九点|This Thursday at 9 a.m.
 - 下个星期二下午两点半|Next Tuesday at 2:30 p.m.
@@ -33,9 +35,9 @@ title: 换时间，请按二|To change the time, press two|recorded phone menu
 + 一楼|The first floor
 - 二楼|The second floor
 - 三楼|The third floor
-= 先去一楼拿号. The eye department is on the third floor.
+= 先去一楼取号. The eye department is on the third floor.
 ? 为什么最好别自己开车？|Why is it better not to drive?
 - 医院没有地方停车|There's nowhere to park at the hospital
 + 检查以后可能看不清楚|You may not see clearly after the exam
 - 开车去要四十分钟|It takes forty minutes to drive there
-= 几个小时里眼睛可能看不清楚.
+= 检查以后的几个小时里，眼睛可能看不清楚.

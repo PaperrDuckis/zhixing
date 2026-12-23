@@ -9,6 +9,8 @@ An old canal town, just after nine in the morning. Your guide has a small flag, 
 点心|diǎnxin|n|pastries; snacks|这家的点心又便宜又好吃。|The pastries here are cheap and delicious.|买点心
 皇帝|huángdì|n|emperor|皇帝住在北京的故宫里。|The emperor lived in the Forbidden City in Beijing.|古代的皇帝
 古镇|gǔzhèn|n|old town|古镇里到处都是小桥。|There are little bridges all over the old town.|逛古镇
+秘密|mìmì|n|secret|这是我们两个人的秘密。|This is a secret between the two of us.|一个秘密
+骗|piàn|v|to deceive; to trick|别骗我了，我都知道了。|Stop trying to fool me. I know everything.|骗人
 ## reading
 title: 不卖茶叶的导游|The guide who doesn't sell tea|tour guide talk
 导游: 大家往我这边靠一靠。我姓裴，今天带大家逛古镇。先说时间，再说好玩儿的。|Come in a little closer, everyone. My name's Pei and I'll be showing you around the old town today. First the times, then the fun stuff.

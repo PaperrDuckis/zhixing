@@ -2,7 +2,7 @@
 Read a travel postcard with a warning in it
 Follow the order of events when the mail is slow
 ## scene
-A postcard for Alex from the grasslands of Inner Mongolia, where 苏菲 has gone for a few days. 苏菲's handwriting gets smaller and smaller toward the bottom.
+A postcard for Alex from the grasslands of Inner Mongolia, where 苏菲 has gone for a few days. Her handwriting gets smaller and smaller toward the bottom.
 ## words
 明信片|míngxìnpiàn|n|postcard|我给家里寄了三张明信片。|I sent three postcards home.|寄明信片
 内蒙古|Nèiměnggǔ|n|Inner Mongolia|内蒙古的夏天很凉快。|Summers in Inner Mongolia are pleasantly cool.|去内蒙古
@@ -17,12 +17,12 @@ title: 苏菲的明信片|Sophie's postcard|postcard
 我这匹马的脾气跟我一样，别人往左，它一定要往右。昨天我们俩走错了路，不过看到的风景比谁都多。|My horse has the same temper as me: everyone else goes left, so it has to go right. Yesterday the two of us got lost, but we saw more scenery than anyone.
 本来我只打算在这儿待两天。可是房东奶奶说：“来草原只待两天，等于没来。”|I was only planning to stay two days. But the old lady I'm staying with said, "Two days on the grasslands is the same as not coming at all."
 所以我把票改到了星期六。你帮我跟李老师说一声，我下星期一回去上课。|So I've changed my ticket to Saturday. Could you let Professor Li know I'll be back in class next Monday?
-今天早上吃奶酪的时候，我突然想起来一件要紧的事。走以前我跟你说，我放在你家冰箱里的奶酪可以吃。|This morning, while I was eating cheese, I suddenly remembered something important. Before I left, I said you could eat the cheese I left in your fridge.
+今天早上吃奶酪的时候，我突然想起来一件要紧的事。走以前我跟你说过，我放在你家冰箱里的奶酪可以吃。|This morning, while I was eating cheese, I suddenly remembered something important. Before I left, I said you could eat the cheese I left in your fridge.
 千万别吃左边那盒！那不是奶酪，是我自己做的面膜。右边那盒才是奶酪。|Do NOT eat the box on the left! That isn't cheese. It's a face mask I made. The cheese is the box on the right.
 希望这张明信片跑得比你快。苏菲，6月9日。|I hope this postcard is faster than you are. Sophie, June 9
 下面还有两行字，是林安写的。|Below are two more lines, in Alex's handwriting.
 6月23日收到。左边那盒，我6月10日就吃完了。|Received June 23. I finished the box on the left on June 10.
-味道不错。那天王浩还说，我的皮肤变好了。|It was pretty good. That day 王浩 even said my skin was looking better.
+味道不错。那天王浩还说，我的皮肤变好了。|It was pretty good. That day Wang Hao even said my skin was looking better.
 ## readcheck
 ? 苏菲为什么改了票？|Why did Sophie change her ticket?
 + 有人告诉她两天太少了|Someone told her two days wasn't enough

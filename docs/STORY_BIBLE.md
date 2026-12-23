@@ -16,3 +16,11 @@ Running threads to keep consistent:
 - Term starts Tuesday 2 September; no class on Fridays. Birthday of 陈雨欣: 13 December. h2-16 is 1 March.
 - Minor characters: 马女士 (Alex's seatmate on the plane), 小吴 (receptionist at 新月家居), 赵总 / 赵敏 / 王总 (clients), 唐文, 小高.
 - Timeline: year 1 September (h1-01) to 26 August of year 2 (h3-20); HSK 4 runs May to September of year 3, after the internship was extended. Alex leaves two years after he arrived. 马女士 is the seatmate on the plane and returns in h4-24; the café owner in h4-08 is 白女士.
+
+## Added by the conversations and short texts
+- Alex's birthday: 5 March.
+- 王浩 has a bike and hurt his knee; his grandmother turns 80.
+- 苏菲 is allergic to penicillin and had her appendix out in Shanghai.
+- 陈雨欣's second birthday party (s-s3-surprise) is on a Sunday, separate from the one in h2-10. The shared apartment is 502, with no elevator.
+- 小高 lost 2,000 yuan to a scam. 陈叔叔 has a birthday dinner. 小雪, 乐乐 and 孟师傅 are minor characters in the short texts.
+- s-l2-deposit and the mission m-last-week are rehearsals outside the main story, which is why their lease and flight differ from h4-18.

@@ -1,35 +1,35 @@
 ## goals
 Pick the right bus from a timetable, with time to spare
 ## scene
-A printed timetable at the campus bus stop. Your train home leaves on Friday at 7 p.m., and you hate being late.
+A printed timetable at the campus bus stop. Your flight home leaves on Friday at 8 p.m., and you hate being late.
 ## words
 校车|xiàochē|n|school shuttle bus|校车还没来，我们走路去吧。|The shuttle isn't here yet. Let's walk.|坐校车, 等校车
 班|bān|mw|measure word for scheduled buses, trains, flights|下一班车几点来？|What time does the next bus come?|第一班车, 两班车
 学生证|xuéshēngzhèng|n|student card|请给我看看你的学生证。|Please show me your student card.|带学生证
 司机|sījī|n|driver|司机说下一站就是医院。|The driver says the next stop is the hospital.|公交车司机
 ## reading
-title: 去火车站的校车|Shuttle to the train station|timetable
+title: 去机场的校车|Shuttle to the airport|timetable
 星期一到星期五：上午八点、十点；下午一点、三点半、五点半。|Monday to Friday: 8 and 10 a.m.; 1, 3:30 and 5:30 p.m.
 星期六：上午九点；下午四点。|Saturday: 9 a.m.; 4 p.m.
 星期日没有车。|No service on Sunday.
 在哪儿上车：图书馆后面，不是学校门口。|Where to board: behind the library, not at the campus gate.
-路上要四十分钟。下雨的时候、星期五下午，要一个多小时。|The trip takes forty minutes. In the rain, and on Friday afternoons, it takes over an hour.
-有学生证的，不要钱。别的人三块。|Students with a student card ride free. Everyone else pays ¥3.
+路上要一个小时。下雨的时候、星期五下午，要两个小时。|The trip takes an hour. In the rain, and on Friday afternoons, it takes two.
+有学生证的，不要钱。别的人十块。|Students with a student card ride free. Everyone else pays ¥10.
 请早到五分钟。车不等人，司机也不等人。|Please be five minutes early. The bus doesn't wait for anyone, and neither does the driver.
-星期五下午五点半的车，每次都有很多人上不去。晚上坐火车的同学，请坐下午三点半的。|On Fridays lots of people can't get on the 5:30. If you have an evening train, please take the 3:30.
+星期五下午五点半的车，每次都有很多人上不去。晚上坐飞机的同学，请坐下午三点半的。|On Fridays lots of people can't get on the 5:30. If you have an evening flight, please take the 3:30.
 ## readcheck
-? 你星期五晚上七点坐火车，坐哪班校车最好？|Your train is at 7 on Friday evening. Which shuttle is best?
+? 你星期五晚上八点坐飞机，坐哪班校车最好？|Your flight is at 8 on Friday evening. Which shuttle is best?
 - 下午一点的|The 1:00
 + 下午三点半的|The 3:30
 - 下午五点半的|The 5:30
-= 晚上坐火车的同学，请坐下午三点半的. The 5:30 is full and takes more than an hour on Fridays.
+= 晚上坐飞机的同学，请坐下午三点半的. On Fridays the 5:30 is packed and takes two hours, so it gets there at 7:30.
 ? 在哪儿上车？|Where do you get on?
 - 学校门口|At the campus gate
-- 火车站|At the train station
+- 机场|At the airport
 + 图书馆后面|Behind the library
 = 图书馆后面，不是学校门口.
 ? 你的学生证找不到了，星期六能坐车吗？|You can't find your student card. Can you still take the bus on Saturday?
-+ 能，要三块钱|Yes, for ¥3
++ 能，要十块钱|Yes, for ¥10
 - 能，不要钱|Yes, for free
 - 不能，星期六没有车|No, there's no bus on Saturday
-= Without a card you pay like everyone else: 别的人三块. It's Sunday that has no service.
+= Without a card you pay like everyone else: 别的人十块. It's Sunday that has no service.

@@ -15,7 +15,7 @@ Syllabus: 新版HSK考试大纲, November 2025, levels 1-4 (community transcript
 | Words with three or more example sentences | 2026/2026 (100.0%) |
 | Branching conversations | 250 |
 | Extra library pieces | 228 |
-| Individually authored exercise items | 3708 |
+| Individually authored exercise items | 3709 |
 | Sentences usable for generated drills | 8245 |
 
 ## Missing units

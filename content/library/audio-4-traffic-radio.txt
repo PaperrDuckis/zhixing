@@ -9,6 +9,7 @@ Seven forty in the morning, in the back of a taxi. The driver turns up the radio
 吵架|chǎojià|v|to argue; to quarrel|别吵架了，有话好好说。|Stop arguing and talk it over.|跟人吵架
 车道|chēdào|n|traffic lane|右边的车道不能走。|You can't use the right lane.|右边两条车道
 中山路|Zhōngshān Lù|n|Zhongshan Road (a street name)|从中山路走，不堵车。|Take Zhongshan Road. There's no traffic.|走中山路
+恢复|huīfù|v|to recover; to return to normal|晚上八点，地铁恢复正常了。|At eight in the evening the metro went back to normal.|恢复正常
 ## reading
 title: 高架上的老同学|Old classmates on the expressway|traffic radio
 主持人: 早上七点四十，这里是交通广播，先说大家最关心的。|It's 7:40 a.m. and this is Traffic Radio. Let's start with what you all want to know.

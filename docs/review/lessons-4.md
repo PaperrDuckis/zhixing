@@ -76,4 +76,5 @@ Fixed in `content/readings/rev-les4.txt`: 都记住 (was dū), 得过两个星�
 - Dates now follow a calendar in which 15 May is a Saturday (h4-02), which also makes 28 August a Saturday for the wedding in h4-20. If the h4-02 date moves again, h4-01 c must move with it.
 - h4-11 a now says 陈叔叔 once helped in his own father's shop. It fits what the unit says about his father, but it is a new fact.
 - Some set words were dropped where they sounded written in speech (填写, 图片, 母亲, 父亲, 成为, 能否, 前方, 摄氏度, 少年, 仍). The units still teach them.
+- 赵师傅 is "Master Zhao" in the units and now in both lessons (h4-05, h4-22), but still "Mr. Zhao" in `scenarios/business-3.txt` and `scenarios/professional-2.txt`.
 - h4-13 a follows Shanghai's sorting rules as generally known (pour out the drink, separate cup and lid). They were not looked up.

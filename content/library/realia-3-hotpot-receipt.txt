@@ -7,6 +7,9 @@ Three students have just finished a hotpot dinner. One of them posts a photo of 
 火锅|huǒguō|n|hotpot|天一冷，我就想吃火锅。|As soon as it gets cold, I want hotpot.|吃火锅, 火锅店
 锅底|guōdǐ|n|hotpot broth|锅底要辣的还是不辣的？|Do you want the spicy broth or the plain one?|点锅底, 辣锅底
 豆腐|dòufu|n|tofu|这家的豆腐又便宜又新鲜。|The tofu here is cheap and fresh.|一盘豆腐
+辣|là|adj|spicy|我怕辣，给我点一个不辣的吧。|I can't handle spicy food. Order me something mild.|很辣, 不辣
+盘|pán|mw|plate (of food)|这盘饺子是谁点的？|Who ordered this plate of dumplings?|一盘牛肉, 两盘菜
+付|fù|v|to pay|今天我来付，下次你付。|I'll pay today. You can get the next one.|付钱, 付多少
 打九折|dǎ jiǔ zhé|phr|to give 10% off (you pay nine tenths)|今天所有的书打九折。|All books are 10% off today.
 ## reading
 title: 谁吃了五碗米饭？|Who ate five bowls of rice?|receipt and group chat
@@ -17,11 +20,11 @@ title: 谁吃了五碗米饭？|Who ate five bowls of rice?|receipt and group ch
 米饭五碗：十五元。啤酒两瓶：二十四元。|Rice, five bowls: 15 yuan. Beer, two bottles: 24 yuan.
 一共：二百七十三元。|Total: 273 yuan.
 学生打九折，付钱以前请给服务员看学生证。|Students get 10% off. Please show your server your student ID before paying.
-付钱以后发现问题，请在三天以内带着小票来店里。|If you find a mistake after paying, please bring this receipt to the restaurant within three days.
+付钱以后发现问题，请三天内带着小票来店里。|If you find a mistake after paying, please bring this receipt to the restaurant within three days.
 小云：等等，先别付！米饭五碗？我一碗都没吃。|Xiaoyun: Wait, don't pay yet! Five bowls of rice? I didn't have any.
 大伟：我只吃了一碗。他们一定写错了，我去跟服务员说。|Dawei: I only had one. They must've gotten it wrong. I'll go talk to the server.
 志明：……别去。没写错。|Zhiming: ...Don't. It isn't wrong.
-志明：我点了辣的，太辣了，我又不好意思说。|Zhiming: I'm the one who ordered spicy. It was way too spicy, and I was too embarrassed to say so.
+志明：辣的是我点的，可是太辣了，我又不好意思说。|Zhiming: I'm the one who ordered the spicy side, but it was way too hot for me, and I was too embarrassed to say so.
 小云：那你把学生证拿出来，这次你去付。|Xiaoyun: Then get your student ID out. You're paying this time.
 ## readcheck
 ? 志明吃了几碗米饭？|How many bowls of rice did Zhiming eat?

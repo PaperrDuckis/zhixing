@@ -4,25 +4,26 @@ Follow a home recipe, including the vague parts
 Your roommate wants to cook his mom's egg noodles. She has written the recipe on a card for him, and he shows it to you, looking worried.
 ## words
 面条儿|miàntiáor|n|noodles|晚上吃面条儿吧！|Let's have noodles tonight!|做面条儿, 吃面条儿
+水开了|shuǐ kāi le|phr|the water is boiling|水开了，可以喝茶了。|The water's boiled. We can have tea now.|水开了没有
 盐|yán|n|salt|菜里没有盐吧？|There's no salt in this, is there?|一点儿盐, 放盐
 放|fàng|v|to put; to add|茶里要放牛奶吗？|Do you want milk in your tea?|放盐, 放鸡蛋
 次|cì|mw|time (occasion)|请再说一次。|Please say it once more.|一次, 两次
 ## reading
 title: 妈妈的鸡蛋面|Mom's egg noodles|recipe
-一、水热了，再放面条儿。一个人吃，不要太多。|1. Wait until the water's hot, then add the noodles. It's just for one, so not too many.
+一、水开了，再放面条儿。一个人吃，不要太多。|1. Wait until the water boils, then add the noodles. It's just for one, so not too many.
 二、三分钟后，放鸡蛋。|2. After three minutes, add the egg.
 三、放一点儿盐。不能多，也不能少。|3. Add a little salt. Not too much, and not too little.
 一点儿是多少？我也不知道。|How much is a little? I don't know either.
-我做了三十年，看一下，就会了。|I've been making this for thirty years. You just look at it, and you know.
+我做了三十年，看一下就知道了。|I've been making this for thirty years. I take one look, and I know.
 四、再做一分钟，好了！|4. One more minute, and it's done!
 不好吃？没关系，再做一次。|Doesn't taste good? No problem, make it again.
 还不好吃？星期天回家，妈妈做！|Still doesn't taste good? Come home on Sunday, and I'll make it!
 ## readcheck
 ? 什么时候放鸡蛋？|When does the egg go in?
-- 水热了，再放|When the water's hot
+- 水开了，就放|As soon as the water boils
 + 面条儿做了三分钟|When the noodles have cooked for three minutes
 - 放了盐后|After the salt
-= 三分钟后，放鸡蛋. The hot water is for the noodles, and the salt comes later.
+= 三分钟后，放鸡蛋. The noodles go in when the water boils, and the salt comes later.
 ? 要放多少盐？|How much salt goes in?
 - 不能放盐|You shouldn't add any
 - 妈妈写了，要很多|Mom wrote that it needs a lot

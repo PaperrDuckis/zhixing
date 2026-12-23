@@ -9,13 +9,13 @@ You sing when you cook, and you often cook late. This morning there's a voice me
 不在家|bù zài jiā|phr|not at home|对不起，她现在不在家。|Sorry, she isn't home right now.|都不在家
 ## reading
 title: 你唱得很好|You sing very well|voice message
-高女士: 你好！我住三零二，在你下边。|Hello! I live in 302, right below you.
+高女士: 你好！我住三零二，在你楼下。|Hello! I live in 302, right below you.
 高女士: 你很喜欢唱歌，对吧？我们都听见了，很好听！|You really like singing, don't you? We've all heard you. It sounds lovely!
 高女士: 昨天你唱到了晚上十二点。|Yesterday you sang until midnight.
 高女士: 我儿子早上六点起床上学，他今天没起来。|My son gets up at six for school. This morning he couldn't.
 高女士: 晚上十点后，请你不要唱了，可以吗？|After ten at night, could you please not sing?
 高女士: 白天没关系，我们都不在家。|Daytime's fine. None of us are home.
-高女士: 还有，昨天你第三个唱的是什么歌？我儿子问我呢！|Oh, and what was the third song you sang yesterday? My son's been asking me!
+高女士: 还有，昨天你唱的第三个歌叫什么？我儿子问我呢！|Oh, and what was the third song you sang yesterday? My son's been asking me!
 ## readcheck
 ? 高女士想要你做什么？|What does Ms. Gao want you to do?
 - 不要在家唱歌|Stop singing at home
@@ -25,10 +25,10 @@ title: 你唱得很好|You sing very well|voice message
 ? 你什么时候可以唱歌？|When can you sing?
 - 晚上十一点|At 11 p.m.
 + 下午三点|At 3 p.m.
-- 都不可以|Never
+- 什么时候都不可以|Never
 = 白天没关系，我们都不在家.
 ? 她儿子觉得你的歌怎么样？|What does her son think of your singing?
-+ 他也喜欢一个歌|There's one song he likes too
++ 有一个歌他很喜欢|There's one song he really likes
 - 不好听|It sounds bad
 - 他没听见|He didn't hear it
-= 你第三个唱的是什么歌？ He couldn't get up this morning, but he wants to know the song.
+= 昨天你唱的第三个歌叫什么？ He couldn't get up this morning, but he wants to know the song.

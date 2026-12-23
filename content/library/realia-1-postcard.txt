@@ -14,7 +14,7 @@ title: 我在北京！|I'm in Beijing!|postcard
 昨天我去看长城。前边是人，后边也是人。|Yesterday I went to see the Great Wall. There were people in front of me and people behind me.
 我看见了很多漂亮的衣服，没看见长城。|I saw lots of pretty jackets. I didn't see the wall.
 店里的人说，这些字七天后能到上海。|The man in the store says these words will reach Shanghai in seven days.
-可是我五天后回上海！|But I'll be back in Shanghai in five!
+但是我五天后回上海！|But I'll be back in Shanghai in five!
 你看见这些字了？那我也在上海了！来找我吧，我有北京的好茶！|You're seeing these words? Then I'm in Shanghai too! Come and find me. I have good tea from Beijing!
 苏菲|Sophie
 ## readcheck

@@ -37,7 +37,7 @@ scene: After the "two points" mix-up, Alex is printing the notice for next Monda
 林安: 糟了！我怎么又这么粗心！|Oh no! How could I be so careless again?
 刘杰: 别急，先把它停下来。通知的内容你看过了吧？别再有误会了。|Relax, stop the printer first. You did check the notice, right? We don't want another misunderstanding.
 林安: 我把它看了三遍！时间、地点，都没问题。|I read it through three times! The time and the place are both right.
-刘杰: 那日期呢？下星期一是十七号，你写的是十八号。|And the date? Next Monday's the seventeenth. You wrote the eighteenth.
+刘杰: 那日期呢？下星期一是十七号，你写的是十六号。|And the date? Next Monday's the seventeenth. You wrote the sixteenth.
 林安: ……还好你及时发现，要不大家星期天就都来了。|… Good thing you caught it in time, or everyone would have shown up on Sunday.
 刘杰: 星期天好啊，座位随便选。|Sunday's great. You can sit anywhere you like.
 林安: 那这九十张纸怎么办？|So what do I do with these ninety sheets?
@@ -51,7 +51,7 @@ scene: After the "two points" mix-up, Alex is printing the notice for next Monda
 - 开会的地点|The place
 - 开会的时间|The time of day
 + 开会的日期|The date
-= 下星期一是十七号，你写的是十八号.
+= 下星期一是十七号，你写的是十六号.
 ? 刘杰觉得那些纸应该怎么办？|What does Liu Jie suggest doing with the paper?
 - 发给别的部门|Give it to other departments
 + 留着，在背面写字|Keep it and write on the back

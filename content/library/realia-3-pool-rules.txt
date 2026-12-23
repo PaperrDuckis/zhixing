@@ -1,7 +1,7 @@
 ## goals
 Find the rule that applies to you on a long sign
 ## scene
-You've come for your first swim at the sports center. This sign is by the ticket desk. You've brought a towel and nothing else.
+You've come for your first swim at the sports center. This sign is by the ticket desk. You've brought a swimsuit and a towel, and nothing else.
 ## words
 泳帽|yǒngmào|n|swim cap|戴泳帽很难看，但是必须戴。|Swim caps look awful, but you have to wear one.|戴泳帽, 买泳帽
 深水区|shēnshuǐqū|n|deep end|你会游泳吗？这边是深水区。|Can you swim? This is the deep end.|去深水区
@@ -14,14 +14,14 @@ title: 游泳以前，请看一分钟|Before you swim, one minute please|sign
 一、没戴泳帽不能下水。忘了带的，可以在前台买，十五块，只有黄色的。|1. No swim cap, no swimming. If you forgot yours, you can buy one at the front desk for 15 yuan. Yellow only.
 二、下水以前必须先洗澡，在家洗过的也要再洗一次。|2. You must shower before you get in, even if you've already showered at home.
 三、一米二以下的孩子要跟大人一起下水，一个大人只能带一个。|3. Children under 1.2 meters must be in the water with an adult. One child per adult.
-四、第一次去深水区的客人，请先在浅的这边游二百米给救生员看。|4. If it's your first time in the deep end, please swim 200 meters at the shallow side first so the lifeguard can watch.
+四、第一次去深水区的客人，请先在浅水区游二百米给救生员看。|4. If it's your first time in the deep end, please swim 200 meters at the shallow end first so the lifeguard can watch.
 五、刚吃饱的，请休息一个小时。喝了酒的，请明天再来。|5. If you've just eaten, please rest for an hour. If you've been drinking, please come back tomorrow.
 六、游得快的在左边，游得慢的在右边，聊天儿的请上来聊。|6. Fast swimmers on the left, slow swimmers on the right. Talkers, please get out and talk.
-七、水边的地很滑，请不要跑。上个月我们经理跑了一次，现在他走路还很慢。|7. The floor by the pool is slippery, so please don't run. Our manager ran once last month, and he's still walking slowly.
+七、游泳池边的地很滑，请不要跑。上个月我们经理跑了一次，现在他走路还很慢。|7. The floor by the pool is slippery, so please don't run. Our manager ran once last month, and he's still walking slowly.
 手机和钱包请放在柜子里，钥匙可以戴在手上。|Please leave phones and wallets in a locker. You can wear the key on your wrist.
 ## readcheck
 ? 你没带泳帽，怎么办？|You didn't bring a swim cap. What can you do?
-- 可以在浅的那边游|Swim at the shallow side
+- 可以在浅水区游|Swim at the shallow end
 + 在前台买一个黄色的|Buy a yellow one at the front desk
 - 只能回家|You have to go home
 = 没戴泳帽不能下水, but the desk sells them: 十五块，只有黄色的.

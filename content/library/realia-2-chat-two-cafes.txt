@@ -11,9 +11,9 @@ Xiaoning and Dawei are old classmates who haven't seen each other for a year. Th
 title: 你在哪儿呢？|Where are you?|chat
 小宁：我到咖啡店了，你呢？|Xiaoning: I'm at the coffee shop. You?
 大伟：我也到了，在二楼，门右边。|Dawei: Me too. Second floor, to the right of the door.
-小宁：我也在二楼，门右边。没有你啊。|Xiaoning: I'm on the second floor to the right of the door too. No sign of you.
+小宁：我也在二楼，门右边。没看见你啊。|Xiaoning: I'm on the second floor to the right of the door too. I don't see you.
 大伟：我穿着黑色的衣服，在喝红茶。|Dawei: I'm wearing black and drinking black tea.
-小宁：这儿没有男的。你是不是走错店了？|Xiaoning: There are no guys here. Are you in the wrong shop?
+小宁：这儿没有男的。你是不是走错店了？|Xiaoning: There are no guys here. Are you in the wrong place?
 大伟：没有啊，就是火车站旁边这家。外面雨很大，你别出去找我！|Dawei: No, it's the one by the train station. It's pouring out, so don't go outside looking for me!
 小宁：雨？今天是晴天啊！你看，我刚才拍的。|Xiaoning: Rain? It's sunny today! Look, I took this a moment ago.
 大伟：……小宁，你在哪个火车站？|Dawei: …Xiaoning, which train station are you at?

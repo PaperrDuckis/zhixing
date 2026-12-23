@@ -16,7 +16,7 @@ title: 我要一个这个|I'd like one of these|funny story
 他说：“你好，我要一个这个。”|He said, "Hello, I'd like one of these."
 我说：“对不起，这个不卖。”|I said, "Sorry, that's not for sale."
 他问：“今天没有了吗？”|He asked, "Are you out of it today?"
-我说：“有，他在里边做饭呢。那是我爸爸的名字！”|I said, "No, he's in the back, cooking. That's my dad's name!"
+我说：“有，他在里边做饭呢。那是我爸爸的名字！”|I said, "No, we have him. He's in the back, cooking. That's my dad's name!"
 爸爸听见了，请他吃了一个菜。|Dad heard us, and gave him a dish for free.
 ## readcheck
 ? 那两个字是什么？|What do those two characters say?

@@ -16,10 +16,10 @@ title: 只有一个上午的太阳|One morning of sun|weather forecast
 主持人: 过了中午，云越来越多，三点以后又要下雨，还会刮大风。被子最晚两点收回来。|After noon it'll cloud over, and after three it'll rain again, with strong winds. Get your quilts in by two at the latest.
 主持人: 白天上班的朋友，请家里的老人或者邻居帮个忙吧。|If you're at work during the day, ask an older relative or a neighbor to help out.
 主持人: 从后天开始，气温会下降十度左右，夜里最低只有三度。已经收起来的大衣，请再拿出来。|From the day after tomorrow, temperatures will drop by about ten degrees, with a low of only three (37°F) at night. If you've put your winter coat away, please get it back out.
-主持人: 雨要下到星期四。星期五开始天晴，周末两天都有太阳。|The rain will last until Thursday. It'll clear up on Friday, and there'll be sun both days of the weekend.
+主持人: 雨要下到星期四，星期五天就晴了，周末两天都有太阳。|The rain will last until Thursday. It'll clear up on Friday, and there'll be sun both days of the weekend.
 主持人: 想去爬山的朋友，星期六比星期天合适，因为星期天山上风很大。|If you're planning a hike, Saturday's a better bet than Sunday, because it'll be very windy up in the hills on Sunday.
-主持人: 最后回答一位听众的问题。他问，你们为什么老说“可能”，不能说“一定”吗？|Finally, a question from a listener. He asks, "Why do you always say 'maybe'? Can't you say 'definitely'?"
-主持人: 上个月我说过一次“一定不下雨”。那天下班，我是跑回家的。|Last month I did once say, "It definitely won't rain." After work that day, I had to run home.
+主持人: 最后回答一位听众的问题。他问，衣服只能放在屋子里，总是不干，怎么办？|Finally, a question from a listener. He asks, "I can only hang my laundry indoors and it never dries. What can I do?"
+主持人: 衣服和衣服中间多留点儿地方，再开着空调吹一个晚上，第二天就差不多干了。祝大家明天都有干毛巾用。|Leave more space between the clothes and run the air conditioner overnight, and they should be just about dry by the next day. Here's to dry towels for everyone tomorrow.
 ## readcheck
 ? 被子最晚应该什么时候收回来？|What's the latest you should bring the quilts in?
 - 中午十二点|Noon
@@ -36,8 +36,8 @@ title: 只有一个上午的太阳|One morning of sun|weather forecast
 - 星期天|Sunday
 + 星期六|Saturday
 = 星期六比星期天合适，因为星期天山上风很大.
-? 主持人为什么不再说“一定”了？|Why doesn't the host say "definitely" anymore?
-+ 她说过一次，结果还是下雨了|She said it once, and it rained anyway
-- 听众不喜欢这个词|Listeners don't like the word
-- 她不喜欢跑步|She doesn't like running
-= She said 一定不下雨, and that day 我是跑回家的.
+? 屋子里的衣服怎么才能干得快一点儿？|How can you get laundry to dry faster indoors?
++ 分开放，再开空调|Spread it out and turn on the air conditioner
+- 都放在被子上面|Lay it all on top of the quilts
+- 晚上打开窗户|Open the windows at night
+= 衣服和衣服中间多留点儿地方，再开着空调吹一个晚上.

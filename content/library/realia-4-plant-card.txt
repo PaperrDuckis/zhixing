@@ -11,8 +11,8 @@ You've bought your first plant. The flower shop ties a small card to the pot, wr
 虎皮兰|hǔpílán|n|snake plant|虎皮兰放在办公室也能活。|A snake plant can survive even in an office.|养虎皮兰
 ## reading
 title: 虎皮兰：懒人也能养的植物|The snake plant: even lazy people can keep one|plant care card
-这种植物叫虎皮兰，因为叶子上的颜色有点儿像老虎。它不容易死，不过也请您看完这张卡。|This plant is called hǔpílán, "tiger skin", because the pattern on its leaves looks a little like a tiger. It's hard to kill, but please read this card anyway.
-一、少浇水。很多植物不是渴死的，是主人太爱它，浇水太多死的。夏天两个星期一次，冬天一个月一次。|1. Don't overwater. Many plants don't die of thirst. They die because their owners love them too much and water them too often. Every two weeks in summer, once a month in winter.
+这种植物叫虎皮兰，因为叶子看上去有点儿像老虎的皮。它不容易死，不过也请您看完这张卡。|This plant is called hǔpílán, "tiger skin", because its leaves look a little like a tiger's skin. It's hard to kill, but please read this card anyway.
+一、少浇水。很多植物不是渴死的，是因为主人太爱它，水浇得太多才死的。夏天两个星期一次，冬天一个月一次。|1. Don't overwater. Many plants don't die of thirst. They die because their owners love them too much and water them too often. Every two weeks in summer, once a month in winter.
 二、不知道该不该浇水的时候，把一根筷子放进土里。拿出来是干的，就浇；是湿的，再等几天。|2. If you aren't sure whether to water it, push a chopstick into the soil. If it comes out dry, water. If it's damp, wait a few more days.
 三、放在亮的地方，但是夏天中午不要直接晒太阳，叶子会变黄。|3. Keep it somewhere bright, but out of direct sun at midday in summer, or the leaves will turn yellow.
 四、没有窗户的办公室也可以放，不过每个星期要带它出去见见阳光。您自己也一样。|4. It can live in an office without windows, but take it out to see some sunlight every week. The same goes for you.
@@ -32,7 +32,7 @@ title: 虎皮兰：懒人也能养的植物|The snake plant: even lazy people ca
 - 主人经常出差|An owner who travels a lot
 - 办公室没有窗户|An office with no windows
 + 主人浇水太多|An owner who waters it too much
-= 是主人太爱它，浇水太多死的. A month alone is fine (第七条).
+= 是因为主人太爱它，水浇得太多才死的. A month alone is fine (第七条).
 ? “您自己也一样”是什么意思？|What does "the same goes for you" mean?
 + 人也应该出去晒晒太阳|People need to get out in the sun too
 - 您也要少喝水|You should drink less water too

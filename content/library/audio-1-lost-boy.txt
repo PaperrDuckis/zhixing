@@ -6,6 +6,7 @@ You're in line at a big supermarket when the music stops and an announcement com
 小朋友|xiǎopéngyǒu|n|child; kid|小朋友，你几岁了？|How old are you, sweetie?|小朋友们
 宝宝|bǎobao|n|baby; sweetheart|宝宝睡了，我们也睡吧。|The baby's asleep. Let's go to sleep too.|我的宝宝
 老婆|lǎopo|n|wife; honey (informal)|我老婆今天晚上上班。|My wife's working tonight.|他老婆
+哭|kū|v|to cry|孩子不哭了，正在吃饭呢。|The child has stopped crying and is eating.|没哭, 哭了
 一号口|yī hào kǒu|n|Exit 1|我在一号口呢，你在哪儿？|I'm at Exit 1. Where are you?|二号口
 ## reading
 title: 他爸爸叫“爸爸”|His dad is called "Dad"|supermarket announcement
@@ -14,12 +15,12 @@ title: 他爸爸叫“爸爸”|His dad is called "Dad"|supermarket announcement
 广播: 我们问他叫什么，他说他叫“宝宝”。|We asked him his name. He said it's "Baby."
 广播: 爸爸叫什么？他说叫“爸爸”。妈妈呢？他说叫“老婆”。|His dad's name? "Dad," he said. And his mom's? "Honey," he said.
 广播: 这位爸爸，请来一号口！|Would this dad please come to Exit 1!
-广播: 您儿子没哭，他吃了我们三个包子，还想吃。|Your son isn't crying. He has eaten three of our buns, and he wants more.
+广播: 您儿子没哭，他吃了我们三个苹果，还想吃。|Your son isn't crying. He has eaten three of our apples, and he wants more.
 ## readcheck
 ? 爸爸要去哪儿找儿子？|Where should the dad go to find his son?
 + 一号口|Exit 1
 - 三号口|Exit 3
-- 卖包子的店|The store that sells buns
+- 卖水果的店|The fruit store
 = 请来一号口！
 ? 这个小朋友穿什么？|What is the boy wearing?
 - 小飞机衣服|A top with a plane on it
@@ -35,4 +36,4 @@ title: 他爸爸叫“爸爸”|His dad is called "Dad"|supermarket announcement
 + 很好，正在吃东西|Fine; he's eating
 - 不好，他生病了|Not well; he's sick
 - 不好，他要回家|Not well; he wants to go home
-= 您儿子没哭，他吃了我们三个包子，还想吃.
+= 您儿子没哭，他吃了我们三个苹果，还想吃.

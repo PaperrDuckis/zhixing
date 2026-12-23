@@ -1,7 +1,7 @@
 ## goals
 Hear what a street sales loop promises, and decide whether to believe it
 ## scene
-A clothing shop on a side street is playing the same recording over and over. You stop outside with a friend. An old lady is sitting on a chair by the door.
+A clothing store on a side street is playing the same recording over and over. You stop outside with a friend. An old lady is sitting on a chair by the door.
 ## words
 最后三天|zuìhòu sān tiān|phr|last three days (sales pitch)|最后三天，大家快来看看！|Last three days! Come and take a look!
 走过路过，不要错过|zǒuguò lùguò, búyào cuòguò|phr|don't just walk by, don't miss it (street-seller's rhyme)|走过路过，不要错过，十块钱三个！|Don't walk on by, don't miss out! Three for ten yuan!
@@ -9,7 +9,7 @@ A clothing shop on a side street is playing the same recording over and over. Yo
 老板|lǎobǎn|n|boss; store owner|老板，有没有大一点儿的？|Excuse me, do you have a bigger one?|店老板, 找老板
 ## reading
 title: 最后三天！|Last three days!|street sales recording and conversation
-广播：最后三天，最后三天！老板要回家了，这个店不开了！|Last three days, last three days! The owner is going home and this shop is closing down!
+广播：最后三天，最后三天！老板要回家了，这个店不开了！|Last three days, last three days! The owner is going home and this store is closing down!
 广播：裤子三十块一条，五十块两条！什么颜色都有！|Pants thirty yuan a pair, fifty for two! Every color!
 广播：走过路过，不要错过！|Don't just walk on by, don't miss it!
 女生：就三天了，我们快进去看看吧！|Only three days left. Quick, let's go in and look!
@@ -26,11 +26,11 @@ title: 最后三天！|Last three days!|street sales recording and conversation
 + 五十块|¥50
 - 六十块|¥60
 = 三十块一条，五十块两条.
-? 三天以后，这个店会怎么样？|What will probably happen to the shop in three days?
+? 三天以后，这个店会怎么样？|What will probably happen to the store in three days?
 + 还开着|It'll still be open
 - 不开了|It'll have closed down
 - 去别的地方开|It'll have moved
-= 去年他们也说“最后三天”, and the shop is still here.
+= 去年他们也说“最后三天”, and the store is still here.
 ? 奶奶觉得他们的裤子怎么样？|What does the old lady think of the pants?
 - 太贵|Too expensive
 - 不太好，别买|Not very good, don't buy them

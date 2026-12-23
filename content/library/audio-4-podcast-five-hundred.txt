@@ -8,6 +8,7 @@ A podcast called "After Dinner". A listener has written in about money, and one 
 提醒|tíxǐng|v|to remind|谢谢你提醒我，我差点儿忘了。|Thanks for reminding me. I nearly forgot.|提醒朋友
 行李费|xínglǐfèi|n|baggage fee|箱子太重，要多付行李费。|Your suitcase is too heavy. There's an extra baggage fee.|付行李费
 听众|tīngzhòng|n|listener; audience|有位听众给节目写了信。|A listener wrote in to the show.|各位听众
+欠|qiàn|v|to owe|我还欠你一顿饭呢。|I still owe you a meal.|欠钱
 ## reading
 title: 五百块，要不要提？|Five hundred yuan: do you bring it up?|podcast
 唐哥: 欢迎收听《晚饭以后》。今天有位听众问，朋友借了他五百块，三个月没还，要不要提醒？|Welcome to After Dinner. Today a listener asks: a friend borrowed five hundred yuan from him and hasn't paid it back in three months. Should he remind him?

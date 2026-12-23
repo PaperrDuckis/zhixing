@@ -25,7 +25,7 @@ A buyer from a department store arrives ten minutes early. 周经理 is still on
 孙女士: 这样我就明白了。你们的碗跟别人的有什么不同？|Now I understand. How are your bowls different from everybody else's?
 林安: 我们的碗很轻，也不容易坏。我室友洗碗的时候掉了三次，那个碗现在还在用。|They're light, and they don't break easily. My roommate's dropped one three times doing the dishes, and we're still using it.
 孙女士: 哈哈，三次！那你在公司负责什么？|Ha, three times! And what do you do at the company?
-林安: 我负责听客人说话。有客人说勺子太大，放不进嘴里，我就告诉经理，后来我们做了小的。|I'm in charge of listening to customers. Some of them said our spoons were too big to fit in their mouths, so I told the manager, and later we made smaller ones.
+林安: 我负责听客人的想法。有客人说勺子太大，放不进嘴里，我就告诉经理，后来我们做了小的。|I'm in charge of finding out what customers think. Some of them said our spoons were too big to fit in their mouths, so I told the manager, and later we made smaller ones.
 周经理: 孙女士，不好意思，让您久等了！|Ms. Sun, I'm so sorry to have kept you waiting!
 孙女士: 没关系，小林介绍得很清楚。我想先看看那个掉了三次的碗。|Not at all. Xiao Lin explained everything very clearly. I'd like to start with the bowl that was dropped three times.
 ## check
@@ -43,11 +43,11 @@ A buyer from a department store arrives ten minutes early. 周经理 is still on
 - 做新勺子|Making new spoons
 - 帮周经理接电话|Answering Manager Zhou's phone
 + 听客人的想法，再告诉经理|Hearing what customers think and telling the manager
-= 我负责听客人说话……我就告诉经理.
+= 我负责听客人的想法……我就告诉经理.
 ## reading
 title: 新月家居：家里每天用的东西|Xinyue Home: things you use at home every day|company profile
 新月家居是一家上海公司，刚成立的时候只卖一种碗。|Xinyue Home is a Shanghai company. When it was first founded, it sold just one kind of bowl.
-现在我们卖碗、盘子、杯子、勺子和筷子。简单地说，就是你家厨房里每天都要用的东西。|Now we sell bowls, plates, cups, spoons and chopsticks. Put simply, they're the things your kitchen needs every day.
+现在我们卖碗、盘子、杯子和勺子，还有灯和小桌子。简单地说，就是您家里每天都要用的东西。|Now we sell bowls, plates, cups and spoons, as well as lamps and small tables. Put simply, they're the things you use at home every day.
 我们的产品有三个好处。|Our products have three things going for them.
 第一，轻。老人和孩子都拿得动。|First, they're light. Older people and children can lift them easily.
 第二，好洗。我们不做口特别小的杯子，因为手放不进去。|Second, they're easy to wash. We don't make cups with very narrow mouths, because you can't get your hand in.
@@ -82,4 +82,4 @@ A visitor asks what your company does. Say who you are, what it sells and one re
 ## write
 Write a three-sentence introduction of yourself for a new work group chat: name, department, what people can ask you about.|大家好，我是市场部新来的实习生林安，星期一到星期三在公司。我负责给国外客户回邮件，有英语方面的问题可以找我。请大家多多关照！
 ## culture
-What do you actually sell?|Company introductions in China, as in most places, can float off into big words about dreams, quality and service. A buyer hears several of them every day. The sentence that works begins 简单地说, "put simply", followed by nouns: bowls, cups, spoons. As for names, the polite answer to 您贵姓 is 我姓林. Older people may say 免贵姓林, a modest set phrase, but nobody expects it from you. People in the office will then call you 小林 if you're young, and you can call them surname plus title. If you don't know the title, 孙女士 or 孙先生 is safe.
+What do you actually sell?|Company introductions in China, as in most places, can float off into big words about dreams, quality and service. A buyer hears several of them every day. The sentence that works begins 简单地说, "put simply", followed by nouns: bowls, cups, spoons. As for names, the polite answer to 您贵姓 is 我姓林. Some people say 免贵姓林, a modest set phrase, but nobody expects it from you. People in the office will then call you 小林 if you're young, and you can call them surname plus title. If you don't know the title, 孙女士 or 孙先生 is safe.

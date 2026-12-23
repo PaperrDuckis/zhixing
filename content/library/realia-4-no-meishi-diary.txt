@@ -12,7 +12,7 @@ A page from a young office worker's diary. Her sister has made her a bet.
 title: 不说“没事”的一天|A day without saying "it's fine"|diary
 8月12日，星期三，多云。|August 12, Wednesday, cloudy.
 昨天姐姐说，我一天要说二十次“没事”。我不信。她说：“那我们打赌，明天你一次都别说。”|Yesterday my sister said I say "it's fine" twenty times a day. I didn't believe her. She said, "Let's bet on it, then. Tomorrow you can't say it even once."
-早上在地铁上，有人踩了我的脚，说了声对不起。我刚想随口回答，马上停住了，最后说：“有点儿疼。”|On the metro this morning someone stepped on my foot and said sorry. I was about to give my automatic answer, caught myself, and finally said, "It hurts a little."
+早上在地铁上，有人踩了我的脚，说了声对不起。我差点儿随口说出那两个字，马上停住了，最后说：“有点儿疼。”|On the metro this morning someone stepped on my foot and said sorry. The words were almost out of my mouth before I caught myself. In the end I said, "It hurts a little."
 那个人吓了一跳，又道歉了一次，还给了我一张纸巾。我也不知道纸巾能做什么，但是心里挺舒服的。|The guy was startled. He apologized again and even gave me a tissue. I don't know what the tissue was for, but it felt pretty good.
 十点，同事小孟把一份表格放在我桌子上，问我能不能帮他做。平时我肯定会答应。|At ten my coworker Xiao Meng put a form on my desk and asked if I could do it for him. Normally I'd have said yes, no question.
 今天我说：“我自己的还没做完呢。”他说：“哦，那我自己来。”就这么简单。|Today I said, "I haven't finished my own yet." He said, "Oh, I'll do it myself, then." It was that simple.
@@ -20,7 +20,7 @@ title: 不说“没事”的一天|A day without saying "it's fine"|diary
 晚上妈妈打来电话，问我最近累不累。我想了半天，说：“挺累的。”|In the evening Mom called and asked if I'd been tired lately. I thought about it for a long time and said, "Yes, pretty tired."
 电话里安静了一会儿。然后她说：“我还以为你永远都不会告诉我呢。”|There was silence on the line. Then she said, "I thought you'd never tell me."
 我们聊了一个多小时。她说，她最近也挺累的。|We talked for more than an hour. She said she'd been pretty tired lately too.
-睡觉以前，姐姐发消息来问：“你赢了。一天不说，难受吗？”|Before bed, my sister messaged me: "You win. Was it hard, not saying it all day?"
+睡觉以前，姐姐发来消息：“你赢了。一天不说，难受吗？”|Before bed, my sister messaged me: "You win. Was it hard, not saying it all day?"
 我回答：“没事。”|I answered, "It's fine."
 ## readcheck
 ? 平时有人踩了她的脚，她会怎么做？|What would she normally do if someone stepped on her foot?

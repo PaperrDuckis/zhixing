@@ -29,10 +29,10 @@ scene: Ten o'clock on the night before the launch. The tea shop is closed, but i
 + 很细，但是太长了|Thorough, but too long
 = 细是细，就是有点儿长: twenty-six pages of it.
 ## c
-scene: Two days after the launch, Alex calls Mr. Zhao at the factory with good news and one small request.
-林安: 赵师傅，两天卖了三千四百个！其中绿色的，第一天中午就没了！|Mr. Zhao, we sold thirty-four hundred in two days! And the green ones were gone by noon on day one!
+scene: Two days after the launch, Alex calls Master Zhao at the factory with good news and one small request.
+林安: 赵师傅，两天卖了三千四百个！其中绿色的，第一天中午就没了！|Master Zhao, we sold thirty-four hundred in two days! And the green ones were gone by noon on day one!
 赵师傅: 我知道！全厂都看了新闻，你的照片就贴在我们食堂里！|I know! The whole factory saw the news. Your picture's up in our cafeteria!
-林安: 啊？……赵师傅，我想跟您商量一下，绿色的能不能稍微多做一点儿？|What? … Mr. Zhao, I wanted to ask, could you make slightly more of the green?
+林安: 啊？……赵师傅，我想跟您商量一下，绿色的能不能稍微多做一点儿？|What? … Master Zhao, I wanted to ask, could you make slightly more of the green?
 赵师傅: 多做多少？|How many more?
 林安: 三千个。|Three thousand.
 赵师傅: 三千个算“稍微”？！|You call three thousand "slightly"?!
@@ -44,7 +44,7 @@ scene: Two days after the launch, Alex calls Mr. Zhao at the factory with good n
 赵师傅: 哈哈，跟你们经理学的吧！结果每次都是我让步。行，十月二十号，三千个绿的！|Haha, you learned that from your manager! And every time I end up being the one who gives in. All right, October 20, three thousand green ones!
 林安: 太谢谢您了！|Thank you so much!
 赵师傅: 再说，我爱人也要一个绿的。你给我留好了！|Besides, my wife wants a green one too. Make sure you save me one!
-? 林安想请赵师傅做什么？|What does Alex want Mr. Zhao to do?
+? 林安想请赵师傅做什么？|What does Alex want Master Zhao to do?
 - 一共多做一万个|Make ten thousand extra
 + 把三千个换成绿色|Switch three thousand to green
 - 把价格降低一点儿|Lower the price a little

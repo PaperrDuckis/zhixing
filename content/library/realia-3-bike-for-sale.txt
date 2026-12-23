@@ -1,25 +1,26 @@
 ## goals
 Read an honest second-hand ad and the bargaining under it
 ## scene
-It's June, and the campus second-hand page is full of things graduating students can't take home. You need a bike.
+It's late May, and the campus second-hand page is full of things graduating students can't take home. You need a bike.
 ## words
 二手|èrshǒu|adj|second-hand|二手的也行，便宜就好。|Second-hand is fine, as long as it's cheap.|二手车, 二手书
 毕业|bìyè|v|to graduate|他毕业以后去了北京。|He went to Beijing after he graduated.|大学毕业, 快毕业了
 铃|líng|n|bell|后面有人，快按铃！|There's someone behind us. Ring the bell!|按铃, 自行车铃
 锁|suǒ|n|lock|这把锁打不开了。|This lock won't open anymore.|一把锁, 车锁
+漆|qī|n|paint (on a car, a wall)|门上的漆还没干，别碰。|The paint on the door isn't dry yet. Don't touch it.|掉漆, 红漆
 二百五|èrbǎiwǔ|n|idiot (literally "250")|别叫他二百五，他会生气的。|Don't call him an idiot. He'll get mad.
 ## reading
 title: 卖自行车，好的坏的都告诉你|Bike for sale: the good and the bad|second-hand ad
 卖一辆蓝色的二手自行车，骑了两年，三百元。新的要九百。|Used blue bike for sale, two years old, 300 yuan. They're 900 new.
 好的地方：很轻，上个月刚检查过，还送一把锁和一件雨衣。|The good: it's light, it was checked over just last month, and I'll throw in a lock and a rain poncho.
 不好的地方：铃坏了，我平时都是自己喊“小心”。|The bad: the bell's broken. I usually just yell "Watch out!"
-右边有一块地方没有颜色，是我第一天骑车的时候碰到了一棵树。树没事。|There's a patch on the right with no paint, from my first day on it, when I ran into a tree. The tree's fine.
+右边掉了一块漆，是我第一天骑的时候碰到树上了。树没事。|There's a patch on the right where the paint's come off, from my first day on it, when I ran into a tree. The tree's fine.
 为什么卖？我下个月毕业，要回南方。火车上不让带，我女朋友也不让带。|Why am I selling? I graduate next month and I'm going back south. They won't let me take it on the train, and neither will my girlfriend.
 可以先来试试，骑着舒服再付钱。我住八号楼，每天晚上七点以后都在。|Come and try it first, and only pay if it feels right. I'm in Building 8, home every evening after seven.
 请自己来拿，我不送。|Pickup only. I don't deliver.
 问：一百行吗？|Q: Would you take a hundred?
 答：不行。|A: No.
-问：我是新生，真的没什么钱。二百五，行不行？|Q: I'm a freshman and I really don't have much money. How about 250?
+问：我才大一，真的没什么钱。二百五，行不行？|Q: I'm a freshman and I really don't have much money. How about 250?
 答：你说谁是二百五？二百六，今晚就来骑走。|A: Who are you calling a 250? Make it 260 and you can ride it away tonight.
 问：好！七点见！|Q: Deal! See you at seven!
 ## readcheck
@@ -37,4 +38,4 @@ title: 卖自行车，好的坏的都告诉你|Bike for sale: the good and the b
 - 他忘了自己写的价格|He forgot the price he wrote
 + “二百五”也是说一个人笨|"250" also means someone's an idiot
 - 雨衣要十块钱|The poncho costs ten yuan
-= 你说谁是二百五？ As a number it's fine; said about a person it means "idiot," so people joke their way around that price.
+= 你说谁是二百五？ As a number it's fine; said about a person it means "idiot," so many people joke about that price or avoid it.

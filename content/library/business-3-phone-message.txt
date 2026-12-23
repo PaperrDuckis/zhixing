@@ -19,7 +19,7 @@ Read back names, times and numbers so that mistakes come out early
 章经理: 我姓章，是送货公司的。|My name's Zhang, from the delivery company.
 林安: 张经理，您要不要留言？我转告他。|Manager Zhang, would you like to leave a message? I'll pass it on.
 章经理: 好。明天早上七点，我们给你们仓库送两千个碗。请他在四十号门等我们。|Yes, please. At seven tomorrow morning we're delivering two thousand bowls to your warehouse. Please have him wait for us at Gate 40.
-林安: 请稍等，我写一下。……我再说一遍，您听听对不对：明天早上七点，两千个碗，在十四号门等。|One moment, I'm writing it down. …Let me read it back, and tell me if it's right: seven tomorrow morning, two thousand bowls, wait at Gate 14.
+林安: 请稍等，我记一下。……我再说一遍，您听听对不对：明天早上七点，两千个碗，在十四号门等。|One moment, I'm writing it down. …Let me read it back, and tell me if it's right: seven tomorrow morning, two thousand bowls, wait at Gate 14.
 章经理: 不对不对！是四十，不是十四！十四号门前面在修路，大车进不去！|No, no! Forty, not fourteen! They're repairing the road in front of Gate 14, and a big truck can't get in!
 林安: 啊，对不起！四十，四个十，对吧？|Oh, I'm sorry! Forty. Four tens, right?
 章经理: 对，四个十。上次就是走错了门，司机多等了两个小时，还下着雨。|Right, four tens. Last time the driver went to the wrong gate and had to wait two extra hours, in the rain.
@@ -81,4 +81,4 @@ You call a client's office and she's out. Leave a message: who you are, what it'
 ## write
 A caller named 章 wants 周经理 to call back before noon tomorrow about the price of the bowls. Write the message.|周经理：上午十点，商场的章女士（立早章）来电话，想问问碗的价格。请您明天中午以前给她回电话。她的号码我写在下面了。林安
 ## culture
-弓长张, 立早章|Many Chinese surnames sound alike, so people spell them out by taking the character apart: 弓长张 (the common Zhang), 立早章 (the rare one), 木子李, 耳东陈, 双口吕. Asking 哪个章？ is normal and never rude. With numbers, two habits help. The digit 1 is usually read yāo in phone and room numbers, because yī is easy to confuse with qī. And in many southern accents sh and s sound close together, so 四十 and 十四 are easy to mix up on a bad line. Reading a number back in another form, 四个十 or 一个四，一个零, catches the mistake.
+弓长张, 立早章|Many Chinese surnames sound alike, so people spell them out by taking the character apart: 弓长张 (the common Zhang), 立早章 (a much less common one), 木子李, 耳东陈, 双口吕. Asking 哪个章？ is normal and never rude. With numbers, two habits help. The digit 1 is usually read yāo in phone and room numbers, because yī is easy to confuse with qī. And in many southern accents sh and s sound close together, so 四十 and 十四 are easy to mix up on a bad line. Reading a number back in another form, 四个十 or 一个四，一个零, catches the mistake.

@@ -30,7 +30,7 @@ title: 下个月，行吗？|How about next month?|phone call
 - 他不喜欢那位女医生|He didn't like the new dentist
 + 他怕疼|He was afraid it would hurt
 = He says he's busy, but he relaxes only when he hears that 她的手很轻. And he wants his wife to come along.
-? 明天去以前，他不能做什么？|What mustn't he do before he goes tomorrow?
+? 明天去以前，他不能做什么？|What is he not allowed to do before he goes tomorrow?
 + 喝咖啡|Drink coffee
 - 吃早饭|Eat breakfast
 - 喝水|Drink water

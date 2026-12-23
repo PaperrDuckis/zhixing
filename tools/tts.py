@@ -105,20 +105,25 @@ def asr():
         d = {}
         for l in open(glob.glob(f'{MM}/m/*/')[0] + 'lexicon.txt', encoding='utf8'):
             p = l.split()
-            if len(p) == 2 and len(p[0]) == 1: d[p[0]] = re.sub(r'\d$', '', p[1])
+            if len(p) == len(p[0]) + 1:
+                for c, y in zip(p[0], p[1:]): d.setdefault(c, set()).add(re.sub(r'\d$', '', y))
+        for j in json.load(open(ROOT + '/build/audio-jobs.json')):  # and every reading the course itself uses, so 便宜 is not marked wrong for "bian"
+            cs = re.findall(r'[\u3400-\u9fff]', j['text']); ys = [re.sub(r'r?\d$', '', x) if x[:2] != 'er' else 'er' for x in j['say'] if re.fullmatch(r'[a-z]+\d', x)]
+            if len(cs) == len(ys):
+                for c, y in zip(cs, ys): d.setdefault(c, set()).add({'shei': 'shui'}.get(y, y))
         tts['py'] = d
     return tts['asr']
 
 def heard(x, sr, want):
     """(edit distance in toneless syllables, transcript)"""
     r = asr(); z = np.zeros(int(.3 * sr), dtype=np.float32); st = r.create_stream(); st.accept_waveform(sr, np.concatenate([z, x, z])); r.decode_stream(st)
-    t = st.result.text; h = [tts['py'].get(c, c) for c in t if re.match(r'[\u3400-\u9fff]', c)]; LAT = {'ma': 'ma', 'no': 'lou', 'pay': 'pei', 'who': 'hu', 'she': 'xu', 'low': 'lou', 'bye': 'bai', 'me': 'mi', 'you': 'you', 'hey': 'hei', 'why': 'wai', 'when': 'wen'}
-    if not h: h = [LAT.get(w, w) for w in re.findall('[a-z]+', t.lower())]
-    if 'er' not in want: h = [y for y in h if y != 'er']
+    t = st.result.text; h = [tts['py'].get(c, {c}) for c in t if re.match(r'[\u3400-\u9fff]', c)]; LAT = {'ma': 'ma', 'no': 'lou', 'pay': 'pei', 'who': 'hu', 'she': 'xu', 'low': 'lou', 'bye': 'bai', 'me': 'mi', 'you': 'you', 'hey': 'hei', 'why': 'wai', 'when': 'wen'}
+    if not h: h = [{LAT.get(w, w)} for w in re.findall('[a-z]+', t.lower())]
+    if 'er' not in want: h = [y for y in h if y != {'er'} and 'er' not in y]
     p = list(range(len(h) + 1))
     for i, a in enumerate(want):
         q = [i + 1]
-        for k, b in enumerate(h): q.append(min(q[k] + 1, p[k + 1] + 1, p[k] + (a != b)))
+        for k, b in enumerate(h): q.append(min(q[k] + 1, p[k + 1] + 1, p[k] + (a not in b)))
         p = q
     return p[-1], t
 
@@ -134,13 +139,14 @@ def one(j):
         # short words are said after a lead-in and cut out; every clip is listened back to and retried if it was misheard
         A1 = T['zhe4'] + T['ge5'] + T['ci2'] + T['shi4'] + '，'; A2 = T['qing3'] + T['ting1'] + '，'; A3 = T['wo3'] + T['shuo1'] + '，'
         tries = [(A1, 1), (A2, 1), (A3, .9), ('', .85)] if n <= 3 else [('', 1), ('', .93), ('', 1.05)]
-        best = None; plan = [(k, x) for x in (tries[:2] if k == 'narrator' else tries)] + ([('cast', x) for x in tries] if k == 'narrator' else [])
+        best = None; plan = [(k, x) for x in (tries[:2] if k == 'narrator' and n > 3 else tries)] + ([('cast', x) for x in tries] if k == 'narrator' else [])
         for e, (lead, sp) in plan:
             if e != k and best and best[0] == 0: break
             g = engine(e).generate(lead + t, sid=0 if e == 'narrator' else voice(j['who']), speed=sp * (.82 if e == 'narrator' else .94)); x = np.array(g.samples, dtype=np.float32)
             if lead: x = last_part(x, g.sample_rate)
             if x is None or not len(x): continue
             x = trim(x, g.sample_rate); d, h = heard(x, g.sample_rate, want)
+            if n <= 3 and e != k and d: continue  # Kokoro tends to add a sound before a lone word: only a clean one may replace the narrator
             if best is None or d < best[0]: best = (d, h, x, g.sample_rate, e)
             if d == 0 or latin or (e == 'cast' and n > 3 and d / n <= .1): break
         if best is None: return j['id'], 'empty', None

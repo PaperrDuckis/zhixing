@@ -15,7 +15,7 @@ Double Eleven is a month away. Alex has set a sale price for the breakfast set, 
 亏|kuī|v|to lose money|这个价格卖一件亏一件。|At this price, we lose money on every single one.|亏钱, 亏了五千
 保本|bǎoběn|v|to break even|至少卖六百套才能保本。|We need to sell at least six hundred sets to break even.|保本价, 保本销量
 ## story
-林安: 经理，双十一的定价我算好了！早餐盘进货四十，平时卖八十，毛利率百分之百！|Manager, I've worked out the Double Eleven pricing! The breakfast set costs us forty and normally sells for eighty. That's a gross margin of one hundred percent!
+林安: 经理，双十一的定价我算好了！早餐碗盘进货四十，平时卖八十，毛利率百分之百！|Manager, I've worked out the Double Eleven pricing! The breakfast set costs us forty and normally sells for eighty. That's a gross margin of one hundred percent!
 周经理: 你再说一遍，毛利率多少？|Say that again. A gross margin of what?
 刘杰: 林安，毛利率是毛利除以售价，不是除以成本。四十除以八十，百分之五十。|Alex, gross margin is gross profit divided by the selling price, not by the cost. Forty divided by eighty is fifty percent.
 林安: 那百分之百是什么？|So what's the one hundred percent?
@@ -31,7 +31,7 @@ Double Eleven is a month away. Alex has set a sale price for the breakfast set, 
 周经理: 广告费已经定了，五千。|The advertising's already been fixed at five thousand.
 林安: 所以卖了一万套，我们累得要死，还亏两千块。|So we'd sell ten thousand sets, work ourselves to death, and lose two thousand yuan.
 刘杰: 那就别送优惠券了。|Then forget the coupon.
-林安: 不送券，送一双筷子呢？成本一块五，放在早餐盘旁边，看起来像十块钱的东西。|What if we give a pair of chopsticks instead? They cost us 1.50, but next to the breakfast set they look like ten yuan's worth.
+林安: 不送券，送一双筷子呢？成本一块五，放在早餐碗盘旁边，看起来像十块钱的东西。|What if we give a pair of chopsticks instead? They cost us 1.50, but next to the breakfast set they look like ten yuan's worth.
 周经理: 算。|Work it out.
 林安: 六十四减四十，减佣金三块二，减八块，减三块，再减一块五……八块三！|Sixty-four minus forty, minus 3.20 commission, minus eight, minus three, minus 1.50… 8.30!
 周经理: 这次对了。写成一页纸给我，每一步都要写上。以后谁想打折，先看这一页。|That's right this time. Put it on one page for me, with every step. From now on, anyone who wants a discount reads that page first.
@@ -52,9 +52,9 @@ Double Eleven is a month away. Alex has set a sale price for the breakfast set, 
 + 公司花得少，顾客却觉得值|They cost the company little but seem worth a lot to the customer
 = 成本一块五……看起来像十块钱的东西. The coupon costs nearly ten yuan every time.
 ## reading
-title: 双十一早餐盘定价建议|Double Eleven: pricing the breakfast set|pricing memo
-收件人：周经理。写的人：林安。日期：10月12日。|To: Manager Zhou. From: Alex Lin. Date: October 12.
-产品：早餐盘一套，两个盘子、两个碗，平时售价八十元，进货成本四十元。|Product: one breakfast set, two plates and two bowls. Regular price 80 yuan, cost 40 yuan.
+title: 双十一早餐碗盘定价建议|Double Eleven: pricing the breakfast set|pricing memo
+收件人：周经理。发件人：林安。日期：10月12日。|To: Manager Zhou. From: Alex Lin. Date: October 12.
+产品：早餐碗盘一套，两个盘子、两个碗，平时售价八十元，进货成本四十元。|Product: one breakfast set, two plates and two bowls. Regular price 80 yuan, cost 40 yuan.
 方案一：打八折，再送十元优惠券，顾客付五十四元。减去成本、佣金2.7元、运费8元和包装3元，每套只赚0.3元。|Plan 1: twenty percent off plus a 10-yuan coupon. The customer pays 54 yuan. After the cost, 2.70 commission, 8 shipping and 3 packaging, we make only 0.30 a set.
 方案二：打八折，送一双筷子，顾客付六十四元。减去成本、佣金3.2元、运费、包装和筷子1.5元，每套赚8.3元。|Plan 2: twenty percent off plus a pair of chopsticks. The customer pays 64 yuan. After the cost, 3.20 commission, shipping, packaging and 1.50 for the chopsticks, we make 8.30 a set.
 广告费一共五千元。按照方案一，大约要卖一万六千七百套才能保本；按照方案二，只要六百零三套。|Advertising comes to 5,000 yuan in total. Under Plan 1 we'd have to sell about 16,700 sets to break even. Under Plan 2, just 603.

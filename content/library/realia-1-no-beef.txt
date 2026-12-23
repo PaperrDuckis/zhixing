@@ -3,7 +3,7 @@ Choose what to do when your order is sold out
 ## scene
 It's 11:50. You ordered lunch on your phone ten minutes ago, and now the restaurant is messaging you. Class ends at 12:15.
 ## words
-牛肉面|niúròumiàn|n|beef noodles|这家的牛肉面太好吃了！|The beef noodles here are amazing!|一个牛肉面, 吃牛肉面
+牛肉面|niúròumiàn|n|beef noodles|这家的牛肉面太好吃了！|The beef noodles here are amazing!|点牛肉面, 吃牛肉面
 点|diǎn|v|to order (food)|你们点什么了？|What did you order?|点菜, 点饺子
 没有了|méiyǒu le|phr|all gone; run out|热水没有了。|There's no more hot water.|都没有了
 一样|yīyàng|adj|the same|我们两个人的手机一样。|You and I have the same phone.|不一样
@@ -14,7 +14,7 @@ title: 牛肉面没有了|We're out of beef noodles|app messages
 鸡蛋面可以吗？便宜八块钱。|Would egg noodles be OK? They're 8 yuan cheaper.
 也有饺子，和牛肉面一样，二十四块。|We have dumplings too. They're 24 yuan, the same as the beef noodles.
 您要哪个？请在十二点前说一下。|Which would you like? Please let us know before twelve.
-十二点您还没说，我们会做鸡蛋面，也会给您八块钱。|If we haven't heard from you by twelve, we'll make the egg noodles and give you 8 yuan back.
+您十二点前没说，我们会做鸡蛋面，也会给您八块钱。|If we haven't heard from you by twelve, we'll make the egg noodles and give you 8 yuan back.
 今天店里很忙，十二点四十分能到您那儿。|We're very busy today. Your food will reach you at 12:40.
 热茶不要钱，对不起了！|The hot tea's on us. Sorry about this!
 ## readcheck
@@ -22,7 +22,7 @@ title: 牛肉面没有了|We're out of beef noodles|app messages
 - 饺子|Dumplings
 - 牛肉面|Beef noodles
 + 鸡蛋面|Egg noodles
-= 十二点您还没说，我们会做鸡蛋面.
+= 您十二点前没说，我们会做鸡蛋面.
 ? 你想吃饺子，还要再给钱吗？|You'd like the dumplings. Do you have to pay more?
 + 不要，钱一样多|No, they're the same price
 - 要，再给八块|Yes, 8 yuan more

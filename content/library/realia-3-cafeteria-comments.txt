@@ -14,20 +14,20 @@ title: 食堂意见本|The cafeteria comment book|comment book
 食堂：有的，请再找找。|Cafeteria: There is. Please keep looking.
 学生：为什么面条儿越来越少？|Student: Why do we get fewer and fewer noodles?
 食堂：面没少，是新买的碗太大了。从星期一开始，加面不要钱。|Cafeteria: It's the same amount. The new bowls are too big. Starting Monday, extra noodles are free.
-学生：早饭能不能到十点半？我十点才起床。|Student: Could breakfast go on until 10:30? I don't get up until ten.
-食堂：早饭还是到九点。午饭十点四十开始，祝您睡得好。|Cafeteria: Breakfast still ends at nine. Lunch starts at 10:40. Sleep well.
+学生：早饭能不能卖到十点半？我十点才起床。|Student: Could breakfast go on until 10:30? I don't get up until ten.
+食堂：早饭还是卖到九点。午饭十点四十开始，祝您睡得好。|Cafeteria: Breakfast still ends at nine. Lunch starts at 10:40. Sleep well.
+学生：冰激凌什么时候开始卖？|Student: When will you start selling ice cream?
+食堂：上个月。冰箱就在您后面。|Cafeteria: Last month. The freezer's right behind you.
 学生：三号窗口的阿姨怎么了？她的手以前一直抖，这个星期不抖了，给了我好多肉。|Student: What's going on with the lady at window three? Her hand always used to shake, but this week it's steady, and she gave me loads of meat.
 食堂：她女儿今年也上大学了。|Cafeteria: Her daughter started college this year too.
 学生：星期五的饺子跟我奶奶做的一样。我半年没回家了。|Student: Friday's dumplings taste just like my grandma's. I haven't been home in six months.
 食堂：李师傅看了您写的，高兴了一天。他说这个星期五还做，您来了告诉他一声，他多给您五个。|Cafeteria: Mr. Li read your note and was happy all day. He says he's making them again this Friday. Tell him it's you and he'll give you five extra.
-学生：冰激凌什么时候开始卖？|Student: When will you start selling ice cream?
-食堂：上个月。冰箱就在您后面。|Cafeteria: Last month. The freezer's right behind you.
 ## readcheck
 ? 食堂同意了什么？|What does the cafeteria agree to?
-- 早饭到十点半才结束|Serving breakfast until 10:30
+- 早饭卖到十点半|Serving breakfast until 10:30
 + 加面不用付钱|No charge for extra noodles
 - 西红柿炒鸡蛋里多放鸡蛋|Putting more egg in the tomato and egg
-= 从星期一开始，加面不要钱. Breakfast 还是到九点.
+= 从星期一开始，加面不要钱. Breakfast 还是卖到九点.
 ? 三号窗口的阿姨为什么给学生更多肉？|Why does the lady at window three give the students more meat?
 - 她的手生病了|There's something wrong with her hand
 - 学生给她提了意见|Students complained about her

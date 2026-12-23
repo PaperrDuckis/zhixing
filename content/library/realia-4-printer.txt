@@ -9,6 +9,7 @@ The self-service printer on the first floor of a university library. Somebody on
 结婚证|jiéhūnzhèng|n|marriage certificate|他们昨天领了结婚证。|They got their marriage certificate yesterday.|领结婚证
 论文|lùnwén|n|thesis; paper|她的毕业论文写了半年。|She spent six months on her graduation thesis.|写论文, 毕业论文
 彩色|cǎisè|n|color (not black and white)|彩色的比黑白的贵。|Color costs more than black and white.|彩色照片
+盖子|gàizi|n|lid; cover|杯子的盖子找不到了。|I can't find the lid of my cup.|打开盖子, 杯子的盖子
 ## reading
 title: 自己打印，请看这里|How to use the self-service printer|instructions
 一、用手机扫机器上的码，把文件发过来。|1. Scan the code on the machine with your phone and send over your file.
@@ -40,6 +41,6 @@ title: 自己打印，请看这里|How to use the self-service printer|instructi
 = 结婚证也还在，已经五个月了. The joke is that the marriage may be in trouble.
 ? 你五月要打毕业论文，最好怎么做？|You have a thesis to print in May. What's the best plan?
 + 提前几天去|Go several days early
-- 五月最后一天才去|Leave it until the last day of May
+- 五月最后一天再去|Leave it until the last day of May
 - 先给胡老师打电话|Call Ms. Hu first
 = In the last week 常常要排一个多小时, so 请提前几天来.

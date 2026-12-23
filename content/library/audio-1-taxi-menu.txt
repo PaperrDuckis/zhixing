@@ -28,6 +28,6 @@ title: 请按一|Press one|recorded phone menu
 = 明天要车，请按二. 一 is for a car right now.
 ? 想和人说话，有什么问题？|What's the catch if you want to talk to a person?
 - 要给四十块钱|It costs 40 yuan
-+ 要听歌四十分钟|You have to listen to music for forty minutes
++ 要听四十分钟的歌|You have to listen to music for forty minutes
 - 要明天再打电话|You have to call back tomorrow
 = 您要听四十分钟的歌: a joke about the hold music.

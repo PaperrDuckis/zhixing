@@ -9,6 +9,7 @@ An online store has forwarded a return request to the whole team, because nobody
 厘米|límǐ|mw|centimeter|这张桌子高七十五厘米。|This table is 75 centimeters high.|十二厘米
 娃娃|wáwa|n|doll|妹妹给娃娃起了名字。|My little sister gave her doll a name.|娃娃家具
 口袋|kǒudai|n|pocket|钥匙在我的口袋里。|The keys are in my pocket.|大衣口袋
+退款|tuìkuǎn|v|to refund; refund|商店说三天以内退款。|The store says it'll refund me within three days.|申请退款
 ## reading
 title: 退货申请表|Return request form|online form
 申请人：安先生。日期：10月12日。|Submitted by: Mr. An. Date: October 12.
@@ -18,12 +19,12 @@ title: 退货申请表|Return request form|online form
 请详细说明：沙发到了，快递员是从口袋里拿出来的。|Please give details: The sofa has arrived. The courier took it out of his pocket.
 它一共十二厘米长。我的手机坐上去正好，我不行。请看照片，旁边的是我的茶杯。|It's twelve centimeters long. My phone fits on it perfectly. I don't. Please see the photo. The thing next to it is my teacup.
 为了放新沙发，我前天把旧的送给了邻居。现在我是坐在地上写的。|To make room for the new sofa, I gave my old one to a neighbor the day before yesterday. I'm sitting on the floor as I write this.
-希望怎么处理：退钱。如果有大的，请告诉我多少钱。|What would you like us to do? Refund my money. If you have a bigger one, please tell me how much it is.
+希望怎么处理：退款。如果有大的，请告诉我多少钱。|What would you like us to do? Refund. If you have a bigger one, please tell me how much it is.
 商店回复，10月13日：安先生，让您坐在地上，我们非常抱歉。|Store's reply, October 13: Dear Mr. An, we're so sorry that you're sitting on the floor.
-我们是卖娃娃家具的，图片下面写了长度。不过字确实太小了，今天已经改大。|We sell dollhouse furniture. The length is given below the picture, but the print really was too small. We made it bigger today.
+我们是卖娃娃家具的，图片下面写了长度。不过字确实太小了，今天已经改大了。|We sell dollhouse furniture. The length is given below the picture, but the print really was too small. We made it bigger today.
 同意退货，运费由我们付。真的沙发，我们没有。|Your return is approved and we'll pay the shipping. As for real sofas, we don't have any.
 申请人补充，10月14日：不退了。女儿的小熊昨天坐上去了，她不许任何人动。|Added by customer, October 14: I'm keeping it. My daughter's teddy bear sat down on it yesterday, and she won't let anybody touch it.
-我去找邻居要旧沙发，他的猫已经睡在上面了。所以，我还在地上。|I went to ask my neighbor for my old sofa back, but his cat's already sleeping on it. So I'm still on the floor.
+我去找邻居要旧沙发，他妈妈正躺在上面看电视，我没好意思说。所以，我还坐在地上。|I went to ask my neighbor for my old sofa back, but his mother was lying on it watching TV, and I couldn't bring myself to ask. So I'm still on the floor.
 ## readcheck
 ? 新沙发有什么问题？|What's wrong with the new sofa?
 - 颜色跟图片不一样|The color's different from the picture
@@ -44,4 +45,4 @@ title: 退货申请表|Return request form|online form
 - 在安先生家|At Mr. An's
 + 在邻居家|At the neighbor's
 - 已经扔了|It's been thrown out
-= He'd given it to the neighbor, and now 他的猫已经睡在上面了.
+= He'd given it to the neighbor, and now 他妈妈正躺在上面看电视.

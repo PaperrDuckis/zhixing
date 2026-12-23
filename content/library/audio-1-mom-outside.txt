@@ -5,7 +5,7 @@ It's two in the afternoon and class is over. Your classmate finds a voice messag
 ## words
 喂|wéi|intj|hello (on the phone)|喂，你到了吗？|Hello? Are you there yet?|喂，你好
 包子|bāozi|n|steamed bun|这个包子里是什么？|What's in this bun?|热包子, 吃包子
-女同学|nǚ tóngxué|n|female classmate|我们的女同学很多。|There are lots of girls in our class.|男同学
+女同学|nǚ tóngxué|n|female classmate|我们学校女同学很多。|There are lots of girls at our school.|男同学
 听见了吗|tīngjiàn le ma|phr|did you hear me?|明天早一点儿来，听见了吗？|Come a bit early tomorrow, you hear?|你听见了吗
 ## reading
 title: 妈妈来过了|Mom was here|voice message

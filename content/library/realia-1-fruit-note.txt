@@ -5,7 +5,7 @@ Lunchtime at the fruit stall outside the dorms. The fruit is here and the owner 
 ## words
 放|fàng|v|to put|你的书放在椅子上了。|I put your book on the chair.|放在桌子上, 放钱
 零钱|língqián|n|change; small bills|我没有零钱，可以用手机吗？|I don't have any change. Can I pay by phone?|有零钱, 找零钱
-水果|shuǐguǒ|n|fruit|晚上少吃一点儿水果。|Go easy on the fruit in the evening.|买水果, 新水果
+水果|shuǐguǒ|n|fruit|晚上少吃一点儿水果。|Go easy on the fruit in the evening.|买水果, 吃水果
 多了|duō le|phr|too many; extra|饺子多了，我们吃不了。|There are too many dumplings. We can't finish them.|钱多了, 人多了
 ## reading
 title: 我两点回来|Back at two|handwritten note
@@ -22,7 +22,7 @@ title: 我两点回来|Back at two|handwritten note
 + 在女儿的学校|At her daughter's school
 - 在家休息|Resting at home
 = 我女儿生病了，我去学校看她.
-? 你想买一个大苹果，可是没有零钱。你怎么做？|You want a large apple but have no change. What do you do?
+? 你想买一个大苹果，但是没有零钱。你怎么做？|You want a large apple but have no change. What do you do?
 - 下午两点再来买|Come back at two to buy it
 - 买一个小的|Buy a small one
 + 今天吃，明天给钱|Eat it today and pay tomorrow

@@ -21,14 +21,14 @@ title: 地铁失物登记表|Metro lost property form|form
 面包不能放到明天，我们扔了。|The bread wouldn't keep until tomorrow, so we threw it out.
 数学作业也在，一共十二道题，一个字都没写。|The math homework's there too. Twelve problems, not a word written.
 已经给妈妈打了电话。明天早上七点到晚上九点，请带这张表来二号口拿。|We've called his mom. Please bring this form to Exit 2 tomorrow, between 7 a.m. and 9 p.m., to pick it up.
-作业的事，我们没跟妈妈说。小天，今天晚上快写吧。|We didn't mention the homework to your mom. Xiaotian, get it done tonight.
+作业的事，我们没跟妈妈说。小天，拿到书包就快写吧。|We didn't mention the homework to your mom. Xiaotian, get it done as soon as you have your backpack back.
 ## readcheck
 ? 哪个东西小天拿不回来了？|Which thing won't Xiaotian get back?
 - 伞|The umbrella
 - 数学作业|The math homework
 + 面包|The bread
 = 面包不能放到明天，我们扔了. Everything else is still in the bag.
-? 工作人员发现小天说错了什么？|What did the staff find wasn't true?
+? 工作人员发现小天写的哪件事不是真的？|Which thing that Xiaotian wrote did the staff find wasn't true?
 + 他的作业没有做|His homework wasn't done
 - 他在别的车厢丢了包|He lost the bag in a different car
 - 包里没有铅笔|There were no pencils in the bag

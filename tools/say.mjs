@@ -39,7 +39,7 @@ export function sayOf(tokens) {
   const ws = [], bad = []
   tokens = tokens.flatMap(([w, py]) => /^[A-Za-z]+\d+$|^\d+[A-Za-z]+$/.test(w) ? w.match(/\d+|[A-Za-z]+/g).map(x => [x]) : [[w, py]])
   tokens.forEach(([w, py], i) => {
-    if (py && HAN.test(w)) { const n = [...w].length, s = split(py, n) ?? split(py, n - (w.endsWith('儿') ? 1 : 0)); if (s) ws.push({ s, w }); else { bad.push(`${w}=${py}`); ws.push({ s: [], w }) } return }
+    if (py && HAN.test(w)) { py = py.replace(/[,，]/g, ''); const n = [...w].filter(c => HAN.test(c)).length, s = split(py, n) ?? split(py, n - (w.endsWith('儿') ? 1 : 0)); if (s) ws.push({ s, w }); else { bad.push(`${w}=${py}`); ws.push({ s: [], w }) } return }
     if (PUNC[w[0]]) { if (ws.at(-1)?.p !== PUNC[w[0]]) ws.push({ p: PUNC[w[0]] }); return }
     const d = digits(w.replace(/,/g, ''), tokens[i + 1]?.[0], tokens[i - 1]?.[0]); if (d) { ws.push({ s: [...d].map(c => DY[c]), w: d, digit: true }); return }
     if (/[A-Za-z]/.test(w)) ws.push({ latin: w.replace(/[^A-Za-z']/g, ' ').trim() })

@@ -16,7 +16,7 @@ title: 你做饭，我说英语|You cook, I'll speak English|ad
 我不要钱，我要吃米饭！|I don't want money. I want rice!
 我星期二和星期四晚上在家。|I'm home on Tuesday and Thursday evenings.
 请在下边写你的名字和电话。|Please write your name and number below.
-小雨：我想学英语，可是我不会做饭。我们一起吃面包吧！|Xiaoyu: I want to learn English, but I can't cook. Let's eat bread together!
+小雨：我想学英语，但是我不会做饭。我们一起吃面包吧！|Xiaoyu: I want to learn English, but I can't cook. Let's eat bread together!
 ## readcheck
 ? 写这个的人想要什么？|What does the person who wrote this want?
 - 有人和他学做饭|Someone to learn cooking with
@@ -28,8 +28,8 @@ title: 你做饭，我说英语|You cook, I'll speak English|ad
 - 星期二上午|Tuesday morning
 - 星期六晚上|Saturday evening
 = 我星期二和星期四晚上在家.
-? 小雨有什么问题？|What's the problem with Xiaoyu?
+? 小雨有什么问题？|What's the problem for Xiaoyu?
 - 她不想学英语|She doesn't want to learn English
 + 她也不会做饭|She can't cook either
 - 她不爱吃面包|She doesn't like bread
-= 我想学英语，可是我不会做饭.
+= 我想学英语，但是我不会做饭.

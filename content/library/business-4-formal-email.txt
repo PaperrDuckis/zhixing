@@ -19,7 +19,7 @@ Say clearly who you are, why you're writing and what you're asking for
 林安: 我写得很礼貌啊。第一句就是“亲爱的建国”。|I was very polite. The first line is "Dear Jianguo".
 刘杰: 亲爱的？！他六十八岁，做了一辈子瓷器，你连面都没见过！|"Dear"?! He's sixty-eight, he's made porcelain all his life, and you've never even met him!
 林安: 可是英文邮件的开头都是“亲爱的”啊。|But that's how every email in English opens.
-刘杰: 中文的“亲爱的”是写给家人和女朋友的。改成“尊敬的顾老师”。|In Chinese, 亲爱的 is for family and girlfriends. Change it to 尊敬的顾老师.
+刘杰: 中文的“亲爱的”一般是写给家人和女朋友的。改成“尊敬的顾老师”。|In Chinese, 亲爱的 is usually for family and girlfriends. Change it to 尊敬的顾老师.
 林安: 那“请你尽快回复”呢？|What about "Please reply as soon as possible"?
 刘杰: 这是老板对员工说话的语气。你是在请他帮忙。|That's how a boss talks to his staff. You're asking him for a favor.
 林安: 其实我又写了一封，特别正式，是从网上学的：“顾老先生，久仰大名，如雷贯耳……”|Actually, I've written another one. It's very formal. I learned it online: "Venerable Mr. Gu, your great name has long resounded in my ears like thunder…"
@@ -58,7 +58,7 @@ title: 想请您看看三个茶杯|Would you look at three tea cups?|email
 我们也做了三个茶杯，样子都不错，可是倒进热水以后，有两个烫得拿不住。|We've made three cups too. They all look nice, but once you pour in hot water, two of them are too hot to hold.
 所以想请您帮一个忙：我把样品寄给您，请您用几天，然后告诉我们哪儿需要改。写几句话、打个电话都可以。|So I'd like to ask a favor. I'd send you the samples, and you'd use them for a few days and tell us what needs changing. A few lines or a phone call would be fine.
 如果能在5月20日以前听到您的意见，就太好了。您要是最近忙，晚几天也没关系。|If we could hear from you before May 20, that would be wonderful. If you're busy, a few days later is no problem.
-当然，我们会付咨询费，请您告诉我您的标准。|We would of course pay a consulting fee. Please tell me your usual rate.
+当然，我们会付咨询费，请您告诉我您的收费标准。|We would of course pay a consulting fee. Please tell me your usual rate.
 上一封邮件，我的称呼不合适，事情也没有说清楚，非常抱歉。我还在学习用中文写信。|In my last email I addressed you wrongly and didn't explain myself clearly. I'm very sorry. I'm still learning to write letters in Chinese.
 三个杯子的照片在附件里。不管您方便不方便，都谢谢您看完这封信。|Photos of the three cups are attached. Whether or not this suits you, thank you for reading to the end.
 祝您身体健康！|Wishing you good health,

@@ -1,43 +1,42 @@
 ## goals
 Catch who an announcement is for
-Follow a problem through three announcements
+Follow a problem through several announcements
 ## scene
-You're waiting for your bag at the airport. The same calm voice comes on three times in fifteen minutes.
+You're waiting for your bag at the airport. The same calm voice keeps coming on, and from somewhere near carousel 6 there's music.
 ## words
 箱子|xiāngzi|n|suitcase; box|你的箱子怎么这么重？|Why's your suitcase so heavy?|黑色的箱子
 转盘|zhuànpán|n|baggage carousel|我们的行李在六号转盘。|Our luggage is on carousel 6.|行李转盘
 带子|dàizi|n|strap; ribbon|箱子上有一条红带子。|There's a red strap on the suitcase.|一条带子
-演出服|yǎnchūfú|n|stage costume|孩子们已经换好演出服了。|The children have already changed into their costumes.|穿演出服
+闹钟|nàozhōng|n|alarm clock|明天要赶早班飞机，我定了三个闹钟。|I have an early flight tomorrow, so I've set three alarms.|闹钟响了
 ## reading
-title: 谁拿错了黑箱子？|Who took the wrong black suitcase?|airport announcement
+title: 会唱歌的黑箱子|The black suitcase that sings|airport announcement
 广播: 各位旅客，从广州来的航班，请到六号转盘取行李。不是三号，是六号。|Attention, please. Passengers from Guangzhou, please collect your luggage at carousel 6. Not 3, carousel 6.
-广播: 现在找一位旅客。刚才在六号转盘拿走黑色箱子的先生，请您看一下，箱子上写的是不是您的名字。|We're looking for a passenger. Would the gentleman who just took a black suitcase from carousel 6 please check whether it has your name on it?
-广播: 如果不是，请您马上回来。您自己的箱子还在这儿。它也是黑色的，上面有一条红色的带子。|If it doesn't, please come back right away. Your own suitcase is still here. It's black too, and it has a red strap on it.
-广播: 各位旅客，再找一次。拿错黑箱子的先生，您还没有离开机场吧？|Attention, please. Once again: to the gentleman with the wrong black suitcase, you haven't left the airport yet, have you?
-广播: 那个箱子的主人是一位小学音乐老师。箱子里没有钱，也没有电脑，只有二十件孩子们的演出服。|The suitcase belongs to an elementary school music teacher. There's no money in it and no computer, just twenty children's costumes.
-广播: 演出今天晚上七点开始，现在是四点一刻。|The show starts at seven tonight. It's now a quarter past four.
-广播: 如果您已经坐上了出租车，请打箱子上的电话。车费由机场付。|If you're already in a taxi, please call the number on the suitcase. The airport will pay the fare.
-广播: 各位旅客，好消息。那位先生已经回来了，演出服来得及送到学校。|Good news, everyone. The gentleman has come back, and the costumes will get to the school in time.
-广播: 他让我替他说一声对不起。他说，红带子是他妻子昨天刚加上的，就是怕他拿错，可是他忘了。|He's asked me to apologize for him. He says his wife put the red strap on only yesterday, so that he wouldn't take the wrong one, but he forgot about it.
-广播: 还在等行李的旅客，拿箱子以前，请您再看一眼。|If you're still waiting for your luggage, please take a second look before you pick it up.
+广播: 现在找一位旅客。六号转盘上有一个黑色的箱子，上面有一条红色的带子，已经转了二十分钟，还没有人来拿。|We're looking for a passenger. There's a black suitcase with a red strap on carousel 6. It's been going around for twenty minutes and nobody has picked it up.
+广播: 箱子里有一个闹钟，每五分钟响一次，每次都是同一首歌。我们不能打开您的箱子，所以请您快来把它关掉。|There's an alarm clock inside. It goes off every five minutes, always with the same song. We can't open your suitcase, so please come quickly and turn it off.
+广播: 各位旅客，再找一次。箱子上写着，主人姓高，高兴的高。|Attention, please. Once again: according to the tag, the owner's name is Gao, as in "gāoxìng".
+广播: 高先生，您是不是在三号转盘？那边的行李是从北京来的，您等到晚上也等不到。|Mr. Gao, are you by any chance at carousel 3? The luggage there is from Beijing. You could wait until tonight and yours wouldn't come.
+广播: 如果您已经离开机场，请给服务台打电话。明天我们可以把箱子送到您家，不收费。|If you've already left the airport, please call the service desk. We can deliver the suitcase to your home tomorrow, free of charge.
+广播: 各位旅客，高先生找到了。他确实在三号转盘，等了半个小时，还帮别人搬了四个箱子。|Attention, please. Mr. Gao has been found. He was indeed at carousel 3. He'd been waiting for half an hour, and he'd helped other people lift four suitcases.
+广播: 他让我替他说一声对不起。他说，那首歌是他妻子唱的。他常常出差，听别的闹钟都起不来。|He's asked me to apologize for him. He says it's his wife singing. He travels a lot for work, and no other alarm gets him out of bed.
+广播: 还在等行李的旅客，请再看一眼您的转盘号码。从广州来的，六号。从北京来的，三号。|If you're still waiting for your luggage, please check your carousel number once more. From Guangzhou, carousel 6. From Beijing, carousel 3.
 ## readcheck
 ? 从广州来的旅客应该去哪儿拿行李？|Where should passengers from Guangzhou pick up their luggage?
 - 三号转盘|Carousel 3
 - 服务台|The service desk
 + 六号转盘|Carousel 6
 = 不是三号，是六号.
-? 为什么这件事很急？|Why is it so urgent?
-+ 晚上的演出要用里面的衣服|The clothes inside are needed for tonight's show
+? 为什么要高先生快点儿来？|Why do they want Mr. Gao to come quickly?
++ 箱子里的闹钟一直在响|The alarm clock in his suitcase keeps going off
 - 箱子里有很多钱|There's a lot of money in the suitcase
-- 老师的飞机快起飞了|The teacher's plane is about to leave
-= 二十件孩子们的演出服, and 演出今天晚上七点开始.
-? 他要是已经坐上出租车，应该怎么办？|What should he do if he's already in a taxi?
-- 自己把箱子送到学校|Take the suitcase to the school himself
-+ 打箱子上的电话|Call the number on the suitcase
-- 第二天再送回来|Bring it back the next day
-= 请打箱子上的电话。车费由机场付.
-? 他的妻子为什么加了红带子？|Why did his wife put on the red strap?
-- 因为红色好看|Because red looks nice
-- 因为箱子坏了|Because the suitcase was broken
-+ 为了让他认出自己的箱子|So he'd recognize his own suitcase
-= 就是怕他拿错，可是他忘了.
+- 他的飞机快起飞了|His plane is about to leave
+= 每五分钟响一次……请您快来把它关掉.
+? 高先生为什么一直没来拿箱子？|Why hadn't Mr. Gao come for his suitcase?
+- 他已经坐车回家了|He'd already gone home
++ 他在别的转盘等|He was waiting at a different carousel
+- 他拿了别人的箱子|He'd taken someone else's suitcase
+= 他确实在三号转盘，等了半个小时.
+? 闹钟里的歌是谁唱的？|Who's singing on the alarm clock?
+- 高先生自己|Mr. Gao himself
+- 一位有名的歌手|A famous singer
++ 高先生的妻子|Mr. Gao's wife
+= 那首歌是他妻子唱的.

@@ -1,7 +1,7 @@
 ## goals
 Read an invitation and find the version that counts
 ## scene
-Your colleague's daughter 朵朵 is turning eight. She wrote the invitation herself, in purple. Her mother has gone through it with a black pen.
+朵朵, a girl in your child's class, is turning eight. She wrote the invitation herself, in purple. Her mother has gone through it with a black pen.
 ## words
 邀请|yāoqǐng|v|to invite|他邀请我们去他家过年。|He's invited us to his home for Chinese New Year.|邀请朋友, 收到邀请
 过敏|guòmǐn|v|to be allergic|我对牛奶过敏，不能喝奶茶。|I'm allergic to milk, so I can't drink milk tea.|对鸡蛋过敏

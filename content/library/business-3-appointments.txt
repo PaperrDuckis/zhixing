@@ -48,7 +48,7 @@ title: 见面时间改到星期三|The meeting has been moved to Wednesday|email
 高小姐：|Dear Ms. Gao,
 您好！谢谢您今天上午打来电话。周经理同意改时间。|Thank you for calling this morning. Manager Zhou agrees to the change.
 我把新的时间和地点写在下面，请您看看对不对。|I've written the new time and place below. Please check that they're right.
-以前的时间：10月15日，星期四，下午三点。|Old time: Thursday, October 15, 3:00 p.m.
+原来的时间：10月15日，星期四，下午三点。|Old time: Thursday, October 15, 3:00 p.m.
 新的时间：10月14日，星期三，下午两点到三点。|New time: Wednesday, October 14, 2:00 to 3:00 p.m.
 地点：没有变，还是你们公司八楼的会议室。|Place: no change, still the meeting room on the eighth floor of your building.
 参加的人：王总、您、周经理和我。|Attending: Mr. Wang, you, Manager Zhou and me.

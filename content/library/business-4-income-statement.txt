@@ -21,8 +21,8 @@ It's August 12. 白女士's café had its best month yet in July, and the last l
 陈雨欣: 小贝？她做的拿铁全店最好喝！|Xiaobei? She makes the best lattes in the place!
 林安: 白女士，先别急。毛利也涨了九千，说明卖咖啡是赚钱的，问题在费用上。这个“修理费九千”是什么？|Hold on, Ms. Bai. Gross profit's up nine thousand too, so selling coffee does make money. The problem's in the expenses. What's this "repairs, 9,000"?
 白女士: 咖啡机坏了，换了一个零件。|The espresso machine broke down. I had to replace a part.
-林安: 那是一次性的，八月不会再有。没有这九千，七月的利润是11,000。|That's a one-off. It won't come up again in August. Without that nine thousand, July's profit is eleven thousand.
-白女士: 11,000？那是六月的四倍多啊！……不对，我银行卡里的钱，怎么比六月底还少了一万多？|Eleven thousand? That's over four times June's! …But wait, then why is there over ten thousand less in my account than at the end of June?
+林安: 那是一次性的，八月不会再有。没有这九千，七月的利润是一万一千。|That's a one-off. It won't come up again in August. Without that nine thousand, July's profit is eleven thousand.
+白女士: 一万一千？那是六月的四倍多啊！……不对，我银行卡里的钱，怎么比六月底还少了一万多？|Eleven thousand? That's over four times June's! …But wait, then why is there over ten thousand less in my account than at the end of June?
 林安: 这九万六里，有没有还没收到的钱？|In this 96,000, is there any money that hasn't come in yet?
 白女士: 有一家公司订了一万八的下午茶，说好七月底付……|One company ordered 18,000 worth of afternoon tea, and they agreed to pay at the end of July…
 陈雨欣: 今天都八月十二号了！|It's August 12 already!
@@ -37,7 +37,7 @@ It's August 12. 白女士's café had its best month yet in July, and the last l
 - 咖啡卖得太便宜|The coffee was too cheap
 + 修咖啡机花了九千，是一次性的|Fixing the machine cost nine thousand, a one-off
 - 小贝的工资涨了|Xiaobei got a raise
-= 没有这九千，七月的利润是11,000.
+= 没有这九千，七月的利润是一万一千.
 ? 有利润，银行卡里的钱为什么反而少了？|There was a profit, so why was there less money in the bank?
 + 一万八的收入还没有收到|18,000 of the revenue hadn't been received
 - 白女士买了新桌子|Ms. Bai bought new tables
@@ -65,7 +65,7 @@ title: 白女士咖啡馆七月利润表|Ms. Bai's café: income statement for J
 第二，公司订单的18,000元，到7月31日还没有收到。|Second, the 18,000 from the company order hadn't been received by July 31.
 第三，表里没有算白女士自己的工资、开店时的装修费，也没有算税。所以实际情况没有表上看起来那么好。|Third, the figures leave out Ms. Bai's own pay, the cost of fitting out the café, and tax. So things aren't actually as good as they look here.
 建议：|Suggestions:
-一、公司订单以后先收一半的钱，剩下的在月底以前付清。|1. In future, take half the money for company orders in advance and have the rest paid by the end of the month.
+一、以后接公司订单，先收一半的钱，剩下的在月底以前付清。|1. In future, take half the money for company orders in advance and have the rest paid by the end of the month.
 二、每三个月请师傅检查一次咖啡机，比坏了再修便宜。|2. Have the machine checked every three months. That's cheaper than fixing it once it breaks.
 三、毛利率跟六月差不多，都是百分之六十五左右，所以现在不需要涨价，也不需要减少员工。|3. The gross margin's about the same as in June, around sixty-five percent, so for now there's no need to raise prices or cut staff.
 总的来说，生意在变好。七月的问题只是一台坏了的机器和一笔还没收到的钱。|Overall, business is improving. July's problems were just a broken machine and a payment that hadn't arrived.
@@ -87,10 +87,10 @@ title: 白女士咖啡馆七月利润表|Ms. Bai's café: income statement for J
 = 毛利率跟六月差不多. The July trouble was a broken machine and an unpaid bill.
 ## natural
 你们公司为什么还不付钱？|我们这边在对账，您看这笔款大概什么时候方便安排？|We're going over our accounts. When might it be convenient to arrange this payment?|Both ask for the same money. The second gives the client an easy way to say he forgot, which is often true.
-这个月我们实现了较高的利润。|这个月去掉所有费用，净赚11,000元。|After all expenses, we cleared eleven thousand this month.|净赚 jìngzhuàn, "to clear", is what shop owners say. 较高的利润 makes a careful reader ask: how high, exactly?
+这个月我们实现了较高的利润。|这个月去掉所有费用，净赚8,000元。|After all expenses, we cleared eight thousand this month.|净赚 jìngzhuàn, "to clear", is what shop owners say. 较高的利润 makes a careful reader ask: how high, exactly?
 ## speak
 Explain to a friend in simple words how a shop can make a profit and still have no money.|比如你七月卖了十万块的东西，成本和费用一共八万，表上赚了两万。可是有三万是客户还没付的，所以你手里的钱其实少了一万。赚钱和有钱，不是一回事。
 ## write
-A client's payment is ten days late. Write a polite but clear message with the amount and a question.|王经理，您好！我们月底在对账，看到七月的下午茶订单还有18,000元没有收到。麻烦您帮忙查一下，这笔款大概哪天可以安排？发票如果需要重新发，请告诉我。谢谢您！
+A client's payment is ten days late. Write a polite but clear message with the amount and a question.|王经理，您好！我们最近在对账，看到七月的下午茶订单还有18,000元没有收到。麻烦您帮忙查一下，这笔款大概哪天可以安排？发票如果需要重新发，请告诉我。谢谢您！
 ## culture
 赚钱 isn't the same as 有钱|Small-business owners in China, like owners anywhere, often run on the balance in their phone and not on a statement. Payment can be slow, especially from larger clients, and people hesitate to chase it for fear of losing face or the customer. That's why reminders are wrapped in 对账 or 财务在问, "Finance is asking". Two reading tips. Chinese figures are often given in 万, so 9.6万 is 96,000. And a formal 利润表 follows national accounting standards, with more lines than this one, so for a real business decision or a tax question, ask an accountant.

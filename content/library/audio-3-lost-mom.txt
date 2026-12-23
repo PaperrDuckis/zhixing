@@ -8,10 +8,10 @@ Saturday afternoon in a crowded shopping mall. The music stops, and a voice come
 饼干|bǐnggān|n|cookie; cracker|饼干放在哪儿，孩子都能找到。|Wherever you put the cookies, the kids will find them.|一块饼干, 吃饼干
 走丢|zǒudiū|v|to wander off; to get lost|人多，拉着我的手，别走丢了。|It's crowded. Hold my hand and don't get lost.|孩子走丢了
 ## reading
-title: 妈妈走丢了|Mom got lost|mall announcement
+title: 第三块饼干|The third cookie|mall announcement
 广播：各位客人，请注意。一楼服务台有一位小朋友，五岁左右，男孩儿，穿黄色上衣，拿着一只绿色的恐龙。|Attention, shoppers. We have a little boy at the service desk on the first floor. He's about five, wearing a yellow top and holding a green dinosaur.
-广播：他告诉我们，他没有走丢，是他妈妈走丢了。|He tells us he isn't lost. His mother is.
-广播：他妈妈的名字叫“妈妈”，头发很长，今天很漂亮，但是有点儿生气。|His mother's name is "Mom." She has long hair, and today she looks very pretty but a little angry.
+广播：他告诉我们，妈妈在试鞋，可是他忘了是哪家店。|He tells us his mother is trying on shoes, but he's forgotten which store.
+广播：他说，妈妈头发很长，今天穿白色的裙子。|He says she has long hair and is wearing a white skirt today.
 广播：请这位妈妈马上到一楼服务台来，就在咖啡店对面。|Would this mother please come to the service desk on the first floor right away? It's across from the coffee shop.
 广播：小朋友很好，请不要着急。他正在吃第三块饼干。|He's fine, so please don't worry. He's on his third cookie.
 妈妈：您好！我是他妈妈！我在三楼试鞋，一回头，他就不见了！|Hello! I'm his mom! I was trying on shoes on the third floor, I turned around, and he was gone!
@@ -23,7 +23,7 @@ title: 妈妈走丢了|Mom got lost|mall announcement
 男孩儿：站在那儿没有饼干。|There aren't any cookies there.
 ## readcheck
 ? 听到广播，这位妈妈应该去哪儿？|Where should the mother go when she hears this?
-- 三楼的鞋店|The shoe shop on the third floor
+- 三楼的鞋店|The shoe store on the third floor
 + 一楼，咖啡店对面|The first floor, across from the coffee shop
 - 商场门口|The mall entrance
 = 请这位妈妈马上到一楼服务台来，就在咖啡店对面.

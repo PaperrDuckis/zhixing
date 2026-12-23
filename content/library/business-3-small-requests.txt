@@ -30,7 +30,7 @@ Alex has been trusted with something simple: ordering printer paper. Now a deliv
 林安: 小吴，太谢谢你了！那我们留四箱，正好二十包，四点再退六箱。|Xiao Wu, thank you so much! Then we'll keep four boxes, which is exactly twenty packs, and return six at four o'clock.
 刘杰: 林安，以后买东西，先看“包”还是“箱”，再看多少。|Alex, next time you order something, check whether it's packs or boxes first, and then how many.
 ## check
-? 林安买错了什么？|What did Alex get wrong?
+? 林安弄错了什么？|What did Alex get wrong?
 - 纸的大小|The size of the paper
 + “包”和“箱”|Packs and boxes
 - 送货的地方|The delivery address
@@ -54,7 +54,7 @@ title: 办公用品怎么拿？|How to get office supplies|office notice
 二、打印纸一次最多拿两包。看到柜子里只有五包了，请告诉小吴。|2. Take no more than two packs of printer paper at a time. If you see that only five packs are left in the cabinet, please tell Xiao Wu.
 三、别的东西要写申请。请写清楚：要什么、要多少、哪天要。|3. For anything else, please write a request. Make it clear what you need, how many, and by what day.
 请看下面这个例子：|Here's an example:
-申请人：林安。东西：红色白板笔。多少：六支（不是六盒！）。哪天要：12月9日。|Requested by: Alex Lin. Item: red whiteboard markers. Quantity: six (not six boxes!). Needed by: December 9.
+申请人：林安。用品：红色白板笔。数量：六支（不是六盒！）。日期：12月9日以前。|Requested by: Alex Lin. Item: red whiteboard markers. Quantity: six (not six boxes!). Date: by December 9.
 两百块以下的，小吴同意就可以买；两百块以上的，还要请经理签字。|For anything under 200 yuan, Xiao Wu's approval is enough. Over 200 yuan, the manager has to sign as well.
 东西一般三天到。急着用的，可以先问问别的同事能不能借。|Things usually arrive in three days. If you need something in a hurry, first ask whether a colleague can lend it to you.
 借了，记得还。|If you borrow it, remember to give it back.
@@ -81,6 +81,6 @@ title: 办公用品怎么拿？|How to get office supplies|office notice
 ## speak
 The printer isn't working and you have a meeting in ten minutes. Ask a colleague for help.|小吴，不好意思，麻烦你一下。打印机不动了，我十分钟以后要开会，这几张纸能不能用你的打印机打一下？太谢谢你了！
 ## write
-Write a request for supplies: three packs of printer paper and two blue markers, needed by Wednesday. Say what for.|申请人：林安。东西：打印纸三包，蓝色白板笔两支。哪天要：星期三以前。为什么要：星期四上午客户来开会，要打印二十份介绍。谢谢小吴！
+Write a request for supplies: three packs of printer paper and two blue markers, needed by Wednesday. Say what for.|申请人：林安。用品和数量：打印纸三包，蓝色白板笔两支。日期：星期三以前。为什么要：星期四上午客户来开会，要打印二十份介绍。谢谢小吴！
 ## culture
 The price of a favor|Small favors keep an office running, and Chinese has a set of softeners for them: 麻烦你, 帮个忙, 不好意思 at the front, 一下 after the verb, and 辛苦了 when it's done. 麻烦你了 works as both "please" and "thanks for the trouble". With people you see every day, long formal thanks can feel distant, so many colleagues return the favor in small ways instead: a milk tea, some fruit from a trip, help when it's their turn. Delivery and repair people are called 师傅. Use it freely for drivers, movers and electricians. It's respectful, and it gets a smile.

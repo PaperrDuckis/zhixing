@@ -10,9 +10,9 @@ Open-plan office, Tuesday morning. 范先生's phone rings. His manager is sitti
 作品|zuòpǐn|n|work (of art, design, writing)|这是他上大学时候的作品。|This is something he made in college.|带作品
 ## reading
 title: 好的，妈|OK, Mom|phone call
-邓女士: 您好，是范先生吗？我是蓝天公司的，收到了您的简历。您现在说话方便吗？|Hello, is that Mr. Fan? I'm calling from Lantian. We've received your résumé. Is this a good time to talk?
+邓女士: 您好，是范先生吗？我是蓝天公司的，收到了您的简历。您现在说话方便吗？|Hello, is that Mr. Fan? I'm calling from Blue Sky. We've received your résumé. Is this a good time to talk?
 范先生: 啊，妈，我在上班呢。|Oh, hi, Mom. I'm at work.
-邓女士: 明白了，您旁边有人。那我来说，您回答行或者不行，可以吗？|I see. There's someone near you. I'll do the talking, and you just say yes or no. All right?
+邓女士: 明白了，您旁边有人。那我来说，您只要说行或者不行，可以吗？|I see. There's someone near you. I'll do the talking, and you just say yes or no. All right?
 范先生: 行，妈，您说。|Sure, Mom, go ahead.
 邓女士: 我们想请您来面试。明天下午三点，可以吗？|We'd like you to come in for an interview. Would three o'clock tomorrow afternoon work?
 范先生: 明天不行，我们下午开会，走不开。|Tomorrow's no good. We have a meeting in the afternoon and I can't get away.
@@ -23,7 +23,7 @@ title: 好的，妈|OK, Mom|phone call
 邓女士: 还想问一下，您希望的工资是多少？|One more question: what salary are you looking for?
 范先生: 妈，鸡蛋多少钱一斤，咱们见了面再说吧。|Mom, let's talk about the price of eggs when I see you.
 邓女士: 好的，那星期四见。再见，儿子。|All right. See you Thursday, then. Bye, son.
-经理: 小范，你妈妈来上海了？你怎么不早说？|Fan, is your mother in Shanghai? Why didn't you say so?
+经理: 小范，你妈妈来上海了？你怎么不早说？|Xiao Fan, is your mother in Shanghai? Why didn't you say so?
 范先生: 啊，对，昨天刚到，来看看我。|Uh, yes, she got in yesterday. She's come to see me.
 经理: 那星期四下午你别来了，好好陪陪她。|Then take Thursday afternoon off and spend some time with her.
 ## readcheck
@@ -46,4 +46,4 @@ title: 好的，妈|OK, Mom|phone call
 - 她要跟范先生的妈妈见面|She's going to meet Mr. Fan's mother
 + 她给了范先生去面试的时间|She's just given Mr. Fan time off for the interview
 - 她知道电话是谁打的|She knows who was really calling
-= 那星期四下午你别来了: exactly when 范先生 needs to be somewhere else.
+= 那星期四下午你别来了: he won't have to hurry back from his 12:30 interview.

@@ -10,13 +10,13 @@ An airport departure hall in the evening. A father is flying home to Chengdu. Ea
 抱歉|bàoqiàn|adj|sorry (formal)|很抱歉，今天的票已经卖完了。|We're very sorry, today's tickets are sold out.|非常抱歉
 ## reading
 title: 今天几点能到家？|What time will I get home tonight?|airport announcements and calls
-广播：各位旅客，飞往成都的三八零五次航班，因为飞机晚到，起飞时间换到晚上八点。|Attention, passengers. Flight 3805 to Chengdu will now depart at 8 p.m. due to the late arrival of the aircraft.
+广播：各位旅客，飞往成都的三八零五次航班，因为飞机晚到，起飞时间改到晚上八点。|Attention, passengers. Flight 3805 to Chengdu will now depart at 8 p.m. due to the late arrival of the aircraft.
 爸爸：喂，飞机晚了一个小时。你们先吃饭，给我留一点儿。|Hi, the plane's an hour late. You two go ahead and eat. Save me some.
 广播：三八零五次航班的旅客请注意。因为成都正在下大雨，飞机现在还不能起飞，非常抱歉。|Attention, passengers on Flight 3805. Because of heavy rain in Chengdu, the plane is still unable to take off. We're very sorry.
-广播：请到十五号登机口拿水和面包。新的时间，我们会马上告诉大家。|Water and bread are available at Gate 15. We'll announce the new departure time as soon as we have it.
+广播：请到十五号登机口拿水和面包。有了新的时间，我们会马上告诉大家。|Water and bread are available at Gate 15. We'll announce the new departure time as soon as we have it.
 爸爸：还没飞呢。让女儿先睡吧，别等我了。我？我吃过了，面包，还行。|We still haven't taken off. Tell her to go to bed and not to wait up. Me? I've eaten. Bread. It was OK.
-广播：各位旅客，三八零五次航班现在开始登机。登机口换到了十九号，请准备好护照或者身份证。|Attention, passengers. Flight 3805 is now boarding. The gate has changed to Gate 19. Please have your passport or ID card ready.
-爸爸：喂，要起飞了！到家可能一点了，别来机场接我，我自己打车。|Hi, we're about to go! I probably won't be home till one. Don't come to the airport. I'll take a cab.
+广播：各位旅客，三八零五次航班现在开始登机。登机口改到了十九号，请准备好护照或者身份证。|Attention, passengers. Flight 3805 is now boarding. The gate has changed to Gate 19. Please have your passport or ID card ready.
+爸爸：喂，要登机了！到家可能一点了，别来机场接我，我自己打车。|Hi, we're boarding! I probably won't be home till one. Don't come to the airport. I'll take a cab.
 爸爸：什么？她还没睡？你让她听电话。|What? She's still up? Put her on.
 女儿：爸爸，你的蛋糕我们还没吃呢，我要等你回来一起吃。|Daddy, we haven't touched your cake. I'm waiting till you're home so we can have it together.
 爸爸：蛋糕？……今天几号？哎呀，我自己都忘了！|Cake? ...What's the date today? Oh my gosh, I forgot it myself!
@@ -25,7 +25,7 @@ title: 今天几点能到家？|What time will I get home tonight?|airport annou
 - 十五号|Gate 15
 + 十九号|Gate 19
 - 八号|Gate 8
-= 登机口换到了十九号. Gate 15 was for the water and bread.
+= 登机口改到了十九号. Gate 15 was for the water and bread.
 ? 飞机第二次晚点是因为什么？|What caused the second delay?
 - 飞机还没到|The plane hadn't arrived
 - 旅客没到齐|Not all the passengers were there
